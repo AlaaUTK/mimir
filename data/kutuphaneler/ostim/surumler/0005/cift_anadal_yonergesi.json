@@ -1,0 +1,473 @@
+{
+ "mevzuat_id": "mevzuat:cift_anadal_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+ "kisa_ad": "Çift Anadal Yönergesi",
+ "madde_prefix": "cift_anadal_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "030 ÇİFT ANADAL YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı, Ostim Teknik Üniversitesi’nde yürütülen çift ana dal programlarına ilişkin esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı, Ostim Teknik Üniversitesi’nde yürütülen çift ana dal programlarına ilişkin esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, 2547 sayılı Kanunun 44. maddesi, Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana Dal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik ile YÖK Kararları doğrultusunda belirlenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, 2547 sayılı Kanunun 44. maddesi, Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana Dal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik ile YÖK Kararları doğrultusunda belirlenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, Ostim Teknik Üniversitesi’nde yürütülen çift ana dal programlarına öğrenci kabul ve kayıt işlemleri ile çift ana dal programı uygulamalarına ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Ostim Teknik Üniversitesi’nde yürütülen çift ana dal programlarına öğrenci kabul ve kayıt işlemleri ile çift ana dal programı uygulamalarına ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen;\na) Ana dal: Öğrencilerin Öğrenci Seçme ve Yerleştirme Sınavları (ÖSYS) veya eşdeğeri bir sınavla yerleştirilerek veya yatay geçiş yolu ile kabul edilerek Ostim Teknik Üniversitesi’nde kayıtlı oldukları lisans programını,\nb) Çift ana dal: Kayıtlı oldukları lisans programını başarıyla sürdüren öğrencilerin, bu lisans programına ek olarak Ostim Teknik Üniversitesi’nde kayıtlı oldukları çift ana dal programını,\nc) İlgili fakülte kurulu: Ostim Teknik Üniversitesi Fakülte Kurullarını,\nç) İlgili yönetim kurulu: Ostim Teknik Üniversitesi Fakülte Yönetim Kurullarını,\nd) ÖİDB: Ostim Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,\ne) Rektör: Ostim Teknik Üniversitesi Rektörünü,\nf) Senato: Ostim Teknik Üniversitesi Senatosunu,\ng) Üniversite: Ostim Teknik Üniversitesini,\nğ) Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini\nh) Yönetmelik: Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliğini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ana dal: Öğrencilerin Öğrenci Seçme ve Yerleştirme Sınavları (ÖSYS) veya eşdeğeri bir sınavla yerleştirilerek veya yatay geçiş yolu ile kabul edilerek Ostim Teknik Üniversitesi’nde kayıtlı oldukları lisans programını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Çift ana dal: Kayıtlı oldukları lisans programını başarıyla sürdüren öğrencilerin, bu lisans programına ek olarak Ostim Teknik Üniversitesi’nde kayıtlı oldukları çift ana dal programını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlgili fakülte kurulu: Ostim Teknik Üniversitesi Fakülte Kurullarını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlgili yönetim kurulu: Ostim Teknik Üniversitesi Fakülte Yönetim Kurullarını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "ÖİDB: Ostim Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Rektör: Ostim Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Senato: Ostim Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite: Ostim Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yönetmelik: Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliğini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Çift anadal programı",
+   "tam_metin": "a) Ön lisans programları ile diğer ön lisans programları arasında, lisans programları ile diğer lisans programları arasında ilgili bölümlerin/programların ve ilgili kurulların önerisi üzerine Senatonun kararı ile çift ana dal programı açılabilir.\nb) Bir çift ana dal programı, ilgili bölüm/program tarafından hazırlanarak, kontenjanları ve varsa özel koşulları ile birlikte ilgili kurula sunulur. Çift ana dal programı ilgili kurulun önerisi üzerine Senatonun kararı ile kesinleşir.\nc) Çift Ana dal programı öğrencinin kayıtlı olduğu ana dal programından bağımsız bir programdır.\nd) Çift Ana dal programı, öğrencinin programın sonunda bilgi sahibi olmasına olanak sağlayacak şekilde düzenlenir.\ne) Çift Ana dal programı ile öğrencinin kayıtlı olduğu ana dal programı arasında ortak veya eşdeğer dersler olabilir.\nf) Çift Ana dal programı ortak ve/veya eşdeğer olan derslerde dahil olmak üzere ön lisans programlarında en az 120 AKTS, lisans programlarında en az 240 AKTS’den oluşur.\ng) Ana dal programına ek olarak sadece bir çift ana dal ve eş zamanlı olarak çift ana dal programından farklı bir yan dal programı izlenebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ön lisans programları ile diğer ön lisans programları arasında, lisans programları ile diğer lisans programları arasında ilgili bölümlerin/programların ve ilgili kurulların önerisi üzerine Senatonun kararı ile çift ana dal programı açılabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bir çift ana dal programı, ilgili bölüm/program tarafından hazırlanarak, kontenjanları ve varsa özel koşulları ile birlikte ilgili kurula sunulur. Çift ana dal programı ilgili kurulun önerisi üzerine Senatonun kararı ile kesinleşir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çift Ana dal programı öğrencinin kayıtlı olduğu ana dal programından bağımsız bir programdır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Çift Ana dal programı, öğrencinin programın sonunda bilgi sahibi olmasına olanak sağlayacak şekilde düzenlenir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Çift Ana dal programı ile öğrencinin kayıtlı olduğu ana dal programı arasında ortak veya eşdeğer dersler olabilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Çift Ana dal programı ortak ve/veya eşdeğer olan derslerde dahil olmak üzere ön lisans programlarında en az 120 AKTS, lisans programlarında en az 240 AKTS’den oluşur."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Ana dal programına ek olarak sadece bir çift ana dal ve eş zamanlı olarak çift ana dal programından farklı bir yan dal programı izlenebilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kontenjan",
+   "tam_metin": "a) Kontenjanlar, ilgili bölüm, ilgili yönetim kurulunun önerisi ve Üniversite Senatosunun onayından sonra ÖİDB tarafından ilan edilir.\nb) Kontenjanlar akademik yılın başında yıllık olarak belirlenir. Güz yarıyılı kayıt sayılarına göre boş kalan kontenjan sayısı kadar Bahar yarıyılı kontenjanları ÖİDB tarafından ilan edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kontenjanlar, ilgili bölüm, ilgili yönetim kurulunun önerisi ve Üniversite Senatosunun onayından sonra ÖİDB tarafından ilan edilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kontenjanlar akademik yılın başında yıllık olarak belirlenir. Güz yarıyılı kayıt sayılarına göre boş kalan kontenjan sayısı kadar Bahar yarıyılı kontenjanları ÖİDB tarafından ilan edilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Başvuru",
+   "tam_metin": "a) Çift ana dal programlarına başvuru koşulları ve başvuru için gerekli belgeler onay işlemleri tamamlandıktan sonra ÖİDB tarafından ilan edilir.\nb) Başvurular ilan edilen tarihler arasında sistem üzerinden ÖİDB’ye yapılır.\nc) Öğrenci aynı anda birden fazla çift ana dal programına başvuruda bulunamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çift ana dal programlarına başvuru koşulları ve başvuru için gerekli belgeler onay işlemleri tamamlandıktan sonra ÖİDB tarafından ilan edilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Başvurular ilan edilen tarihler arasında sistem üzerinden ÖİDB’ye yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci aynı anda birden fazla çift ana dal programına başvuruda bulunamaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Koşullar",
+   "tam_metin": "a) Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, en geç ise beşinci yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir.\nb) Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 70 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72)\nc) Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler.\nç) Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar.\nd) Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak.\ne) Disiplin cezası almamış olmak.\nf) Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir.\ng) Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar.\nh) YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz.\nı) Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar.\ni) Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir.\nh) Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, en geç ise beşinci yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 70 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72)"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Disiplin cezası almamış olmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar."
+      },
+      {
+       "bent_no": "h",
+       "metin": "YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Ön değerlendirme",
+   "tam_metin": "(1) Bu yönergedeki koşullar çerçevesinde sistem üzerinden yapılan başvurular ÖİDB tarafından ön değerlendirmeye alınır. Koşulları sağlamayan adayların başvuruları değerlendirme için fakültelere gönderilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergedeki koşullar çerçevesinde sistem üzerinden yapılan başvurular ÖİDB tarafından ön değerlendirmeye alınır. Koşulları sağlamayan adayların başvuruları değerlendirme için fakültelere gönderilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Değerlendirme, programa kabul ve ders sayımı",
+   "tam_metin": "(1) Değerlendirme ve programa kabul\na) Başvuru koşullarını sağlayan öğrencilerin başvuruları sistem üzerinden ilgili fakülteye iletilir.\nb) Aynı yarıyılda yatay geçiş ile birlikte çift ana dal başvurusunda bulunan adaylardan, yatay geçiş başvurusu kabul edilenlerin çift ana dal programlarına yapmış oldukları başvurular değerlendirmeye alınmaz.\nc) Başvurular, başvurulan çift ana dal programını yürüten bölümün önerisi ve ilgili fakülte/yüksekokul yönetim kurulu kararı ile değerlendirme aşamasında “kabul” ya da “ret” şeklinde sonuçlandırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Değerlendirme ve programa kabul",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başvuru koşullarını sağlayan öğrencilerin başvuruları sistem üzerinden ilgili fakülteye iletilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Aynı yarıyılda yatay geçiş ile birlikte çift ana dal başvurusunda bulunan adaylardan, yatay geçiş başvurusu kabul edilenlerin çift ana dal programlarına yapmış oldukları başvurular değerlendirmeye alınmaz."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Başvurular, başvurulan çift ana dal programını yürüten bölümün önerisi ve ilgili fakülte/yüksekokul yönetim kurulu kararı ile değerlendirme aşamasında “kabul” ya da “ret” şeklinde sonuçlandırılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Ders sayımı",
+   "tam_metin": "(1) Ders sayımı\na) İntibak formu düzenlenir,\nb) Öğrencinin Üniversitemizde eğitim gördüğü ana dal programında başarılı olduğu veya muaf olduğu derslerden çift ana dal programına sayılacak olanlar intibak formunda belirtilir,\nc) Programa sayılan dersler öğrencinin çift ana dal programı not ortalaması hesaplamalarına katılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ders sayımı",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İntibak formu düzenlenir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin Üniversitemizde eğitim gördüğü ana dal programında başarılı olduğu veya muaf olduğu derslerden çift ana dal programına sayılacak olanlar intibak formunda belirtilir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Programa sayılan dersler öğrencinin çift ana dal programı not ortalaması hesaplamalarına katılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Başvuru sonuçlarının açıklanması",
+   "tam_metin": "(1) Başvurulara ait değerlendirme sonuçları ÖİDB tarafından ilan edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurulara ait değerlendirme sonuçları ÖİDB tarafından ilan edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Kayıt",
+   "tam_metin": "(1) (a) Öğrencilerin kabul edildiği çift ana dal programlarına kaydı ÖİDB tarafından yapılır. (b) Öğrenciler çift ana dal programına kabul edildikleri ilk yarıyıldan itibaren ders/derslere kayıt yaptırmak zorundadırlar. (c) Öğrencilerin ana dal ve çift ana dal programlarına kayıt ve danışman onay işlemlerini ayrı ayrı yapmaları gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(a) Öğrencilerin kabul edildiği çift ana dal programlarına kaydı ÖİDB tarafından yapılır. (b) Öğrenciler çift ana dal programına kabul edildikleri ilk yarıyıldan itibaren ders/derslere kayıt yaptırmak zorundadırlar. (c) Öğrencilerin ana dal ve çift ana dal programlarına kayıt ve danışman onay işlemlerini ayrı ayrı yapmaları gerekir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Başarı ve mezuniyet koşulları",
+   "tam_metin": "a) Ana dal programı genel not ortalaması 100 üzerinden 65’in (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,50) altına düşen öğrencinin çift ana dal programından ilişiği kesilir.\nb) Öğrencinin çift ana dal programından mezun olabilmesi için ana dal programındaki genel not ortalamasının 100 üzerinden en az 70 (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72) olması gerekir.\nc) Çift ana dal programı genel not ortalaması 100 üzerinden 65’in (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,50) altına düşen öğrencinin çift ana dal programından ilişiği kesilir.\nç) Tüm çift ana dal öğrenimi süresince öğrencinin ana dal programındaki genel not ortalaması bir defaya mahsus olmak üzere 100 üzerinden 65’e kadar düşebilir. Ana dal programındaki genel not ortalaması ikinci kez 100 üzerinden 70’in (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72) altına düşen öğrencinin çift ana dal programından ilişiği kesilir.\nd) Çift ana dal programında iki yarıyıl üst üste ders almayan öğrencinin çift ana dal programından ilişiği kesilir.\ne) Ana dal programından izinli sayılan öğrenci, aynı zamanda çift ana dal programında da izinli sayılır.\nf) Ana dal programında ders kaydı olan öğrenci çift ana dal programında izinli sayılamaz.\ng) Çift ana dal programını izleyen öğrencilere ana dal programlarından mezun oldukları yarıyıl sonunda ana dal programlarına ait ön lisans programlarında ön lisans, lisans programlarında lisans diplomaları verilir.\nğ) Çift ana dal programından mezuniyet hakkını elde eden öğrenciye, ana dal programından mezuniyet hakkını elde etmeden çift ana dal programının diploması verilmez.\nh) Ana dal ve çift ana dal programlarının iş yeri uygulamaları, bölümler/programlar arası karşılıklı anlaşma çerçevesinde yürütülür.\nı) Çift ana dal lisans programından ayrılan bir öğrenci, programdan ayrıldığı yarıyıla kadar almış olduğu dersler ile; eğer çift ana dal verilen bölümce yan dal programı da veriliyorsa ve öğrenci yan dal programının tüm gereklerini yerine getirmişse yan dal programına ait sertifikayı almak üzere programı yürüten bölüme başvuru yapabilir (Yan dal programındaki tüm dersleri tamamlamışsa dönem şartı aranmaz). Öğrenci eğer yan dal programının tüm gereklerini yerine getirememişse, eksik derslerini tamamlamak için yine başvuruda bulunarak yan dal programına devam edebilir. (Öğrenci yan dal başvurusunu sistem üzerinden yapmalı ve başvuru için gereken dönem sayısı şartını sağlamalıdır. Yani ana dal lisans programının en erken üçüncü, en geç altıncı yarıyılın başında başvurabilir.)\ni) Çift ana dal programı nedeniyle, öğrencinin ana dal programındaki başarısı ve mezuniyeti hiçbir biçimde etkilenmez.\nj) Çift ana dal programı için ayrı not çizelgesi düzenlenir. Çift ana dal not çizelgesinde çift ana dal programının tüm dersleri yer alır.\nk) İki programa birden saydırılan dersler öğrencinin her iki programındaki not çizelgelerinde gösterilir.\nl) (İlave: MHK-89)Çift ana dal programı öğrencileri, mezuniyet aşamasında ana dal programında olduğu gibi çift ana dal programında da ek sınav ve tek ders sınavına girebilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ana dal programı genel not ortalaması 100 üzerinden 65’in (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,50) altına düşen öğrencinin çift ana dal programından ilişiği kesilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin çift ana dal programından mezun olabilmesi için ana dal programındaki genel not ortalamasının 100 üzerinden en az 70 (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72) olması gerekir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çift ana dal programı genel not ortalaması 100 üzerinden 65’in (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,50) altına düşen öğrencinin çift ana dal programından ilişiği kesilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Tüm çift ana dal öğrenimi süresince öğrencinin ana dal programındaki genel not ortalaması bir defaya mahsus olmak üzere 100 üzerinden 65’e kadar düşebilir. Ana dal programındaki genel not ortalaması ikinci kez 100 üzerinden 70’in (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72) altına düşen öğrencinin çift ana dal programından ilişiği kesilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Çift ana dal programında iki yarıyıl üst üste ders almayan öğrencinin çift ana dal programından ilişiği kesilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ana dal programından izinli sayılan öğrenci, aynı zamanda çift ana dal programında da izinli sayılır."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Ana dal programında ders kaydı olan öğrenci çift ana dal programında izinli sayılamaz."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Çift ana dal programını izleyen öğrencilere ana dal programlarından mezun oldukları yarıyıl sonunda ana dal programlarına ait ön lisans programlarında ön lisans, lisans programlarında lisans diplomaları verilir."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Çift ana dal programından mezuniyet hakkını elde eden öğrenciye, ana dal programından mezuniyet hakkını elde etmeden çift ana dal programının diploması verilmez."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Ana dal ve çift ana dal programlarının iş yeri uygulamaları, bölümler/programlar arası karşılıklı anlaşma çerçevesinde yürütülür."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Çift ana dal lisans programından ayrılan bir öğrenci, programdan ayrıldığı yarıyıla kadar almış olduğu dersler ile; eğer çift ana dal verilen bölümce yan dal programı da veriliyorsa ve öğrenci yan dal programının tüm gereklerini yerine getirmişse yan dal programına ait sertifikayı almak üzere programı yürüten bölüme başvuru yapabilir (Yan dal programındaki tüm dersleri tamamlamışsa dönem şartı aranmaz). Öğrenci eğer yan dal programının tüm gereklerini yerine getirememişse, eksik derslerini tamamlamak için yine başvuruda bulunarak yan dal programına devam edebilir. (Öğrenci yan dal başvurusunu sistem üzerinden yapmalı ve başvuru için gereken dönem sayısı şartını sağlamalıdır. Yani ana dal lisans programının en erken üçüncü, en geç altıncı yarıyılın başında başvurabilir.)"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Çift ana dal programı nedeniyle, öğrencinin ana dal programındaki başarısı ve mezuniyeti hiçbir biçimde etkilenmez."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Çift ana dal programı için ayrı not çizelgesi düzenlenir. Çift ana dal not çizelgesinde çift ana dal programının tüm dersleri yer alır."
+      },
+      {
+       "bent_no": "k",
+       "metin": "İki programa birden saydırılan dersler öğrencinin her iki programındaki not çizelgelerinde gösterilir."
+      },
+      {
+       "bent_no": "l",
+       "metin": "(İlave: MHK-89)Çift ana dal programı öğrencileri, mezuniyet aşamasında ana dal programında olduğu gibi çift ana dal programında da ek sınav ve tek ders sınavına girebilirler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cift_anadal_yonergesi_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Diğer hususlar",
+   "tam_metin": "a) 2547 sayılı Yükseköğretim Kanunu, Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana Dal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik ile Yükseköğretim Kurulu Başkanlığı tarafından yapılacak değişiklikler için bu yönergede re’sen düzenleme yapılabilir.\nb) Öğrenim ücretlerinde OSTİM Teknik Üniversitesi Burs ve İndirim Yönergesi uygulanır. Çift ana dal öğrenimi gören öğrenciler ana dal öğrenim süresi sonunda (AKTS) ders ücretine tabidir.\nc) Ana dal programından mezuniyet hakkını elde eden, ancak kayıtlı olduğu çift ana dal programını bitiremeyen öğrencilerin öğrenim süresi çift ana dal programına kayıt yaptırdığı eğitim öğretim yılından itibaren 2547 sayılı Kanunun 44’üncü maddesinin (c) fıkrasında belirtilen azami süredir.\nd) Ek sınavlar, dersten çekilme, yaz okulu, bütünleme vb. akademik durumlar için bu yönergede hüküm bulunmayan haller için OSTİM Teknik Üniversitesi Ön lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği geçerlidir.\ne) Bu Yönerge, Üniversite Senatosunun kabulü ve Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "2547 sayılı Yükseköğretim Kanunu, Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana Dal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik ile Yükseköğretim Kurulu Başkanlığı tarafından yapılacak değişiklikler için bu yönergede re’sen düzenleme yapılabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenim ücretlerinde OSTİM Teknik Üniversitesi Burs ve İndirim Yönergesi uygulanır. Çift ana dal öğrenimi gören öğrenciler ana dal öğrenim süresi sonunda (AKTS) ders ücretine tabidir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ana dal programından mezuniyet hakkını elde eden, ancak kayıtlı olduğu çift ana dal programını bitiremeyen öğrencilerin öğrenim süresi çift ana dal programına kayıt yaptırdığı eğitim öğretim yılından itibaren 2547 sayılı Kanunun 44’üncü maddesinin (c) fıkrasında belirtilen azami süredir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ek sınavlar, dersten çekilme, yaz okulu, bütünleme vb. akademik durumlar için bu yönergede hüküm bulunmayan haller için OSTİM Teknik Üniversitesi Ön lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği geçerlidir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bu Yönerge, Üniversite Senatosunun kabulü ve Mütevelli Heyetin onayından sonra yürürlüğe girer."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 10.02.2025 145 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 20.02.2025 84 Değişiklik Yapıldığı Mütevelli Heyeti Toplantısının Tarihi Sayısı 1. 28.08.2025 89"
+}

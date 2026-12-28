@@ -1,0 +1,574 @@
+{
+ "mevzuat_id": "mevzuat:idari_personel_disiplin_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi İdari Personel Disiplin Yönergesi",
+ "kisa_ad": "İdari Personel Disiplin Yönergesi",
+ "madde_prefix": "idari_personel_disiplin_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "042 İDARİ PERSONEL DİSİPLİN YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak, Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) Bu Yönerge, Kanun, tüzük ve yönetmeliklerin kendilerine yüklediği görevleri yerine getirmeyenlere, uyulmasını zorunlu kıldığı hususları yapmayanlara, yasaklanan işleri yapanlara yönelik disiplin suç ve cezalarını içermekte olup, OSTİM Teknik Üniversitesi Rektörlüğü’ne bağlı Genel Sekreterlik, Fakülteler, Enstitüler, Meslek Yüksekokulları ve Üniversiteye bağlı açılacak tüm birimlerde görev yapan akademik personel dışındaki idari personeli kapsamaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Kanun, tüzük ve yönetmeliklerin kendilerine yüklediği görevleri yerine getirmeyenlere, uyulmasını zorunlu kıldığı hususları yapmayanlara, yasaklanan işleri yapanlara yönelik disiplin suç ve cezalarını içermekte olup, OSTİM Teknik Üniversitesi Rektörlüğü’ne bağlı Genel Sekreterlik, Fakülteler, Enstitüler, Meslek Yüksekokulları ve Üniversiteye bağlı açılacak tüm birimlerde görev yapan akademik personel dışındaki idari personeli kapsamaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak, Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge 2547 sayılı Yükseköğretim Kanunu ile 4857 Sayılı İş Kanunu’na dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge 2547 sayılı Yükseköğretim Kanunu ile 4857 Sayılı İş Kanunu’na dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak, Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Üniversite: OSTİM Teknik Üniversitesi’ni\nb) Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanı’nı,\nc) Rektör: OSTİM Teknik Üniversitesi’nin Rektörünü\nç) Üniversite ve Bağlı Birimler: OSTİM Teknik Üniversitesi ile Üniversite bünyesindeki fakülteler, yüksekokullar, idari birimler ve üniversiteye bağlı açılacak tüm birim ve bölümleri,\nd) Disiplin Kurulu: Genel Sekreter, Hukuk Müşaviri ve İnsan Kaynakları Daire Başkanı’ndan oluşan kurulu,\ne) Disiplin Amiri: Üniversite Genel Sekreterini,\nf) Birim Amiri: Fakültelerde Dekan, Sağlık Bilimleri Enstitüsünde Enstitü Müdürü, Meslek Yüksek Okulunda Meslek Yüksek Okulu Müdürü, Genel Sekreterlik’e bağlı birimlerde ise ilgili birimin daire başkanını (daire başkanı yoksa ilgili birim müdürü),\ng) Personel: OSTİM Teknik Üniversitesi Rektörlüğü’ne bağlı Genel Sekreterlik, Fakülteler, Enstitüler, Meslek Yüksekokulları ve Üniversiteye bağlı açılacak tüm birimlerde 4857 sayılı İş Kanunu hükümlerine göre iş sözleşmesi ile çalışan akademik personel dışındaki idari personeli,\nğ) İnsan Kaynakları Daire Başkanlığı: Üniversite ve bağlı birimlerin insan kaynaklarından sorumlu bölümü,\nh) Raportör: İnsan Kaynakları Daire Başkanlığı tarafından görevlendirilen bir personeli, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesi’ni"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanı’nı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi’nin Rektörünü"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite ve Bağlı Birimler: OSTİM Teknik Üniversitesi ile Üniversite bünyesindeki fakülteler, yüksekokullar, idari birimler ve üniversiteye bağlı açılacak tüm birim ve bölümleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Disiplin Kurulu: Genel Sekreter, Hukuk Müşaviri ve İnsan Kaynakları Daire Başkanı’ndan oluşan kurulu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Disiplin Amiri: Üniversite Genel Sekreterini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Birim Amiri: Fakültelerde Dekan, Sağlık Bilimleri Enstitüsünde Enstitü Müdürü, Meslek Yüksek Okulunda Meslek Yüksek Okulu Müdürü, Genel Sekreterlik’e bağlı birimlerde ise ilgili birimin daire başkanını (daire başkanı yoksa ilgili birim müdürü),"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Personel: OSTİM Teknik Üniversitesi Rektörlüğü’ne bağlı Genel Sekreterlik, Fakülteler, Enstitüler, Meslek Yüksekokulları ve Üniversiteye bağlı açılacak tüm birimlerde 4857 sayılı İş Kanunu hükümlerine göre iş sözleşmesi ile çalışan akademik personel dışındaki idari personeli,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "İnsan Kaynakları Daire Başkanlığı: Üniversite ve bağlı birimlerin insan kaynaklarından sorumlu bölümü,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Raportör: İnsan Kaynakları Daire Başkanlığı tarafından görevlendirilen bir personeli, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak, Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Saklı Hükümler",
+   "tam_metin": "(1) İş Kanunu, Sosyal Güvenlik Kanunu, İş Sağlığı ve İş Güvenliği Kanunu, İşsizlik Sigortası Kanunu, çalışma hayatını ilgilendiren diğer kanunlar, tüzük ve yönetmelikler ile OSTİM Teknik Üniversitesince çıkarılmış mevzuatta yer alan ve halen yürürlükte olan veya ileride değiştirilecek olan hükümlerin bu yönergede düzenlenmeyen konulara ilişkin kısımları saklıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İş Kanunu, Sosyal Güvenlik Kanunu, İş Sağlığı ve İş Güvenliği Kanunu, İşsizlik Sigortası Kanunu, çalışma hayatını ilgilendiren diğer kanunlar, tüzük ve yönetmelikler ile OSTİM Teknik Üniversitesince çıkarılmış mevzuatta yer alan ve halen yürürlükte olan veya ileride değiştirilecek olan hükümlerin bu yönergede düzenlenmeyen konulara ilişkin kısımları saklıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Disiplin Suçları ve Cezaları",
+   "tam_metin": "(1) Disiplin cezaları şunlardır:\na) Uyarı: Görevde ve davranışta daha dikkatli olunması gerektiğinin sözlü veya yazılı olarak bildirilmesidir,\nb) Kınama: Görevde ve davranışta kusurlu olduğunun yazı ile bildirilmesidir,\nc) Aylıktan Kesme: Personelin aylık ücretinden iki günlük tutarı kadar kesinti yapılmasıdır,\nç) Yönetim Görevinden Ayırma: Personeli daire başkanı, müdür, sorumlu ve diğer yönetim görevlerinden ayırmaktır.\nd) İşten Çıkarma: Çalışanın kurum adına tekrar işe alınmamak üzere işten çıkartılmasıdır,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin cezaları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarı: Görevde ve davranışta daha dikkatli olunması gerektiğinin sözlü veya yazılı olarak bildirilmesidir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kınama: Görevde ve davranışta kusurlu olduğunun yazı ile bildirilmesidir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Aylıktan Kesme: Personelin aylık ücretinden iki günlük tutarı kadar kesinti yapılmasıdır,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yönetim Görevinden Ayırma: Personeli daire başkanı, müdür, sorumlu ve diğer yönetim görevlerinden ayırmaktır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşten Çıkarma: Çalışanın kurum adına tekrar işe alınmamak üzere işten çıkartılmasıdır,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Uyarma cezası",
+   "tam_metin": "(1) Uyarma cezasını gerektiren fiil ve haller şunlardır:\na) Görevi nedeniyle iletişim içinde bulunduğu üçüncü kişilere, Üniversite’nin ciddiyetine ve menfaatine aykırı davranarak nezaket dışı hareketlerde bulunmak, kayıtsız davranmak,\nb) Verilen emir ve görevlerin tam ve zamanında ve iş birliği içerisinde yapılmasında, görev mahallinde kurumlarca belirlenen usul ve esasların yerine getirilmesinde, görevle ilgili resmî belge, araç ve gereçlerin korunması, kullanılması ve bakımında kayıtsızlık göstermek, tasarruf tedbirlerine riayet etmemek, ihmal ve düzensiz davranmak,\nc) Özürsüz veya izinsiz olarak göreve geç gelmek, erken ayrılmak, görev mahallini terk etmek,\nç) İş güvenliği ve sağlığı kurallarına uymamak, iş güvenliği ve sağlığı için gerekli ilgili araç, gereç ve donanımları bulunduğu halde kullanmamak,\nd) İş yerinde çalışma arkadaşlarını rencide edici davranışlarda bulunmak,\ne) Disiplin soruşturmasına yardımcı olmamak, istenilen bilgi ve bilgilerin ulaştırılmasında zorluk çıkartmak veya geciktirme çabası içerisinde olmak,\nf) Usulsüz, dayanağı olmayan şikayetlerde bulunmak.\ng) Üniversite ilgili birimlerinden izin almaksızın Üniversite ismi ile sosyal medya hesapları açmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uyarma cezasını gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Görevi nedeniyle iletişim içinde bulunduğu üçüncü kişilere, Üniversite’nin ciddiyetine ve menfaatine aykırı davranarak nezaket dışı hareketlerde bulunmak, kayıtsız davranmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Verilen emir ve görevlerin tam ve zamanında ve iş birliği içerisinde yapılmasında, görev mahallinde kurumlarca belirlenen usul ve esasların yerine getirilmesinde, görevle ilgili resmî belge, araç ve gereçlerin korunması, kullanılması ve bakımında kayıtsızlık göstermek, tasarruf tedbirlerine riayet etmemek, ihmal ve düzensiz davranmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Özürsüz veya izinsiz olarak göreve geç gelmek, erken ayrılmak, görev mahallini terk etmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İş güvenliği ve sağlığı kurallarına uymamak, iş güvenliği ve sağlığı için gerekli ilgili araç, gereç ve donanımları bulunduğu halde kullanmamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İş yerinde çalışma arkadaşlarını rencide edici davranışlarda bulunmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Disiplin soruşturmasına yardımcı olmamak, istenilen bilgi ve bilgilerin ulaştırılmasında zorluk çıkartmak veya geciktirme çabası içerisinde olmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Usulsüz, dayanağı olmayan şikayetlerde bulunmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite ilgili birimlerinden izin almaksızın Üniversite ismi ile sosyal medya hesapları açmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kınama Cezası",
+   "tam_metin": "(1) Kınama cezası gerektiren fiil ve haller şunlardır:\na) Uyarı cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde tekrarlamak.\nb) Görev sırasında amire hal ve hareketi ile saygısız davranmak, maiyetindeki personele, iş sahiplerine veya öğrencilere kötü muamelede bulunmak,\nc) Üniversite ve bağlı birimlerine ait resmi araç, gereç ve benzeri eşya ile kendisine işte kullanması için verilen eşyayı özel işlerinde kullanmak, kusurlu bir şekilde zarara uğramasına veya kullanılamaz hale gelmesine/kaybolmasına/çalınmasına sebebiyet vermek,\nç) Görev mahallinde genel ahlak ve edep dışı davranışlarda bulunmak, bu mahiyette yazı yazmak, işaret resim ve benzeri şekiller çizmek veya yapmak,\nd) Yetkili olan organlarca sorulacak hususları haklı bir sebep olmaksızın zamanında cevaplandırmamak.\ne) İzinsiz ve mazeretsiz olarak bir iş günü göreve gelmemek,\nf) Yetkili bulunmadığı halde, Üniversite birimlerinde yapılan konuşmaları, alınan kararları, resmi merciler hariç, ilgili birim dışına yaymak veya sızdırmak,\ng) Üniversite ve bağlı birimler içinde yetkililerden izin almadan görevle ilgili olmayan ilân yapıştırmak veya ilan asılması hususunda teşvikte bulunmak,\nğ) İşi gereği öğrendiği bilgileri, amirlerinin yazılı izni olmaksızın Üniversite içi veya dışında konu ile ilgili olmayan kişiler ile sözlü veya yazılı paylaşmak,\nh) İşini aksatacak şekilde özel telefon konuşması yapmak, sosyal medya hesaplarında ve internette vakit harcamak,\nı) Üniversite ismiyle kullanılan sosyal medya hesapları üzerinden siyasi içerikli paylaşımlar yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kınama cezası gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarı cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde tekrarlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Görev sırasında amire hal ve hareketi ile saygısız davranmak, maiyetindeki personele, iş sahiplerine veya öğrencilere kötü muamelede bulunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversite ve bağlı birimlerine ait resmi araç, gereç ve benzeri eşya ile kendisine işte kullanması için verilen eşyayı özel işlerinde kullanmak, kusurlu bir şekilde zarara uğramasına veya kullanılamaz hale gelmesine/kaybolmasına/çalınmasına sebebiyet vermek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Görev mahallinde genel ahlak ve edep dışı davranışlarda bulunmak, bu mahiyette yazı yazmak, işaret resim ve benzeri şekiller çizmek veya yapmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yetkili olan organlarca sorulacak hususları haklı bir sebep olmaksızın zamanında cevaplandırmamak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "İzinsiz ve mazeretsiz olarak bir iş günü göreve gelmemek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yetkili bulunmadığı halde, Üniversite birimlerinde yapılan konuşmaları, alınan kararları, resmi merciler hariç, ilgili birim dışına yaymak veya sızdırmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite ve bağlı birimler içinde yetkililerden izin almadan görevle ilgili olmayan ilân yapıştırmak veya ilan asılması hususunda teşvikte bulunmak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "İşi gereği öğrendiği bilgileri, amirlerinin yazılı izni olmaksızın Üniversite içi veya dışında konu ile ilgili olmayan kişiler ile sözlü veya yazılı paylaşmak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İşini aksatacak şekilde özel telefon konuşması yapmak, sosyal medya hesaplarında ve internette vakit harcamak,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Üniversite ismiyle kullanılan sosyal medya hesapları üzerinden siyasi içerikli paylaşımlar yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Aylıktan Kesme Cezası",
+   "tam_metin": "(1) Ağır kınama cezasını gerektiren fiil ve haller şunlardır:\na) Uyarı cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde üçüncü defa yapmak veya Kınama cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde tekrarlamak.\nb) Kendi isteği veya ihmali sebebiyle işin güvenliğini tehlikeye düşürmek, işyerinin malı olan veya malı olmayıp da eli altında bulunan makineleri, tesisatı veya başka eşya ve maddeleri otuz günlük ücretinin altındaki bir tutara denk gelecek derecede hasara ve kayba uğratmak.\nc) Kasıtlı olarak; verilen emir ve görevleri tam ve zamanında yapmamak, görev mahallinde kurumlarca belirlenen usul ve esasları yerine getirmemek,\nç) Görevi gereği verilen belgelerde tahrifat yapmak, tahrif edilmiş belgeleri kullanmak veya başkalarına kullandırmak,\nd) Görevin yerine getirilmesinde dil, ırk, cinsiyet, siyasi düşünce, felsefi inanç, din ve mezhep ayırımı yapmak, kişilerin yarar veya zararını hedef tutan davranışlarda bulunmak,\ne) İnternet ortamında, sosyal medya kanallarında veya başka yollarla Üniversiteyi kötüleyici, aşağılayıcı paylaşımlarda bulunmak, çalışma arkadaşlarına veya amirlerine hakaret/küfür etmek, genel ahlak ve edep dışı paylaşımlarda bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ağır kınama cezasını gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarı cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde üçüncü defa yapmak veya Kınama cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde tekrarlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kendi isteği veya ihmali sebebiyle işin güvenliğini tehlikeye düşürmek, işyerinin malı olan veya malı olmayıp da eli altında bulunan makineleri, tesisatı veya başka eşya ve maddeleri otuz günlük ücretinin altındaki bir tutara denk gelecek derecede hasara ve kayba uğratmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kasıtlı olarak; verilen emir ve görevleri tam ve zamanında yapmamak, görev mahallinde kurumlarca belirlenen usul ve esasları yerine getirmemek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Görevi gereği verilen belgelerde tahrifat yapmak, tahrif edilmiş belgeleri kullanmak veya başkalarına kullandırmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Görevin yerine getirilmesinde dil, ırk, cinsiyet, siyasi düşünce, felsefi inanç, din ve mezhep ayırımı yapmak, kişilerin yarar veya zararını hedef tutan davranışlarda bulunmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İnternet ortamında, sosyal medya kanallarında veya başka yollarla Üniversiteyi kötüleyici, aşağılayıcı paylaşımlarda bulunmak, çalışma arkadaşlarına veya amirlerine hakaret/küfür etmek, genel ahlak ve edep dışı paylaşımlarda bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yönetim Görevinden Ayırma Cezası",
+   "tam_metin": "(1) Yönetim Görevinden Ayırma cezasını gerektiren fiil ve haller şunlardır:\na) Yönetici olarak atanmasını sağlayan bilgi ve belgelerin olmadığının tespit edilmesi,\nb) Yönetimi altında bulunan personelden her ne ad altında olursa olsun herhangi bir menfaat sağlamak,\nc) Yönetimi ile sorumlu olduğu yerde verimli veya huzurlu çalışmayı sağlamak için gerekli önlemleri almamak veya huzuru bozacak hareketlere göz yummak veya bu çeşit hareketleri tahrik, teşvik etmek veya desteklemek,\nç) Yönetimi ile sorumlu olduğu birimin idaresinde ihmalde bulunmak veya mevzuatın verdiği görevleri gereğince yerine getirmemek,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Görevinden Ayırma cezasını gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetici olarak atanmasını sağlayan bilgi ve belgelerin olmadığının tespit edilmesi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetimi altında bulunan personelden her ne ad altında olursa olsun herhangi bir menfaat sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yönetimi ile sorumlu olduğu yerde verimli veya huzurlu çalışmayı sağlamak için gerekli önlemleri almamak veya huzuru bozacak hareketlere göz yummak veya bu çeşit hareketleri tahrik, teşvik etmek veya desteklemek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yönetimi ile sorumlu olduğu birimin idaresinde ihmalde bulunmak veya mevzuatın verdiği görevleri gereğince yerine getirmemek,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İşten Çıkarma Cezası",
+   "tam_metin": "(1) İşten Çıkarma cezasını gerektiren fiil ve haller şunlardır:\na) Uyarı cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde dördüncü defa yapmak veya kınama cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde üçüncü defa yapmak veya ağır kınama cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde tekrarlamak,\nb) Gerçeğe aykırı rapor veya belge düzenlemek,\nc) Amirine, maiyetindekilere, iş arkadaşlarına veya öğrencilere fiili tecavüzde bulunmak, sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak,\nç) Üniversite ve bağlı birimlerinde arama, herhangi bir kimsenin eşyasına el koyma, bilerek postalarını açma ve benzeri eylemleri düzenlemek, başkalarını bu yolda kışkırtmak veya bu gibi eylemlerde görev almak,\nd) İşverenin güvenini kötüye kullanmak, üniversite ve bağlı birimlerinde veya dışarıda hırsızlık yapmak,\ne) Fatura ve belgelerde, masraf, dosya, her türlü bilgileri, programları, verileri vb. her türlü evrakta sahtecilik yapmak,\nf) Hasta, hasta yakınlarından, iş sahipleri ve öğrencilerden çıkar sağlamak, doğrudan doğruya veya aracı eliyle borç almak, kefalet ilişkisine girmek veya kendisi veya birinci derece yakınları için herhangi bir şekilde menfaat temin etmek,\ng) Üniversite ve bağlı birimlere ateşli silahla gelmek, ruhsatlı dahi olsa silahı taşımak,\nğ) Siyasal, ideolojik ve her ne ad altında ve gerekçede olursa olsun iş yavaşlatma ya da iş bırakma, eylem düzenleme, toplu istifa vs. gibi konularda çalışanlara çağrıda veya telkinde bulunmak,\nh) İnternet ortamında, sosyal medya kanallarında veya başka yollarla iş yerindeki sırları ifşa etmek, terör örgütlerini veya devletin bütünlüğüne aykırı davranışlarda bulunan kişi, grup veya örgütler ile eylemleri övücü paylaşımlarda bulunmak, terör örgütlerinin propagandasını yapmak, bu örgütlerle eylem birliği içerisinde olmak veya yardım etmek,\nı) Yetkisi olmadığı halde, Üniversite birimlerinde yapılan konuşmaları, alınan kararları, resmi merciler hariç, ilgili birim dışına yayması veya sızdırması sebebiyle Üniversitenin zarara uğraması,\nj) Sosyal medya hesaplarından Üniversitenin itibarını kırıcı veya üçüncü kişileri hedef alan hakaret, tehdit, taciz, ırkçılık, şiddet, kişilik haklarına saldırı niteliği taşıyan paylaşımlar yapmak ve suç teşkil edecek konularda propaganda ve benzeri içerikli paylaşım ve yorumlar yapmak,\nk) 4857 Sayılı İş Kanunu’nun 25. Maddesinde belirtilen hususları ihlal edecek her türlü davranışta bulunmak,\nl) 2547 sayılı Yükseköğretim Kanununu ihlal edecek her türlü davranışta bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşten Çıkarma cezasını gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarı cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde dördüncü defa yapmak veya kınama cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde üçüncü defa yapmak veya ağır kınama cezasını gerektirecek fiil ve hallerden herhangi birini 1 (bir) yıl içinde tekrarlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Gerçeğe aykırı rapor veya belge düzenlemek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Amirine, maiyetindekilere, iş arkadaşlarına veya öğrencilere fiili tecavüzde bulunmak, sıfatı ile bağdaşmayacak nitelik ve derecede yüz kızartıcı ve utanç verici hareketlerde bulunmak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite ve bağlı birimlerinde arama, herhangi bir kimsenin eşyasına el koyma, bilerek postalarını açma ve benzeri eylemleri düzenlemek, başkalarını bu yolda kışkırtmak veya bu gibi eylemlerde görev almak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşverenin güvenini kötüye kullanmak, üniversite ve bağlı birimlerinde veya dışarıda hırsızlık yapmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Fatura ve belgelerde, masraf, dosya, her türlü bilgileri, programları, verileri vb. her türlü evrakta sahtecilik yapmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Hasta, hasta yakınlarından, iş sahipleri ve öğrencilerden çıkar sağlamak, doğrudan doğruya veya aracı eliyle borç almak, kefalet ilişkisine girmek veya kendisi veya birinci derece yakınları için herhangi bir şekilde menfaat temin etmek,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite ve bağlı birimlere ateşli silahla gelmek, ruhsatlı dahi olsa silahı taşımak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Siyasal, ideolojik ve her ne ad altında ve gerekçede olursa olsun iş yavaşlatma ya da iş bırakma, eylem düzenleme, toplu istifa vs. gibi konularda çalışanlara çağrıda veya telkinde bulunmak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İnternet ortamında, sosyal medya kanallarında veya başka yollarla iş yerindeki sırları ifşa etmek, terör örgütlerini veya devletin bütünlüğüne aykırı davranışlarda bulunan kişi, grup veya örgütler ile eylemleri övücü paylaşımlarda bulunmak, terör örgütlerinin propagandasını yapmak, bu örgütlerle eylem birliği içerisinde olmak veya yardım etmek,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Yetkisi olmadığı halde, Üniversite birimlerinde yapılan konuşmaları, alınan kararları, resmi merciler hariç, ilgili birim dışına yayması veya sızdırması sebebiyle Üniversitenin zarara uğraması,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Sosyal medya hesaplarından Üniversitenin itibarını kırıcı veya üçüncü kişileri hedef alan hakaret, tehdit, taciz, ırkçılık, şiddet, kişilik haklarına saldırı niteliği taşıyan paylaşımlar yapmak ve suç teşkil edecek konularda propaganda ve benzeri içerikli paylaşım ve yorumlar yapmak,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "4857 Sayılı İş Kanunu’nun 25. Maddesinde belirtilen hususları ihlal edecek her türlü davranışta bulunmak,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "2547 sayılı Yükseköğretim Kanununu ihlal edecek her türlü davranışta bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Soruşturma Açma Usulü",
+   "tam_metin": "(1) Disiplin suçu sayılabilecek eylem, hal ve davranışı tespit eden birim amiri, biriminde çalışan personelini sözlü olarak uyarabileceği gibi gerektiğinde, olayın öğrenilmesinden itibaren iki gün geçmeden konunun araştırılması ve sonuçlandırılması için konuyu İnsan Kaynakları Daire Başkanlığı’na yazılı olarak bildirmelidir. Bildirime tutanak, delil ve diğer belgeler de eklenir.\n(2) Disiplin Amiri, herhangi bir bildirim olmaksızın kendisi, soruşturma açılması amacıyla İnsan Kaynakları Daire Başkanı’na yazılı bildirimde bulunarak personelin savunmasının alınmasını talep edebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin suçu sayılabilecek eylem, hal ve davranışı tespit eden birim amiri, biriminde çalışan personelini sözlü olarak uyarabileceği gibi gerektiğinde, olayın öğrenilmesinden itibaren iki gün geçmeden konunun araştırılması ve sonuçlandırılması için konuyu İnsan Kaynakları Daire Başkanlığı’na yazılı olarak bildirmelidir. Bildirime tutanak, delil ve diğer belgeler de eklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Disiplin Amiri, herhangi bir bildirim olmaksızın kendisi, soruşturma açılması amacıyla İnsan Kaynakları Daire Başkanı’na yazılı bildirimde bulunarak personelin savunmasının alınmasını talep edebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Soruşturmanın Yapılış Usulü",
+   "tam_metin": "(1) Yazılı savunma alınmadan disiplin cezası verilemez. İnsan Kaynakları Daire Başkanlığı en geç konunun intikal etmesini izleyen ertesi gün ilgili personelden yazılı olarak savunmasını ister ve personele en çok bir (1) iş günü süre verir. Savunma için verilen süre geçtikten sonra ilgili hakkında hazırlanan dosyayı değerlendirilmek üzere Disiplin Amirine iletir. İnsan Kaynakları Daire Başkanlığı tarafından istenilen savunmayı belirtilen sürede vermeyenler, savunma hakkından vazgeçmiş sayılırlar.\n(2) İnsan Kaynakları Daire Başkanlığı kendisine intikal eden olay hakkında tanıklar varsa onlardan da en geç bir (1) iş günü içinde yazılı beyanlarını vermesini ister.\n(3) Belgelerin tamamlanmasından itibaren İnsan Kaynakları Daire Başkanlığı dosyayı Disiplin Amirine sevk eder. Disiplin Amiri gerekli görmesi halinde derhal bir soruşturmacı atayabilir. Soruşturmacı, görevlendirilme tarihinden itibaren en geç üç (3) iş günü içinde raporunu hazırlayıp teslim etmekle görevlidir.\n(4) Soruşturma konusu olay, uyarma cezası kapsamında değerlendirilebilecek eylemlerden olması halinde Disiplin Amiri uyarma cezasını verebileceği gibi, konunun niteliğine göre Disiplin Kuruluna da sevk edebilir. Uyarma cezası dışında kalan tüm cezalar Disiplin Kurulunda görüşülerek karara bağlanır.\n(5) Disiplin Kurulu gerekli görürse konunun niteliğine göre ilgili kurula akademik/idari sorumlu ya da personel davet edebilir. Toplantıda şahit dinleyebilir, yeniden savunma isteyebilir, hakkında soruşturma yapılan kişilerden ifade alabilir, kişiyi soruşturma boyunca görevden uzaklaştırabilir. Toplanan bilgi ve belgeler üzerinde inceleme yapılarak disiplin cezası konusunda oybirliği veya oyçokluğu ile karar verilir.\n(6) Görevden uzaklaştırılan ve görevi ile ilgili olsun veya olmasın herhangi bir suçtan tutuklanan veya gözaltına alınan personellere bu süre içinde aylıklarının üçte ikisi ödenir.\n(7) Disiplin Kurulu Üyeleri tarafından verilen “Yönetim Görevinden Ayırma” ve “İşten Çıkarılma Cezası” için kararların verilmesini müteakip Rektör’ün teklifi, Mütevelli Heyet Başkanının onayı ile kesinleşir ve uygulanır.\n(7) Disiplin soruşturmasına bütün birimler yardımcı olmak zorundadır. İstenen bilgi ve bilgilerin ulaştırılmasında, zorluk çıkartma veya geciktirme çabası tespit edilenler hakkında ayrıca disiplin soruşturması açılabilir.\n(8) Disiplin soruşturmasını gerektiren olay, meydana gelme veya haberdar olma tarihinden itibaren altı (6) iş günü içinde soruşturulmak suretiyle bir karara bağlanmalı ve personele elektronik olarak ve elden, elden tebliğ imkânı yoksa iadeli taahhütlü mektupla tebliğ edilmelidir. Disiplin kurulu, olayın geniş kapsamlı soruşturmayı gerektirmesi, birden fazla kişinin olaya dahil olması vb. hallerde soruşturma süresini bir defaya mahsus olmak üzere bir\n(1) aya kadar uzatabilir. Bu durumda Soruşturmacıya, raporunu hazırlaması için verilen süre görevlendirme yazısında belirtilir.\n(9) Disiplin suçlarına karşı yedi (7) gün içinde Disiplin Amirine itirazda bulunulabilir. Disiplin Kurulu itirazı on beş (15) gün içinde değerlendirip personele bildirmekle yükümlüdür. İtiraz üzerinde kararın değişmemesi halinde personelin dava açma hakkı saklıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yazılı savunma alınmadan disiplin cezası verilemez. İnsan Kaynakları Daire Başkanlığı en geç konunun intikal etmesini izleyen ertesi gün ilgili personelden yazılı olarak savunmasını ister ve personele en çok bir (1) iş günü süre verir. Savunma için verilen süre geçtikten sonra ilgili hakkında hazırlanan dosyayı değerlendirilmek üzere Disiplin Amirine iletir. İnsan Kaynakları Daire Başkanlığı tarafından istenilen savunmayı belirtilen sürede vermeyenler, savunma hakkından vazgeçmiş sayılırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İnsan Kaynakları Daire Başkanlığı kendisine intikal eden olay hakkında tanıklar varsa onlardan da en geç bir (1) iş günü içinde yazılı beyanlarını vermesini ister.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Belgelerin tamamlanmasından itibaren İnsan Kaynakları Daire Başkanlığı dosyayı Disiplin Amirine sevk eder. Disiplin Amiri gerekli görmesi halinde derhal bir soruşturmacı atayabilir. Soruşturmacı, görevlendirilme tarihinden itibaren en geç üç (3) iş günü içinde raporunu hazırlayıp teslim etmekle görevlidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Soruşturma konusu olay, uyarma cezası kapsamında değerlendirilebilecek eylemlerden olması halinde Disiplin Amiri uyarma cezasını verebileceği gibi, konunun niteliğine göre Disiplin Kuruluna da sevk edebilir. Uyarma cezası dışında kalan tüm cezalar Disiplin Kurulunda görüşülerek karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Disiplin Kurulu gerekli görürse konunun niteliğine göre ilgili kurula akademik/idari sorumlu ya da personel davet edebilir. Toplantıda şahit dinleyebilir, yeniden savunma isteyebilir, hakkında soruşturma yapılan kişilerden ifade alabilir, kişiyi soruşturma boyunca görevden uzaklaştırabilir. Toplanan bilgi ve belgeler üzerinde inceleme yapılarak disiplin cezası konusunda oybirliği veya oyçokluğu ile karar verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Görevden uzaklaştırılan ve görevi ile ilgili olsun veya olmasın herhangi bir suçtan tutuklanan veya gözaltına alınan personellere bu süre içinde aylıklarının üçte ikisi ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Disiplin Kurulu Üyeleri tarafından verilen “Yönetim Görevinden Ayırma” ve “İşten Çıkarılma Cezası” için kararların verilmesini müteakip Rektör’ün teklifi, Mütevelli Heyet Başkanının onayı ile kesinleşir ve uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Disiplin soruşturmasına bütün birimler yardımcı olmak zorundadır. İstenen bilgi ve bilgilerin ulaştırılmasında, zorluk çıkartma veya geciktirme çabası tespit edilenler hakkında ayrıca disiplin soruşturması açılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Disiplin soruşturmasını gerektiren olay, meydana gelme veya haberdar olma tarihinden itibaren altı (6) iş günü içinde soruşturulmak suretiyle bir karara bağlanmalı ve personele elektronik olarak ve elden, elden tebliğ imkânı yoksa iadeli taahhütlü mektupla tebliğ edilmelidir. Disiplin kurulu, olayın geniş kapsamlı soruşturmayı gerektirmesi, birden fazla kişinin olaya dahil olması vb. hallerde soruşturma süresini bir defaya mahsus olmak üzere bir",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": "aya kadar uzatabilir. Bu durumda Soruşturmacıya, raporunu hazırlaması için verilen süre görevlendirme yazısında belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Disiplin suçlarına karşı yedi (7) gün içinde Disiplin Amirine itirazda bulunulabilir. Disiplin Kurulu itirazı on beş (15) gün içinde değerlendirip personele bildirmekle yükümlüdür. İtiraz üzerinde kararın değişmemesi halinde personelin dava açma hakkı saklıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Öngörülmemiş Disiplin Suçları",
+   "tam_metin": "(1) Yukarıda sayılan ve disiplin cezası verilmesini gerektiren fiil ve hallere nitelik ve ağırlıkları itibariyle benzer eylemlerde bulunanlara da aynı türden disiplin cezaları verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yukarıda sayılan ve disiplin cezası verilmesini gerektiren fiil ve hallere nitelik ve ağırlıkları itibariyle benzer eylemlerde bulunanlara da aynı türden disiplin cezaları verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Disiplin Suçunun Tekerrürü",
+   "tam_metin": "(1) Disiplin cezası verilmesine sebep olmuş bir fiil veya halin 1 yıl içinde tekerrüründe bir derece ağır ceza uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin cezası verilmesine sebep olmuş bir fiil veya halin 1 yıl içinde tekerrüründe bir derece ağır ceza uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Komisyonun Takdir Yetkisi",
+   "tam_metin": "(1) Disiplin kurulunca uygun görülmesi halinde personelin geçmiş hizmetleri ve cezaları dikkate alınarak personel için verilecek ceza bir derece hafif olanı uygulanabileceği gibi personelin suçunun niteliğine göre bir derece ağır olanın uygulanmasına da karar verilebilir. Disiplin Kurulunun Sorumluluğu MDDE 16- (1) Disiplin Kurulunun, iş bu yönerge ve ilgili iş hukuku mevzuatına uygun verdiği cezalar sebebiyle Üniversite aleyhine açılacak davalardan veya ödenecek tazminat ve para cezalarından herhangi bir sorumluluğu bulunmamaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin kurulunca uygun görülmesi halinde personelin geçmiş hizmetleri ve cezaları dikkate alınarak personel için verilecek ceza bir derece hafif olanı uygulanabileceği gibi personelin suçunun niteliğine göre bir derece ağır olanın uygulanmasına da karar verilebilir. Disiplin Kurulunun Sorumluluğu MDDE 16- (1) Disiplin Kurulunun, iş bu yönerge ve ilgili iş hukuku mevzuatına uygun verdiği cezalar sebebiyle Üniversite aleyhine açılacak davalardan veya ödenecek tazminat ve para cezalarından herhangi bir sorumluluğu bulunmamaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge OSTİM Teknik Üniversitesi Senatosunun kabulü, Mütevelli heyetin onayını ardından yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge OSTİM Teknik Üniversitesi Senatosunun kabulü, Mütevelli heyetin onayını ardından yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Bu yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "tam_metin": "(1) Bu yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_ek",
+   "bolum": "EKLER",
+   "madde_no": "Ek",
+   "madde_basligi": "1- Tutanak Örneği",
+   "tam_metin": "1- Tutanak Örneği\n2- Savunma Talep Yazısı Örneği\n3- Soruşturma Raporu Örneği\n4- Soruşturma Raporu Üst Yazı Örneği\n5- Disiplin Kurulu Tutanağı Örneği\n6- Disiplin Cezası Tebliğ Üst Yazı Örneği\n7- Disiplin Cezasına İtiraz Dilekçesi Örneği\n8- Disiplin Cezasına İtirazın Değerlendirilmesi Üst Yazı Örneği\nÖRNEK\nTUTANAK\n…/…/…\nKonu: Tutanak\nÜniversitemiz … biriminde … unvanı ile çalışmakta olan …, … tarihinde …\nyaptığı/yapmadığı tespit edilmiştir. Konuya ilişkin görgü tanıklarının isimleri aşağıda\nbildirilmiştir. (Varsa) Konu hakkındaki deliller yazımız ekinde arz edilmektedir.\nBilgilerinizi ve gereğini arz ederim.\n(İmza)\nAdı SOYADI\nBirim Amiri\nGÖRGÜ TANIKLARI:\nEKLER:\nÖRNEK\nSAVUNMA TALEP YAZISI\nKonu: Savunma Talep\nSayın (Soruşturulanın Adı SOYADI - Birimi)\n… iddiasıyla, ……………. Makamının ……………… tarih ve ……… sayılı yazısı ile\n2547 sayılı Yükseköğretim Kanunu’nun 53/e maddesi ve OSTİM Teknik Üniversitesi İdari\nPersonel Disiplin Yönergesi 11’inci maddesi gereğince hakkınızda yapılacak disiplin\nsoruşturmasında değerlendirilmek üzere iddialara ilişkin olarak savunmanızı yapmak üzere,\n…/…/… tarihinde saat …’a kadar yazılı savunmanızı İnsan Kaynakları Daire Başkanlığı’na\nvermenizi, aksi takdirde savunma hakkında vazgeçmiş sayılacağınızı ve dosyada mevcut\ndelillere göre değerlendirme yapılacağını bildiririm.\n(İmza)\nAdı SOYADI\nİnsan Kaynakları Daire Başkanı\nÖRNEK\nDİSİPLİN SORUŞTURMA RAPORU\nSoruşturmacıya Sevk Tarihi : …/…/…\nSoruşturulanın;\nAdı Soyadı :\nÇalıştığı Birim :\nUnvanı :\nSoruşturma Konusu :\nOlay Tarihi :\nİnceleme ve Soruşturma : Soruşturma dosyasının incelenmesi, savunma ve bilgisine\nbaşvurulan tanık ifadeleri, varsa kanıtlar, sırasıyla, soruşturmanın her aşamasında yürütülen iş\nve işlemlerin özetine yer verilir.\nDeğerlendirme ve Kanaat :\n1- İsnat edilen her fiil ayrı ayrı değerlendirilir. Bilgi, belge ve kanıtlara göre iddianın maddi\ntemelinin olup olmadığı kanaatine varılır. Fiilin sabit görülmesi halinde tanımlı suçun\ndisiplin hükümleri içinde hangi cezayı içerdiği tespit edilir.\n2- Soruşturulan birden fazla ise her kişi ayrı değerlendirilir.\n3- İyi halin değerlendirilmesi veya suçun tekrarı halinde ağır olan cezanın teklifi birlikte\nbelirtilir.\n4- Birden fazla kişi hakkında soruşturma yapılıyorsa bu değerlendirme her soruşturulan\niçin ayrı ayrı yapılır.\nSonuç ve Kanaat : Sabit bulunan disiplin fiili ile bu suça karşılık gelen disiplin\ncezası yasal dayanak gösterilmek suretiyle önerilir.\n(İmza)\nAdı SOYADI\nSoruşturmacı\nEKLER: Soruşturma dosyası (… sayfa)\nÖRNEK\nDİSİPLİN SORUŞTURMA RAPORU ÜST YAZI\nKonu: Soruşturma raporu\nOSTİM TEKNİK ÜNİVERSİTESİ GENEL SEKRETERLİĞİNE\nİlgi: …………….. tarih ve …………… sayılı yazınız.\nİlgi yazınız ile (Soruşturulanın Adı SOYADI) hakkında yürütülen disiplin soruşturması\nkapsamında dosyanın değerlendirilmesi talep edilmiştir.\nYapılan değerlendirme neticesinde hazırlanan soruşturma raporu, soruşturma\ndosyasıyla birlikte ekte sunulmuştur.\nBilgilerinize arz ederim.\n(İmza)\nAdı SOYADI\nSoruşturmacı\nEKLER: 1-Soruşturma Raporu ( … sayfa)\n2-Soruşturma Dosyası (… sayfa)\nÖRNEK\nDİSİPLİN KURULU TUTANAĞI\nSoruşturma Başlangıç Tarihi : …/…/… (İnsan Kaynakları DB. ye ihbar tarihi)\nDisiplin Amirine Sevk Tarihi :\nSoruşturma Raporu Tarihi : …/…/… (Varsa)\nSoruşturulanın;\nAdı Soyadı :\nÇalıştığı Birim :\nUnvanı :\nSoruşturma Konusu :\nOlay Tarihi :\nİnceleme ve Soruşturma : Soruşturma dosyasının incelenmesi, savunma ve bilgisine\nbaşvurulan tanık ifadeleri, varsa kanıtlar, sırasıyla, soruşturmanın her aşamasında yürütülen iş\nve işlemlerin özetine yer verilir.\nDeğerlendirme ve Kanaat :\n5- İsnat edilen her fiil ayrı ayrı değerlendirilir. Bilgi, belge ve kanıtlara göre iddianın maddi\ntemelinin olup olmadığı kanaatine varılır. Fiilin sabit görülmesi halinde tanımlı suçun\ndisiplin hükümleri içinde hangi cezayı içerdiği tespit edilir.\n6- Soruşturulan birden fazla ise her kişi ayrı değerlendirilir.\n7- İyi halin değerlendirilmesi veya suçun tekrarı halinde ağır olan cezanın teklifi birlikte\nbelirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "1- Tutanak Örneği\n2- Savunma Talep Yazısı Örneği\n3- Soruşturma Raporu Örneği\n4- Soruşturma Raporu Üst Yazı Örneği\n5- Disiplin Kurulu Tutanağı Örneği\n6- Disiplin Cezası Tebliğ Üst Yazı Örneği\n7- Disiplin Cezasına İtiraz Dilekçesi Örneği\n8- Disiplin Cezasına İtirazın Değerlendirilmesi Üst Yazı Örneği\nÖRNEK\nTUTANAK\n…/…/…\nKonu: Tutanak\nÜniversitemiz … biriminde … unvanı ile çalışmakta olan …, … tarihinde …\nyaptığı/yapmadığı tespit edilmiştir. Konuya ilişkin görgü tanıklarının isimleri aşağıda\nbildirilmiştir. (Varsa) Konu hakkındaki deliller yazımız ekinde arz edilmektedir.\nBilgilerinizi ve gereğini arz ederim.\n(İmza)\nAdı SOYADI\nBirim Amiri\nGÖRGÜ TANIKLARI:\nEKLER:\nÖRNEK\nSAVUNMA TALEP YAZISI\nKonu: Savunma Talep\nSayın (Soruşturulanın Adı SOYADI - Birimi)\n… iddiasıyla, ……………. Makamının ……………… tarih ve ……… sayılı yazısı ile\n2547 sayılı Yükseköğretim Kanunu’nun 53/e maddesi ve OSTİM Teknik Üniversitesi İdari\nPersonel Disiplin Yönergesi 11’inci maddesi gereğince hakkınızda yapılacak disiplin\nsoruşturmasında değerlendirilmek üzere iddialara ilişkin olarak savunmanızı yapmak üzere,\n…/…/… tarihinde saat …’a kadar yazılı savunmanızı İnsan Kaynakları Daire Başkanlığı’na\nvermenizi, aksi takdirde savunma hakkında vazgeçmiş sayılacağınızı ve dosyada mevcut\ndelillere göre değerlendirme yapılacağını bildiririm.\n(İmza)\nAdı SOYADI\nİnsan Kaynakları Daire Başkanı\nÖRNEK\nDİSİPLİN SORUŞTURMA RAPORU\nSoruşturmacıya Sevk Tarihi : …/…/…\nSoruşturulanın;\nAdı Soyadı :\nÇalıştığı Birim :\nUnvanı :\nSoruşturma Konusu :\nOlay Tarihi :\nİnceleme ve Soruşturma : Soruşturma dosyasının incelenmesi, savunma ve bilgisine\nbaşvurulan tanık ifadeleri, varsa kanıtlar, sırasıyla, soruşturmanın her aşamasında yürütülen iş\nve işlemlerin özetine yer verilir.\nDeğerlendirme ve Kanaat :\n1- İsnat edilen her fiil ayrı ayrı değerlendirilir. Bilgi, belge ve kanıtlara göre iddianın maddi\ntemelinin olup olmadığı kanaatine varılır. Fiilin sabit görülmesi halinde tanımlı suçun\ndisiplin hükümleri içinde hangi cezayı içerdiği tespit edilir.\n2- Soruşturulan birden fazla ise her kişi ayrı değerlendirilir.\n3- İyi halin değerlendirilmesi veya suçun tekrarı halinde ağır olan cezanın teklifi birlikte\nbelirtilir.\n4- Birden fazla kişi hakkında soruşturma yapılıyorsa bu değerlendirme her soruşturulan\niçin ayrı ayrı yapılır.\nSonuç ve Kanaat : Sabit bulunan disiplin fiili ile bu suça karşılık gelen disiplin\ncezası yasal dayanak gösterilmek suretiyle önerilir.\n(İmza)\nAdı SOYADI\nSoruşturmacı\nEKLER: Soruşturma dosyası (… sayfa)\nÖRNEK\nDİSİPLİN SORUŞTURMA RAPORU ÜST YAZI\nKonu: Soruşturma raporu\nOSTİM TEKNİK ÜNİVERSİTESİ GENEL SEKRETERLİĞİNE\nİlgi: …………….. tarih ve …………… sayılı yazınız.\nİlgi yazınız ile (Soruşturulanın Adı SOYADI) hakkında yürütülen disiplin soruşturması\nkapsamında dosyanın değerlendirilmesi talep edilmiştir.\nYapılan değerlendirme neticesinde hazırlanan soruşturma raporu, soruşturma\ndosyasıyla birlikte ekte sunulmuştur.\nBilgilerinize arz ederim.\n(İmza)\nAdı SOYADI\nSoruşturmacı\nEKLER: 1-Soruşturma Raporu ( … sayfa)\n2-Soruşturma Dosyası (… sayfa)\nÖRNEK\nDİSİPLİN KURULU TUTANAĞI\nSoruşturma Başlangıç Tarihi : …/…/… (İnsan Kaynakları DB. ye ihbar tarihi)\nDisiplin Amirine Sevk Tarihi :\nSoruşturma Raporu Tarihi : …/…/… (Varsa)\nSoruşturulanın;\nAdı Soyadı :\nÇalıştığı Birim :\nUnvanı :\nSoruşturma Konusu :\nOlay Tarihi :\nİnceleme ve Soruşturma : Soruşturma dosyasının incelenmesi, savunma ve bilgisine\nbaşvurulan tanık ifadeleri, varsa kanıtlar, sırasıyla, soruşturmanın her aşamasında yürütülen iş\nve işlemlerin özetine yer verilir.\nDeğerlendirme ve Kanaat :\n5- İsnat edilen her fiil ayrı ayrı değerlendirilir. Bilgi, belge ve kanıtlara göre iddianın maddi\ntemelinin olup olmadığı kanaatine varılır. Fiilin sabit görülmesi halinde tanımlı suçun\ndisiplin hükümleri içinde hangi cezayı içerdiği tespit edilir.\n6- Soruşturulan birden fazla ise her kişi ayrı değerlendirilir.\n7- İyi halin değerlendirilmesi veya suçun tekrarı halinde ağır olan cezanın teklifi birlikte\nbelirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_disiplin_yonergesi_ekb2",
+   "bolum": "EKLER",
+   "madde_no": "Ek (2. bölüm)",
+   "madde_basligi": "1- Tutanak Örneği",
+   "tam_metin": "8- Birden fazla kişi hakkında soruşturma yapılıyorsa bu değerlendirme her soruşturulan\niçin ayrı ayrı yapılır.\nSonuç ve Kanaat : Sabit bulunan disiplin fiili ile bu suça karşılık gelen disiplin\ncezası yasal dayanak gösterilmek suretiyle önerilir.\n(İmza) (İmza) (İmza)\nAdı SOYADI Adı SOYADI Adı SOYADI\nGenel Sekreter Hukuk Müşaviri İnsan Kaynakları D.B.\nEKLER: Soruşturma dosyası (… sayfa)\nSoruşturmacı raporu (… sayfa)\nÖRNEK\nDİSİPLİN CEZASI TEBLİĞ ÜST YAZISI\nKonu : Disiplin Cezası\nSayın (Soruşturulanın Adı SOYADI - Adresi)\nHakkınızda açılan disiplin soruşturmasına göre; … fiilinin sabit bulunduğu, bu fiille,\nOSTİM Teknik Üniversitesi İdari Personel Disiplin Yönergesi’nin … maddesinde yer alan …\ndisiplin suçunu işlediğiniz anlaşılmıştır.\nİşlediğiniz bu suç karşılığı olarak yönergenin … maddesinde yer alan … cezası ile\ncezalandırılmanız disiplin kurulu tarafından uygun görülmüştür. (veya “İşlediğiniz suçun\nkarşılığı yönergenin … maddesinde yer alan … cezası ile cezalandırılmanız gerekmekteyse de,\ndaha önce disiplin cezası almadığınız ve geçmiş başarılı hizmetleriniz değerlendirilerek bu\ncezanın bir alt derecesinde sayılan … cezası ile cezalandırılmanız uygun görülmüştür”) (veya\n“İşlediğiniz suçun karşılığı yönergenin … maddesinde yer alan … cezası ile cezalandırılmanız\ngerekmekteyse de, son bir yıl içinde …defa disiplin cezası almış olmanız sebebiyle yönergenin\n… maddesi gereğince… cezası ile cezalandırılmanız uygun görülmüştür”)\nVerilen cezaya karşı, yönergenin 12/10 maddesi gereğince tebliğ tarihinden itibaren 7\n(yedi) günlük süre içinde itiraz ve itirazınızın kabul edilmemesi halinde dava açma hakkınız\nbulunmaktadır.\nBilgilerinizi ve gereğini rica ederim.\nDisiplin Amiri\n(İmza)\nAdı SOYADI\nGenel Sekreter\nÖRNEK\nDİSİPLİN KURULU KARARINA İTİRAZ DİLEKÇESİ\n…/…/…\nKonu : Disiplin Kurul Kararına İtiraz\nOSTİM TEKNİK ÜNİVERSİTESİ GENEL SEKRETERLİĞİ’NE\nTarafıma … tarihinde tebliğ edilen … sayılı disiplin cezasına … gerekçelerle itiraz\nediyorum. İtirazımın değerlendirilerek cezamın kaldırılmasını arz ve talep ederim.\n(İmza)\nAdı SOYADI\nÖRNEK\nİTİRAZ DEĞERLENDİRME VE BİLGİLENDİRME YAZISI\nKonu: Disiplin cezası itiraz değerlendirme\nSayın (Soruşturulanın Adı SOYADI - Adresi)\nİlgi:  …/…/20… tarihli itiraz dilekçeniz.\nDisiplin Kurulunun …/…/… tarihli kararıyla itirazınızın reddine karar verilmiştir. /\nVeya Disiplin Kurulunun …/…/… tarihli kararıyla itirazınız kabul edilmiş olup, itiraza konu\ndisiplin cezası tüm sonuçlarıyla ortadan kalkmış bulunmaktadır.\nBilgileriniz ve gereğini rica ederim\nDisiplin Amiri\n(İmza)\nAdı SOYADI\nGenel Sekreter",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "8- Birden fazla kişi hakkında soruşturma yapılıyorsa bu değerlendirme her soruşturulan\niçin ayrı ayrı yapılır.\nSonuç ve Kanaat : Sabit bulunan disiplin fiili ile bu suça karşılık gelen disiplin\ncezası yasal dayanak gösterilmek suretiyle önerilir.\n(İmza) (İmza) (İmza)\nAdı SOYADI Adı SOYADI Adı SOYADI\nGenel Sekreter Hukuk Müşaviri İnsan Kaynakları D.B.\nEKLER: Soruşturma dosyası (… sayfa)\nSoruşturmacı raporu (… sayfa)\nÖRNEK\nDİSİPLİN CEZASI TEBLİĞ ÜST YAZISI\nKonu : Disiplin Cezası\nSayın (Soruşturulanın Adı SOYADI - Adresi)\nHakkınızda açılan disiplin soruşturmasına göre; … fiilinin sabit bulunduğu, bu fiille,\nOSTİM Teknik Üniversitesi İdari Personel Disiplin Yönergesi’nin … maddesinde yer alan …\ndisiplin suçunu işlediğiniz anlaşılmıştır.\nİşlediğiniz bu suç karşılığı olarak yönergenin … maddesinde yer alan … cezası ile\ncezalandırılmanız disiplin kurulu tarafından uygun görülmüştür. (veya “İşlediğiniz suçun\nkarşılığı yönergenin … maddesinde yer alan … cezası ile cezalandırılmanız gerekmekteyse de,\ndaha önce disiplin cezası almadığınız ve geçmiş başarılı hizmetleriniz değerlendirilerek bu\ncezanın bir alt derecesinde sayılan … cezası ile cezalandırılmanız uygun görülmüştür”) (veya\n“İşlediğiniz suçun karşılığı yönergenin … maddesinde yer alan … cezası ile cezalandırılmanız\ngerekmekteyse de, son bir yıl içinde …defa disiplin cezası almış olmanız sebebiyle yönergenin\n… maddesi gereğince… cezası ile cezalandırılmanız uygun görülmüştür”)\nVerilen cezaya karşı, yönergenin 12/10 maddesi gereğince tebliğ tarihinden itibaren 7\n(yedi) günlük süre içinde itiraz ve itirazınızın kabul edilmemesi halinde dava açma hakkınız\nbulunmaktadır.\nBilgilerinizi ve gereğini rica ederim.\nDisiplin Amiri\n(İmza)\nAdı SOYADI\nGenel Sekreter\nÖRNEK\nDİSİPLİN KURULU KARARINA İTİRAZ DİLEKÇESİ\n…/…/…\nKonu : Disiplin Kurul Kararına İtiraz\nOSTİM TEKNİK ÜNİVERSİTESİ GENEL SEKRETERLİĞİ’NE\nTarafıma … tarihinde tebliğ edilen … sayılı disiplin cezasına … gerekçelerle itiraz\nediyorum. İtirazımın değerlendirilerek cezamın kaldırılmasını arz ve talep ederim.\n(İmza)\nAdı SOYADI\nÖRNEK\nİTİRAZ DEĞERLENDİRME VE BİLGİLENDİRME YAZISI\nKonu: Disiplin cezası itiraz değerlendirme\nSayın (Soruşturulanın Adı SOYADI - Adresi)\nİlgi:  …/…/20… tarihli itiraz dilekçeniz.\nDisiplin Kurulunun …/…/… tarihli kararıyla itirazınızın reddine karar verilmiştir. /\nVeya Disiplin Kurulunun …/…/… tarihli kararıyla itirazınız kabul edilmiş olup, itiraza konu\ndisiplin cezası tüm sonuçlarıyla ortadan kalkmış bulunmaktadır.\nBilgileriniz ve gereğini rica ederim\nDisiplin Amiri\n(İmza)\nAdı SOYADI\nGenel Sekreter",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 20/07/2020 28/5 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 27/08/2020 52/3 Yönergenin Değiştirildiği Senato Toplantısının Tarihi Sayısı 10/05/2021 49/2 Yönergenin Değiştirildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 17/06/2021 56/4 /"
+}

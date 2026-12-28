@@ -1,0 +1,490 @@
+{
+ "mevzuat_id": "mevzuat:odtu_acik_erisim_yonergesi",
+ "ad": "ODTÜ Açık Erişim Yönergesi",
+ "kisa_ad": "Açık Erişim Yönergesi",
+ "madde_prefix": "odtu_acik_erisim_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "074 Açık Erişim Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) ODTÜ bünyesinde oluşturulan Açık Erişim ve Kurumsal Akademik Arşiv (AEKA) sistemi üniversite mensup ve öğrencileri tarafından üretilen bilimsel ve entelektüel bilginin derlenmesi, uzun dönem korunarak erişim sürekliliğinin sağlanması ve geniş kitlelerle paylaşılmasını hedefler. Bu yönerge, ODTÜ AEKA sisteminin kurulması, işletilmesi ile bilimsel ve entelektüel bilgi kaynaklarının bu sisteme aktarılmasına ilişkin esas ve usulleri düzenler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ bünyesinde oluşturulan Açık Erişim ve Kurumsal Akademik Arşiv (AEKA) sistemi üniversite mensup ve öğrencileri tarafından üretilen bilimsel ve entelektüel bilginin derlenmesi, uzun dönem korunarak erişim sürekliliğinin sağlanması ve geniş kitlelerle paylaşılmasını hedefler. Bu yönerge, ODTÜ AEKA sisteminin kurulması, işletilmesi ile bilimsel ve entelektüel bilgi kaynaklarının bu sisteme aktarılmasına ilişkin esas ve usulleri düzenler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, 2547 sayılı Yükseköğretim Kanunu'nun 4/c ve 12/c Maddeleri ile Yükseköğretim Kurulu Üniversiteler İçin Model Açık Bilim Politikası'na, Orta Doğu Teknik Üniversitesi Açık Bilim Politikası'na, ODTÜ Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge'sine dayanılarak hazırlanmıştır. Aynı zamanda kişisel verilerin paylaşımı konusunda 6698 sayılı Kişisel Verilerin Korunması Kanunu'na uygunluğu esas alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, 2547 sayılı Yükseköğretim Kanunu'nun 4/c ve 12/c Maddeleri ile Yükseköğretim Kurulu Üniversiteler İçin Model Açık Bilim Politikası'na, Orta Doğu Teknik Üniversitesi Açık Bilim Politikası'na, ODTÜ Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge'sine dayanılarak hazırlanmıştır. Aynı zamanda kişisel verilerin paylaşımı konusunda 6698 sayılı Kişisel Verilerin Korunması Kanunu'na uygunluğu esas alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Yönergede geçen kısaltmalar ve tanımlar 3.1. Kısaltmalar",
+   "tam_metin": "(1) Yönergede geçen kısaltmalar ve tanımlar 3.1. Kısaltmalar\na. OpenMETU: ODTÜ Açık Erişim ve Kurumsal Akademik Arşiv Sistemi\nb. AEKA: Açık Erişim ve Kurumsal Arşiv Sistemi\nc. ODTÜ: Orta Doğu Teknik Üniversitesi\nç. Üniversite: Orta Doğu Teknik Üniversitesi\nd. KDDB: Kütüphane ve Dokümantasyon Daire Başkanlığı\ne. BİDB: Bilgi İşlem Daire Başkanlığı\nf. GİSAM: Görsel İşitsel Sistemler Araştırma ve Uygulama Merkezi\ng. TÜBİTAK: Türkiye Bilimsel ve Teknolojik Araştırma Kurumu ğ. OCW: Open Courseware 3.2. Tanımlar\na) ODTÜ Açık Erişim ve Kurumsal Arşiv Sistemleri: OpenMETU, ODTÜ Görsel İşitsel Arşiv Sistemi, METU Open Courseware'i kapsar.\nb) OpenMETU: ODTÜ Açık erişimli akademik arşiv sistemidir.\nc) Arşivleme: ODTÜ mensup ve öğrencilerinin bilimsel ve entelektüel katkıda bulunduğu bilimsel çalışmalar ve ODTÜ'de üretilen görsel ve işitsel kaynakların OpenMETU'da depolanma sürecidir.\nç) Açık Erişim: ODTÜ mensup ve öğrencileri tarafından gerçekleştirilmiş bilimsel çalışmaya ücret ödemeden, herhangi bir engelle karşılaşmadan, elektronik ortamda erişebilme olanağıdır.\nd) Açık Bilim: Her türlü bilimsel bilginin, bilimsel yayınların, araştırma verilerinin ve diğer bilimsel çıktılarının ücretsiz erişilebilmesi, yeniden kullanılması ve üretilmesidir.\ne) Ön Baskı (Preprint veya Author's Original Manuscript): Bir makalenin ya da bilimsel çalışmanın yayınlanması amacıyla herhangi bir derginin hakem/editör heyetinin değerlendirme sürecinden geçmemiş ilk biçimidir.\nf) Son Baskı (Postprint veya Accepted Manuscript): Bir makalenin ya da bilimsel çalışmanın hakem/editör heyetinin değerlendirmesinden ve düzenlemesinden geçerek yayınlanmasına karar verilmiş son biçimidir.\ng) Ambargo: AEKA sisteminde yer alan ODTÜ mensup ve öğrencilerine ait bilimsel ve entelektüel çalışmaların çeşitli sebeplerle (makale yayınlama, patent başvurusu kurumsal ve ulusal çıkarlar vb.) en az 6 ay en fazla 24 ay erişime kapalı kalmasıdır.\nğ) ODTÜ Kütüphanesi Görsel İşitsel Arşiv Sistemi: Kuruluşundan günümüze ODTÜ'de veya ODTÜ'ye ilişkin üretilmiş olan görsel ve işitsel içeriğin arşivlendiği ve erişime sunulduğu sistemdir.\nh) Bilimsel ve Entelektüel Çalışmalar: ODTÜ mensup ve öğrencilerinin araştırmaları, aldıkları fonlar ve üretici/yaratıcı faaliyetleri sonucu ortaya çıkardıkları; makale, tez, kitap/kitap bölümü, görsel işitsel materyal, bildiri, sunum, proje, tasarım, rapor, patent, ders materyali, yazılım ürünü gibi çalışmalarıdır.\nı) ORC ID: Araştırmacıları benzersiz olarak tanımlayan ve bilimsel faaliyetler arasında otomatik bağlantıyı destekleyen kalıcı bir dijital tanımlayıcıdır.\ni) OpenAIRE: Avrupa'daki açık erişim uygulamalarını desteklemek amacını güder ve harmanladığı kurumsal arşivlerin içeriğini bir arayüzden erişime sunar.\nj) Yeşil Yol: Yazarın, hakemli yayınlarının elektronik kopyasını açık erişimli bir arşiv üzerinden erişime sunmasıdır.\nk) Altın Yol: Yazarların, hakemli yayınlarını açık erişimli bir dergide yayınlamalarıdır.\nl) Creative Commons Lisans: Creative Commons, entellektüel, kültürel ya da sanatsal yaratıcı çalışmaların kullanımı ve paylaşımını mümkün kılan, kâr amacı gütmeyen bir organizasyondur. Yayının diğer araştırmacılar tarafından her türlü kullanımını engellemek yerine, gerekirse başka çalışmalara temel oluşturmasına izin verildiğini belirten lisanstır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönergede geçen kısaltmalar ve tanımlar 3.1. Kısaltmalar",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "OpenMETU: ODTÜ Açık Erişim ve Kurumsal Akademik Arşiv Sistemi"
+      },
+      {
+       "bent_no": "b",
+       "metin": "AEKA: Açık Erişim ve Kurumsal Arşiv Sistemi"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ: Orta Doğu Teknik Üniversitesi"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesi"
+      },
+      {
+       "bent_no": "d",
+       "metin": "KDDB: Kütüphane ve Dokümantasyon Daire Başkanlığı"
+      },
+      {
+       "bent_no": "e",
+       "metin": "BİDB: Bilgi İşlem Daire Başkanlığı"
+      },
+      {
+       "bent_no": "f",
+       "metin": "GİSAM: Görsel İşitsel Sistemler Araştırma ve Uygulama Merkezi"
+      },
+      {
+       "bent_no": "g",
+       "metin": "TÜBİTAK: Türkiye Bilimsel ve Teknolojik Araştırma Kurumu ğ. OCW: Open Courseware 3.2. Tanımlar"
+      },
+      {
+       "bent_no": "a",
+       "metin": "ODTÜ Açık Erişim ve Kurumsal Arşiv Sistemleri: OpenMETU, ODTÜ Görsel İşitsel Arşiv Sistemi, METU Open Courseware'i kapsar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "OpenMETU: ODTÜ Açık erişimli akademik arşiv sistemidir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Arşivleme: ODTÜ mensup ve öğrencilerinin bilimsel ve entelektüel katkıda bulunduğu bilimsel çalışmalar ve ODTÜ'de üretilen görsel ve işitsel kaynakların OpenMETU'da depolanma sürecidir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Açık Erişim: ODTÜ mensup ve öğrencileri tarafından gerçekleştirilmiş bilimsel çalışmaya ücret ödemeden, herhangi bir engelle karşılaşmadan, elektronik ortamda erişebilme olanağıdır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Açık Bilim: Her türlü bilimsel bilginin, bilimsel yayınların, araştırma verilerinin ve diğer bilimsel çıktılarının ücretsiz erişilebilmesi, yeniden kullanılması ve üretilmesidir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ön Baskı (Preprint veya Author's Original Manuscript): Bir makalenin ya da bilimsel çalışmanın yayınlanması amacıyla herhangi bir derginin hakem/editör heyetinin değerlendirme sürecinden geçmemiş ilk biçimidir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Son Baskı (Postprint veya Accepted Manuscript): Bir makalenin ya da bilimsel çalışmanın hakem/editör heyetinin değerlendirmesinden ve düzenlemesinden geçerek yayınlanmasına karar verilmiş son biçimidir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Ambargo: AEKA sisteminde yer alan ODTÜ mensup ve öğrencilerine ait bilimsel ve entelektüel çalışmaların çeşitli sebeplerle (makale yayınlama, patent başvurusu kurumsal ve ulusal çıkarlar vb.) en az 6 ay en fazla 24 ay erişime kapalı kalmasıdır."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "ODTÜ Kütüphanesi Görsel İşitsel Arşiv Sistemi: Kuruluşundan günümüze ODTÜ'de veya ODTÜ'ye ilişkin üretilmiş olan görsel ve işitsel içeriğin arşivlendiği ve erişime sunulduğu sistemdir."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Bilimsel ve Entelektüel Çalışmalar: ODTÜ mensup ve öğrencilerinin araştırmaları, aldıkları fonlar ve üretici/yaratıcı faaliyetleri sonucu ortaya çıkardıkları; makale, tez, kitap/kitap bölümü, görsel işitsel materyal, bildiri, sunum, proje, tasarım, rapor, patent, ders materyali, yazılım ürünü gibi çalışmalarıdır."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "ORC ID: Araştırmacıları benzersiz olarak tanımlayan ve bilimsel faaliyetler arasında otomatik bağlantıyı destekleyen kalıcı bir dijital tanımlayıcıdır."
+      },
+      {
+       "bent_no": "i",
+       "metin": "OpenAIRE: Avrupa'daki açık erişim uygulamalarını desteklemek amacını güder ve harmanladığı kurumsal arşivlerin içeriğini bir arayüzden erişime sunar."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Yeşil Yol: Yazarın, hakemli yayınlarının elektronik kopyasını açık erişimli bir arşiv üzerinden erişime sunmasıdır."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Altın Yol: Yazarların, hakemli yayınlarını açık erişimli bir dergide yayınlamalarıdır."
+      },
+      {
+       "bent_no": "l",
+       "metin": "Creative Commons Lisans: Creative Commons, entellektüel, kültürel ya da sanatsal yaratıcı çalışmaların kullanımı ve paylaşımını mümkün kılan, kâr amacı gütmeyen bir organizasyondur. Yayının diğer araştırmacılar tarafından her türlü kullanımını engellemek yerine, gerekirse başka çalışmalara temel oluşturmasına izin verildiğini belirten lisanstır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Bu yönerge, ODTÜ akademik ve idari personelini, lisans…",
+   "tam_metin": "(1) Bu yönerge, ODTÜ akademik ve idari personelini, lisans ve lisansüstü öğrencilerini; Fakülte ve Enstitüleri, Araştırma Merkezlerini, KDDB, BİDB ve GİSAM'ı kapsamaktadır. Ayrıca Üniversite dışından açık ders gibi kaynaklarıyla AEKA sistemine katılmak mümkündür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, ODTÜ akademik ve idari personelini, lisans ve lisansüstü öğrencilerini; Fakülte ve Enstitüleri, Araştırma Merkezlerini, KDDB, BİDB ve GİSAM'ı kapsamaktadır. Ayrıca Üniversite dışından açık ders gibi kaynaklarıyla AEKA sistemine katılmak mümkündür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "ODTÜ AEKA sistemlerine eklenecek bilimsel ve entelektüel kaynaklar…",
+   "tam_metin": "(1) ODTÜ AEKA sistemlerine eklenecek bilimsel ve entelektüel kaynaklar aşağıda belirtilen ilgili sisteme aktarılır. Telif hakları / ambargo gereğince hiçbir şekilde yayımlanamayan bilimsel ve entelektüel çalışmaların ise yalnızca bibliyografik bilgileri sisteme aktarılır. 5.1- OpenMETU Sistemine aktarılacak kaynak türleri;\na. Makaleler,\nb. Tezler,\nc. Kitap ve kitap bölümleri,\nç. Kongre, konferans ve seminerle ilgili bildiri ve sunumlar,\nd. Ulusal / uluslararası proje ve tasarımlar,\ne. Teknik ve istatistiksel raporlar,\nf. Patent / faydalı model belgeleri,\ng. Açık dersler ve ders kaynakları,\nğ. Çeşitli yazılım ürünleri (oyun, benzetim sanal/artırılmış gerçeklik),\nh. Araştırma verileri. 5.2- ODTÜ Kütüphanesi Görsel İşitsel Arşiv Sistemi'ne aktarılacak kaynak türleri;\na. Belgesel, görüşme, video, fotoğraf, tarihi belgeler, efemeralar,\nb. Konferans, panel, sempozyum, çalıştay, söyleşi ve sunumlar,\nc. ODTÜ günü, mezunlar günü, diploma töreni, bahar şenlikleri, anma törenleri ve ağaç dikme şenlikleri gibi etkinlikler,\nç. Konser, tiyatro, festivaller vb. kültür-sanat etkinliklerine ilişkin görsel işitsel kaynaklardır. 5.3- Open Courseware Sistemi'ne aktarılacak kaynak türü:\na. Eğitim materyalleri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ AEKA sistemlerine eklenecek bilimsel ve entelektüel kaynaklar aşağıda belirtilen ilgili sisteme aktarılır. Telif hakları / ambargo gereğince hiçbir şekilde yayımlanamayan bilimsel ve entelektüel çalışmaların ise yalnızca bibliyografik bilgileri sisteme aktarılır. 5.1- OpenMETU Sistemine aktarılacak kaynak türleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Makaleler,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tezler,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kitap ve kitap bölümleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kongre, konferans ve seminerle ilgili bildiri ve sunumlar,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ulusal / uluslararası proje ve tasarımlar,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Teknik ve istatistiksel raporlar,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Patent / faydalı model belgeleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Açık dersler ve ders kaynakları,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Çeşitli yazılım ürünleri (oyun, benzetim sanal/artırılmış gerçeklik),"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Araştırma verileri. 5.2- ODTÜ Kütüphanesi Görsel İşitsel Arşiv Sistemi'ne aktarılacak kaynak türleri;"
+      },
+      {
+       "bent_no": "a",
+       "metin": "Belgesel, görüşme, video, fotoğraf, tarihi belgeler, efemeralar,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Konferans, panel, sempozyum, çalıştay, söyleşi ve sunumlar,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ günü, mezunlar günü, diploma töreni, bahar şenlikleri, anma törenleri ve ağaç dikme şenlikleri gibi etkinlikler,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Konser, tiyatro, festivaller vb. kültür-sanat etkinliklerine ilişkin görsel işitsel kaynaklardır. 5.3- Open Courseware Sistemi'ne aktarılacak kaynak türü:"
+      },
+      {
+       "bent_no": "a",
+       "metin": "Eğitim materyalleri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yetki ve Sorumluluklar",
+   "tam_metin": "(1) Akademik, İdari Personel ve Öğrenciler;\na. ODTÜ mensup ve öğrencileri, katkı sağladıkları bilimsel ve entelektüel çalışmalarının ön baskı, son baskı veya yayıncı baskısının, yayıncının izin verdiği koşullar doğrultusunda OpenMETU Sistemi'nde depolamaktan sorumludur.\nb. ODTÜ mensup ve öğrencileri, birden fazla kurumdan birden fazla yazarla işbirliği ile hazırladıkları çalışmaları OpenMETU Sistemi'nde depolayabilir. Birden fazla ODTÜ mensup ve öğrencisi tarafından gerçekleştirilmiş çok yazarlı çalışmalarda ise kaynağı yazarlardan birisi, DOI numarası ve diğer yazarların isimlerini de ekleyerek OpenMETU sistemine aktarır.\nc. ODTÜ mensup ve öğrencileri katkı sağladıkları bilimsel çalışmalar ile ilgili ambargo süresi en fazla 6 ay; bu süre, sosyal bilimler ve beşeri bilimlerle ilgili yayınlar için 12 olarak belirlenmiştir. Bu sürenin sonunda yayınlar erişime açılır. Tezlerin ambargo süresi için \"ODTÜ Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge\" 'nin ilgili maddesine bakınız.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik, İdari Personel ve Öğrenciler;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ODTÜ mensup ve öğrencileri, katkı sağladıkları bilimsel ve entelektüel çalışmalarının ön baskı, son baskı veya yayıncı baskısının, yayıncının izin verdiği koşullar doğrultusunda OpenMETU Sistemi'nde depolamaktan sorumludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ mensup ve öğrencileri, birden fazla kurumdan birden fazla yazarla işbirliği ile hazırladıkları çalışmaları OpenMETU Sistemi'nde depolayabilir. Birden fazla ODTÜ mensup ve öğrencisi tarafından gerçekleştirilmiş çok yazarlı çalışmalarda ise kaynağı yazarlardan birisi, DOI numarası ve diğer yazarların isimlerini de ekleyerek OpenMETU sistemine aktarır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ mensup ve öğrencileri katkı sağladıkları bilimsel çalışmalar ile ilgili ambargo süresi en fazla 6 ay; bu süre, sosyal bilimler ve beşeri bilimlerle ilgili yayınlar için 12 olarak belirlenmiştir. Bu sürenin sonunda yayınlar erişime açılır. Tezlerin ambargo süresi için \"ODTÜ Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge\" 'nin ilgili maddesine bakınız."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "KDDB Sorumlu personel, OpenMETU Sistemi'ne aktarılan çalışmaların kontrollerini…",
+   "tam_metin": "(1) KDDB Sorumlu personel, OpenMETU Sistemi'ne aktarılan çalışmaların kontrollerini yaptıktan sonra uygun görülen yayınları erişime açar. Gerekli durumlarda düzeltmeler için yayın sahibine başvurur.\na. Tam metin yayınlar OpenMETU Sistemin'de yer almadan önce tüm telif izinleri sorumlu personel tarafından ilgili veritabanından kontrol eder.\nb. ODTÜ, mensup ve öğrencilerinin yayınlarını değerlendirirken yalnızca üst veri veya tam metinleri OpenMETU Sistemi'ne yüklediklerini kontrol eder. Yayınların yüklenmemesi halinde yazarlarla iletişime geçerek yayının OpenMETU'ya yüklenmesi için hatırlatmada bulunur.\nc. OpenMETU Sistemi'nin içeriğini zenginleştirmek için telif hakları doğrultusunda geriye dönük olarak içerik yüklemesi yapar.\nç. Akademik veri sistemlerinde olup, OpenMETU Sistemi'nde olmayan çalışmaları listeler. Hazırlanan listeleri öğretim elemanlarının bu konudan haberdar edilmesi ve gerekli işlemlerin yapılması için ilgili bölümlere gönderir.\nd. Sağlama ve kontrol tamamlandıktan sonra tüm bildirimlere rağmen belirlenen sürede OpenMETU Sistemi'ne iletilmeyen çalışmalar için ilgili bölüme hatırlatma yazısı yazar.\ne. OpenMETU Sistemi ile ilgili istatistiklere, ODTÜ Faaliyet Raporu'nda yer verir.\nf. OpenMETU Sistemi'nin alt yapısını oluşturmak ve geliştirmek üzere BİDB ile birlikte gerekli çalışmaları yürütür.\ng. Açık erişime uygun şekilde yayınlanması için bilimsel çalışmalarını OpenMETU Sistemi'nde depolayan ODTÜ mensupları ile birlikte çalışır.\nğ. OpenMETU Sistemi çalışmasına yönelik olarak diğer üniversite ve kurumlarla yapılacak anlaşmalar ve işbirliklerini yürütür. Üniversitenin görünürlüğünü arttırmak amacıyla açık erişim rehberlerine üyelik işlemlerini gerçekleştirir.\nh. OpenMETU Sistemi hakkında bilgilendirme amacıyla kılavuzlar hazırlar, gerekli tanıtım ve bilgilendirme çalışmalarını yapar. ı. 5.2 maddesinde belirtilen görsel ve işitsel kaynakları telif hakları ve Kişisel Verileri Koruma Kanunu doğrultusunda depolar ve erişime açar.\ni. GİSAM ve Tanıtım Ofisi gibi, görsel ve işitsel kaynakların üretildiği birimlerden KDDB'ye düzenli olarak aktarımını sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "KDDB Sorumlu personel, OpenMETU Sistemi'ne aktarılan çalışmaların kontrollerini yaptıktan sonra uygun görülen yayınları erişime açar. Gerekli durumlarda düzeltmeler için yayın sahibine başvurur.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tam metin yayınlar OpenMETU Sistemin'de yer almadan önce tüm telif izinleri sorumlu personel tarafından ilgili veritabanından kontrol eder."
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ, mensup ve öğrencilerinin yayınlarını değerlendirirken yalnızca üst veri veya tam metinleri OpenMETU Sistemi'ne yüklediklerini kontrol eder. Yayınların yüklenmemesi halinde yazarlarla iletişime geçerek yayının OpenMETU'ya yüklenmesi için hatırlatmada bulunur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "OpenMETU Sistemi'nin içeriğini zenginleştirmek için telif hakları doğrultusunda geriye dönük olarak içerik yüklemesi yapar."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Akademik veri sistemlerinde olup, OpenMETU Sistemi'nde olmayan çalışmaları listeler. Hazırlanan listeleri öğretim elemanlarının bu konudan haberdar edilmesi ve gerekli işlemlerin yapılması için ilgili bölümlere gönderir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Sağlama ve kontrol tamamlandıktan sonra tüm bildirimlere rağmen belirlenen sürede OpenMETU Sistemi'ne iletilmeyen çalışmalar için ilgili bölüme hatırlatma yazısı yazar."
+      },
+      {
+       "bent_no": "e",
+       "metin": "OpenMETU Sistemi ile ilgili istatistiklere, ODTÜ Faaliyet Raporu'nda yer verir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "OpenMETU Sistemi'nin alt yapısını oluşturmak ve geliştirmek üzere BİDB ile birlikte gerekli çalışmaları yürütür."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Açık erişime uygun şekilde yayınlanması için bilimsel çalışmalarını OpenMETU Sistemi'nde depolayan ODTÜ mensupları ile birlikte çalışır."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "OpenMETU Sistemi çalışmasına yönelik olarak diğer üniversite ve kurumlarla yapılacak anlaşmalar ve işbirliklerini yürütür. Üniversitenin görünürlüğünü arttırmak amacıyla açık erişim rehberlerine üyelik işlemlerini gerçekleştirir."
+      },
+      {
+       "bent_no": "h",
+       "metin": "OpenMETU Sistemi hakkında bilgilendirme amacıyla kılavuzlar hazırlar, gerekli tanıtım ve bilgilendirme çalışmalarını yapar. ı. 5.2 maddesinde belirtilen görsel ve işitsel kaynakları telif hakları ve Kişisel Verileri Koruma Kanunu doğrultusunda depolar ve erişime açar."
+      },
+      {
+       "bent_no": "i",
+       "metin": "GİSAM ve Tanıtım Ofisi gibi, görsel ve işitsel kaynakların üretildiği birimlerden KDDB'ye düzenli olarak aktarımını sağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "BİDB",
+   "tam_metin": "(1) BİDB\na. AEKA Sistemlerini barındıran sunucu kurulumunu sağlar.\nb. Sunucu için gerekli olan işletim sistemi ve diğer yazılımları işler hale getirir.\nc. Gerekli durumlarda ilgili yazılımın güncellemelerini yapar.\nç. Belirlenen aralıklarla yedekleme yapar.\nd. OpenMETU Sistemi yazılımlarında ihtiyaç duyulan özelleştirmelerin yapılmasını sağlar.\ne. Gerektiğinde OpenMETU Sistemi sunucusunda bulunan verileri farklı sunucu ya da platformlara taşıma işlemlerini yapar.\nf. Farklı sunucularda bulunan verilerin OpenMETU Sistemi'ne aktarılması için gerekli işlemleri yapar.\ng. Veri girişini kolaylaştırmak amacıyla farklı sistemlerin bütünleştirilmesini sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BİDB",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "AEKA Sistemlerini barındıran sunucu kurulumunu sağlar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sunucu için gerekli olan işletim sistemi ve diğer yazılımları işler hale getirir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Gerekli durumlarda ilgili yazılımın güncellemelerini yapar."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Belirlenen aralıklarla yedekleme yapar."
+      },
+      {
+       "bent_no": "d",
+       "metin": "OpenMETU Sistemi yazılımlarında ihtiyaç duyulan özelleştirmelerin yapılmasını sağlar."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Gerektiğinde OpenMETU Sistemi sunucusunda bulunan verileri farklı sunucu ya da platformlara taşıma işlemlerini yapar."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Farklı sunucularda bulunan verilerin OpenMETU Sistemi'ne aktarılması için gerekli işlemleri yapar."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Veri girişini kolaylaştırmak amacıyla farklı sistemlerin bütünleştirilmesini sağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Fakülteler, Enstitüler, Bölümler, Yüksekokullar, Araştırma ve Uygulama Merkezleri",
+   "tam_metin": "(1) Fakülteler, Enstitüler, Bölümler, Yüksekokullar, Araştırma ve Uygulama Merkezleri\na. ODTÜ mensup ya da öğrencilerinin çalışmalarının patent başvurusu, makale yayınlama ya da kurumsal veya ulusal çıkarlardan dolayı erişim kısıtı olanlarının durumuyla ilgili Elektronik Belge Yönetim Sistemi (EBYS) aracılığıyla KDDB'ye bilgi iletir.\nb. ODTÜ öğretim elemanlarının yayınlarını ve kapsam dahilindeki diğer çalışmalarını OpenMETU Sistemi'ne yüklemelerini teşvik eder.\nc. Orta Doğu Teknik Üniversitesi Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge'ye göre hareket eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülteler, Enstitüler, Bölümler, Yüksekokullar, Araştırma ve Uygulama Merkezleri",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ODTÜ mensup ya da öğrencilerinin çalışmalarının patent başvurusu, makale yayınlama ya da kurumsal veya ulusal çıkarlardan dolayı erişim kısıtı olanlarının durumuyla ilgili Elektronik Belge Yönetim Sistemi (EBYS) aracılığıyla KDDB'ye bilgi iletir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ öğretim elemanlarının yayınlarını ve kapsam dahilindeki diğer çalışmalarını OpenMETU Sistemi'ne yüklemelerini teşvik eder."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Orta Doğu Teknik Üniversitesi Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge'ye göre hareket eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Açık Bilim Koordinatörleri OpenMETU Sistemi'nin tüm akademik birimlerde…",
+   "tam_metin": "(1) Açık Bilim Koordinatörleri OpenMETU Sistemi'nin tüm akademik birimlerde tanıtım ve farkındalık çalışmalarını koordine eder. Gerektiğinde OpenMETU Sistemi kapsamında ilgili birim, kurul ve komisyonlara birimi ile ilgili veri ve bilgi sağlar. Her akademik birim yöneticisi bu amaçla bir koordinatörü görevlendirir. Bu koordinatör, kalite koordinatörü ile aynı kişi olabileceği gibi konunun uzmanı farklı bir öğretim elemanı da olabilir. Açık Bilim Sistemi koordinatörü ataması ve değişikliği en geç iki iş günü içinde Açık Bilim Komisyonu Başkanlığı'na yazılı olarak bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açık Bilim Koordinatörleri OpenMETU Sistemi'nin tüm akademik birimlerde tanıtım ve farkındalık çalışmalarını koordine eder. Gerektiğinde OpenMETU Sistemi kapsamında ilgili birim, kurul ve komisyonlara birimi ile ilgili veri ve bilgi sağlar. Her akademik birim yöneticisi bu amaçla bir koordinatörü görevlendirir. Bu koordinatör, kalite koordinatörü ile aynı kişi olabileceği gibi konunun uzmanı farklı bir öğretim elemanı da olabilir. Açık Bilim Sistemi koordinatörü ataması ve değişikliği en geç iki iş günü içinde Açık Bilim Komisyonu Başkanlığı'na yazılı olarak bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Danışma Kurulu OpenMETU Sistemi'nin Fakültelerde, Enstitülerde ve Yüksekokullarda…",
+   "tam_metin": "(1) Danışma Kurulu OpenMETU Sistemi'nin Fakültelerde, Enstitülerde ve Yüksekokullarda tanıtım ve farkındalık çalışmalarını koordine eder. Gerekli durumlarda OpenMETU Sistemi'nde bulunan bir yayının veya çalışmanın erişim koşulunu belirler. Kurul, Açık Bilim Koordinatörleri ile işbirliği içinde çalışır ve gerektiğinde Açık Bilim Komisyonuna görüş sunar. Danışma Kurulu aşağıdaki üyelerden oluşur. Danışma Kuruluna üyelerin kendi aralarından seçeceği bir üye bir yıl boyunca başkanlık eder. Aynı üye tekrar başkan olarak seçilebilir. 1) Fen Edebiyat Fakültesi Açık Bilim koordinatörü 2) Mimarlık Fakültesi Açık Bilim koordinatörü 3) Mühendislik Fakültesi Açık Bilim koordinatörü 4) İktisadi İdari Bilimler Fakültesi Açık Bilim koordinatörü 5) Eğitim Fakültesi Açık Bilim koordinatörü 6) Yabancı Diller Yüksek Okulu Açık Bilim koordinatörü 7) Meslek Yüksekokulu Açık Bilim koordinatörü 8) Uygulamalı Matematik Enstitüsü Açık Bilim koordinatörü 9) Enformatik Enstitüsü Açık Bilim koordinatörü 10) Deniz Bilimleri Enstitüsü Açık Bilim koordinatörü 11) Sosyal Bilimler Enstitüsü Açık Bilim koordinatörü 12) Fen Bilimleri Enstitüsü Açık Bilim koordinatörü 13) Müzik ve Güzel Sanatlar Bölümü Başkanlığı Açık Bilim koordinatörü 14) Türk Dili Bölümü Başkanlığı Açık Bilim koordinatörü.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu OpenMETU Sistemi'nin Fakültelerde, Enstitülerde ve Yüksekokullarda tanıtım ve farkındalık çalışmalarını koordine eder. Gerekli durumlarda OpenMETU Sistemi'nde bulunan bir yayının veya çalışmanın erişim koşulunu belirler. Kurul, Açık Bilim Koordinatörleri ile işbirliği içinde çalışır ve gerektiğinde Açık Bilim Komisyonuna görüş sunar. Danışma Kurulu aşağıdaki üyelerden oluşur. Danışma Kuruluna üyelerin kendi aralarından seçeceği bir üye bir yıl boyunca başkanlık eder. Aynı üye tekrar başkan olarak seçilebilir. 1) Fen Edebiyat Fakültesi Açık Bilim koordinatörü 2) Mimarlık Fakültesi Açık Bilim koordinatörü 3) Mühendislik Fakültesi Açık Bilim koordinatörü 4) İktisadi İdari Bilimler Fakültesi Açık Bilim koordinatörü 5) Eğitim Fakültesi Açık Bilim koordinatörü 6) Yabancı Diller Yüksek Okulu Açık Bilim koordinatörü 7) Meslek Yüksekokulu Açık Bilim koordinatörü 8) Uygulamalı Matematik Enstitüsü Açık Bilim koordinatörü 9) Enformatik Enstitüsü Açık Bilim koordinatörü 10) Deniz Bilimleri Enstitüsü Açık Bilim koordinatörü 11) Sosyal Bilimler Enstitüsü Açık Bilim koordinatörü 12) Fen Bilimleri Enstitüsü Açık Bilim koordinatörü 13) Müzik ve Güzel Sanatlar Bölümü Başkanlığı Açık Bilim koordinatörü 14) Türk Dili Bölümü Başkanlığı Açık Bilim koordinatörü.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Açık Bilim Komisyonu ODTÜ Açık Bilim Politikası'nın ve…",
+   "tam_metin": "(1) Açık Bilim Komisyonu ODTÜ Açık Bilim Politikası'nın ve Yönergesi'nin uygulanmasını izlemek, değerlendirmek ve gerektiğinde güncellemek için gerekli çalışmaları yapar. OpenMETU Sistemi'nin ODTÜ'de tanıtımını ve yürütülmesini sağlar. Bunun için gerekli işleyiş kurallarını belirler ve ODTÜ Açık Bilim Danışma Kurulu ile koordineli olarak çalışır. Komisyon ilgili rektör yardımcısının başkanlığında ve yılda iki kereden az olmamak suretiyle gerekli gördüğü durumlarda toplanır. Komisyonun uzman üyeleri bu göreve üç yıl süreliğine Rektörlük tarafından atanır. Bu üyeler görev sürelerinin sonunda yeniden atanabilir. Komisyon üyeleri, 1) BİDB'den sorumlu Rektör Yardımcısı 2) KDDB'den sorumlu Rektör Yardımcısı 3) Kütüphane ve Dokümantasyon Daire Başkanı 4) Bilgi İşlem Daire Başkanı 5) Açık Erişim ve Kurumsal Arşiv konularında uzman en az iki öğretim üyesi 6) BİDB ilgili personeli 7) KDDB ilgili personelinden oluşur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açık Bilim Komisyonu ODTÜ Açık Bilim Politikası'nın ve Yönergesi'nin uygulanmasını izlemek, değerlendirmek ve gerektiğinde güncellemek için gerekli çalışmaları yapar. OpenMETU Sistemi'nin ODTÜ'de tanıtımını ve yürütülmesini sağlar. Bunun için gerekli işleyiş kurallarını belirler ve ODTÜ Açık Bilim Danışma Kurulu ile koordineli olarak çalışır. Komisyon ilgili rektör yardımcısının başkanlığında ve yılda iki kereden az olmamak suretiyle gerekli gördüğü durumlarda toplanır. Komisyonun uzman üyeleri bu göreve üç yıl süreliğine Rektörlük tarafından atanır. Bu üyeler görev sürelerinin sonunda yeniden atanabilir. Komisyon üyeleri, 1) BİDB'den sorumlu Rektör Yardımcısı 2) KDDB'den sorumlu Rektör Yardımcısı 3) Kütüphane ve Dokümantasyon Daire Başkanı 4) Bilgi İşlem Daire Başkanı 5) Açık Erişim ve Kurumsal Arşiv konularında uzman en az iki öğretim üyesi 6) BİDB ilgili personeli 7) KDDB ilgili personelinden oluşur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yararlanma Hakkı",
+   "tam_metin": "(1) AEKA Sistemlerinde yer alan bilimsel ve entelektüel çalışmalardan yararlanma hakkı aşağıda belirtilen koşullarda gerçekleştirilir.\na. İsteyen herkes sistemde kayıtlı olup erişime açık olan çalışmalara serbestçe erişebilir.\nb. Sistemde yer alan bilgi kaynakları kullanıldığında, kullanan kişi tarafından kaynak gösterilmesi bilimsel etik açısından gerekli ve zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "AEKA Sistemlerinde yer alan bilimsel ve entelektüel çalışmalardan yararlanma hakkı aşağıda belirtilen koşullarda gerçekleştirilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İsteyen herkes sistemde kayıtlı olup erişime açık olan çalışmalara serbestçe erişebilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sistemde yer alan bilgi kaynakları kullanıldığında, kullanan kişi tarafından kaynak gösterilmesi bilimsel etik açısından gerekli ve zorunludur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge, Orta Doğu Teknik Üniversitesi Senatosunun 12.02.2019 tarihli ve 2019/2 nolu toplantısında alınan 2 nolu kararı ile yürürlüğe girmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Orta Doğu Teknik Üniversitesi Senatosunun 12.02.2019 tarihli ve 2019/2 nolu toplantısında alınan 2 nolu kararı ile yürürlüğe girmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_acik_erisim_yonergesi_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge Orta Doğu Teknik Üniversitesi Rektörlüğünce yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge Orta Doğu Teknik Üniversitesi Rektörlüğünce yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

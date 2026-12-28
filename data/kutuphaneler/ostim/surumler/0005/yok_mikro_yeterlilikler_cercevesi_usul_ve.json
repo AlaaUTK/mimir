@@ -1,0 +1,368 @@
+{
+ "mevzuat_id": "mevzuat:yok_mikro_yeterlilikler_cercevesi_usul_ve",
+ "ad": "Yükseköğretim Kurumlarında Mikro Yeterlilikler Çerçevesine İlişkin Usul ve Esaslar",
+ "kisa_ad": "Mikro Yeterlilikler Çerçevesi Usul ve Esasları",
+ "madde_prefix": "yok_mikro_yeterlilikler_cercevesi_usul_ve",
+ "norm_turu": "YÖK Usul ve Esasları",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Mikro Yeterlilikler Çerçevesi Usul ve Esasları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Usul ve Esasların amacı, yükseköğretim kurumlarında mikro yeterlilikler çerçevesinin oluşturulması, uygulanması, tanınması, belgelendirilmesi ve yürütülmesine ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasların amacı, yükseköğretim kurumlarında mikro yeterlilikler çerçevesinin oluşturulması, uygulanması, tanınması, belgelendirilmesi ve yürütülmesine ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Usul ve Esaslar; yükseköğretime ilişkin mikro yeterliliklerin tasarlanması, açılması, yürütülmesi, ölçülmesi ve değerlendirilmesi, tanınması, AKTS bakımından kredilendirilmesi ve belgelendirilmesine ilişkin süreçleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar; yükseköğretime ilişkin mikro yeterliliklerin tasarlanması, açılması, yürütülmesi, ölçülmesi ve değerlendirilmesi, tanınması, AKTS bakımından kredilendirilmesi ve belgelendirilmesine ilişkin süreçleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Usul ve Esaslar; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu’nun 44’üncü maddesinin (a) ve (b) fıkraları ile 19/11/2015 tarihli ve 29537 sayılı Resmî Gazete’de yayımlanan Türkiye Yeterlilikler Çerçevesinin Uygulanmasına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 10’uncu maddesinin ikinci fıkrasına dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu’nun 44’üncü maddesinin (a) ve (b) fıkraları ile 19/11/2015 tarihli ve 29537 sayılı Resmî Gazete’de yayımlanan Türkiye Yeterlilikler Çerçevesinin Uygulanmasına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 10’uncu maddesinin ikinci fıkrasına dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda geçen;\na) AKTS (ECTS): Avrupa Kredi Transfer Sistemini,\nb) AKTS kredisi: Bir AKTS’ye karşılık gelen ve 25 saatlik öğrenen iş yükünü ifade eden kredi birimini,\nc) Dijital cüzdan: Öğrenenlerin mikro yeterlilik belgelerini güvenli, taşınabilir ve kullanıcı kontrolünde olacak şekilde saklamasına, yönetmesine ve paylaşmasına imkân tanıyan dijital platformu,\nç) Dijital rozet: Mikro yeterliliklerin doğrulanabilir, taşınabilir ve uluslararası standartlarla uyumlu biçimde temsil edilmesini sağlayan dijital sertifikayı,\nd) Düzey: Türkiye Yeterlilikler Çerçevesinde bilgi, beceri ve yetkinlikler esas alınarak tanımlanmış 5, 6, 7 ve 8’inci yeterlilik düzeylerinden her birini,\ne) Eğitici: Mikro yeterlilik eğitimlerinin tasarlanması veya yürütülmesinde görev alan yükseköğretim kurumları ile bu kurumlar dışında yer alan gerçek veya tüzel kişileri,\nf) Kalite güvencesi: Mikro yeterliliklerin tasarlanması, uygulanması, ölçülmesi ve değerlendirilmesi ile belgelendirilmesine ilişkin süreçlerin ulusal ve uluslararası standartlara uygunluğunu güvence altına alan mekanizmaları, 2\ng) Mikro yeterlilik: Yükseköğretime ilişkin belirli bir alanda veya konuda, kısa süreli ve esnek öğrenme yolları ile kazanılan; öğrenme çıktıları ölçme ve değerlendirme süreçleriyle doğrulanan ve kalite güvencesi sağlanmış küçük ölçekli yeterliliği,\nğ) Mikro yeterlilik belgesi: Mikro yeterlilik eğitimini başarıyla tamamlayan öğrenenlere verilen ve EK-1’de belirtilen asgari bilgileri içeren dijital sertifikayı,\nh) Öğrenen: Örgün veya yaygın eğitim, iş başında öğrenme ya da serbest öğrenme ortamlarında, rehberli veya bağımsız olarak bilgi, beceri ve yetkinliklerini geliştiren kişiyi,\nı) Öğrenme çıktıları: Mikro yeterlilik eğitimi sonunda öğrenenin edindiği bilgi, beceri ve yetkinlikleri ifade eden ölçülebilir çıktıları,\ni) Öğrenme kanıtı: Mikro yeterliliğin kazanıldığını doğrulayan performans görevleri, portfolyolar, projeler veya değerlendirme çıktılarının bütününü,\nj) Yükseköğretim kurumu: Üniversiteler, yüksek teknoloji enstitüleri ve vakıf meslek yüksekokullarını, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "AKTS (ECTS): Avrupa Kredi Transfer Sistemini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "AKTS kredisi: Bir AKTS’ye karşılık gelen ve 25 saatlik öğrenen iş yükünü ifade eden kredi birimini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Dijital cüzdan: Öğrenenlerin mikro yeterlilik belgelerini güvenli, taşınabilir ve kullanıcı kontrolünde olacak şekilde saklamasına, yönetmesine ve paylaşmasına imkân tanıyan dijital platformu,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dijital rozet: Mikro yeterliliklerin doğrulanabilir, taşınabilir ve uluslararası standartlarla uyumlu biçimde temsil edilmesini sağlayan dijital sertifikayı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Düzey: Türkiye Yeterlilikler Çerçevesinde bilgi, beceri ve yetkinlikler esas alınarak tanımlanmış 5, 6, 7 ve 8’inci yeterlilik düzeylerinden her birini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Eğitici: Mikro yeterlilik eğitimlerinin tasarlanması veya yürütülmesinde görev alan yükseköğretim kurumları ile bu kurumlar dışında yer alan gerçek veya tüzel kişileri,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kalite güvencesi: Mikro yeterliliklerin tasarlanması, uygulanması, ölçülmesi ve değerlendirilmesi ile belgelendirilmesine ilişkin süreçlerin ulusal ve uluslararası standartlara uygunluğunu güvence altına alan mekanizmaları, 2"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Mikro yeterlilik: Yükseköğretime ilişkin belirli bir alanda veya konuda, kısa süreli ve esnek öğrenme yolları ile kazanılan; öğrenme çıktıları ölçme ve değerlendirme süreçleriyle doğrulanan ve kalite güvencesi sağlanmış küçük ölçekli yeterliliği,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Mikro yeterlilik belgesi: Mikro yeterlilik eğitimini başarıyla tamamlayan öğrenenlere verilen ve EK-1’de belirtilen asgari bilgileri içeren dijital sertifikayı,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Öğrenen: Örgün veya yaygın eğitim, iş başında öğrenme ya da serbest öğrenme ortamlarında, rehberli veya bağımsız olarak bilgi, beceri ve yetkinliklerini geliştiren kişiyi,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Öğrenme çıktıları: Mikro yeterlilik eğitimi sonunda öğrenenin edindiği bilgi, beceri ve yetkinlikleri ifade eden ölçülebilir çıktıları,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Öğrenme kanıtı: Mikro yeterliliğin kazanıldığını doğrulayan performans görevleri, portfolyolar, projeler veya değerlendirme çıktılarının bütününü,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Yükseköğretim kurumu: Üniversiteler, yüksek teknoloji enstitüleri ve vakıf meslek yüksekokullarını, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m5",
+   "bolum": "İKİNCİ BÖLÜM - Genel Esaslar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yetki",
+   "tam_metin": "(1) Yükseköğretim kurumlarında mikro yeterlilikler çerçevesinin oluşturulması, uygulanması, tanınması, yürütülmesi ve belgelendirilmesine ilişkin usul ve esasları belirleme yetkisi Üniversite Senatolarına aittir.\n(2) Mikro yeterlilik eğitimlerinin tanınmasına ilişkin öğrenen veya eğiticiler tarafından yapılan başvuruları değerlendirmek, bu değerlendirmelere karşı yapılan itirazları karara bağlamak ve söz konusu eğitimlerin AKTS kredi karşılıklarını belirlemek üzere Senato kararıyla görevli ve yetkili birim oluşturulabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumlarında mikro yeterlilikler çerçevesinin oluşturulması, uygulanması, tanınması, yürütülmesi ve belgelendirilmesine ilişkin usul ve esasları belirleme yetkisi Üniversite Senatolarına aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mikro yeterlilik eğitimlerinin tanınmasına ilişkin öğrenen veya eğiticiler tarafından yapılan başvuruları değerlendirmek, bu değerlendirmelere karşı yapılan itirazları karara bağlamak ve söz konusu eğitimlerin AKTS kredi karşılıklarını belirlemek üzere Senato kararıyla görevli ve yetkili birim oluşturulabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m6",
+   "bolum": "İKİNCİ BÖLÜM - Genel Esaslar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Mikro Yeterlilik Eğitimlerinin Açılması ve Yürütülmesine İlişkin Temel Esaslar",
+   "tam_metin": "(1) Mikro yeterlilikler çerçevesine ilişkin temel esaslar şunlardır:\na) Mikro yeterlilikler kapsamında sunulan eğitimler; toplumsal, bireysel, kültürel ve işgücü piyasası ihtiyaçları doğrultusunda planlanır ve yürütülür.\nb) Mikro yeterlilikler, sosyal, ekonomik ve teknolojik gelişmelere uyum sağlayabilecek esnek ve güncellenebilir nitelikte tasarlanır. Mikro yeterliliklerin güncelliğinin korunması amacıyla, belirli aralıklarla gözden geçirilmesine ve güncellenmesine yönelik kurumsal mekanizmalar oluşturulur.\nc) Mikro yeterlilikler; şeffaflık, tanınırlık ve karşılaştırılabilirlik ilkeleri esas alınarak yürütülür. Bu kapsamda, mikro yeterliliklere ilişkin ölçülebilir unsurları içeren bilgi paketleri oluşturulur. Bu paketler, öğrenme çıktıları ile birlikte değerlendirme yöntemlerini, başarı kriterlerini ve öğrenme kanıtlarına ilişkin açıklamaları içerir.\nç) Mikro yeterliliklerin tasarım, uygulama, ölçme değerlendirme, belgelendirme ve tanınma aşamalarını kapsayan bütüncül bir kalite güvencesi yaklaşımı esas alınır ve bu süreçler kurumsal düzeyde yapılandırılır. 3\nd) Mikro yeterlilikler çerçevesinin oluşturulması, uygulanması ve güncellenmesi süreçlerinde; kurum içi paydaşlar, ulusal ve uluslararası eğitim öğretim kurumları, eğiticiler, işgücü piyasası temsilcileri ve öğrenenler arasında etkin iş birliği sağlanır.\ne) Mikro yeterlilikler yoluyla elde edilen öğrenme çıktıları, uluslararası düzeyde kabul görmüş ölçme ve değerlendirme ölçütlerine göre değerlendirilir.\nf) Mikro yeterlilikler, esnek öğrenme süreçlerini desteklemek amacıyla modüler yapıda veya kısa süreli öğretim programları şeklinde düzenlenebilir.\ng) Mikro yeterlilik eğitimleri sonucunda kazanılan AKTS kredileri; paylaşılabilir, taşınabilir ve daha büyük ölçekli kredi sistemleri kapsamında değerlendirilebilir. Bu krediler biriktirilebilir, birleştirilebilir veya farklı yeterlilik türleri arasında aktarılabilir. Kazanılan öğrenme çıktıları ile kredi bilgileri, doğrulanabilir ve uluslararası standartlara uygun şekilde dijital cüzdan platformunda oluşturulan dijital rozete işlenir.\nğ) Mikro yeterlilikler çerçevesinin Avrupa Eğitim Alanı ve Türkiye Yeterlilikler Çerçevesi ile uyumlu olması sağlanır.\nh) Mikro yeterlilikler, dijital öğrenme kayıtları ile uyumlu olacak şekilde tasarlanır ve veri taşınabilirliği sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mikro yeterlilikler çerçevesine ilişkin temel esaslar şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Mikro yeterlilikler kapsamında sunulan eğitimler; toplumsal, bireysel, kültürel ve işgücü piyasası ihtiyaçları doğrultusunda planlanır ve yürütülür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mikro yeterlilikler, sosyal, ekonomik ve teknolojik gelişmelere uyum sağlayabilecek esnek ve güncellenebilir nitelikte tasarlanır. Mikro yeterliliklerin güncelliğinin korunması amacıyla, belirli aralıklarla gözden geçirilmesine ve güncellenmesine yönelik kurumsal mekanizmalar oluşturulur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mikro yeterlilikler; şeffaflık, tanınırlık ve karşılaştırılabilirlik ilkeleri esas alınarak yürütülür. Bu kapsamda, mikro yeterliliklere ilişkin ölçülebilir unsurları içeren bilgi paketleri oluşturulur. Bu paketler, öğrenme çıktıları ile birlikte değerlendirme yöntemlerini, başarı kriterlerini ve öğrenme kanıtlarına ilişkin açıklamaları içerir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mikro yeterliliklerin tasarım, uygulama, ölçme değerlendirme, belgelendirme ve tanınma aşamalarını kapsayan bütüncül bir kalite güvencesi yaklaşımı esas alınır ve bu süreçler kurumsal düzeyde yapılandırılır. 3"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Mikro yeterlilikler çerçevesinin oluşturulması, uygulanması ve güncellenmesi süreçlerinde; kurum içi paydaşlar, ulusal ve uluslararası eğitim öğretim kurumları, eğiticiler, işgücü piyasası temsilcileri ve öğrenenler arasında etkin iş birliği sağlanır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Mikro yeterlilikler yoluyla elde edilen öğrenme çıktıları, uluslararası düzeyde kabul görmüş ölçme ve değerlendirme ölçütlerine göre değerlendirilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Mikro yeterlilikler, esnek öğrenme süreçlerini desteklemek amacıyla modüler yapıda veya kısa süreli öğretim programları şeklinde düzenlenebilir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Mikro yeterlilik eğitimleri sonucunda kazanılan AKTS kredileri; paylaşılabilir, taşınabilir ve daha büyük ölçekli kredi sistemleri kapsamında değerlendirilebilir. Bu krediler biriktirilebilir, birleştirilebilir veya farklı yeterlilik türleri arasında aktarılabilir. Kazanılan öğrenme çıktıları ile kredi bilgileri, doğrulanabilir ve uluslararası standartlara uygun şekilde dijital cüzdan platformunda oluşturulan dijital rozete işlenir."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Mikro yeterlilikler çerçevesinin Avrupa Eğitim Alanı ve Türkiye Yeterlilikler Çerçevesi ile uyumlu olması sağlanır."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Mikro yeterlilikler, dijital öğrenme kayıtları ile uyumlu olacak şekilde tasarlanır ve veri taşınabilirliği sağlanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m7",
+   "bolum": "İKİNCİ BÖLÜM - Genel Esaslar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Mikro Yeterlilik Eğitimi Açma Başvurusu",
+   "tam_metin": "(1) Mikro yeterlilik eğitimi açılmasına ilişkin başvurular, 6’ncı maddede belirtilen esaslara uygun olmak kaydıyla 5’inci madde uyarınca oluşturulan görevli ve yetkili birime yazılı olarak yapılır.\n(2) Başvurular, ilgili birim tarafından en geç otuz gün içinde değerlendirilerek karara bağlanır.\n(3) Açılan mikro yeterlilik eğitimlerine ilişkin devam koşulları ve devamsızlık süresine dair hususlar, ilgili yükseköğretim kurumunun senatosu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mikro yeterlilik eğitimi açılmasına ilişkin başvurular, 6’ncı maddede belirtilen esaslara uygun olmak kaydıyla 5’inci madde uyarınca oluşturulan görevli ve yetkili birime yazılı olarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurular, ilgili birim tarafından en geç otuz gün içinde değerlendirilerek karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Açılan mikro yeterlilik eğitimlerine ilişkin devam koşulları ve devamsızlık süresine dair hususlar, ilgili yükseköğretim kurumunun senatosu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m8",
+   "bolum": "İKİNCİ BÖLÜM - Genel Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Mikro Yeterlilik Belgesi",
+   "tam_metin": "(1) Mikro yeterlilik eğitimini yükseköğretim kurumlarında başarıyla tamamlayanlara, ilgili yükseköğretim kurumu tarafından mikro yeterlilik belgesi verilir.\n(2) Mikro yeterlilik belgesinde, EK-1’de yer alan asgari bilgiler bulunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mikro yeterlilik eğitimini yükseköğretim kurumlarında başarıyla tamamlayanlara, ilgili yükseköğretim kurumu tarafından mikro yeterlilik belgesi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mikro yeterlilik belgesinde, EK-1’de yer alan asgari bilgiler bulunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m9",
+   "bolum": "İKİNCİ BÖLÜM - Genel Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Mikro Yeterlilik Eğitimlerinin Tanınması",
+   "tam_metin": "(1) Yükseköğretim kurumu dışında tamamlanan mikro yeterlilik eğitimlerinin tanınması talepleri, öğrenenler tarafından ilgili görevli yetkili birime yazılı olarak yapılır. Bu başvurulara ilişkin belgeler, EK-1’de belirtilen asgari bilgileri içermelidir.\n(2) Mikro yeterlilik eğitimini veren eğiticilerin nitelikleri ile eğitim sürecine ilişkin kayıtlar, takip edilebilir ve kanıtlanabilir olmalıdır. İlgili yükseköğretim kurumu, bu bilgilerin doğruluğunu teyit etmekle yükümlüdür.\n(3) Mikro yeterlilik eğitimleri, bir ders veya program kapsamında muafiyet sağlamak amacıyla birleştirilerek kullanılacaksa; söz konusu dersin öğrenen tarafından daha önce alınmamış olması gerekir. 4\n(4) Yükseköğretim kurumlarının senatoları, bu Usul ve Esaslarda öngörülen koşullara uygun olmak kaydıyla, başvurusu yapılan mikro yeterlilik eğitimlerini tanıyabilir ve AKTS kredilerini belirleyebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumu dışında tamamlanan mikro yeterlilik eğitimlerinin tanınması talepleri, öğrenenler tarafından ilgili görevli yetkili birime yazılı olarak yapılır. Bu başvurulara ilişkin belgeler, EK-1’de belirtilen asgari bilgileri içermelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mikro yeterlilik eğitimini veren eğiticilerin nitelikleri ile eğitim sürecine ilişkin kayıtlar, takip edilebilir ve kanıtlanabilir olmalıdır. İlgili yükseköğretim kurumu, bu bilgilerin doğruluğunu teyit etmekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mikro yeterlilik eğitimleri, bir ders veya program kapsamında muafiyet sağlamak amacıyla birleştirilerek kullanılacaksa; söz konusu dersin öğrenen tarafından daha önce alınmamış olması gerekir. 4",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yükseköğretim kurumlarının senatoları, bu Usul ve Esaslarda öngörülen koşullara uygun olmak kaydıyla, başvurusu yapılan mikro yeterlilik eğitimlerini tanıyabilir ve AKTS kredilerini belirleyebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m10",
+   "bolum": "İKİNCİ BÖLÜM - Genel Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Mikro Yeterlilik Eğitimlerinin Sınırları",
+   "tam_metin": "(1) Mikro yeterlilik eğitimleri karşılığı kazanılan AKTS kredileri, ilgili programın toplam AKTS kredisinin %10’unu aşamaz.\n(2) Mikro yeterlilik eğitimlerinin AKTS karşılıkları, diploma eki veya transkriptte gösterilir. Bu eğitimler, ders adı altında birleştirilerek de belirtilir.\n(3) Bir öğrenen için AKTS kredisi transferi teklif edilen mikro yeterlilik eğitimlerinin en fazla %50’si uzaktan eğitim olarak alınabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mikro yeterlilik eğitimleri karşılığı kazanılan AKTS kredileri, ilgili programın toplam AKTS kredisinin %10’unu aşamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mikro yeterlilik eğitimlerinin AKTS karşılıkları, diploma eki veya transkriptte gösterilir. Bu eğitimler, ders adı altında birleştirilerek de belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir öğrenen için AKTS kredisi transferi teklif edilen mikro yeterlilik eğitimlerinin en fazla %50’si uzaktan eğitim olarak alınabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m11",
+   "bolum": "İKİNCİ BÖLÜM - Genel Esaslar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Ölçme ve Değerlendirme",
+   "tam_metin": "(1) Mikro yeterlilik eğitimlerine ilişkin ölçme, değerlendirme ve belgelendirme faaliyetleri, ilgili yükseköğretim kurumu denetiminde yürütülür.\n(2) Mikro yeterliliklerin etkililiğinin izlenmesi amacıyla, katılım, başarı ve geri bildirim verileri analiz edilir ve elde edilen bulgular iyileştirme süreçlerinde kullanılır.\n(3) Dijital ve uzaktan öğrenme ortamları için, eğitim içeriğine uygun ölçme ve değerlendirme sistemleri kullanılır. Bu sistemler, Türkiye Yeterlilikler Çerçevesi ve ilgili kalite güvencesi standartları kapsamında uygulanır.\n(4) Ölçme ve değerlendirme süreçleri; şeffaf, adil, takip edilebilir ve kanıtlanabilir şekilde yürütülür, sonuçlar öğrenenlerin dijital mikro yeterlilik belgelerine yansıtılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mikro yeterlilik eğitimlerine ilişkin ölçme, değerlendirme ve belgelendirme faaliyetleri, ilgili yükseköğretim kurumu denetiminde yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mikro yeterliliklerin etkililiğinin izlenmesi amacıyla, katılım, başarı ve geri bildirim verileri analiz edilir ve elde edilen bulgular iyileştirme süreçlerinde kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Dijital ve uzaktan öğrenme ortamları için, eğitim içeriğine uygun ölçme ve değerlendirme sistemleri kullanılır. Bu sistemler, Türkiye Yeterlilikler Çerçevesi ve ilgili kalite güvencesi standartları kapsamında uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ölçme ve değerlendirme süreçleri; şeffaf, adil, takip edilebilir ve kanıtlanabilir şekilde yürütülür, sonuçlar öğrenenlerin dijital mikro yeterlilik belgelerine yansıtılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Geçiş Hükümleri, Yürürlük ve Yürütme",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) İşbu Usul ve Esaslar, Yükseköğretim Genel Kurulu kararı ile yürürlüğe girer.\n(2) Yürürlüğe giriş tarihi, Genel Kurul kararında belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşbu Usul ve Esaslar, Yükseköğretim Genel Kurulu kararı ile yürürlüğe girer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yürürlüğe giriş tarihi, Genel Kurul kararında belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Geçiş Hükümleri, Yürürlük ve Yürütme",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) İşbu Usul ve Esaslar, Yükseköğretim Kurulu Başkanı tarafından yürütülür. 5",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşbu Usul ve Esaslar, Yükseköğretim Kurulu Başkanı tarafından yürütülür. 5",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_mikro_yeterlilikler_cercevesi_usul_ve_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "1. Öğrenenin kimliği",
+   "tam_metin": "1. Öğrenenin kimliği\n2. Mikro yeterlilik eğitiminin adı\n3. Sertifikayı veren kurum\n4. Sertifika tarihi\n5. Öğrenme çıktıları\n6. Öğrenme çıktılarına ulaşmak için gereken kavramsal iş yükü (AKTS cinsinden)\n7. Mikro yeterlilik eğitiminin düzeyi\n8. Ölçme ve değerlendirmenin türü ve yöntemi\n9. Öğrenme etkinliğine katılım şekli\n10. Başarı kriterleri\n11. Kalite güvencesi yaklaşımı ve uygulanan mekanizmalar\n5",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "1. Öğrenenin kimliği\n2. Mikro yeterlilik eğitiminin adı\n3. Sertifikayı veren kurum\n4. Sertifika tarihi\n5. Öğrenme çıktıları\n6. Öğrenme çıktılarına ulaşmak için gereken kavramsal iş yükü (AKTS cinsinden)\n7. Mikro yeterlilik eğitiminin düzeyi\n8. Ölçme ve değerlendirmenin türü ve yöntemi\n9. Öğrenme etkinliğine katılım şekli\n10. Başarı kriterleri\n11. Kalite güvencesi yaklaşımı ve uygulanan mekanizmalar\n5",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

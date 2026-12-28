@@ -1,0 +1,807 @@
+{
+ "mevzuat_id": "mevzuat:odtu_bilimsel_arastirma_projeleri_uygulama",
+ "ad": "ODTÜ Bilimsel Araştırma Projeleri Uygulama Yönergesi",
+ "kisa_ad": "Bilimsel Araştırma Projeleri Uygulama Yönergesi",
+ "madde_prefix": "odtu_bilimsel_arastirma_projeleri_uygulama",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "068 Bilimsel Araştırma Projeleri Uygulama Yönergesi (yalnız yönerge).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m1",
+   "bolum": "BİRİNCİ BÖLÜM - AMAÇ, KAPSAM VE DAYANAK",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) Bu yönerge; Orta Doğu Teknik Üniversitesi’nin öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıları tarafından Bilimsel Araştırma Projeleri Koordinasyon Birimine sunulan bilimsel araştırma projesi tekliflerinin değerlendirilmesi, kabulü, desteklenmesi, bunlara ilişkin hizmetlerin yürütülmesi, izlenmesi ve sonuçlarının değerlendirilmesi ile ilgili usul ve esasları düzenlemek amacıyla hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge; Orta Doğu Teknik Üniversitesi’nin öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıları tarafından Bilimsel Araştırma Projeleri Koordinasyon Birimine sunulan bilimsel araştırma projesi tekliflerinin değerlendirilmesi, kabulü, desteklenmesi, bunlara ilişkin hizmetlerin yürütülmesi, izlenmesi ve sonuçlarının değerlendirilmesi ile ilgili usul ve esasları düzenlemek amacıyla hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m2",
+   "bolum": "BİRİNCİ BÖLÜM - AMAÇ, KAPSAM VE DAYANAK",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge;\n(1) 4 Kasım 1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 3 Temmuz 2001 tarihli ve 4684 sayılı Kanunla değişik 58.maddesi,\n(2) 26 Kasım 2016 tarihli ve 29900 sayılı “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkındaki Yönetmelik”,\n(3) 1 Temmuz 2017 tarihli ve 30111 sayılı “Sanayinin Geliştirilmesi ve Üretimin Desteklenmesi Amacıyla Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun” ile 2547 Sayılı Yükseköğretim Kanunu Ek 34. Madde,\n(4) 26 Ocak 2018 tarihli ve 30313 sayılı “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik”,\n(5) 7 Haziran 2018 tarihli ve 30444 sayılı “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik”\n(6) 1 Ocak 2010 tarihinde yürürlüğe giren “Yükseköğretim Kurumları Bütçelerinde Bilimsel Araştırma Projeleri İçin Tefrik Edilen Ödeneklerin Özel Hesaba Aktarılarak Kullanımı, Muhasebeleştirilmesi ile Özel Hesabın İşleyişine İlişkin Esas ve Usuller” dikkate alınarak düzenlenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": "4 Kasım 1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 3 Temmuz 2001 tarihli ve 4684 sayılı Kanunla değişik 58.maddesi,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "26 Kasım 2016 tarihli ve 29900 sayılı “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkındaki Yönetmelik”,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1 Temmuz 2017 tarihli ve 30111 sayılı “Sanayinin Geliştirilmesi ve Üretimin Desteklenmesi Amacıyla Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun” ile 2547 Sayılı Yükseköğretim Kanunu Ek 34. Madde,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "26 Ocak 2018 tarihli ve 30313 sayılı “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik”,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "7 Haziran 2018 tarihli ve 30444 sayılı “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik”",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "1 Ocak 2010 tarihinde yürürlüğe giren “Yükseköğretim Kurumları Bütçelerinde Bilimsel Araştırma Projeleri İçin Tefrik Edilen Ödeneklerin Özel Hesaba Aktarılarak Kullanımı, Muhasebeleştirilmesi ile Özel Hesabın İşleyişine İlişkin Esas ve Usuller” dikkate alınarak düzenlenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m3",
+   "bolum": "İKİNCİ BÖLÜM - TANIMLAR",
+   "madde_no": "Madde 3",
+   "madde_basligi": "TANIMLAR",
+   "tam_metin": "(1) Bu yönergede geçen;\na. Araştırmacı: Bilimsel araştırma projesinin yürütülebilmesi için proje yürütücüsü tarafından proje ekibinde yer verilen; öğretim elemanları, proje konusu ile ilgili öğrenim görmekte olan lisans ve lisansüstü öğrencileri ve eğitimlerini tamamlamış uzmanlığı nedeniyle projede görev verilen kişileri,\nb. Bilimsel araştırma projesi (BAP): Tamamlandığında sonuçları ile alanında bilime katkı yapması, ülkenin teknolojik, ekonomik, sosyal ve kültürel kalkınmasına katkı sağlaması beklenen bilimsel içerikli, Üniversite içi ve/veya dışı, ulusal ve/veya uluslararası kurum ya da 2 kuruluşların katılımlarıyla da yapılabilecek projeler ile bilim insanı yetiştirme ve araştırma altyapısı kurma ve geliştirme projelerini, c. BAP Koordinasyon Birimi: Komisyonun sekretarya hizmetlerinin yürütülmesi, bütçe ödeneklerinin özel hesaba aktarılması, özel hesaba ilişkin iş ve işlemlerin yürütülmesi ve Üniversite araştırmacılarının görev aldığı ulusal ve uluslararası organizasyonlarca desteklenen projelerin ilgili mevzuatla belirlenen süreçlerinin yürütülmesi, izlenmesi, teşvik ve koordine edilmesi, Üniversite araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetlerin yürütülmesi ve üst yöneticinin bilimsel araştırma projeleri ile ilgili olarak vereceği diğer görevleri ilgili birimlerle koordine halinde yürütmekle sorumlu birimi, d. BAP Koordinasyon Birimi Koordinatörü: Bilimsel Araştırma Projeleri Koordinasyon Biriminin faaliyetlerinin Üniversite adına yürütülmesinden sorumlu, Rektör tarafından memuriyet veya çalışma unvanına bağlı kalmaksızın, bilimsel araştırma projelerine ait faaliyetleri ilgili Yönetmelikte belirtilen usule uygun şekilde yapabilecek bilgi ve niteliklere sahip personel arasından görevlendirilen ve Rektöre karşı sorumlu kişiyi, e. Bursiyer: Üniversitede, yılı yatırım programında yer alan araştırma alt yapısı kurma ve geliştirme projeleri dışında yürütülen bilimsel araştırma projelerinde proje kapsamında burslu görevlendirilecek tezli yüksek lisans veya doktora programlarındaki öğrenciyi, f. Doktora sonrası araştırmacı: Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık veya sanatta yeterlik eğitimi sonrasındaki yedi yıl içerisinde kalmak kaydıyla sözleşmeli olarak çalışan araştırmacıyı, g. Gerçekleştirme görevlisi: Özel hesap kapsamında yapılacak harcamalarda harcama yetkilisinin talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması ve kontrolü görevlerini yürütmek üzere harcama yetkilisi tarafından görevlendirilen kişileri, h. Hakem: Sunulan projelerin ve gerektiğinde proje gelişme ve sonuç raporlarının değerlen- dirilmesi için görüşlerine başvurulan ve projelerin kapsadığı alanda en az doktora derecesine sahip bilim insanlarını, i. Harcama yetkilisi: Özel hesaptan harcama yetki ve sorumluluğuna sahip BAP Koordinasyon Birimi Koordinatörünü, j. Komisyon: Bilimsel araştırma projelerinin kabulü, değerlendirilmesi, desteklenmesi, izlenmesi ve üst yöneticinin bilimsel araştırmalarla ilgili olarak vereceği diğer görevleri yürütmek amacıyla oluşturulan Orta Doğu Teknik Üniversitesi Bilimsel Araştırma Projeleri Komisyonunu, k. Komisyon Başkanı: Rektör veya görevlendireceği Rektör Yardımcısını, l. Özel hesap: Yükseköğretim kurumları bütçelerinde bilimsel ve teknolojik araştırma hizmetleri için öz gelir ve hazine yardımı karşılığı olarak tefrik edilen bilimsel araştırma projelerine ilişkin ödeneklerin, ilgisine göre cari veya sermaye ekonomik kodlarından tahakkuka bağlanmak suretiyle aktarıldığı 18/11/2015 tarihli ve 29536 sayılı Resmî Gazete’de yayımlanan Kamu Haznedarlığı Genel Tebliği hükümleri çerçevesinde muhasebe birimi adına açtırılan banka hesabını, m. Proje ekibi: Proje yürütücüsü ile araştırmacılar, doktora sonrası araştırmacılar ve bursiyerleri, n. Proje protokolü: Desteklenmesine karar verilen projeler için Rektör veya görevlendireceği Rektör Yardımcısı ile proje ekibi tarafından imzalanan, projelerin yürütülmesi, sonuçlandırılması ve proje sonuçlarının yayımlanması gibi hususlarda uyulacak ilke, usul ve sorumlulukların belirtildiği sözleşmeyi, 3 o. Proje yürütücüsü: Projeyi teklif eden, hazırlanmasından ve yürütülmesinden sorumlu olan öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış olan Üniversite mensubu araştırmacıları, p. Rektör: Orta Doğu Teknik Üniversitesi Rektörünü, q. Senato: Orta Doğu Teknik Üniversitesi Senatosunu, r. Üniversite: Orta Doğu Teknik Üniversitesini, s. YÖKSİS: Yükseköğretim Kurulu Başkanlığı ortak veri tabanını ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırmacı: Bilimsel araştırma projesinin yürütülebilmesi için proje yürütücüsü tarafından proje ekibinde yer verilen; öğretim elemanları, proje konusu ile ilgili öğrenim görmekte olan lisans ve lisansüstü öğrencileri ve eğitimlerini tamamlamış uzmanlığı nedeniyle projede görev verilen kişileri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilimsel araştırma projesi (BAP): Tamamlandığında sonuçları ile alanında bilime katkı yapması, ülkenin teknolojik, ekonomik, sosyal ve kültürel kalkınmasına katkı sağlaması beklenen bilimsel içerikli, Üniversite içi ve/veya dışı, ulusal ve/veya uluslararası kurum ya da 2 kuruluşların katılımlarıyla da yapılabilecek projeler ile bilim insanı yetiştirme ve araştırma altyapısı kurma ve geliştirme projelerini, c. BAP Koordinasyon Birimi: Komisyonun sekretarya hizmetlerinin yürütülmesi, bütçe ödeneklerinin özel hesaba aktarılması, özel hesaba ilişkin iş ve işlemlerin yürütülmesi ve Üniversite araştırmacılarının görev aldığı ulusal ve uluslararası organizasyonlarca desteklenen projelerin ilgili mevzuatla belirlenen süreçlerinin yürütülmesi, izlenmesi, teşvik ve koordine edilmesi, Üniversite araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetlerin yürütülmesi ve üst yöneticinin bilimsel araştırma projeleri ile ilgili olarak vereceği diğer görevleri ilgili birimlerle koordine halinde yürütmekle sorumlu birimi, d. BAP Koordinasyon Birimi Koordinatörü: Bilimsel Araştırma Projeleri Koordinasyon Biriminin faaliyetlerinin Üniversite adına yürütülmesinden sorumlu, Rektör tarafından memuriyet veya çalışma unvanına bağlı kalmaksızın, bilimsel araştırma projelerine ait faaliyetleri ilgili Yönetmelikte belirtilen usule uygun şekilde yapabilecek bilgi ve niteliklere sahip personel arasından görevlendirilen ve Rektöre karşı sorumlu kişiyi, e. Bursiyer: Üniversitede, yılı yatırım programında yer alan araştırma alt yapısı kurma ve geliştirme projeleri dışında yürütülen bilimsel araştırma projelerinde proje kapsamında burslu görevlendirilecek tezli yüksek lisans veya doktora programlarındaki öğrenciyi, f. Doktora sonrası araştırmacı: Doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık veya sanatta yeterlik eğitimi sonrasındaki yedi yıl içerisinde kalmak kaydıyla sözleşmeli olarak çalışan araştırmacıyı, g. Gerçekleştirme görevlisi: Özel hesap kapsamında yapılacak harcamalarda harcama yetkilisinin talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması ve kontrolü görevlerini yürütmek üzere harcama yetkilisi tarafından görevlendirilen kişileri, h. Hakem: Sunulan projelerin ve gerektiğinde proje gelişme ve sonuç raporlarının değerlen- dirilmesi için görüşlerine başvurulan ve projelerin kapsadığı alanda en az doktora derecesine sahip bilim insanlarını, i. Harcama yetkilisi: Özel hesaptan harcama yetki ve sorumluluğuna sahip BAP Koordinasyon Birimi Koordinatörünü, j. Komisyon: Bilimsel araştırma projelerinin kabulü, değerlendirilmesi, desteklenmesi, izlenmesi ve üst yöneticinin bilimsel araştırmalarla ilgili olarak vereceği diğer görevleri yürütmek amacıyla oluşturulan Orta Doğu Teknik Üniversitesi Bilimsel Araştırma Projeleri Komisyonunu, k. Komisyon Başkanı: Rektör veya görevlendireceği Rektör Yardımcısını, l. Özel hesap: Yükseköğretim kurumları bütçelerinde bilimsel ve teknolojik araştırma hizmetleri için öz gelir ve hazine yardımı karşılığı olarak tefrik edilen bilimsel araştırma projelerine ilişkin ödeneklerin, ilgisine göre cari veya sermaye ekonomik kodlarından tahakkuka bağlanmak suretiyle aktarıldığı 18/11/2015 tarihli ve 29536 sayılı Resmî Gazete’de yayımlanan Kamu Haznedarlığı Genel Tebliği hükümleri çerçevesinde muhasebe birimi adına açtırılan banka hesabını, m. Proje ekibi: Proje yürütücüsü ile araştırmacılar, doktora sonrası araştırmacılar ve bursiyerleri, n. Proje protokolü: Desteklenmesine karar verilen projeler için Rektör veya görevlendireceği Rektör Yardımcısı ile proje ekibi tarafından imzalanan, projelerin yürütülmesi, sonuçlandırılması ve proje sonuçlarının yayımlanması gibi hususlarda uyulacak ilke, usul ve sorumlulukların belirtildiği sözleşmeyi, 3 o. Proje yürütücüsü: Projeyi teklif eden, hazırlanmasından ve yürütülmesinden sorumlu olan öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış olan Üniversite mensubu araştırmacıları, p. Rektör: Orta Doğu Teknik Üniversitesi Rektörünü, q. Senato: Orta Doğu Teknik Üniversitesi Senatosunu, r. Üniversite: Orta Doğu Teknik Üniversitesini, s. YÖKSİS: Yükseköğretim Kurulu Başkanlığı ortak veri tabanını ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Komisyon",
+   "tam_metin": "(1) Komisyon, Rektör veya görevlendireceği bir Rektör Yardımcısının başkanlığında Senatonun önerisiyle Rektör tarafından görevlendirilen en az yedi en çok on bir öğretim üyesinden oluşur. Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilen Komisyon üyelerinin görev süresi dört yıldır. Süresi biten üye aynı usulle yeniden görevlendirilebilir.\n(2) Komisyon üyeleri; görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde, Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler. Herhangi bir nedenle görevinden ayrılan Komisyon üyesinin yerine aynı usul ile yeni bir üye görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Komisyon, Rektör veya görevlendireceği bir Rektör Yardımcısının başkanlığında Senatonun önerisiyle Rektör tarafından görevlendirilen en az yedi en çok on bir öğretim üyesinden oluşur. Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilen Komisyon üyelerinin görev süresi dört yıldır. Süresi biten üye aynı usulle yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Komisyon üyeleri; görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde, Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler. Herhangi bir nedenle görevinden ayrılan Komisyon üyesinin yerine aynı usul ile yeni bir üye görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m5",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Komisyonun Toplantı ve Karar Yeter Sayısı",
+   "tam_metin": "(1) Komisyon, Komisyon Başkanının çağrısı üzerine salt çoğunlukla toplanır. Kararlar açık oylama ve oy çokluğu ile alınır. Oyların eşit olması halinde, Komisyon Başkanının kullandığı oy belirleyicidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Komisyon, Komisyon Başkanının çağrısı üzerine salt çoğunlukla toplanır. Kararlar açık oylama ve oy çokluğu ile alınır. Oyların eşit olması halinde, Komisyon Başkanının kullandığı oy belirleyicidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m6",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Komisyonun Görev, Yetki ve Sorumlulukları",
+   "tam_metin": "(1) Komisyon aşağıda belirtilen görev, yetki ve sorumlulukları yerine getirir:\na. Proje başvuru takvimini hazırlamak,\nb. Desteklenecek proje türlerini ve uygulama esaslarını belirlemek,\nc. Proje başvurularının gerçekleştirilmesi, değerlendirilmesi, projelerin yürütülmesi, izlenmesi ve sonuçlandırılması ile ilgili uygulama usul ve esaslarını belirlemek,\nd. Projelerle ilgili kullanılacak formları hazırlamak,\ne. Araştırmacılar ve projeler için sağlanacak destek limitlerini belirlemek,\nf. Desteklenmesine karar verilen projeler için kullanılacak proje protokolünü hazırlamak,\ng. Proje başvurularını değerlendirerek karara bağlamak, gerekli gördüğü proje önerilerini hakemlere göndermek ve gelen raporları değerlendirerek projenin desteklenip desteklenmeyeceğine karar vermek,\nh. Yürütülmekte olan projelerin yürütücülerinden alınan ve projelerin ilgili dönemini kapsayan ara raporları değerlendirmek,\ni. Proje yürütücülerinden gelen ek süre, ek bütçe ve diğer tüm talepleri değerlendirerek karara bağlamak,\nj. Gerekli gördüğü hallerde proje çalışmalarını yerinde incelemek ve/veya konunun uzmanlarına inceletmek, proje yürütücülerini değiştirmek ve projeyi yürürlükten kaldırmak, 4\nk. Yönerge ve proje protokolü maddelerine aykırı durumlarda gerekli yaptırımlara karar vermek,\nl. İlgili mevzuat kapsamında Rektör tarafından verilen diğer görevleri yerine getirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Komisyon aşağıda belirtilen görev, yetki ve sorumlulukları yerine getirir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Proje başvuru takvimini hazırlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Desteklenecek proje türlerini ve uygulama esaslarını belirlemek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Proje başvurularının gerçekleştirilmesi, değerlendirilmesi, projelerin yürütülmesi, izlenmesi ve sonuçlandırılması ile ilgili uygulama usul ve esaslarını belirlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Projelerle ilgili kullanılacak formları hazırlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Araştırmacılar ve projeler için sağlanacak destek limitlerini belirlemek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Desteklenmesine karar verilen projeler için kullanılacak proje protokolünü hazırlamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Proje başvurularını değerlendirerek karara bağlamak, gerekli gördüğü proje önerilerini hakemlere göndermek ve gelen raporları değerlendirerek projenin desteklenip desteklenmeyeceğine karar vermek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yürütülmekte olan projelerin yürütücülerinden alınan ve projelerin ilgili dönemini kapsayan ara raporları değerlendirmek,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Proje yürütücülerinden gelen ek süre, ek bütçe ve diğer tüm talepleri değerlendirerek karara bağlamak,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Gerekli gördüğü hallerde proje çalışmalarını yerinde incelemek ve/veya konunun uzmanlarına inceletmek, proje yürütücülerini değiştirmek ve projeyi yürürlükten kaldırmak, 4"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Yönerge ve proje protokolü maddelerine aykırı durumlarda gerekli yaptırımlara karar vermek,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "İlgili mevzuat kapsamında Rektör tarafından verilen diğer görevleri yerine getirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR",
+   "madde_no": "Madde 7",
+   "madde_basligi": "BAP Koordinasyon Birimi Koordinatörü",
+   "tam_metin": "(1) BAP Koordinasyon Birimi Koordinatörü, Birimin faaliyetlerinin Üniversite adına yürütülmesinden sorumlu kişidir. BAP Koordinasyon Birimi Koordinatörü, özellikle alanında uluslararası bilimsel yayınları ile tanınan öğretim üyeleri arasından Rektör tarafından görevlendirilir ve Rektöre karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BAP Koordinasyon Birimi Koordinatörü, Birimin faaliyetlerinin Üniversite adına yürütülmesinden sorumlu kişidir. BAP Koordinasyon Birimi Koordinatörü, özellikle alanında uluslararası bilimsel yayınları ile tanınan öğretim üyeleri arasından Rektör tarafından görevlendirilir ve Rektöre karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR",
+   "madde_no": "Madde 8",
+   "madde_basligi": "BAP Koordinasyon Birimi Koordinatörünün Görevleri",
+   "tam_metin": "(1) Koordinatör aşağıdaki görevleri yerine getirir:\na. BAP Koordinasyon Biriminin program ve faaliyetlerini ilgili mevzuat, yönerge ve Komisyon kararları doğrultusunda düzenlemek ve yürütmek,\nb. Projelerle ilgili duyuruları hazırlamak, yazışmaları yapmak,\nc. Komisyon toplantıları için gündemi hazırlamak,\nd. Komisyon toplantılarında raportörlük yapmak,\ne. BAP Koordinasyon Birimi ve Komisyon faaliyetlerinde iletişim ve koordinasyonu sağlamak,\nf. Rektör veya Rektörün konuyla ilgili görevlendirdiği Rektör Yardımcısına Komisyon ve BAP Koordinasyon Birimi çalışmaları hakkında dönemsel yazılı raporlar sunmak,\ng. Proje satın alma işlemleri ile ilgili olarak gerçekleştirme görevlisi atamak,\nh. Her yılın sonunda desteklenen, devam eden ve tamamlanan projeler hakkında YÖKSİS’ e veri aktarılmasını sağlamak ve kamuoyuna duyurulmak üzere Rektörlüğe rapor vermek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Koordinatör aşağıdaki görevleri yerine getirir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "BAP Koordinasyon Biriminin program ve faaliyetlerini ilgili mevzuat, yönerge ve Komisyon kararları doğrultusunda düzenlemek ve yürütmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Projelerle ilgili duyuruları hazırlamak, yazışmaları yapmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Komisyon toplantıları için gündemi hazırlamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Komisyon toplantılarında raportörlük yapmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "BAP Koordinasyon Birimi ve Komisyon faaliyetlerinde iletişim ve koordinasyonu sağlamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Rektör veya Rektörün konuyla ilgili görevlendirdiği Rektör Yardımcısına Komisyon ve BAP Koordinasyon Birimi çalışmaları hakkında dönemsel yazılı raporlar sunmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Proje satın alma işlemleri ile ilgili olarak gerçekleştirme görevlisi atamak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Her yılın sonunda desteklenen, devam eden ve tamamlanan projeler hakkında YÖKSİS’ e veri aktarılmasını sağlamak ve kamuoyuna duyurulmak üzere Rektörlüğe rapor vermek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR",
+   "madde_no": "Madde 9",
+   "madde_basligi": "BAP Koordinasyon Birimi Koordinatör Yardımcısı",
+   "tam_metin": "(1) BAP Koordinasyon Birimi Koordinatör Yardımcısı, BAP Koordinasyon Birimi Koordinatörüne birimin faaliyetlerinin yürütülmesinde yardımcı olan en az lisans derecesine sahip personeldir. BAP Koordinasyon Birimi Koordinatörünün önerisiyle Rektör tarafından atanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BAP Koordinasyon Birimi Koordinatör Yardımcısı, BAP Koordinasyon Birimi Koordinatörüne birimin faaliyetlerinin yürütülmesinde yardımcı olan en az lisans derecesine sahip personeldir. BAP Koordinasyon Birimi Koordinatörünün önerisiyle Rektör tarafından atanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR",
+   "madde_no": "Madde 10",
+   "madde_basligi": "BAP Koordinasyon Birimi Koordinatör Yardımcısının Görevleri",
+   "tam_metin": "(1) BAP Koordinasyon Birimi Koordinatör Yardımcısı, BAP Koordinasyon Birimi Koordinatörüne yukarıda belirtilen görevlerin yerine getirilmesinde yardımcı olmanın yanı sıra Birimdeki koordinasyonu sağlamak suretiyle hizmetlerin etkili, verimli ve süratli bir şekilde yürütülmesini sağlar ve Koordinatör tarafından verilen görevin gerektirdiği diğer görev ve sorumlulukları yerine getirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BAP Koordinasyon Birimi Koordinatör Yardımcısı, BAP Koordinasyon Birimi Koordinatörüne yukarıda belirtilen görevlerin yerine getirilmesinde yardımcı olmanın yanı sıra Birimdeki koordinasyonu sağlamak suretiyle hizmetlerin etkili, verimli ve süratli bir şekilde yürütülmesini sağlar ve Koordinatör tarafından verilen görevin gerektirdiği diğer görev ve sorumlulukları yerine getirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - BAŞVURU VE DEĞERLENDİRME",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Proje Başvurusu",
+   "tam_metin": "(1) Proje başvuruları BAP Koordinasyon Birimi Proje Süreçleri Yönetim Sistemi kullanılarak gerçekleştirilir. Başvuru koşulları ile başvuruda uyulacak usul ve esaslar Komisyon kararları doğrultusunda ilan edilir.\n(2) Süresi bitmesine rağmen sonuçlandırılmamış projesi bulunan proje yürütücüleri, ilgili projelerini başarıyla sonuçlandırmadan herhangi bir türde yeni bir proje başvurusu gerçekleştiremez ve yeni projelerde araştırmacı olarak görev alamazlar.\n(3) Araştırmacıların eş zamanlı olarak yürütücü veya araştırmacı olarak görev alabileceği proje sayıları Komisyon tarafından belirlenerek duyurulur. 5\n(4) Lisansüstü tez projeleri için destek başvurusu, tez danışmanının ilgili enstitü veya birimlerin yetkili organları tarafından atanmasından sonra gerçekleştirilir. Normal sürelerini aşmış tez çalışmaları destek kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje başvuruları BAP Koordinasyon Birimi Proje Süreçleri Yönetim Sistemi kullanılarak gerçekleştirilir. Başvuru koşulları ile başvuruda uyulacak usul ve esaslar Komisyon kararları doğrultusunda ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Süresi bitmesine rağmen sonuçlandırılmamış projesi bulunan proje yürütücüleri, ilgili projelerini başarıyla sonuçlandırmadan herhangi bir türde yeni bir proje başvurusu gerçekleştiremez ve yeni projelerde araştırmacı olarak görev alamazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Araştırmacıların eş zamanlı olarak yürütücü veya araştırmacı olarak görev alabileceği proje sayıları Komisyon tarafından belirlenerek duyurulur. 5",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Lisansüstü tez projeleri için destek başvurusu, tez danışmanının ilgili enstitü veya birimlerin yetkili organları tarafından atanmasından sonra gerçekleştirilir. Normal sürelerini aşmış tez çalışmaları destek kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - BAŞVURU VE DEĞERLENDİRME",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Projelerin Değerlendirilmesi",
+   "tam_metin": "(1) BAP Koordinasyon Birimine sunulan proje önerileri, gerekli koşulları sağlayıp sağlamadığının incelenmesi amacıyla ön değerlendirmeye alınır. Ön değerlendirme aşamasında şartları sağlayan proje önerileri, BAP Koordinasyon Birimi Koordinatörü tarafından Komisyon değerlendirmesine sunulur. Gerekli koşulları sağlamayan proje önerileri ise gerekçesi belirtilmek suretiyle ilgili başvuru sahibine iade edilir.\n(2) Değerlendirmeye alınan proje önerileri, proje türü dikkate alınarak Komisyon tarafından doğrudan karara bağlanabilir veya gerekli görülen projeler için sayı ve nitelikleri Komisyon tarafından belirlenen hakemlere gönderilir. Proje ekibinde yer alanlar ilgili projede hakem olarak görevlendirilemez.\n(3) Komisyon, varsa hakem raporlarını, proje ekibinin önceki faaliyetlerine yönelik akademik performanslarını ve yürüttükleri projeler kapsamında üretilen bilimsel yayın ve patent gibi çıktıları da dikkate alarak projenin desteklenip desteklenmeyeceğine karar verir. Komisyon değerlendirme sürecinin tüm aşamalarında, gerekli görürse konuyla ilgili uzmanlardan yardım isteyebilir.\n(4) Komisyon üyeleri, kendilerinin görev aldığı projelerin değerlendirilmesi amacıyla yapılacak oylamaya katılamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BAP Koordinasyon Birimine sunulan proje önerileri, gerekli koşulları sağlayıp sağlamadığının incelenmesi amacıyla ön değerlendirmeye alınır. Ön değerlendirme aşamasında şartları sağlayan proje önerileri, BAP Koordinasyon Birimi Koordinatörü tarafından Komisyon değerlendirmesine sunulur. Gerekli koşulları sağlamayan proje önerileri ise gerekçesi belirtilmek suretiyle ilgili başvuru sahibine iade edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Değerlendirmeye alınan proje önerileri, proje türü dikkate alınarak Komisyon tarafından doğrudan karara bağlanabilir veya gerekli görülen projeler için sayı ve nitelikleri Komisyon tarafından belirlenen hakemlere gönderilir. Proje ekibinde yer alanlar ilgili projede hakem olarak görevlendirilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Komisyon, varsa hakem raporlarını, proje ekibinin önceki faaliyetlerine yönelik akademik performanslarını ve yürüttükleri projeler kapsamında üretilen bilimsel yayın ve patent gibi çıktıları da dikkate alarak projenin desteklenip desteklenmeyeceğine karar verir. Komisyon değerlendirme sürecinin tüm aşamalarında, gerekli görürse konuyla ilgili uzmanlardan yardım isteyebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Komisyon üyeleri, kendilerinin görev aldığı projelerin değerlendirilmesi amacıyla yapılacak oylamaya katılamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m13",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Proje Protokolü",
+   "tam_metin": "(1) Desteklenmesine karar verilen projeler için Komisyon Başkanı ile proje yürütücüsü tarafından proje protokolü imzalanır. Proje yürütücüleri protokolde belirtilen tüm hususlara uymakla yükümlüdür. Projelerin başlama tarihi olarak protokolün Komisyon Başkanı tarafından imzalandığı tarih kabul edilir. Proje yürütücüsünün yurtdışında görevli ya da raporlu olması gibi mücbir sebeplerden dolayı belirtilen sürede olmadığı durumlarda proje yürütücüsünün yetki verdiği araştırmacılardan birisi tarafından proje protokolü imzalanır.\n(2) Projesi kabul edilen yürütücülerin, proje türüne göre belirlenerek duyurulan belgeleri ve dokümanları BAP Koordinasyon Birimine teslim etmeleri zorunludur. Talep edilen belge ve dokümanları teslim edilmeyen projeler için BAP Koordinasyon Birimince herhangi bir harcama gerçekleştirilmez.\n(3) Projelerin onaylanmasından sonra yasal bir mazereti olmaksızın proje yürütücüsünden kaynaklanan nedenlerle bir ay içerisinde proje protokolü imzalanmayan ve/veya en geç altı ay içerisinde çalışmaları başlatılmayan projeler iptal edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Desteklenmesine karar verilen projeler için Komisyon Başkanı ile proje yürütücüsü tarafından proje protokolü imzalanır. Proje yürütücüleri protokolde belirtilen tüm hususlara uymakla yükümlüdür. Projelerin başlama tarihi olarak protokolün Komisyon Başkanı tarafından imzalandığı tarih kabul edilir. Proje yürütücüsünün yurtdışında görevli ya da raporlu olması gibi mücbir sebeplerden dolayı belirtilen sürede olmadığı durumlarda proje yürütücüsünün yetki verdiği araştırmacılardan birisi tarafından proje protokolü imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Projesi kabul edilen yürütücülerin, proje türüne göre belirlenerek duyurulan belgeleri ve dokümanları BAP Koordinasyon Birimine teslim etmeleri zorunludur. Talep edilen belge ve dokümanları teslim edilmeyen projeler için BAP Koordinasyon Birimince herhangi bir harcama gerçekleştirilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Projelerin onaylanmasından sonra yasal bir mazereti olmaksızın proje yürütücüsünden kaynaklanan nedenlerle bir ay içerisinde proje protokolü imzalanmayan ve/veya en geç altı ay içerisinde çalışmaları başlatılmayan projeler iptal edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m14",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Proje Ara Raporları",
+   "tam_metin": "(1) Proje yürütücüleri, proje kapsamında yapılan çalışmaları ve gelişmeleri içeren ara raporları, sözleşme tarihinden itibaren altı aylık dönemlerde, dönem bitimini izleyen en geç bir aylık süre içerisinde Komisyon tarafından duyurulacak formata uygun olarak BAP Koordinasyon Birimine sunmakla yükümlüdür. Komisyon projenin türüne ve özelliğine göre ara rapor sunma sürelerini ve koşullarını değiştirebilir. Ara raporlar Komisyon tarafından değerlendirilir. Komisyon gerekli gördüğü hallerde hakem görüşlerine de başvurarak değerlendirme sürecini tamamlayabilir. Projelerin sonraki dilimleri ile ilgili maddi desteğin devamı Komisyonun olumlu görüşüne tabidir. 6",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje yürütücüleri, proje kapsamında yapılan çalışmaları ve gelişmeleri içeren ara raporları, sözleşme tarihinden itibaren altı aylık dönemlerde, dönem bitimini izleyen en geç bir aylık süre içerisinde Komisyon tarafından duyurulacak formata uygun olarak BAP Koordinasyon Birimine sunmakla yükümlüdür. Komisyon projenin türüne ve özelliğine göre ara rapor sunma sürelerini ve koşullarını değiştirebilir. Ara raporlar Komisyon tarafından değerlendirilir. Komisyon gerekli gördüğü hallerde hakem görüşlerine de başvurarak değerlendirme sürecini tamamlayabilir. Projelerin sonraki dilimleri ile ilgili maddi desteğin devamı Komisyonun olumlu görüşüne tabidir. 6",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Proje Sonuç Raporu",
+   "tam_metin": "(1) Proje yürütücüsü, protokolde belirtilen bitiş tarihini izleyen en geç üç ay içerisinde, araştırma sonuçlarını içeren ve Komisyon tarafından belirlenen formata uygun olarak hazırlanmış sonuç raporunu sunar. Lisansüstü tez projelerinde tezin tamamlandığı durumlarda ilgili birimlerce onaylanmış tezin elektronik ortamdaki nüshası proje sonuç raporu olarak da kabul edilir. Ayrıca, var ise proje kapsamında gerçekleştirilmiş yayınlar da Proje Süreçleri Yönetim Sistemi üzerinden Birime sunulur. Çalışmanın BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye yer verilmeyen rapor ve tezler değerlendirmeye alınmaz. Sonuç raporları Komisyon tarafından değerlendirilerek projenin başarılı sayılıp sayılmayacağına karar verilir. Komisyon gerekli gördüğü hallerde hakem görüşlerine de başvurarak değerlendirme sürecini tamamlayabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje yürütücüsü, protokolde belirtilen bitiş tarihini izleyen en geç üç ay içerisinde, araştırma sonuçlarını içeren ve Komisyon tarafından belirlenen formata uygun olarak hazırlanmış sonuç raporunu sunar. Lisansüstü tez projelerinde tezin tamamlandığı durumlarda ilgili birimlerce onaylanmış tezin elektronik ortamdaki nüshası proje sonuç raporu olarak da kabul edilir. Ayrıca, var ise proje kapsamında gerçekleştirilmiş yayınlar da Proje Süreçleri Yönetim Sistemi üzerinden Birime sunulur. Çalışmanın BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye yer verilmeyen rapor ve tezler değerlendirmeye alınmaz. Sonuç raporları Komisyon tarafından değerlendirilerek projenin başarılı sayılıp sayılmayacağına karar verilir. Komisyon gerekli gördüğü hallerde hakem görüşlerine de başvurarak değerlendirme sürecini tamamlayabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m16",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Proje Sonuçlarının Yayınlanması",
+   "tam_metin": "(1) Desteklenen projelerden elde edilen bilgilerin bilimsel yayın, bildiri veya patent vb. çıktılara dönüştürülmesine yönelik esas ve ilkeler Komisyon tarafından belirlenerek duyurulur. Komisyon bu ilkelerde değişiklik yapabilir, gerekli gördüklerini uygulamadan kaldırabilir, yeni ilkeler uygulayabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Desteklenen projelerden elde edilen bilgilerin bilimsel yayın, bildiri veya patent vb. çıktılara dönüştürülmesine yönelik esas ve ilkeler Komisyon tarafından belirlenerek duyurulur. Komisyon bu ilkelerde değişiklik yapabilir, gerekli gördüklerini uygulamadan kaldırabilir, yeni ilkeler uygulayabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m17",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 17",
+   "madde_basligi": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında gerçekleştirilen…",
+   "tam_metin": "(1) BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında gerçekleştirilen her türlü yayında, “Bu çalışma Orta Doğu Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinasyon Birimi tarafından #xxxxx nolu proje kapsamında desteklenmiştir.” (“This work has been supported by Middle East Technical University Scientific Research Projects Coordination Unit under grant number #xxxxx.”) şeklinde veya benzer anlama gelecek bir ibarenin bulunması zorunludur. Ancak, araştırmacıların elinde olmayan zorunlu haller nedeniyle bu ifadeye yer verilemeyen yayınların durumu Komisyon tarafından değerlendirilerek karara bağlanır.\n(2) BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında gerçekleştirilen yayınların bir nüshasının Proje Süreçleri Yönetim Sistemi üzerinden Komisyona sunulması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında gerçekleştirilen her türlü yayında, “Bu çalışma Orta Doğu Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinasyon Birimi tarafından #xxxxx nolu proje kapsamında desteklenmiştir.” (“This work has been supported by Middle East Technical University Scientific Research Projects Coordination Unit under grant number #xxxxx.”) şeklinde veya benzer anlama gelecek bir ibarenin bulunması zorunludur. Ancak, araştırmacıların elinde olmayan zorunlu haller nedeniyle bu ifadeye yer verilemeyen yayınların durumu Komisyon tarafından değerlendirilerek karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında gerçekleştirilen yayınların bir nüshasının Proje Süreçleri Yönetim Sistemi üzerinden Komisyona sunulması zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m18",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Telif Hakları, Sınai Mülkiyet Hakları ve Proje Çıktıları",
+   "tam_metin": "(1) Projelerden elde edilen bilimsel sonuçların telif ve fikri mülkiyet hakları Üniversiteye aittir. Bu haklar Üniversite yönetim kurulu kararı ile kısmen veya tamamen eser sahiplerine de devredilebilir.\n(2) BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında yürütülen çalışmaların sonuçlarından üretilen/elde edilen patent, faydalı model, buluş, ürün, tasarım, lisans, şirket oluşumu veya yayın gibi her türlü çıktının BAP Koordinasyon Birimine bildirilmesi zorunludur. Üniversite, ilgili kanun ve yönetmelikler çerçevesinde ortaya çıkan buluş, tasarım ve faydalı model üzerinde hak sahipliği talep edebilir.\n(3) Gelir getirici, patent, buluş veya ürün ortaya çıkması durumunda ortaya çıkacak gelirin dağılımı Üniversite Yönetim Kurulu tarafından belirlenen ilkelere uygun olarak gerçekleştirilir. Konuyla ilgili mevzuatta hak sahiplerine ödenmesi öngörülen oranlar hakkında bir düzenleme bulunması halinde ise ilgili mevzuat hükümleri uygulanır.\n(4) Proje yürütücüsü, projenin yürütme aşamasında ve tamamlanmasından sonraki beş yıl içerisinde Komisyonun talep etmesi durumunda, araştırma sürecinde/sonucunda elde edilen/geliştirilen veri, bilgi, belge, yazılım, materyal, örnek, numune, sonuç vb. tüm unsurları Komisyona teslim etmek zorundadır.\n(5) BAP Koordinasyon Birimi, tamamlanan projelere ait sonuçları ve/veya verileri, Komisyonun belirleyeceği ilkelere ve Üniversite’de geçerli açık erişim mevzuatına uygun olarak kısmen veya tümüyle, basılı olarak veya elektronik ortamda yayımlayabilir/yayımlatabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Projelerden elde edilen bilimsel sonuçların telif ve fikri mülkiyet hakları Üniversiteye aittir. Bu haklar Üniversite yönetim kurulu kararı ile kısmen veya tamamen eser sahiplerine de devredilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında yürütülen çalışmaların sonuçlarından üretilen/elde edilen patent, faydalı model, buluş, ürün, tasarım, lisans, şirket oluşumu veya yayın gibi her türlü çıktının BAP Koordinasyon Birimine bildirilmesi zorunludur. Üniversite, ilgili kanun ve yönetmelikler çerçevesinde ortaya çıkan buluş, tasarım ve faydalı model üzerinde hak sahipliği talep edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Gelir getirici, patent, buluş veya ürün ortaya çıkması durumunda ortaya çıkacak gelirin dağılımı Üniversite Yönetim Kurulu tarafından belirlenen ilkelere uygun olarak gerçekleştirilir. Konuyla ilgili mevzuatta hak sahiplerine ödenmesi öngörülen oranlar hakkında bir düzenleme bulunması halinde ise ilgili mevzuat hükümleri uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Proje yürütücüsü, projenin yürütme aşamasında ve tamamlanmasından sonraki beş yıl içerisinde Komisyonun talep etmesi durumunda, araştırma sürecinde/sonucunda elde edilen/geliştirilen veri, bilgi, belge, yazılım, materyal, örnek, numune, sonuç vb. tüm unsurları Komisyona teslim etmek zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "BAP Koordinasyon Birimi, tamamlanan projelere ait sonuçları ve/veya verileri, Komisyonun belirleyeceği ilkelere ve Üniversite’de geçerli açık erişim mevzuatına uygun olarak kısmen veya tümüyle, basılı olarak veya elektronik ortamda yayımlayabilir/yayımlatabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Proje Süresi ve Sonuçlandırılması",
+   "tam_metin": "(1) Projelerin Komisyon tarafından onaylanan çalışma takvimine ve bütçe planına uygun olarak yürütülmesi esastır. Bilimsel araştırma projeleri ek süreler de dâhil olmak üzere en çok otuz altı ay içerisinde tamamlanır. Proje yürütücülerinin gerekçeli talebi üzerine, Komisyon kararı ile projeler için otuz altı aylık süre aşılmamak koşuluyla ek süre verilebilir. Ek süre taleplerinin proje protokolünde belirtilen bitiş tarihinden en geç bir ay önce gerçekleştirilmesi gerekir. 7\n(2) Lisansüstü tez projeleri için verilen süreler, yetkili birimler tarafından tezler için verilen yasal ek süreleri kapsayacak şekilde uzatılabilir. Ancak lisansüstü tez projeleri için sağlanacak mali destekler, ilgili lisansüstü eğitim ve öğretim mevzuatında belirlenen normal öğrenim süreleri ile sınırlıdır.\n(3) Proje türlerine göre, ek süre verilip verilmeyeceği ve/veya verilebilecek ek süreler Komisyon tarafından belirlenerek duyurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Projelerin Komisyon tarafından onaylanan çalışma takvimine ve bütçe planına uygun olarak yürütülmesi esastır. Bilimsel araştırma projeleri ek süreler de dâhil olmak üzere en çok otuz altı ay içerisinde tamamlanır. Proje yürütücülerinin gerekçeli talebi üzerine, Komisyon kararı ile projeler için otuz altı aylık süre aşılmamak koşuluyla ek süre verilebilir. Ek süre taleplerinin proje protokolünde belirtilen bitiş tarihinden en geç bir ay önce gerçekleştirilmesi gerekir. 7",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Lisansüstü tez projeleri için verilen süreler, yetkili birimler tarafından tezler için verilen yasal ek süreleri kapsayacak şekilde uzatılabilir. Ancak lisansüstü tez projeleri için sağlanacak mali destekler, ilgili lisansüstü eğitim ve öğretim mevzuatında belirlenen normal öğrenim süreleri ile sınırlıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Proje türlerine göre, ek süre verilip verilmeyeceği ve/veya verilebilecek ek süreler Komisyon tarafından belirlenerek duyurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m20",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Proje Bütçesi ve Uygulama Esasları",
+   "tam_metin": "(1) Proje türlerine göre sağlanacak destek miktarları her yıl Komisyon tarafından belirlenerek ilan edilir. Komisyon, bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için sınırlama getirebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje türlerine göre sağlanacak destek miktarları her yıl Komisyon tarafından belirlenerek ilan edilir. Komisyon, bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için sınırlama getirebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m21",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Projeler esas olarak Komisyon tarafından kabul edilen bütçe…",
+   "tam_metin": "(1) Projeler esas olarak Komisyon tarafından kabul edilen bütçe ve harcama planına göre tamamlanır. Gerekli durumlarda harcama planı değişiklikleri proje yürütücüsünün gerekçeli talebi üzerine Komisyon tarafından karara bağlanır. Proje yürütücüsünün gerekçeli talebi üzerine, Komisyon kararı ile projeler için ilgili yönetmelikte belirtilen oranları aşmamak üzere ek bütçe sağlanabilir. Proje türlerine göre sağlanabilecek ek bütçe miktarı Komisyon tarafından belirlenerek duyurulur. Ek bütçe taleplerinin sözleşmede belirtilen bitiş tarihinden en geç bir ay önce gerçekleştirilmesi gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Projeler esas olarak Komisyon tarafından kabul edilen bütçe ve harcama planına göre tamamlanır. Gerekli durumlarda harcama planı değişiklikleri proje yürütücüsünün gerekçeli talebi üzerine Komisyon tarafından karara bağlanır. Proje yürütücüsünün gerekçeli talebi üzerine, Komisyon kararı ile projeler için ilgili yönetmelikte belirtilen oranları aşmamak üzere ek bütçe sağlanabilir. Proje türlerine göre sağlanabilecek ek bütçe miktarı Komisyon tarafından belirlenerek duyurulur. Ek bütçe taleplerinin sözleşmede belirtilen bitiş tarihinden en geç bir ay önce gerçekleştirilmesi gerekir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m22",
+   "bolum": "BEŞİNCİ BÖLÜM - PROJELERİN YÜRÜTÜLMESİ, İZLENMESİ VE SONUÇLANDIRILMASI",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Proje yürütücüsü proje süresince öngörülmüş kalemler için makine-teçhizat…",
+   "tam_metin": "(1) Proje yürütücüsü proje süresince öngörülmüş kalemler için makine-teçhizat, tüketime yönelik mal ve malzeme, hizmet alımı ve diğer kalemler arasında gerekçeli ödenek aktarımı talebinde bulunabilir. Bu talepler Komisyon tarafından karara bağlanır. Araştırma veya kongre/sempozyum katılımı amacına yönelik seyahat giderlerinin karşılanabilmesi için, proje başvurusunda ilgili seyahat bütçesinin öngörülmüş ve Komisyon tarafından onaylanmış olması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje yürütücüsü proje süresince öngörülmüş kalemler için makine-teçhizat, tüketime yönelik mal ve malzeme, hizmet alımı ve diğer kalemler arasında gerekçeli ödenek aktarımı talebinde bulunabilir. Bu talepler Komisyon tarafından karara bağlanır. Araştırma veya kongre/sempozyum katılımı amacına yönelik seyahat giderlerinin karşılanabilmesi için, proje başvurusunda ilgili seyahat bütçesinin öngörülmüş ve Komisyon tarafından onaylanmış olması zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m23",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Genel Hükümler",
+   "tam_metin": "(1) Projeler için BAP Koordinasyon Birimi destekleri ile satın alınan taşınır mallar, Üniversite envanter kayıtlarına alınır. Söz konusu mallar, ilgili proje tamamlanıncaya kadar proje yürütücülerinin kontrol ve kullanımındadır; bunların korunmasından, bakım ve onarımından proje yürütücüleri sorumludur. Tamamlanan projelere ait, özellik arz eden makine ve teçhizatlar ise ihtiyaç duyan Üniversitedeki tüm araştırmacıların kullanımına açıktır. Komisyon, bu tür makine ve teçhizatlarla ilgili olarak, ortak bir alanda kullanıma sunulmaları, başka projelerde kullanılmak üzere geri alınmaları veya gerekli göreceği diğer tasarruflarda bulunmaya yetkilidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Projeler için BAP Koordinasyon Birimi destekleri ile satın alınan taşınır mallar, Üniversite envanter kayıtlarına alınır. Söz konusu mallar, ilgili proje tamamlanıncaya kadar proje yürütücülerinin kontrol ve kullanımındadır; bunların korunmasından, bakım ve onarımından proje yürütücüleri sorumludur. Tamamlanan projelere ait, özellik arz eden makine ve teçhizatlar ise ihtiyaç duyan Üniversitedeki tüm araştırmacıların kullanımına açıktır. Komisyon, bu tür makine ve teçhizatlarla ilgili olarak, ortak bir alanda kullanıma sunulmaları, başka projelerde kullanılmak üzere geri alınmaları veya gerekli göreceği diğer tasarruflarda bulunmaya yetkilidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m24",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Kitap alımı isteği bulunan projelerde, istenilen kitapların projenin…",
+   "tam_metin": "(1) Kitap alımı isteği bulunan projelerde, istenilen kitapların projenin materyali olması ve bu kitapların alımına ihtiyaç bulunduğuna dair Üniversite Kütüphanesinden onaylı bir yazının alınması zorunludur. Alınan kitaplar, alım aşamasında Üniversite Kütüphanesine demirbaş olarak kayıt edildikten sonra proje yürütücüsüne teslim edilir ve proje tamamlandıktan sonra Kütüphaneye iade edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kitap alımı isteği bulunan projelerde, istenilen kitapların projenin materyali olması ve bu kitapların alımına ihtiyaç bulunduğuna dair Üniversite Kütüphanesinden onaylı bir yazının alınması zorunludur. Alınan kitaplar, alım aşamasında Üniversite Kütüphanesine demirbaş olarak kayıt edildikten sonra proje yürütücüsüne teslim edilir ve proje tamamlandıktan sonra Kütüphaneye iade edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m25",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Proje yürütücüsü, projeye ait tüm kayıt ve verileri…",
+   "tam_metin": "(1) Proje yürütücüsü, projeye ait tüm kayıt ve verileri projenin sonuçlandığı tarihten itibaren beş yıl süreyle saklamak zorundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje yürütücüsü, projeye ait tüm kayıt ve verileri projenin sonuçlandığı tarihten itibaren beş yıl süreyle saklamak zorundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m26",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Komisyon, gerekli gördüğü hallerde veya proje yürütücüsünün gerekçeli…",
+   "tam_metin": "(1) Komisyon, gerekli gördüğü hallerde veya proje yürütücüsünün gerekçeli talebini yerinde bulması durumunda proje ekibinde değişiklik yapabilir. Sağlık sorunu veya önceden öngörülmeyen zorunlu hallerde Komisyon, projenin normal süresinden sayılmamak üzere çalışmayı on iki aya kadar askıya alabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Komisyon, gerekli gördüğü hallerde veya proje yürütücüsünün gerekçeli talebini yerinde bulması durumunda proje ekibinde değişiklik yapabilir. Sağlık sorunu veya önceden öngörülmeyen zorunlu hallerde Komisyon, projenin normal süresinden sayılmamak üzere çalışmayı on iki aya kadar askıya alabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m27",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Bilimsel araştırma projelerinde Üniversitede tezli yüksek lisans veya…",
+   "tam_metin": "(1) Bilimsel araştırma projelerinde Üniversitede tezli yüksek lisans veya doktora programlarına devam eden öğrenciler bursiyer olarak çalıştırılabilir. Bursiyerlere ödenecek burs miktarı Yüksek Öğretim Kurulu Yürütme Kurulunun her yıl belirleyeceği üst limitler dikkate alınarak Komisyon tarafından ilgili yılın uygulama esaslarında yayımlanır. 8",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel araştırma projelerinde Üniversitede tezli yüksek lisans veya doktora programlarına devam eden öğrenciler bursiyer olarak çalıştırılabilir. Bursiyerlere ödenecek burs miktarı Yüksek Öğretim Kurulu Yürütme Kurulunun her yıl belirleyeceği üst limitler dikkate alınarak Komisyon tarafından ilgili yılın uygulama esaslarında yayımlanır. 8",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m28",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 28",
+   "madde_basligi": "İlgili kanun kapsamında doktora ile tıpta, diş hekimliğinde…",
+   "tam_metin": "(1) İlgili kanun kapsamında doktora ile tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık veya sanatta yeterlik eğitimi sonrasındaki yedi yıl içerisinde kalmak kaydıyla en fazla üç yıl süre ile sözleşmeli olarak doktora sonrası araştırmacı istihdam edilebilir. Sözleşmeli olarak istihdam edilecek doktora sonrası araştırmacılara ödenecek brüt ücret, YÖK Yürütme Kurulunun her yıl belirleyeceği üst limitler dikkate alınarak Komisyon tarafından ilgili yılın uygulama esaslarında yayımlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili kanun kapsamında doktora ile tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık veya sanatta yeterlik eğitimi sonrasındaki yedi yıl içerisinde kalmak kaydıyla en fazla üç yıl süre ile sözleşmeli olarak doktora sonrası araştırmacı istihdam edilebilir. Sözleşmeli olarak istihdam edilecek doktora sonrası araştırmacılara ödenecek brüt ücret, YÖK Yürütme Kurulunun her yıl belirleyeceği üst limitler dikkate alınarak Komisyon tarafından ilgili yılın uygulama esaslarında yayımlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m29",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Projeler yürütülürken veya bitiminden sonra, bilimsel etiğe aykırılık…",
+   "tam_metin": "(1) Projeler yürütülürken veya bitiminden sonra, bilimsel etiğe aykırılık veya mali kaynakların etik ilkelere aykırı kullanıldığının saptanması durumunda proje Komisyon kararı ile iptal edilir ve Madde 37’deki yaptırımlar uygulanır. Bu durumun tekrarı halinde bu kişiler bir daha BAP Koordinasyon Birimi desteklerinden faydalandırılmaz. Aynı uygulama proje bitiminden sonra proje verilerinin etik kurallara aykırı kullanılması durumunda da geçerlidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Projeler yürütülürken veya bitiminden sonra, bilimsel etiğe aykırılık veya mali kaynakların etik ilkelere aykırı kullanıldığının saptanması durumunda proje Komisyon kararı ile iptal edilir ve Madde 37’deki yaptırımlar uygulanır. Bu durumun tekrarı halinde bu kişiler bir daha BAP Koordinasyon Birimi desteklerinden faydalandırılmaz. Aynı uygulama proje bitiminden sonra proje verilerinin etik kurallara aykırı kullanılması durumunda da geçerlidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m30",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Gerekli gördüğü hallerde doğrudan Komisyon tarafından incelenen/inceletilen projenin…",
+   "tam_metin": "(1) Gerekli gördüğü hallerde doğrudan Komisyon tarafından incelenen/inceletilen projenin kabul edilebilir bir gerekçeye dayandırılmadan başvuruda öngörülen gelişmeyi göstermemesi veya amaca uygun olarak yürütülmemesi ya da proje yürütücüsünün, proje yürütücülüğünü Komisyon tarafından onaylanan bir araştırmacıya devretmeden projeden ayrılması halinde proje Komisyon kararı ile iptal edilir. Bu durumda Madde 37’deki yaptırımlar uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Gerekli gördüğü hallerde doğrudan Komisyon tarafından incelenen/inceletilen projenin kabul edilebilir bir gerekçeye dayandırılmadan başvuruda öngörülen gelişmeyi göstermemesi veya amaca uygun olarak yürütülmemesi ya da proje yürütücüsünün, proje yürütücülüğünü Komisyon tarafından onaylanan bir araştırmacıya devretmeden projeden ayrılması halinde proje Komisyon kararı ile iptal edilir. Bu durumda Madde 37’deki yaptırımlar uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m31",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Proje ekibinin ihmali olmaksızın ortaya çıkan ve Komisyon…",
+   "tam_metin": "(1) Proje ekibinin ihmali olmaksızın ortaya çıkan ve Komisyon tarafından uygun görülen diğer zorunlu haller ile sağlık sorunu veya yasal zorunluluklar gibi mücbir sebeplerle çalışmanın yürütülemez hale gelmesi durumlarında Komisyon, projenin içeriğinde düzeltme yapılmasına, proje ekibinde değişiklik yapılmasına veya projenin iptal edilmesine karar verebilir. Projenin iptal edilmesi durumunda satın alınan tüm mal ve malzemeler BAP Koordinasyon Birimine iade edilir. Bu malzemeler diğer araştırmalarda kullanılmak üzere Komisyon tarafından ilgili araştırmacılara veya uygun görülecek birim veya bölümlere tahsis edilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje ekibinin ihmali olmaksızın ortaya çıkan ve Komisyon tarafından uygun görülen diğer zorunlu haller ile sağlık sorunu veya yasal zorunluluklar gibi mücbir sebeplerle çalışmanın yürütülemez hale gelmesi durumlarında Komisyon, projenin içeriğinde düzeltme yapılmasına, proje ekibinde değişiklik yapılmasına veya projenin iptal edilmesine karar verebilir. Projenin iptal edilmesi durumunda satın alınan tüm mal ve malzemeler BAP Koordinasyon Birimine iade edilir. Bu malzemeler diğer araştırmalarda kullanılmak üzere Komisyon tarafından ilgili araştırmacılara veya uygun görülecek birim veya bölümlere tahsis edilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m32",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Başarısızlıkları nedeniyle projenin iptal edilmesine veya tamamlanmamasına neden…",
+   "tam_metin": "(1) Başarısızlıkları nedeniyle projenin iptal edilmesine veya tamamlanmamasına neden olan lisansüstü öğrenciler, öğrenimleri süresince BAP Koordinasyon Birimi lisansüstü tez projesi desteklerinden faydalandırılmazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başarısızlıkları nedeniyle projenin iptal edilmesine veya tamamlanmamasına neden olan lisansüstü öğrenciler, öğrenimleri süresince BAP Koordinasyon Birimi lisansüstü tez projesi desteklerinden faydalandırılmazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m33",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Proje ara raporunun, Komisyon tarafından kabul edilen bir…",
+   "tam_metin": "(1) Proje ara raporunun, Komisyon tarafından kabul edilen bir mazeret gösterilmeden bir aydan fazla geciktirilmesi durumunda, rapor teslim edilinceye kadar proje yürütücülerinin projesine ilişkin işlemleri durdurulur. Yapılan uyarıya rağmen Komisyonun belirleyeceği azami süre içerisinde ara raporun verilmemesi durumunda proje çalışması iptal edilir ve Madde 37’deki yaptırımlar uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje ara raporunun, Komisyon tarafından kabul edilen bir mazeret gösterilmeden bir aydan fazla geciktirilmesi durumunda, rapor teslim edilinceye kadar proje yürütücülerinin projesine ilişkin işlemleri durdurulur. Yapılan uyarıya rağmen Komisyonun belirleyeceği azami süre içerisinde ara raporun verilmemesi durumunda proje çalışması iptal edilir ve Madde 37’deki yaptırımlar uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m34",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 34",
+   "madde_basligi": "Proje sonuç raporunu süresi içinde sunmayan proje yürütücülerinin…",
+   "tam_metin": "(1) Proje sonuç raporunu süresi içinde sunmayan proje yürütücülerinin yürütmekte olduğu tüm projelere ait işlemler rapor teslim edilip Komisyon tarafından karara bağlanıncaya kadar durdurulur. Yapılan uyarıya rağmen Komisyon tarafından kabul edilen bir mazeret bulunmaksızın bir ay içerisinde sonuç raporunun teslim edilmemesi durumunda proje çalışması iptal edilir. Madde 37’deki yaptırımlar uygulanır.\n(2) Sonuç raporu yetersiz (başarısız) bulunan proje yürütücüsüne iki yıl süre ile herhangi bir türde yeni bir proje desteği verilmez. Ancak, sonuç raporu yetersiz bulunan projeler için, proje yürütücülerinin talebi ve Komisyonun onayı ile bazı çalışmaların yeniden yapılabilmesi veya sonuç raporunun yeniden düzenlenmesi için ek süre verilebilir. Ancak, verilecek ek süre ile proje için kullanılmış önceki sürelerin toplamı otuz altı aydan fazla olamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje sonuç raporunu süresi içinde sunmayan proje yürütücülerinin yürütmekte olduğu tüm projelere ait işlemler rapor teslim edilip Komisyon tarafından karara bağlanıncaya kadar durdurulur. Yapılan uyarıya rağmen Komisyon tarafından kabul edilen bir mazeret bulunmaksızın bir ay içerisinde sonuç raporunun teslim edilmemesi durumunda proje çalışması iptal edilir. Madde 37’deki yaptırımlar uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sonuç raporu yetersiz (başarısız) bulunan proje yürütücüsüne iki yıl süre ile herhangi bir türde yeni bir proje desteği verilmez. Ancak, sonuç raporu yetersiz bulunan projeler için, proje yürütücülerinin talebi ve Komisyonun onayı ile bazı çalışmaların yeniden yapılabilmesi veya sonuç raporunun yeniden düzenlenmesi için ek süre verilebilir. Ancak, verilecek ek süre ile proje için kullanılmış önceki sürelerin toplamı otuz altı aydan fazla olamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m35",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 35",
+   "madde_basligi": "Madde 18 (1), (2) ve (4) hükümlerine aykırı…",
+   "tam_metin": "(1) Madde 18 (1), (2) ve (4) hükümlerine aykırı davranıldığının saptanması durumunda proje yürütücülerine iki yıl süreyle herhangi bir türde yeni bir proje desteği verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Madde 18 (1), (2) ve (4) hükümlerine aykırı davranıldığının saptanması durumunda proje yürütücülerine iki yıl süreyle herhangi bir türde yeni bir proje desteği verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m36",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 36",
+   "madde_basligi": "Projeler kapsamında, Üniversite birimleri veya diğer kurumlar tarafından…",
+   "tam_metin": "(1) Projeler kapsamında, Üniversite birimleri veya diğer kurumlar tarafından sağlanan seyahat, kongre/sempozyum katılım bedeli gibi herhangi bir destek türü için, BAP Koordinasyon Birimince mükerrer destek sağlanmaz. Bu ilkeye aykırı hareket edildiğinin tespit edilmesi durumunda, gerçekleştirilen harcamaların bedelleri yasal faizi ile birlikte ilgili araştırmacıdan geri alınır ve ilgili araştırmacı iki yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz. 9",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Projeler kapsamında, Üniversite birimleri veya diğer kurumlar tarafından sağlanan seyahat, kongre/sempozyum katılım bedeli gibi herhangi bir destek türü için, BAP Koordinasyon Birimince mükerrer destek sağlanmaz. Bu ilkeye aykırı hareket edildiğinin tespit edilmesi durumunda, gerçekleştirilen harcamaların bedelleri yasal faizi ile birlikte ilgili araştırmacıdan geri alınır ve ilgili araştırmacı iki yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz. 9",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m37",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 37",
+   "madde_basligi": "Yaptırım olarak Komisyon kararı ile projesi iptal edilen…",
+   "tam_metin": "(1) Yaptırım olarak Komisyon kararı ile projesi iptal edilen proje yürütücüsü ve kurallara aykırı durumları gerçekleştiren kişi ya da kişiler, iki yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz. Satın alınan demirbaşlardan bir problemi veya arızası olmayan kullanılabilir durumda olanlar geri alınır. Aksi takdirde bu demirbaşların bedelleri de dâhil olmak üzere, diğer tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yaptırım olarak Komisyon kararı ile projesi iptal edilen proje yürütücüsü ve kurallara aykırı durumları gerçekleştiren kişi ya da kişiler, iki yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz. Satın alınan demirbaşlardan bir problemi veya arızası olmayan kullanılabilir durumda olanlar geri alınır. Aksi takdirde bu demirbaşların bedelleri de dâhil olmak üzere, diğer tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m38",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 38",
+   "madde_basligi": "Yönergede belirtilmeyen hususlarda “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri…",
+   "tam_metin": "(1) Yönergede belirtilmeyen hususlarda “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkındaki Yönetmelik” hükümleri ile genel mevzuat hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönergede belirtilmeyen hususlarda “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkındaki Yönetmelik” hükümleri ile genel mevzuat hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m39",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 39",
+   "madde_basligi": "Yürürlükten Kaldırma",
+   "tam_metin": "(1) Orta Doğu Teknik Üniversitesi Senatosunun 05.05.2009 tarihli ve 2009/5 nolu toplantısında alınan 4 nolu kararı ile kabul edilen “Orta Doğu Teknik Üniversitesi Bilimsel Araştırma Projeleri Uygulama Yönergesi” yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Orta Doğu Teknik Üniversitesi Senatosunun 05.05.2009 tarihli ve 2009/5 nolu toplantısında alınan 4 nolu kararı ile kabul edilen “Orta Doğu Teknik Üniversitesi Bilimsel Araştırma Projeleri Uygulama Yönergesi” yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m40",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 40",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) İlgili yönetmelik, esas ve usuller gereği düzenlenen bu yönerge, Orta Doğu Teknik Üniversitesi Senatosunun onayladığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili yönetmelik, esas ve usuller gereği düzenlenen bu yönerge, Orta Doğu Teknik Üniversitesi Senatosunun onayladığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m41",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 41",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümleri Orta Doğu Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümleri Orta Doğu Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m42",
+   "bolum": "ALTINCI BÖLÜM - GENEL HÜKÜMLER",
+   "madde_no": "Madde 42",
+   "madde_basligi": "Geçici madde",
+   "tam_metin": "(1) Bu yönergenin senato tarafından onaylandığı tarih itibariyle mevcut Komisyon üyelerinin görev süresi sona erer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin senato tarafından onaylandığı tarih itibariyle mevcut Komisyon üyelerinin görev süresi sona erer.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

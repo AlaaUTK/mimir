@@ -1,0 +1,433 @@
+{
+ "mevzuat_id": "mevzuat:merkez_tasarim_ve_onmodelleme_yonetmeligi",
+ "ad": "ODTÜ Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_tasarim_ve_onmodelleme_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2017-06-21",
+ "kaynak_dosya": "032 TASARIM VE ÖNMODELLEME UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ (RG 21.06.2017).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesine bağlı olarak kurulan, Orta Doğu Teknik Üniversitesi Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesine bağlı olarak kurulan, Orta Doğu Teknik Üniversitesi Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik; Orta Doğu Teknik Üniversitesi Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; Orta Doğu Teknik Üniversitesi Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Danışma Kurulu: Merkezin Danışma Kurulunu,\nb) Merkez: Orta Doğu Teknik Üniversitesi Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezini (Tasarım Fabrikası),\nc) Müdür: Merkezin Müdürünü,\nç) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nd) Üniversite: Orta Doğu Teknik Üniversitesini (ODTÜ),\ne) Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Danışma Kurulu: Merkezin Danışma Kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez: Orta Doğu Teknik Üniversitesi Tasarım ve Önmodelleme Uygulama ve Araştırma Merkezini (Tasarım Fabrikası),"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesini (ODTÜ),"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amaçları",
+   "tam_metin": "(1) Merkezin amaçları şunlardır:\na) İlgili bölüm ve birimlerin ortak olarak kullanacağı, hızlı prototipleme ve ürün geliştirme/değerlendirme altyapısını sağlamak,\nb) Üniversitelerdeki araştırmacıların ve öğrencilerin disiplinlerarası takımlar oluşturarak, sanayi ile etkileşim ve işbirliği halinde tasarım yapmasını ve yeni ürünler-süreçler geliştirmesini sağlamak,\nc) Geliştirilecek proje, özgün tasarım ve fikirlerin ürüne dönüşmesini ve ticarileşmesini destekleyecek bir uzmanlık ve teknoloji merkezi olmak,\nç) Türkiye’deki ilişkili akademik kurumlar, araştırma kurumları ve sanayi gruplarıyla eşgüdüm halinde ihtiyaç duyulan konularda birlikte çalışılması için işbirliği ağı oluşturmak, sanayinin ve KOBİ’lerin prototip ve ürün geliştirme altyapısına ulaşmalarını sağlayarak yenilik kapasitelerini artırmak ve sanayiye danışmanlık hizmeti vermek,\nd) Merkezin ilgi alanına giren konularda eğitim vermek, disiplinlerarası tasarım stüdyoları, çalıştaylar, seminerler, akademik kongreler düzenlemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgili bölüm ve birimlerin ortak olarak kullanacağı, hızlı prototipleme ve ürün geliştirme/değerlendirme altyapısını sağlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitelerdeki araştırmacıların ve öğrencilerin disiplinlerarası takımlar oluşturarak, sanayi ile etkileşim ve işbirliği halinde tasarım yapmasını ve yeni ürünler-süreçler geliştirmesini sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Geliştirilecek proje, özgün tasarım ve fikirlerin ürüne dönüşmesini ve ticarileşmesini destekleyecek bir uzmanlık ve teknoloji merkezi olmak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Türkiye’deki ilişkili akademik kurumlar, araştırma kurumları ve sanayi gruplarıyla eşgüdüm halinde ihtiyaç duyulan konularda birlikte çalışılması için işbirliği ağı oluşturmak, sanayinin ve KOBİ’lerin prototip ve ürün geliştirme altyapısına ulaşmalarını sağlayarak yenilik kapasitelerini artırmak ve sanayiye danışmanlık hizmeti vermek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkezin ilgi alanına giren konularda eğitim vermek, disiplinlerarası tasarım stüdyoları, çalıştaylar, seminerler, akademik kongreler düzenlemek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Faaliyet alanları",
+   "tam_metin": "(1) Merkezin faaliyet alanları şunlardır:\na) Disiplinlerarası tasarım takımları oluşturarak, ürün/süreç geliştirme/değerlendirme odaklı projeler yürütür.\nb) Öğrenci ve araştırmacıların mesleki gelişimlerine katkıda bulunmak için gerekli eğitimleri ve etkinlikleri düzenler.\nc) Teknoloji, tasarım ve inovasyon alanlarında yarışma, kongre, seminer, konferans ve diğer bilimsel toplantılar düzenler.\nç) Araştırma, inceleme, geliştirme ve uygulama projesi yürütür; benzer ulusal ve uluslararası kuruluşlarla ortaklaşa iş yapar ve Üniversite içindeki bu konularda gerçekleştirilen faaliyetleri ve programları destekler.\nd) Araştırma, uygulama, tasarım ve ürün geliştirme çalışmaları sonunda sağlanan bulguların fikri mülkiyet hakları ve ticarileştirilmesi ile ilgili faaliyetlerde bulunur.\ne) Tasarım, inovasyon, ürün ve teknoloji geliştirme konularında danışmanlık yapar ve eğitim kursları aracılığıyla sanayide farkındalık oluşturmak için destek verir.\nf) Kapasite geliştirmek ve sürdürmek için gerekli altyapı, cihaz, yazılımları tedarik eder, geliştirir ve idame eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet alanları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Disiplinlerarası tasarım takımları oluşturarak, ürün/süreç geliştirme/değerlendirme odaklı projeler yürütür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci ve araştırmacıların mesleki gelişimlerine katkıda bulunmak için gerekli eğitimleri ve etkinlikleri düzenler."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Teknoloji, tasarım ve inovasyon alanlarında yarışma, kongre, seminer, konferans ve diğer bilimsel toplantılar düzenler."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Araştırma, inceleme, geliştirme ve uygulama projesi yürütür; benzer ulusal ve uluslararası kuruluşlarla ortaklaşa iş yapar ve Üniversite içindeki bu konularda gerçekleştirilen faaliyetleri ve programları destekler."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Araştırma, uygulama, tasarım ve ürün geliştirme çalışmaları sonunda sağlanan bulguların fikri mülkiyet hakları ve ticarileştirilmesi ile ilgili faaliyetlerde bulunur."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Tasarım, inovasyon, ürün ve teknoloji geliştirme konularında danışmanlık yapar ve eğitim kursları aracılığıyla sanayide farkındalık oluşturmak için destek verir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kapasite geliştirmek ve sürdürmek için gerekli altyapı, cihaz, yazılımları tedarik eder, geliştirir ve idame eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür,\nb) Yönetim Kurulu,\nc) Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Merkezin faaliyet alanı ile ilgili çalışma yapan Üniversite öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.\n(2) Müdürün önerisi üzerine bir veya en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Merkezin faaliyet alanı ile ilgili çalışma yapan Üniversite öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdürün önerisi üzerine bir veya en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek,\nb) Yönetim Kurulu kararlarını uygulamak,\nc) Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak,\nç) Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu kararlarını uygulamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen altı üye ile birlikte toplam yedi üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.\n(2) Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen altı üye ile birlikte toplam yedi üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun görevleri",
+   "tam_metin": "(1) Yönetim Kurulunun görevleri şunlardır:\na) Merkezin araştırma, tasarım, geliştirme ve uygulama faaliyetlerini inceleyerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak,\nb) Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek ve sunulan raporu değerlendirmek,\nc) Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içindeki ve yurt dışındaki kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin araştırma, tasarım, geliştirme ve uygulama faaliyetlerini inceleyerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek ve sunulan raporu değerlendirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içindeki ve yurt dışındaki kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışma Kurulu",
+   "tam_metin": "(1) Danışma Kurulu, Yönetim Kurulu üyeleri ile;\na) Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri,\nb) İstekleri halinde, kurumları tarafından görevlendirilmesi uygun bulunan konu ile ilgili kamu kurum ve kuruluşlarının temsilcileri,\nc) İstekleri halinde, görevlendirilmesi uygun bulunan diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri,\nç) İstekleri halinde, endüstri kuruluşlarının temsilcileri, arasından Müdürün önerisi üzerine Rektör tarafından seçilen kişilerden oluşur.\n(2) Yönetim Kurulu üyeleri Merkez Danışma Kurulunun doğal üyeleridir.\n(3) Danışma Kurulunda, Yönetim Kurulu üyelerinden başka, birinci fıkrada belirtilen kuruluşların temsilcilerinden en fazla on üye bulunur. Yönetim Kurulu üyeleri dışındaki Danışma Kurulu üyelerinin görev süresi bir yıldır. Süresi biten üye yeniden Danışma Kurulu üyesi olarak görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Yönetim Kurulu üyeleri ile;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İstekleri halinde, kurumları tarafından görevlendirilmesi uygun bulunan konu ile ilgili kamu kurum ve kuruluşlarının temsilcileri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İstekleri halinde, görevlendirilmesi uygun bulunan diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İstekleri halinde, endüstri kuruluşlarının temsilcileri, arasından Müdürün önerisi üzerine Rektör tarafından seçilen kişilerden oluşur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu üyeleri Merkez Danışma Kurulunun doğal üyeleridir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Danışma Kurulunda, Yönetim Kurulu üyelerinden başka, birinci fıkrada belirtilen kuruluşların temsilcilerinden en fazla on üye bulunur. Yönetim Kurulu üyeleri dışındaki Danışma Kurulu üyelerinin görev süresi bir yıldır. Süresi biten üye yeniden Danışma Kurulu üyesi olarak görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Danışma Kurulunun görevleri",
+   "tam_metin": "(1) Danışma Kurulunun görevleri şunlardır:\na) Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek,\nb) Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak,\nc) Yapılan çalışmaları değerlendirmek,\nç) Yılda en az bir defa toplanarak Merkezin çalışmaları hakkında değerlendirmeler yapmak ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yapılan çalışmaları değerlendirmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yılda en az bir defa toplanarak Merkezin çalışmaları hakkında değerlendirmeler yapmak ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Alt çalışma birimleri",
+   "tam_metin": "(1) Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.\n(2) Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekan ve/veya personel tahsis edilebilir.\n(3) Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür seçer. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekan ve/veya personel tahsis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür seçer. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Harcama yetkilisi",
+   "tam_metin": "(1) Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_tasarim_ve_onmodelleme_yonetmeligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "mevzuat_id": "mevzuat:odtu_elektronik_liste_servisi_kullanim_kurallari",
+ "ad": "ODTÜ Elektronik Liste Servisi Kullanım Kuralları",
+ "kisa_ad": "Elektronik Liste Servisi Kullanım Kuralları",
+ "madde_prefix": "odtu_elektronik_liste_servisi_kullanim_kurallari",
+ "norm_turu": "Kurallar",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "125 Elektronik Liste Servisi Kullanım Kuralları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_giris",
+   "bolum": "GİRİŞ",
+   "madde_no": "Giriş",
+   "madde_basligi": "Dayanak ve karar",
+   "tam_metin": "(1) Elektronik Liste Servis Kullanım Kuralları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik Liste Servis Kullanım Kuralları",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Açılabilecek E-Liste Türleri Mesaj gönderme bakımından 3 ana…",
+   "tam_metin": "(1) Açılabilecek E-Liste Türleri Mesaj gönderme bakımından 3 ana liste türü vardır .\na) Açık Liste: Liste üyeleriyle birlikte listeye üye olmayanlar da listeye e-posta gönderebilmektedir.\nb) Standart Liste: Sadece listeye üye olanlar e-posta gönderebilir.\nc) Duyuru Listesi: Sadece liste yöneticisi ve yetkilendirilmiş adreslerden e-posta gönderilebilir. Diğer üyeler tarafından gönderilen mesajlar listeye iletilmez ve liste konfigürasyonuna bağlı olarak gözardı edilir ya da reddedilir. Ayrıca standart ya da açık liste olarak tanımlanmış bir liste isteğe bağlı olarak denetimli liste şeklinde de tanımlanabilmektedir. Yani gönderilen mesajlar denetim işleminden geçerek listeye dağılabilir. E-listelere mesaj gonderim tercihleri liste yöneticilerinin inisiyatifindedir. ODTÜ E-Liste Servisi, liste özelindeki işleyişlere müdahale etmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açılabilecek E-Liste Türleri Mesaj gönderme bakımından 3 ana liste türü vardır .",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Açık Liste: Liste üyeleriyle birlikte listeye üye olmayanlar da listeye e-posta gönderebilmektedir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Standart Liste: Sadece listeye üye olanlar e-posta gönderebilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Duyuru Listesi: Sadece liste yöneticisi ve yetkilendirilmiş adreslerden e-posta gönderilebilir. Diğer üyeler tarafından gönderilen mesajlar listeye iletilmez ve liste konfigürasyonuna bağlı olarak gözardı edilir ya da reddedilir. Ayrıca standart ya da açık liste olarak tanımlanmış bir liste isteğe bağlı olarak denetimli liste şeklinde de tanımlanabilmektedir. Yani gönderilen mesajlar denetim işleminden geçerek listeye dağılabilir. E-listelere mesaj gonderim tercihleri liste yöneticilerinin inisiyatifindedir. ODTÜ E-Liste Servisi, liste özelindeki işleyişlere müdahale etmez."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m2",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Yeni E-Liste Başvurusu ODTÜ'nün e-liste sunucusunda yeni bir…",
+   "tam_metin": "(1) Yeni E-Liste Başvurusu ODTÜ'nün e-liste sunucusunda yeni bir e-liste yaratmak için akademik/idari birim ya da öğrenci topluluğunun danışmanı ya da yöneticisi Başvuru Formunu doldurarak ODTÜ Bilgi İşlem Daire Başkanlığı'na talebini web form ile iletebilir. Başvuru formuna ulaşabilmek için merkezi sunucular üzerinde tanımlı bir kullanıcı kodu ve şifresi gereklidir. E-listenin açılması Bilgi İşlem Daire Başkanlığı tarafından uygun görülürse e-liste tanımlanır, başvuruda e-liste yöneticisi olarak tanımlanan e-posta adresine bu konuda bilgi iletilir. Kullanıcı yeni e-liste için \"Başvuru Formu\" nu doldurmak zorundadır. Bu formda bilgi alabilmek amacıyla açmak istediğiniz e-listenin açıklaması, amacı, yöneticisi ve türü istenecektir. Akademik ve idari personel merkezi sistemler üzerinde tanımlanmış kullanıcı kodları ve şifreleri ile bu forma ulaşabilir. ODTÜ Elektronik Liste Sunucusu üzerinde liste açma işlemleri BİDB Enformatik Grubu tarafından yürütülmektedir. Başvuru formunda belirteceğiniz listenin adı amacı ve konusu ile ilgili olmalıdır. Ayrıca, çok genel isimler veya bir kullanıcı kodu olarak kullanılması olasılığı olan isimler liste adı olarak belirtilmemelidir. Bu tarzda bir liste adı talep edildiği durumda, BİDB Enformatik Grubu duruma uygun olarak, talep edilen liste adının sonuna \"-l\" veya duruma göre başa ya da sona bazı eklemelerin yapılmasını önerir. Örnek: \"sinema\" isimli bir liste adı talep edildiği takdirde, bu isim yerine \"sinema-l\" şeklinde bir liste adı kullanılması önerilir. Bir bölüm, birim içerisindeki iletişim ya da duyuru faaliyetleri ile ilgili e-listeler ilgili birimin EIS kodu ile başlanarak tanımlanır. Ayrıca akademik dönem içinde bazı dersler için iletişim listesi talep edilmektedir. Söz konusu dersler için gerçekleştirilecek başvurularda liste isminin ilgili bölümün EİS Kullanıcı Kodu ve dersin kodu birleşiminden oluşması gerekmektedir. Birden fazla gruba (section) bölünerek verilen dersler için, gruplara yönelik ayrı listeler talep edildiği takdirde, liste adı yanına grup (section) numarası eklenir. Örnek: econ234 id123-1 gibi. ODTÜ Kıbrıs Yerleşkesi adına yapılan başvurularda yukarıdaki kriterlerin yanı sıra liste adının \"ncc-\" şeklinde başlaması gerekmektedir. Bölümlerimiz, üyelik işlemlerini kendileri yapmaları şartıyla öğrenci iletişimi için liste talebinde bulunabilirler. Sınıf bazında farklı listeler için liste isimleri aşağıdaki şekilde tanımlanabilir. 1. sınıf -> dept-freshman 2. sınıf -> dept-sophomore",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yeni E-Liste Başvurusu ODTÜ'nün e-liste sunucusunda yeni bir e-liste yaratmak için akademik/idari birim ya da öğrenci topluluğunun danışmanı ya da yöneticisi Başvuru Formunu doldurarak ODTÜ Bilgi İşlem Daire Başkanlığı'na talebini web form ile iletebilir. Başvuru formuna ulaşabilmek için merkezi sunucular üzerinde tanımlı bir kullanıcı kodu ve şifresi gereklidir. E-listenin açılması Bilgi İşlem Daire Başkanlığı tarafından uygun görülürse e-liste tanımlanır, başvuruda e-liste yöneticisi olarak tanımlanan e-posta adresine bu konuda bilgi iletilir. Kullanıcı yeni e-liste için \"Başvuru Formu\" nu doldurmak zorundadır. Bu formda bilgi alabilmek amacıyla açmak istediğiniz e-listenin açıklaması, amacı, yöneticisi ve türü istenecektir. Akademik ve idari personel merkezi sistemler üzerinde tanımlanmış kullanıcı kodları ve şifreleri ile bu forma ulaşabilir. ODTÜ Elektronik Liste Sunucusu üzerinde liste açma işlemleri BİDB Enformatik Grubu tarafından yürütülmektedir. Başvuru formunda belirteceğiniz listenin adı amacı ve konusu ile ilgili olmalıdır. Ayrıca, çok genel isimler veya bir kullanıcı kodu olarak kullanılması olasılığı olan isimler liste adı olarak belirtilmemelidir. Bu tarzda bir liste adı talep edildiği durumda, BİDB Enformatik Grubu duruma uygun olarak, talep edilen liste adının sonuna \"-l\" veya duruma göre başa ya da sona bazı eklemelerin yapılmasını önerir. Örnek: \"sinema\" isimli bir liste adı talep edildiği takdirde, bu isim yerine \"sinema-l\" şeklinde bir liste adı kullanılması önerilir. Bir bölüm, birim içerisindeki iletişim ya da duyuru faaliyetleri ile ilgili e-listeler ilgili birimin EIS kodu ile başlanarak tanımlanır. Ayrıca akademik dönem içinde bazı dersler için iletişim listesi talep edilmektedir. Söz konusu dersler için gerçekleştirilecek başvurularda liste isminin ilgili bölümün EİS Kullanıcı Kodu ve dersin kodu birleşiminden oluşması gerekmektedir. Birden fazla gruba (section) bölünerek verilen dersler için, gruplara yönelik ayrı listeler talep edildiği takdirde, liste adı yanına grup (section) numarası eklenir. Örnek: econ234 id123-1 gibi. ODTÜ Kıbrıs Yerleşkesi adına yapılan başvurularda yukarıdaki kriterlerin yanı sıra liste adının \"ncc-\" şeklinde başlaması gerekmektedir. Bölümlerimiz, üyelik işlemlerini kendileri yapmaları şartıyla öğrenci iletişimi için liste talebinde bulunabilirler. Sınıf bazında farklı listeler için liste isimleri aşağıdaki şekilde tanımlanabilir. 1. sınıf -> dept-freshman 2. sınıf -> dept-sophomore",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m3",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 3",
+   "madde_basligi": "sınıf -> dept-junior",
+   "tam_metin": "(1) sınıf -> dept-junior",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "sınıf -> dept-junior",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m4",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 4",
+   "madde_basligi": "sınıf -> dept-senior Yüksek Lisans öğrencileri -> dept-graduate…",
+   "tam_metin": "(1) sınıf -> dept-senior Yüksek Lisans öğrencileri -> dept-graduate veya dept-g Tüm lisans öğrencileri -> dept-undergraduate veya dept-ug Ayrıca benzer şekilde öğrenci, personel ve öğretim üyeleri için de liste talep edilmesi durumunda liste isimleri dept-students, dept-staff ve dept-faculty olarak tanımlanabilmektedir. \"dept\" bölümüne ilgili bölümün EİS kodu yazılmaktadır. 3. E-Liste Üye Sayısı ODTÜ Elektronik Liste Sunucusu üzerinde bir liste açılması için gereken asgari potansiyel üye sayısı 5'tir. Listenin potansiyel üye sayısı 5'ten az ise, liste yerine bir \"e-posta zinciri\" yaratılması veya diğer üyelerin de yararlanacağı bir kullanıcı hesabı edinilmesi tavsiye edilir. Üye sayısı 5'ten az olan bir liste yine de gerekli ise, liste talebi sırasında nedenleri ile birlikte bu durum BİDB Enformatik Grubu 'na bildirilmelidir. 4. Öğrenci Toplulukları için E-Listeler Öğrenci topluluklarının liste açabilmesi için akademik danışmanlarının başvuruda bulunması gerekir. Bir öğrenci topluluğunun açabileceği azami liste sayısı 2'dir. Bir öğrenci topluluğu birden fazla liste açmak isterise, nedenleri ile birlikte bu talep BİDB Enformatik Grubu 'na bildirilmelidir .",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "sınıf -> dept-senior Yüksek Lisans öğrencileri -> dept-graduate veya dept-g Tüm lisans öğrencileri -> dept-undergraduate veya dept-ug Ayrıca benzer şekilde öğrenci, personel ve öğretim üyeleri için de liste talep edilmesi durumunda liste isimleri dept-students, dept-staff ve dept-faculty olarak tanımlanabilmektedir. \"dept\" bölümüne ilgili bölümün EİS kodu yazılmaktadır. 3. E-Liste Üye Sayısı ODTÜ Elektronik Liste Sunucusu üzerinde bir liste açılması için gereken asgari potansiyel üye sayısı 5'tir. Listenin potansiyel üye sayısı 5'ten az ise, liste yerine bir \"e-posta zinciri\" yaratılması veya diğer üyelerin de yararlanacağı bir kullanıcı hesabı edinilmesi tavsiye edilir. Üye sayısı 5'ten az olan bir liste yine de gerekli ise, liste talebi sırasında nedenleri ile birlikte bu durum BİDB Enformatik Grubu 'na bildirilmelidir. 4. Öğrenci Toplulukları için E-Listeler Öğrenci topluluklarının liste açabilmesi için akademik danışmanlarının başvuruda bulunması gerekir. Bir öğrenci topluluğunun açabileceği azami liste sayısı 2'dir. Bir öğrenci topluluğu birden fazla liste açmak isterise, nedenleri ile birlikte bu talep BİDB Enformatik Grubu 'na bildirilmelidir .",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m5",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Listenin kapatılması Enformatik Grubu tarafından her sene sonunda…",
+   "tam_metin": "(1) Listenin kapatılması Enformatik Grubu tarafından her sene sonunda yapılan yıllık kontrollerde listenin kullanım istatistikleri ve üyelerin sayıları incelenir.Yıl boyunca hiç mesaj gönderilmemiş veya yıllık toplam e-posta trafiği 10 mesajdan az olan listelerin yöneticileri, listelerinin durumu hakkında bilgilendirilir. Listenin yöneticisi listenin kapatılmasını onaylar ise kapatma işlemleri başlatılır. Bunun dışında sene içinde herhangi bir zamanda liste yöneticisinden listenin kapatılması talebi geldiğinde, talep uygun bulunur ise, listenin kapatılması işlemi başlatılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Listenin kapatılması Enformatik Grubu tarafından her sene sonunda yapılan yıllık kontrollerde listenin kullanım istatistikleri ve üyelerin sayıları incelenir.Yıl boyunca hiç mesaj gönderilmemiş veya yıllık toplam e-posta trafiği 10 mesajdan az olan listelerin yöneticileri, listelerinin durumu hakkında bilgilendirilir. Listenin yöneticisi listenin kapatılmasını onaylar ise kapatma işlemleri başlatılır. Bunun dışında sene içinde herhangi bir zamanda liste yöneticisinden listenin kapatılması talebi geldiğinde, talep uygun bulunur ise, listenin kapatılması işlemi başlatılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m6",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Liste yöneticisinin görevleri Listeye üye ekleme ve çıkarma…",
+   "tam_metin": "(1) Liste yöneticisinin görevleri Listeye üye ekleme ve çıkarma işlemleri, liste üyelerinin adres değişikliklerini takip etme, liste ayarlarını yapma, listenin güvenliği ile ilgili problemler ve liste ile ilgili diğer problemleri çözme liste yöneticisinin görevleri arasındadır. ODTÜ Bilgi İşlem ve Bilgisayar Ağı Kaynakları Kullanım Etiği 'ne aykırı bir durum olmadığı sürece e-posta gönderme usülleri ve listenin yönetimi liste yöneticisine ait işlerdendir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Liste yöneticisinin görevleri Listeye üye ekleme ve çıkarma işlemleri, liste üyelerinin adres değişikliklerini takip etme, liste ayarlarını yapma, listenin güvenliği ile ilgili problemler ve liste ile ilgili diğer problemleri çözme liste yöneticisinin görevleri arasındadır. ODTÜ Bilgi İşlem ve Bilgisayar Ağı Kaynakları Kullanım Etiği 'ne aykırı bir durum olmadığı sürece e-posta gönderme usülleri ve listenin yönetimi liste yöneticisine ait işlerdendir.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

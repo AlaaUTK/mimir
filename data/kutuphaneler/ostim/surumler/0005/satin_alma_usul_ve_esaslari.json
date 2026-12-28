@@ -1,0 +1,523 @@
+{
+ "mevzuat_id": "mevzuat:satin_alma_usul_ve_esaslari",
+ "ad": "OSTİM Teknik Üniversitesi Satın Alma Usul ve Esasları",
+ "kisa_ad": "Satın Alma Usul ve Esasları",
+ "madde_prefix": "satin_alma_usul_ve_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "097 SATIN ALMA USUL VE ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç, vizyon ve misyon",
+   "tam_metin": "(1) Bu usul ve esasların amacı, yapılan bütün Satın Alma süreçlerine ait yöntem ve sorumlulukları belirlemektir.\n(2) Vizyon : Eğitim sektöründe en yenilikçi ve en şeffaf satın alma organizasyonuna sahip olmak.\n(3) Misyon: Üniversitenin stratejik satın alma, sözleşme yönetimi, tedarik hizmetleri süreçlerini Mali İşler Daire Başkanlığı ve Ayniyat Saymanlığı ofisleriyle koordineli olarak minimum risk, azami fayda sağlayarak şeffaf ve etkin bir şekilde yürütmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esasların amacı, yapılan bütün Satın Alma süreçlerine ait yöntem ve sorumlulukları belirlemektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Vizyon : Eğitim sektöründe en yenilikçi ve en şeffaf satın alma organizasyonuna sahip olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Misyon: Üniversitenin stratejik satın alma, sözleşme yönetimi, tedarik hizmetleri süreçlerini Mali İşler Daire Başkanlığı ve Ayniyat Saymanlığı ofisleriyle koordineli olarak minimum risk, azami fayda sağlayarak şeffaf ve etkin bir şekilde yürütmek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu usul ve esaslar, 2547 sayılı Yükseköğretim Kanunu ve Vakıf Yükseköğretim Kurumları İhale Yönetmeliği ile OSTİM Teknik Üniversitesi İhale Yönetmeliği’nin ilgili hükümlerine dayanılarak hazırlanmıştır.\n(2) İç Kaynaklı Dokümanlar: OSTİM Teknik Üniversitesi İhale Yönetmeliği’nde belirtilen satın alma yöntemlerine göre işin yürütülmesi ve tamamlanması için Satın Alma Müdürlüğü tarafından hazırlanacak her türlü dokümanlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esaslar, 2547 sayılı Yükseköğretim Kanunu ve Vakıf Yükseköğretim Kurumları İhale Yönetmeliği ile OSTİM Teknik Üniversitesi İhale Yönetmeliği’nin ilgili hükümlerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç Kaynaklı Dokümanlar: OSTİM Teknik Üniversitesi İhale Yönetmeliği’nde belirtilen satın alma yöntemlerine göre işin yürütülmesi ve tamamlanması için Satın Alma Müdürlüğü tarafından hazırlanacak her türlü dokümanlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu usul ve esasların kapsamı, OSTİM Teknik Üniversitesi (Üniversite olarak anılacaktır.) bünyesindeki harcama birimlerinin ihtiyaçlarını gerek doğrudan temin gerekse ihale usulü ile Satın Alma Müdürlüğü tarafından temin edecekleri mal ve hizmet alımları ve yapım işlerini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esasların kapsamı, OSTİM Teknik Üniversitesi (Üniversite olarak anılacaktır.) bünyesindeki harcama birimlerinin ihtiyaçlarını gerek doğrudan temin gerekse ihale usulü ile Satın Alma Müdürlüğü tarafından temin edecekleri mal ve hizmet alımları ve yapım işlerini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Vakıf Yükseköğretim Kurumları İhale Yönetmeliği doğrultusunda hazırlanan OSTİM Teknik Üniversitesi’nin yönetimi tarafından onaylanan Satın Alma ve İhale Yönetmeliği’nde belirtilen ve aşağıda yer alan tanımlar geçerlidir.\na) Talep Birimi: Bütçesinde ödenek tahsis edilen ve harcama yetkisi bulunan birim. Harcama Yetkilisi: Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi harcama yetkilisidir.\nb) Satın alma Görevlisi: Harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürüten, harcama yetkilisi tarafından belirlenen kişidir.\nc) Vakıf Üniversiteleri İhale Yönetmeliği: Vakıf Üniversiteleri’nin yapacakları ihalelerde uygulanacak esas ve usulleri belirleyen yönetmelik.\nç) E-ihale: Elektronik ortamda yapılan ihale şeklini temsil eder.\nd) Mal: Satın alınan her türlü ihtiyaç maddeleri ile taşınır ve taşınmaz mal ve haklar.\ne) Hizmet: Bakım ve onarım, taşıma, haberleşme, sigorta, araştırma ve geliştirme, muhasebe, piyasa araştırması ve anket, danışmanlık, tanıtım, basım ve yayım, temizlik, yemek hazırlama ve dağıtım, toplantı, organizasyon, sergileme, koruma ve güvenlik, meslekî eğitim, fotoğraf, film, fikrî ve güzel sanat, bilgisayar sistemlerine yönelik hizmetler ile yazılım hizmetlerini, taşınır ve taşınmaz mal ve hakların kiralanmasını ve benzeri diğer hizmetler.\nf) Yapım: Bina, karayolu, demiryolu, otoyol, havalimanı, rıhtım, liman, tersane, köprü, tünel, metro, viyadük, spor tesisi, alt yapı, boru iletim hattı, haberleşme ve enerji nakil hattı, baraj, enerji santrali, rafineri tesisi, sulama tesisi, toprak ıslahı, taşkın koruma ve dekapaj gibi her türlü inşaat işleri ve bu işlerle ilgili tesisat, imalat, ihzarat, nakliye, tamamlama, büyük onarım, restorasyon, çevre düzenlemesi, sondaj, yıkma, güçlendirme ve montaj işleri ile benzeri yapım işleri.\ng) Aday: Ön yeterlik için başvuran gerçek veya tüzel kişileri veya bunların oluşturdukları ortak girişimler.\nğ) İstekli: Mal veya hizmet alımları ile yapım işlerinin ihalesine teklif veren tedarikçi, hizmet sunucusu veya yapım müteahhidi.\nh) Yüklenici: Vakıf Üniversiteleri İhale Yönetmeliği kapsamında mal, hizmet, yapım tedariği sağlayan kurum ve kuruluşlar.\nı) İhale Yetkilisi: İdarenin, ihale ve harcama yapma yetki ve sorumluluğuna sahip kişi veya kurulları ile usulüne uygun olarak yetki devri yapılmış görevlilerini ifade eder.\ni) İhale: Vakıf Üniversiteleri İhale Yönetmeliğinde yazılı usul ve şartlarla mal veya hizmet alımları ile yapım işlerinin istekliler arasından seçilecek birisi üzerine bırakıldığını gösteren ve ihale yetkilisinin onayını müteakip sözleşmenin imzalanması ile tamamlanan işlemlerdir.\nj) Doğrudan Temin: Vakıf Üniversiteleri İhale Yönetmeliğinde belirtilen hallerde ihtiyaçların, idare tarafından davet edilen isteklilerle teknik şartların ve fiyatın görüşülerek doğrudan temin edilebildiği usuldür.\nk) Teknik Şartname: İhtiyacı karşılayan mal veya hizmetin verimlilik ve fonksiyonelliğini sağlayacak şekilde taktik, teknik ve her türlü diğer özelliklerini tereddüde yer bırakmayacak, açık ve anlaşılır şekilde kesin hükümler ile tarif eden, numune alma, denetim ve muayene yöntemlerini, ret ve kabul kriterlerini ve varsa ürüne ait kalite güvencesi ile ilgili hususları, kullanım şartlarını, işletme ve bakım özelliklerini, ambalajlama, etiketleme, taşıma ve depolama gereksinimlerini, garanti ile ilgili hususları içeren, tedarikte serbest rekabeti engellemeyecek ve bütün istekliler için fırsat eşitliği sağlayacak biçimde hazırlanan, tedarik işlemlerine esas ve temel teşkil eden bir teknik dokümandır.\nl) EBYS: Elektronik Belge Yönetim Sistemi\nm) Proforma Fatura: Mal ya da hizmet alımı ile ilgili teklifin ön fatura mahiyetinde sunulan belge.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Vakıf Yükseköğretim Kurumları İhale Yönetmeliği doğrultusunda hazırlanan OSTİM Teknik Üniversitesi’nin yönetimi tarafından onaylanan Satın Alma ve İhale Yönetmeliği’nde belirtilen ve aşağıda yer alan tanımlar geçerlidir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Talep Birimi: Bütçesinde ödenek tahsis edilen ve harcama yetkisi bulunan birim. Harcama Yetkilisi: Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi harcama yetkilisidir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Satın alma Görevlisi: Harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürüten, harcama yetkilisi tarafından belirlenen kişidir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Vakıf Üniversiteleri İhale Yönetmeliği: Vakıf Üniversiteleri’nin yapacakları ihalelerde uygulanacak esas ve usulleri belirleyen yönetmelik."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "E-ihale: Elektronik ortamda yapılan ihale şeklini temsil eder."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Mal: Satın alınan her türlü ihtiyaç maddeleri ile taşınır ve taşınmaz mal ve haklar."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Hizmet: Bakım ve onarım, taşıma, haberleşme, sigorta, araştırma ve geliştirme, muhasebe, piyasa araştırması ve anket, danışmanlık, tanıtım, basım ve yayım, temizlik, yemek hazırlama ve dağıtım, toplantı, organizasyon, sergileme, koruma ve güvenlik, meslekî eğitim, fotoğraf, film, fikrî ve güzel sanat, bilgisayar sistemlerine yönelik hizmetler ile yazılım hizmetlerini, taşınır ve taşınmaz mal ve hakların kiralanmasını ve benzeri diğer hizmetler."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yapım: Bina, karayolu, demiryolu, otoyol, havalimanı, rıhtım, liman, tersane, köprü, tünel, metro, viyadük, spor tesisi, alt yapı, boru iletim hattı, haberleşme ve enerji nakil hattı, baraj, enerji santrali, rafineri tesisi, sulama tesisi, toprak ıslahı, taşkın koruma ve dekapaj gibi her türlü inşaat işleri ve bu işlerle ilgili tesisat, imalat, ihzarat, nakliye, tamamlama, büyük onarım, restorasyon, çevre düzenlemesi, sondaj, yıkma, güçlendirme ve montaj işleri ile benzeri yapım işleri."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Aday: Ön yeterlik için başvuran gerçek veya tüzel kişileri veya bunların oluşturdukları ortak girişimler."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "İstekli: Mal veya hizmet alımları ile yapım işlerinin ihalesine teklif veren tedarikçi, hizmet sunucusu veya yapım müteahhidi."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yüklenici: Vakıf Üniversiteleri İhale Yönetmeliği kapsamında mal, hizmet, yapım tedariği sağlayan kurum ve kuruluşlar."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "İhale Yetkilisi: İdarenin, ihale ve harcama yapma yetki ve sorumluluğuna sahip kişi veya kurulları ile usulüne uygun olarak yetki devri yapılmış görevlilerini ifade eder."
+      },
+      {
+       "bent_no": "i",
+       "metin": "İhale: Vakıf Üniversiteleri İhale Yönetmeliğinde yazılı usul ve şartlarla mal veya hizmet alımları ile yapım işlerinin istekliler arasından seçilecek birisi üzerine bırakıldığını gösteren ve ihale yetkilisinin onayını müteakip sözleşmenin imzalanması ile tamamlanan işlemlerdir."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Doğrudan Temin: Vakıf Üniversiteleri İhale Yönetmeliğinde belirtilen hallerde ihtiyaçların, idare tarafından davet edilen isteklilerle teknik şartların ve fiyatın görüşülerek doğrudan temin edilebildiği usuldür."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Teknik Şartname: İhtiyacı karşılayan mal veya hizmetin verimlilik ve fonksiyonelliğini sağlayacak şekilde taktik, teknik ve her türlü diğer özelliklerini tereddüde yer bırakmayacak, açık ve anlaşılır şekilde kesin hükümler ile tarif eden, numune alma, denetim ve muayene yöntemlerini, ret ve kabul kriterlerini ve varsa ürüne ait kalite güvencesi ile ilgili hususları, kullanım şartlarını, işletme ve bakım özelliklerini, ambalajlama, etiketleme, taşıma ve depolama gereksinimlerini, garanti ile ilgili hususları içeren, tedarikte serbest rekabeti engellemeyecek ve bütün istekliler için fırsat eşitliği sağlayacak biçimde hazırlanan, tedarik işlemlerine esas ve temel teşkil eden bir teknik dokümandır."
+      },
+      {
+       "bent_no": "l",
+       "metin": "EBYS: Elektronik Belge Yönetim Sistemi"
+      },
+      {
+       "bent_no": "m",
+       "metin": "Proforma Fatura: Mal ya da hizmet alımı ile ilgili teklifin ön fatura mahiyetinde sunulan belge."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Sorumluluklar",
+   "tam_metin": "(1) Bu usul ve esasların hazırlanması, uygulanması ve yönetiminden, OSTİM Teknik Üniversitesi Satın Alma Müdürlüğü sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esasların hazırlanması, uygulanması ve yönetiminden, OSTİM Teknik Üniversitesi Satın Alma Müdürlüğü sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Uygulama",
+   "tam_metin": "(1) Üniversite bünyesindeki tüm satın alma talepleri EBYS üzerinden yaklaşık bedel bilgisi girilerek, talep açıklaması (alım sebebi) ile birlikte oluşturulur. Tüm ihale usulleri için EBYS Satın alma talebi oluşturulması ve onayının alınması zorunluluktur. EBYS üzerinden oluşturulan satın alma talebi sırasıyla stoktan temin kontrolü için ayniyat saymanlığı, bütçe kontrolü için Mali Hizmetler Daire Başkanlığı ve sırasıyla Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı imzalarına sunulur.\n(2) Alımla ilgili gerekli tüm dokümanlar (teknik şartname, gerekli durumlarda idari şartname, sözleşme taslağı vb), satın alma talebi ekine iliştirilmiş olmalıdır. Ürün tanımının net yapılmadığı, teknik şartname vb detayların eksik olduğu taleplerle ilgili yaşanabilecek gecikmeler talep sahibi birimin sorumluluğundadır.\n(3) Acil olarak değerlendirmeye alınabilecek satın alma talepleri sağlık ya da güvenlik hususları ile ilgili olmalıdır. Bu konular dışında kalan talepler satın alma usul ve esasları doğrultusunda tedarik edilecektir.\n(4) Doğrudan Temin veya İhale usulu ile yapılan satın almalarda alım süresi göz önünde bulundurulmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite bünyesindeki tüm satın alma talepleri EBYS üzerinden yaklaşık bedel bilgisi girilerek, talep açıklaması (alım sebebi) ile birlikte oluşturulur. Tüm ihale usulleri için EBYS Satın alma talebi oluşturulması ve onayının alınması zorunluluktur. EBYS üzerinden oluşturulan satın alma talebi sırasıyla stoktan temin kontrolü için ayniyat saymanlığı, bütçe kontrolü için Mali Hizmetler Daire Başkanlığı ve sırasıyla Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı imzalarına sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Alımla ilgili gerekli tüm dokümanlar (teknik şartname, gerekli durumlarda idari şartname, sözleşme taslağı vb), satın alma talebi ekine iliştirilmiş olmalıdır. Ürün tanımının net yapılmadığı, teknik şartname vb detayların eksik olduğu taleplerle ilgili yaşanabilecek gecikmeler talep sahibi birimin sorumluluğundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Acil olarak değerlendirmeye alınabilecek satın alma talepleri sağlık ya da güvenlik hususları ile ilgili olmalıdır. Bu konular dışında kalan talepler satın alma usul ve esasları doğrultusunda tedarik edilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Doğrudan Temin veya İhale usulu ile yapılan satın almalarda alım süresi göz önünde bulundurulmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Doğrudan temin yöntemiyle satın alma",
+   "tam_metin": "(1) 2547 sayılı Yüksek Öğretim Kanununun 19. maddesinde belirlenen şartları taşıyan alımlar aşağıda adımları ifade edilen usulle yapılabilir:\na) Birimlerin istekleri doğrultusunda ihtiyaçlar belirlenir.\nb) İhtiyaç listesi Elektronik Belge Yönetim Sistemi -EBYS aracılığıyla satın alma ofisinden talep edilir.\nc) EBYS üzerinde oluşturulan satın alma talebi ile ilgili tahmini bütçe bilgisi ve talep nedeni ile birlikte satın alma talep formu üzerinde belirtilir.\nç) Satın alma talebi sırasıyla Mali Hizmetler Daire Başkanı, Ayniyat Saymanı, Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı onaylarına sunulur.\nd) Talep edilen ürün Ayniyat Saymanı stoklarında mevcut ise ihtiyaç stoktan karşılanır.\ne) Talep edilen ürün stokta yer almıyorsa;\n1) Onay süreci tamamlanan satın alma talebi Satın Alma Müdürlüğü ekranına düşer.\n2) EBYS üzerinden oluşturulan taleplerde, talep sahibi iş birimi talebin ayrıntılarına ilişkin tüm dokümanları da talep ekinde iletmek zorundadır (Örn: teknik şartname, baskı datası, doküman vs.).\n3) Konu ile ilgili görevlendirilen yetkili satın alma personeli en az 2 firma üzerinden piyasa ve fiyat araştırması yapar, yapılan pazarlıklar sonucu uygun görülen teklif yine EBYS üzerinden nihai kararın verilmesi amacıyla satın alma karar formu; Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı onaylarına sunulur.\n4) Nihai onay alındıktan sonra söz konusu mal veya hizmet satın alma işi ile ilgili belgeler (sipariş formu, gerekli durumlarda sözleşme ve şartname ekleri gibi) doldurularak uygun bulunan firmaya ürün siparişi verilir.\n5) Sipariş ile birlikte temin edilen mal veya hizmet Ayniyat SaymanlığıYetkilisi ve Talep Sahibi İş Birimi Yetkilisi tarafından muayene işlemine tabi tutulur.\n6) Yapılan muayene işlemi mal alımına ait ise ilgili Muayene ve Kabul Komisyon Tutanağı düzenlenir ve uygun görülen ürünler teslim alınır.\n7) Yapılan alım hizmet alımı ise Muayene ve Mal Kabul Komisyonu tarafından kabul işlemi yapılarak süreç sonuçlandırılır.\n8) Yapılan alım yapım işi ise Geçici Kabul ve Kesin Kabul komisyonları tarafından Kabul işlemi yapılarak süreç sonlandırılır.\nf) Doğrudan temin ve pazarlık usulü alımlarda Ayniyat Saymanı ve talep sahibi birim yöneticisinin muayene ve mal kabul formu üzerinde ıslak ya da elektronik imzaları yeterlidir.\ng) Kurumsal kredi kartı ile yapılacak olan doğrudan temin alımlarında “OSTİM kurumsal kart tedarik sistemi” usulleri geçerlidir.\nğ) Düzenlenen belgeler (Muayene ve mal kabul formu, karar formu, satın alma talep formu ve varsa ilgili yazışmalar da ilave edilerek) fatura ile birlikte ödenmek üzere Mali İşler Daire Başkanlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2547 sayılı Yüksek Öğretim Kanununun 19. maddesinde belirlenen şartları taşıyan alımlar aşağıda adımları ifade edilen usulle yapılabilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Birimlerin istekleri doğrultusunda ihtiyaçlar belirlenir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İhtiyaç listesi Elektronik Belge Yönetim Sistemi -EBYS aracılığıyla satın alma ofisinden talep edilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "EBYS üzerinde oluşturulan satın alma talebi ile ilgili tahmini bütçe bilgisi ve talep nedeni ile birlikte satın alma talep formu üzerinde belirtilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Satın alma talebi sırasıyla Mali Hizmetler Daire Başkanı, Ayniyat Saymanı, Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı onaylarına sunulur."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Talep edilen ürün Ayniyat Saymanı stoklarında mevcut ise ihtiyaç stoktan karşılanır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Talep edilen ürün stokta yer almıyorsa;",
+       "alt_bentler": [
+        "Onay süreci tamamlanan satın alma talebi Satın Alma Müdürlüğü ekranına düşer.",
+        "EBYS üzerinden oluşturulan taleplerde, talep sahibi iş birimi talebin ayrıntılarına ilişkin tüm dokümanları da talep ekinde iletmek zorundadır (Örn: teknik şartname, baskı datası, doküman vs.).",
+        "Konu ile ilgili görevlendirilen yetkili satın alma personeli en az 2 firma üzerinden piyasa ve fiyat araştırması yapar, yapılan pazarlıklar sonucu uygun görülen teklif yine EBYS üzerinden nihai kararın verilmesi amacıyla satın alma karar formu; Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı onaylarına sunulur.",
+        "Nihai onay alındıktan sonra söz konusu mal veya hizmet satın alma işi ile ilgili belgeler (sipariş formu, gerekli durumlarda sözleşme ve şartname ekleri gibi) doldurularak uygun bulunan firmaya ürün siparişi verilir.",
+        "Sipariş ile birlikte temin edilen mal veya hizmet Ayniyat SaymanlığıYetkilisi ve Talep Sahibi İş Birimi Yetkilisi tarafından muayene işlemine tabi tutulur.",
+        "Yapılan muayene işlemi mal alımına ait ise ilgili Muayene ve Kabul Komisyon Tutanağı düzenlenir ve uygun görülen ürünler teslim alınır.",
+        "Yapılan alım hizmet alımı ise Muayene ve Mal Kabul Komisyonu tarafından kabul işlemi yapılarak süreç sonuçlandırılır.",
+        "Yapılan alım yapım işi ise Geçici Kabul ve Kesin Kabul komisyonları tarafından Kabul işlemi yapılarak süreç sonlandırılır."
+       ]
+      },
+      {
+       "bent_no": "f",
+       "metin": "Doğrudan temin ve pazarlık usulü alımlarda Ayniyat Saymanı ve talep sahibi birim yöneticisinin muayene ve mal kabul formu üzerinde ıslak ya da elektronik imzaları yeterlidir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kurumsal kredi kartı ile yapılacak olan doğrudan temin alımlarında “OSTİM kurumsal kart tedarik sistemi” usulleri geçerlidir."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Düzenlenen belgeler (Muayene ve mal kabul formu, karar formu, satın alma talep formu ve varsa ilgili yazışmalar da ilave edilerek) fatura ile birlikte ödenmek üzere Mali İşler Daire Başkanlığına gönderilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "İhale yöntemiyle satın alma",
+   "tam_metin": "(1) 2547 sayılı Yüksek Öğretim Kanununun emredici hükümleri doğrultusunda yapılan mal ve hizmet alımları ile yapım işleri yönetmelikte yazılı ihale usullerinden uygun olanı seçilmek suretiyle yapılır.\n(2) Satın alma talebi ilgili birim tarfından sırasıyla bütçe kontrolü için Mali Hizmetler Daire Başkanı, Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı onaylarına sunulur.\n(3) Öncelikle, tüm bölümler/birimler ihale konusu olabilecek satın alma ihtiyaçlarını ve taleplerini, EBYS üzerinden yaklaşık maliyet bilgisi ile satın alma talebi oluşturarak ve teknik şartnameler ve varsa diğer belgeleride ekine ekleyerek, mal, hizmet ve yapım ihaleleri için Satın Alma Müdürlüğü’ne iletir. Bu aşamada Yaklaşık Maliyet çalışması ile ilgili Satın Alma Müdürlüğünden destek alınabilir.\n(4) Alımla ilgili Teknik Şartnamenin ve diğer dokümanların talep sahibi birim tarafından taleple birlikte varsa ekleri ile birlikte iletilmesi zorunludur.\n(5) Satın Alma Müdürlüğü ihale konusuyla ilgili teknik ve idari şartname, sözleşme tasarısının vb. yer aldığı ihale dokümanlarını hazırlayarak, ihale ile ilgili Vakıf Yükseköğretim Kurumları İhale Yönetmeliği’nde belirlenen işlemleri yapar. Bu arada ihale yetkilisi ihale komisyonunu oluşturur. Daha sonra ihale ile ilgili teklifler görevli personelce ihale günü ve saatinden önce İhale Komisyonu’na teslim eder. Komisyon tarafından sonuçlandırılan ihaleler onay için İhale Yetkilisine gönderilir. İhale Yetkilisi tarafından onaylanan ihaleler için sözleşmeye davet yapılır. Sözleşmeler Hukuk Müşavirliği tarafından da incelenir. Anlaşma sağlanan nihai hali üzerinden imzaya sunulur ve sözleşme ihale yetkilisi ile Yüklenici tarafından imzalanır. Sözleşmelerin bir nüshası satın alma, bir nüshası talep birimi orijinal nüshası da hukuk müşavirliği kayıtlarında saklanır.\n(6) Üniversite tarafından yapılan açık ihaleler Kurumun Web Sitesinde ve yerel gazetede yayınlanır. Basın İlan Kurumu’na bilgi verilir.\n(7) İhale sonrası işlemler (mal ve hizmet teslim alma, yapım işi teslim alma, hakediş işlemleri vs.) ihaleyi talep eden ilgili birimce ve komisyonlarca yürütülür. İlgili tüm birimler hizmet aldıkları süreçlerle ilgili sözleşmeleri incelemek ve takip etmekle yükümlüdür.\n(8) İhale Yetkilisi tarafından iptal edilen ihalelerle ilgili gerekli işlemler İhale Komisyonu tarafından yapılır.\n(9) Toplam 2.312.989,00 (İkiMilyonÜçYüzOnikiBinDokuzYüzSeksenDokuzBin) Türk Lirası (Her yıl TÜFE oranına göre güncellenecek) ve üzeri OSTİM Teknik Üniversitesi Vakıf Yükseköğretim Kurumları İhale Yönetmeliğine uygun olarak Açık İhale Usulu ile gerçekleştirilir. Üniversite gerekli gördüğü durumlarda, işin aciliyeti, yaşanabilecek zaman kaybı maliyetlerini de göz önünde bulundurarak, toplam açık ihale limitlerini de gözetmek suretiyle, en az 3 tedarikçi firmadan teklif almak koşuluyla Doğrudan Temin ya da pazarlık usulü ile de alım yoluna gidebilir.\n(10) Üniversite dilerse açık ihale süreçlerini, anlaşmış olduğu e ihale sunumu yapan kurumlar üzerinden e ihale yöntemi ile de gerçekleştirebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2547 sayılı Yüksek Öğretim Kanununun emredici hükümleri doğrultusunda yapılan mal ve hizmet alımları ile yapım işleri yönetmelikte yazılı ihale usullerinden uygun olanı seçilmek suretiyle yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Satın alma talebi ilgili birim tarfından sırasıyla bütçe kontrolü için Mali Hizmetler Daire Başkanı, Satın Alma Müdürü, Genel Sekreter, Rektör ve Mütevelli Heyeti Başkanı onaylarına sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öncelikle, tüm bölümler/birimler ihale konusu olabilecek satın alma ihtiyaçlarını ve taleplerini, EBYS üzerinden yaklaşık maliyet bilgisi ile satın alma talebi oluşturarak ve teknik şartnameler ve varsa diğer belgeleride ekine ekleyerek, mal, hizmet ve yapım ihaleleri için Satın Alma Müdürlüğü’ne iletir. Bu aşamada Yaklaşık Maliyet çalışması ile ilgili Satın Alma Müdürlüğünden destek alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Alımla ilgili Teknik Şartnamenin ve diğer dokümanların talep sahibi birim tarafından taleple birlikte varsa ekleri ile birlikte iletilmesi zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Satın Alma Müdürlüğü ihale konusuyla ilgili teknik ve idari şartname, sözleşme tasarısının vb. yer aldığı ihale dokümanlarını hazırlayarak, ihale ile ilgili Vakıf Yükseköğretim Kurumları İhale Yönetmeliği’nde belirlenen işlemleri yapar. Bu arada ihale yetkilisi ihale komisyonunu oluşturur. Daha sonra ihale ile ilgili teklifler görevli personelce ihale günü ve saatinden önce İhale Komisyonu’na teslim eder. Komisyon tarafından sonuçlandırılan ihaleler onay için İhale Yetkilisine gönderilir. İhale Yetkilisi tarafından onaylanan ihaleler için sözleşmeye davet yapılır. Sözleşmeler Hukuk Müşavirliği tarafından da incelenir. Anlaşma sağlanan nihai hali üzerinden imzaya sunulur ve sözleşme ihale yetkilisi ile Yüklenici tarafından imzalanır. Sözleşmelerin bir nüshası satın alma, bir nüshası talep birimi orijinal nüshası da hukuk müşavirliği kayıtlarında saklanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Üniversite tarafından yapılan açık ihaleler Kurumun Web Sitesinde ve yerel gazetede yayınlanır. Basın İlan Kurumu’na bilgi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "İhale sonrası işlemler (mal ve hizmet teslim alma, yapım işi teslim alma, hakediş işlemleri vs.) ihaleyi talep eden ilgili birimce ve komisyonlarca yürütülür. İlgili tüm birimler hizmet aldıkları süreçlerle ilgili sözleşmeleri incelemek ve takip etmekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "İhale Yetkilisi tarafından iptal edilen ihalelerle ilgili gerekli işlemler İhale Komisyonu tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Toplam 2.312.989,00 (İkiMilyonÜçYüzOnikiBinDokuzYüzSeksenDokuzBin) Türk Lirası (Her yıl TÜFE oranına göre güncellenecek) ve üzeri OSTİM Teknik Üniversitesi Vakıf Yükseköğretim Kurumları İhale Yönetmeliğine uygun olarak Açık İhale Usulu ile gerçekleştirilir. Üniversite gerekli gördüğü durumlarda, işin aciliyeti, yaşanabilecek zaman kaybı maliyetlerini de göz önünde bulundurarak, toplam açık ihale limitlerini de gözetmek suretiyle, en az 3 tedarikçi firmadan teklif almak koşuluyla Doğrudan Temin ya da pazarlık usulü ile de alım yoluna gidebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Üniversite dilerse açık ihale süreçlerini, anlaşmış olduğu e ihale sunumu yapan kurumlar üzerinden e ihale yöntemi ile de gerçekleştirebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "OSTİM kurumsal kart tedarik sistemi",
+   "tam_metin": "(1) OSTİM tedarik sistemi üzerinden alımlar idari ofisler ve akademik birimlere tanımlanan OSTİM Kurumsal Kart ile yapılır. İki tip alım modeli vardır.\na) IBUY – İnternet üzerinden online kurumsal sanal kart ile yapılan alımlar; İhtiyacı olan birimler tanımlanacak sanal kurumsal kart ile on line satış platformları üzerinden aylık en fazla 500.000 (BeşyüzBin) Türk Lirası’ na kadar tanımlı limitle tedarik edebilirler. Ödemeler internet üzerinden sanal kartla yapılabilir. Kart limitleri her yıl tüfe oranında üst yönetim onayı ile artırılabilir.\nb) Kurumsal kart ile pos üzerinden yapılan alımlar; İhtiyacı olan birimler tanımlanacak aylık en fazla 500.000 (BeşyüzBin) Türk Lirası’na kadar limitli kurumsal kredi kartı ile aciliyet arz eden alımlar olmalıdır. Kart limitleri her yıl tüfe oranında üst yönetim onayı ile artırılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM tedarik sistemi üzerinden alımlar idari ofisler ve akademik birimlere tanımlanan OSTİM Kurumsal Kart ile yapılır. İki tip alım modeli vardır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "IBUY – İnternet üzerinden online kurumsal sanal kart ile yapılan alımlar; İhtiyacı olan birimler tanımlanacak sanal kurumsal kart ile on line satış platformları üzerinden aylık en fazla 500.000 (BeşyüzBin) Türk Lirası’ na kadar tanımlı limitle tedarik edebilirler. Ödemeler internet üzerinden sanal kartla yapılabilir. Kart limitleri her yıl tüfe oranında üst yönetim onayı ile artırılabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kurumsal kart ile pos üzerinden yapılan alımlar; İhtiyacı olan birimler tanımlanacak aylık en fazla 500.000 (BeşyüzBin) Türk Lirası’na kadar limitli kurumsal kredi kartı ile aciliyet arz eden alımlar olmalıdır. Kart limitleri her yıl tüfe oranında üst yönetim onayı ile artırılabilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Kurumsal kart tahsis süreci; Kurumsal kredi kartı tahsis…",
+   "tam_metin": "(1) Kurumsal kart tahsis süreci; Kurumsal kredi kartı tahsis i yetkili kart kullanıcılarına tutanakla yapılır. İlgili tutanaklar Mali İşler Daire Başkanlığı kayıtlarında saklanır. Kartların geri alınması yine tutanakla yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumsal kart tahsis süreci; Kurumsal kredi kartı tahsis i yetkili kart kullanıcılarına tutanakla yapılır. İlgili tutanaklar Mali İşler Daire Başkanlığı kayıtlarında saklanır. Kartların geri alınması yine tutanakla yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Kurumsal kart talep/alım/muhasebe süreçleri; Kurumsal kredi kartı alımları…",
+   "tam_metin": "(1) Kurumsal kart talep/alım/muhasebe süreçleri; Kurumsal kredi kartı alımları ile ilgili talep ve süreçler EBYS üzerinden satin alma süreçlerinde belirtilen iş akışına göre oluşturulur. Tüm alım evrakları (pos, slip, fatura vs.) harcama yapan birim tarafından Satın Alma Müdürlüğü’ ne yönlendirilir. Satın Alma Müdürlüğü ilgili alımı gerekli olması halinde ayniyat saymanlığına yada direk Mali Hizmetler Daire Başkanlığına ödeme için yönlendirir.\n(2) Kurumsal kartla yapılacak alımlarda dikkat edilecek hususlar\na) Kredi kartı ile yapılacak harcamalar tedariği çok acil ve elzem olan ürün ya da hizmetler için yapılmalıdır. Aylara bölünmüş taksitli alım yapılamaz. Yapılan alımlar sadece kurumsal harcamalar için olmalıdır.\nb) Yapılacak alımlar için EBYS talep, onay süreçleri tamamlanmış olmalıdır.\nc) Üniversite yararına olmayan, gereksiz ya da şahsi kullanım amacıyla alım yapıldığının tespiti durumlarında, ilgili personel için soruşturma süreci başlatılacaktır. Kurumsal kredi kartı teslim tutanağında yer alan hükümler aynen geçerlidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumsal kart talep/alım/muhasebe süreçleri; Kurumsal kredi kartı alımları ile ilgili talep ve süreçler EBYS üzerinden satin alma süreçlerinde belirtilen iş akışına göre oluşturulur. Tüm alım evrakları (pos, slip, fatura vs.) harcama yapan birim tarafından Satın Alma Müdürlüğü’ ne yönlendirilir. Satın Alma Müdürlüğü ilgili alımı gerekli olması halinde ayniyat saymanlığına yada direk Mali Hizmetler Daire Başkanlığına ödeme için yönlendirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurumsal kartla yapılacak alımlarda dikkat edilecek hususlar",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kredi kartı ile yapılacak harcamalar tedariği çok acil ve elzem olan ürün ya da hizmetler için yapılmalıdır. Aylara bölünmüş taksitli alım yapılamaz. Yapılan alımlar sadece kurumsal harcamalar için olmalıdır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yapılacak alımlar için EBYS talep, onay süreçleri tamamlanmış olmalıdır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversite yararına olmayan, gereksiz ya da şahsi kullanım amacıyla alım yapıldığının tespiti durumlarında, ilgili personel için soruşturma süreci başlatılacaktır. Kurumsal kredi kartı teslim tutanağında yer alan hükümler aynen geçerlidir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Faturalar ve ödeme süreçleri",
+   "tam_metin": "(1) Faturalar ayniyat saymanlığı tarafından adet ve fiyat kontrolleri yapıldıktan sonra, satın alma müdürlüğüne iletilir.\n(2) İlgili satın alma sorumlusu EBYS Talep onay nüshası, EBYS Karar Formu nüshası ve muayene ve mal kabul formu ile birlikte faturaları tutanakla Mali İşler Daire Başkanlığı yetkilisine teslim eder.\n(3) İlk kez çalışılan tedarikçiler için tedarikçi ticaret sicil kaydı, vergi levha fotokopisi, imza sirküleri nüshaları, tedarikçi ile anlaşılan vade koşulları bilgisi ile birlikte Mali İşler Daire Başkanlığı’ na iletilir.\n(4) Mali İşler Daire Başkanlığı haftalık/ aylık ödeme planları ile Satın Alma Müdürlüğünü bilgilendirir.\n(5) Ön ödeme ya da avans gerektiren durumlarda Satın Alma Müdürlüğü, sözleşmeye bağlı alım ise ilgili imzalı sözleşme nüshası, sözleşmeye bağlı olmayan bir alım ise ön ödeme ile ilgili tedarikçiden proforma fatura temin ederek, ödeme talebiyle birlikte Mali İşler Daire Başkanlığına iletmek zorundadır. İhale süreçlerinde tedarikçilerden teslim alınan teminat mektubu , teminat senedi vb kıymetli evraklar tutanakla Mali İşler Daire Başkanlığına na teslim edilir. Mali işler Daire Başkanlığı ilgili evrakları kilitli kasada saklamak süreleri sonunda tutanakla teslim etmekle yükümlüdür.\n(6) Satın Alma Müdürlüğü bilgisi dışında, EBYS Talebi oluşturulmadan yapılmış olan alımlardan ve faturalardan Satın Alma Müdürlüğü sorumlu değildir. Bu tip durumların tespiti halinde Mütevelli Heyeti Başlkanlığı’na ilgili evraklar ile birlikte konu iletilecek ve yapılacak olan değerlendirmeye göre hareket edilecektir. Teknik şartname hazırlarken dikkat edilmesi gereken bazı hususlar;",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Faturalar ayniyat saymanlığı tarafından adet ve fiyat kontrolleri yapıldıktan sonra, satın alma müdürlüğüne iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İlgili satın alma sorumlusu EBYS Talep onay nüshası, EBYS Karar Formu nüshası ve muayene ve mal kabul formu ile birlikte faturaları tutanakla Mali İşler Daire Başkanlığı yetkilisine teslim eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlk kez çalışılan tedarikçiler için tedarikçi ticaret sicil kaydı, vergi levha fotokopisi, imza sirküleri nüshaları, tedarikçi ile anlaşılan vade koşulları bilgisi ile birlikte Mali İşler Daire Başkanlığı’ na iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Mali İşler Daire Başkanlığı haftalık/ aylık ödeme planları ile Satın Alma Müdürlüğünü bilgilendirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ön ödeme ya da avans gerektiren durumlarda Satın Alma Müdürlüğü, sözleşmeye bağlı alım ise ilgili imzalı sözleşme nüshası, sözleşmeye bağlı olmayan bir alım ise ön ödeme ile ilgili tedarikçiden proforma fatura temin ederek, ödeme talebiyle birlikte Mali İşler Daire Başkanlığına iletmek zorundadır. İhale süreçlerinde tedarikçilerden teslim alınan teminat mektubu , teminat senedi vb kıymetli evraklar tutanakla Mali İşler Daire Başkanlığına na teslim edilir. Mali işler Daire Başkanlığı ilgili evrakları kilitli kasada saklamak süreleri sonunda tutanakla teslim etmekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Satın Alma Müdürlüğü bilgisi dışında, EBYS Talebi oluşturulmadan yapılmış olan alımlardan ve faturalardan Satın Alma Müdürlüğü sorumlu değildir. Bu tip durumların tespiti halinde Mütevelli Heyeti Başlkanlığı’na ilgili evraklar ile birlikte konu iletilecek ve yapılacak olan değerlendirmeye göre hareket edilecektir. Teknik şartname hazırlarken dikkat edilmesi gereken bazı hususlar;",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Teknik şartnamede yer alacak hükümler ve talep edilecek…",
+   "tam_metin": "(1) Teknik şartnamede yer alacak hükümler ve talep edilecek her husus; tereddüde, yanlış anlamaya ve bir isteğin diğeri ile çelişmesine imkan bırakmayacak şekilde, açık ve kesin olmalıdır.\n(2) Teknik şartnameler en az 2 (iki), mümkünse daha fazla üretici firmanın ürününü kapsayacak ve böylece rekabet ortamını yaratacak şekilde hazırlanmalıdır. Teknik şartnamelerde; belli bir marka, model, patent, menşei, kaynak veya ürün tanımlanmamalı ve belirli bir marka veya modele veya belirli bir firmaya yönelik özellik ve tanımlamalara yer verilmemelidir. Ancak, ulusal ve/veya uluslararası teknik standartların bulunmaması ya da teknik özelliklerin belirlenmesinin mümkün olmaması veya birimde var olan bir cihazın parça veya parçalarının istenilmesi hallerinde \"veya dengi\" ifadesine yer verilmek şartıyla marka veya model belirtilebilir.\n(3) Yedek parça alımlarında parçayı tanımlama ve asıl ürüne entegresi konusunda tereddütler yaşanmaması için, yedek parça alımlarında, ihale konusu işin tanımının yapılabilmesi için, yedek parçasına ihtiyaç duyulan ana malın marka ve modeli belirtilerek teknik şartname düzenlenebilecektir.\n(4) Teknik şartname, istenen malzemeyi çok değişik kalite seviyelerinde tanımlayan ve/veya malzeme kalitesini düşürecek serbestlik verici hükümler taşımamalıdır.\n(5) Teknik şartnamesi hazırlanacak malzemeden beklenen performans, çalışma şartları, kullanım yeri ve amacı açıkça belirtilerek fonksiyonel istekler yazılmalı; varsa malzemenin birlikte kullanılacağı diğer cihazlar/elemanlar ile uyumlu çalışması isteğine de yer verilmelidir.\n(6) Teknik şartnamede sayılar ile ifade edilen teknik kriterlere tolerans verilmelidir. Tolerans; “en az...”,”en çok...””veya” “+/-...” şeklinde, o özelliğin gerektirdiği hassasiyeti sağlayacak miktar tespit edilerek verilmelidir.\n(7) Teknik şartnamelerde ölçü birimleri için Uluslararası Ölçü Birimleri Sistemine uygun birimler kullanılmalıdır\n(8) Teknik Şartnamede istenilen özellikler maddeler halinde numaralandırılarak veya tablo halinde belirtilmelidir.\n(9) Varsa; temin edilecek araç, malzeme ve teçhizat ile birlikte istenecek yedek parça ve sarf malzemesi, test ve kalibrasyon cihazı, bakım set ve avadanlığı, doküman (kullanma kılavuzu, yedek parça kataloğu, bakım talimatı, v.b) ile ilgili hususlar teknik şartnameye dahil edilmeli, bu tür malzeme, cihaz ve dokümanın miktarı belirtilmelidir.\n(10) Çevre şartlarından etkilenebilecek malzeme için (elektronik, optik ve elektro optik cihazlar, araç, teçhizat, vb.) çevre şartları ile ilgili istekler bunların hangi şartlarda muayene edileceği hususu ile birlikte teknik şartnamelere yazılmalıdır. Çevre ile ilgili istekler; malzemenin kullanım yerine göre, sıcaklık, basınç, rutubet, buz, kar, yağmur, rüzgar, su ve tuz serpintisi, şok ve ivme, titreşim gürültü, toz, kum, mikroorganizma, radyasyon, elektrik, manyetik ve elektromanyetik etkiler, kimyevi maddeler, vb çevre koşullarından etkilenmeleri gibi isteklerden kullanım yerinde maruz kalabileceği çevre şartlarını kapsar.\n(11) Temin edilecek malzeme ve/veya sistemi kullanacak personele verilmesi gerekli olabilecek teknik içerikli eğitimler ile ilgili hükümler teknik şartnamede belirlendiği şekilde ihale dokümanında belirtilmelidir.\n(12) Kalite güvence sistemi belgesi ve ürün kalite belgesi hususları belirtilmelidir.\n(13) Cihaz alımlarında en az iki yıl garanti şartı konulmalıdır. İki yıldan fazla garanti istenildiği takdirde ayrıca bildirilmelidir. Cihazlarla ilgili 10 yıl yedek parça garantisi istenilmelidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Teknik şartnamede yer alacak hükümler ve talep edilecek her husus; tereddüde, yanlış anlamaya ve bir isteğin diğeri ile çelişmesine imkan bırakmayacak şekilde, açık ve kesin olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Teknik şartnameler en az 2 (iki), mümkünse daha fazla üretici firmanın ürününü kapsayacak ve böylece rekabet ortamını yaratacak şekilde hazırlanmalıdır. Teknik şartnamelerde; belli bir marka, model, patent, menşei, kaynak veya ürün tanımlanmamalı ve belirli bir marka veya modele veya belirli bir firmaya yönelik özellik ve tanımlamalara yer verilmemelidir. Ancak, ulusal ve/veya uluslararası teknik standartların bulunmaması ya da teknik özelliklerin belirlenmesinin mümkün olmaması veya birimde var olan bir cihazın parça veya parçalarının istenilmesi hallerinde \"veya dengi\" ifadesine yer verilmek şartıyla marka veya model belirtilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yedek parça alımlarında parçayı tanımlama ve asıl ürüne entegresi konusunda tereddütler yaşanmaması için, yedek parça alımlarında, ihale konusu işin tanımının yapılabilmesi için, yedek parçasına ihtiyaç duyulan ana malın marka ve modeli belirtilerek teknik şartname düzenlenebilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Teknik şartname, istenen malzemeyi çok değişik kalite seviyelerinde tanımlayan ve/veya malzeme kalitesini düşürecek serbestlik verici hükümler taşımamalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Teknik şartnamesi hazırlanacak malzemeden beklenen performans, çalışma şartları, kullanım yeri ve amacı açıkça belirtilerek fonksiyonel istekler yazılmalı; varsa malzemenin birlikte kullanılacağı diğer cihazlar/elemanlar ile uyumlu çalışması isteğine de yer verilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Teknik şartnamede sayılar ile ifade edilen teknik kriterlere tolerans verilmelidir. Tolerans; “en az...”,”en çok...””veya” “+/-...” şeklinde, o özelliğin gerektirdiği hassasiyeti sağlayacak miktar tespit edilerek verilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Teknik şartnamelerde ölçü birimleri için Uluslararası Ölçü Birimleri Sistemine uygun birimler kullanılmalıdır",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Teknik Şartnamede istenilen özellikler maddeler halinde numaralandırılarak veya tablo halinde belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Varsa; temin edilecek araç, malzeme ve teçhizat ile birlikte istenecek yedek parça ve sarf malzemesi, test ve kalibrasyon cihazı, bakım set ve avadanlığı, doküman (kullanma kılavuzu, yedek parça kataloğu, bakım talimatı, v.b) ile ilgili hususlar teknik şartnameye dahil edilmeli, bu tür malzeme, cihaz ve dokümanın miktarı belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Çevre şartlarından etkilenebilecek malzeme için (elektronik, optik ve elektro optik cihazlar, araç, teçhizat, vb.) çevre şartları ile ilgili istekler bunların hangi şartlarda muayene edileceği hususu ile birlikte teknik şartnamelere yazılmalıdır. Çevre ile ilgili istekler; malzemenin kullanım yerine göre, sıcaklık, basınç, rutubet, buz, kar, yağmur, rüzgar, su ve tuz serpintisi, şok ve ivme, titreşim gürültü, toz, kum, mikroorganizma, radyasyon, elektrik, manyetik ve elektromanyetik etkiler, kimyevi maddeler, vb çevre koşullarından etkilenmeleri gibi isteklerden kullanım yerinde maruz kalabileceği çevre şartlarını kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Temin edilecek malzeme ve/veya sistemi kullanacak personele verilmesi gerekli olabilecek teknik içerikli eğitimler ile ilgili hükümler teknik şartnamede belirlendiği şekilde ihale dokümanında belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Kalite güvence sistemi belgesi ve ürün kalite belgesi hususları belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Cihaz alımlarında en az iki yıl garanti şartı konulmalıdır. İki yıldan fazla garanti istenildiği takdirde ayrıca bildirilmelidir. Cihazlarla ilgili 10 yıl yedek parça garantisi istenilmelidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar, Mütevelli Heyetin onayı ile yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, Mütevelli Heyetin onayı ile yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:satin_alma_usul_ve_esaslari_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esaslar hükümlerini, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar hükümlerini, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 16.09.2024 135 Kabul Edildiği Mütevelli Heyeti Toplantısının Tarihi Sayısı 14.11.2024 79"
+}

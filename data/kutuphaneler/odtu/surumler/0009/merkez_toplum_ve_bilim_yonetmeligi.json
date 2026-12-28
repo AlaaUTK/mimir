@@ -1,0 +1,437 @@
+{
+ "mevzuat_id": "mevzuat:merkez_toplum_ve_bilim_yonetmeligi",
+ "ad": "ODTÜ Toplum ve Bilim Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Toplum ve Bilim Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_toplum_ve_bilim_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2006-06-07",
+ "kaynak_dosya": "033 TOPLUM VE BİLİM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ (RG 07.06.2006).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesine bağlı olarak kurulan, Orta Doğu Teknik Üniversitesi Toplum ve Bilim Uygulama ve Araştırma Merkezinin teşkilat, yönetim, çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesine bağlı olarak kurulan, Orta Doğu Teknik Üniversitesi Toplum ve Bilim Uygulama ve Araştırma Merkezinin teşkilat, yönetim, çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik; Orta Doğu Teknik Üniversitesine bağlı olarak kurulan, Orta Doğu Teknik Üniversitesi Toplum ve Bilim Uygulama ve Araştırma Merkezinin teşkilatına, faaliyet alanlarına, organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; Orta Doğu Teknik Üniversitesine bağlı olarak kurulan, Orta Doğu Teknik Üniversitesi Toplum ve Bilim Uygulama ve Araştırma Merkezinin teşkilatına, faaliyet alanlarına, organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik; 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) ODTÜ: Orta Doğu Teknik Üniversitesini,\nb) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nc) Merkez: Orta Doğu Teknik Üniversitesi Toplum ve Bilim Uygulama ve Araştırma Merkezini,\nç) Merkez Müdürü: Merkezin Müdürünü,\nd) Merkez Yönetim Kurulu: Merkezin Yönetim Kurulunu,\ne) Merkez Danışma Kurulu: Merkezin Danışma Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ODTÜ: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez: Orta Doğu Teknik Üniversitesi Toplum ve Bilim Uygulama ve Araştırma Merkezini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkez Müdürü: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkez Danışma Kurulu: Merkezin Danışma Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amacı ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amacı",
+   "tam_metin": "(1) Merkezin amacı şunlardır:\na) Toplumda bilimsel farkındalık düzeyini artırmak üzere araştırma yapmak,\nb) Toplumun bilimsel ve teknolojik konulara olan ilgisini yükseltmek,\nc) Topluma bilimi sevdirmek ve bilimin gündelik yaşamda kullanımını artırmak,\nç) İlköğretimden başlayarak toplumun her katmanında bilimsel yaklaşım ve araştırma, yaratıcılık ve analiz yeteneğini geliştirmeyi özendirmek üzere faaliyetlerde bulunmak,\nd) Toplum ve bilim arasındaki bağları güçlendirmek,\ne) Üniversitelerin topluma yönelik faaliyetlerini artırmak ve bu tür faaliyetleri özendirmek,\nf) Bilimin toplum ile ilgili araştırma faaliyetlerini, toplumun bilimsel araştırma faaliyetlerine olan ilgisini artırmaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amacı şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Toplumda bilimsel farkındalık düzeyini artırmak üzere araştırma yapmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Toplumun bilimsel ve teknolojik konulara olan ilgisini yükseltmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Topluma bilimi sevdirmek ve bilimin gündelik yaşamda kullanımını artırmak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlköğretimden başlayarak toplumun her katmanında bilimsel yaklaşım ve araştırma, yaratıcılık ve analiz yeteneğini geliştirmeyi özendirmek üzere faaliyetlerde bulunmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Toplum ve bilim arasındaki bağları güçlendirmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversitelerin topluma yönelik faaliyetlerini artırmak ve bu tür faaliyetleri özendirmek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bilimin toplum ile ilgili araştırma faaliyetlerini, toplumun bilimsel araştırma faaliyetlerine olan ilgisini artırmaktır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amacı ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Merkezin faaliyetleri",
+   "tam_metin": "(1) Merkez amaçları doğrultusunda aşağıdaki faaliyetleri yürütür:\na) Ulusal ve uluslararası düzeyde toplum ve bilim ile ilgili kurslar, konferanslar, seminerler, yarışmalar, kongreler, sempozyumlar düzenlemek, ödüller vermek,\nb) Topluma bilimi sevdirmek için yerinde eğitim, uzaktan eğitim, Üniversitede eğitim ve benzeri faaliyetleri tasarlamak ve uygulamak,\nc) Bilimin gelişimi ve bugünkü konumunu toplumun kavraması için Bilim ve Teknoloji Müzesi aracılığı ile bilime dokunma içerikli faaliyetler düzenlemek, bu faaliyetlerde kullanılmak üzere deney ve düzenekler tasarlamak,\nç) Üniversite mensuplarının araştırma yaptığı konularda toplumsal fayda ve farkındalık üretecek faaliyetlerine destek olmak,\nd) Öğrencilerin bilimsel konularda tecrübelerini artırmaları için uygun fırsatlar oluşturmak,\ne) Merkezin amaçları doğrultusunda ulusal ve uluslararası kuruluşlarla işbirliği yapmak,\nf) Kamu ve özel teşebbüse ihtiyaç duydukları alanlarda araştırma, inceleme, danışmanlık ve benzeri çalışmalar yapmak,\ng) Bilimsel görüş vermek, rapor hazırlamak ve amaçları doğrultusunda ulusal ve uluslararası projeler geliştirmek,\nğ) Yetkili kurullarca istenen Merkez amaçlarına uygun diğer çalışmaları yapmak,\nh) Gerektiğinde üniversite öğrencilerinin Merkezin amaçlarına uygun toplum ve bilim içerikli faaliyetlerini desteklemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez amaçları doğrultusunda aşağıdaki faaliyetleri yürütür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ulusal ve uluslararası düzeyde toplum ve bilim ile ilgili kurslar, konferanslar, seminerler, yarışmalar, kongreler, sempozyumlar düzenlemek, ödüller vermek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Topluma bilimi sevdirmek için yerinde eğitim, uzaktan eğitim, Üniversitede eğitim ve benzeri faaliyetleri tasarlamak ve uygulamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bilimin gelişimi ve bugünkü konumunu toplumun kavraması için Bilim ve Teknoloji Müzesi aracılığı ile bilime dokunma içerikli faaliyetler düzenlemek, bu faaliyetlerde kullanılmak üzere deney ve düzenekler tasarlamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite mensuplarının araştırma yaptığı konularda toplumsal fayda ve farkındalık üretecek faaliyetlerine destek olmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencilerin bilimsel konularda tecrübelerini artırmaları için uygun fırsatlar oluşturmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkezin amaçları doğrultusunda ulusal ve uluslararası kuruluşlarla işbirliği yapmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kamu ve özel teşebbüse ihtiyaç duydukları alanlarda araştırma, inceleme, danışmanlık ve benzeri çalışmalar yapmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilimsel görüş vermek, rapor hazırlamak ve amaçları doğrultusunda ulusal ve uluslararası projeler geliştirmek,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yetkili kurullarca istenen Merkez amaçlarına uygun diğer çalışmaları yapmak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Gerektiğinde üniversite öğrencilerinin Merkezin amaçlarına uygun toplum ve bilim içerikli faaliyetlerini desteklemek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkezin organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Merkez Müdürü,\nb) Merkez Yönetim Kurulu,\nc) Merkez Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez Müdürü,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez Yönetim Kurulu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Merkez müdürü ve yardımcısı",
+   "tam_metin": "(1) Merkez Müdürü; ODTÜ’deki fakültelerin öğretim üyeleri arasından Rektör tarafından üç yıllığına görevlendirilir. Süresi sona eren Merkez Müdürü tekrar görevlendirilebilir. Merkezde; ODTÜ’nde alanında uzman öğretim elemanlarından bir veya daha fazla kişi merkez müdür yardımcısı olarak görevlendirilir. Merkez Müdürü görevi başında olmadığı zaman merkez müdür yardımcılarından birini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir Merkez Müdürü görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Müdürü; ODTÜ’deki fakültelerin öğretim üyeleri arasından Rektör tarafından üç yıllığına görevlendirilir. Süresi sona eren Merkez Müdürü tekrar görevlendirilebilir. Merkezde; ODTÜ’nde alanında uzman öğretim elemanlarından bir veya daha fazla kişi merkez müdür yardımcısı olarak görevlendirilir. Merkez Müdürü görevi başında olmadığı zaman merkez müdür yardımcılarından birini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir Merkez Müdürü görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Merkez müdürünün görevleri",
+   "tam_metin": "(1) Merkez Müdürünün görevleri şunlardır:\na) Merkezi temsil ve Yönetim Kuruluna başkanlık etmek,\nb) Yönetim Kurulu kararlarını uygulamak,\nc) Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak,\nç) Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Müdürünün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil ve Yönetim Kuruluna başkanlık etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu kararlarını uygulamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Merkez yönetim kurulu",
+   "tam_metin": "(1) (Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Merkez Müdürü ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan tüm Fakülte Dekanları, Enstitü Müdürleri ile Yabancı Diller Yüksekokulu Müdürü tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.\n(2) Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Merkez Müdürü ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan tüm Fakülte Dekanları, Enstitü Müdürleri ile Yabancı Diller Yüksekokulu Müdürü tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Merkez yönetim kurulunun görevleri",
+   "tam_metin": "(1) Merkez Yönetim Kurulunun görevleri şunlardır:\na) Merkezin araştırma ve uygulama faaliyetlerini gözden geçirerek merkezin çalışma alanını ilgilendiren konularda kararlar almak,\nb) Merkez Müdürünün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek; sunulan raporu değerlendirmek,\nc) Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içi ve yurt dışı kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek,\nç) Merkez Müdürünün daveti üzerine her ay, işin gerekli kıldığı hallerde ise daha sık toplanmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin araştırma ve uygulama faaliyetlerini gözden geçirerek merkezin çalışma alanını ilgilendiren konularda kararlar almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez Müdürünün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek; sunulan raporu değerlendirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içi ve yurt dışı kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkez Müdürünün daveti üzerine her ay, işin gerekli kıldığı hallerde ise daha sık toplanmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Merkez danışma kurulu",
+   "tam_metin": "(1) Merkez Danışma Kurulu; Merkez Yönetim Kurulunun ihtiyaç duyduğu alanlarda ve konularda öneri ve düşüncelerini almak amacıyla, aşağıdaki grupların belirlenen temsilcilerinden oluşur:\na) Üniversitede Merkez faaliyetleri konusunda birikimi olan öğretim üyeleri,\nb) Konu ile ilgili kamu kuruluşlarının ilgili temsilcileri,\nc) Toplum ve bilim ile ilgili sivil toplum kuruluşlarının temsilcileri,\nç) Toplum ve bilim ile ilgilenen diğer kuruluşların temsilcileri.\n(2) Merkez Yönetim Kurulu üyeleri Merkez Danışma Kurulunun doğal üyeleridir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Danışma Kurulu; Merkez Yönetim Kurulunun ihtiyaç duyduğu alanlarda ve konularda öneri ve düşüncelerini almak amacıyla, aşağıdaki grupların belirlenen temsilcilerinden oluşur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitede Merkez faaliyetleri konusunda birikimi olan öğretim üyeleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Konu ile ilgili kamu kuruluşlarının ilgili temsilcileri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Toplum ve bilim ile ilgili sivil toplum kuruluşlarının temsilcileri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Toplum ve bilim ile ilgilenen diğer kuruluşların temsilcileri."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez Yönetim Kurulu üyeleri Merkez Danışma Kurulunun doğal üyeleridir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Merkez danışma kurulunun görevleri",
+   "tam_metin": "(1) Merkez Danışma Kurulunun görevleri şunlardır:\na) Merkez Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek,\nb) Araştırma ve uygulama çalışmaları konusunda önerilerde bulunmak,\nc) Yapılan ve yürütülen çalışmaları değerlendirmek,\nç) Yılda en az bir defa toplanarak Merkezin çalışmaları hakkında değerlendirmeler yapmak, yeni çalışmalar konusunda görüş ve önerilerini Merkez Yönetim Kuruluna bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Danışma Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Araştırma ve uygulama çalışmaları konusunda önerilerde bulunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yapılan ve yürütülen çalışmaları değerlendirmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yılda en az bir defa toplanarak Merkezin çalışmaları hakkında değerlendirmeler yapmak, yeni çalışmalar konusunda görüş ve önerilerini Merkez Yönetim Kuruluna bildirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Personel ihtiyacı",
+   "tam_metin": "(1) Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesi uyarınca Rektör tarafından görevlendirilecek personel tarafından karşılanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesi uyarınca Rektör tarafından görevlendirilecek personel tarafından karşılanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "İta amiri",
+   "tam_metin": "(1) Merkezin ita amiri Rektördür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin ita amiri Rektördür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_toplum_ve_bilim_yonetmeligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

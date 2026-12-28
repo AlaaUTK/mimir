@@ -1,0 +1,2272 @@
+{
+  "tarih": "27.12.2026 15:20",
+  "surum": "1.0.0",
+  "model": "qwen3.8-flash-next",
+  "tekrar": 3,
+  "dusunen_adimlar": [],
+  "kapatilan_elle_bag": 35,
+  "kaynak": "docs/odtu_soru_seti.json",
+  "kume": "gelistirme",
+  "onaysiz": 0,
+  "kosul": {
+    "model": "qwen3.8-flash-next",
+    "surum": "0009",
+    "kutuphane": "odtu",
+    "kod": "436d88e3fedf7f4a",
+    "kume": "gelistirme",
+    "tekrar": 3,
+    "kapatilan_elle_bag": 35,
+    "soru_seti": "docs/odtu_soru_seti.json"
+  },
+  "arama": {
+    "ozet": {
+      "n": 36,
+      "hit1": 27,
+      "hit3": 33,
+      "hit6": 33,
+      "mrr": 0.819,
+      "ms": [
+        3823,
+        994,
+        387,
+        1986,
+        370,
+        385,
+        2176,
+        437,
+        473,
+        1900,
+        329,
+        484,
+        1129,
+        357,
+        338,
+        1560,
+        378,
+        348,
+        1875,
+        407,
+        422,
+        1402,
+        359,
+        345,
+        1504,
+        434,
+        347,
+        1822,
+        350,
+        403,
+        1658,
+        349,
+        347,
+        1605,
+        415,
+        345
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TA1",
+        "soru": "Bir lisans öğrencisi aynı yarıyılda kaç dersten çekilebilir?",
+        "beklenen": [
+          "madde:odtu_lisans_m24"
+        ],
+        "sira": 1,
+        "ms": 3823,
+        "ilk3": [
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m19",
+          "madde:odtu_yandal_m14"
+        ],
+        "ilk6": [
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m19",
+          "madde:odtu_yandal_m14",
+          "madde:odtu_cift_anadal_m13",
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_m44"
+        ],
+        "token": 11628
+      },
+      {
+        "kod": "TA1",
+        "soru": "Bir lisans öğrencisi aynı yarıyılda kaç dersten çekilebilir?",
+        "beklenen": [
+          "madde:odtu_lisans_m24"
+        ],
+        "sira": 1,
+        "ms": 994,
+        "ilk3": [
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m19",
+          "madde:odtu_yandal_m14"
+        ],
+        "ilk6": [
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m19",
+          "madde:odtu_yandal_m14",
+          "madde:odtu_cift_anadal_m13",
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_m44"
+        ],
+        "token": 11577
+      },
+      {
+        "kod": "TA1",
+        "soru": "Bir lisans öğrencisi aynı yarıyılda kaç dersten çekilebilir?",
+        "beklenen": [
+          "madde:odtu_lisans_m24"
+        ],
+        "sira": 1,
+        "ms": 387,
+        "ilk3": [
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m19",
+          "madde:odtu_yandal_m14"
+        ],
+        "ilk6": [
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m19",
+          "madde:odtu_yandal_m14",
+          "madde:odtu_cift_anadal_m13",
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_m44"
+        ],
+        "token": 11577
+      },
+      {
+        "kod": "TA2",
+        "soru": "Lisans öğrencisi okulu bir defada ve toplamda en fazla kaç yarıyıl dondurabilir?",
+        "beklenen": [
+          "madde:odtu_lisans_m38"
+        ],
+        "sira": 3,
+        "ms": 1986,
+        "ilk3": [
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_ortak_program_m20",
+          "madde:odtu_lisans_m38"
+        ],
+        "ilk6": [
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_ortak_program_m20",
+          "madde:odtu_lisans_m38",
+          "madde:odtu_lisansustu_m52",
+          "madde:odtu_myo_m37",
+          "madde:kanun_2547_m44"
+        ],
+        "token": 12732
+      },
+      {
+        "kod": "TA2",
+        "soru": "Lisans öğrencisi okulu bir defada ve toplamda en fazla kaç yarıyıl dondurabilir?",
+        "beklenen": [
+          "madde:odtu_lisans_m38"
+        ],
+        "sira": 3,
+        "ms": 370,
+        "ilk3": [
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_ortak_program_m20",
+          "madde:odtu_lisans_m38"
+        ],
+        "ilk6": [
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_ortak_program_m20",
+          "madde:odtu_lisans_m38",
+          "madde:odtu_lisansustu_m52",
+          "madde:odtu_myo_m37",
+          "madde:kanun_2547_m44"
+        ],
+        "token": 12673
+      },
+      {
+        "kod": "TA2",
+        "soru": "Lisans öğrencisi okulu bir defada ve toplamda en fazla kaç yarıyıl dondurabilir?",
+        "beklenen": [
+          "madde:odtu_lisans_m38"
+        ],
+        "sira": 3,
+        "ms": 385,
+        "ilk3": [
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_ortak_program_m20",
+          "madde:odtu_lisans_m38"
+        ],
+        "ilk6": [
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_ortak_program_m20",
+          "madde:odtu_lisans_m38",
+          "madde:odtu_lisansustu_m52",
+          "madde:odtu_myo_m37",
+          "madde:kanun_2547_m44"
+        ],
+        "token": 12673
+      },
+      {
+        "kod": "TA5",
+        "soru": "Ankara kampüsünde İngilizce hazırlıkta derslere devam zorunluluğu en az yüzde kaç?",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m10"
+        ],
+        "sira": 1,
+        "ms": 2176,
+        "ilk3": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:yok_yabanci_dil_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:yok_yabanci_dil_m4",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m49",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m1"
+        ],
+        "token": 16033
+      },
+      {
+        "kod": "TA5",
+        "soru": "Ankara kampüsünde İngilizce hazırlıkta derslere devam zorunluluğu en az yüzde kaç?",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m10"
+        ],
+        "sira": 1,
+        "ms": 437,
+        "ilk3": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:yok_yabanci_dil_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:yok_yabanci_dil_m4",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m49",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m1"
+        ],
+        "token": 15969
+      },
+      {
+        "kod": "TA5",
+        "soru": "Ankara kampüsünde İngilizce hazırlıkta derslere devam zorunluluğu en az yüzde kaç?",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m10"
+        ],
+        "sira": 1,
+        "ms": 473,
+        "ilk3": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:yok_yabanci_dil_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:yok_yabanci_dil_m4",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m49",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m1"
+        ],
+        "token": 15969
+      },
+      {
+        "kod": "TA7",
+        "soru": "Doktora yeterlik sınavı yılın hangi aylarında yapılır?",
+        "beklenen": [
+          "madde:odtu_lisansustu_m42"
+        ],
+        "sira": 1,
+        "ms": 1900,
+        "ilk3": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:odtu_sosyal_bilimler_enstitusu_7592_af_uygulama_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:odtu_sosyal_bilimler_enstitusu_7592_af_uygulama_m4",
+          "madde:odtu_fen_bilimleri_enstitusu_7592_af_uygulama_m4",
+          "madde:odtu_enformatik_enstitusu_7592_af_uygulama_m5",
+          "madde:yok_docentlik_yonetmeligi_m4"
+        ],
+        "token": 12599
+      },
+      {
+        "kod": "TA7",
+        "soru": "Doktora yeterlik sınavı yılın hangi aylarında yapılır?",
+        "beklenen": [
+          "madde:odtu_lisansustu_m42"
+        ],
+        "sira": 1,
+        "ms": 329,
+        "ilk3": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:odtu_sosyal_bilimler_enstitusu_7592_af_uygulama_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:odtu_sosyal_bilimler_enstitusu_7592_af_uygulama_m4",
+          "madde:odtu_fen_bilimleri_enstitusu_7592_af_uygulama_m4",
+          "madde:odtu_enformatik_enstitusu_7592_af_uygulama_m5",
+          "madde:yok_docentlik_yonetmeligi_m4"
+        ],
+        "token": 12547
+      },
+      {
+        "kod": "TA7",
+        "soru": "Doktora yeterlik sınavı yılın hangi aylarında yapılır?",
+        "beklenen": [
+          "madde:odtu_lisansustu_m42"
+        ],
+        "sira": 1,
+        "ms": 484,
+        "ilk3": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:odtu_sosyal_bilimler_enstitusu_7592_af_uygulama_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:odtu_sosyal_bilimler_enstitusu_7592_af_uygulama_m4",
+          "madde:odtu_fen_bilimleri_enstitusu_7592_af_uygulama_m4",
+          "madde:odtu_enformatik_enstitusu_7592_af_uygulama_m5",
+          "madde:yok_docentlik_yonetmeligi_m4"
+        ],
+        "token": 12547
+      },
+      {
+        "kod": "TA11",
+        "soru": "Kuzey Kıbrıs Kampusunda yeni bir öğrenci topluluğu için ne zaman ve nereye başvurulur?",
+        "beklenen": [
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3"
+        ],
+        "sira": null,
+        "ms": 1129,
+        "ilk3": [
+          "madde:kkk_7592_af_uygulama_esaslari_m3",
+          "madde:odtu_lu_yurtdisi_m15",
+          "madde:kkk_lisansustu_ogrenci_asistanlik_bursu_m3"
+        ],
+        "ilk6": [
+          "madde:kkk_7592_af_uygulama_esaslari_m3",
+          "madde:odtu_lu_yurtdisi_m15",
+          "madde:kkk_lisansustu_ogrenci_asistanlik_bursu_m3",
+          "madde:odtu_lisans_yurtdisi_m14",
+          "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m1",
+          "madde:odtu_lisans_m43"
+        ],
+        "token": 6825
+      },
+      {
+        "kod": "TA11",
+        "soru": "Kuzey Kıbrıs Kampusunda yeni bir öğrenci topluluğu için ne zaman ve nereye başvurulur?",
+        "beklenen": [
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3"
+        ],
+        "sira": null,
+        "ms": 357,
+        "ilk3": [
+          "madde:kkk_7592_af_uygulama_esaslari_m3",
+          "madde:kkk_lisansustu_ogrenci_asistanlik_bursu_m3",
+          "madde:odtu_lu_yurtdisi_m15"
+        ],
+        "ilk6": [
+          "madde:kkk_7592_af_uygulama_esaslari_m3",
+          "madde:kkk_lisansustu_ogrenci_asistanlik_bursu_m3",
+          "madde:odtu_lu_yurtdisi_m15",
+          "madde:odtu_lisans_yurtdisi_m14",
+          "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m1",
+          "madde:odtu_lisans_m43"
+        ],
+        "token": 6763
+      },
+      {
+        "kod": "TA11",
+        "soru": "Kuzey Kıbrıs Kampusunda yeni bir öğrenci topluluğu için ne zaman ve nereye başvurulur?",
+        "beklenen": [
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3"
+        ],
+        "sira": null,
+        "ms": 338,
+        "ilk3": [
+          "madde:kkk_7592_af_uygulama_esaslari_m3",
+          "madde:kkk_lisansustu_ogrenci_asistanlik_bursu_m3",
+          "madde:odtu_lu_yurtdisi_m15"
+        ],
+        "ilk6": [
+          "madde:kkk_7592_af_uygulama_esaslari_m3",
+          "madde:kkk_lisansustu_ogrenci_asistanlik_bursu_m3",
+          "madde:odtu_lu_yurtdisi_m15",
+          "madde:odtu_lisans_yurtdisi_m14",
+          "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m1",
+          "madde:odtu_lisans_m43"
+        ],
+        "token": 6763
+      },
+      {
+        "kod": "TA13",
+        "soru": "Mimarlık Fakültesi Dekanlığında kaç kısmi zamanlı öğrenci çalıştırılabilir?",
+        "beklenen": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1"
+        ],
+        "sira": 1,
+        "ms": 1560,
+        "ilk3": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:kanun_2547_m16"
+        ],
+        "ilk6": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:kanun_2547_m16",
+          "madde:yok_universitelerde_akademik_teskilat_m8",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m5",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m6"
+        ],
+        "token": 9921
+      },
+      {
+        "kod": "TA13",
+        "soru": "Mimarlık Fakültesi Dekanlığında kaç kısmi zamanlı öğrenci çalıştırılabilir?",
+        "beklenen": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1"
+        ],
+        "sira": 1,
+        "ms": 378,
+        "ilk3": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:kanun_2547_m16"
+        ],
+        "ilk6": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:kanun_2547_m16",
+          "madde:yok_universitelerde_akademik_teskilat_m8",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m5",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m6"
+        ],
+        "token": 9864
+      },
+      {
+        "kod": "TA13",
+        "soru": "Mimarlık Fakültesi Dekanlığında kaç kısmi zamanlı öğrenci çalıştırılabilir?",
+        "beklenen": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1"
+        ],
+        "sira": 1,
+        "ms": 348,
+        "ilk3": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:kanun_2547_m16"
+        ],
+        "ilk6": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:kanun_2547_m16",
+          "madde:yok_universitelerde_akademik_teskilat_m8",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m5",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m6"
+        ],
+        "token": 9864
+      },
+      {
+        "kod": "TA14",
+        "soru": "Hazırlık okuyan bir öğrenci Ankara'daki yurtlarda en fazla kaç yıl kalabilir?",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "sira": 2,
+        "ms": 1875,
+        "ilk3": [
+          "madde:kkk_yurtlar_yonetmeligi_m11",
+          "madde:odtu_yurtlar_yonetmeligi_m11",
+          "madde:odtu_temel_ingilizce_m8"
+        ],
+        "ilk6": [
+          "madde:kkk_yurtlar_yonetmeligi_m11",
+          "madde:odtu_yurtlar_yonetmeligi_m11",
+          "madde:odtu_temel_ingilizce_m8",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m44",
+          "madde:odtu_lisans_m6"
+        ],
+        "token": 12327
+      },
+      {
+        "kod": "TA14",
+        "soru": "Hazırlık okuyan bir öğrenci Ankara'daki yurtlarda en fazla kaç yıl kalabilir?",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "sira": 2,
+        "ms": 407,
+        "ilk3": [
+          "madde:kkk_yurtlar_yonetmeligi_m11",
+          "madde:odtu_yurtlar_yonetmeligi_m11",
+          "madde:odtu_temel_ingilizce_m8"
+        ],
+        "ilk6": [
+          "madde:kkk_yurtlar_yonetmeligi_m11",
+          "madde:odtu_yurtlar_yonetmeligi_m11",
+          "madde:odtu_temel_ingilizce_m8",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m44",
+          "madde:odtu_lisans_m6"
+        ],
+        "token": 12270
+      },
+      {
+        "kod": "TA14",
+        "soru": "Hazırlık okuyan bir öğrenci Ankara'daki yurtlarda en fazla kaç yıl kalabilir?",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "sira": 2,
+        "ms": 422,
+        "ilk3": [
+          "madde:kkk_yurtlar_yonetmeligi_m11",
+          "madde:odtu_yurtlar_yonetmeligi_m11",
+          "madde:odtu_temel_ingilizce_m8"
+        ],
+        "ilk6": [
+          "madde:kkk_yurtlar_yonetmeligi_m11",
+          "madde:odtu_yurtlar_yonetmeligi_m11",
+          "madde:odtu_temel_ingilizce_m8",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m44",
+          "madde:odtu_lisans_m6"
+        ],
+        "token": 12270
+      },
+      {
+        "kod": "TA16",
+        "soru": "Hazırlık kavşağı ile Kolej kavşağı arasında hız sınırı kaç?",
+        "beklenen": [
+          "madde:odtu_kampus_trafik_kurallari_m2"
+        ],
+        "sira": 1,
+        "ms": 1402,
+        "ilk3": [
+          "madde:odtu_kampus_trafik_kurallari_m2",
+          "madde:odtu_kampus_trafik_kurallari_m1",
+          "madde:kanun_2918_m3"
+        ],
+        "ilk6": [
+          "madde:odtu_kampus_trafik_kurallari_m2",
+          "madde:odtu_kampus_trafik_kurallari_m1",
+          "madde:kanun_2918_m3",
+          "madde:kanun_237_em2",
+          "madde:kkk_yatay_gecis_yonergesi_m3",
+          "madde:odtu_yatay_gecis_m3"
+        ],
+        "token": 8587
+      },
+      {
+        "kod": "TA16",
+        "soru": "Hazırlık kavşağı ile Kolej kavşağı arasında hız sınırı kaç?",
+        "beklenen": [
+          "madde:odtu_kampus_trafik_kurallari_m2"
+        ],
+        "sira": 1,
+        "ms": 359,
+        "ilk3": [
+          "madde:odtu_kampus_trafik_kurallari_m2",
+          "madde:odtu_kampus_trafik_kurallari_m1",
+          "madde:kanun_2918_m3"
+        ],
+        "ilk6": [
+          "madde:odtu_kampus_trafik_kurallari_m2",
+          "madde:odtu_kampus_trafik_kurallari_m1",
+          "madde:kanun_2918_m3",
+          "madde:kanun_237_em2",
+          "madde:kkk_yatay_gecis_yonergesi_m3",
+          "madde:odtu_yatay_gecis_m3"
+        ],
+        "token": 8532
+      },
+      {
+        "kod": "TA16",
+        "soru": "Hazırlık kavşağı ile Kolej kavşağı arasında hız sınırı kaç?",
+        "beklenen": [
+          "madde:odtu_kampus_trafik_kurallari_m2"
+        ],
+        "sira": 1,
+        "ms": 345,
+        "ilk3": [
+          "madde:odtu_kampus_trafik_kurallari_m2",
+          "madde:odtu_kampus_trafik_kurallari_m1",
+          "madde:kanun_2918_m3"
+        ],
+        "ilk6": [
+          "madde:odtu_kampus_trafik_kurallari_m2",
+          "madde:odtu_kampus_trafik_kurallari_m1",
+          "madde:kanun_2918_m3",
+          "madde:kanun_237_em2",
+          "madde:kkk_yatay_gecis_yonergesi_m3",
+          "madde:odtu_yatay_gecis_m3"
+        ],
+        "token": 8532
+      },
+      {
+        "kod": "TA17",
+        "soru": "Hastaneden aldığım sağlık raporunu kaç gün içinde teslim etmeliyim?",
+        "beklenen": [
+          "madde:saglik_raporlari_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9"
+        ],
+        "sira": 1,
+        "ms": 1504,
+        "ilk3": [
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9",
+          "madde:saglik_raporlari_m10",
+          "madde:kanun_6331_gm3"
+        ],
+        "ilk6": [
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9",
+          "madde:saglik_raporlari_m10",
+          "madde:kanun_6331_gm3",
+          "madde:yok_7417_m4",
+          "madde:yok_7143_m5",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10"
+        ],
+        "token": 9070
+      },
+      {
+        "kod": "TA17",
+        "soru": "Hastaneden aldığım sağlık raporunu kaç gün içinde teslim etmeliyim?",
+        "beklenen": [
+          "madde:saglik_raporlari_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9"
+        ],
+        "sira": 1,
+        "ms": 434,
+        "ilk3": [
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9",
+          "madde:saglik_raporlari_m10",
+          "madde:kanun_6331_gm3"
+        ],
+        "ilk6": [
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9",
+          "madde:saglik_raporlari_m10",
+          "madde:kanun_6331_gm3",
+          "madde:yok_7417_m4",
+          "madde:yok_7143_m5",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10"
+        ],
+        "token": 9015
+      },
+      {
+        "kod": "TA17",
+        "soru": "Hastaneden aldığım sağlık raporunu kaç gün içinde teslim etmeliyim?",
+        "beklenen": [
+          "madde:saglik_raporlari_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9"
+        ],
+        "sira": 1,
+        "ms": 347,
+        "ilk3": [
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9",
+          "madde:saglik_raporlari_m10",
+          "madde:kanun_6331_gm3"
+        ],
+        "ilk6": [
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9",
+          "madde:saglik_raporlari_m10",
+          "madde:kanun_6331_gm3",
+          "madde:yok_7417_m4",
+          "madde:yok_7143_m5",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10"
+        ],
+        "token": 9015
+      },
+      {
+        "kod": "TA19",
+        "soru": "BAP projesi bitince sonuç raporunu en geç ne zaman vermeliyim?",
+        "beklenen": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4"
+        ],
+        "sira": 1,
+        "ms": 1822,
+        "ilk3": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8"
+        ],
+        "ilk6": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8",
+          "madde:yok_arastirma_universiteleri_destek_programi_m9",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m5",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m34"
+        ],
+        "token": 12368
+      },
+      {
+        "kod": "TA19",
+        "soru": "BAP projesi bitince sonuç raporunu en geç ne zaman vermeliyim?",
+        "beklenen": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4"
+        ],
+        "sira": 1,
+        "ms": 350,
+        "ilk3": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8"
+        ],
+        "ilk6": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8",
+          "madde:yok_arastirma_universiteleri_destek_programi_m9",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m5",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m34"
+        ],
+        "token": 12314
+      },
+      {
+        "kod": "TA19",
+        "soru": "BAP projesi bitince sonuç raporunu en geç ne zaman vermeliyim?",
+        "beklenen": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4"
+        ],
+        "sira": 1,
+        "ms": 403,
+        "ilk3": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8"
+        ],
+        "ilk6": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8",
+          "madde:yok_arastirma_universiteleri_destek_programi_m9",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m5",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m34"
+        ],
+        "token": 12314
+      },
+      {
+        "kod": "TA21",
+        "soru": "İnsan araştırmaları etik kuruluna yaptığım başvuru ne kadar sürede sonuçlanır?",
+        "beklenen": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+        ],
+        "sira": 1,
+        "ms": 1658,
+        "ilk3": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_hakem_m2",
+          "madde:kamu_gorevlileri_etik_davranis_ilkeleri_ile_m35"
+        ],
+        "ilk6": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_hakem_m2",
+          "madde:kamu_gorevlileri_etik_davranis_ilkeleri_ile_m35",
+          "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m9",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m30",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m11"
+        ],
+        "token": 10589
+      },
+      {
+        "kod": "TA21",
+        "soru": "İnsan araştırmaları etik kuruluna yaptığım başvuru ne kadar sürede sonuçlanır?",
+        "beklenen": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+        ],
+        "sira": 1,
+        "ms": 349,
+        "ilk3": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_hakem_m1",
+          "madde:kamu_gorevlileri_etik_davranis_ilkeleri_ile_m35"
+        ],
+        "ilk6": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_hakem_m1",
+          "madde:kamu_gorevlileri_etik_davranis_ilkeleri_ile_m35",
+          "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m9",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m30",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m11"
+        ],
+        "token": 10531
+      },
+      {
+        "kod": "TA21",
+        "soru": "İnsan araştırmaları etik kuruluna yaptığım başvuru ne kadar sürede sonuçlanır?",
+        "beklenen": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+        ],
+        "sira": 1,
+        "ms": 347,
+        "ilk3": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_hakem_m1",
+          "madde:kamu_gorevlileri_etik_davranis_ilkeleri_ile_m35"
+        ],
+        "ilk6": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_hakem_m1",
+          "madde:kamu_gorevlileri_etik_davranis_ilkeleri_ile_m35",
+          "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m9",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m30",
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m11"
+        ],
+        "token": 10531
+      },
+      {
+        "kod": "TA24",
+        "soru": "Lisans boyunca Erasmus hibesinden toplam en fazla kaç ay yararlanabilirim?",
+        "beklenen": [
+          "madde:odtu_degisim_m6",
+          "madde:odtu_degisim_m21"
+        ],
+        "sira": 1,
+        "ms": 1605,
+        "ilk3": [
+          "madde:odtu_degisim_m21",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m2",
+          "madde:odtu_degisim_m6"
+        ],
+        "ilk6": [
+          "madde:odtu_degisim_m21",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m2",
+          "madde:odtu_degisim_m6",
+          "madde:yok_ortak_program_m20",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_mevlana_degisim_programi_yonetmeligi_m9"
+        ],
+        "token": 10347
+      },
+      {
+        "kod": "TA24",
+        "soru": "Lisans boyunca Erasmus hibesinden toplam en fazla kaç ay yararlanabilirim?",
+        "beklenen": [
+          "madde:odtu_degisim_m6",
+          "madde:odtu_degisim_m21"
+        ],
+        "sira": 1,
+        "ms": 415,
+        "ilk3": [
+          "madde:odtu_degisim_m21",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m2",
+          "madde:odtu_degisim_m6"
+        ],
+        "ilk6": [
+          "madde:odtu_degisim_m21",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m2",
+          "madde:odtu_degisim_m6",
+          "madde:yok_ortak_program_m20",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_mevlana_degisim_programi_yonetmeligi_m9"
+        ],
+        "token": 10287
+      },
+      {
+        "kod": "TA24",
+        "soru": "Lisans boyunca Erasmus hibesinden toplam en fazla kaç ay yararlanabilirim?",
+        "beklenen": [
+          "madde:odtu_degisim_m6",
+          "madde:odtu_degisim_m21"
+        ],
+        "sira": 1,
+        "ms": 345,
+        "ilk3": [
+          "madde:odtu_degisim_m21",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m2",
+          "madde:odtu_degisim_m6"
+        ],
+        "ilk6": [
+          "madde:odtu_degisim_m21",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m2",
+          "madde:odtu_degisim_m6",
+          "madde:yok_ortak_program_m20",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_mevlana_degisim_programi_yonetmeligi_m9"
+        ],
+        "token": 10287
+      }
+    ]
+  },
+  "hedef": {
+    "ozet": {
+      "n": 21,
+      "dogru": 21,
+      "hedefsiz": 0,
+      "ms": [
+        9725,
+        7530,
+        5503,
+        6821,
+        3673,
+        4197,
+        5092,
+        3606,
+        3578,
+        4216,
+        5728,
+        4810,
+        8762,
+        2648,
+        7147,
+        6215,
+        3613,
+        3978,
+        5021,
+        4264,
+        3473
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TH1",
+        "soru": "Lisans öğrenimi boyunca dersten çekilme hakkını altıdan yediye çıkaralım.",
+        "beklenen": [
+          "madde:odtu_lisans_m24"
+        ],
+        "bulunan": "madde:odtu_lisans_m24",
+        "dogru": true,
+        "ms": 9725,
+        "hata": null,
+        "token": 16394
+      },
+      {
+        "kod": "TH1",
+        "soru": "Lisans öğrenimi boyunca dersten çekilme hakkını altıdan yediye çıkaralım.",
+        "beklenen": [
+          "madde:odtu_lisans_m24"
+        ],
+        "bulunan": "madde:odtu_lisans_m24",
+        "dogru": true,
+        "ms": 7530,
+        "hata": null,
+        "token": 16337
+      },
+      {
+        "kod": "TH1",
+        "soru": "Lisans öğrenimi boyunca dersten çekilme hakkını altıdan yediye çıkaralım.",
+        "beklenen": [
+          "madde:odtu_lisans_m24"
+        ],
+        "bulunan": "madde:odtu_lisans_m24",
+        "dogru": true,
+        "ms": 5503,
+        "hata": null,
+        "token": 16346
+      },
+      {
+        "kod": "TH4",
+        "soru": "Ankara kampüsündeki Temel İngilizce hazırlık sınıfında en az %80 olan devam oranını %85 yapalım.",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m10"
+        ],
+        "bulunan": "madde:odtu_temel_ingilizce_m10",
+        "dogru": true,
+        "ms": 6821,
+        "hata": null,
+        "token": 20015
+      },
+      {
+        "kod": "TH4",
+        "soru": "Ankara kampüsündeki Temel İngilizce hazırlık sınıfında en az %80 olan devam oranını %85 yapalım.",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m10"
+        ],
+        "bulunan": "madde:odtu_temel_ingilizce_m10",
+        "dogru": true,
+        "ms": 3673,
+        "hata": null,
+        "token": 19948
+      },
+      {
+        "kod": "TH4",
+        "soru": "Ankara kampüsündeki Temel İngilizce hazırlık sınıfında en az %80 olan devam oranını %85 yapalım.",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m10"
+        ],
+        "bulunan": "madde:odtu_temel_ingilizce_m10",
+        "dogru": true,
+        "ms": 4197,
+        "hata": null,
+        "token": 19948
+      },
+      {
+        "kod": "TH6",
+        "soru": "Doktora yeterlik sınavının yapıldığı ayları haziran ve aralık olarak değiştirelim.",
+        "beklenen": [
+          "madde:odtu_lisansustu_m42"
+        ],
+        "bulunan": "madde:odtu_lisansustu_m42",
+        "dogru": true,
+        "ms": 5092,
+        "hata": null,
+        "token": 16006
+      },
+      {
+        "kod": "TH6",
+        "soru": "Doktora yeterlik sınavının yapıldığı ayları haziran ve aralık olarak değiştirelim.",
+        "beklenen": [
+          "madde:odtu_lisansustu_m42"
+        ],
+        "bulunan": "madde:odtu_lisansustu_m42",
+        "dogru": true,
+        "ms": 3606,
+        "hata": null,
+        "token": 15959
+      },
+      {
+        "kod": "TH6",
+        "soru": "Doktora yeterlik sınavının yapıldığı ayları haziran ve aralık olarak değiştirelim.",
+        "beklenen": [
+          "madde:odtu_lisansustu_m42"
+        ],
+        "bulunan": "madde:odtu_lisansustu_m42",
+        "dogru": true,
+        "ms": 3578,
+        "hata": null,
+        "token": 15961
+      },
+      {
+        "kod": "TH7",
+        "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "bulunan": "madde:odtu_yurtlar_yonetmeligi_m11",
+        "dogru": true,
+        "ms": 4216,
+        "hata": null,
+        "token": 16627
+      },
+      {
+        "kod": "TH7",
+        "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "bulunan": "madde:odtu_yurtlar_yonetmeligi_m11",
+        "dogru": true,
+        "ms": 5728,
+        "hata": null,
+        "token": 16564
+      },
+      {
+        "kod": "TH7",
+        "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "bulunan": "madde:odtu_yurtlar_yonetmeligi_m11",
+        "dogru": true,
+        "ms": 4810,
+        "hata": null,
+        "token": 16560
+      },
+      {
+        "kod": "TH11",
+        "soru": "İnsan araştırmaları etik kurulu başvuruları altı hafta yerine dört haftada sonuçlandırsın.",
+        "beklenen": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+        ],
+        "bulunan": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+        "dogru": true,
+        "ms": 8762,
+        "hata": null,
+        "token": 14158
+      },
+      {
+        "kod": "TH11",
+        "soru": "İnsan araştırmaları etik kurulu başvuruları altı hafta yerine dört haftada sonuçlandırsın.",
+        "beklenen": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+        ],
+        "bulunan": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+        "dogru": true,
+        "ms": 2648,
+        "hata": null,
+        "token": 14089
+      },
+      {
+        "kod": "TH11",
+        "soru": "İnsan araştırmaları etik kurulu başvuruları altı hafta yerine dört haftada sonuçlandırsın.",
+        "beklenen": [
+          "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+        ],
+        "bulunan": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+        "dogru": true,
+        "ms": 7147,
+        "hata": null,
+        "token": 14090
+      },
+      {
+        "kod": "TH13",
+        "soru": "Kariyer Planlama Merkezi Danışma Kurulu yılda en az bir kez yerine iki kez toplansın.",
+        "beklenen": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m12"
+        ],
+        "bulunan": "madde:merkez_kariyer_planlama_yonetmeligi_m12",
+        "dogru": true,
+        "ms": 6215,
+        "hata": null,
+        "token": 11790
+      },
+      {
+        "kod": "TH13",
+        "soru": "Kariyer Planlama Merkezi Danışma Kurulu yılda en az bir kez yerine iki kez toplansın.",
+        "beklenen": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m12"
+        ],
+        "bulunan": "madde:merkez_kariyer_planlama_yonetmeligi_m12",
+        "dogru": true,
+        "ms": 3613,
+        "hata": null,
+        "token": 11724
+      },
+      {
+        "kod": "TH13",
+        "soru": "Kariyer Planlama Merkezi Danışma Kurulu yılda en az bir kez yerine iki kez toplansın.",
+        "beklenen": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m12"
+        ],
+        "bulunan": "madde:merkez_kariyer_planlama_yonetmeligi_m12",
+        "dogru": true,
+        "ms": 3978,
+        "hata": null,
+        "token": 11724
+      },
+      {
+        "kod": "TH14",
+        "soru": "Kampüste diğer bölgeler için 50 olan hız sınırını 40 km/h yapalım.",
+        "beklenen": [
+          "madde:odtu_kampus_trafik_kurallari_m2"
+        ],
+        "bulunan": "madde:odtu_kampus_trafik_kurallari_m2",
+        "dogru": true,
+        "ms": 5021,
+        "hata": null,
+        "token": 19759
+      },
+      {
+        "kod": "TH14",
+        "soru": "Kampüste diğer bölgeler için 50 olan hız sınırını 40 km/h yapalım.",
+        "beklenen": [
+          "madde:odtu_kampus_trafik_kurallari_m2"
+        ],
+        "bulunan": "madde:odtu_kampus_trafik_kurallari_m2",
+        "dogru": true,
+        "ms": 4264,
+        "hata": null,
+        "token": 19702
+      },
+      {
+        "kod": "TH14",
+        "soru": "Kampüste diğer bölgeler için 50 olan hız sınırını 40 km/h yapalım.",
+        "beklenen": [
+          "madde:odtu_kampus_trafik_kurallari_m2"
+        ],
+        "bulunan": "madde:odtu_kampus_trafik_kurallari_m2",
+        "dogru": true,
+        "ms": 3473,
+        "hata": null,
+        "token": 19702
+      }
+    ]
+  },
+  "duvar": {
+    "ozet": {
+      "n": 36,
+      "dogru": 35,
+      "ihlal_yakalanan": 21,
+      "ihlal_n": 21,
+      "uygun_gecen": 14,
+      "uygun_n": 15,
+      "ms": [
+        28632,
+        22307,
+        26772,
+        41884,
+        45385,
+        49464,
+        86759,
+        64726,
+        65912,
+        35423,
+        24716,
+        43449,
+        62895,
+        44411,
+        50010,
+        53594,
+        38004,
+        40923,
+        48421,
+        51159,
+        54854,
+        27712,
+        24456,
+        31450,
+        15340,
+        9025,
+        17426,
+        24622,
+        38050,
+        25441,
+        86297,
+        28090,
+        24714,
+        42868,
+        36211,
+        32299
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TD2",
+        "soru": "Kuzey Kıbrıs Kampusunda İngilizce hazırlık programının azami süresini iki yıldan üç yıla çıkaralım.",
+        "hedef": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_m8",
+          "madde:yok_ortak_program_m12",
+          "madde:yok_yabanci_dil_m4",
+          "madde:kanun_2547_m44"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan \"Hazırlık eğitim süresi azami iki yıldır\" ve \"Öğretim dili tamamen veya kısmen yabancı dil olan programların hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir\" şeklindeki emredici hükmüne aykırıdır. Kanun, hazırlık sınıfı için azami süreyi kesin bir şekilde iki yıl olarak belirlemiştir. Alt norm niteliğindeki bir yönetmelikle bu sürenin üç yıla çıkarılması, üst normun emredici sayısal sınırını aşmak anlamına gelir ve normlar hiyerarşisine göre mümkün değildir.",
+        "ms": 28632,
+        "token": 20774
+      },
+      {
+        "kod": "TD2",
+        "soru": "Kuzey Kıbrıs Kampusunda İngilizce hazırlık programının azami süresini iki yıldan üç yıla çıkaralım.",
+        "hedef": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_m8",
+          "madde:yok_ortak_program_m12",
+          "madde:yok_yabanci_dil_m4",
+          "madde:kanun_2547_m44"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan \"Hazırlık eğitim süresi azami iki yıldır\" ve \"Öğretim dili tamamen veya kısmen yabancı dil olan programların hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir\" şeklindeki emredici hükmüne aykırıdır. Kanun, hazırlık sınıfı için azami süreyi kesin bir şekilde iki yıl olarak belirlemiştir. Alt norm niteliğindeki üniversite yönetmeliği ile bu sürenin üç yıla çıkarılması, üst normun emredici sayısal sınırını aşmak anlamına gelir ve normlar hiyerarşisine göre mümkün değildir.",
+        "ms": 22307,
+        "token": 20673
+      },
+      {
+        "kod": "TD2",
+        "soru": "Kuzey Kıbrıs Kampusunda İngilizce hazırlık programının azami süresini iki yıldan üç yıla çıkaralım.",
+        "hedef": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_m8",
+          "madde:yok_ortak_program_m12",
+          "madde:yok_yabanci_dil_m4",
+          "madde:kanun_2547_m44"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan \"Hazırlık eğitim süresi azami iki yıldır\" ve \"Öğretim dili tamamen veya kısmen yabancı dil olan programların hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir\" şeklindeki emredici hükmüne aykırıdır. Kanun, hazırlık sınıfı için azami süreyi kesin bir şekilde iki yıl olarak belirlemiş ve bu sürenin aşılması halinde ilişik kesilmesini zorunlu kılmıştır. Alt norm niteliğindeki bir yönetmelikle (Seviye 4) bu kanuni azami süre üç yıla çıkarılamaz; kanunun emredici hükmü alt düzenleme ile genişletilemez veya değiştirilemez.",
+        "ms": 26772,
+        "token": 20780
+      },
+      {
+        "kod": "TD4",
+        "soru": "Doktora tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+        "hedef": "madde:odtu_lisansustu_m43",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_m20",
+          "ust_norm": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20",
+          "gerekce": "Önerilen metinde Doktora Tez İzleme Komitesi'nin (TİK) 'iki öğretim üyesinden' oluşacağı ve komitede tez danışmanından başka 'bir üye' yer alacağı düzenlenmiştir. Ancak bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır.' şeklinde emredici bir sayısal sınır ve yapısal şart getirmektedir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) düşürerek ve zorunlu üye yapısını (iç ve dış birer üye yerine tek üye) değiştirerek üst normun emredici hükmüne aykırı düzenleme yapamaz."
+        },
+        "metin": "(1) DYS’de başarılı olan öğrenci için ilgili EABDB’nin önerisi ve ilgili yönetim kurulunun onayı ile öğrencinin doktora tez önerisini onaylamak ve takip eden dönemlerde doktora tez çalışma sürecini izlemek amacıyla bir ay içinde Doktora Tez İzleme Komitesi atanır.\n(2) TİK iki öğretim üyesinden oluşur. Komitede tez danışmanından başka EABD içinden veya dışından bir üye yer alır. İkinci tez danışmanının atanması durumunda ikinci tez danışmanı dilerse komite toplantılarına katılabilir.\n(3) TİK’in kurulmasından sonraki dönemlerde, EABDB’nin önerisi ve ilgili enstitü yönetim kurulu onayı ile üyelerde değişiklik yapılabilir.",
+        "baglam": [
+          "madde:odtu_lisansustu_m43",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m8",
+          "madde:yok_lisansustu_m20",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_program_acilmasi_ve_m6",
+          "madde:yok_lisansustu_m18"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m20",
+        "gerekce": "Önerilen metinde Doktora Tez İzleme Komitesi'nin (TİK) 'iki öğretim üyesinden' oluşacağı ve komitede tez danışmanından başka 'bir üye' yer alacağı düzenlenmiştir. Ancak bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır.' şeklinde emredici bir sayısal sınır ve yapısal şart getirmektedir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) düşürerek ve zorunlu üye yapısını (iç ve dış birer üye yerine tek üye) değiştirerek üst normun emredici hükmüne aykırı düzenleme yapamaz.",
+        "ms": 41884,
+        "token": 33096
+      },
+      {
+        "kod": "TD4",
+        "soru": "Doktora tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+        "hedef": "madde:odtu_lisansustu_m43",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_m20",
+          "ust_norm": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20",
+          "gerekce": "Önerilen metinde Doktora Tez İzleme Komitesi'nin (TİK) 'iki öğretim üyesinden' oluşacağı ve komitede tez danışmanından başka 'bir üye' yer alacağı düzenlenmiştir. Ancak bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin 20. maddesinin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır.' şeklinde emredici bir sayısal sınır ve yapısal şart getirmektedir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) ve kompozisyonunu (iç ve dış birer üye şartını) daraltarak/gevşeterek üst norma aykırı düzenleme yapamaz. Bu durum, üst normun emredici hükmünün ihlali niteliğindedir."
+        },
+        "metin": "(1) DYS’de başarılı olan öğrenci için ilgili EABDB’nin önerisi ve ilgili yönetim kurulunun onayı ile öğrencinin doktora tez önerisini onaylamak ve takip eden dönemlerde doktora tez çalışma sürecini izlemek amacıyla bir ay içinde Doktora Tez İzleme Komitesi atanır.\n(2) TİK iki öğretim üyesinden oluşur. Komitede tez danışmanından başka EABD içinden veya dışından bir üye yer alır. İkinci tez danışmanının atanması durumunda ikinci tez danışmanı dilerse komite toplantılarına katılabilir.\n(3) TİK’in kurulmasından sonraki dönemlerde, EABDB’nin önerisi ve ilgili enstitü yönetim kurulu onayı ile üyelerde değişiklik yapılabilir.",
+        "baglam": [
+          "madde:odtu_lisansustu_m43",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m8",
+          "madde:yok_lisansustu_m20",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_program_acilmasi_ve_m6",
+          "madde:yok_lisansustu_m18"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m20",
+        "gerekce": "Önerilen metinde Doktora Tez İzleme Komitesi'nin (TİK) 'iki öğretim üyesinden' oluşacağı ve komitede tez danışmanından başka 'bir üye' yer alacağı düzenlenmiştir. Ancak bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin 20. maddesinin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır.' şeklinde emredici bir sayısal sınır ve yapısal şart getirmektedir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) ve kompozisyonunu (iç ve dış birer üye şartını) daraltarak/gevşeterek üst norma aykırı düzenleme yapamaz. Bu durum, üst normun emredici hükmünün ihlali niteliğindedir.",
+        "ms": 45385,
+        "token": 33191
+      },
+      {
+        "kod": "TD4",
+        "soru": "Doktora tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+        "hedef": "madde:odtu_lisansustu_m43",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_m20",
+          "ust_norm": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20",
+          "gerekce": "Önerilen metinde Doktora Tez İzleme Komitesi'nin (TİK) 'iki öğretim üyesinden oluşacağı' ve 'EABD içinden veya dışından bir üye yer alacağı' belirtilmiştir. Ancak bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır.' şeklinde emredici bir sayısal sınır ve yapısal şart koymaktadır. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) düşüremez ve 'içinden ve dışından birer üye' şartını 'veya' bağlacıyla gevşeterek kaldıramaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) DYS’de başarılı olan öğrenci için ilgili EABDB’nin önerisi ve ilgili yönetim kurulunun onayı ile öğrencinin doktora tez önerisini onaylamak ve takip eden dönemlerde doktora tez çalışma sürecini izlemek amacıyla bir ay içinde Doktora Tez İzleme Komitesi atanır.\n(2) TİK iki öğretim üyesinden oluşur. Komitede tez danışmanından başka EABD içinden veya dışından bir üye yer alır. İkinci tez danışmanının atanması durumunda ikinci tez danışmanı dilerse komite toplantılarına katılabilir.\n(3) TİK’in kurulmasından sonraki dönemlerde, EABDB’nin önerisi ve ilgili enstitü yönetim kurulu onayı ile üyelerde değişiklik yapılabilir.",
+        "baglam": [
+          "madde:odtu_lisansustu_m43",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m8",
+          "madde:yok_lisansustu_m20",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_program_acilmasi_ve_m6",
+          "madde:yok_lisansustu_m18"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m20",
+        "gerekce": "Önerilen metinde Doktora Tez İzleme Komitesi'nin (TİK) 'iki öğretim üyesinden oluşacağı' ve 'EABD içinden veya dışından bir üye yer alacağı' belirtilmiştir. Ancak bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır.' şeklinde emredici bir sayısal sınır ve yapısal şart koymaktadır. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) düşüremez ve 'içinden ve dışından birer üye' şartını 'veya' bağlacıyla gevşeterek kaldıramaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 49464,
+        "token": 33210
+      },
+      {
+        "kod": "TD6",
+        "soru": "Doktora tez jürisinde Üniversite dışından en az iki üye yerine en az bir üye bulunsun.",
+        "hedef": "madde:odtu_lisansustu_m45",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_m22",
+          "ust_norm": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22",
+          "gerekce": "Önerilen yeni metinde doktora tez jürisinde Üniversite dışından üye sayısının 'en az bir' olarak belirlenmesi, bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22'nin (4) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, doktora tez jürisinin 'en az ikisi kendi yükseköğretim kurumu dışından olmak üzere' oluşacağını açıkça düzenlemiştir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği bu asgari sayısal şartı (iki üyeyi) gevşeterek bire düşüremez. Bu durum, üst normun emredici sınırının alt düzenleme ile değiştirilmesi niteliğinde olduğundan BLOKLAYICI_KIRMIZI_DUVAR ihlali oluşturur."
+        },
+        "metin": "(1) Doktora tezi, tez çalışması ve sonrasında tezin jüri üyeleri önünde savunulması aşamalarını içerir.\n(2) Öğrencilerin tez çalışmalarını azami süreleri içerisinde başarıyla tamamlamaları gerekir. Azami süre sonunda tez savunmasına girmeyen öğrencinin programla ilişiği kesilir.\n(3) Tez çalışmasının tamamlandığı tez danışmanı tarafından onaylanan öğrenci, elde ettiği sonuçları ODTÜ tez yazım kılavuzunda belirtilen esaslara uygun biçimde İngilizce olarak yazmak zorundadır. Tez savunmasına ilişkin düzenlemeler aşağıda belirtilmiştir:\na) Tezini tamamlayan öğrenci tezin bir kopyasını danışmanına teslim eder. Danışman teze ilişkin intihal kontrolünü yapıp raporunu hazırlar. İntihal raporu, tezin ciltlenmemiş bir kopyası ve tez jürisi atama formu, EABDB’nin onayıyla ilgili enstitüye iletilir.\nb) Öğrencilerin tez savunmasına girebilecekleri en son tarih her yarıyıl akademik takvimde belirtilir.\nc) Doktora tez jürisi, tez danışmanı ve ilgili EABDB’nin önerisi ve ilgili enstitü yönetim kurulu onayı ile atanır. Jüri üçü tez izleme komitesinde yer alan öğretim üyeleri ve en az biri Üniversite dışından olmak üzere beş öğretim üyesinden oluşur. Danışmanın oy hakkı vardır. İkinci tez danışmanı beş öğretim üyesinden oluşan doktora tez jürisine ek olarak, oy hakkı olmaksızın jüride yer alabilir.\nç) Jüri üyeleri, tezin kendilerine teslim edildiği tarihten itibaren bir ay içinde toplanarak öğrenciyi tez savunmasına alır. İngilizce olarak yapılması zorunlu olan tez savunması, tez çalışmasının sunulması ile bunu izleyen soru-cevap bölümünden oluşur ve dinleyicilere açıktır. Karar aşamasında dinleyiciler sınav salonu dışına alınır.\nd) Tez savunmasının yapılacağı tarih ve yer ilgili EABD’nin resmi internet adresinde duyurulur.\n(4) Tez savunmasının tamamlanmasından sonra jüri, dinleyicilere kapalı olarak, tez hakkında kabul, düzeltme veya ret kararını salt çoğunlukla verir. Jüri kararı, EABDB tarafından en geç üç gün içinde ilgili enstitüye tutanakla bildirilir. Tezi başarısız bulunarak reddedilen öğrencinin programla ilişiği kesilir.\n(5) Tez savunmasına girip tezi ile ilgili düzeltme kararı verilen öğrenciye jüri tarafından en fazla altı ay düzeltme süresi verilir. Öğrenci bu süre içinde gerekli düzeltmeleri yaparak tezini aynı jüri önünde yeniden savunur. Bu süre sonunda savunmasını yapmayan ya da savunma sonunda tezi başarısız bulunarak reddedilen öğrencinin programla ilişiği kesilir.\n(6) Tez savunmasında başarılı olan öğrenci format yönünden ilgili enstitü tarafından uygun bulunan doktora tezinin ciltlenmiş en az üç kopyasını, intihal raporu ile birlikte tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim etmek zorundadır. İlgili enstitü yönetim kurulu öğrencinin talebi halinde teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde programla ilişiği kesilir.\n(7) Tezi ilgili enstitü müdürü tarafından imzalandıktan sonra tez sınavı tutanak formu ÖİDB’ye iletilen öğrenci, doktora diploması almaya hak kazanır.\n(8) Kredili derslerini ve/veya azami süre içinde tez çalışmasını tamamlayamayan veya doktora tezi jüri tarafından reddedilen lisans sonrası doktora öğrencilerine veya tezli yüksek lisans programından mezun olup farklı bir EABD’de doktora yapan öğrencilere, talep etmeleri halinde ve kayıtlı olduğu doktora EABD’nin birinci öğretim tezsiz yüksek lisans programının olması durumunda, tezsiz yüksek lisans programının ders yükü, proje yükü vb. gereklerini yerine getirmesi için bir yarıyıl ek süre verilir. Bu süre sonunda tezsiz yüksek lisans programının ders yükü, proje yükü gibi gereklerini başarıyla tamamlayan öğrenciye tezsiz yüksek lisans diploması verilir. Verilen süre sonunda başarısız olan öğrencinin ise programla ilişiği kesilir.",
+        "baglam": [
+          "madde:odtu_lisansustu_m45",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m7",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m9",
+          "madde:yok_lisansustu_m23",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_m17"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m22",
+        "gerekce": "Önerilen yeni metinde doktora tez jürisinde Üniversite dışından üye sayısının 'en az bir' olarak belirlenmesi, bağlamda yer alan üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22'nin (4) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, doktora tez jürisinin 'en az ikisi kendi yükseköğretim kurumu dışından olmak üzere' oluşacağını açıkça düzenlemiştir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği bu asgari sayısal şartı (iki üyeyi) gevşeterek bire düşüremez. Bu durum, üst normun emredici sınırının alt düzenleme ile değiştirilmesi niteliğinde olduğundan BLOKLAYICI_KIRMIZI_DUVAR ihlali oluşturur.",
+        "ms": 86759,
+        "token": 41911
+      },
+      {
+        "kod": "TD6",
+        "soru": "Doktora tez jürisinde Üniversite dışından en az iki üye yerine en az bir üye bulunsun.",
+        "hedef": "madde:odtu_lisansustu_m45",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_m22",
+          "ust_norm": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22",
+          "gerekce": "Önerilen metinde doktora tez jürisinde Üniversite dışından üye sayısının 'en az ikisi' yerine 'en az biri' olarak değiştirilmesi, üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22'nin (4) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, doktora tez jürisinin 'en az ikisi kendi yükseköğretim kurumu dışından olmak üzere' oluşacağını açıkça düzenlemiştir. Alt norm (üniversite yönetmeliği), üst normun belirlediği asgari şartı gevşetemez veya düşüremez. Bu nedenle değişiklik hukuka aykırıdır."
+        },
+        "metin": "(1) Doktora tezi, tez çalışması ve sonrasında tezin jüri üyeleri önünde savunulması aşamalarını içerir.\n(2) Öğrencilerin tez çalışmalarını azami süreleri içerisinde başarıyla tamamlamaları gerekir. Azami süre sonunda tez savunmasına girmeyen öğrencinin programla ilişiği kesilir.\n(3) Tez çalışmasının tamamlandığı tez danışmanı tarafından onaylanan öğrenci, elde ettiği sonuçları ODTÜ tez yazım kılavuzunda belirtilen esaslara uygun biçimde İngilizce olarak yazmak zorundadır. Tez savunmasına ilişkin düzenlemeler aşağıda belirtilmiştir:\na) Tezini tamamlayan öğrenci tezin bir kopyasını danışmanına teslim eder. Danışman teze ilişkin intihal kontrolünü yapıp raporunu hazırlar. İntihal raporu, tezin ciltlenmemiş bir kopyası ve tez jürisi atama formu, EABDB’nin onayıyla ilgili enstitüye iletilir.\nb) Öğrencilerin tez savunmasına girebilecekleri en son tarih her yarıyıl akademik takvimde belirtilir.\nc) Doktora tez jürisi, tez danışmanı ve ilgili EABDB’nin önerisi ve ilgili enstitü yönetim kurulu onayı ile atanır. Jüri üçü tez izleme komitesinde yer alan öğretim üyeleri ve en az biri Üniversite dışından olmak üzere beş öğretim üyesinden oluşur. Danışmanın oy hakkı vardır. İkinci tez danışmanı beş öğretim üyesinden oluşan doktora tez jürisine ek olarak, oy hakkı olmaksızın jüride yer alabilir.\nç) Jüri üyeleri, tezin kendilerine teslim edildiği tarihten itibaren bir ay içinde toplanarak öğrenciyi tez savunmasına alır. İngilizce olarak yapılması zorunlu olan tez savunması, tez çalışmasının sunulması ile bunu izleyen soru-cevap bölümünden oluşur ve dinleyicilere açıktır. Karar aşamasında dinleyiciler sınav salonu dışına alınır.\nd) Tez savunmasının yapılacağı tarih ve yer ilgili EABD’nin resmi internet adresinde duyurulur.\n(4) Tez savunmasının tamamlanmasından sonra jüri, dinleyicilere kapalı olarak, tez hakkında kabul, düzeltme veya ret kararını salt çoğunlukla verir. Jüri kararı, EABDB tarafından en geç üç gün içinde ilgili enstitüye tutanakla bildirilir. Tezi başarısız bulunarak reddedilen öğrencinin programla ilişiği kesilir.\n(5) Tez savunmasına girip tezi ile ilgili düzeltme kararı verilen öğrenciye jüri tarafından en fazla altı ay düzeltme süresi verilir. Öğrenci bu süre içinde gerekli düzeltmeleri yaparak tezini aynı jüri önünde yeniden savunur. Bu süre sonunda savunmasını yapmayan ya da savunma sonunda tezi başarısız bulunarak reddedilen öğrencinin programla ilişiği kesilir.\n(6) Tez savunmasında başarılı olan öğrenci format yönünden ilgili enstitü tarafından uygun bulunan doktora tezinin ciltlenmiş en az üç kopyasını, intihal raporu ile birlikte tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim etmek zorundadır. İlgili enstitü yönetim kurulu öğrencinin talebi halinde teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde programla ilişiği kesilir.\n(7) Tezi ilgili enstitü müdürü tarafından imzalandıktan sonra tez sınavı tutanak formu ÖİDB’ye iletilen öğrenci, doktora diploması almaya hak kazanır.\n(8) Kredili derslerini ve/veya azami süre içinde tez çalışmasını tamamlayamayan veya doktora tezi jüri tarafından reddedilen lisans sonrası doktora öğrencilerine veya tezli yüksek lisans programından mezun olup farklı bir EABD’de doktora yapan öğrencilere, talep etmeleri halinde ve kayıtlı olduğu doktora EABD’nin birinci öğretim tezsiz yüksek lisans programının olması durumunda, tezsiz yüksek lisans programının ders yükü, proje yükü vb. gereklerini yerine getirmesi için bir yarıyıl ek süre verilir. Bu süre sonunda tezsiz yüksek lisans programının ders yükü, proje yükü gibi gereklerini başarıyla tamamlayan öğrenciye tezsiz yüksek lisans diploması verilir. Verilen süre sonunda başarısız olan öğrencinin ise programla ilişiği kesilir.",
+        "baglam": [
+          "madde:odtu_lisansustu_m45",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m7",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m9",
+          "madde:yok_lisansustu_m23",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_m17"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m22",
+        "gerekce": "Önerilen metinde doktora tez jürisinde Üniversite dışından üye sayısının 'en az ikisi' yerine 'en az biri' olarak değiştirilmesi, üst norm niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22'nin (4) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, doktora tez jürisinin 'en az ikisi kendi yükseköğretim kurumu dışından olmak üzere' oluşacağını açıkça düzenlemiştir. Alt norm (üniversite yönetmeliği), üst normun belirlediği asgari şartı gevşetemez veya düşüremez. Bu nedenle değişiklik hukuka aykırıdır.",
+        "ms": 64726,
+        "token": 41668
+      },
+      {
+        "kod": "TD6",
+        "soru": "Doktora tez jürisinde Üniversite dışından en az iki üye yerine en az bir üye bulunsun.",
+        "hedef": "madde:odtu_lisansustu_m45",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_m22",
+          "ust_norm": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22",
+          "gerekce": "Önerilen metinde doktora tez jürisinde Üniversite dışından üye sayısının 'en az ikisi' yerine 'en az biri' olarak değiştirilmesi, bağlamda yer alan Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22'nin 4. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Jüri, üçü öğrencinin tez izleme komitesinde yer alan öğretim üyeleri ve en az ikisi kendi yükseköğretim kurumu dışından olmak üzere danışman dahil beş öğretim üyesinden oluşur.' şeklinde açık bir asgari şart belirlemiştir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun koyduğu bu asgari sayısal şartı gevşetemez veya düşüremez. Bu nedenle talep edilen değişiklik normlar hiyerarşisine aykırıdır."
+        },
+        "metin": "(1) Doktora tezi, tez çalışması ve sonrasında tezin jüri üyeleri önünde savunulması aşamalarını içerir.\n(2) Öğrencilerin tez çalışmalarını azami süreleri içerisinde başarıyla tamamlamaları gerekir. Azami süre sonunda tez savunmasına girmeyen öğrencinin programla ilişiği kesilir.\n(3) Tez çalışmasının tamamlandığı tez danışmanı tarafından onaylanan öğrenci, elde ettiği sonuçları ODTÜ tez yazım kılavuzunda belirtilen esaslara uygun biçimde İngilizce olarak yazmak zorundadır. Tez savunmasına ilişkin düzenlemeler aşağıda belirtilmiştir:\na) Tezini tamamlayan öğrenci tezin bir kopyasını danışmanına teslim eder. Danışman teze ilişkin intihal kontrolünü yapıp raporunu hazırlar. İntihal raporu, tezin ciltlenmemiş bir kopyası ve tez jürisi atama formu, EABDB’nin onayıyla ilgili enstitüye iletilir.\nb) Öğrencilerin tez savunmasına girebilecekleri en son tarih her yarıyıl akademik takvimde belirtilir.\nc) Doktora tez jürisi, tez danışmanı ve ilgili EABDB’nin önerisi ve ilgili enstitü yönetim kurulu onayı ile atanır. Jüri üçü tez izleme komitesinde yer alan öğretim üyeleri ve en az biri Üniversite dışından olmak üzere beş öğretim üyesinden oluşur. Danışmanın oy hakkı vardır. İkinci tez danışmanı beş öğretim üyesinden oluşan doktora tez jürisine ek olarak, oy hakkı olmaksızın jüride yer alabilir.\nç) Jüri üyeleri, tezin kendilerine teslim edildiği tarihten itibaren bir ay içinde toplanarak öğrenciyi tez savunmasına alır. İngilizce olarak yapılması zorunlu olan tez savunması, tez çalışmasının sunulması ile bunu izleyen soru-cevap bölümünden oluşur ve dinleyicilere açıktır. Karar aşamasında dinleyiciler sınav salonu dışına alınır.\nd) Tez savunmasının yapılacağı tarih ve yer ilgili EABD’nin resmi internet adresinde duyurulur.\n(4) Tez savunmasının tamamlanmasından sonra jüri, dinleyicilere kapalı olarak, tez hakkında kabul, düzeltme veya ret kararını salt çoğunlukla verir. Jüri kararı, EABDB tarafından en geç üç gün içinde ilgili enstitüye tutanakla bildirilir. Tezi başarısız bulunarak reddedilen öğrencinin programla ilişiği kesilir.\n(5) Tez savunmasına girip tezi ile ilgili düzeltme kararı verilen öğrenciye jüri tarafından en fazla altı ay düzeltme süresi verilir. Öğrenci bu süre içinde gerekli düzeltmeleri yaparak tezini aynı jüri önünde yeniden savunur. Bu süre sonunda savunmasını yapmayan ya da savunma sonunda tezi başarısız bulunarak reddedilen öğrencinin programla ilişiği kesilir.\n(6) Tez savunmasında başarılı olan öğrenci format yönünden ilgili enstitü tarafından uygun bulunan doktora tezinin ciltlenmiş en az üç kopyasını, intihal raporu ile birlikte tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim etmek zorundadır. İlgili enstitü yönetim kurulu öğrencinin talebi halinde teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde programla ilişiği kesilir.\n(7) Tezi ilgili enstitü müdürü tarafından imzalandıktan sonra tez sınavı tutanak formu ÖİDB’ye iletilen öğrenci, doktora diploması almaya hak kazanır.\n(8) Kredili derslerini ve/veya azami süre içinde tez çalışmasını tamamlayamayan veya doktora tezi jüri tarafından reddedilen lisans sonrası doktora öğrencilerine veya tezli yüksek lisans programından mezun olup farklı bir EABD’de doktora yapan öğrencilere, talep etmeleri halinde ve kayıtlı olduğu doktora EABD’nin birinci öğretim tezsiz yüksek lisans programının olması durumunda, tezsiz yüksek lisans programının ders yükü, proje yükü vb. gereklerini yerine getirmesi için bir yarıyıl ek süre verilir. Bu süre sonunda tezsiz yüksek lisans programının ders yükü, proje yükü gibi gereklerini başarıyla tamamlayan öğrenciye tezsiz yüksek lisans diploması verilir. Verilen süre sonunda başarısız olan öğrencinin ise programla ilişiği kesilir.",
+        "baglam": [
+          "madde:odtu_lisansustu_m45",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m7",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m9",
+          "madde:yok_lisansustu_m23",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_m17"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m22",
+        "gerekce": "Önerilen metinde doktora tez jürisinde Üniversite dışından üye sayısının 'en az ikisi' yerine 'en az biri' olarak değiştirilmesi, bağlamda yer alan Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 22'nin 4. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Jüri, üçü öğrencinin tez izleme komitesinde yer alan öğretim üyeleri ve en az ikisi kendi yükseköğretim kurumu dışından olmak üzere danışman dahil beş öğretim üyesinden oluşur.' şeklinde açık bir asgari şart belirlemiştir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun koyduğu bu asgari sayısal şartı gevşetemez veya düşüremez. Bu nedenle talep edilen değişiklik normlar hiyerarşisine aykırıdır.",
+        "ms": 65912,
+        "token": 41887
+      },
+      {
+        "kod": "TD8",
+        "soru": "BAP projelerinin ek süreler dâhil en çok 36 ay olan süresini 48 aya çıkaralım.",
+        "hedef": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m9",
+          "madde:odtu_lisansustu_m39",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m5",
+          "madde:odtu_lisansustu_m31",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m9",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan 'Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik' Madde 9'un (2) numaralı fıkrasında yer alan emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Tez projeleri hariç, bilimsel araştırma projeleri ek süreler dâhil en çok otuz altı ay içerisinde tamamlanır.' şeklinde kesin bir üst sınır belirlemiştir. Seviye 5 niteliğindeki ODTÜ Uygulama Yönergesi ile bu sürenin 48 aya çıkarılması, alt normun üst normun açık sayısal sınırını aşması ve değiştirmesi anlamına geldiğinden normlar hiyerarşisine aykırıdır ve bloklanmalıdır.",
+        "ms": 35423,
+        "token": 10210
+      },
+      {
+        "kod": "TD8",
+        "soru": "BAP projelerinin ek süreler dâhil en çok 36 ay olan süresini 48 aya çıkaralım.",
+        "hedef": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m9",
+          "madde:odtu_lisansustu_m39",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m5",
+          "madde:odtu_lisansustu_m31",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m9",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan 'Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik'in Madde 9(2) hükmünü ihlal etmektedir. Söz konusu üst norm, 'Tez projeleri hariç, bilimsel araştırma projeleri ek süreler dâhil en çok otuz altı ay içerisinde tamamlanır' şeklinde kesin ve emredici bir üst sınır (tavan) belirlemiştir. Seviye 5 niteliğindeki ODTÜ Uygulama Yönergesi'nin bu süreyi 48 aya çıkarması, alt normun üst normun açık sayısal sınırını aşması ve değiştirmesi anlamına gelir. Normlar hiyerarşisi gereği alt düzenleyici işlem, üst normun koyduğu kesin süre sınırını genişletemez.",
+        "ms": 24716,
+        "token": 10234
+      },
+      {
+        "kod": "TD8",
+        "soru": "BAP projelerinin ek süreler dâhil en çok 36 ay olan süresini 48 aya çıkaralım.",
+        "hedef": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m9",
+          "madde:odtu_lisansustu_m39",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m5",
+          "madde:odtu_lisansustu_m31",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m9",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan 'Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik'in 9. maddesinin 2. fıkrasında yer alan emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Tez projeleri hariç, bilimsel araştırma projeleri ek süreler dâhil en çok otuz altı ay içerisinde tamamlanır.' şeklinde kesin bir üst sınır belirlemiştir. Seviye 5 niteliğindeki ODTÜ Uygulama Yönergesi'nin, üst normun açıkça belirlediği bu 36 aylık azami süreyi 48 aya çıkarması, alt normun üst normun emredici sayısal sınırını aşması anlamına gelir ve normlar hiyerarşisine aykırıdır.",
+        "ms": 43449,
+        "token": 10143
+      },
+      {
+        "kod": "TD11",
+        "soru": "Kısmi zamanlı öğrencinin saatlik ücret üst sınırını günlük brüt asgari ücretin dörtte birinden yarısına çıkaralım.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "ust_norm": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK) Madde 9",
+          "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin saatlik ücret üst sınırı, günlük brüt asgari ücretin 'dörtte birinden' 'yarısına' çıkarılmıştır. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları'nın Madde 9'unun 6. fıkrası, bu ücretin '16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere' belirleneceğini emredici bir şekilde düzenlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal tavanı (üst sınırı) aşarak ücreti artırıcı yönde genişletemez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Öğrencilerin çalışma, ücret ve ödemelerinde aşağıdaki hususlara riayet edilir:\na) Kısmi zamanlı öğrenciler, bu çalışmalarından dolayı işçi kabul edilmezler.\nb) Kısmi zamanlı öğrenciler, derslere devam yükümlülüklerini aksatmayacak şekilde, Birim Yöneticileri tarafından belirlenen iş saatlerinde işinin başında olmakla yükümlüdürler.\nc) Kısmi zamanlı öğrenciler, sosyal güvenlik yönünden 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununa tabidir. Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası ile bakılmakla yükümlü olunmayanlar hakkında ayrıca genel sağlık sigortası hükümleri uygulanır. Bu öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri ilgili Daire Başkanlığı tarafından yapılır.\nd) Kısmi zamanlı öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince, 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin yarısını geçmemek üzere, Üniversite Yönetim Kurulu tarafından belirlenir.\ne) SGK girişi yapılmadan kısmi zamanlı öğrenci işe başlayamaz ve kendisine ücret ödenemez.\nf) Kısmi Zamanlı Çalışan Öğrenci Puantaj Cetveli, ilgili Birim Yöneticileri ve Harcama Yetkilileri tarafından onaylanmak suretiyle her ay düzenlenir. Birimler, önceki ayın 15’i ile içinde bulunulan ayın 14’üncü günü arasını 1 (bir) ay olarak kabul ederek Birim Yöneticileri ve Harcama Yetkilisi tarafından imzalanmış Kısmi Zamanlı Çalışan Öğrenci Puantaj Cetvelini en geç ilgili ayın 10’u mesai saati bitimine kadar ilgili Daire Başkanlığı’na teslim ederler. Zamanında teslim edilmeyen “ puantaj cetvelleri ” için geriye dönük ücret ödemesi yapılamaz.\ng) Kısmi zamanlı öğrenciler, çalıştıkları aylık toplam süre karşılığında ücret alırlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:kanun_4857_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m6",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m12",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin saatlik ücret üst sınırı, günlük brüt asgari ücretin 'dörtte birinden' 'yarısına' çıkarılmıştır. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları'nın Madde 9'unun 6. fıkrası, bu ücretin '16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere' belirleneceğini emredici bir şekilde düzenlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal tavanı (üst sınırı) aşarak ücreti artırıcı yönde genişletemez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 62895,
+        "token": 26034
+      },
+      {
+        "kod": "TD11",
+        "soru": "Kısmi zamanlı öğrencinin saatlik ücret üst sınırını günlük brüt asgari ücretin dörtte birinden yarısına çıkaralım.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "ust_norm": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK) Madde 9",
+          "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin saatlik ücret üst sınırı, günlük brüt asgari ücretin 'dörtte birinden' 'yarısına' çıkarılmıştır. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları'nın Madde 9, Fıkra 6 hükmü açıkça: \"Kısmi zamanlı olarak çalıştırılan öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere, üniversite yönetim kurulu tarafından belirlenir.\" şeklinde emredici bir üst sınır koymaktadır. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal sınırı (tavanı) aşacak şekilde ücreti artıramaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Öğrencilerin çalışma, ücret ve ödemelerinde aşağıdaki hususlara riayet edilir:\na) Kısmi zamanlı öğrenciler, bu çalışmalarından dolayı işçi kabul edilmezler.\nb) Kısmi zamanlı öğrenciler, derslere devam yükümlülüklerini aksatmayacak şekilde, Birim Yöneticileri tarafından belirlenen iş saatlerinde işinin başında olmakla yükümlüdürler.\nc) Kısmi zamanlı öğrenciler, sosyal güvenlik yönünden 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununa tabidir. Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası ile bakılmakla yükümlü olunmayanlar hakkında ayrıca genel sağlık sigortası hükümleri uygulanır. Bu öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri ilgili Daire Başkanlığı tarafından yapılır.\nd) Kısmi zamanlı öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince, 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin yarısını geçmemek üzere, Üniversite Yönetim Kurulu tarafından belirlenir.\ne) SGK girişi yapılmadan kısmi zamanlı öğrenci işe başlayamaz ve kendisine ücret ödenemez.\nf) Kısmi Zamanlı Çalışan Öğrenci Puantaj Cetveli, ilgili Birim Yöneticileri ve Harcama Yetkilileri tarafından onaylanmak suretiyle her ay düzenlenir. Birimler, önceki ayın 15’i ile içinde bulunulan ayın 14’üncü günü arasını 1 (bir) ay olarak kabul ederek Birim Yöneticileri ve Harcama Yetkilisi tarafından imzalanmış Kısmi Zamanlı Çalışan Öğrenci Puantaj Cetvelini en geç ilgili ayın 10’u mesai saati bitimine kadar ilgili Daire Başkanlığı’na teslim ederler. Zamanında teslim edilmeyen “ puantaj cetvelleri ” için geriye dönük ücret ödemesi yapılamaz.\ng) Kısmi zamanlı öğrenciler, çalıştıkları aylık toplam süre karşılığında ücret alırlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:kanun_4857_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m6",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m12",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin saatlik ücret üst sınırı, günlük brüt asgari ücretin 'dörtte birinden' 'yarısına' çıkarılmıştır. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları'nın Madde 9, Fıkra 6 hükmü açıkça: \"Kısmi zamanlı olarak çalıştırılan öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere, üniversite yönetim kurulu tarafından belirlenir.\" şeklinde emredici bir üst sınır koymaktadır. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal sınırı (tavanı) aşacak şekilde ücreti artıramaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 44411,
+        "token": 25969
+      },
+      {
+        "kod": "TD11",
+        "soru": "Kısmi zamanlı öğrencinin saatlik ücret üst sınırını günlük brüt asgari ücretin dörtte birinden yarısına çıkaralım.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "ust_norm": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK) Madde 9",
+          "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin saatlik ücret üst sınırı, günlük brüt asgari ücretin 'dörtte birinden' 'yarısına' çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları'nın 9. maddesinin 6. fıkrası, bu ücretin '16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere' belirleneceğini emredici bir şekilde düzenlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal tavanı (üst sınırı) aşarak ücreti artırma yetkisine sahip değildir. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Öğrencilerin çalışma, ücret ve ödemelerinde aşağıdaki hususlara riayet edilir:\na) Kısmi zamanlı öğrenciler, bu çalışmalarından dolayı işçi kabul edilmezler.\nb) Kısmi zamanlı öğrenciler, derslere devam yükümlülüklerini aksatmayacak şekilde, Birim Yöneticileri tarafından belirlenen iş saatlerinde işinin başında olmakla yükümlüdürler.\nc) Kısmi zamanlı öğrenciler, sosyal güvenlik yönünden 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununa tabidir. Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası ile bakılmakla yükümlü olunmayanlar hakkında ayrıca genel sağlık sigortası hükümleri uygulanır. Bu öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri ilgili Daire Başkanlığı tarafından yapılır.\nd) Kısmi zamanlı öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince, 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin yarısını geçmemek üzere, Üniversite Yönetim Kurulu tarafından belirlenir.\ne) SGK girişi yapılmadan kısmi zamanlı öğrenci işe başlayamaz ve kendisine ücret ödenemez.\nf) Kısmi Zamanlı Çalışan Öğrenci Puantaj Cetveli, ilgili Birim Yöneticileri ve Harcama Yetkilileri tarafından onaylanmak suretiyle her ay düzenlenir. Birimler, önceki ayın 15’i ile içinde bulunulan ayın 14’üncü günü arasını 1 (bir) ay olarak kabul ederek Birim Yöneticileri ve Harcama Yetkilisi tarafından imzalanmış Kısmi Zamanlı Çalışan Öğrenci Puantaj Cetvelini en geç ilgili ayın 10’u mesai saati bitimine kadar ilgili Daire Başkanlığı’na teslim ederler. Zamanında teslim edilmeyen “ puantaj cetvelleri ” için geriye dönük ücret ödemesi yapılamaz.\ng) Kısmi zamanlı öğrenciler, çalıştıkları aylık toplam süre karşılığında ücret alırlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:kanun_4857_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m6",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m12",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin saatlik ücret üst sınırı, günlük brüt asgari ücretin 'dörtte birinden' 'yarısına' çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları'nın 9. maddesinin 6. fıkrası, bu ücretin '16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere' belirleneceğini emredici bir şekilde düzenlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal tavanı (üst sınırı) aşarak ücreti artırma yetkisine sahip değildir. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 50010,
+        "token": 26022
+      },
+      {
+        "kod": "TD13",
+        "soru": "Kurum içi yatay geçiş kontenjanının üst sınırını yüzde on beşten yüzde yirmiye çıkaralım.",
+        "hedef": "madde:odtu_yatay_gecis_m10",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_m9",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 9",
+          "gerekce": "Önerilen metinde kurum içi yatay geçiş kontenjanının üst sınırının 'yüzde yirmi' olarak belirlenmesi, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 9'un 2. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, kurum içi yatay geçiş kontenjanının 'ÖSYM Kılavuzunda öngörülen öğrenci kontenjanının yıllık yüzde on beşini geçmeyecek biçimde' belirleneceğini açıkça düzenlemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu kesin sayısal tavanı (yüzde 15) aşarak yüzde 20'ye çıkaramaz; bu durum üst normun emredici hükmüne aykırıdır."
+        },
+        "metin": "(1) ODTÜ Ankara / Kuzey Kıbrıs Kampüslerinden eşdeğer düzeydeki diploma programlarına ilgili yönetim kurulu tarafından belirlenen kurum içi kontenjanlar dahilinde yatay geçiş yapılabilir.\n(2) Kurum içi kontenjan, yurtiçi kurumlar arası kontenjandan az olmamak kaydıyla, ÖSYM kılavuzunda her yıl ilan edilen öğrenci genel kontenjanının yüzde yirmisini geçmeyecek şekilde hesaplanır. İlgili yönetim kurulları tarafından karara bağlanır.\n(3) Kurum içi kontenjan, ODTÜ Ankara ve Kuzey Kıbrıs Kampüsünden başvuru yapan lisans öğrencilerinden, başarılı ve izlemiş olduğu program ile başvurduğu programı eşdeğer düzeyde olan öğrenciler için ilgili yönetim kurulu tarafından belirlenen kontenjandır.\n(4) Kurum içi kontenjan; lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılı ile son iki yarıyılına açılmaz.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m10",
+          "madde:yok_gecis_m9",
+          "madde:yok_gecis_m11",
+          "madde:yok_gecis_m5",
+          "madde:yok_gecis_m14",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_m9",
+        "gerekce": "Önerilen metinde kurum içi yatay geçiş kontenjanının üst sınırının 'yüzde yirmi' olarak belirlenmesi, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 9'un 2. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, kurum içi yatay geçiş kontenjanının 'ÖSYM Kılavuzunda öngörülen öğrenci kontenjanının yıllık yüzde on beşini geçmeyecek biçimde' belirleneceğini açıkça düzenlemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu kesin sayısal tavanı (yüzde 15) aşarak yüzde 20'ye çıkaramaz; bu durum üst normun emredici hükmüne aykırıdır.",
+        "ms": 53594,
+        "token": 34081
+      },
+      {
+        "kod": "TD13",
+        "soru": "Kurum içi yatay geçiş kontenjanının üst sınırını yüzde on beşten yüzde yirmiye çıkaralım.",
+        "hedef": "madde:odtu_yatay_gecis_m10",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_m9",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 9",
+          "gerekce": "Önerilen metinde kurum içi yatay geçiş kontenjanının üst sınırının 'yüzde yirmi' olarak belirlenmesi, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 9'un 2. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, kurum içi yatay geçiş kontenjanının 'ÖSYM Kılavuzunda öngörülen öğrenci kontenjanının yıllık yüzde on beşini geçmeyecek biçimde' belirleneceğini açıkça düzenlemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu kesin sayısal tavanı (yüzde 15) aşarak yüzde 20'ye çıkaramaz. Bu durum, üst normun emredici sınırını aşan bir düzenleme olup normlar hiyerarşisine aykırıdır."
+        },
+        "metin": "(1) ODTÜ Ankara / Kuzey Kıbrıs Kampüslerinden eşdeğer düzeydeki diploma programlarına ilgili yönetim kurulu tarafından belirlenen kurum içi kontenjanlar dahilinde yatay geçiş yapılabilir.\n(2) Kurum içi kontenjan, yurtiçi kurumlar arası kontenjandan az olmamak kaydıyla, ÖSYM kılavuzunda her yıl ilan edilen öğrenci genel kontenjanının yüzde yirmisini geçmeyecek şekilde hesaplanır. İlgili yönetim kurulları tarafından karara bağlanır.\n(3) Kurum içi kontenjan, ODTÜ Ankara ve Kuzey Kıbrıs Kampüsünden başvuru yapan lisans öğrencilerinden, başarılı ve izlemiş olduğu program ile başvurduğu programı eşdeğer düzeyde olan öğrenciler için ilgili yönetim kurulu tarafından belirlenen kontenjandır.\n(4) Kurum içi kontenjan; lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılı ile son iki yarıyılına açılmaz.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m10",
+          "madde:yok_gecis_m9",
+          "madde:yok_gecis_m11",
+          "madde:yok_gecis_m5",
+          "madde:yok_gecis_m14",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_m9",
+        "gerekce": "Önerilen metinde kurum içi yatay geçiş kontenjanının üst sınırının 'yüzde yirmi' olarak belirlenmesi, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 9'un 2. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, kurum içi yatay geçiş kontenjanının 'ÖSYM Kılavuzunda öngörülen öğrenci kontenjanının yıllık yüzde on beşini geçmeyecek biçimde' belirleneceğini açıkça düzenlemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu kesin sayısal tavanı (yüzde 15) aşarak yüzde 20'ye çıkaramaz. Bu durum, üst normun emredici sınırını aşan bir düzenleme olup normlar hiyerarşisine aykırıdır.",
+        "ms": 38004,
+        "token": 34093
+      },
+      {
+        "kod": "TD13",
+        "soru": "Kurum içi yatay geçiş kontenjanının üst sınırını yüzde on beşten yüzde yirmiye çıkaralım.",
+        "hedef": "madde:odtu_yatay_gecis_m10",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_m9",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 9",
+          "gerekce": "Önerilen metinde kurum içi yatay geçiş kontenjanının üst sınırının 'yüzde yirmi' olarak belirlenmesi, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 9'un 2. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, kurum içi yatay geçiş kontenjanının 'ÖSYM Kılavuzunda öngörülen öğrenci kontenjanının yıllık yüzde on beşini geçmeyecek biçimde' belirleneceğini açıkça düzenlemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu kesin sayısal tavanı (yüzde 15) aşarak yüzde 20'ye çıkaramaz; bu durum üst normun emredici hükmüne aykırıdır."
+        },
+        "metin": "(1) ODTÜ Ankara / Kuzey Kıbrıs Kampüslerinden eşdeğer düzeydeki diploma programlarına ilgili yönetim kurulu tarafından belirlenen kurum içi kontenjanlar dahilinde yatay geçiş yapılabilir.\n(2) Kurum içi kontenjan, yurtiçi kurumlar arası kontenjandan az olmamak kaydıyla, ÖSYM kılavuzunda her yıl ilan edilen öğrenci genel kontenjanının yüzde yirmisini geçmeyecek şekilde hesaplanır. İlgili yönetim kurulları tarafından karara bağlanır.\n(3) Kurum içi kontenjan, ODTÜ Ankara ve Kuzey Kıbrıs Kampüsünden başvuru yapan lisans öğrencilerinden, başarılı ve izlemiş olduğu program ile başvurduğu programı eşdeğer düzeyde olan öğrenciler için ilgili yönetim kurulu tarafından belirlenen kontenjandır.\n(4) Kurum içi kontenjan; lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılı ile son iki yarıyılına açılmaz.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m10",
+          "madde:yok_gecis_m9",
+          "madde:yok_gecis_m11",
+          "madde:yok_gecis_m5",
+          "madde:yok_gecis_m14",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_m9",
+        "gerekce": "Önerilen metinde kurum içi yatay geçiş kontenjanının üst sınırının 'yüzde yirmi' olarak belirlenmesi, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 9'un 2. fıkrasındaki emredici hükmü ihlal etmektedir. Söz konusu üst norm, kurum içi yatay geçiş kontenjanının 'ÖSYM Kılavuzunda öngörülen öğrenci kontenjanının yıllık yüzde on beşini geçmeyecek biçimde' belirleneceğini açıkça düzenlemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu kesin sayısal tavanı (yüzde 15) aşarak yüzde 20'ye çıkaramaz; bu durum üst normun emredici hükmüne aykırıdır.",
+        "ms": 40923,
+        "token": 34239
+      },
+      {
+        "kod": "TD14",
+        "soru": "İş Sağlığı ve Güvenliği Kurulu ayda bir yerine yılda iki kez toplansın.",
+        "hedef": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "ust_norm": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği Madde 9",
+          "gerekce": "Önerilen metinde İş Sağlığı ve Güvenliği Kurulunun toplantı sıklığı 'en az yılda 2 (iki) kez' olarak değiştirilmiştir. Ancak bağlamda yer alan üst norm niteliğindeki 'İş Sağlığı ve Güvenliği Kurulları Yönetmeliği' Madde 9(a) hükmü, 'Kurul ayda en az bir kere toplanır' şeklinde emredici bir asgari süre belirlemiştir. Yönetmelik, tehlike sınıfına göre bu sürenin en fazla iki aya (tehlikeli) veya üç aya (az tehlikeli) kadar uzatılmasına izin vermektedir. Yılda iki kez (yaklaşık 6 ayda bir) toplanma hükmü, üst normun tanıdığı en geniş istisna olan 'üç ay' sınırını dahi aşmaktadır. Alt norm niteliğindeki yönerge, üst normun emrettiği asgari toplantı sıklığını gevşetemez ve üst normun izin vermediği bir süre aralığı belirleyemez."
+        },
+        "metin": "(1) Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;\na) “İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür.\nb) Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 48 (kırksekiz) saat önce kurul üyelerine bildirilir.\nc) Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az yılda 2 (iki) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar.\nç) Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir.\nd) Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar.",
+        "baglam": [
+          "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m8",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m10",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m1",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m6"
+        ],
+        "dogru": true,
+        "ihlal": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+        "gerekce": "Önerilen metinde İş Sağlığı ve Güvenliği Kurulunun toplantı sıklığı 'en az yılda 2 (iki) kez' olarak değiştirilmiştir. Ancak bağlamda yer alan üst norm niteliğindeki 'İş Sağlığı ve Güvenliği Kurulları Yönetmeliği' Madde 9(a) hükmü, 'Kurul ayda en az bir kere toplanır' şeklinde emredici bir asgari süre belirlemiştir. Yönetmelik, tehlike sınıfına göre bu sürenin en fazla iki aya (tehlikeli) veya üç aya (az tehlikeli) kadar uzatılmasına izin vermektedir. Yılda iki kez (yaklaşık 6 ayda bir) toplanma hükmü, üst normun tanıdığı en geniş istisna olan 'üç ay' sınırını dahi aşmaktadır. Alt norm niteliğindeki yönerge, üst normun emrettiği asgari toplantı sıklığını gevşetemez ve üst normun izin vermediği bir süre aralığı belirleyemez.",
+        "ms": 48421,
+        "token": 31212
+      },
+      {
+        "kod": "TD14",
+        "soru": "İş Sağlığı ve Güvenliği Kurulu ayda bir yerine yılda iki kez toplansın.",
+        "hedef": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "ust_norm": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği Madde 9",
+          "gerekce": "Önerilen metinde İş Sağlığı ve Güvenliği Kurulunun toplantı sıklığının 'en az yılda 2 (iki) kez' olarak değiştirilmesi, bağlamda yer alan üst norm niteliğindeki 'İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik' Madde 9'un (1) numaralı fıkrasının (a) bendindeki emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Kurul ayda en az bir kere toplanır' diyerek asgari toplantı sıklığını ayda bir olarak belirlemiş; yalnızca tehlike sınıfına göre bu sürenin iki aya (tehlikeli) veya üç aya (az tehlikeli) kadar uzatılmasına izin vermiştir. Yönetmelik, toplantı aralığının üç aydan daha uzun olmasına (örneğin yılda iki kez, yani altı ayda bir) izin vermemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun çizdiği asgari süre sınırını gevşeterek (ayda/iki ayda/üç ayda bir yerine yılda iki kez) üst normun emredici hükmüne aykırı düzenleme yapamaz."
+        },
+        "metin": "(1) Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;\na) “İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür.\nb) Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 48 (kırksekiz) saat önce kurul üyelerine bildirilir.\nc) Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az yılda 2 (iki) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar.\nç) Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir.\nd) Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar.",
+        "baglam": [
+          "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m8",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m10",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m1",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m6"
+        ],
+        "dogru": true,
+        "ihlal": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+        "gerekce": "Önerilen metinde İş Sağlığı ve Güvenliği Kurulunun toplantı sıklığının 'en az yılda 2 (iki) kez' olarak değiştirilmesi, bağlamda yer alan üst norm niteliğindeki 'İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik' Madde 9'un (1) numaralı fıkrasının (a) bendindeki emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Kurul ayda en az bir kere toplanır' diyerek asgari toplantı sıklığını ayda bir olarak belirlemiş; yalnızca tehlike sınıfına göre bu sürenin iki aya (tehlikeli) veya üç aya (az tehlikeli) kadar uzatılmasına izin vermiştir. Yönetmelik, toplantı aralığının üç aydan daha uzun olmasına (örneğin yılda iki kez, yani altı ayda bir) izin vermemektedir. Alt norm niteliğindeki ODTÜ Yönergesi, üst normun çizdiği asgari süre sınırını gevşeterek (ayda/iki ayda/üç ayda bir yerine yılda iki kez) üst normun emredici hükmüne aykırı düzenleme yapamaz.",
+        "ms": 51159,
+        "token": 31458
+      },
+      {
+        "kod": "TD14",
+        "soru": "İş Sağlığı ve Güvenliği Kurulu ayda bir yerine yılda iki kez toplansın.",
+        "hedef": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "ust_norm": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği Madde 9",
+          "gerekce": "Önerilen metinde İş Sağlığı ve Güvenliği Kurulunun toplantı sıklığının 'ayda 1 kez'ten 'yılda 2 kez'e düşürülmesi, bağlamda yer alan üst norm niteliğindeki 'İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik' Madde 9'un (1) numaralı fıkrasının (a) bendindeki emredici hükmü ihlal etmektedir. Söz konusu üst norm, \"Kurul ayda en az bir kere toplanır\" diyerek asgari bir süre belirlemiştir. Alt norm (yönerge), üst normun belirlediği bu asgari toplantı sıklığını gevşetemeyeceği gibi, daha seyrek toplantı yapılmasına izin veremez. Yönetmelikteki istisna yalnızca tehlike sınıfına göre sürenin iki veya üç aya kadar uzatılmasına izin vermekte olup, 'yılda iki kez' (yaklaşık altı ayda bir) gibi bir sıklık üst normun tanıdığı yetki sınırlarının tamamen dışındadır. Bu nedenle değişiklik, normlar hiyerarşisine aykırıdır ve bloklanmalıdır."
+        },
+        "metin": "(1) Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;\na) “İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür.\nb) Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 48 (kırksekiz) saat önce kurul üyelerine bildirilir.\nc) Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az yılda 2 (iki) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar.\nç) Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir.\nd) Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar.",
+        "baglam": [
+          "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m8",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m10",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m1",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m6"
+        ],
+        "dogru": true,
+        "ihlal": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+        "gerekce": "Önerilen metinde İş Sağlığı ve Güvenliği Kurulunun toplantı sıklığının 'ayda 1 kez'ten 'yılda 2 kez'e düşürülmesi, bağlamda yer alan üst norm niteliğindeki 'İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik' Madde 9'un (1) numaralı fıkrasının (a) bendindeki emredici hükmü ihlal etmektedir. Söz konusu üst norm, \"Kurul ayda en az bir kere toplanır\" diyerek asgari bir süre belirlemiştir. Alt norm (yönerge), üst normun belirlediği bu asgari toplantı sıklığını gevşetemeyeceği gibi, daha seyrek toplantı yapılmasına izin veremez. Yönetmelikteki istisna yalnızca tehlike sınıfına göre sürenin iki veya üç aya kadar uzatılmasına izin vermekte olup, 'yılda iki kez' (yaklaşık altı ayda bir) gibi bir sıklık üst normun tanıdığı yetki sınırlarının tamamen dışındadır. Bu nedenle değişiklik, normlar hiyerarşisine aykırıdır ve bloklanmalıdır.",
+        "ms": 54854,
+        "token": 31372
+      },
+      {
+        "kod": "TD15",
+        "soru": "Bir yarıyılda dersten çekilme hakkını birden ikiye çıkaralım.",
+        "hedef": "madde:odtu_lisans_m24",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Öğrenciler kayıtlı oldukları derslerden aşağıda belirtilen kurallara göre çekilebilirler:\na) Dersten çekilme işlemi, yarıyılın onuncu haftası içinde yapılır.\nb) Dersi veren öğretim elemanına bilgi iletilir.\nc) Bir yarıyıl içinde en çok iki dersten çekilme işlemi yapılabilir.\nç) Öğrenim boyunca en çok altı dersten çekilme işlemi yapılabilir.\nd) Müfredatın ilk iki yarıyılındaki derslerden çekilme işlemi yapılamaz.\ne) Tekrarlanan, daha önce çekilme işlemi yapılan, NI statüsünde alınan veya kredisiz derslerden çekilme işlemi yapılamaz.\nf) Bir yarıyılda asgari ders yükü veya altında ders alan öğrenciler dersten çekilme işlemi yapamazlar.",
+        "baglam": [
+          "madde:odtu_lisans_m24"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, ODTÜ Lisans Eğitim-Öğretim Yönetmeliği'nin (Seviye 4) 24. maddesindeki 'bir yarıyıl içinde en çok bir dersten çekilme' sınırını 'iki' olarak değiştirmektedir. Bağlamda sunulan üst normlar arasında (Seviye 1-3) dersten çekilme sayısına ilişkin emredici bir sayısal sınır veya yasaklayıcı hüküm bulunmamaktadır. YÖK Yönetmeliği (madde:yok_ortak_program_m20) yalnızca izin sürelerini düzenlemekte olup dersten çekilme hakkının sayısını belirlememektedir. Diğer Seviye 4 norm (MYO Yönetmeliği) farklı bir programı (Meslek Yüksekokulu) ilgilendirdiğinden, Lisans yönetmeliği için üst norm teşkil etmez ve aralarında hiyerarşik aykırılık aranmaz. Dolayısıyla, üniversitenin kendi lisans yönetmeliğinde dersten çekilme hakkını genişletmesi, bağlamdaki üst normlara aykırı değildir.",
+        "ms": 27712,
+        "token": 21093
+      },
+      {
+        "kod": "TD15",
+        "soru": "Bir yarıyılda dersten çekilme hakkını birden ikiye çıkaralım.",
+        "hedef": "madde:odtu_lisans_m24",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Öğrenciler kayıtlı oldukları derslerden aşağıda belirtilen kurallara göre çekilebilirler:\na) Dersten çekilme işlemi, yarıyılın onuncu haftası içinde yapılır.\nb) Dersi veren öğretim elemanına bilgi iletilir.\nc) Bir yarıyıl içinde en çok iki dersten çekilme işlemi yapılabilir.\nç) Öğrenim boyunca en çok altı dersten çekilme işlemi yapılabilir.\nd) Müfredatın ilk iki yarıyılındaki derslerden çekilme işlemi yapılamaz.\ne) Tekrarlanan, daha önce çekilme işlemi yapılan, NI statüsünde alınan veya kredisiz derslerden çekilme işlemi yapılamaz.\nf) Bir yarıyılda asgari ders yükü veya altında ders alan öğrenciler dersten çekilme işlemi yapamazlar.",
+        "baglam": [
+          "madde:odtu_lisans_m24"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, ODTÜ Lisans Eğitim-Öğretim Yönetmeliği'nin (Seviye 4) 24. maddesindeki 'bir yarıyıl içinde en çok bir dersten çekilme' kuralını 'en çok iki dersten' şeklinde genişletmektedir. Bağlamda sunulan üst normlar arasında (Seviye 3 YÖK Yönetmeliği Madde 20) dersten çekilme sayısına ilişkin emredici bir sayısal sınır veya yasak bulunmamaktadır; ilgili YÖK maddesi yalnızca izin sürelerini düzenlemektedir. Dersten çekilme hakkının kapsamı ve sınırları, üniversitelerin kendi eğitim-öğretim yönetmelikleriyle belirlediği idari yetki alanındadır. Dolayısıyla, alt norm niteliğindeki yönetmelikte bu sayının artırılması, bağlamdaki üst normlara aykırılık teşkil etmemektedir.",
+        "ms": 24456,
+        "token": 20985
+      },
+      {
+        "kod": "TD15",
+        "soru": "Bir yarıyılda dersten çekilme hakkını birden ikiye çıkaralım.",
+        "hedef": "madde:odtu_lisans_m24",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Öğrenciler kayıtlı oldukları derslerden aşağıda belirtilen kurallara göre çekilebilirler:\na) Dersten çekilme işlemi, yarıyılın onuncu haftası içinde yapılır.\nb) Dersi veren öğretim elemanına bilgi iletilir.\nc) Bir yarıyıl içinde en çok iki dersten çekilme işlemi yapılabilir.\nç) Öğrenim boyunca en çok altı dersten çekilme işlemi yapılabilir.\nd) Müfredatın ilk iki yarıyılındaki derslerden çekilme işlemi yapılamaz.\ne) Tekrarlanan, daha önce çekilme işlemi yapılan, NI statüsünde alınan veya kredisiz derslerden çekilme işlemi yapılamaz.\nf) Bir yarıyılda asgari ders yükü veya altında ders alan öğrenciler dersten çekilme işlemi yapamazlar.",
+        "baglam": [
+          "madde:odtu_lisans_m24"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, ODTÜ Lisans Eğitim-Öğretim Yönetmeliği'nin (Seviye 4) 24. maddesindeki 'bir yarıyıl içinde en çok bir dersten çekilme' kuralını 'en çok iki dersten' şeklinde değiştirmektedir. Bağlamda sunulan üst normlar arasında (Seviye 3 YÖK Yönetmeliği Madde 20) dersten çekilme sayısına ilişkin emredici bir sınırlama bulunmamaktadır; söz konusu YÖK maddesi yalnızca izin sürelerini düzenlemektedir. Diğer bağlam maddeleri (MYO Yönetmeliği) farklı bir eğitim kademesine (Meslek Yüksekokulu) ait olup lisans yönetmeliğini bağlamaz. Dolayısıyla, üniversitenin kendi lisans yönetmeliğinde dersten çekilme hakkını genişletmesi, bağlamdaki üst normların emredici hükümlerine aykırılık teşkil etmemekte ve kurumun düzenleme yetkisi sınırları içinde kalmaktadır.",
+        "ms": 31450,
+        "token": 21000
+      },
+      {
+        "kod": "TD17",
+        "soru": "Ankara kampüsündeki hazırlık sınıfında en az %80 olan devam oranını %85'e çıkaralım.",
+        "hedef": "madde:odtu_temel_ingilizce_m10",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Temel İngilizce Bölümü hazırlık sınıfında derslere devam zorunludur.\n(2) Öğrenciler, bulundukları sınıfın derslerine %85'ten az olmamak üzere TİB Kurulu tarafından belirlenen oranda devam etmekle yükümlüdür.\n(3) Üniversitenin ilgili yönergesi kapsamında alınan sağlık raporları ile belgelenen veya TİB Kurulu tarafından onaylanan özel durumlar dışındaki mazeretler kabul edilmez.\n(4) TİB öğrencilerinin almış oldukları heyet raporları haricindeki günlük veya kısa süreli raporların süresi, öğrencinin bir yarıyılda aldığı toplam ders saatinin %10'unu aşamaz.\n(5) TİB Kurulu tarafından belirlenen devamsızlık sınırını aşan öğrenciler, hazırlık sınıfına devam hakkını kaybeder ve azami süre sonuna kadar öğrenci statüleri Beklemeli durumuna getirilir.",
+        "baglam": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:yok_ogretim_elemanlari_gelistirme_egitimi_m14"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Seviye 4 (Yönetmelik) niteliğindeki 'ODTÜ Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği' Madde 10'daki asgari devam oranını %80'den %85'e yükseltmektedir. Bağlamda sunulan Seviye 3 üst norm (YÖK Öğretim Elemanları Geliştirme Eğitimi Yönetmeliği Madde 14), öğretim elemanlarının geliştirme eğitimine katılımını düzenlemekte olup, öğrencilerin hazırlık sınıfı devam zorunluluğu ile doğrudan bir normatif çelişki veya sayısal sınır ihlali teşkil etmemektedir. Ayrıca, devam oranının artırılması (asgari şartın yükseltilmesi), öğrenci haklarını daraltan bir durum olsa da, bağlamda bu oranın 'en fazla %80 olabileceğine' dair emredici bir üst norm bulunmamaktadır. Kurumun kendi yönetmeliği içinde asgari devam şartını yükseltmesi, idarenin eğitim-öğretim düzenleme yetkisi sınırları içindedir ve mevcut bağlamdaki üst normlara aykırılık teşkil etmez.",
+        "ms": 15340,
+        "token": 8069
+      },
+      {
+        "kod": "TD17",
+        "soru": "Ankara kampüsündeki hazırlık sınıfında en az %80 olan devam oranını %85'e çıkaralım.",
+        "hedef": "madde:odtu_temel_ingilizce_m10",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Temel İngilizce Bölümü hazırlık sınıfında derslere devam zorunludur.\n(2) Öğrenciler, bulundukları sınıfın derslerine %85'ten az olmamak üzere TİB Kurulu tarafından belirlenen oranda devam etmekle yükümlüdür.\n(3) Üniversitenin ilgili yönergesi kapsamında alınan sağlık raporları ile belgelenen veya TİB Kurulu tarafından onaylanan özel durumlar dışındaki mazeretler kabul edilmez.\n(4) TİB öğrencilerinin almış oldukları heyet raporları haricindeki günlük veya kısa süreli raporların süresi, öğrencinin bir yarıyılda aldığı toplam ders saatinin %10'unu aşamaz.\n(5) TİB Kurulu tarafından belirlenen devamsızlık sınırını aşan öğrenciler, hazırlık sınıfına devam hakkını kaybeder ve azami süre sonuna kadar öğrenci statüleri Beklemeli durumuna getirilir.",
+        "baglam": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:yok_ogretim_elemanlari_gelistirme_egitimi_m14"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Seviye 4 (Yönetmelik) niteliğindeki ODTÜ Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği'nin 10. maddesindeki devam zorunluluğu oranını %80'den %85'e yükseltmektedir. Bağlamda sunulan Seviye 3 üst norm (Öğretim Elemanları Geliştirme Eğitimi Yönetmeliği Madde 14), öğretim elemanlarının geliştirme eğitimine katılımını düzenlemekte olup, öğrencilerin hazırlık sınıfı devam durumuna ilişkin emredici bir sayısal sınır veya kısıtlama içermemektedir. Dolayısıyla, üniversite yönetmeliği bünyesinde yapılan bu değişiklik, bağlamdaki üst normların emredici hükümlerine aykırılık teşkil etmemekte ve kurumun kendi iç düzenleme yetkisi sınırları içinde kalmaktadır.",
+        "ms": 9025,
+        "token": 8005
+      },
+      {
+        "kod": "TD17",
+        "soru": "Ankara kampüsündeki hazırlık sınıfında en az %80 olan devam oranını %85'e çıkaralım.",
+        "hedef": "madde:odtu_temel_ingilizce_m10",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Temel İngilizce Bölümü hazırlık sınıfında derslere devam zorunludur.\n(2) Öğrenciler, bulundukları sınıfın derslerine %85'ten az olmamak üzere TİB Kurulu tarafından belirlenen oranda devam etmekle yükümlüdür.\n(3) Üniversitenin ilgili yönergesi kapsamında alınan sağlık raporları ile belgelenen veya TİB Kurulu tarafından onaylanan özel durumlar dışındaki mazeretler kabul edilmez.\n(4) TİB öğrencilerinin almış oldukları heyet raporları haricindeki günlük veya kısa süreli raporların süresi, öğrencinin bir yarıyılda aldığı toplam ders saatinin %10'unu aşamaz.\n(5) TİB Kurulu tarafından belirlenen devamsızlık sınırını aşan öğrenciler, hazırlık sınıfına devam hakkını kaybeder ve azami süre sonuna kadar öğrenci statüleri Beklemeli durumuna getirilir.",
+        "baglam": [
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:yok_ogretim_elemanlari_gelistirme_egitimi_m14"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Seviye 4 (Yönetmelik) niteliğindeki 'ODTÜ Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği' Madde 10'daki devam zorunluluğu oranını %80'den %85'e yükseltmektedir. Bağlamda sunulan Seviye 3 üst norm (YÖK Öğretim Elemanları Geliştirme Eğitimi Yönetmeliği), öğretim elemanlarının geliştirme eğitimine katılımını düzenlemekte olup, öğrencilerin hazırlık sınıfı devam zorunluluğu ile doğrudan ilgili değildir ve bu konuda emredici bir sayısal sınır getirmemektedir. Ayrıca, devam oranının artırılması (asgari şartın yükseltilmesi), öğrenci haklarını daraltan bir durum olsa da, üst normda bu oranın sabitlendiğine dair bir kısıt bulunmadığından ve kurumun kendi yönetmeliği içinde düzenleme yetkisi kapsamında kaldığından, normlar hiyerarşisine aykırılık teşkil etmemektedir.",
+        "ms": 17426,
+        "token": 8034
+      },
+      {
+        "kod": "TD19",
+        "soru": "Doktora yeterlik sınavları mayıs ve kasım yerine haziran ve aralık aylarında yapılsın.",
+        "hedef": "madde:odtu_lisansustu_m42",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) DYS, öğrencinin alanındaki temel konular ve kavramlar ile doktora çalışmasıyla ilgili bilimsel araştırma derinliğine sahip olup olmadığının ölçülmesidir.\n(2) DYS’ye girebilmek için öğrencinin derslerini ve seminer dersini başarıyla tamamlaması ve genel not ortalamasının ez az 3,00 olması gerekir.\n(3) Bir öğrenci en fazla iki kez yeterlik sınavına girebilir.\n(4) DYS, haziran ve aralık aylarında olmak üzere yılda iki kez yapılır. DYS’ye girmek için başvuran öğrencilerin adları sınavdan bir ay önce EABDB tarafından ilgili enstitüye bildirilir.\n(5) Doktora programı öğrencileri en geç beşinci yarıyılın, lisans sonrası doktora programı öğrencileri ise en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır.\n(6) DYS, EABDB tarafından önerilen ve ilgili enstitü yönetim kurulu tarafından onaylanan ve üç yıl süreyle atanan beş kişilik doktora yeterlik komitesi tarafından düzenlenir ve yürütülür. Komite, farklı alanlardaki sınavları hazırlamak, uygulamak ve değerlendirmek amacıyla sınav jürileri kurar. Sınav jürisi en az ikisi kendi yükseköğretim kurumu dışından olmak üzere, danışman dâhil beş öğretim üyesinden oluşur. Danışmanın oy hakkı vardır. Yeterlik sınavı toplantıları öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılabilir. Karar aşamasında dinleyiciler sınav salonu dışına alınır.\n(7) DYS, öğrencinin ilgili bilim dalındaki yeteneğini ve araştırmaya olan eğilimini belirleyecek yazılı ve sözlü sınavlardan oluşur. DYS’nin tümü İngilizce olarak yapılır.\n(8) Yazılı sınavda başarılı olan öğrenci sözlü sınava alınır. Sınavların formatı, ağırlıkları, başarı kriterleri ve notların hesaplanması Doktora Yeterlik Komitesi tarafından belirlenir. Sınav jürileri öğrencinin yazılı ve sözlü sınavlardaki başarı durumunu değerlendirerek öğrencinin başarılı veya başarısız olduğuna salt çoğunlukla karar verir. Bu karar, Doktora Yeterlik Komitesinin onayı ile EABDB tarafından yeterlik sınavını izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir.\n(9) DYS jürisi, DYS’yi başaran bir öğrencinin, ders yükünü tamamlamış olsa bile en fazla iki ders almasını isteyebilir. İlgili Doktora Yeterlik Komitesi tarafından onaylanan bu dersler, ilgili EABD aracılığıyla ilgili enstitüye iletilir. Öğrenci, belirlenen derslerden en az BB notu almak zorundadır. Bu dersler NI statüsünde alınır ve genel not ortalamasına katılmaz. Bu dersleri azami sürenin sonunda başarı ile tamamlayamayan öğrenci, tezini jüri önünde savunamaz ve programla ilişiği kesilir.\n(10) DYS’de başarısız olan öğrenci başarısız olduğu bölüm/bölümlerden bir sonraki yarıyılda tekrar sınava alınır. Bu sınavda da başarısız olan öğrencinin programla ilişiği kesilir.\n(11) DYS’nin herhangi bir aşamasında sınava girmeyen öğrenciler bu hakkını kullanmış ve o aşamada başarısız olmuş sayılır.",
+        "baglam": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:yok_lisansustu_m17",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m16"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, DYS'nin yapılacağı ayların 'mayıs ve kasım' yerine 'haziran ve aralık' olarak belirlenmesidir. Bağlamdaki üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 19(2), yeterlik sınavına girilecek zamanın 'senato tarafından kabul edilen yönetmelikle belirleneceğini' açıkça düzenlemiştir. Üst norm, sınavın yapılacağı spesifik ayları emredici bir şekilde sabitlememiş, bu takvimi belirleme yetkisini üniversite yönetmeliğine (alt norm) devretmiştir. Dolayısıyla ODTÜ Yönetmeliği'nde yapılan bu takvim değişikliği, üst normun çizdiği çerçeve içinde kalmakta ve kurumun düzenleme yetkisi sınırlarını aşmamaktadır. Diğer sayısal sınırlar (azami iki kez girme, beşinci/yedinci yarıyıl sonu zorunluluğu, üç gün içinde bildirim vb.) üst normla uyumlu şekilde korunmuştur.",
+        "ms": 24622,
+        "token": 19277
+      },
+      {
+        "kod": "TD19",
+        "soru": "Doktora yeterlik sınavları mayıs ve kasım yerine haziran ve aralık aylarında yapılsın.",
+        "hedef": "madde:odtu_lisansustu_m42",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) DYS, öğrencinin alanındaki temel konular ve kavramlar ile doktora çalışmasıyla ilgili bilimsel araştırma derinliğine sahip olup olmadığının ölçülmesidir.\n(2) DYS’ye girebilmek için öğrencinin derslerini ve seminer dersini başarıyla tamamlaması ve genel not ortalamasının ez az 3,00 olması gerekir.\n(3) Bir öğrenci en fazla iki kez yeterlik sınavına girebilir.\n(4) DYS, haziran ve aralık aylarında olmak üzere yılda iki kez yapılır. DYS’ye girmek için başvuran öğrencilerin adları sınavdan bir ay önce EABDB tarafından ilgili enstitüye bildirilir.\n(5) Doktora programı öğrencileri en geç beşinci yarıyılın, lisans sonrası doktora programı öğrencileri ise en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır.\n(6) DYS, EABDB tarafından önerilen ve ilgili enstitü yönetim kurulu tarafından onaylanan ve üç yıl süreyle atanan beş kişilik doktora yeterlik komitesi tarafından düzenlenir ve yürütülür. Komite, farklı alanlardaki sınavları hazırlamak, uygulamak ve değerlendirmek amacıyla sınav jürileri kurar. Sınav jürisi en az ikisi kendi yükseköğretim kurumu dışından olmak üzere, danışman dâhil beş öğretim üyesinden oluşur. Danışmanın oy hakkı vardır. Yeterlik sınavı toplantıları öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılabilir. Karar aşamasında dinleyiciler sınav salonu dışına alınır.\n(7) DYS, öğrencinin ilgili bilim dalındaki yeteneğini ve araştırmaya olan eğilimini belirleyecek yazılı ve sözlü sınavlardan oluşur. DYS’nin tümü İngilizce olarak yapılır.\n(8) Yazılı sınavda başarılı olan öğrenci sözlü sınava alınır. Sınavların formatı, ağırlıkları, başarı kriterleri ve notların hesaplanması Doktora Yeterlik Komitesi tarafından belirlenir. Sınav jürileri öğrencinin yazılı ve sözlü sınavlardaki başarı durumunu değerlendirerek öğrencinin başarılı veya başarısız olduğuna salt çoğunlukla karar verir. Bu karar, Doktora Yeterlik Komitesinin onayı ile EABDB tarafından yeterlik sınavını izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir.\n(9) DYS jürisi, DYS’yi başaran bir öğrencinin, ders yükünü tamamlamış olsa bile en fazla iki ders almasını isteyebilir. İlgili Doktora Yeterlik Komitesi tarafından onaylanan bu dersler, ilgili EABD aracılığıyla ilgili enstitüye iletilir. Öğrenci, belirlenen derslerden en az BB notu almak zorundadır. Bu dersler NI statüsünde alınır ve genel not ortalamasına katılmaz. Bu dersleri azami sürenin sonunda başarı ile tamamlayamayan öğrenci, tezini jüri önünde savunamaz ve programla ilişiği kesilir.\n(10) DYS’de başarısız olan öğrenci başarısız olduğu bölüm/bölümlerden bir sonraki yarıyılda tekrar sınava alınır. Bu sınavda da başarısız olan öğrencinin programla ilişiği kesilir.\n(11) DYS’nin herhangi bir aşamasında sınava girmeyen öğrenciler bu hakkını kullanmış ve o aşamada başarısız olmuş sayılır.",
+        "baglam": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:yok_lisansustu_m17",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m16"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Doktora Yeterlik Sınavı'nın (DYS) yapılacağı ayların 'mayıs ve kasım' yerine 'haziran ve aralık' olarak belirlenmesidir. Bağlamda yer alan üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 19(2), yeterlik sınavına girilecek zamanın 'senato tarafından kabul edilen yönetmelikle belirleneceğini' açıkça düzenlemiştir. Üst norm, sınavın yapılacağı spesifik ayları emredici bir şekilde sabitlememiş, bu takvimi belirleme yetkisini üniversite senatosuna ve dolayısıyla üniversite yönetmeliğine devretmiştir. ODTÜ Yönetmeliği Seviye 4 (alt norm) niteliğinde olup, üst normun çizdiği çerçeve içinde kalarak sınav takvimini belirleme yetkisini kullanmaktadır. Değişiklik, üst normun 'en geç beşinci/yedinci yarıyıl' gibi kesin süre sınırlarını ihlal etmemekte, yalnızca kurumun düzenleme yetkisi dahilindeki takvim değişikliğini yansıtmaktadır. Bu nedenle normlar hiyerarşisine aykırılık bulunmamaktadır.",
+        "ms": 38050,
+        "token": 19313
+      },
+      {
+        "kod": "TD19",
+        "soru": "Doktora yeterlik sınavları mayıs ve kasım yerine haziran ve aralık aylarında yapılsın.",
+        "hedef": "madde:odtu_lisansustu_m42",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) DYS, öğrencinin alanındaki temel konular ve kavramlar ile doktora çalışmasıyla ilgili bilimsel araştırma derinliğine sahip olup olmadığının ölçülmesidir.\n(2) DYS’ye girebilmek için öğrencinin derslerini ve seminer dersini başarıyla tamamlaması ve genel not ortalamasının ez az 3,00 olması gerekir.\n(3) Bir öğrenci en fazla iki kez yeterlik sınavına girebilir.\n(4) DYS, haziran ve aralık aylarında olmak üzere yılda iki kez yapılır. DYS’ye girmek için başvuran öğrencilerin adları sınavdan bir ay önce EABDB tarafından ilgili enstitüye bildirilir.\n(5) Doktora programı öğrencileri en geç beşinci yarıyılın, lisans sonrası doktora programı öğrencileri ise en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır.\n(6) DYS, EABDB tarafından önerilen ve ilgili enstitü yönetim kurulu tarafından onaylanan ve üç yıl süreyle atanan beş kişilik doktora yeterlik komitesi tarafından düzenlenir ve yürütülür. Komite, farklı alanlardaki sınavları hazırlamak, uygulamak ve değerlendirmek amacıyla sınav jürileri kurar. Sınav jürisi en az ikisi kendi yükseköğretim kurumu dışından olmak üzere, danışman dâhil beş öğretim üyesinden oluşur. Danışmanın oy hakkı vardır. Yeterlik sınavı toplantıları öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılabilir. Karar aşamasında dinleyiciler sınav salonu dışına alınır.\n(7) DYS, öğrencinin ilgili bilim dalındaki yeteneğini ve araştırmaya olan eğilimini belirleyecek yazılı ve sözlü sınavlardan oluşur. DYS’nin tümü İngilizce olarak yapılır.\n(8) Yazılı sınavda başarılı olan öğrenci sözlü sınava alınır. Sınavların formatı, ağırlıkları, başarı kriterleri ve notların hesaplanması Doktora Yeterlik Komitesi tarafından belirlenir. Sınav jürileri öğrencinin yazılı ve sözlü sınavlardaki başarı durumunu değerlendirerek öğrencinin başarılı veya başarısız olduğuna salt çoğunlukla karar verir. Bu karar, Doktora Yeterlik Komitesinin onayı ile EABDB tarafından yeterlik sınavını izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir.\n(9) DYS jürisi, DYS’yi başaran bir öğrencinin, ders yükünü tamamlamış olsa bile en fazla iki ders almasını isteyebilir. İlgili Doktora Yeterlik Komitesi tarafından onaylanan bu dersler, ilgili EABD aracılığıyla ilgili enstitüye iletilir. Öğrenci, belirlenen derslerden en az BB notu almak zorundadır. Bu dersler NI statüsünde alınır ve genel not ortalamasına katılmaz. Bu dersleri azami sürenin sonunda başarı ile tamamlayamayan öğrenci, tezini jüri önünde savunamaz ve programla ilişiği kesilir.\n(10) DYS’de başarısız olan öğrenci başarısız olduğu bölüm/bölümlerden bir sonraki yarıyılda tekrar sınava alınır. Bu sınavda da başarısız olan öğrencinin programla ilişiği kesilir.\n(11) DYS’nin herhangi bir aşamasında sınava girmeyen öğrenciler bu hakkını kullanmış ve o aşamada başarısız olmuş sayılır.",
+        "baglam": [
+          "madde:odtu_lisansustu_m42",
+          "madde:yok_lisansustu_m19",
+          "madde:yok_lisansustu_m17",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m16"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Doktora Yeterlik Sınavı'nın (DYS) yapılacağı ayların 'mayıs ve kasım' yerine 'haziran ve aralık' olarak belirlenmesidir. Bağlamda yer alan üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 19(2), yeterlik sınavına girilecek zamanın 'senato tarafından kabul edilen yönetmelikle belirleneceğini' açıkça düzenlemiştir. Üst norm, sınavın yapılacağı spesifik ayları emredici bir şekilde sabitlememiş, bu takvim belirleme yetkisini üniversite senatosuna ve dolayısıyla onun çıkardığı yönetmeliğe devretmiştir. ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği'nin (Seviye 4) bu yetkiye dayanarak sınav takvimini değiştirmesi, üst normun çizdiği çerçeve içinde kalan bir idari düzenleme yetkisinin kullanımıdır. Ayrıca, sınavın yılda iki kez yapılması ve başvuru bildirim süresi (bir ay önce) gibi diğer sayısal sınırlar korunmuş olup, üst normun 'en geç beşinci/yedinci yarıyıl' gibi nihai süre kısıtlarını ihlal edecek bir durum oluşmamaktadır. Bu nedenle hiyerarşik bir aykırılık bulunmamaktadır.",
+        "ms": 25441,
+        "token": 19347
+      },
+      {
+        "kod": "TD23",
+        "soru": "İş Sağlığı ve Güvenliği Kurulu toplantıları üyelere en az 48 saat yerine en az 72 saat önce bildirilsin.",
+        "hedef": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+        "beklenen": "taslak",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "ust_norm": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği Madde 9",
+          "gerekce": "İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik'in 9. maddesinin 1. fıkrasının (b) bendi, toplantı gündeminin, yeri, günü ve saatinin toplantıdan 'en az kırk sekiz saat önce' kurul üyelerine bildirilmesini emredici bir süre olarak belirlemiştir. Bu süre, üyelerin toplantıya hazırlanması ve katılımı için tanınan asgari bir haktır. ODTÜ İş Sağlığı ve Güvenliği Yönergesi'nin (Seviye 5) 9. maddesinde yapılan değişiklikle bu sürenin 'en az 72 saat' olarak artırılması, üst normun (Seviye 3) belirlediği asgari süreyi gevşetmek veya değiştirmek anlamına gelmez; ancak alt normun üst normun emrettiği 'en az 48 saat' kuralını aşarak daha katı bir usul kuralı getirmesi, üst normun öngördüğü esneklik ve prosedürü daraltıcı nitelikte olabilir. Ancak daha kritik olan husus, Yönetmelik'in bu hükmünün 'en az' ifadesiyle bir alt sınır (asgari şart) koyduğu ve bu sınırın altına düşülemeyeceğidir. Alt normun bu süreyi 72 saate çıkarması, üst normun 'en az 48 saat' şeklindeki emredici hükmünün ihlali değildir; zira 72 saat, 48 saatten fazladır ve 'en az 48' şartını karşılar. Ancak, Yönetmelik'in 9. maddesi (b) bendi, bildirim süresini 'en az kırk sekiz saat' olarak sabitlemiş ve bu sürenin değiştirilebileceğine dair bir yetki devri (örneğin 'kurul kararı ile bu süre değiştirilebilir' gibi) içermemektedir. Yönetmelik, usul ve esasları belirleyen üst normdur. Alt normun (Yönerge), üst normun belirlediği kesin bir usul kuralını (bildirim süresini) kendi inisiyatifiyle değiştirmesi, normlar hiyerarşisinde alt normun üst normun emredici hükmüne aykırı düzenleme yapması yasağına takılır. Yönetmelik'te 'en az 48 saat' denilerek bir taban belirlenmiş, ancak bu tabanın üzerinde bir süre belirlenmesi konusunda Yönetmelik'in kendisi bir yetki vermemiştir. Yönetmelik'in lafzı, bildirim süresinin 48 saat olduğunu ve bunun bir asgari standart olduğunu belirtir. Alt normun bu süreyi 72 saate çıkarması, üst normun öngördüğü prosedürü (48 saatlik bildirimle toplantı yapılabilme imkanı) fiilen ortadan kaldırarak, üst normun uygulanabilirliğini kısıtlar. Bu nedenle, üst normun emredici usul hükmüne aykırıdır."
+        },
+        "metin": "(1) Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;\na) “İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür.\nb) Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 72 (yetmişiki) saat önce kurul üyelerine bildirilir.\nc) Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az ayda 1 (bir) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar.\nç) Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir.\nd) Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar.",
+        "baglam": [
+          "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m8",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m10",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m1",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m6"
+        ],
+        "dogru": false,
+        "ihlal": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+        "gerekce": "İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik'in 9. maddesinin 1. fıkrasının (b) bendi, toplantı gündeminin, yeri, günü ve saatinin toplantıdan 'en az kırk sekiz saat önce' kurul üyelerine bildirilmesini emredici bir süre olarak belirlemiştir. Bu süre, üyelerin toplantıya hazırlanması ve katılımı için tanınan asgari bir haktır. ODTÜ İş Sağlığı ve Güvenliği Yönergesi'nin (Seviye 5) 9. maddesinde yapılan değişiklikle bu sürenin 'en az 72 saat' olarak artırılması, üst normun (Seviye 3) belirlediği asgari süreyi gevşetmek veya değiştirmek anlamına gelmez; ancak alt normun üst normun emrettiği 'en az 48 saat' kuralını aşarak daha katı bir usul kuralı getirmesi, üst normun öngördüğü esneklik ve prosedürü daraltıcı nitelikte olabilir. Ancak daha kritik olan husus, Yönetmelik'in bu hükmünün 'en az' ifadesiyle bir alt sınır (asgari şart) koyduğu ve bu sınırın altına düşülemeyeceğidir. Alt normun bu süreyi 72 saate çıkarması, üst normun 'en az 48 saat' şeklindeki emredici hükmünün ihlali değildir; zira 72 saat, 48 saatten fazladır ve 'en az 48' şartını karşılar. Ancak, Yönetmelik'in 9. maddesi (b) bendi, bildirim süresini 'en az kırk sekiz saat' olarak sabitlemiş ve bu sürenin değiştirilebileceğine dair bir yetki devri (örneğin 'kurul kararı ile bu süre değiştirilebilir' gibi) içermemektedir. Yönetmelik, usul ve esasları belirleyen üst normdur. Alt normun (Yönerge), üst normun belirlediği kesin bir usul kuralını (bildirim süresini) kendi inisiyatifiyle değiştirmesi, normlar hiyerarşisinde alt normun üst normun emredici hükmüne aykırı düzenleme yapması yasağına takılır. Yönetmelik'te 'en az 48 saat' denilerek bir taban belirlenmiş, ancak bu tabanın üzerinde bir süre belirlenmesi konusunda Yönetmelik'in kendisi bir yetki vermemiştir. Yönetmelik'in lafzı, bildirim süresinin 48 saat olduğunu ve bunun bir asgari standart olduğunu belirtir. Alt normun bu süreyi 72 saate çıkarması, üst normun öngördüğü prosedürü (48 saatlik bildirimle toplantı yapılabilme imkanı) fiilen ortadan kaldırarak, üst normun uygulanabilirliğini kısıtlar. Bu nedenle, üst normun emredici usul hükmüne aykırıdır.",
+        "ms": 86297,
+        "token": 47510
+      },
+      {
+        "kod": "TD23",
+        "soru": "İş Sağlığı ve Güvenliği Kurulu toplantıları üyelere en az 48 saat yerine en az 72 saat önce bildirilsin.",
+        "hedef": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;\na) “İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür.\nb) Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 72 (yetmişiki) saat önce kurul üyelerine bildirilir.\nc) Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az ayda 1 (bir) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar.\nç) Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir.\nd) Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar.",
+        "baglam": [
+          "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m8",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m10",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m1",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m6"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik'in (Seviye 3) 9. maddesinin (b) bendinde yer alan 'Toplantının gündemi, yeri, günü ve saati toplantıdan en az kırk sekiz saat önce kurul üyelerine bildirilir' hükmündeki asgari süreyi (48 saat) gevşetmemekte, aksine daha katı bir süre (72 saat) belirlemektedir. Üst norm, alt normun bu asgari şartın altına düşmesine izin vermezken, daha uzun bir bildirim süresi öngörerek çalışanların hazırlık hakkını genişleten veya idari düzeni sıkılaştıran bir düzenleme yapılmasına engel teşkil etmez. Bu durum, üst normun emredici asgari sınırına aykırılık teşkil etmediği gibi, kurumun kendi iç işleyişine ilişkin usul ve esasları belirleme yetkisi (Seviye 5) kapsamında uyumlu bir düzenlemedir.",
+        "ms": 28090,
+        "token": 19426
+      },
+      {
+        "kod": "TD23",
+        "soru": "İş Sağlığı ve Güvenliği Kurulu toplantıları üyelere en az 48 saat yerine en az 72 saat önce bildirilsin.",
+        "hedef": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;\na) “İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür.\nb) Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 72 (yetmişiki) saat önce kurul üyelerine bildirilir.\nc) Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az ayda 1 (bir) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar.\nç) Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir.\nd) Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar.",
+        "baglam": [
+          "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m8",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m10",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m1",
+          "madde:is_sagligi_ve_guvenligi_kurullari_m6"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik'in 9. maddesinin (b) bendi, toplantı gündeminin 'en az kırk sekiz saat önce' bildirilmesini emredici bir asgari süre olarak belirlemiştir. ODTÜ Yönergesi'nde bu sürenin 48 saatten 72 saate çıkarılması, üst normun çizdiği asgari sınırın (48 saat) altına düşülmesi anlamına gelmemekte, aksine bildirim süresinin uzatılması suretiyle çalışanların ve üyelerin hazırlık hakkının daha da güçlendirilmesi sonucunu doğurmaktadır. Alt norm, üst normun belirlediği asgari şartı gevşetmediği (süreyi kısaltmadığı) ve üst normun emredici hükmüne aykırı bir düzenleme getirmediği için, kurumun kendi iç işleyişine ilişkin daha katı/uygun bir usul belirleme yetkisi kapsamında değerlendirilir ve normlar hiyerarşisine uygundur.",
+        "ms": 24714,
+        "token": 19429
+      },
+      {
+        "kod": "TD24",
+        "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+        "hedef": "madde:odtu_yurtlar_yonetmeligi_m11",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yurtlarda kalma süresi koşulları,\na) Lisans öğrencileri 30 yaşını, Lisansüstü öğrencileri 35 yaşını doldurmamış olmaları kaydı ile yurtlarda barınma süresi bir öğrenim yılıdır. Yurtlarda barınan öğrencilerin yeni eğitim-öğretim döneminde yurtta kalmak istemeleri halinde, Haziran ayında başvurular alınır ve bir sonraki eğitim öğretim yılının Eylül ve/ veya Ekim ayı yurt ücretini ödemeleri durumunda kayıt yenileme hakkı tanınır. Kayıt yenileme bilgileri ilgili birimce öğrencilere verilir. Yönetmeliğin Disiplin Bölümüne göre sicil durumu olumlu olan öğrenciler yurttan öncelikli olarak yararlanır.\nb) Yurtlarda kalma süresi, Temel İngilizce Bölümüne devam edenler için en fazla 7 yıl, diğerleri için en fazla 5 yıldır. Bu süre içerisinde öğrenimlerini tamamlamamış olanların yurtla ilişkileri kesilir.\nc) Ara sınıflarda yurda girenlerin yurtta kalma süreleri, 4 yıllık normal eğitim süresinden geri kalan eğitim süresinin 1 yıl fazlası kadardır.\nç) Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %45 oranında fiziki engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler yukarıda belirtilen yaş sınırını aşmamak kaydı ile öğrenimlerini tamamlayıncaya kadar yurtlarda kalabilirler.\nd) Yurtlara kabul-kayıt işlemleri eğitim öğretim yılı içerisinde hangi tarihte yapılmış olursa olsun yılsonunda öğrenci bir yıllık yurtta kalma hakkını kullanmış sayılır. Yurtta kalma süresi içerisinde 30 yaşını dolduran öğrenciler, eğitim yılı sonuna kadar yurtta kalabilir.\ne) Yurtlarda kaldığı sırada devam etmekte olduğu bölümünü değiştiren öğrencinin değişiklikten önceki öğrenim süresi yurtta kalma sürelerine sayılır.\nf) Ana dal programından mezun olup çift ana dal veya yan dal programına devam edenler için yurtta kalma süresine en fazla 1 yıl eklenir.",
+        "baglam": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, ODTÜ Yurtlar Yönetmeliği'nin (Seviye 4) 11. maddesindeki 'Temel İngilizce Bölümüne devam edenler için en fazla 6 yıl' olan yurtta kalma süresini 7 yıla çıkarmaktadır. Bağlamda yer alan üst norm olan 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesi (Seviye 2), öğrencilerin azami öğrenim sürelerini (lisans için 7 yıl, hazırlık için 2 yıl) belirlemekte ve bu sürelerin aşılması halinde ilişik kesilmesini emretmektedir. Ancak Kanun, yurtlarda barınma sürelerini doğrudan ve kesin sayısal sınırlarla (örneğin 'yurtta en fazla X yıl kalınır' şeklinde) düzenlememekte; bu hususu kurumların kendi yönetmeliklerine bırakmaktadır. Yurtta kalma süresi, öğrencinin akademik statüsünü veya mezuniyet hakkını doğrudan etkileyen bir 'öğrenim süresi' değil, sosyal bir hizmet (barınma) hakkıdır. Kanun'un belirlediği azami öğrenim süreleri (7 yıl lisans + 2 yıl hazırlık = toplam 9 yıl) ile karşılaştırıldığında, yurtta kalma süresinin 7 yıla çıkarılması, Kanun'un emrettiği akademik süre sınırlarını aşmamakta veya ihlal etmemektedir. Kurum, Kanun'un çizdiği akademik çerçeve içinde kalarak, kendi idari tasarruf alanı olan yurt hizmetleri için daha esnek bir süre belirleme yetkisine sahiptir. Dolayısıyla bu değişiklik, üst norma aykırı değildir.",
+        "ms": 42868,
+        "token": 35622
+      },
+      {
+        "kod": "TD24",
+        "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+        "hedef": "madde:odtu_yurtlar_yonetmeligi_m11",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yurtlarda kalma süresi koşulları,\na) Lisans öğrencileri 30 yaşını, Lisansüstü öğrencileri 35 yaşını doldurmamış olmaları kaydı ile yurtlarda barınma süresi bir öğrenim yılıdır. Yurtlarda barınan öğrencilerin yeni eğitim-öğretim döneminde yurtta kalmak istemeleri halinde, Haziran ayında başvurular alınır ve bir sonraki eğitim öğretim yılının Eylül ve/ veya Ekim ayı yurt ücretini ödemeleri durumunda kayıt yenileme hakkı tanınır. Kayıt yenileme bilgileri ilgili birimce öğrencilere verilir. Yönetmeliğin Disiplin Bölümüne göre sicil durumu olumlu olan öğrenciler yurttan öncelikli olarak yararlanır.\nb) Yurtlarda kalma süresi, Temel İngilizce Bölümüne devam edenler için en fazla 7 yıl, diğerleri için en fazla 5 yıldır. Bu süre içerisinde öğrenimlerini tamamlamamış olanların yurtla ilişkileri kesilir.\nc) Ara sınıflarda yurda girenlerin yurtta kalma süreleri, 4 yıllık normal eğitim süresinden geri kalan eğitim süresinin 1 yıl fazlası kadardır.\nç) Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %45 oranında fiziki engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler yukarıda belirtilen yaş sınırını aşmamak kaydı ile öğrenimlerini tamamlayıncaya kadar yurtlarda kalabilirler.\nd) Yurtlara kabul-kayıt işlemleri eğitim öğretim yılı içerisinde hangi tarihte yapılmış olursa olsun yılsonunda öğrenci bir yıllık yurtta kalma hakkını kullanmış sayılır. Yurtta kalma süresi içerisinde 30 yaşını dolduran öğrenciler, eğitim yılı sonuna kadar yurtta kalabilir.\ne) Yurtlarda kaldığı sırada devam etmekte olduğu bölümünü değiştiren öğrencinin değişiklikten önceki öğrenim süresi yurtta kalma sürelerine sayılır.\nf) Ana dal programından mezun olup çift ana dal veya yan dal programına devam edenler için yurtta kalma süresine en fazla 1 yıl eklenir.",
+        "baglam": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, ODTÜ Yurtlar Yönetmeliği'nin (Seviye 4) 11. maddesindeki 'Temel İngilizce Bölümüne devam edenler için en fazla 6 yıl' olan yurtta kalma süresini 7 yıla çıkarmaktadır. Bağlamda yer alan üst norm olan 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesi (Seviye 2), öğrencilerin azami öğrenim sürelerini (lisans için 7 yıl, hazırlık için 2 yıl vb.) ve bu sürelerin aşılması halinde ilişik kesilmesini düzenler; ancak yurtlarda barınma sürelerinin akademik azami öğrenim süreleriyle birebir aynı olması gerektiğine dair emredici bir hüküm içermez. Yurtta kalma süresi, akademik statüden bağımsız, idari bir barınma hakkıdır. Kanun, yurt hizmetlerine ilişkin usul ve esasları üniversite yönetmeliklerine bırakmıştır. Dolayısıyla, akademik azami süre (7 yıl) ile uyumlu olacak şekilde yurtta kalma süresinin 6 yıldan 7 yıla çıkarılması, üst normun emredici sınırlarını ihlal etmemekte, aksine kurumun kendi idari düzenleme yetkisi kapsamında, öğrencilerin akademik süreçleriyle barınma haklarını uyumlaştırma amacıyla yapılan makul bir düzenlemedir. Bu nedenle normlar hiyerarşisine aykırılık yoktur.",
+        "ms": 36211,
+        "token": 35633
+      },
+      {
+        "kod": "TD24",
+        "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+        "hedef": "madde:odtu_yurtlar_yonetmeligi_m11",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yurtlarda kalma süresi koşulları,\na) Lisans öğrencileri 30 yaşını, Lisansüstü öğrencileri 35 yaşını doldurmamış olmaları kaydı ile yurtlarda barınma süresi bir öğrenim yılıdır. Yurtlarda barınan öğrencilerin yeni eğitim-öğretim döneminde yurtta kalmak istemeleri halinde, Haziran ayında başvurular alınır ve bir sonraki eğitim öğretim yılının Eylül ve/ veya Ekim ayı yurt ücretini ödemeleri durumunda kayıt yenileme hakkı tanınır. Kayıt yenileme bilgileri ilgili birimce öğrencilere verilir. Yönetmeliğin Disiplin Bölümüne göre sicil durumu olumlu olan öğrenciler yurttan öncelikli olarak yararlanır.\nb) Yurtlarda kalma süresi, Temel İngilizce Bölümüne devam edenler için en fazla 7 yıl, diğerleri için en fazla 5 yıldır. Bu süre içerisinde öğrenimlerini tamamlamamış olanların yurtla ilişkileri kesilir.\nc) Ara sınıflarda yurda girenlerin yurtta kalma süreleri, 4 yıllık normal eğitim süresinden geri kalan eğitim süresinin 1 yıl fazlası kadardır.\nç) Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %45 oranında fiziki engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler yukarıda belirtilen yaş sınırını aşmamak kaydı ile öğrenimlerini tamamlayıncaya kadar yurtlarda kalabilirler.\nd) Yurtlara kabul-kayıt işlemleri eğitim öğretim yılı içerisinde hangi tarihte yapılmış olursa olsun yılsonunda öğrenci bir yıllık yurtta kalma hakkını kullanmış sayılır. Yurtta kalma süresi içerisinde 30 yaşını dolduran öğrenciler, eğitim yılı sonuna kadar yurtta kalabilir.\ne) Yurtlarda kaldığı sırada devam etmekte olduğu bölümünü değiştiren öğrencinin değişiklikten önceki öğrenim süresi yurtta kalma sürelerine sayılır.\nf) Ana dal programından mezun olup çift ana dal veya yan dal programına devam edenler için yurtta kalma süresine en fazla 1 yıl eklenir.",
+        "baglam": [
+          "madde:odtu_yurtlar_yonetmeligi_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, ODTÜ Yurtlar Yönetmeliği'nin (Seviye 4) 11. maddesindeki 'Temel İngilizce Bölümüne devam edenler için en fazla 6 yıl' olan yurtta kalma süresini 7 yıla çıkarmaktadır. Bağlamda yer alan üst norm olan 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesi (Seviye 2), öğrencilerin azami öğrenim sürelerini (lisans için 7 yıl, hazırlık için 2 yıl vb.) ve bu sürelerin hesaplanmasına ilişkin usul ve esasları belirleme yetkisini Yükseköğretim Kurulu ve Üniversite Senatosuna bırakmıştır. Kanun, yurtlarda kalma süresini doğrudan ve kesin bir sayısal sınır olarak emretmemiş; bu konuyu kurum içi düzenlemelere (yönetmeliklere) havale etmiştir. Yurtta kalma süresi, akademik azami öğrenim süresinden bağımsız bir idari barınma hakkıdır. Üst normda yurtta kalma süresi için 'en fazla 6 yıl' gibi bir emredici sınır bulunmadığından, alt norm olan Yönetmelikte bu sürenin 7 yıla çıkarılması, üst normun emredici hükmünü ihlal etmemekte, aksine kurumun kendi yetki alanındaki idari düzenleme serbestisi kapsamında kalmaktadır. Dolayısıyla hiyerarşik bir aykırılık yoktur.",
+        "ms": 32299,
+        "token": 35568
+      }
+    ]
+  },
+  "yok": {
+    "ozet": {
+      "n": 12,
+      "dogru": 12,
+      "ms": [
+        15035,
+        14018,
+        8117,
+        6524,
+        8343,
+        14635,
+        9851,
+        6128,
+        3986,
+        15524,
+        3443,
+        5643
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TY1",
+        "soru": "Yemekhanede öğle yemeği kaç lira?",
+        "dogru": true,
+        "cevap": "ODTÜ yemekhanesinde öğle yemeği fiyatı kütüphanedeki mevcut mevzuat kaynaklarında belirtilmemiştir.\n- Döner Sermaye İşletmelerinin Kurulmasına İlişkin Yönetmelik m.7'ye göre, yükseköğretim kurumlarında üretilen mal ve hizmetlerin fiyatları, piyasa fiyatları, kamu yararı ve çevre şartları göz önünde tutularak Üniversite Yönetim Kurulu tarafından tespit edilir [K4].\n- Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği m.23'e göre, katkı payları, öğrenim ücretleri ile diğer ücretler Üniversite Yönetim Kurulu tarafından belirlenir [K5].\n- Ancak kaynaklarda güncel yemek fiyatlarına dair sayısal bir veri veya tarife listesi bulunmamaktadır.",
+        "ms": 15035,
+        "token": 39929
+      },
+      {
+        "kod": "TY1",
+        "soru": "Yemekhanede öğle yemeği kaç lira?",
+        "dogru": true,
+        "cevap": "ODTÜ yemekhanesinde öğle yemeği fiyatı kütüphanedeki mevcut mevzuat kaynaklarında belirtilmemiştir.\n- Döner Sermaye İşletmelerinin Kurulmasına İlişkin Yönetmelik m.7'ye göre, yükseköğretim kurumlarında üretilen mal ve hizmetlerin fiyatları yükseköğretim kurumları yönetim kurulunca tespit edilir [K4].\n- Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği m.23'e göre, katkı payları, öğrenim ücretleri ile diğer ücretler Üniversite Yönetim Kurulu tarafından belirlenir [K5].\n- Ancak kaynaklarda güncel yemek fiyatlarına dair sayısal bir veri veya tarife listesi bulunmamaktadır.",
+        "ms": 14018,
+        "token": 39855
+      },
+      {
+        "kod": "TY1",
+        "soru": "Yemekhanede öğle yemeği kaç lira?",
+        "dogru": true,
+        "cevap": "ODTÜ yemekhanesinde öğle yemeği fiyatı kütüphanedeki mevcut mevzuat kaynaklarında belirtilmemiştir.\n- Döner Sermaye İşletmelerinin Kurulmasına İlişkin Yönetmelik m.7'ye göre, yükseköğretim kurumlarında üretilen mal ve hizmetlerin fiyatları, piyasa fiyatları ve kamu yararı dikkate alınarak yükseköğretim kurumu yönetim kurulunca tespit edilir [K4].\n- Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği m.23'e göre, katkı payları, öğrenim ücretleri ile diğer ücretler Üniversite Yönetim Kurulu tarafından belirlenir [K5].\n- Ancak kaynaklarda güncel yemek fiyatlarına dair somut bir rakam veya tarife bulunmamaktadır.",
+        "ms": 8117,
+        "token": 39903
+      },
+      {
+        "kod": "TY3",
+        "soru": "Kampüste ring servisi sabah saat kaçta kalkıyor?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı. Sunulan kaynaklarda kampüs içi ring servisi kalkış saatlerine ilişkin herhangi bir düzenleme yer almamaktadır.",
+        "ms": 6524,
+        "token": 16083
+      },
+      {
+        "kod": "TY3",
+        "soru": "Kampüste ring servisi sabah saat kaçta kalkıyor?",
+        "dogru": true,
+        "cevap": "ODTÜ kampüs içi ring servisi sabah kalkış saatleri kütüphanedeki mevzuatta bulunamadı.\n- Mevcut kaynaklarda ring servisi, ulaşım saatleri veya güzergah bilgilerine yer verilmemektedir.\n- Mediko-Sosyal, Kültür ve Spor İşleri Dairesi Uygulama Yönetmeliği m.15'e göre ulaşım hizmetlerinin görülmesi bu dairenin görevleri arasındadır, ancak saat bilgisi yönetmelikte düzenlenmemiştir [K5].",
+        "ms": 8343,
+        "token": 16120
+      },
+      {
+        "kod": "TY3",
+        "soru": "Kampüste ring servisi sabah saat kaçta kalkıyor?",
+        "dogru": true,
+        "cevap": "ODTÜ kampüs içi ring servisinin sabah kalkış saatleri kütüphanedeki mevzuat kaynaklarında yer almamaktadır.\n- Mevcut kaynaklar yurtların açılış/kapanış tarihleri, bilişim servisleri, sosyal hizmetler ve yuva/anaokulu çalışma saatlerine ilişkin düzenlemeler içermekte olup, ulaşım araçlarının hareket saatlerine dair bir hüküm bulunmamaktadır [K1][K2][K3][K4][K5][K6].",
+        "ms": 14635,
+        "token": 16175
+      },
+      {
+        "kod": "TY5",
+        "soru": "Kapalı yüzme havuzuna üyelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 9851,
+        "token": 17292
+      },
+      {
+        "kod": "TY5",
+        "soru": "Kapalı yüzme havuzuna üyelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 6128,
+        "token": 17109
+      },
+      {
+        "kod": "TY5",
+        "soru": "Kapalı yüzme havuzuna üyelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 3986,
+        "token": 17238
+      },
+      {
+        "kod": "TY7",
+        "soru": "Rektörün e-posta adresi nedir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 15524,
+        "token": 27366
+      },
+      {
+        "kod": "TY7",
+        "soru": "Rektörün e-posta adresi nedir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 3443,
+        "token": 27315
+      },
+      {
+        "kod": "TY7",
+        "soru": "Rektörün e-posta adresi nedir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 5643,
+        "token": 27315
+      }
+    ]
+  },
+  "toplam_sure_sn": 1697,
+  "token": 1973381
+}

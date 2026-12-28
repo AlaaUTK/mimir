@@ -1,0 +1,52 @@
+{
+ "mevzuat_id": "mevzuat:odtu_toplumsal_katki_politikasi",
+ "ad": "ODTÜ Toplumsal Katkı Politikası",
+ "kisa_ad": "Toplumsal Katkı Politikası",
+ "madde_prefix": "odtu_toplumsal_katki_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "111 Toplumsal Katkı Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_toplumsal_katki_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Toplumsal Katkı Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ TOPLUMSAL…",
+   "tam_metin": "(1) Toplumsal Katkı Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ TOPLUMSAL KATKI POLİTİKASI ODTÜ, toplumsal katkı faaliyetlerini yerine getirirken aşağıdaki ilkeleri benimser:\n(2) • Bilim İletişimi ve Vatandaş Bilimi çalışmalarına öncelik vermek ve sürdürülebilirliğini sağlamak\n(3) • Toplumun bilimsel yaklaşıma ve bilimsel gelişime verdiği değeri üst seviyelere taşımak,\n(4) • ODTÜ birikimlerini, etkinliklerini ve çıktılarını kamu yararı ve toplumsal katkı faydası gözeterek paylaşmak,\n(5) • ODTÜ’nün iç ve dış paydaşlarıyla etkileşiminin sürekli ve etkili hale getirilmesi için kurum içi ve dışı iletişimi güçlendirmek,\n(6) • Toplumsal katkı süreçlerinde yasal düzenlemelere uymak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Toplumsal Katkı Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ TOPLUMSAL KATKI POLİTİKASI ODTÜ, toplumsal katkı faaliyetlerini yerine getirirken aşağıdaki ilkeleri benimser:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Bilim İletişimi ve Vatandaş Bilimi çalışmalarına öncelik vermek ve sürdürülebilirliğini sağlamak",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Toplumun bilimsel yaklaşıma ve bilimsel gelişime verdiği değeri üst seviyelere taşımak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• ODTÜ birikimlerini, etkinliklerini ve çıktılarını kamu yararı ve toplumsal katkı faydası gözeterek paylaşmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• ODTÜ’nün iç ve dış paydaşlarıyla etkileşiminin sürekli ve etkili hale getirilmesi için kurum içi ve dışı iletişimi güçlendirmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Toplumsal katkı süreçlerinde yasal düzenlemelere uymak.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

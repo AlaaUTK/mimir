@@ -1,0 +1,363 @@
+{
+ "mevzuat_id": "mevzuat:yok_lisansustu_enstitulerin_teskilat_ve_isleyis",
+ "ad": "Lisans Üstü Eğitim Öğretim Enstitülerinin Teşkilât ve İşleyiş Yönetmeliği",
+ "kisa_ad": "Lisansüstü Enstitülerin Teşkilat ve İşleyiş Yönetmeliği",
+ "madde_prefix": "yok_lisansustu_enstitulerin_teskilat_ve_isleyis",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Lisansüstü Enstitülerin Teşkilat ve İşleyiş Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmelik enstitülerin eğitim, öğretim, işletme ve teşkilâtlanmalarında beraberliği sağlayarak uygulamalar arasındaki birliği temin amacı güder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik enstitülerin eğitim, öğretim, işletme ve teşkilâtlanmalarında beraberliği sağlayarak uygulamalar arasındaki birliği temin amacı güder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik rektörlüklere ve dekanlara bağlı bütün araştırma ve eğitim-öğretim enstitülerinin işleyiş ve teşkilâtlanmasını belirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik rektörlüklere ve dekanlara bağlı bütün araştırma ve eğitim-öğretim enstitülerinin işleyiş ve teşkilâtlanmasını belirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Teşkilât",
+   "tam_metin": "(1) 2547 sayılı Kanun'un 19. maddesi gereğince kurulan enstitülerin organları, bu organların seçimleri, görev süreleri, yetki ve sorumlulukları aşağıda belirlenmiştir.\na) Enstitünün organları, Enstitü Müdürü, Enstitü Kurulu ve Enstitü Yönetim Kuruludur.\nb) Enstitü Müdürü, fakültelerde üç yıl için ilgili dekanın önerisi üzerine rektör tarafindan atanır. Rektörlüğe bağlı enstitülerde bu atama doğrudan rektör tarafından yapılır. Süresi biten müdür tekrar atanabilir. Müdürün, enstitüde görevli aylıklı öğretim elemanları arasından üç yıl için atayacağı en çok iki yardımcısı bulunur.\n(2) Müdüre vekâlet etme veya müdürlüğün boşalması hallerinde yapılacak işlem, dekanlarda olduğu gibidir. Enstitü Müdürü, 2547 sayılı Kanunla dekanlara verilmiş olan görevleri enstitü bakımından yerine getirir.\nc) Enstitü Kurulu, müdürün başkanlığında, müdür yardımcıları ve enstitüyü oluşturan enstitü anabilim ve enstitü anasanat dalları başkanlarından oluşur.\nd) Enstitü Yönetim Kurulu, müdürün başkanlığında, müdür yardımcıları, müdürce gösterilecek altı aday arasından Enstitü Kurulu tarafından üç yıl için seçilecek üç öğretim üyesinden oluşur.\ne) Enstitü Kurulu ve Enstitü Yönetim Kurulu, 2547 sayılı Kanunla Fakülte Kurulu ve Fakülte Yönetim Kuruluna verilmiş görevleri enstitü bakımından yerine getirirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2547 sayılı Kanun'un 19. maddesi gereğince kurulan enstitülerin organları, bu organların seçimleri, görev süreleri, yetki ve sorumlulukları aşağıda belirlenmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Enstitünün organları, Enstitü Müdürü, Enstitü Kurulu ve Enstitü Yönetim Kuruludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Enstitü Müdürü, fakültelerde üç yıl için ilgili dekanın önerisi üzerine rektör tarafindan atanır. Rektörlüğe bağlı enstitülerde bu atama doğrudan rektör tarafından yapılır. Süresi biten müdür tekrar atanabilir. Müdürün, enstitüde görevli aylıklı öğretim elemanları arasından üç yıl için atayacağı en çok iki yardımcısı bulunur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdüre vekâlet etme veya müdürlüğün boşalması hallerinde yapılacak işlem, dekanlarda olduğu gibidir. Enstitü Müdürü, 2547 sayılı Kanunla dekanlara verilmiş olan görevleri enstitü bakımından yerine getirir.",
+     "bentler": [
+      {
+       "bent_no": "c",
+       "metin": "Enstitü Kurulu, müdürün başkanlığında, müdür yardımcıları ve enstitüyü oluşturan enstitü anabilim ve enstitü anasanat dalları başkanlarından oluşur."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Enstitü Yönetim Kurulu, müdürün başkanlığında, müdür yardımcıları, müdürce gösterilecek altı aday arasından Enstitü Kurulu tarafından üç yıl için seçilecek üç öğretim üyesinden oluşur."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Enstitü Kurulu ve Enstitü Yönetim Kurulu, 2547 sayılı Kanunla Fakülte Kurulu ve Fakülte Yönetim Kuruluna verilmiş görevleri enstitü bakımından yerine getirirler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Bir programda, lisansüstü eğitim-öğretim yapılabilmesi için, o programla…",
+   "tam_metin": "(1) (Değişik:RG-18/3/1989-20112) Bir programda, lisansüstü eğitim-öğretim yapılabilmesi için, o programla ilgili anabilim veya anasanat dalında lisans eğitim-öğretimi yapılmakta olması şart değildir.\n(2) Lisansüstü eğitim-öğretime rektörün önerisi üzerine Yükseköğretim Kurulu karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-18/3/1989-20112) Bir programda, lisansüstü eğitim-öğretim yapılabilmesi için, o programla ilgili anabilim veya anasanat dalında lisans eğitim-öğretimi yapılmakta olması şart değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Lisansüstü eğitim-öğretime rektörün önerisi üzerine Yükseköğretim Kurulu karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "2547 sayılı Kanun'un 19. maddesi hükmü gereğince, rektörlüklere…",
+   "tam_metin": "(1) 2547 sayılı Kanun'un 19. maddesi hükmü gereğince, rektörlüklere bağlı enstitülerin yapılarını oluşturan enstitü anabilim ve enstitü anasanat dalları aşağıdaki şekilde tespit edilir.\na) (Değişik:RG-28/10/1994-22095) Fen Bilimleri Enstitüsünün enstitü anabilim dalları, o üniversitede mevcut olan Fen, Mühendislik, Mimarlık, Mühendislik-Mimarlık, Gemi İnşaatı ve Deniz Bilimleri, Maden, İnşaat, Elektrik-Elektronik, Makina, Kimya-Metalurji, Uçak ve Uzay Bilimleri, Ziraa Orman, Su Ürünleri, Denizcilik Fakültelerinin bölümleri; Fen-Edebiyat, Endüstriyel Sanatlar Eğitim ile Eğitim Fakültelerinin Fen alanındaki bölümleri Mesleki Eğitim Fakültelerinin Teknoloji Eğitimi bölümüyle aynı adları taşırlar. Fakültelerin bölüm başkanları aynı zamanda enstitü anabilim dalının da başkanıdırlar.\nb) (Değişik:RG-28/10/1994-22095) Sosyal Bilimler Enstitüsünün enstitü anabilim ve enstitü anasanat dalları, o üniversitede mevcut olan Edebiyat, İktisat, İşletme, İktisadi ve İdari Bilimler, Siyasal Bilgiler, Hukuk, İlahiyat, Dil ve Tarih-Coğrafya, Güzel Sanatlar, İletişim, Mesleki Yaygın Eğitim, Ticaret ve Turizm Eğitimi, Eğitim Bilimleri Fakülteleri ile Konservatuvarların bölümleri; Fen-Edebiyat, İnsanî Bilimler ve Edebiyat, Meslek Eğitim ve Eğitim Fakültelerinin Fen alanı dışındaki bölümleriyle aynı adları taşırlar. Fakültelerin ve Konservatuvarların bölüm başkanları, aynı zamanda enstitü anabilim veya enstitü anasanat dalının da başkanıdırlar.\nc) (Değişik:RG-4/7/1988-19862) Sağlık Bilimleri Enstitüsünün enstitü anabilim dalları, o üniversitede mevcut olan Tıp, Diş Hekimliği, Eczacılık ve Veteriner Fakültelerinin eğitim yapılan anabilim dalları ile Eğitim Fakültelerinin beden eğitimi ve spor bölümleridir. Bu anabilim dallarının başkanları ile beden eğilimi ve spor bölüm başkanları aynı zamanda Sağlık Bilimleri Enstitüsünün anabilim dallarının da başkanlarıdır.\nd) Fen Bilimleri, Sosyal Bilimler ve Sağlık Bilimleri Enstitülerinde, rektörün önerisi ve Yükseköğretim Kurulu kararı ile lisans üstü öğretim yapmak üzere, bir fakülte, bölüm veya anabilim dalından değişik bir ad taşıyan, disiplinlerarası bir enstitü anabilim dalı kurulabilir. Bu tür bir enstitü anabilim dalının başkanı, ilgili dekanların görüşleri alınarak, Enstitü Müdürü tarafından atanır.\ne) (Değişik:RG-4/7/1988-19862) Fen Bilimleri, Sosyal Bilimler ve Sağlık Bilimleri Enstitüleri dışında kalan, rektörlüklere bağlı enstitülerin enstitü anabilim ve enstitü anasanat dalları, bu enstitülerin özellikleri dikkate alınarak, Yükseköğretim Kurulu tarafından tespit edilir. Bu enstitülerde, enstitü anabilim ve enstitü anasanat dalları başkanları Enstitü Müdürü tarafından atanır.\n(2) (Ek fıkra:RG-4/7/1988-19862) Enstitü anabilim dalı başkanları, fakültelerde bölüm başkanlarına verilen görevleri enstitü bakımından yerine getirirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2547 sayılı Kanun'un 19. maddesi hükmü gereğince, rektörlüklere bağlı enstitülerin yapılarını oluşturan enstitü anabilim ve enstitü anasanat dalları aşağıdaki şekilde tespit edilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "(Değişik:RG-28/10/1994-22095) Fen Bilimleri Enstitüsünün enstitü anabilim dalları, o üniversitede mevcut olan Fen, Mühendislik, Mimarlık, Mühendislik-Mimarlık, Gemi İnşaatı ve Deniz Bilimleri, Maden, İnşaat, Elektrik-Elektronik, Makina, Kimya-Metalurji, Uçak ve Uzay Bilimleri, Ziraa Orman, Su Ürünleri, Denizcilik Fakültelerinin bölümleri; Fen-Edebiyat, Endüstriyel Sanatlar Eğitim ile Eğitim Fakültelerinin Fen alanındaki bölümleri Mesleki Eğitim Fakültelerinin Teknoloji Eğitimi bölümüyle aynı adları taşırlar. Fakültelerin bölüm başkanları aynı zamanda enstitü anabilim dalının da başkanıdırlar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik:RG-28/10/1994-22095) Sosyal Bilimler Enstitüsünün enstitü anabilim ve enstitü anasanat dalları, o üniversitede mevcut olan Edebiyat, İktisat, İşletme, İktisadi ve İdari Bilimler, Siyasal Bilgiler, Hukuk, İlahiyat, Dil ve Tarih-Coğrafya, Güzel Sanatlar, İletişim, Mesleki Yaygın Eğitim, Ticaret ve Turizm Eğitimi, Eğitim Bilimleri Fakülteleri ile Konservatuvarların bölümleri; Fen-Edebiyat, İnsanî Bilimler ve Edebiyat, Meslek Eğitim ve Eğitim Fakültelerinin Fen alanı dışındaki bölümleriyle aynı adları taşırlar. Fakültelerin ve Konservatuvarların bölüm başkanları, aynı zamanda enstitü anabilim veya enstitü anasanat dalının da başkanıdırlar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "(Değişik:RG-4/7/1988-19862) Sağlık Bilimleri Enstitüsünün enstitü anabilim dalları, o üniversitede mevcut olan Tıp, Diş Hekimliği, Eczacılık ve Veteriner Fakültelerinin eğitim yapılan anabilim dalları ile Eğitim Fakültelerinin beden eğitimi ve spor bölümleridir. Bu anabilim dallarının başkanları ile beden eğilimi ve spor bölüm başkanları aynı zamanda Sağlık Bilimleri Enstitüsünün anabilim dallarının da başkanlarıdır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Fen Bilimleri, Sosyal Bilimler ve Sağlık Bilimleri Enstitülerinde, rektörün önerisi ve Yükseköğretim Kurulu kararı ile lisans üstü öğretim yapmak üzere, bir fakülte, bölüm veya anabilim dalından değişik bir ad taşıyan, disiplinlerarası bir enstitü anabilim dalı kurulabilir. Bu tür bir enstitü anabilim dalının başkanı, ilgili dekanların görüşleri alınarak, Enstitü Müdürü tarafından atanır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "(Değişik:RG-4/7/1988-19862) Fen Bilimleri, Sosyal Bilimler ve Sağlık Bilimleri Enstitüleri dışında kalan, rektörlüklere bağlı enstitülerin enstitü anabilim ve enstitü anasanat dalları, bu enstitülerin özellikleri dikkate alınarak, Yükseköğretim Kurulu tarafından tespit edilir. Bu enstitülerde, enstitü anabilim ve enstitü anasanat dalları başkanları Enstitü Müdürü tarafından atanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek fıkra:RG-4/7/1988-19862) Enstitü anabilim dalı başkanları, fakültelerde bölüm başkanlarına verilen görevleri enstitü bakımından yerine getirirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Bir fakülteye bağlı yüksekokullarda lisans üstü çalışmalar, fakültenin…",
+   "tam_metin": "(1) Bir fakülteye bağlı yüksekokullarda lisans üstü çalışmalar, fakültenin tabi olduğu statü içerisinde ve fakültenin lisans üstü eğitiminin devam ettiği enstitüde yapılır (Değişik fıkra:RG-28/10/1994-22095) Turizm İşletmeciliği ve Otelcilik Yüksekokulları, Sosyal Hizmetler Yüksekokulları mezunları Sosyal Bilimler Enstitülerinde; Sivil Havacılık Yüksekokulları, Tütün Eksperliği Yüksekokulları, Mesleki Teknoloji Yüksekokulları, Endüstriyel Sanatlar Yüksekokulları mezunları Fen Bilimleri Enstitülerinde; Fizik Tedavi ve Rehabilitasyon, Hemşirelik, Sağlık İdaresi, Sağlık Teknoloji, Ev Ekonomisi, Beden Eğitimi ve Spor, Hayvan Sağlığı Yüksekokulları mezunları Sağlık Bilimleri Enstitülerinde lisansüstü eğitim öğretim görebilirler. Bu yüksekokulların müdürleri veya yardımcıları bu alanlarda ilgili Enstitü anabilim dalı başkanı görevlerini de yürütürler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir fakülteye bağlı yüksekokullarda lisans üstü çalışmalar, fakültenin tabi olduğu statü içerisinde ve fakültenin lisans üstü eğitiminin devam ettiği enstitüde yapılır (Değişik fıkra:RG-28/10/1994-22095) Turizm İşletmeciliği ve Otelcilik Yüksekokulları, Sosyal Hizmetler Yüksekokulları mezunları Sosyal Bilimler Enstitülerinde; Sivil Havacılık Yüksekokulları, Tütün Eksperliği Yüksekokulları, Mesleki Teknoloji Yüksekokulları, Endüstriyel Sanatlar Yüksekokulları mezunları Fen Bilimleri Enstitülerinde; Fizik Tedavi ve Rehabilitasyon, Hemşirelik, Sağlık İdaresi, Sağlık Teknoloji, Ev Ekonomisi, Beden Eğitimi ve Spor, Hayvan Sağlığı Yüksekokulları mezunları Sağlık Bilimleri Enstitülerinde lisansüstü eğitim öğretim görebilirler. Bu yüksekokulların müdürleri veya yardımcıları bu alanlarda ilgili Enstitü anabilim dalı başkanı görevlerini de yürütürler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Lisansüstü programlar enstitü anabilim ve enstitü anasanat dalları…",
+   "tam_metin": "(1) (Değişik:RG-4/7/1988-19862) Lisansüstü programlar enstitü anabilim ve enstitü anasanat dalları ile aynı adları taşırlar. Ancak, rektörün önerisi ve Yükseköğretim Kurulu kararı ile bir enstitü anabilim veya enstitü anasanat dalında, o enstitü anabilim veya enstitü anasanat dalından değişik bir ad taşıyan bir lisansüstü program da açılabilir.\n(2) Bir lisansüstü programı; yüksek lisans, doktora veya sanatta yeterlik unvanlarına yönelik belirli sayıda ve belirli muhteva ve adları taşıyan zorunlu ve seçmeli dersler ile doktora yeterlik sınavı, sanat yeterliği sınavı, tez, sanat eseri ve uygulamalardan oluşur.\n(3) Enstitülerce yürütülecek lisansüstü programların asgari muhtevaları, Üniversitelerarası Kurulda belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-4/7/1988-19862) Lisansüstü programlar enstitü anabilim ve enstitü anasanat dalları ile aynı adları taşırlar. Ancak, rektörün önerisi ve Yükseköğretim Kurulu kararı ile bir enstitü anabilim veya enstitü anasanat dalında, o enstitü anabilim veya enstitü anasanat dalından değişik bir ad taşıyan bir lisansüstü program da açılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir lisansüstü programı; yüksek lisans, doktora veya sanatta yeterlik unvanlarına yönelik belirli sayıda ve belirli muhteva ve adları taşıyan zorunlu ve seçmeli dersler ile doktora yeterlik sınavı, sanat yeterliği sınavı, tez, sanat eseri ve uygulamalardan oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Enstitülerce yürütülecek lisansüstü programların asgari muhtevaları, Üniversitelerarası Kurulda belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "İşleyiş",
+   "tam_metin": "(1) (Değişik fıkra:RG-4/7/1988-19862) Lisansüstü öğretim, 2809 sayılı kanun ile üniversitelerde rektörlüklere bağlı olarak kurulan enstitüler tarafından düzenlenir ve yürütülür. Lisansüstü öğretim ve bununla ilgili faaliyetlerin gerektirdiği harcamalar; üniversite bütçesinden, döner sermayelerden, üniversite dışı kurum ve kuruluşlardan üniversiteye yapılacak araştırma ile ilgili mali destekten, rektörlüğün onay ve iznine bağlı olarak, ilgili enstitü müdürü tarafından yapılır.\n(2) Lisans üstü eğitim öğretim, araştırma, uygulama ve yayın faaliyetleri ile ilgili çalışmaların sürdürülmesinde, üniversite birimlerinin imkânlarından da yararlanılır.\n(3) Sağlık Bilimlerindeki lisans üstü çalışmalar ilgili kuruluşun klinik, poliklinik, Laboratuvar ve ameliyathane gibi tesislerinde veya uygulama ve araştırma merkezlerinde yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik fıkra:RG-4/7/1988-19862) Lisansüstü öğretim, 2809 sayılı kanun ile üniversitelerde rektörlüklere bağlı olarak kurulan enstitüler tarafından düzenlenir ve yürütülür. Lisansüstü öğretim ve bununla ilgili faaliyetlerin gerektirdiği harcamalar; üniversite bütçesinden, döner sermayelerden, üniversite dışı kurum ve kuruluşlardan üniversiteye yapılacak araştırma ile ilgili mali destekten, rektörlüğün onay ve iznine bağlı olarak, ilgili enstitü müdürü tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Lisans üstü eğitim öğretim, araştırma, uygulama ve yayın faaliyetleri ile ilgili çalışmaların sürdürülmesinde, üniversite birimlerinin imkânlarından da yararlanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sağlık Bilimlerindeki lisans üstü çalışmalar ilgili kuruluşun klinik, poliklinik, Laboratuvar ve ameliyathane gibi tesislerinde veya uygulama ve araştırma merkezlerinde yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Enstitü Anabilim Dalları lisans üstü ders programları, Üniversite…",
+   "tam_metin": "(1) Enstitü Anabilim Dalları lisans üstü ders programları, Üniversite Senatolarınca kararlaştırılan asgari muhtevaya uymak şartı ile ilgili Enstitü Kurulunda görüşülür ve bu kurul tarafından onaylanır.\n(2) (Değişik:RG-15/1/2023-32074) Bir yarıyılda hangi lisansüstü derslerin açılacağı ve bu derslerin doktora veya eşdeğeri lisansüstü eğitim mezunu hangi öğretim elemanları ile 2547 sayılı Kanunun ek 46 ncı maddesi uyarınca görevlendirilen araştırmacılar tarafından verileceği, ilgili enstitü anabilim/anasanat dalları başkanlarının önerileri üzerine enstitü yönetim kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Enstitü Anabilim Dalları lisans üstü ders programları, Üniversite Senatolarınca kararlaştırılan asgari muhtevaya uymak şartı ile ilgili Enstitü Kurulunda görüşülür ve bu kurul tarafından onaylanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-15/1/2023-32074) Bir yarıyılda hangi lisansüstü derslerin açılacağı ve bu derslerin doktora veya eşdeğeri lisansüstü eğitim mezunu hangi öğretim elemanları ile 2547 sayılı Kanunun ek 46 ncı maddesi uyarınca görevlendirilen araştırmacılar tarafından verileceği, ilgili enstitü anabilim/anasanat dalları başkanlarının önerileri üzerine enstitü yönetim kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Öğrenciler, hangi lisans üstü programda öğretim görmek istediklerini…",
+   "tam_metin": "(1) Öğrenciler, hangi lisans üstü programda öğretim görmek istediklerini giriş sınavı için aday kaydı sırasında belirlerler.\n(2) Enstitü Kurulu tarafından onaylanan dersler içinden hangilerinin öğrencilerin özel ders programlarında yer alacağına, öğrencinin danışmanı karar verir. Bu görev, tez danışmanı atanıncaya kadar, ilgili Enstitü Anabilim veya Anasanat dalı başkanı tarafından yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler, hangi lisans üstü programda öğretim görmek istediklerini giriş sınavı için aday kaydı sırasında belirlerler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Enstitü Kurulu tarafından onaylanan dersler içinden hangilerinin öğrencilerin özel ders programlarında yer alacağına, öğrencinin danışmanı karar verir. Bu görev, tez danışmanı atanıncaya kadar, ilgili Enstitü Anabilim veya Anasanat dalı başkanı tarafından yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Tez veya sanat yeterliği danışmanları, ilgili enstitü anabilim…",
+   "tam_metin": "(1) Tez veya sanat yeterliği danışmanları, ilgili enstitü anabilim ve enstitü anasanat dalları başkanları ile ilgili dekanların görüşleri de alınarak, Enstitü Yönetim Kurulu tarafından atanır ve öğrencilerin tez veya uygulama konuları belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tez veya sanat yeterliği danışmanları, ilgili enstitü anabilim ve enstitü anasanat dalları başkanları ile ilgili dekanların görüşleri de alınarak, Enstitü Yönetim Kurulu tarafından atanır ve öğrencilerin tez veya uygulama konuları belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Enstitü anabilim veya enstitü anasanat dallarının, birden fazla…",
+   "tam_metin": "(1) Enstitü anabilim veya enstitü anasanat dallarının, birden fazla enstitünün ilgi alanına giren, lisans üstü eğitim-öğretim, araştırma, uygulama ve yayın faaliyetlerinin gerektirdiği koordinasyon ilgili enstitü müdürleri tarafından sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Enstitü anabilim veya enstitü anasanat dallarının, birden fazla enstitünün ilgi alanına giren, lisans üstü eğitim-öğretim, araştırma, uygulama ve yayın faaliyetlerinin gerektirdiği koordinasyon ilgili enstitü müdürleri tarafından sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Üniversiteler, lisans üstü eğitim öğretim enstitülerinin enstitü anabilim…",
+   "tam_metin": "(1) Üniversiteler, lisans üstü eğitim öğretim enstitülerinin enstitü anabilim veya anasanat dalı kurulmamış dallarında eleman yetiştirmek üzere, bu alanlarda eğitim yapan üniversitelere öğrenci gönderebilirler. Üniversiteler bu öğrencilere burs verebilecekleri gibi uygun kadrolarını, veya diğer mali imkânlarını bu dalda eğitim yapan üniversitelerin enstitülerine tahsis etmeleri de mümkündür. Böyle tahsis edilen bir burs veya bir kadroya veya diğer malî imkâna, sınavla lisans üstü öğrenci seçimi, eğitim yapacak üniversitenin enstitüsü tarafından yürütülür, ancak ataması kadronun ait olduğu üniversiteye yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversiteler, lisans üstü eğitim öğretim enstitülerinin enstitü anabilim veya anasanat dalı kurulmamış dallarında eleman yetiştirmek üzere, bu alanlarda eğitim yapan üniversitelere öğrenci gönderebilirler. Üniversiteler bu öğrencilere burs verebilecekleri gibi uygun kadrolarını, veya diğer mali imkânlarını bu dalda eğitim yapan üniversitelerin enstitülerine tahsis etmeleri de mümkündür. Böyle tahsis edilen bir burs veya bir kadroya veya diğer malî imkâna, sınavla lisans üstü öğrenci seçimi, eğitim yapacak üniversitenin enstitüsü tarafından yürütülür, ancak ataması kadronun ait olduğu üniversiteye yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_em1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 1",
+   "madde_basligi": "İki veya daha fazla yükseköğretim kurumunun önerisi ve…",
+   "tam_metin": "(1) (Ek:RG-16/7/1999-23757) İki veya daha fazla yükseköğretim kurumunun önerisi ve Yükseköğretim Kurulu kararı ile, yükseköğretim kurumları arasında ortaklaşa yürütülecek lisans üstü programlar açılabilir.\n(2) Ayrıca, kamu ve özel sektör kuruluşları da, ortak lisansüstü programlar açmak için yükseköğretim kurumlarına öneride bulunabilirler. Bu öneriler, yukarıda belirtilen usule göre sonuçlandırılır.\n(3) Bu şekilde açılacak lisansüstü programların uygulama esasları, bu Yönetmelik ve 1/7/1996 tarihli ve 22683 sayılı Resmî Gazete’de yayımlanan Lisansüstü Eğitim ve Öğretim Yönetmeliği hükümleri çerçevesinde, ilgili yükseköğretim kurumları tarafından ortaklaşa belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-16/7/1999-23757) İki veya daha fazla yükseköğretim kurumunun önerisi ve Yükseköğretim Kurulu kararı ile, yükseköğretim kurumları arasında ortaklaşa yürütülecek lisans üstü programlar açılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ayrıca, kamu ve özel sektör kuruluşları da, ortak lisansüstü programlar açmak için yükseköğretim kurumlarına öneride bulunabilirler. Bu öneriler, yukarıda belirtilen usule göre sonuçlandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu şekilde açılacak lisansüstü programların uygulama esasları, bu Yönetmelik ve 1/7/1996 tarihli ve 22683 sayılı Resmî Gazete’de yayımlanan Lisansüstü Eğitim ve Öğretim Yönetmeliği hükümleri çerçevesinde, ilgili yükseköğretim kurumları tarafından ortaklaşa belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_gm1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Bu Yönetmelik yayınlanmadan önce, o yükseköğretim kurumunda veya…",
+   "tam_metin": "(1) Bu Yönetmelik yayınlanmadan önce, o yükseköğretim kurumunda veya kuruluşta mevcut olan mevzuata uygun olarak sürdürülen işleyiş ve uygulamalar, en geç 1982-1983 ikinci yarıyılından itibaren bu Yönetmelik hükümlerine intibak ettirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayınlanmadan önce, o yükseköğretim kurumunda veya kuruluşta mevcut olan mevzuata uygun olarak sürdürülen işleyiş ve uygulamalar, en geç 1982-1983 ikinci yarıyılından itibaren bu Yönetmelik hükümlerine intibak ettirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_gm2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "Bu Yönetmeliğin yürürlüğe girişinden itibaren iki ay içinde…",
+   "tam_metin": "(1) Bu Yönetmeliğin yürürlüğe girişinden itibaren iki ay içinde, yükseköğretim kurumları enstitü anabilim ve enstitü anasanat dalları yapıları ile lisans üstü programlarının adlarını onay için Yükseköğretim Kurulu’na gönderir. Bu programlardan hangilerinin o yükseköğretim kurumunda sürdürülmesine devam edileceğine Yükseköğretim Kurulu karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin yürürlüğe girişinden itibaren iki ay içinde, yükseköğretim kurumları enstitü anabilim ve enstitü anasanat dalları yapıları ile lisans üstü programlarının adlarını onay için Yükseköğretim Kurulu’na gönderir. Bu programlardan hangilerinin o yükseköğretim kurumunda sürdürülmesine devam edileceğine Yükseköğretim Kurulu karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_enstitulerin_teskilat_ve_isleyis_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Bu Yönetmelik Yükseköğretim Kurulu Başkanı tarafından yürütülür.",
+   "tam_metin": "(1) Bu Yönetmelik Yükseköğretim Kurulu Başkanı tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik Yükseköğretim Kurulu Başkanı tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

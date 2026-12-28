@@ -1,0 +1,135 @@
+{
+ "mevzuat_id": "mevzuat:ogrenci_disiplin_cezalarinin_sicilden",
+ "ad": "OSTİM Teknik Üniversitesi Öğrenci Disiplin Cezalarının Sicilden Silinmesine İlişkin Yönerge",
+ "kisa_ad": "Öğrenci Disiplin Cezalarının Sicilden Silinmesine İlişkin Yönerge",
+ "madde_prefix": "ogrenci_disiplin_cezalarinin_sicilden",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "059 ÖĞRENCİ DİSİPLİN CEZALARININ SİCİLDEN SİLİNMESİNE İLİŞKİN YÖNERGE.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:ogrenci_disiplin_cezalarinin_sicilden_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) Bu Yönergenin amacı, OSTİM Teknik Üniversitesinde öğrenim görmekte iken 2547 sayılı Yükseköğretim Kanunu ve ilgili mevzuat çerçevesinde disiplin cezası almış öğrencilerin, belirli şartları taşımaları hâlinde söz konusu cezanın öğrenci sicilinden silinmesine ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, OSTİM Teknik Üniversitesinde öğrenim görmekte iken 2547 sayılı Yükseköğretim Kanunu ve ilgili mevzuat çerçevesinde disiplin cezası almış öğrencilerin, belirli şartları taşımaları hâlinde söz konusu cezanın öğrenci sicilinden silinmesine ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_cezalarinin_sicilden_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Başvuru Koşulları",
+   "tam_metin": "(1) Aşağıda belirtilen şartları sağlayan öğrenciler disiplin cezalarının sicillerinden silinmesi talebiyle başvuruda bulunabilir:\na) Disiplin cezası kesinleşmiş olmalıdır.\nb) Öğrencinin, disiplin cezasının verilmesinden sonra en az aşağıda belirtilen süre kadar zaman geçmiş olmalıdır. Mezun olmuş veya olma durumunda olan öğrenciler için bu süreler aranmaz:\n1) Uyarma ve kınama cezaları için: en az 6 ay,\n2) 1 hafta ile 1 ay arası uzaklaştırma cezaları için: en az 9 ay,\n3) 1 veya 2 yarıyıl uzaklaştırma cezaları için: en az 12 ay.\nc) Bu süreler içinde öğrenciye yeni bir disiplin cezası verilmemiş olmalıdır. Ancak öğrencinin mezun olması halinde bu süreler aranmaz.\nd) Öğrenci hakkında sicilden silmeyi gerektirecek nitelikte iyi hâl durumu ilgili bölüm, anabilim dalı, fakülte, yüksek okul, meslek yüksekokulu veya enstitü tarafından gözlenmiş olmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıda belirtilen şartları sağlayan öğrenciler disiplin cezalarının sicillerinden silinmesi talebiyle başvuruda bulunabilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Disiplin cezası kesinleşmiş olmalıdır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin, disiplin cezasının verilmesinden sonra en az aşağıda belirtilen süre kadar zaman geçmiş olmalıdır. Mezun olmuş veya olma durumunda olan öğrenciler için bu süreler aranmaz:",
+       "alt_bentler": [
+        "Uyarma ve kınama cezaları için: en az 6 ay,",
+        "1 hafta ile 1 ay arası uzaklaştırma cezaları için: en az 9 ay,",
+        "1 veya 2 yarıyıl uzaklaştırma cezaları için: en az 12 ay."
+       ]
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bu süreler içinde öğrenciye yeni bir disiplin cezası verilmemiş olmalıdır. Ancak öğrencinin mezun olması halinde bu süreler aranmaz."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrenci hakkında sicilden silmeyi gerektirecek nitelikte iyi hâl durumu ilgili bölüm, anabilim dalı, fakülte, yüksek okul, meslek yüksekokulu veya enstitü tarafından gözlenmiş olmalıdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_cezalarinin_sicilden_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Başvuru ve Değerlendirme Süreci",
+   "tam_metin": "(1) Öğrenci, sicilden silme talebini yazılı dilekçe ile bağlı bulunduğu bölüm veya anabilim dalı başkanlığına iletir. İlgili bölüm/anabilim dalı başkanlığının uygun görmesi halinde durum enstitü müdürlüğüne, fakülte dekanlığına veya yüksekokul/meslek yüksekokulu müdürlüğüne iletilir.\n(2) Fakülte/Yüksekokul Yönetim Kurulu, öğrencinin başvurusunu değerlendirerek uygun görmesi hâlinde “sicilden silinme” teklifi ile birlikte Üniversite Yönetim Kuruluna iletir.\n(3) Teklif, Üniversite Yönetim Kurulu tarafından görüşülerek karara bağlanır.\n(4) Üniversite Yönetim Kurulu tarafından cezanın silinmesine karar verilmesi hâlinde, disiplin cezası Öğc.İşleri Daire Başkanlığınca öğrencinin sicilinden çıkarılır ve cezaya transkript ve benzeri resmi belgelerde yer verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci, sicilden silme talebini yazılı dilekçe ile bağlı bulunduğu bölüm veya anabilim dalı başkanlığına iletir. İlgili bölüm/anabilim dalı başkanlığının uygun görmesi halinde durum enstitü müdürlüğüne, fakülte dekanlığına veya yüksekokul/meslek yüksekokulu müdürlüğüne iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fakülte/Yüksekokul Yönetim Kurulu, öğrencinin başvurusunu değerlendirerek uygun görmesi hâlinde “sicilden silinme” teklifi ile birlikte Üniversite Yönetim Kuruluna iletir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Teklif, Üniversite Yönetim Kurulu tarafından görüşülerek karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üniversite Yönetim Kurulu tarafından cezanın silinmesine karar verilmesi hâlinde, disiplin cezası Öğc.İşleri Daire Başkanlığınca öğrencinin sicilinden çıkarılır ve cezaya transkript ve benzeri resmi belgelerde yer verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_cezalarinin_sicilden_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Silinme Hükümlerinin Geçersizliği",
+   "tam_metin": "(1) “Yükseköğretim kurumundan çıkarma” cezası alan öğrenciler bu yönerge kapsamında sicil affından yararlanamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "“Yükseköğretim kurumundan çıkarma” cezası alan öğrenciler bu yönerge kapsamında sicil affından yararlanamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_cezalarinin_sicilden_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından kabul edilmiş olduğu tarih itibariyle yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından kabul edilmiş olduğu tarih itibariyle yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_cezalarinin_sicilden_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 30.06.2025 153 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 28.08.2025 89"
+}

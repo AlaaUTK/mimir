@@ -1,0 +1,614 @@
+{
+ "mevzuat_id": "mevzuat:kanun_237",
+ "ad": "237 sayılı Taşıt Kanunu",
+ "kisa_ad": "237 s. Taşıt Kanunu",
+ "madde_prefix": "kanun_237",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "237 Taşıt Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_237_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Kanunun şümulü",
+   "tam_metin": "(1) a) Genel bütçeye dahil dairelerle katma ve özel bütçeli idareler ve bunlara bağlı sabit ve döner sermayeli müesseseler, il özel idareleri, belediyeler ve bunların bağlı kuruluşları ile mahalli idare birlikleri,\nb) İktisadi Devlet Teşekkülleri ve özel kanun veya Cumhurbaşkanlığı kararnameleriyle kurulan her çeşit banka ve teşekküller,\nc) Yukardaki (a) ve (b) fıkralarında yazılı daire, idare, banka, teşekkül ve müesseselerin sermayesinin yarısından fazlasına sahip bulundukları teşekkül ve müesseseler,\nd) (Değişik: 7/2/1990 - md.) Kamuya yararlı derneklerden Cumhurbaşkanlığınca lüzumlu görülenler tarafından kullanılacak taşıtlar bu Kanun hükümlerine tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "a) Genel bütçeye dahil dairelerle katma ve özel bütçeli idareler ve bunlara bağlı sabit ve döner sermayeli müesseseler, il özel idareleri, belediyeler ve bunların bağlı kuruluşları ile mahalli idare birlikleri,",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "İktisadi Devlet Teşekkülleri ve özel kanun veya Cumhurbaşkanlığı kararnameleriyle kurulan her çeşit banka ve teşekküller,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yukardaki (a) ve (b) fıkralarında yazılı daire, idare, banka, teşekkül ve müesseselerin sermayesinin yarısından fazlasına sahip bulundukları teşekkül ve müesseseler,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "(Değişik: 7/2/1990 - md.) Kamuya yararlı derneklerden Cumhurbaşkanlığınca lüzumlu görülenler tarafından kullanılacak taşıtlar bu Kanun hükümlerine tabidir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Traktör, arazöz, motorla işleyen her çeşit ziraat ve…",
+   "tam_metin": "(1) Traktör, arazöz, motorla işleyen her çeşit ziraat ve inşaat makineleri, hava taşıtları ve zırhlı ambulanslar ile münhasıran askeri maksatlar için kullanılan ve ordunun silah ve teçhizatından madut bulunan taşıtlar bu kanun hükümlerine tabi değildir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Traktör, arazöz, motorla işleyen her çeşit ziraat ve inşaat makineleri, hava taşıtları ve zırhlı ambulanslar ile münhasıran askeri maksatlar için kullanılan ve ordunun silah ve teçhizatından madut bulunan taşıtlar bu kanun hükümlerine tabi değildir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tarifler",
+   "tam_metin": "(1) a) Kurum: 1 inci madde hükmüne giren bütün daire, teşekkül ve müesseseleri,\nb) Taşıt: Motorlu ve motorsuz bütün ulaştırma araçlarını,\nc) Arazi binek: Bütün tekerlekleri muharrik binek taşıtlarını,\nd) Kaptı kaçtı: Asgari iki sıra oturma yeri bulunan kapalı ve insan taşımaya mahsus taşıtları,\ne) Arazi kaptıkaçtı: Bütün tekerlekleri muharrik olan kaptıkaçtıları,\nf) Pikap: Şoför mahallinde şoför dahil 3 kişiye kadar oturacak yeri ile arkasında azami 1750 kilograma kadar yük taşımak için yeri bulunan motorlu taşıtları,\ng) Arazi pikap: Bütün tekerlekleri muharrik olan pikapları,\nh) Panel: Yük taşıma yeri tamamen kapalı olan pikapları, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "a) Kurum: 1 inci madde hükmüne giren bütün daire, teşekkül ve müesseseleri,",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Taşıt: Motorlu ve motorsuz bütün ulaştırma araçlarını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Arazi binek: Bütün tekerlekleri muharrik binek taşıtlarını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kaptı kaçtı: Asgari iki sıra oturma yeri bulunan kapalı ve insan taşımaya mahsus taşıtları,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Arazi kaptıkaçtı: Bütün tekerlekleri muharrik olan kaptıkaçtıları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Pikap: Şoför mahallinde şoför dahil 3 kişiye kadar oturacak yeri ile arkasında azami 1750 kilograma kadar yük taşımak için yeri bulunan motorlu taşıtları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Arazi pikap: Bütün tekerlekleri muharrik olan pikapları,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Panel: Yük taşıma yeri tamamen kapalı olan pikapları, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Taşıt verilecekler",
+   "tam_metin": "(1) Emirlerine ve zatlarına binek otomobili verilenler (1) sayılı cetvelde, makam hizmetlerine tahsis edilen taşıtlar (2) sayılı cetvelde gösterilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Emirlerine ve zatlarına binek otomobili verilenler (1) sayılı cetvelde, makam hizmetlerine tahsis edilen taşıtlar (2) sayılı cetvelde gösterilmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Birinci maddede yazılı kurumlar daimi hizmetleri için Cumhurbaşkanı…",
+   "tam_metin": "(1) Birinci maddede yazılı kurumlar daimi hizmetleri için Cumhurbaşkanı kararıyla yalnız birer hizmet arabası bulundurabilirler. Bu hizmet arabaları ihtiyaca göre Station Wagon binek, kaptıkaçtı tiplerinden biri olabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Birinci maddede yazılı kurumlar daimi hizmetleri için Cumhurbaşkanı kararıyla yalnız birer hizmet arabası bulundurabilirler. Bu hizmet arabaları ihtiyaca göre Station Wagon binek, kaptıkaçtı tiplerinden biri olabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kurumlar (1) ve (2) sayılı cetvellerde yazılı makam…",
+   "tam_metin": "(1) Kurumlar (1) ve (2) sayılı cetvellerde yazılı makam ve hizmetler için hizalarında gösterilen arabalardan fazla taşıt bulunduramıyacakları gibi daimi hizmetler için beşinci maddede yazılı tipte bir arabadan fazla araç kullanamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumlar (1) ve (2) sayılı cetvellerde yazılı makam ve hizmetler için hizalarında gösterilen arabalardan fazla taşıt bulunduramıyacakları gibi daimi hizmetler için beşinci maddede yazılı tipte bir arabadan fazla araç kullanamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kurumların edinebilecekleri taşıtlar",
+   "tam_metin": "(1) (Değişik birinci fıkra: 21/4/2005 - 5335/6 md.) Kurumların taşıt ihtiyaçlarını hizmet alımı suretiyle karşılamaları esastır. Bu şekilde temini mümkün olmayan, ekonomik bulunmayan veya sağlık, savunma ve güvenlik gibi nedenlerle hizmet alımı suretiyle karşılanması uygun görülmeyen taşıtlar diğer yollarla edinilebilir.\n(2) Kullanılacak bu taşıtların, muayyen ve standart tipte, lüks ve gösterişten uzak, memleket yollarına elverişli ucuz ve ekonomik olanlarından temin olunması şarttır.\n(3) Bu taşıtlar münhasıran resmi hizmetin ifasında kullanılmak üzere daire veya kurumlarının sorumlu makamlarınca tevzi ve tahsis olunurlar.\n(4) Şehir ve kasabalarla demiryolları istasyonlarından ve gündelik muayyen tarifelerle işleyen Devlete, belediyelere ait taşıt güzergahından uzak bulunan mevkilerdeki teşkilat ve işyerlerinde devamlı veya geçici olarak görevli memur, subay ve hizmetlileri ve bu mevkide oturan ailesi efradını ve okula giden çocuklarını oranın bağlı bulunduğu şehir ve kasabaya veya en yakın muayyen tarifeli taşıt güzergahına götürüp getirmek için birinci fıkrada yazılı taşıtlardan tahsis edilebilir.\n(5) Şehir ve kasaba hudutları içerisinde olmakla beraber tren, otobüs gibi gündelik muayyen tarifelerle işleyen taşıt güzergahından uzak bulunan münferit mevkilerdeki teşkilat ve iş yerlerinde devamlı veya geçici olarak görevli memur ve hizmetlilerin bu mevkiler ile en yakın muayyen tarifeli taşıt güzergahına götürüp getirilmesi için de bu taşıtlar kullanılabilir.\n(6) Devlet dairelerinin sıkışık bulunduğu büyük merkezlerde işletilen muayyen tarifeli taşıtlarla memurların zamanında iş başında bulunmalarını temin edecek yeterlikte olmadığı hallerde kurumlarca ve Devlet dairelerince memurlar için otobüs seferleri ihdas olunabilir.\n(7) Bu otobüsler Ulaştırma Bakanlığınca hazırlanacak ve Cumhurbaşkanınca tasdik olunacak esaslar dairesinde işletilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik birinci fıkra: 21/4/2005 - 5335/6 md.) Kurumların taşıt ihtiyaçlarını hizmet alımı suretiyle karşılamaları esastır. Bu şekilde temini mümkün olmayan, ekonomik bulunmayan veya sağlık, savunma ve güvenlik gibi nedenlerle hizmet alımı suretiyle karşılanması uygun görülmeyen taşıtlar diğer yollarla edinilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kullanılacak bu taşıtların, muayyen ve standart tipte, lüks ve gösterişten uzak, memleket yollarına elverişli ucuz ve ekonomik olanlarından temin olunması şarttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu taşıtlar münhasıran resmi hizmetin ifasında kullanılmak üzere daire veya kurumlarının sorumlu makamlarınca tevzi ve tahsis olunurlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Şehir ve kasabalarla demiryolları istasyonlarından ve gündelik muayyen tarifelerle işleyen Devlete, belediyelere ait taşıt güzergahından uzak bulunan mevkilerdeki teşkilat ve işyerlerinde devamlı veya geçici olarak görevli memur, subay ve hizmetlileri ve bu mevkide oturan ailesi efradını ve okula giden çocuklarını oranın bağlı bulunduğu şehir ve kasabaya veya en yakın muayyen tarifeli taşıt güzergahına götürüp getirmek için birinci fıkrada yazılı taşıtlardan tahsis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Şehir ve kasaba hudutları içerisinde olmakla beraber tren, otobüs gibi gündelik muayyen tarifelerle işleyen taşıt güzergahından uzak bulunan münferit mevkilerdeki teşkilat ve iş yerlerinde devamlı veya geçici olarak görevli memur ve hizmetlilerin bu mevkiler ile en yakın muayyen tarifeli taşıt güzergahına götürüp getirilmesi için de bu taşıtlar kullanılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Devlet dairelerinin sıkışık bulunduğu büyük merkezlerde işletilen muayyen tarifeli taşıtlarla memurların zamanında iş başında bulunmalarını temin edecek yeterlikte olmadığı hallerde kurumlarca ve Devlet dairelerince memurlar için otobüs seferleri ihdas olunabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Bu otobüsler Ulaştırma Bakanlığınca hazırlanacak ve Cumhurbaşkanınca tasdik olunacak esaslar dairesinde işletilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Bu kanuna bağlı (2) sayılı cetvelde yazılı taşıtlar…",
+   "tam_metin": "(1) Bu kanuna bağlı (2) sayılı cetvelde yazılı taşıtlar yalnız hizalarında gösterilen hizmetlerde kullanılabilirler. Tören, hususi ve resmi davetlerde makamı işgal eden zatlar refakatlerine ailelerini de alabilirler. Kurumlara ait hizmetler için memurlar da makamı işgal eden zatın refakatinde veya makamın müsaadesiyle bu taşıtlara binerler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kanuna bağlı (2) sayılı cetvelde yazılı taşıtlar yalnız hizalarında gösterilen hizmetlerde kullanılabilirler. Tören, hususi ve resmi davetlerde makamı işgal eden zatlar refakatlerine ailelerini de alabilirler. Kurumlara ait hizmetler için memurlar da makamı işgal eden zatın refakatinde veya makamın müsaadesiyle bu taşıtlara binerler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Kurumların satın alacakları taşıtların bedeli",
+   "tam_metin": "(1) Kurumların satın alacakları taşıtların azami satınalma bedelleri ile cinsi ve azami satınalma bedeli yıl içerisinde belirlenecek taşıtlara ilişkin esaslar her yıl bütçe kanunlarına bağlı cetvellerde gösterilir.\n(2) Bu bedeller, orta sıklet ve vasati fiyatlar nazarı itibara alınmak suretiyle tesbit edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumların satın alacakları taşıtların azami satınalma bedelleri ile cinsi ve azami satınalma bedeli yıl içerisinde belirlenecek taşıtlara ilişkin esaslar her yıl bütçe kanunlarına bağlı cetvellerde gösterilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu bedeller, orta sıklet ve vasati fiyatlar nazarı itibara alınmak suretiyle tesbit edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Genel bütçeye dahil daireler, katma bütçeli idareler ve…",
+   "tam_metin": "(1) (Değişik: 17/9/2004 - 5234/4 md.) Genel bütçeye dahil daireler, katma bütçeli idareler ve döner sermayelerin yıl içinde her ne şekilde olursa olsun edinebilecekleri taşıtların cinsi, adedi, hangi hizmette kullanılacağı ve kaynağı yılı bütçe kanunlarına bağlı (T) işaretli cetvelde gösterilir.\n(2) Yukarıda sayılanlar dışında kalan kurum ve kuruluşlar tarafından bu Kanun gereğince taşıt edinilebilmesi, edinilecek taşıtın cinsi, adedi, hangi hizmette kullanılacağı ve kaynağı gösterilmek suretiyle önceden alınmış Cumhurbaşkanı kararına bağlıdır. (Ek cümle: 3/7/2005-5393/85 md.) Ancak, il özel idareleri, belediyeler ve bunların bağlı kuruluşları ile mahallî idare birlikleri kendi meclislerinin kararı ile taşıt edinirler.\n(3) Ancak, Avrupa Birliği ile yürütülen mali işbirliği kapsamındaki projelerle ilgili olarak yıl içerisinde alınması gerekli görülen taşıtlar ile Cumhurbaşkanlığı hizmetlerinde kullanılmak üzere yıl içerisinde hibe edilen taşıtlar Cumhurbaşkanı kararı ile edinilebilir.\n(4) İçişleri Bakanlığınca lüzum görüldüğü takdirde, bu Kanuna bağlı (1) sayılı cetvelde yazılı \"İl Valileri\" taşıtları, gelir durumu müsait olan il özel idare bütçelerinden de satın alınabilir.\n(5) (Değişik beşinci fıkra: 11/2/2014-6519/21 md.) Bu Kanun kapsamında edinilecek taşıtların menşei, silindir hacimleri ve diğer niteliklerini belirlemeye ve sınırlamalar getirmeye Cumhurbaşkanı yetkilidir.\n(6) (Ek fıkra: 29/6/2012-6338/1 md.) Türk Silahlı Kuvvetleri “, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı, Emniyet Genel Müdürlüğü ile Gümrük ve Ticaret Bakanlığı Gümrükler Muhafaza Genel Müdürlüğüne kurum, kuruluş, dernek ve vakıflarca hibe edilecek taşıtlar, merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmesine gerek bulunmaksızın Cumhurbaşkanı kararı ile edinilebilir.\n(7) (Ek fıkra: 29/6/2012-6338/1 md.) Emniyet Genel Müdürlüğüne, Jandarma Genel Komutanlığına ve Sahil Güvenlik Komutanlığına ait taşıtlar, 12/4/2001 tarihli ve 4645 sayılı Emniyet Genel Müdürlüğüne Ait Araç, Gereç, Mal ve Malzemenin Satış, Hibe, HEK ve Hurda Durum ve İşlemleri ile Hizmet Satışına Dair Kanun hükümleri çerçevesinde merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmelerine gerek bulunmaksızın, cinsi ve adedi Cumhurbaşkanı kararında belirlenmek kaydıyla 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununa tabi olmaksızın yenileri ile mübadele edilebilir. Aradaki fiyat farkı, döner sermaye gelirleri, sosyal tesis veya kantin gelirleri ile Türk Polis Teşkilatını Güçlendirme Vakfı ve Jandarma Asayiş Vakfı gelirlerinden karşılanır.\n(8) (Ek fıkra: 29/6/2012-6338/1 md.) Türk Silahlı Kuvvetlerine (…) ait taşıtlar, 30/5/1985 tarihli ve 3212 sayılı Silahlı Kuvvetler İhtiyaç Fazlası Mal ve Hizmetlerinin Satış, Hibe, Devir ve Elden Çıkarılması; Diğer Devletler Adına Yurt Dışı ve Yurt İçi Alımların Yapılması ve Eğitim Görecek Yabancı Personel Hakkında Kanun hükümleri çerçevesinde merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmelerine gerek bulunmaksızın, cinsi ve adedi Cumhurbaşkanı kararında belirlenmek kaydıyla 4734 sayılı Kanuna tabi olmaksızın yenileri ile mübadele edilebilir. Aradaki fiyat farkı, sosyal tesis veya kantin gelirleri ile döner sermaye gelirlerinden veya bağış yoluyla (…) karşılanır.\n(9) (Ek fıkra: 29/6/2012-6338/1 md.) Türk Silahlı Kuvvetlerine, Jandarma Genel Komutanlığına ve Sahil Güvenlik Komutanlığına ait taşıtlardan, trafiğe tescil tarihi itibarıyla en az on yaşını doldurmuş olanlar, merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmelerine gerek bulunmaksızın, cinsi ve adedi, ilgisine göre Milli Savunma Bakanlığı veya İçişleri Bakanlığının kararıyla, 4734 sayılı Kanuna tabi olmaksızın ve satılacak taşıt sayısı satın alınacak taşıt sayısından az olmamak ve satın alınacak taşıt sayısı merkezî yönetim bütçe kanununda belirtilen adetleri geçmemek üzere yenileri ile mübadele edilebilir ve aradaki fiyat farkı, bütçeden karşılanabilir. Bu fıkrada yer almayan hususlar hakkında ilgisine göre 3212 veya 4645 sayılı Kanun hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 17/9/2004 - 5234/4 md.) Genel bütçeye dahil daireler, katma bütçeli idareler ve döner sermayelerin yıl içinde her ne şekilde olursa olsun edinebilecekleri taşıtların cinsi, adedi, hangi hizmette kullanılacağı ve kaynağı yılı bütçe kanunlarına bağlı (T) işaretli cetvelde gösterilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yukarıda sayılanlar dışında kalan kurum ve kuruluşlar tarafından bu Kanun gereğince taşıt edinilebilmesi, edinilecek taşıtın cinsi, adedi, hangi hizmette kullanılacağı ve kaynağı gösterilmek suretiyle önceden alınmış Cumhurbaşkanı kararına bağlıdır. (Ek cümle: 3/7/2005-5393/85 md.) Ancak, il özel idareleri, belediyeler ve bunların bağlı kuruluşları ile mahallî idare birlikleri kendi meclislerinin kararı ile taşıt edinirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ancak, Avrupa Birliği ile yürütülen mali işbirliği kapsamındaki projelerle ilgili olarak yıl içerisinde alınması gerekli görülen taşıtlar ile Cumhurbaşkanlığı hizmetlerinde kullanılmak üzere yıl içerisinde hibe edilen taşıtlar Cumhurbaşkanı kararı ile edinilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İçişleri Bakanlığınca lüzum görüldüğü takdirde, bu Kanuna bağlı (1) sayılı cetvelde yazılı \"İl Valileri\" taşıtları, gelir durumu müsait olan il özel idare bütçelerinden de satın alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Değişik beşinci fıkra: 11/2/2014-6519/21 md.) Bu Kanun kapsamında edinilecek taşıtların menşei, silindir hacimleri ve diğer niteliklerini belirlemeye ve sınırlamalar getirmeye Cumhurbaşkanı yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "(Ek fıkra: 29/6/2012-6338/1 md.) Türk Silahlı Kuvvetleri “, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı, Emniyet Genel Müdürlüğü ile Gümrük ve Ticaret Bakanlığı Gümrükler Muhafaza Genel Müdürlüğüne kurum, kuruluş, dernek ve vakıflarca hibe edilecek taşıtlar, merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmesine gerek bulunmaksızın Cumhurbaşkanı kararı ile edinilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "(Ek fıkra: 29/6/2012-6338/1 md.) Emniyet Genel Müdürlüğüne, Jandarma Genel Komutanlığına ve Sahil Güvenlik Komutanlığına ait taşıtlar, 12/4/2001 tarihli ve 4645 sayılı Emniyet Genel Müdürlüğüne Ait Araç, Gereç, Mal ve Malzemenin Satış, Hibe, HEK ve Hurda Durum ve İşlemleri ile Hizmet Satışına Dair Kanun hükümleri çerçevesinde merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmelerine gerek bulunmaksızın, cinsi ve adedi Cumhurbaşkanı kararında belirlenmek kaydıyla 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununa tabi olmaksızın yenileri ile mübadele edilebilir. Aradaki fiyat farkı, döner sermaye gelirleri, sosyal tesis veya kantin gelirleri ile Türk Polis Teşkilatını Güçlendirme Vakfı ve Jandarma Asayiş Vakfı gelirlerinden karşılanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "(Ek fıkra: 29/6/2012-6338/1 md.) Türk Silahlı Kuvvetlerine (…) ait taşıtlar, 30/5/1985 tarihli ve 3212 sayılı Silahlı Kuvvetler İhtiyaç Fazlası Mal ve Hizmetlerinin Satış, Hibe, Devir ve Elden Çıkarılması; Diğer Devletler Adına Yurt Dışı ve Yurt İçi Alımların Yapılması ve Eğitim Görecek Yabancı Personel Hakkında Kanun hükümleri çerçevesinde merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmelerine gerek bulunmaksızın, cinsi ve adedi Cumhurbaşkanı kararında belirlenmek kaydıyla 4734 sayılı Kanuna tabi olmaksızın yenileri ile mübadele edilebilir. Aradaki fiyat farkı, sosyal tesis veya kantin gelirleri ile döner sermaye gelirlerinden veya bağış yoluyla (…) karşılanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "(Ek fıkra: 29/6/2012-6338/1 md.) Türk Silahlı Kuvvetlerine, Jandarma Genel Komutanlığına ve Sahil Güvenlik Komutanlığına ait taşıtlardan, trafiğe tescil tarihi itibarıyla en az on yaşını doldurmuş olanlar, merkezî yönetim bütçe kanununa bağlı (T) işaretli cetvelde gösterilmelerine gerek bulunmaksızın, cinsi ve adedi, ilgisine göre Milli Savunma Bakanlığı veya İçişleri Bakanlığının kararıyla, 4734 sayılı Kanuna tabi olmaksızın ve satılacak taşıt sayısı satın alınacak taşıt sayısından az olmamak ve satın alınacak taşıt sayısı merkezî yönetim bütçe kanununda belirtilen adetleri geçmemek üzere yenileri ile mübadele edilebilir ve aradaki fiyat farkı, bütçeden karşılanabilir. Bu fıkrada yer almayan hususlar hakkında ilgisine göre 3212 veya 4645 sayılı Kanun hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Genel ve katma bütçeli dairelerin kullanmakta oldukları taşıtların…",
+   "tam_metin": "(1) Genel ve katma bütçeli dairelerin kullanmakta oldukları taşıtların sayısı, cinsi, markası, satın alma tarih ve bedelleri, bir evvelki yıla nazaran vukubulan değişiklik ve sebepleri her yıl bir cetvel halinde tesbit ve o yılın bütçe kanunu tasarısı gerekçesine eklenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel ve katma bütçeli dairelerin kullanmakta oldukları taşıtların sayısı, cinsi, markası, satın alma tarih ve bedelleri, bir evvelki yıla nazaran vukubulan değişiklik ve sebepleri her yıl bir cetvel halinde tesbit ve o yılın bütçe kanunu tasarısı gerekçesine eklenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Bu kanunla kullanılmasına cevaz verilen taşıtların işletme ve…",
+   "tam_metin": "(1) (Değişik birinci fıkra: 15/6/1965 - 631/3 md.) Bu kanunla kullanılmasına cevaz verilen taşıtların işletme ve onarma masraflariyle vasıtayı kullanacak personelin her türlü istihkakları, taşıtın satınalındığı kurumlar bütçelerine konulacak ödeneklerle karşılanır. Ancak, bu kanuna bağlı (1) sayılı cetvelde yazılı \"İl Valileri\" taşıtları ile (2) sayılı cetvelde yazılı \"kaymakamlıklar\" taşıtlarının onarma ve işletme masrafları, genel bütçeye konulan ödeneği tükendiği takdirde, özel idare bütçelerinden de karşılanabilir.\n(2) Mülga ikinci fıkra: (30/5/1963 - 240/5 md.)\n(3) (Değişik: 24/9/1979 - KHK 31/1 md.) Resmi taşıtların savurganlığa yol açılmadan, bütçe olanaklariyle uyumlu bir biçimde kullanımını sağlamak üzere;\na) Akaryakıt, yağ ve diğer ikmal gereksinimlerinin ve onarma işlerinin sağlanması,\nb) Gereğinde bunların yönetimlerinin tek elden yapılması,\nc) Bakım, onarım, ikmal ve yönetim işlerinin yürütülmesinde, gerektiğinde, belli kurumlara görev verilmesi,\nd) (Değişik: 21/4/2005 - 5335/6 md.) Ekonomik olmayan taşıtların ekonomik olanlarıyla değiştirilmesi,\ne) (Ek: 21/4/2005 - 5335/6 md.) Resmî taşıtları sürebilecek kamu görevlilerinin belirlenmesi,\nf) (Ek: 21/4/2005 - 5335/6 md.)Hizmet alımı suretiyle edinilecek taşıtların cinsi, adedi, yaşı, hangi hizmetlerde kullanılacağı, kaynağı, yabancı menşeli olup olmayacağı ve diğer hususlar, (Ek: 21/4/2005 - 5335/6 md.)İçin gerekli esas ve usûller Cumhurbaşkanınca saptanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik birinci fıkra: 15/6/1965 - 631/3 md.) Bu kanunla kullanılmasına cevaz verilen taşıtların işletme ve onarma masraflariyle vasıtayı kullanacak personelin her türlü istihkakları, taşıtın satınalındığı kurumlar bütçelerine konulacak ödeneklerle karşılanır. Ancak, bu kanuna bağlı (1) sayılı cetvelde yazılı \"İl Valileri\" taşıtları ile (2) sayılı cetvelde yazılı \"kaymakamlıklar\" taşıtlarının onarma ve işletme masrafları, genel bütçeye konulan ödeneği tükendiği takdirde, özel idare bütçelerinden de karşılanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mülga ikinci fıkra: (30/5/1963 - 240/5 md.)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik: 24/9/1979 - KHK 31/1 md.) Resmi taşıtların savurganlığa yol açılmadan, bütçe olanaklariyle uyumlu bir biçimde kullanımını sağlamak üzere;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Akaryakıt, yağ ve diğer ikmal gereksinimlerinin ve onarma işlerinin sağlanması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Gereğinde bunların yönetimlerinin tek elden yapılması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bakım, onarım, ikmal ve yönetim işlerinin yürütülmesinde, gerektiğinde, belli kurumlara görev verilmesi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "(Değişik: 21/4/2005 - 5335/6 md.) Ekonomik olmayan taşıtların ekonomik olanlarıyla değiştirilmesi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "(Ek: 21/4/2005 - 5335/6 md.) Resmî taşıtları sürebilecek kamu görevlilerinin belirlenmesi,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "(Ek: 21/4/2005 - 5335/6 md.)Hizmet alımı suretiyle edinilecek taşıtların cinsi, adedi, yaşı, hangi hizmetlerde kullanılacağı, kaynağı, yabancı menşeli olup olmayacağı ve diğer hususlar, (Ek: 21/4/2005 - 5335/6 md.)İçin gerekli esas ve usûller Cumhurbaşkanınca saptanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Taşıtların satılabilmeleri",
+   "tam_metin": "(1) Bu kanunun konusuna giren taşıtların satılabilmeleri, ya tahsis edildiği hizmet konusunun artık kalmamış olmasına veya ekonomik ömrünü doldurmuş bulunmasına bağlıdır.\n(2) Bu taşıtların ekonomik ömürlerini doldurmuş olmaları hali ilgili dairesinin teklifi üzerine Karayolları veya Devlet Su İşleri idaresinden bir makine uzmanı, kurumun yetkili bir personeli ile trafik teşkilatından bir uzmandan teşekkül edecek komisyon tarafından verilecek raporla belirtilir. Bu raporlar kurumun bağlı olduğu bakanlıkların tasvibine sunulur. Bu taşıtlar yürürlükte bulunan hükümlere göre satılır.\n(3) Hizmet konusunun kalmaması halinde taşıtlar gereği yapılmak üzere Devlet Malzeme Ofisine devredilir.\n(4) (Ek fıkralar: 30/5/1963 - 240/2 md.) Dış temsilciliklerdeki taşıtların ekonomik ömürlerini doldurmuş olmalarına mahalli temsilciliklerce tanzim ve tasdik edilecek rapor üzerine Dışişleri Bakanlığı ve Maliye Bakanlığınca karar verilir.\n(5) Gerek bu suretle hizmetten çıkarılan, gerek hizmet konusu kalmamış veya en az kullanma süresini doldurmuş bulunan dış temsilciliklere ait taşıtların mahallinde veya yurda getirilmek suretiyle satılması hususunda en tasarruflu yolu seçmeye Dışişleri Bakanlığı ile Maliye Bakanlığı yetkilidir.\n(6) Yurda getirilmek suretiyle satılmasına karar verilen taşıtların gümrük ve diğer her türlü ithal vergi ve resimleri bu taşıtların Devlet Malzeme Ofisince satışları anında Gümrük Kanununa göre tesbit edilecek normal kıymetleri üzerinden gümrük idaresince tahakkuk ve satışı mütaakıp Devlet Malzeme Ofisi tarafından ilgili gümrüğe ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kanunun konusuna giren taşıtların satılabilmeleri, ya tahsis edildiği hizmet konusunun artık kalmamış olmasına veya ekonomik ömrünü doldurmuş bulunmasına bağlıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu taşıtların ekonomik ömürlerini doldurmuş olmaları hali ilgili dairesinin teklifi üzerine Karayolları veya Devlet Su İşleri idaresinden bir makine uzmanı, kurumun yetkili bir personeli ile trafik teşkilatından bir uzmandan teşekkül edecek komisyon tarafından verilecek raporla belirtilir. Bu raporlar kurumun bağlı olduğu bakanlıkların tasvibine sunulur. Bu taşıtlar yürürlükte bulunan hükümlere göre satılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Hizmet konusunun kalmaması halinde taşıtlar gereği yapılmak üzere Devlet Malzeme Ofisine devredilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Ek fıkralar: 30/5/1963 - 240/2 md.) Dış temsilciliklerdeki taşıtların ekonomik ömürlerini doldurmuş olmalarına mahalli temsilciliklerce tanzim ve tasdik edilecek rapor üzerine Dışişleri Bakanlığı ve Maliye Bakanlığınca karar verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Gerek bu suretle hizmetten çıkarılan, gerek hizmet konusu kalmamış veya en az kullanma süresini doldurmuş bulunan dış temsilciliklere ait taşıtların mahallinde veya yurda getirilmek suretiyle satılması hususunda en tasarruflu yolu seçmeye Dışişleri Bakanlığı ile Maliye Bakanlığı yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yurda getirilmek suretiyle satılmasına karar verilen taşıtların gümrük ve diğer her türlü ithal vergi ve resimleri bu taşıtların Devlet Malzeme Ofisince satışları anında Gümrük Kanununa göre tesbit edilecek normal kıymetleri üzerinden gümrük idaresince tahakkuk ve satışı mütaakıp Devlet Malzeme Ofisi tarafından ilgili gümrüğe ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Kayıt, tescil ve verilecek plakalar",
+   "tam_metin": "(1) Bu kanunda yazılı kara taşıtlarının 6085 sayılı kanun gereğince Trafik Şube ve bürolarına, deniz taşıtlarının alakalı dairelere kayıt ve tescil ettirilmesi mecburidir. Taşıtlara, taşıtın cinsine ve tahsis edilen makam veya hizmetlere göre İçişleri Bakanlığınca belirtilecek şekil, renk ve alameti taşıyan birer plaka konur.\n(2) Trafik şube ve büroları veya diğer alakalı daireleri bu kanunda yazılı taşıtlar dışında hiç bir makam ve şahıs için aynı şekil ve renkte plaka ve numara veremiyecekleri gibi hiçbir makam ve dairede kendiliklerinden plaka ihdas ve istimal edemezler.\n(3) Kanuna bağlı (1) sayılı cetvelde belirtilenlere tahsis olunacak taşıtlar hariç, bütün taşıtların yan taraflarına \"Resmi hizmete mahsustur\" ibaresi yazılır.\n(4) Türk Silahlı Kuvvetlerine tahsis edilen taşıtlar bu madde hükümlerine tabi değildir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kanunda yazılı kara taşıtlarının 6085 sayılı kanun gereğince Trafik Şube ve bürolarına, deniz taşıtlarının alakalı dairelere kayıt ve tescil ettirilmesi mecburidir. Taşıtlara, taşıtın cinsine ve tahsis edilen makam veya hizmetlere göre İçişleri Bakanlığınca belirtilecek şekil, renk ve alameti taşıyan birer plaka konur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Trafik şube ve büroları veya diğer alakalı daireleri bu kanunda yazılı taşıtlar dışında hiç bir makam ve şahıs için aynı şekil ve renkte plaka ve numara veremiyecekleri gibi hiçbir makam ve dairede kendiliklerinden plaka ihdas ve istimal edemezler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kanuna bağlı (1) sayılı cetvelde belirtilenlere tahsis olunacak taşıtlar hariç, bütün taşıtların yan taraflarına \"Resmi hizmete mahsustur\" ibaresi yazılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Türk Silahlı Kuvvetlerine tahsis edilen taşıtlar bu madde hükümlerine tabi değildir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Bu Kanun hükümlerinin uygulanmıyacağı haller",
+   "tam_metin": "(1) Genel veya kısmi seferberlik halleriyle harb hali, harb zamanı ve harb esnası hükümlerinin uygulanmasına Cumhurbaşkanınca karar verilmesi hallerinde askeri daire, birlik ve müesseseler tarafından kullanılacak taşıtlar hakkında bu kanun hükümleri uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel veya kısmi seferberlik halleriyle harb hali, harb zamanı ve harb esnası hükümlerinin uygulanmasına Cumhurbaşkanınca karar verilmesi hallerinde askeri daire, birlik ve müesseseler tarafından kullanılacak taşıtlar hakkında bu kanun hükümleri uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Cezalar",
+   "tam_metin": "(1) (Değişik: 23/1/2008-5728/285 md.) Bu Kanunun şümulüne giren taşıtları her ne suretle olursa olsun tahsis olunduğu işin gayrisinde veya şahsî hususlarda kullananlar veya kullanılmasına müsaade edenler veya kanunda yazılı olduğu şekilde kullanılmış gibi gösterenler veya kanunen bir makama veya işe tahsis olunmadığı hâlde hakikati tağyir ile bu taşıtlardan istifade eden ve ettirenler, bunların gidiş gelişine müsaade edenler veya kanuna aykırı olarak numara ve plaka verenlerle kullananlar veya kullanılmaya elverişli olduğu hâlde ekonomik ömrünü doldurduğu bahanesiyle yenileyen veya yeniletenler veya bu hususlar için masraf tahakkuk evrakını hazırlayan veya tasdik veya bunlara ait ita emirlerini vize edenler hakkında bir seneye kadar hapis cezasına hükmolunur. Bu yüzden hasıl olan masraf ve zararlar genel hükümlere göre tazmin ettirilir.\n(2) Tekerrürü halinde verilecek hapis cezası iki aydan aşağı olamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 23/1/2008-5728/285 md.) Bu Kanunun şümulüne giren taşıtları her ne suretle olursa olsun tahsis olunduğu işin gayrisinde veya şahsî hususlarda kullananlar veya kullanılmasına müsaade edenler veya kanunda yazılı olduğu şekilde kullanılmış gibi gösterenler veya kanunen bir makama veya işe tahsis olunmadığı hâlde hakikati tağyir ile bu taşıtlardan istifade eden ve ettirenler, bunların gidiş gelişine müsaade edenler veya kanuna aykırı olarak numara ve plaka verenlerle kullananlar veya kullanılmaya elverişli olduğu hâlde ekonomik ömrünü doldurduğu bahanesiyle yenileyen veya yeniletenler veya bu hususlar için masraf tahakkuk evrakını hazırlayan veya tasdik veya bunlara ait ita emirlerini vize edenler hakkında bir seneye kadar hapis cezasına hükmolunur. Bu yüzden hasıl olan masraf ve zararlar genel hükümlere göre tazmin ettirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tekerrürü halinde verilecek hapis cezası iki aydan aşağı olamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m17",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Çeşitli hükümler",
+   "tam_metin": "(1) Çeşitli yardım yolları ile gelen her türlü taşıtlar tahsis olundukları hizmetlerde bu kanun hükümlerine göre kullanılır.\n(2) (Ek fıkra: 29/6/2012-6338/2 md.) Vakıf, dernek, sandık, banka, birlik, firma, şahıs ve benzeri kuruluş veya kişilere ait olup bu Kanun kapsamında bulunan kurumlar ile özel kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulmuş diğer kamu kurum, kurul, üst kurul ve kuruluşlarınca kullanılan taşıtların giderleri için (güvenlik hizmetlerinde kullanılan taşıtlar hariç) kurum bütçelerinden hiçbir şekilde ödeme yapılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çeşitli yardım yolları ile gelen her türlü taşıtlar tahsis olundukları hizmetlerde bu kanun hükümlerine göre kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek fıkra: 29/6/2012-6338/2 md.) Vakıf, dernek, sandık, banka, birlik, firma, şahıs ve benzeri kuruluş veya kişilere ait olup bu Kanun kapsamında bulunan kurumlar ile özel kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulmuş diğer kamu kurum, kurul, üst kurul ve kuruluşlarınca kullanılan taşıtların giderleri için (güvenlik hizmetlerinde kullanılan taşıtlar hariç) kurum bütçelerinden hiçbir şekilde ödeme yapılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_em1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 1",
+   "madde_basligi": "237 sayılı kanunla dış temsilciliklere tahsis edilen taşıtların…",
+   "tam_metin": "(1) (30/5/1963 - 240 sayılı ek kanunun 3 üncü maddesi hükmü olup ek maddeye çevrilerek teselsül için numaralandırılmıştır.) 237 sayılı kanunla dış temsilciliklere tahsis edilen taşıtların, Hazine için daha tasarruflu olacağı Maliye Bakanlığının rızasına müsteniden -önceden tesbit edilecek memleketlerde- eski model taşıtların fiyat farkı ödenmek suretiyle, yenileri ile değiştirilmesine veya miadı dolmadan satılarak yenilerinin alınmasına Dışişleri Bakanlığınca karar verilebilir.\n(2) Bu yenilemenin yapılabilmesi için her yıl bütçesinin ilgili tertibine gereken ödeneğin konulması ve (R) cetveli formülünde gösterilmesi şarttır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(30/5/1963 - 240 sayılı ek kanunun 3 üncü maddesi hükmü olup ek maddeye çevrilerek teselsül için numaralandırılmıştır.) 237 sayılı kanunla dış temsilciliklere tahsis edilen taşıtların, Hazine için daha tasarruflu olacağı Maliye Bakanlığının rızasına müsteniden -önceden tesbit edilecek memleketlerde- eski model taşıtların fiyat farkı ödenmek suretiyle, yenileri ile değiştirilmesine veya miadı dolmadan satılarak yenilerinin alınmasına Dışişleri Bakanlığınca karar verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu yenilemenin yapılabilmesi için her yıl bütçesinin ilgili tertibine gereken ödeneğin konulması ve (R) cetveli formülünde gösterilmesi şarttır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_em2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 2",
+   "madde_basligi": "10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi…",
+   "tam_metin": "(1) (Ek:18/7/2024-7521/2 md.) 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununa ekli (I), (II), (III) ve (IV) sayılı cetveller kapsamındaki kamu idareleri ve bu idarelere bağlı, ilgili ve ilişkili kamu kurum ve kuruluşları, 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararnameye tabi kamu iktisadi teşebbüsleri ile bunların doğrudan veya dolaylı olarak tek başına veya birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip oldukları her çeşit kuruluş, müessese, birlik, işletme ve şirketler, özelleştirme kapsam ve programına alınmış hisselerinin yarısından fazlası kamuya ait olan özel hukuk hükümlerine tabi kuruluşlar, fonlar, döner sermayeler ve diğer tüm kamu kurum ve kuruluşlarının (il özel idareleri, belediyeler ve bunların bağlı kuruluşları ile kurdukları birlik, müessese ve işletmeler hariç) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanununun 3 üncü maddesinde tanımlanan taşıt ve iş makineleri ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığına devredilen bu neviden taşıt ve iş makinelerinin idareler adına satılmasına yönelik esas ve usulleri belirlemeye ve belirlenen esas ve usuller kapsamında açık ihale ve/veya e- ihale yöntemiyle ihaleleri yapmaya Özelleştirme İdaresi Başkanlığı yetkilidir. Bu madde kapsamında yapılacak satış işlemlerinde 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun ve 8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu hükümleri uygulanmaz.\n(2) Birinci fıkradaki işlemler ve ihale sürecinin yürütülmesi dâhil ihtiyaç duyulan her türlü danışmanlık hizmeti alımının 4046 sayılı Kanun hükümleri çerçevesinde gerçekleştirilmesi için yapılacak giderler Özelleştirme Fonundan karşılanır. Yapılan satışların bedellerinden masraflar düşülür ve kalan tutar genel bütçeli idareler için Hazine ve Maliye Bakanlığı Merkez Muhasebe Müdürlüğü hesabına, diğerlerinde ise ilgili idare muhasebe birimi hesaplarına aktarılır, aktarılan bu tutarlar ilgisine göre genel bütçeye veya ilgili kamu kurum ve kuruluşu bütçelerine gelir kaydedilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:18/7/2024-7521/2 md.) 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununa ekli (I), (II), (III) ve (IV) sayılı cetveller kapsamındaki kamu idareleri ve bu idarelere bağlı, ilgili ve ilişkili kamu kurum ve kuruluşları, 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararnameye tabi kamu iktisadi teşebbüsleri ile bunların doğrudan veya dolaylı olarak tek başına veya birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip oldukları her çeşit kuruluş, müessese, birlik, işletme ve şirketler, özelleştirme kapsam ve programına alınmış hisselerinin yarısından fazlası kamuya ait olan özel hukuk hükümlerine tabi kuruluşlar, fonlar, döner sermayeler ve diğer tüm kamu kurum ve kuruluşlarının (il özel idareleri, belediyeler ve bunların bağlı kuruluşları ile kurdukları birlik, müessese ve işletmeler hariç) 13/10/1983 tarihli ve 2918 sayılı Karayolları Trafik Kanununun 3 üncü maddesinde tanımlanan taşıt ve iş makineleri ile Çevre, Şehircilik ve İklim Değişikliği Bakanlığına devredilen bu neviden taşıt ve iş makinelerinin idareler adına satılmasına yönelik esas ve usulleri belirlemeye ve belirlenen esas ve usuller kapsamında açık ihale ve/veya e- ihale yöntemiyle ihaleleri yapmaya Özelleştirme İdaresi Başkanlığı yetkilidir. Bu madde kapsamında yapılacak satış işlemlerinde 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun ve 8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu hükümleri uygulanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birinci fıkradaki işlemler ve ihale sürecinin yürütülmesi dâhil ihtiyaç duyulan her türlü danışmanlık hizmeti alımının 4046 sayılı Kanun hükümleri çerçevesinde gerçekleştirilmesi için yapılacak giderler Özelleştirme Fonundan karşılanır. Yapılan satışların bedellerinden masraflar düşülür ve kalan tutar genel bütçeli idareler için Hazine ve Maliye Bakanlığı Merkez Muhasebe Müdürlüğü hesabına, diğerlerinde ise ilgili idare muhasebe birimi hesaplarına aktarılır, aktarılan bu tutarlar ilgisine göre genel bütçeye veya ilgili kamu kurum ve kuruluşu bütçelerine gelir kaydedilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_gm1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Bu kanun yürürlüğe girdiği tarihte kurumların ellerinde bulunup…",
+   "tam_metin": "(1) Bu kanun yürürlüğe girdiği tarihte kurumların ellerinde bulunup bu kanuna göre:\na) Kullanılması menedilen taşıtların (5) inci maddede yazılı Bakanlar Kurulu kararı alındıktan sonra 3 ay içinde,\nb) 7 nci maddeye göre hizmetin devam etmesi halinde vasıf ve şartları bu kanuna uymuyan taşıtların, olanları ile değiştirilinciye kadar, kullanılmalarına devam olunur ve bu şart tahakkuk ettirildikten sonra üç ay içerisinde Devlet Malzeme Ofisine teslim olunurlar.\n(2) Bu kanuna göre Devlet Malzeme Ofisine teslim olunan taşıtlar satılmadan önce usulü dairesinde kurumların veya Devlet dairelerinin ihtiyaçlarına tahsis olunur.\n(3) Bu taşıtlar Devlet Malzeme Ofisince kendi usullerine göre satılarak masrafları çıkarıldıktan sonra bedelleri kurum veya dairelerine ödenir.\n(4) Taşıtları müddeti içerisinde Devlet Malzeme Ofisine teslim etmiyenler, mevcut taşıtların şeklini veya istimal tarzını değiştirmek suretiyle kanun hükümlerine uydurmaya çalışanlar hakkında da 16 ncı maddedeki cezalar tatbik olunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kanun yürürlüğe girdiği tarihte kurumların ellerinde bulunup bu kanuna göre:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kullanılması menedilen taşıtların (5) inci maddede yazılı Bakanlar Kurulu kararı alındıktan sonra 3 ay içinde,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "7 nci maddeye göre hizmetin devam etmesi halinde vasıf ve şartları bu kanuna uymuyan taşıtların, olanları ile değiştirilinciye kadar, kullanılmalarına devam olunur ve bu şart tahakkuk ettirildikten sonra üç ay içerisinde Devlet Malzeme Ofisine teslim olunurlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu kanuna göre Devlet Malzeme Ofisine teslim olunan taşıtlar satılmadan önce usulü dairesinde kurumların veya Devlet dairelerinin ihtiyaçlarına tahsis olunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu taşıtlar Devlet Malzeme Ofisince kendi usullerine göre satılarak masrafları çıkarıldıktan sonra bedelleri kurum veya dairelerine ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Taşıtları müddeti içerisinde Devlet Malzeme Ofisine teslim etmiyenler, mevcut taşıtların şeklini veya istimal tarzını değiştirmek suretiyle kanun hükümlerine uydurmaya çalışanlar hakkında da 16 ncı maddedeki cezalar tatbik olunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_gm2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "3827 sayılı kanun hükümlerine veya bütçe kanunlarına bağlı…",
+   "tam_metin": "(1) 3827 sayılı kanun hükümlerine veya bütçe kanunlarına bağlı (R) cetvellerindeki formüllerine uygun olmayarak alınan ve Sayıştayca vizesi yapılmayan taşıtlardan alınmasına ve kullanılmasına kanunen cevaz verilmeyenler Devlet Malzeme Ofisine iade olunurlar.\n(2) Bu kanuna uygun olanlarının da bir defaya mahsus olmak üzere vizeleri yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3827 sayılı kanun hükümlerine veya bütçe kanunlarına bağlı (R) cetvellerindeki formüllerine uygun olmayarak alınan ve Sayıştayca vizesi yapılmayan taşıtlardan alınmasına ve kullanılmasına kanunen cevaz verilmeyenler Devlet Malzeme Ofisine iade olunurlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu kanuna uygun olanlarının da bir defaya mahsus olmak üzere vizeleri yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_gm3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 3",
+   "madde_basligi": "Milli Birlik Komitesi emrine kurumlar veya dairelerce verilen…",
+   "tam_metin": "(1) Milli Birlik Komitesi emrine kurumlar veya dairelerce verilen taşıtlar üyelerince (1) sayılı cetveldeki taşıtlar gibi kullanılırlar.\n(2) Bu taşıtlar hizmetin hitamında ait oldukları daire veya kurumlarına iade olunurlar.\n(3) İade olunan taşıtlar bu kanun hükümlerine tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Milli Birlik Komitesi emrine kurumlar veya dairelerce verilen taşıtlar üyelerince (1) sayılı cetveldeki taşıtlar gibi kullanılırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu taşıtlar hizmetin hitamında ait oldukları daire veya kurumlarına iade olunurlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İade olunan taşıtlar bu kanun hükümlerine tabidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m18",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 18",
+   "madde_basligi": "15/5/1940 tarihli ve 3827 sayılı Nakil Vasıtaları hakkındaki…",
+   "tam_metin": "(1) 15/5/1940 tarihli ve 3827 sayılı Nakil Vasıtaları hakkındaki Kanun ek ve tadilleri ile birlikte kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "15/5/1940 tarihli ve 3827 sayılı Nakil Vasıtaları hakkındaki Kanun ek ve tadilleri ile birlikte kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m19",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Bu kanun yayımı tarihinde yürürlüğe girer.",
+   "tam_metin": "(1) Bu kanun yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kanun yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_237_m20",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Bu kanunu Bakanlar Kurulu yürütür.",
+   "tam_metin": "(1) Bu kanunu Bakanlar Kurulu yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kanunu Bakanlar Kurulu yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

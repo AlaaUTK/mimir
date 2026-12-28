@@ -1,0 +1,272 @@
+{
+ "mevzuat_id": "mevzuat:yok_yabanci_uyruklu_ogretim_elemani_istihdami",
+ "ad": "Yabancı Uyruklu Öğretim Elemanı İstihdamıyla İlgili Usul ve Esaslar",
+ "kisa_ad": "Yabancı Uyruklu Öğretim Elemanı İstihdamı Usul ve Esasları",
+ "madde_prefix": "yok_yabanci_uyruklu_ogretim_elemani_istihdami",
+ "norm_turu": "YÖK Usul ve Esasları",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Yabancı Uyruklu Öğretim Elemanı İstihdamı Usul ve Esasları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_yabanci_uyruklu_ogretim_elemani_istihdami_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "YABANCI UYRUKLU ÖĞRETİM ELEMANI İSTİHDAMIYLA İLGİLİ",
+   "tam_metin": "(1) YABANCI UYRUKLU ÖĞRETİM ELEMANI İSTİHDAMIYLA İLGİLİ USUL VE ESASLAR Yabancı Uyruklu Öğretim Elemanı İstihdamında Genel Şartlar\n(2) 1. Yükseköğretim kurumlarınca yabancı uyruklu öğretim elemanı istihdam etmek üzere Yükseköğretim Kuruluna teklifte bulunulurken; 01.10.2009 tarihli Yürütme Kurulu toplantısı ile 17.09.2014 tarihli Yürütme Kurulu toplantısında alınan, yabancı uyruklu öğretim elemanı statüsünde istihdam edilmek üzere teklif edilmeyeceklere ilişkin kararlara uyulmasına,\n(3) 2. Bir üniversitede yabancı uyruklu öğretim elemanı statüsünde çalışanların başka bir üniversitede istihdam edilmek üzere teklif edilmesi durumunda; tercihen sözleşme sürelerinin bitiminin beklenmesine, aksi takdirde çalışılmakta olunan üniversiteden alınacak ve ilgili kişinin sözleşme süresi içinde ayrılmasına olur veren bir yazı ile birlikte teklif yapılmasına,\n(4) 3. Yabancı uyruklu öğretim elemanı olarak istihdam edileceklerin belgeleri incelenirken ve Kurulumuza teklifte bulunulurken ilgilinin;\n(5) a) Hangi unvanda istihdam edileceğinin belirtilerek brüt aylık ücretinin, diğer yabancı uyruklu öğretim elemanlarıyla araştırma, yayın ve performans gibi yönlerden karşılaştırılmak suretiyle tespit edilerek teklifte bulunulmasına,\n(6) b) Aldığı son akademik unvanın, Türkiye’deki bir yükseköğretim kurumunda istihdam edilirken alınmış olması durumunda, istihdam edileceği üniversitede ilgili unvan için öğretim üyeliğine yükseltilme ve atanma kriterlerini sağlamış olmasına,\n(7) c) Sözleşme süresinin bitiminde, görev yaptığı birim tarafından yıllık akademik performans yönünden durumunun değerlendirilerek rektörlüğe bildirilmesine karar verilmiştir.\n(8) Yabancı Uyruklu Öğretim Elemanı İstihdamında Özel Şartlar Yabancı Dil Hazırlık Sınıflarında İstihdam Yükseköğretim kurumlarının yabancı dil hazırlık sınıflarında istihdam edilecek yabancı uyruklu öğretim görevlilerinin istihdamında aranacak asgari şartlar şunlardır:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YABANCI UYRUKLU ÖĞRETİM ELEMANI İSTİHDAMIYLA İLGİLİ USUL VE ESASLAR Yabancı Uyruklu Öğretim Elemanı İstihdamında Genel Şartlar",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1. Yükseköğretim kurumlarınca yabancı uyruklu öğretim elemanı istihdam etmek üzere Yükseköğretim Kuruluna teklifte bulunulurken; 01.10.2009 tarihli Yürütme Kurulu toplantısı ile 17.09.2014 tarihli Yürütme Kurulu toplantısında alınan, yabancı uyruklu öğretim elemanı statüsünde istihdam edilmek üzere teklif edilmeyeceklere ilişkin kararlara uyulmasına,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2. Bir üniversitede yabancı uyruklu öğretim elemanı statüsünde çalışanların başka bir üniversitede istihdam edilmek üzere teklif edilmesi durumunda; tercihen sözleşme sürelerinin bitiminin beklenmesine, aksi takdirde çalışılmakta olunan üniversiteden alınacak ve ilgili kişinin sözleşme süresi içinde ayrılmasına olur veren bir yazı ile birlikte teklif yapılmasına,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "3. Yabancı uyruklu öğretim elemanı olarak istihdam edileceklerin belgeleri incelenirken ve Kurulumuza teklifte bulunulurken ilgilinin;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "a) Hangi unvanda istihdam edileceğinin belirtilerek brüt aylık ücretinin, diğer yabancı uyruklu öğretim elemanlarıyla araştırma, yayın ve performans gibi yönlerden karşılaştırılmak suretiyle tespit edilerek teklifte bulunulmasına,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "b) Aldığı son akademik unvanın, Türkiye’deki bir yükseköğretim kurumunda istihdam edilirken alınmış olması durumunda, istihdam edileceği üniversitede ilgili unvan için öğretim üyeliğine yükseltilme ve atanma kriterlerini sağlamış olmasına,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "c) Sözleşme süresinin bitiminde, görev yaptığı birim tarafından yıllık akademik performans yönünden durumunun değerlendirilerek rektörlüğe bildirilmesine karar verilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yabancı Uyruklu Öğretim Elemanı İstihdamında Özel Şartlar Yabancı Dil Hazırlık Sınıflarında İstihdam Yükseköğretim kurumlarının yabancı dil hazırlık sınıflarında istihdam edilecek yabancı uyruklu öğretim görevlilerinin istihdamında aranacak asgari şartlar şunlardır:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_uyruklu_ogretim_elemani_istihdami_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "1. İngilizce hazırlık sınıflarında yabancı dil öğretimi için istihdam edileceklerden",
+   "tam_metin": "(1) 1. İngilizce hazırlık sınıflarında yabancı dil öğretimi için istihdam edileceklerden anadili İngilizce olanlar için; dil bilimi, dil ve edebiyat, karşılaştırmalı edebiyat, öğretmenlik veya eğitim bilimleri (pedagoji) gibi alanlardan birinde en az lisans derecesine sahip olması;\n(2) veya en az lisans derecesine sahip olmak koşuluyla aşağıdaki şartlardan en az birini sağlamış olması gerekir:\n(3) a) Uluslararası tanınırlığa sahip akredite bir dil öğretim merkezinde ilgili dilin öğretiminde en az iki yıllık iş deneyimine sahip olmak,\n(4) b) DELTA, CELTA veya TESOL sertifikasına sahip olmak. (17/2/2021 tarihli Yürütme Kurulu Kararıyla değişik bent)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. İngilizce hazırlık sınıflarında yabancı dil öğretimi için istihdam edileceklerden anadili İngilizce olanlar için; dil bilimi, dil ve edebiyat, karşılaştırmalı edebiyat, öğretmenlik veya eğitim bilimleri (pedagoji) gibi alanlardan birinde en az lisans derecesine sahip olması;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "veya en az lisans derecesine sahip olmak koşuluyla aşağıdaki şartlardan en az birini sağlamış olması gerekir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "a) Uluslararası tanınırlığa sahip akredite bir dil öğretim merkezinde ilgili dilin öğretiminde en az iki yıllık iş deneyimine sahip olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "b) DELTA, CELTA veya TESOL sertifikasına sahip olmak. (17/2/2021 tarihli Yürütme Kurulu Kararıyla değişik bent)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_uyruklu_ogretim_elemani_istihdami_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "2. İngilizce hazırlık sınıflarında yabancı dil öğretimi için istihdam edileceklerden ana",
+   "tam_metin": "(1) 2. İngilizce hazırlık sınıflarında yabancı dil öğretimi için istihdam edileceklerden ana dili İngilizce olmayanların; İngiliz Dili, İngiliz Edebiyatı, İngilizce Öğretmenliği gibi alanlardan birinde en az lisans derecesine sahip olması ve aşağıdaki şartlardan en az birini sağlamış olması gerekir:\n(2) a) Uluslararası tanınırlığa sahip akredite bir dil öğretimi merkezinde ilgili dilin öğretiminde en az iki yıllık iş deneyimine sahip olmak,\n(3) b) DELTA, CELTA veya TESOL sertifikasına sahip olmak. (17/2/2021 tarihli Yürütme Kurulu Kararıyla değişik bent)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. İngilizce hazırlık sınıflarında yabancı dil öğretimi için istihdam edileceklerden ana dili İngilizce olmayanların; İngiliz Dili, İngiliz Edebiyatı, İngilizce Öğretmenliği gibi alanlardan birinde en az lisans derecesine sahip olması ve aşağıdaki şartlardan en az birini sağlamış olması gerekir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Uluslararası tanınırlığa sahip akredite bir dil öğretimi merkezinde ilgili dilin öğretiminde en az iki yıllık iş deneyimine sahip olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) DELTA, CELTA veya TESOL sertifikasına sahip olmak. (17/2/2021 tarihli Yürütme Kurulu Kararıyla değişik bent)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_uyruklu_ogretim_elemani_istihdami_m4",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 4",
+   "madde_basligi": "3. İngilizce dışındaki yabancı dillerin öğretimi için istihdam edilecek yabancı uyruklu",
+   "tam_metin": "(1) 3. İngilizce dışındaki yabancı dillerin öğretimi için istihdam edilecek yabancı uyruklu öğretim elemanlarının, ilgili dilde en az lisans derecesine sahip olmak ön şartıyla aşağıdaki şartlardan en az birini daha sağlamış olması gerekir:\n(2) a) İstihdam edileceği dil öğretimi konusunda en az iki yıl iş deneyimine sahip olmak,\n(3) b) Akademik mahiyette en az bir yıl iş deneyimine sahip olmak.\n(4) Önlisans Programlarında İstihdam Yükseköğretim kurumlarının önlisans düzeyindeki programlarında istihdam edilecek yabancı uyruklu öğretim elemanları, en az lisans mezunu olmak kaydıyla aşağıdaki şartlardan en az birini sağlamış olmalıdır:\n(5) a) En az iki yıl süreyle Yükseköğretim Kurulu tarafından tanınan bir yükseköğretim kurumunda akademik mahiyette iş tecrübesine sahip olmak,\n(6) b) İstihdam edilmek istenilen programın ilgili alanında yüksek lisans derecesine sahip olmak.\n(7) Lisans ve Lisansüstü Programlarda İstihdam\n(8) 1. Yükseköğretim kurumlarında lisans ve lisans üstü düzeyde ders vermek amacıyla istihdam edilecek yabancı uyruklu öğretim üyeleri, doktora derecesine sahip olmak ve ders vereceği programın eğitim diliyle ilgili yeterliğini kanıtlamış olmak kaydıyla aşağıdaki şartlardan en az birini sağlamış olmalıdır:\n(9) a) Yükseköğretim Kurulu tarafından tanınan yükseköğretim kurumlarından birinde en az bir yıl süreyle öğretim elemanı olarak çalışmış olduğunu belgelendirmek,\n(10) b) Alanında yayımlanmış en az bir kitabı bulunmak veya son beş yılda hakemli dergilerde yayımlanmış en az beş makalesi olmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. İngilizce dışındaki yabancı dillerin öğretimi için istihdam edilecek yabancı uyruklu öğretim elemanlarının, ilgili dilde en az lisans derecesine sahip olmak ön şartıyla aşağıdaki şartlardan en az birini daha sağlamış olması gerekir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) İstihdam edileceği dil öğretimi konusunda en az iki yıl iş deneyimine sahip olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Akademik mahiyette en az bir yıl iş deneyimine sahip olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Önlisans Programlarında İstihdam Yükseköğretim kurumlarının önlisans düzeyindeki programlarında istihdam edilecek yabancı uyruklu öğretim elemanları, en az lisans mezunu olmak kaydıyla aşağıdaki şartlardan en az birini sağlamış olmalıdır:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "a) En az iki yıl süreyle Yükseköğretim Kurulu tarafından tanınan bir yükseköğretim kurumunda akademik mahiyette iş tecrübesine sahip olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "b) İstihdam edilmek istenilen programın ilgili alanında yüksek lisans derecesine sahip olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Lisans ve Lisansüstü Programlarda İstihdam",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "1. Yükseköğretim kurumlarında lisans ve lisans üstü düzeyde ders vermek amacıyla istihdam edilecek yabancı uyruklu öğretim üyeleri, doktora derecesine sahip olmak ve ders vereceği programın eğitim diliyle ilgili yeterliğini kanıtlamış olmak kaydıyla aşağıdaki şartlardan en az birini sağlamış olmalıdır:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "a) Yükseköğretim Kurulu tarafından tanınan yükseköğretim kurumlarından birinde en az bir yıl süreyle öğretim elemanı olarak çalışmış olduğunu belgelendirmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "b) Alanında yayımlanmış en az bir kitabı bulunmak veya son beş yılda hakemli dergilerde yayımlanmış en az beş makalesi olmak.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_uyruklu_ogretim_elemani_istihdami_m5",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 5",
+   "madde_basligi": "2. Lisans düzeyinde eğitim yapılan birimlerde doktora mezunu öğretim görevlileri de",
+   "tam_metin": "(1) 2. Lisans düzeyinde eğitim yapılan birimlerde doktora mezunu öğretim görevlileri de istihdam edilebilir. Ancak, tezli yüksek lisans mezunu Türk vatandaşı öğretim görevlilerinin istihdam edilebileceği lisans düzeyinde eğitim yapılan özellikli birimlerde yüksek lisans mezunu yabancı uyruklu öğretim görevlileri, Hungaroloji anabilim dalında ise ilgili dilde lisans mezunu Macar uyruklu yabancı öğretim görevlileri de istihdam edilebilir. (22/12/2021 tarihli Yürütme Kurulu kararıyla değişik fıkra) Ders Vermekle Birlikte Aynı Zamanda Araştırma Amaçlı İstihdam Yükseköğretim kurumlarında ders verme göreviyle birlikte aynı zamanda projelerde görev vermek ve araştırma faaliyetlerinde de istifade etmek üzere yabancı uyruklu öğretim üyesi istihdamı için adayın aşağıdaki şartlardan en az birini sağlamış olması gerekir:\n(2) c) Dünyadaki üniversite sıralamalarından [Times Higher Education (THE);\n(3) World University Rankings, QS World University Rankings veya Academic Ranking of World Universities (ARWU)] herhangi birinde ilk 1000 içinde yer alan üniversitelerden birinden yüksek lisans veya doktora derecesine sahip olmak ya da bu üniversitelerde akademisyen ve araştırmacı olarak en az bir yıl çalışmış olmak,\n(4) d) İstihdam edileceği üniversitenin yetkili kurullarınca muteber olarak kabul edilen endeksli dergilerde en az on makale yayımlamış olmak,\n(5) e) Devam eden veya başarıyla tamamlanmış olup bilime ve sanayiye katkı sağlayan bilimsel mahiyette en az bir araştırma projesinde koordinatör, yürütücü veya araştırmacı olarak görev almış olmak.\n(6) Bu kapsamda istihdam edilecek yabancı uyruklu öğretim elemanları;\n(7) masraflarının yapacakları proje gelirlerinden karşılanması ve sağlayacakları katkının ilgili üniversite nezdinde somut bir şekilde ortaya konulması şartıyla beraberlerinde üç kişiye kadar doktora öğrencisini araştırma görevlisi statüsünde istihdam edilmek üzere getirebilirler.\n(8) Ayrıca bu kapsamda ders vermekle birlikte aynı zamanda proje veya araştırmalarda da istifade edilebilecek öğretim elemanları, iki aydan az olmamak kaydıyla kısa dönemli olarak da istihdam edilebilirler.\n(9) Yükseköğretim kurumlarında ders vermekle birlikte aynı zamanda proje ve araştırma faaliyetlerinde de istifade edilecek yabancı uyruklu öğretim elemanlarına;\n(10) uluslararası nitelikte başarıya sahip ve üniversitenin uluslararası görünürlüğüne katkı sağlayabilecek evsafta oldukları belgelendirildiği takdirde, sadece ders verecek öğretim üyelerine göre daha yüksek ücret teklif edilebilir.\n(11) Güzel Sanatlar Alanında İstihdam Konservatuar, Güzel Sanatlar, Sanat ve Tasarım Fakültelerinde yabancı uyruklu öğretim elemanı olarak istihdam edileceklerin ilgili alanda en az lisans derecesine sahip olması ve aşağıdaki şartlardan en az birini sağlamış olması gerekir:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. Lisans düzeyinde eğitim yapılan birimlerde doktora mezunu öğretim görevlileri de istihdam edilebilir. Ancak, tezli yüksek lisans mezunu Türk vatandaşı öğretim görevlilerinin istihdam edilebileceği lisans düzeyinde eğitim yapılan özellikli birimlerde yüksek lisans mezunu yabancı uyruklu öğretim görevlileri, Hungaroloji anabilim dalında ise ilgili dilde lisans mezunu Macar uyruklu yabancı öğretim görevlileri de istihdam edilebilir. (22/12/2021 tarihli Yürütme Kurulu kararıyla değişik fıkra) Ders Vermekle Birlikte Aynı Zamanda Araştırma Amaçlı İstihdam Yükseköğretim kurumlarında ders verme göreviyle birlikte aynı zamanda projelerde görev vermek ve araştırma faaliyetlerinde de istifade etmek üzere yabancı uyruklu öğretim üyesi istihdamı için adayın aşağıdaki şartlardan en az birini sağlamış olması gerekir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "c) Dünyadaki üniversite sıralamalarından [Times Higher Education (THE);",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "World University Rankings, QS World University Rankings veya Academic Ranking of World Universities (ARWU)] herhangi birinde ilk 1000 içinde yer alan üniversitelerden birinden yüksek lisans veya doktora derecesine sahip olmak ya da bu üniversitelerde akademisyen ve araştırmacı olarak en az bir yıl çalışmış olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "d) İstihdam edileceği üniversitenin yetkili kurullarınca muteber olarak kabul edilen endeksli dergilerde en az on makale yayımlamış olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "e) Devam eden veya başarıyla tamamlanmış olup bilime ve sanayiye katkı sağlayan bilimsel mahiyette en az bir araştırma projesinde koordinatör, yürütücü veya araştırmacı olarak görev almış olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bu kapsamda istihdam edilecek yabancı uyruklu öğretim elemanları;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "masraflarının yapacakları proje gelirlerinden karşılanması ve sağlayacakları katkının ilgili üniversite nezdinde somut bir şekilde ortaya konulması şartıyla beraberlerinde üç kişiye kadar doktora öğrencisini araştırma görevlisi statüsünde istihdam edilmek üzere getirebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Ayrıca bu kapsamda ders vermekle birlikte aynı zamanda proje veya araştırmalarda da istifade edilebilecek öğretim elemanları, iki aydan az olmamak kaydıyla kısa dönemli olarak da istihdam edilebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Yükseköğretim kurumlarında ders vermekle birlikte aynı zamanda proje ve araştırma faaliyetlerinde de istifade edilecek yabancı uyruklu öğretim elemanlarına;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "uluslararası nitelikte başarıya sahip ve üniversitenin uluslararası görünürlüğüne katkı sağlayabilecek evsafta oldukları belgelendirildiği takdirde, sadece ders verecek öğretim üyelerine göre daha yüksek ücret teklif edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Güzel Sanatlar Alanında İstihdam Konservatuar, Güzel Sanatlar, Sanat ve Tasarım Fakültelerinde yabancı uyruklu öğretim elemanı olarak istihdam edileceklerin ilgili alanda en az lisans derecesine sahip olması ve aşağıdaki şartlardan en az birini sağlamış olması gerekir:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_uyruklu_ogretim_elemani_istihdami_m6",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 6",
+   "madde_basligi": "2. Lisans düzeyinde eğitim yapılan birimlerde doktora mezunu öğretim görevlileri de",
+   "tam_metin": "(1) a) İlgili sanat alanında en az iki yıl süreyle akademik veya kurumsal çalışma deneyimine sahip olmak,\n(2) b) Son üç yılda alanıyla ilgili en az üç özgün sanat faaliyeti, etkinlik, proje, tasarım vb. faaliyet gerçekleştirmiş olmak.\n(3) Diğer Hususlar\n(4) 1. Devlet yükseköğretim kurumlarının Kuzey Kıbrıs Türk Cumhuriyeti haricindeki yurt dışındaki birimlerinde istihdam edilecek yabancı uyruklu öğretim elemanları ile uluslararası anlaşmalar, kurumlar arası ikili anlaşmalar ve değişim programları kapsamında ücretsiz olarak istihdam edilecek yabancı uyruklu öğretim elamanları ve misafir öğretim elemanları için yukarıdaki şartlar aranmaz. Bu kapsamda istihdam edileceklerin çalıştırılmasında yürürlükteki mevzuat hükümlerine göre işlem yapılır. (24/11/2021 tarihli Yürütme Kurulu kararıyla değişik fıkra)\n(5) 2. Yukarıdaki şartlar, 20.01.2020 tarihinden itibaren yeni istihdam edilmek üzere teklif edilecek yabancı uyruklu öğretim elemanlarını kapsamakta olup halen yükseköğretim kurumlarında çalışmakta olan yabancı uyruklu öğretim elemanlarından göreve devamında fayda görülenlere, yukarıdaki şartları sağlamaları için sözleşmelerinin bitim tarihinden itibaren en fazla iki defa olmak üzere altışar ay ek süre verilebilir. Verilen bu ek süreler sonunda şartları sağlamayanların sözleşmeleri uzatılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "a) İlgili sanat alanında en az iki yıl süreyle akademik veya kurumsal çalışma deneyimine sahip olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "b) Son üç yılda alanıyla ilgili en az üç özgün sanat faaliyeti, etkinlik, proje, tasarım vb. faaliyet gerçekleştirmiş olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diğer Hususlar",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "1. Devlet yükseköğretim kurumlarının Kuzey Kıbrıs Türk Cumhuriyeti haricindeki yurt dışındaki birimlerinde istihdam edilecek yabancı uyruklu öğretim elemanları ile uluslararası anlaşmalar, kurumlar arası ikili anlaşmalar ve değişim programları kapsamında ücretsiz olarak istihdam edilecek yabancı uyruklu öğretim elamanları ve misafir öğretim elemanları için yukarıdaki şartlar aranmaz. Bu kapsamda istihdam edileceklerin çalıştırılmasında yürürlükteki mevzuat hükümlerine göre işlem yapılır. (24/11/2021 tarihli Yürütme Kurulu kararıyla değişik fıkra)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "2. Yukarıdaki şartlar, 20.01.2020 tarihinden itibaren yeni istihdam edilmek üzere teklif edilecek yabancı uyruklu öğretim elemanlarını kapsamakta olup halen yükseköğretim kurumlarında çalışmakta olan yabancı uyruklu öğretim elemanlarından göreve devamında fayda görülenlere, yukarıdaki şartları sağlamaları için sözleşmelerinin bitim tarihinden itibaren en fazla iki defa olmak üzere altışar ay ek süre verilebilir. Verilen bu ek süreler sonunda şartları sağlamayanların sözleşmeleri uzatılmaz.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

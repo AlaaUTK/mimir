@@ -1,0 +1,586 @@
+{
+ "mevzuat_id": "mevzuat:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim",
+ "ad": "OSTİM Teknik Üniversitesi Bilgisayar, Ağ ve Bilişim Kaynakları Kullanım Yönergesi",
+ "kisa_ad": "Bilgisayar, Ağ ve Bilişim Kaynakları Kullanım Yönergesi",
+ "madde_prefix": "bilgisayar_ag_ve_bilisim_kaynaklari_kullanim",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "022 BİLGİSAYAR, AĞ VE BİLİŞİM KAYNAKLARI KULLANIM YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı; OSTİM Teknik Üniversitesi tarafından sağlanan bilgisayar ağının, Web sayfaları altyapısının, bilişim sistemlerinin ve bu sistemlerle bütünleşen veya bağımsız çalışan, üniversiteye ait veri depolama ortamlarında veya hizmet sağlayıcı firmaların bulut ortamında muhafaza edilen her türlü bilgi sistem ve teknolojileri ve ilişkili kaynaklarının kullanımına ilişkin esasları Türkiye Cumhuriyeti’nin ilgili yasalarına ve TÜBİTAK ULAKBİM’in ilgili politikalarına uygun olarak belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı; OSTİM Teknik Üniversitesi tarafından sağlanan bilgisayar ağının, Web sayfaları altyapısının, bilişim sistemlerinin ve bu sistemlerle bütünleşen veya bağımsız çalışan, üniversiteye ait veri depolama ortamlarında veya hizmet sağlayıcı firmaların bulut ortamında muhafaza edilen her türlü bilgi sistem ve teknolojileri ve ilişkili kaynaklarının kullanımına ilişkin esasları Türkiye Cumhuriyeti’nin ilgili yasalarına ve TÜBİTAK ULAKBİM’in ilgili politikalarına uygun olarak belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, Üniversite bünyesindeki bütün akademik, idari ve teknik birimlerde çalışan personel ve öğrenciler ile kendilerine herhangi bir nedenle geçici ve/veya kısıtlı olarak bilişim kaynaklarını kullanma yetkileri verilen paydaş ve konukların üniversiteye ait tüm birimlerde kullandıkları her türlü bilişim ve iletişim araçları ile gerçekleştirdikleri faaliyetleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Üniversite bünyesindeki bütün akademik, idari ve teknik birimlerde çalışan personel ve öğrenciler ile kendilerine herhangi bir nedenle geçici ve/veya kısıtlı olarak bilişim kaynaklarını kullanma yetkileri verilen paydaş ve konukların üniversiteye ait tüm birimlerde kullandıkları her türlü bilişim ve iletişim araçları ile gerçekleştirdikleri faaliyetleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge; 5237 sayılı Türk Ceza Kanunu’nun , İkinci Kısım (Kişilere Karşı Suçlar), Dokuzuncu Bölüm, Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar (132, 133, 135, 135, 136, 137, 138,139,140) Üçüncü Kısım (Topluma Karşı Suçlar ), Onuncu Bölümünde (Bilişim Alanında Suçlar ) 243, 244, 245, 246 maddeleri, 5070 sayılı “Elektronik İmza Kanunu ve 5651 sayılı “Internet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun”, ile 2547 sayılı kanunun 12.maddesinden ve 6698 sayılı Kişisel Verilerin Korunması Kanunu’na dayalı olarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge; 5237 sayılı Türk Ceza Kanunu’nun , İkinci Kısım (Kişilere Karşı Suçlar), Dokuzuncu Bölüm, Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar (132, 133, 135, 135, 136, 137, 138,139,140) Üçüncü Kısım (Topluma Karşı Suçlar ), Onuncu Bölümünde (Bilişim Alanında Suçlar ) 243, 244, 245, 246 maddeleri, 5070 sayılı “Elektronik İmza Kanunu ve 5651 sayılı “Internet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun”, ile 2547 sayılı kanunun 12.maddesinden ve 6698 sayılı Kişisel Verilerin Korunması Kanunu’na dayalı olarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen:\na) Rektörlük: OSTİM Teknik Üniversitesi Rektörlüğünü,\nb) Üniversite: OSTİM Teknik Üniversitesi’ni\nc) BYDB : OSTİM Teknik Üniversitesi Bilgi Yönetim Daire Başkanlığını,\nç) Kurumsal Bilgi Üst Yöneticisi (CIO) : OSTİM Teknik Üniversitesi genelinde bilişim ve bilgi yönetimi hususlarına danışmanlık hizmeti sunan Rektör Danışmanını\nd) OSTİM Teknik Üniversitesi Bilişim Kaynakları: Mülkiyet hakları OSTİM Teknik Üniversitesi ' ne ait olan, OSTİM Teknik Üniversitesi tarafından lisanslanan/kiralanan ya da OSTİM Teknik Üniversitesi tarafından kullanım hakkına sahip olunan her türlü bilgisayar/bilgisayar ağı, bilgisayar donanımı, bilgisayar yazılımı, veya OSTİM Teknik Üniversitesine ait olduğu halde hizmet sağlayıcı firmaların bulut ortamında muhafaza edilen her türlü bilgi sistem ve teknolojileri ve hizmetlerin tümünü,\ne) Kullanıma Sunan Birimler: Bilişim hizmetlerinin kesiksiz gerçekleşmesinden doğrudan sorumlu olan BYDB, Bilişim Kaynaklarını kullanıma sunan akademik birimler (rektörlük ve rektörlük özel kalem müdürlüğü, rektör yardımcılıkları, fakülteler, enstitüler, meslek yüksekokulu, yabancı diller bölümü, ortak dersler koordinatörlüğü, uygulama ofisleri, araştırma ve uygulama merkezleri), genel sekreterlik ve bünyesindeki idari birimleri (daire başkanlıkları, müdürlükler),\nf) Kullanıcı: OSTİM Teknik Üniversitesi Bilişim kaynaklarını eğitim-öğretim, araştırma, yönetim ve hizmet faaliyetleri çerçevesinde kullanan OSTİM Teknik Üniversitesi'nin idari yapısı içinde yer alan birimlerde akademik ve idari görevlerde bulunan kadrolu, kısmi süreli personel ile OSTİM Teknik Üniversitesi'nde öğrenim hayatını sürdürmekte olan tüm ön lisans, lisans, lisansüstü ve doktora öğrencileri ile bilişim kaynaklarını sürekli, veya geçici olarak kullanma yetkisi verilen tüm paydaşları,\ng) Bilişim destek hizmeti: OSTİM Teknik Üniversitesi Bilişim Kaynaklarının kurulumu, geliştirilmesi, kullanıma sunumu, bakımı, onarımı ve diğer teknik destekler ile Rektörlükçe belirlenen yetki ve sorumluluk düzeylerinde Bilgi Yönetimi Dairesi Başkanlığı ve bilişim kaynaklarında sunulan içerikten sorumlu olan Kullanıma Sunan Birimlerce yerine getirilen hizmetleri,\nğ) Kullanıcı hesabı: OSTİM Teknik Üniversitesi sunucuları üzerinde Bilişim kaynaklarını kullanmak üzere kendilerine tahsis edilen “kullanıcı kodu/Şifre” ikilisi.\nh) Sunucu: OSTİM Teknik Üniversitesi üzerinde bir program veya bir bilgiyi farklı kullanıcılara/sistemlere paylaştıran/dağıtan donanım ve yazılımı\nı) İş takip yazılımı: BYDB fonksiyonel sorumluluk sahaları ile ilişkili arıza, sorun ve ihtiyaç taleplerinin kayıt altına alındığı ve ilgili teknik birime siparişi ileten İnternet tabanlı sistem. İfade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Rektörlük: OSTİM Teknik Üniversitesi Rektörlüğünü,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesi’ni"
+      },
+      {
+       "bent_no": "c",
+       "metin": "BYDB : OSTİM Teknik Üniversitesi Bilgi Yönetim Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kurumsal Bilgi Üst Yöneticisi (CIO) : OSTİM Teknik Üniversitesi genelinde bilişim ve bilgi yönetimi hususlarına danışmanlık hizmeti sunan Rektör Danışmanını"
+      },
+      {
+       "bent_no": "d",
+       "metin": "OSTİM Teknik Üniversitesi Bilişim Kaynakları: Mülkiyet hakları OSTİM Teknik Üniversitesi ' ne ait olan, OSTİM Teknik Üniversitesi tarafından lisanslanan/kiralanan ya da OSTİM Teknik Üniversitesi tarafından kullanım hakkına sahip olunan her türlü bilgisayar/bilgisayar ağı, bilgisayar donanımı, bilgisayar yazılımı, veya OSTİM Teknik Üniversitesine ait olduğu halde hizmet sağlayıcı firmaların bulut ortamında muhafaza edilen her türlü bilgi sistem ve teknolojileri ve hizmetlerin tümünü,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kullanıma Sunan Birimler: Bilişim hizmetlerinin kesiksiz gerçekleşmesinden doğrudan sorumlu olan BYDB, Bilişim Kaynaklarını kullanıma sunan akademik birimler (rektörlük ve rektörlük özel kalem müdürlüğü, rektör yardımcılıkları, fakülteler, enstitüler, meslek yüksekokulu, yabancı diller bölümü, ortak dersler koordinatörlüğü, uygulama ofisleri, araştırma ve uygulama merkezleri), genel sekreterlik ve bünyesindeki idari birimleri (daire başkanlıkları, müdürlükler),"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kullanıcı: OSTİM Teknik Üniversitesi Bilişim kaynaklarını eğitim-öğretim, araştırma, yönetim ve hizmet faaliyetleri çerçevesinde kullanan OSTİM Teknik Üniversitesi'nin idari yapısı içinde yer alan birimlerde akademik ve idari görevlerde bulunan kadrolu, kısmi süreli personel ile OSTİM Teknik Üniversitesi'nde öğrenim hayatını sürdürmekte olan tüm ön lisans, lisans, lisansüstü ve doktora öğrencileri ile bilişim kaynaklarını sürekli, veya geçici olarak kullanma yetkisi verilen tüm paydaşları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilişim destek hizmeti: OSTİM Teknik Üniversitesi Bilişim Kaynaklarının kurulumu, geliştirilmesi, kullanıma sunumu, bakımı, onarımı ve diğer teknik destekler ile Rektörlükçe belirlenen yetki ve sorumluluk düzeylerinde Bilgi Yönetimi Dairesi Başkanlığı ve bilişim kaynaklarında sunulan içerikten sorumlu olan Kullanıma Sunan Birimlerce yerine getirilen hizmetleri,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Kullanıcı hesabı: OSTİM Teknik Üniversitesi sunucuları üzerinde Bilişim kaynaklarını kullanmak üzere kendilerine tahsis edilen “kullanıcı kodu/Şifre” ikilisi."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Sunucu: OSTİM Teknik Üniversitesi üzerinde bir program veya bir bilgiyi farklı kullanıcılara/sistemlere paylaştıran/dağıtan donanım ve yazılımı"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "İş takip yazılımı: BYDB fonksiyonel sorumluluk sahaları ile ilişkili arıza, sorun ve ihtiyaç taleplerinin kayıt altına alındığı ve ilgili teknik birime siparişi ileten İnternet tabanlı sistem. İfade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bilişim Kaynakları Kullanım Esasları",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Bilişim Kaynakları; eğitim-öğretim, bilimsel ve teknolojik araştırma, geliştirme ve kültürel bilginin yayılması amaçları ile kullanılmalıdır.\na) Bilişim kaynakları Türkiye Cumhuriyeti yasalarına, Üniversitemiz Yönetmelik ve Yönergelerine aykırı faaliyetlerde kullanılamaz.\nb) Ulusal Akademik Ağ ve Bilgi Merkezinin (ULAKBİM) ağ yönetim birimi olan Ulusal Akademik Ağ (ULAKNET) tarafından yürürlüğe konulan “Kabul Edilebilir Kullanım Politikası Sözleşmesi” ne aykırı davranamaz.\nc) Bilişim Kaynaklarının herhangi bir amaçla kullanım hakkı Rektörlüğe aittir; Rektörlükçe onay verilmeden gerçek veya tüzel kişilere verilemez.\nç) Bilişim Kaynaklarının kullanımında güvenlik ihlali durumlara ve girişimlere ilişkin bilgilerin tutulması ve kullanıcı kimlik belirlemeleri için yetkili birimlerce gerekli düzenlemeler yapılır.\nd) Bilişim Kaynaklarının kullanıma sunumu ve kullanımı, bu kaynakların kullanım amaçları çerçevesinde yapılır; kullanım amaçları tüm kullanıcılara açık bir biçimde bildirilir, kaynakların kullanım yeri ve konumu bu kaynakları kullanıma sunan birimlerin yöneticilerinden yetki ve olur alınmadan değiştirilemez.\ne) Bilişim Kaynakları genel ahlak kurallarına aykırı, kişilerin ve kurumların fikri mülkiyet haklarını ihlal edici, başkalarının veri ve bilgilerini tahrip edici, kişisel bilgilere tecavüz edici, iftira edici ve karalayıcı, kişi ve kurumların çalışmalarını bozucu, istem dışında ileti (SPAM) gönderici biçimde kullanılamaz, üzerinde bu nitelikte materyal üretilemez ve barındırılamaz. Bilişim Kaynakları Kullanımına İlişkin Yetki ve Sorumluluklar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Bilişim Kaynakları; eğitim-öğretim, bilimsel ve teknolojik araştırma, geliştirme ve kültürel bilginin yayılması amaçları ile kullanılmalıdır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bilişim kaynakları Türkiye Cumhuriyeti yasalarına, Üniversitemiz Yönetmelik ve Yönergelerine aykırı faaliyetlerde kullanılamaz."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ulusal Akademik Ağ ve Bilgi Merkezinin (ULAKBİM) ağ yönetim birimi olan Ulusal Akademik Ağ (ULAKNET) tarafından yürürlüğe konulan “Kabul Edilebilir Kullanım Politikası Sözleşmesi” ne aykırı davranamaz."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bilişim Kaynaklarının herhangi bir amaçla kullanım hakkı Rektörlüğe aittir; Rektörlükçe onay verilmeden gerçek veya tüzel kişilere verilemez."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bilişim Kaynaklarının kullanımında güvenlik ihlali durumlara ve girişimlere ilişkin bilgilerin tutulması ve kullanıcı kimlik belirlemeleri için yetkili birimlerce gerekli düzenlemeler yapılır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bilişim Kaynaklarının kullanıma sunumu ve kullanımı, bu kaynakların kullanım amaçları çerçevesinde yapılır; kullanım amaçları tüm kullanıcılara açık bir biçimde bildirilir, kaynakların kullanım yeri ve konumu bu kaynakları kullanıma sunan birimlerin yöneticilerinden yetki ve olur alınmadan değiştirilemez."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bilişim Kaynakları genel ahlak kurallarına aykırı, kişilerin ve kurumların fikri mülkiyet haklarını ihlal edici, başkalarının veri ve bilgilerini tahrip edici, kişisel bilgilere tecavüz edici, iftira edici ve karalayıcı, kişi ve kurumların çalışmalarını bozucu, istem dışında ileti (SPAM) gönderici biçimde kullanılamaz, üzerinde bu nitelikte materyal üretilemez ve barındırılamaz. Bilişim Kaynakları Kullanımına İlişkin Yetki ve Sorumluluklar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kullanıcı Hak ve Sorumlulukları",
+   "tam_metin": "(1) Kullanıcılar; OSTİM Teknik Üniversitesi bilişim kaynaklarını Türkiye Cumhuriyeti yasalarına, yasalara bağlı yönetmeliklere uygun, yetkileri dâhilinde kullanma hakkına sahiptir.\na) Kullanıcı, hizmet hakkının sadece kendisine ait olduğunu, bu hakkın kullanımına ilişkin özel ve gizli şifresini ve kullanıcı adını ve/veya kodunu başkasına kullandırmayacağını ve devretmeyeceğini, başkası tarafından öğrenilme şüphesi dahi olsa derhal değiştireceğini kabul eder, bu kaynakların kullanım amacı dışında üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek idari ve yasal sonuçlardan sorumludur.\nb) OSTİM Teknik Üniversitesi kullanıcıları, OSTİM Teknik Üniversitesi sunucuları üzerinde kendilerine tahsis edilen \"Kullanıcı Kodu/Şifre\" ikilisi ve/veya IP (Internet Protocol) adresi kullanılarak gerçekleştirdikleri her türlü etkinlikten, OSTİM Teknik Üniversitesi Bilişim Kaynaklarını kullanarak oluşturdukları ve/veya kendilerine tahsis edilen OSTİM Teknik Üniversitesi Bilişim Kaynağı üzerinde bulundurdukları her türlü materyalin (yazılı, sözlü, görüntülü, kaydedilmiş her türlü belge) içeriğinden, kaynağın kullanımı hakkında yetkili makamlar tarafından talep edilen bilgilerin doğru ve eksiksiz verilmesinden, ilgili kaynağın (Lisans dahil) kullanım kurallarına, Üniversite Yönetmeliklerine, Türkiye Cumhuriyeti yasalarına ve yasal mevzuata karşı birebir kendileri sorumludur.\nc) Kullanıcılar, e-posta hesabını ticari, siyasi, dini, etnik ve kâr amaçlı olarak kullanamaz. Çok sayıda kullanıcıya, izinsiz olarak toplu halde reklam, tanıtım, duyuru vb. amaçlı e-posta gönderemez. Bilimsel, akademik ve idari iş süreçlerine uygun toplu duyurular ise Rektörlüğün iznine tabidir.\nç) Kullanıcılar, e-posta hesabını ticari, siyasi, dini, etnik ve kâr amaçlı olarak kullanamaz. Çok sayıda kullanıcıya, izinsiz olarak toplu halde reklam, tanıtım, duyuru vb. amaçlı e-posta gönderemez. Bilimsel, akademik ve idari iş süreçlerine uygun toplu duyurular için Rektörlükten izin alınmalıdır.\nd) Kullanıcılar, Üniversite’ye ve/veya şahsa ait taşınabilir, masaüstü bilgisayarlar ve veri depolama cihazlarında, hukuki açıdan suç teşkil edecek veya bilgisayar ve ağ güvenliğini ihlal edecek veya zarar verecek belge, yazılım ve materyal bulunduramazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kullanıcılar; OSTİM Teknik Üniversitesi bilişim kaynaklarını Türkiye Cumhuriyeti yasalarına, yasalara bağlı yönetmeliklere uygun, yetkileri dâhilinde kullanma hakkına sahiptir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kullanıcı, hizmet hakkının sadece kendisine ait olduğunu, bu hakkın kullanımına ilişkin özel ve gizli şifresini ve kullanıcı adını ve/veya kodunu başkasına kullandırmayacağını ve devretmeyeceğini, başkası tarafından öğrenilme şüphesi dahi olsa derhal değiştireceğini kabul eder, bu kaynakların kullanım amacı dışında üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek idari ve yasal sonuçlardan sorumludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "OSTİM Teknik Üniversitesi kullanıcıları, OSTİM Teknik Üniversitesi sunucuları üzerinde kendilerine tahsis edilen \"Kullanıcı Kodu/Şifre\" ikilisi ve/veya IP (Internet Protocol) adresi kullanılarak gerçekleştirdikleri her türlü etkinlikten, OSTİM Teknik Üniversitesi Bilişim Kaynaklarını kullanarak oluşturdukları ve/veya kendilerine tahsis edilen OSTİM Teknik Üniversitesi Bilişim Kaynağı üzerinde bulundurdukları her türlü materyalin (yazılı, sözlü, görüntülü, kaydedilmiş her türlü belge) içeriğinden, kaynağın kullanımı hakkında yetkili makamlar tarafından talep edilen bilgilerin doğru ve eksiksiz verilmesinden, ilgili kaynağın (Lisans dahil) kullanım kurallarına, Üniversite Yönetmeliklerine, Türkiye Cumhuriyeti yasalarına ve yasal mevzuata karşı birebir kendileri sorumludur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kullanıcılar, e-posta hesabını ticari, siyasi, dini, etnik ve kâr amaçlı olarak kullanamaz. Çok sayıda kullanıcıya, izinsiz olarak toplu halde reklam, tanıtım, duyuru vb. amaçlı e-posta gönderemez. Bilimsel, akademik ve idari iş süreçlerine uygun toplu duyurular ise Rektörlüğün iznine tabidir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kullanıcılar, e-posta hesabını ticari, siyasi, dini, etnik ve kâr amaçlı olarak kullanamaz. Çok sayıda kullanıcıya, izinsiz olarak toplu halde reklam, tanıtım, duyuru vb. amaçlı e-posta gönderemez. Bilimsel, akademik ve idari iş süreçlerine uygun toplu duyurular için Rektörlükten izin alınmalıdır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kullanıcılar, Üniversite’ye ve/veya şahsa ait taşınabilir, masaüstü bilgisayarlar ve veri depolama cihazlarında, hukuki açıdan suç teşkil edecek veya bilgisayar ve ağ güvenliğini ihlal edecek veya zarar verecek belge, yazılım ve materyal bulunduramazlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kullanıma Sunan Birimlerin Yetki ve Sorumlulukları",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Bilişim Kaynaklarının kullanıma sunulmasında görev yetki ve sorumlulukları olanlar Bilgi Yönetimi Dairesi Başkanlığı ve Madde: 4-e'de belirtilen birimlerin yöneticileridir. Bunlar Rektörlük tarafından belirlenen stratejiler, hedefler ve kararlar doğrultusunda Bilişim Kaynaklarının planlanması, temini, dağıtımı, kullanımı, bakım-onarım ve destek hizmetleri verilmesi, açık erişim ve benzeri konularda teknik ve idari etkileşim ve iş birliği içerisinde hareket ederek Bilişim Kaynaklarının en etkin ve verimli biçimde kullanımını sağlarlar. Madde 4-e de belirtilen birimler BYDB’den Bilişim destek ve Kurumsal Bilgi Üst Yöneticisinden danışmanlık hizmeti alırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Bilişim Kaynaklarının kullanıma sunulmasında görev yetki ve sorumlulukları olanlar Bilgi Yönetimi Dairesi Başkanlığı ve Madde: 4-e'de belirtilen birimlerin yöneticileridir. Bunlar Rektörlük tarafından belirlenen stratejiler, hedefler ve kararlar doğrultusunda Bilişim Kaynaklarının planlanması, temini, dağıtımı, kullanımı, bakım-onarım ve destek hizmetleri verilmesi, açık erişim ve benzeri konularda teknik ve idari etkileşim ve iş birliği içerisinde hareket ederek Bilişim Kaynaklarının en etkin ve verimli biçimde kullanımını sağlarlar. Madde 4-e de belirtilen birimler BYDB’den Bilişim destek ve Kurumsal Bilgi Üst Yöneticisinden danışmanlık hizmeti alırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Fakülte, enstitü, yüksekokul, birim, bölüm, kulüp, topluluk, merkez…",
+   "tam_metin": "(1) Fakülte, enstitü, yüksekokul, birim, bölüm, kulüp, topluluk, merkez ve ofisler ve/veya kişiler kendi adlarına oluşturulan web sayfalarının içeriğinden, bunların dışında kişisel olmayan ve resmi yazı ile BYDB’den talep edilen web sayfası içeriklerinden talep eden birim yöneticisi sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülte, enstitü, yüksekokul, birim, bölüm, kulüp, topluluk, merkez ve ofisler ve/veya kişiler kendi adlarına oluşturulan web sayfalarının içeriğinden, bunların dışında kişisel olmayan ve resmi yazı ile BYDB’den talep edilen web sayfası içeriklerinden talep eden birim yöneticisi sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "OSTİM Teknik Üniversitesi kaynaklarını kullanıma sunan bölüm veya…",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi kaynaklarını kullanıma sunan bölüm veya birimler kendi kaynaklarının kullanımı ile ilgili giriş ve çıkış trafiğinden sorumludurlar. Bu amaçla gerekli her türlü bilgilendirme, esaslara uyulmayan durumları ve esaslara uymayan kullanıcıları ve kişileri belirleme, ilgili yaptırımları uygulama işlerini BYDB’nın teknik desteği ve iş birliğini de alarak yürütme sorumluluğunu taşırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi kaynaklarını kullanıma sunan bölüm veya birimler kendi kaynaklarının kullanımı ile ilgili giriş ve çıkış trafiğinden sorumludurlar. Bu amaçla gerekli her türlü bilgilendirme, esaslara uyulmayan durumları ve esaslara uymayan kullanıcıları ve kişileri belirleme, ilgili yaptırımları uygulama işlerini BYDB’nın teknik desteği ve iş birliğini de alarak yürütme sorumluluğunu taşırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "BYDB'nın bilgisi dışında hiçbir birim, kendi bünyesinde tek…",
+   "tam_metin": "(1) BYDB'nın bilgisi dışında hiçbir birim, kendi bünyesinde tek bir bilgisayar arkasında IP çoğaltma işlemi yaparak, birçok makineyi bu bilgisayar üzerinden internete çıkaramaz ve bilgisayarlarına BYDB'nın belirlediği IP grupları dışında IP atayamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BYDB'nın bilgisi dışında hiçbir birim, kendi bünyesinde tek bir bilgisayar arkasında IP çoğaltma işlemi yaparak, birçok makineyi bu bilgisayar üzerinden internete çıkaramaz ve bilgisayarlarına BYDB'nın belirlediği IP grupları dışında IP atayamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Birim ve kullanıcılar; BYDB’nın binalarda kurduğu kablolama sistemi…",
+   "tam_metin": "(1) Birim ve kullanıcılar; BYDB’nın binalarda kurduğu kablolama sistemi, ağ erişim cihazları ve diğer teçhizat üzerinde yazılım veya donanım düzeyinde değişiklikler yapamazlar. Gereklilik durumunda BYDB ile irtibata geçilir. Aksi durumda sorumluluk Birim ve/veya kullanıcıya aittir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Birim ve kullanıcılar; BYDB’nın binalarda kurduğu kablolama sistemi, ağ erişim cihazları ve diğer teçhizat üzerinde yazılım veya donanım düzeyinde değişiklikler yapamazlar. Gereklilik durumunda BYDB ile irtibata geçilir. Aksi durumda sorumluluk Birim ve/veya kullanıcıya aittir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Üniversite Bilişim Kaynaklarının kullanıma sunumu ve kullanımı, bu…",
+   "tam_metin": "(1) Üniversite Bilişim Kaynaklarının kullanıma sunumu ve kullanımı, bu kaynakların kullanım koşulları ve amaçları çerçevesinde yapılır; kullanım amaçları tüm kullanıcılara açık bir biçimde bildirilir, kaynakların kullanım yeri ve konumu, bu kaynakları kullanıma sunan birimlerin yöneticilerinden yetki ve olur alınmadan değiştirilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Bilişim Kaynaklarının kullanıma sunumu ve kullanımı, bu kaynakların kullanım koşulları ve amaçları çerçevesinde yapılır; kullanım amaçları tüm kullanıcılara açık bir biçimde bildirilir, kaynakların kullanım yeri ve konumu, bu kaynakları kullanıma sunan birimlerin yöneticilerinden yetki ve olur alınmadan değiştirilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Üniversite Bilişim Kaynakları, genel ahlak kurallarına aykırı bir…",
+   "tam_metin": "(1) Üniversite Bilişim Kaynakları, genel ahlak kurallarına aykırı bir şekilde kullanılamaz. Ayrıca, kişilerin ve kurumların fikri mülkiyet haklarını ihlal etmek, başkalarının veri ve bilgilerini tahrip etmek, kişisel bilgilere saldırmak, iftira, karalama veya kişi ve kurumların çalışmalarını bozmak, istem dışı ileti (SPAM) göndermek amacıyla kullanılamaz. Bu nitelikte materyal üretilemez ve barındırılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Bilişim Kaynakları, genel ahlak kurallarına aykırı bir şekilde kullanılamaz. Ayrıca, kişilerin ve kurumların fikri mülkiyet haklarını ihlal etmek, başkalarının veri ve bilgilerini tahrip etmek, kişisel bilgilere saldırmak, iftira, karalama veya kişi ve kurumların çalışmalarını bozmak, istem dışı ileti (SPAM) göndermek amacıyla kullanılamaz. Bu nitelikte materyal üretilemez ve barındırılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Üniversite Bilişim Kaynaklarının kullanımında güvenliği ihlal eden durumlara…",
+   "tam_metin": "(1) Üniversite Bilişim Kaynaklarının kullanımında güvenliği ihlal eden durumlara ve girişimlere ilişkin bilgilerin tutulması ve ihlalin müsebbibi kullanıcı(lar)ın kimliklerinin belirlenebilmesi için yetkili birimlerce gerekli düzenlemeler yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Bilişim Kaynaklarının kullanımında güvenliği ihlal eden durumlara ve girişimlere ilişkin bilgilerin tutulması ve ihlalin müsebbibi kullanıcı(lar)ın kimliklerinin belirlenebilmesi için yetkili birimlerce gerekli düzenlemeler yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Üniversite birimleri veya bölümler, binalarında bulunan kabinet, kablolama…",
+   "tam_metin": "(1) Üniversite birimleri veya bölümler, binalarında bulunan kabinet, kablolama sistemi, ağ erişim cihazları vb. cihazlar üzerinde hiçbir değişiklik yapamazlar. Yapılacak olan değişiklikler BYDB’nin onayı ve eliyle gerçekleştirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite birimleri veya bölümler, binalarında bulunan kabinet, kablolama sistemi, ağ erişim cihazları vb. cihazlar üzerinde hiçbir değişiklik yapamazlar. Yapılacak olan değişiklikler BYDB’nin onayı ve eliyle gerçekleştirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Bilgi Yönetim Daire Başkanlığının Yetki ve Sorumlulukları",
+   "tam_metin": "(1) Bilgi Yönetimi Daire Başkanlığı “Bilişim Kaynakları Kullanım Esasları” başlığı altında belirlenen maddeler ve Üniversite olarak uyulma zorunluluğu olan tüm politikalar, protokoller ve kuralları için merkezi düzenlemeler yapmak bu bağlamda Üniversitenin tüm birimleri ile etkileşerek Bilişim kaynaklarının kullanımında gerekli uygulamaları desteklemek, sorunları çözmek, gerekli bakımları yapmak yetki ve sorumluluğuna sahiptir. Bu kapsamda kullanıcı birim ve personelden iş sipariş ve taleplerini İş Takip Yazılımı yazılımı üzerinden alarak, iş planlaması yapar, önce giren önce çıkar prensibiyle kendilerine İş Takip Yazılımı üzerinden iletilen siparişleri çözüme kavuşturur. Çok acil durumlarda diğer iletişim vasıtaları yoluyla iletilen sorunları öncelikli olarak çözme yoluna gider. Tenakuz durumunda Kurumsal Bilgi Üst Yöneticisine danışır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilgi Yönetimi Daire Başkanlığı “Bilişim Kaynakları Kullanım Esasları” başlığı altında belirlenen maddeler ve Üniversite olarak uyulma zorunluluğu olan tüm politikalar, protokoller ve kuralları için merkezi düzenlemeler yapmak bu bağlamda Üniversitenin tüm birimleri ile etkileşerek Bilişim kaynaklarının kullanımında gerekli uygulamaları desteklemek, sorunları çözmek, gerekli bakımları yapmak yetki ve sorumluluğuna sahiptir. Bu kapsamda kullanıcı birim ve personelden iş sipariş ve taleplerini İş Takip Yazılımı yazılımı üzerinden alarak, iş planlaması yapar, önce giren önce çıkar prensibiyle kendilerine İş Takip Yazılımı üzerinden iletilen siparişleri çözüme kavuşturur. Çok acil durumlarda diğer iletişim vasıtaları yoluyla iletilen sorunları öncelikli olarak çözme yoluna gider. Tenakuz durumunda Kurumsal Bilgi Üst Yöneticisine danışır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m17",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 17",
+   "madde_basligi": "BYDB, OSTİM Teknik Üniversitesi tüzel kişiliğini ve OSTİM…",
+   "tam_metin": "(1) BYDB, OSTİM Teknik Üniversitesi tüzel kişiliğini ve OSTİM Teknik Üniversitesi WEB sitesi güvenliğini korumak amacıyla kendisine bağlı tüm bilgisayarlar üzerinde yasalara uygun olarak kısıtlayıcı ve engelleyici önlemler alma yoluna başvurabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BYDB, OSTİM Teknik Üniversitesi tüzel kişiliğini ve OSTİM Teknik Üniversitesi WEB sitesi güvenliğini korumak amacıyla kendisine bağlı tüm bilgisayarlar üzerinde yasalara uygun olarak kısıtlayıcı ve engelleyici önlemler alma yoluna başvurabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m18",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 18",
+   "madde_basligi": "BYDB, OSTİM Teknik Üniversitesi sistemlerinde oluşabilecek güvenlik açıklarını…",
+   "tam_metin": "(1) BYDB, OSTİM Teknik Üniversitesi sistemlerinde oluşabilecek güvenlik açıklarını asgari düzeye indirebilmek için, kullanıcılara güvenlik yazılımları (antivirus, antispam ve kişisel güvenlik yazılımı) önerir; işletim sistemi güncellemelerini ve yeniliklerini izleyerek kullanıcıları bilgilendirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BYDB, OSTİM Teknik Üniversitesi sistemlerinde oluşabilecek güvenlik açıklarını asgari düzeye indirebilmek için, kullanıcılara güvenlik yazılımları (antivirus, antispam ve kişisel güvenlik yazılımı) önerir; işletim sistemi güncellemelerini ve yeniliklerini izleyerek kullanıcıları bilgilendirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m19",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Üniversite bilişim kaynaklarının kullanım hakkı; Rektörlükçe onay verilmediği…",
+   "tam_metin": "(1) Üniversite bilişim kaynaklarının kullanım hakkı; Rektörlükçe onay verilmediği süre boyunca, Üniversite dışındaki gerçek ve tüzel kişilerin kullanımına kesinlikle açılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite bilişim kaynaklarının kullanım hakkı; Rektörlükçe onay verilmediği süre boyunca, Üniversite dışındaki gerçek ve tüzel kişilerin kullanımına kesinlikle açılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m20",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Üniversite Bilişim Kaynaklarının kullanımında; kaynakların kullanıcılar arasında adil…",
+   "tam_metin": "(1) Üniversite Bilişim Kaynaklarının kullanımında; kaynakların kullanıcılar arasında adil paylaşımını sağlayan, başkalarının kullanımını kısıtlayacak veya kaynaklara zarar verebilecek olan tehlikeleri ve tehditleri önleyen bir sistemin kurulması ve kullanıcıların şahsi bilgilerinin ve gizliliğin korunması, veri-bilgi ve kaynak yedeklemesi yapılması esastır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Bilişim Kaynaklarının kullanımında; kaynakların kullanıcılar arasında adil paylaşımını sağlayan, başkalarının kullanımını kısıtlayacak veya kaynaklara zarar verebilecek olan tehlikeleri ve tehditleri önleyen bir sistemin kurulması ve kullanıcıların şahsi bilgilerinin ve gizliliğin korunması, veri-bilgi ve kaynak yedeklemesi yapılması esastır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m21",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Yazılım Telif Hakkı ve Lisans Politikası kapsamında",
+   "tam_metin": "(1) Yazılım Telif Hakkı ve Lisans Politikası kapsamında;\na) Kullanıcılar; Üniversite bilişim kaynaklarını, telif hakkı ve patentlerle ilgili kanunlar ve fikri haklar koruma kanunu çerçevesinde kullanacaklarını kabul ederler.\nb) Kullanıcılar; Üniversite’de kullanılan bütün yazılımların telif haklarınca korunduğunu bildiklerinden, Üniversite lisanslı yazılımları kullanırlar. Bu yazılımları koruma amacıyla yedekleme dışında kopyalayamaz ve yok edemezler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yazılım Telif Hakkı ve Lisans Politikası kapsamında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kullanıcılar; Üniversite bilişim kaynaklarını, telif hakkı ve patentlerle ilgili kanunlar ve fikri haklar koruma kanunu çerçevesinde kullanacaklarını kabul ederler."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kullanıcılar; Üniversite’de kullanılan bütün yazılımların telif haklarınca korunduğunu bildiklerinden, Üniversite lisanslı yazılımları kullanırlar. Bu yazılımları koruma amacıyla yedekleme dışında kopyalayamaz ve yok edemezler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m22",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Kullanım ve Kullanıcı tanımlarının yetersiz kaldığı ve bu…",
+   "tam_metin": "(1) Kullanım ve Kullanıcı tanımlarının yetersiz kaldığı ve bu yönergede tanımlı olmayan konular BYDB tarafından Kurumsal Bilgi Yöneticisinin istişaresi alınarak bir teklif haline getirilerek Üniversite Senatosuna arz edilir, değerlendirilir ve uygun bulunan hususlar yönergeye ithal edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kullanım ve Kullanıcı tanımlarının yetersiz kaldığı ve bu yönergede tanımlı olmayan konular BYDB tarafından Kurumsal Bilgi Yöneticisinin istişaresi alınarak bir teklif haline getirilerek Üniversite Senatosuna arz edilir, değerlendirilir ve uygun bulunan hususlar yönergeye ithal edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m23",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Kurumsal Bilgi Üst Yöneticisi Yetki ve Sorumlulukları; OSTİM…",
+   "tam_metin": "(1) Kurumsal Bilgi Üst Yöneticisi Yetki ve Sorumlulukları; OSTİM Teknik Üniversitesinin stratejik hedeflerini gözeterek Rektör adına Bilgi ve Bilişim Sistem ve Kaynaklarının planlanması ve uygulanması kapsamında tüm akademik ve idari birimlere ve BYDB’ye danışmanlık yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumsal Bilgi Üst Yöneticisi Yetki ve Sorumlulukları; OSTİM Teknik Üniversitesinin stratejik hedeflerini gözeterek Rektör adına Bilgi ve Bilişim Sistem ve Kaynaklarının planlanması ve uygulanması kapsamında tüm akademik ve idari birimlere ve BYDB’ye danışmanlık yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m24",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Uygulama ve Yaptırım",
+   "tam_metin": "(1) Üniversite bilişim kaynakları ile ilişkili, sorun, aksaklık, arıza, güncelleme vs. ihtiyaç ve talepleri İş takip yazılımı kullanılarak BYDB’ye iletilir. İş takip yazılımının iş siparişi sisteminin haricindeki iletişim ortamları (telefon, whatsApp vs.) sadece çok acil durumlar için kullanılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite bilişim kaynakları ile ilişkili, sorun, aksaklık, arıza, güncelleme vs. ihtiyaç ve talepleri İş takip yazılımı kullanılarak BYDB’ye iletilir. İş takip yazılımının iş siparişi sisteminin haricindeki iletişim ortamları (telefon, whatsApp vs.) sadece çok acil durumlar için kullanılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m25",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yönerge esaslarına aykırılığın tespiti",
+   "tam_metin": "(1) Yönerge esaslarına aykırılığın tespiti:\na) BYDB veya kullanıma sunan birim tarafından,\nb) Üçüncü kişilerin şikayeti sonucu BYDB veya kullanıma sunan birim tarafından yapılır.\nc) Gerçekleştirilen eylemin Bilim etiği ihlali veya ceza yasaları kapsamında değerlendirilmesi durumunda tespit mercii olan OSTİM Teknik Üniversitesi Hukuk Müşavirliğinden ve Kurumsal Bilgi Üst Yöneticisinden görüş alınır.\nç) Gerçekleştirilen eylemin 6698 sayılı Kişisel Verilerin Korunması Kanunu ihlali kapsamında değerlendirilmesi durumunda ise ilgili kanun gereğince gerekli soruşturmalar yapılır ve yasal yaptırımlar uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönerge esaslarına aykırılığın tespiti:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "BYDB veya kullanıma sunan birim tarafından,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üçüncü kişilerin şikayeti sonucu BYDB veya kullanıma sunan birim tarafından yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Gerçekleştirilen eylemin Bilim etiği ihlali veya ceza yasaları kapsamında değerlendirilmesi durumunda tespit mercii olan OSTİM Teknik Üniversitesi Hukuk Müşavirliğinden ve Kurumsal Bilgi Üst Yöneticisinden görüş alınır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Gerçekleştirilen eylemin 6698 sayılı Kişisel Verilerin Korunması Kanunu ihlali kapsamında değerlendirilmesi durumunda ise ilgili kanun gereğince gerekli soruşturmalar yapılır ve yasal yaptırımlar uygulanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m26",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 26",
+   "madde_basligi": "OSTİM Teknik Üniversitesi Bilişim Kaynaklarının Yönerge ve Genel…",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Bilişim Kaynaklarının Yönerge ve Genel İlkelere aykırı etkinlikler dahilinde kullanılması durumunda OSTİM Teknik Üniversitesi makamları gerçekleştirilen eylemin; A-Tekrarına, B-Yoğunluğuna, C- Kaynaklara veya üçüncü kişilere verilen zararın boyutuna göre aşağıdaki işlemlerin bir ya da birden fazla maddesini, sıra ile ya da sırasız uygulayabilir;\na) Kullanıcı sözlü ve/veya yazılı olarak uyarılır.\nb) Kullanıcıya tahsis edilmiş OSTİM Teknik Üniversitesi Bilişim Kaynakları sınırlı veya sınırsız süre ile kapatılabilir.\nc) Üniversite bünyesindeki akademik/idari soruşturma mekanizmaları harekete geçirilebilir.\n(2) Yaptırım konusu olan eylem;\na) Bilim etiği ihlali kapsamında ise konu OSTİM Teknik Üniversitesi Bilim Etik Kurulu’na iletilir ve Kurul kararına göre diğer yasal süreçler başlatılabilir.\nb) OSTİM Teknik Üniversitesi Tüzel kişiliğine ve/veya kaynaklarına maddi ve manevi yük getirmişse OSTİM Teknik Üniversitesi bu yükü ilgililere rücu hakkına sahiptir, gereğinde manevi tazminat talep edebilir.\nc) Yasalara aykırı ise adli süreci başlatabilir.\n(3) Kullanıcılarının eylemlerini tekrarlamaları durumunda bağlı bulundukları Birim, gerekli önlemlerin alınması konusunda sözlü ve yazılı olarak uyarılır. Birim, uyarılara rağmen iş bu yönerge esaslarını uygulamaz ise birimin OSTİM Teknik Üniversitesi bilişim kaynaklarını kullanması, gerekli tedbirler alınana kadar engellenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Bilişim Kaynaklarının Yönerge ve Genel İlkelere aykırı etkinlikler dahilinde kullanılması durumunda OSTİM Teknik Üniversitesi makamları gerçekleştirilen eylemin; A-Tekrarına, B-Yoğunluğuna, C- Kaynaklara veya üçüncü kişilere verilen zararın boyutuna göre aşağıdaki işlemlerin bir ya da birden fazla maddesini, sıra ile ya da sırasız uygulayabilir;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kullanıcı sözlü ve/veya yazılı olarak uyarılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kullanıcıya tahsis edilmiş OSTİM Teknik Üniversitesi Bilişim Kaynakları sınırlı veya sınırsız süre ile kapatılabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversite bünyesindeki akademik/idari soruşturma mekanizmaları harekete geçirilebilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yaptırım konusu olan eylem;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bilim etiği ihlali kapsamında ise konu OSTİM Teknik Üniversitesi Bilim Etik Kurulu’na iletilir ve Kurul kararına göre diğer yasal süreçler başlatılabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "OSTİM Teknik Üniversitesi Tüzel kişiliğine ve/veya kaynaklarına maddi ve manevi yük getirmişse OSTİM Teknik Üniversitesi bu yükü ilgililere rücu hakkına sahiptir, gereğinde manevi tazminat talep edebilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yasalara aykırı ise adli süreci başlatabilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kullanıcılarının eylemlerini tekrarlamaları durumunda bağlı bulundukları Birim, gerekli önlemlerin alınması konusunda sözlü ve yazılı olarak uyarılır. Birim, uyarılara rağmen iş bu yönerge esaslarını uygulamaz ise birimin OSTİM Teknik Üniversitesi bilişim kaynaklarını kullanması, gerekli tedbirler alınana kadar engellenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m27",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Üniversite bilişim kaynaklarını kullanan kullanıcı iş bu Yönerge…",
+   "tam_metin": "(1) Üniversite bilişim kaynaklarını kullanan kullanıcı iş bu Yönerge hükümlerini kabul eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite bilişim kaynaklarını kullanan kullanıcı iş bu Yönerge hükümlerini kabul eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m28",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Bu yönergede bulunmayan hususlar İlgili diğer mevzuat hükümlerine…",
+   "tam_metin": "(1) Bu yönergede bulunmayan hususlar İlgili diğer mevzuat hükümlerine tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede bulunmayan hususlar İlgili diğer mevzuat hükümlerine tabidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m29",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, Üniversite Senatosunda görüşüldükten sonra Mütevelli Heyet Kararının yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Üniversite Senatosunda görüşüldükten sonra Mütevelli Heyet Kararının yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_ag_ve_bilisim_kaynaklari_kullanim_m30",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür. Yönergenin Senato Kararının Tarihi Sayısı 15/05/2023 103 Yönergenin Mütevelli Heyet Kararının Tarihi Sayısı 25/5/2023 71",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür. Yönergenin Senato Kararının Tarihi Sayısı 15/05/2023 103 Yönergenin Mütevelli Heyet Kararının Tarihi Sayısı 25/5/2023 71",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

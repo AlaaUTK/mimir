@@ -1,0 +1,638 @@
+{
+ "mevzuat_id": "mevzuat:iktisadi_isletme_calisma_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi İktisadi İşletme Çalışma Yönergesi",
+ "kisa_ad": "İktisadi İşletme Çalışma Yönergesi",
+ "madde_prefix": "iktisadi_isletme_calisma_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "045 İKTİSADİ İŞLETME ÇALIŞMA YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı: OSTİM Teknik Üniversitesi İktisadi İşletmesinin kuruluşu, kapsamı, yönetim ve denetim ilkeleri ile hesap ve kayıt düzeninde saydamlığın sağlanması, hesap verilebilirlik ve tek düzenin sağlanması, tüm mali işlemlerin kayıt altına alınması, faaliyetlerin gerçek maliyetlerine uygun olarak sağlıklı ve güvenilir bir biçimde muhasebeleştirilmesi, mali tabloların zamanında ve doğru bir şekilde hazırlanması ve raporlanması esas ve usullerini düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı: OSTİM Teknik Üniversitesi İktisadi İşletmesinin kuruluşu, kapsamı, yönetim ve denetim ilkeleri ile hesap ve kayıt düzeninde saydamlığın sağlanması, hesap verilebilirlik ve tek düzenin sağlanması, tüm mali işlemlerin kayıt altına alınması, faaliyetlerin gerçek maliyetlerine uygun olarak sağlıklı ve güvenilir bir biçimde muhasebeleştirilmesi, mali tabloların zamanında ve doğru bir şekilde hazırlanması ve raporlanması esas ve usullerini düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge hükümleri: OSTİM Teknik Üniversitesi İktisadi İşletmesi tarafından işletilen tesisler ile iktisadi faaliyet alanlarını kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümleri: OSTİM Teknik Üniversitesi İktisadi İşletmesi tarafından işletilen tesisler ile iktisadi faaliyet alanlarını kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Hukuki Dayanak",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 11’inci maddesinin i fıkrası ve 28.06.2019 tarihli ve 35 sayılı iktisadi işletme kurulması yönünde Mütevelli Heyet Kararı.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 11’inci maddesinin i fıkrası ve 28.06.2019 tarihli ve 35 sayılı iktisadi işletme kurulması yönünde Mütevelli Heyet Kararı.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede adı geçen,\na) Denetim Kurulu; OSTİM Teknik Üniversitesi İktisadi İşletme Denetim Kurulunu,\nb) İktisadi İşletme; OSTİM Teknik Üniversitesi İktisadi İşletmesini,\nc) İşletme Müdürü; OSTİM Teknik Üniversitesi İktisadi İşletme Müdürünü,\nç) Mütevelli Heyet ; OSTİM Teknik Üniversitesi Mütevelli Heyetini\nd) Rektör; OSTİM Teknik Üniversitesi Rektörünü,\ne) Üniversite; OSTİM Teknik Üniversitesini,\nf) Yönetim Kurulu; OSTİM Teknik Üniversitesi İktisadi İşletme Yönetim Kurulunu,\ng) Yönetim Kurulu Başkanı; OSTİM Teknik Üniversitesi İktisadi İşletme Yönetim Kurulu Başkanını, İfade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede adı geçen,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Denetim Kurulu; OSTİM Teknik Üniversitesi İktisadi İşletme Denetim Kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İktisadi İşletme; OSTİM Teknik Üniversitesi İktisadi İşletmesini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşletme Müdürü; OSTİM Teknik Üniversitesi İktisadi İşletme Müdürünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mütevelli Heyet ; OSTİM Teknik Üniversitesi Mütevelli Heyetini"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Rektör; OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversite; OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yönetim Kurulu; OSTİM Teknik Üniversitesi İktisadi İşletme Yönetim Kurulunu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yönetim Kurulu Başkanı; OSTİM Teknik Üniversitesi İktisadi İşletme Yönetim Kurulu Başkanını, İfade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - İktisadi İşletme Faaliyetleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İktisadi İşletme Faaliyet Alanı",
+   "tam_metin": "(1) İktisadi İşletme Faaliyet Alanları: İşletme, Üniversite’nin kuruluş amaçlarına da uygun olarak gelir getirici:\na) Araştırma-geliştirme, eğitim ve üretim faaliyetlerinde bulunmak.\nb) Fikri mülkiyet hakları, patent, marka, logo, tasarım vb. sınai mülkiyet hakları ile yazılım oluşturmak veya bunları almak, satmak, kiralamak, kullanım hakkı (lisans) vermek.\nc) Bilimsel-teknolojik projelerin sanayi ve ticaret hayatına uygulanmasını sağlamak, bu alanda danışmanlık vermek, proje üretmek ve satmak.\nd) Akademik ve kültürel gezi, sempozyum, panel, turizm, organizasyon vb. faaliyetler yapmak, kurslar açmak.\ne) Rehberlik, çevirmenlik, danışmanlık hizmetleri yapmak.\nf) Basım, yayım, iletişim, bilişim, reklam, radyo, televizyon, medya, vb. alanlarda faaliyette bulunmak, yayınevi kurmak.\ng) Teknopark, sosyopark, sosyal tesis, öğrenci yurdu, yemekhane, restoran, kantin, kafeterya, spor tesisi, sağlık tesisi, otopark, müze vb yerler kurmak, kurdurmak, işletmek, işleticilere kira, hasılat paylaşımı ve yöntemlerle işlettirmek.\nh) OSTİM Teknik Üniversitesi logolu her türlü ürünü üretmek, ürettirmek, satmak, sattırmak.\ni) Her seviyeden eğitim kurumları, staj merkezleri, test merkezleri, arabuluculuk ve alternatif uyuşmazlık çözümüne ilişkin merkezleri, teknoloji transfer merkezleri vesaire merkez kurmak, kurdurmak, kurulu olanlara ortaklık yapmak.\nj) Mesleki eğitimler başta olmak üzere her düzeyde ve konuda eğitimler düzenlemek, sertifikalar vermek.\nk) Test, ölçüm ve belge düzenleme faaliyetleri gerçekleştirmek.\nl) İş değerlendirilmesi ve Organizasyonu çalışmaları yürütmek.\nm) Tanıtım materyalleri, Basın, yayın, iletişim ve medya çalışmaları yapmak.\nn) İnşaat, yapım onarım, proje ve taahhüt işleri yapmak.\no) Ticaret, turizm ve taşıma işleri yapmak.\np) Temizlik hizmetleri yapmak.\nq) Çevre düzenlemesi ve bakımı ile peyzaj projeleri uygulamak.\nr) Gayrimenkul yatırım ortaklığı yapmak.\ns) Yemekhane, kantin ve kafeterya işletmeciliği yapmak. gibi işletmenin amacına uygun ticari alanlarda ürün ve hizmetlerin sağlanması, üretimi, pazarlanması, ithalatı ve ihracatı konusunda faaliyetlerde bulunabilir. İşletme, çalışmaları sırasında eğitim ve öğretim ile bunlara katkıda bulunan uygulamaları ön planda tutar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İktisadi İşletme Faaliyet Alanları: İşletme, Üniversite’nin kuruluş amaçlarına da uygun olarak gelir getirici:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırma-geliştirme, eğitim ve üretim faaliyetlerinde bulunmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Fikri mülkiyet hakları, patent, marka, logo, tasarım vb. sınai mülkiyet hakları ile yazılım oluşturmak veya bunları almak, satmak, kiralamak, kullanım hakkı (lisans) vermek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bilimsel-teknolojik projelerin sanayi ve ticaret hayatına uygulanmasını sağlamak, bu alanda danışmanlık vermek, proje üretmek ve satmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Akademik ve kültürel gezi, sempozyum, panel, turizm, organizasyon vb. faaliyetler yapmak, kurslar açmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Rehberlik, çevirmenlik, danışmanlık hizmetleri yapmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Basım, yayım, iletişim, bilişim, reklam, radyo, televizyon, medya, vb. alanlarda faaliyette bulunmak, yayınevi kurmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Teknopark, sosyopark, sosyal tesis, öğrenci yurdu, yemekhane, restoran, kantin, kafeterya, spor tesisi, sağlık tesisi, otopark, müze vb yerler kurmak, kurdurmak, işletmek, işleticilere kira, hasılat paylaşımı ve yöntemlerle işlettirmek."
+      },
+      {
+       "bent_no": "h",
+       "metin": "OSTİM Teknik Üniversitesi logolu her türlü ürünü üretmek, ürettirmek, satmak, sattırmak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Her seviyeden eğitim kurumları, staj merkezleri, test merkezleri, arabuluculuk ve alternatif uyuşmazlık çözümüne ilişkin merkezleri, teknoloji transfer merkezleri vesaire merkez kurmak, kurdurmak, kurulu olanlara ortaklık yapmak."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Mesleki eğitimler başta olmak üzere her düzeyde ve konuda eğitimler düzenlemek, sertifikalar vermek."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Test, ölçüm ve belge düzenleme faaliyetleri gerçekleştirmek."
+      },
+      {
+       "bent_no": "l",
+       "metin": "İş değerlendirilmesi ve Organizasyonu çalışmaları yürütmek."
+      },
+      {
+       "bent_no": "m",
+       "metin": "Tanıtım materyalleri, Basın, yayın, iletişim ve medya çalışmaları yapmak."
+      },
+      {
+       "bent_no": "n",
+       "metin": "İnşaat, yapım onarım, proje ve taahhüt işleri yapmak."
+      },
+      {
+       "bent_no": "o",
+       "metin": "Ticaret, turizm ve taşıma işleri yapmak."
+      },
+      {
+       "bent_no": "p",
+       "metin": "Temizlik hizmetleri yapmak."
+      },
+      {
+       "bent_no": "q",
+       "metin": "Çevre düzenlemesi ve bakımı ile peyzaj projeleri uygulamak."
+      },
+      {
+       "bent_no": "r",
+       "metin": "Gayrimenkul yatırım ortaklığı yapmak."
+      },
+      {
+       "bent_no": "s",
+       "metin": "Yemekhane, kantin ve kafeterya işletmeciliği yapmak. gibi işletmenin amacına uygun ticari alanlarda ürün ve hizmetlerin sağlanması, üretimi, pazarlanması, ithalatı ve ihracatı konusunda faaliyetlerde bulunabilir. İşletme, çalışmaları sırasında eğitim ve öğretim ile bunlara katkıda bulunan uygulamaları ön planda tutar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - İktisadi İşletme Faaliyetleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "İşletmenin Merkezi, Adresi ve Şubeleri",
+   "tam_metin": "(1) İşletmenin merkezi Ankara olup kanuni adresi OSTİM Teknik Üniversitesi’nin adresidir. İşletme gerekli görüldüğü hallerde şubeler açabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşletmenin merkezi Ankara olup kanuni adresi OSTİM Teknik Üniversitesi’nin adresidir. İşletme gerekli görüldüğü hallerde şubeler açabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Organlar",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi İktisadi İşletmesi aşağıdaki organlardan oluşur.\na) Yönetim Kurulu\nb) Denetim Kurulu",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi İktisadi İşletmesi aşağıdaki organlardan oluşur.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulu"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Denetim Kurulu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu, Rektör, ilgili Rektör Yardımcısı, Üniversite Yönetim Kurulu tarafından üç yıl için atanacak dört üye ve İktisadi İşletme Müdürü olmak üzere 7 kişiden oluşur. Yönetim Kurulu başkanı rektördür. Atanan üyelerden biri herhangi bir sebeple görevden ayrıldığı takdirde, Üniversite Yönetim Kurulu tarafından yerine yenisi atanır. Yeni atanan üye, bir önceki üyenin görev süresini tamamlar. Yönetim Kurulu Başkanı ve/veya üyelerine, herhangi bir şekilde aylık ücret veya huzur hakkı ödenmesi yapılmaz. Yönetim Kurulu kararları için noter onaylı ayrı bir karar defteri tutulur. Yönetim Kurulu, atanan üyeleri, görev süresi sona ermeden değiştirebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Rektör, ilgili Rektör Yardımcısı, Üniversite Yönetim Kurulu tarafından üç yıl için atanacak dört üye ve İktisadi İşletme Müdürü olmak üzere 7 kişiden oluşur. Yönetim Kurulu başkanı rektördür. Atanan üyelerden biri herhangi bir sebeple görevden ayrıldığı takdirde, Üniversite Yönetim Kurulu tarafından yerine yenisi atanır. Yeni atanan üye, bir önceki üyenin görev süresini tamamlar. Yönetim Kurulu Başkanı ve/veya üyelerine, herhangi bir şekilde aylık ücret veya huzur hakkı ödenmesi yapılmaz. Yönetim Kurulu kararları için noter onaylı ayrı bir karar defteri tutulur. Yönetim Kurulu, atanan üyeleri, görev süresi sona ermeden değiştirebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yönetim Kurulunun Görevleri",
+   "tam_metin": "(1) Yönetim Kurulu aşağıdaki görevleri yapar:\na) İktisadi İşletme adına her türlü sözleşme yapma konusunda karar almak.\nb) İktisadi İşletmenin yönetimi hakkında genel ilke kararları almak.\nc) Uygulamaya yönelik öncelikleri belirlemek, gerekli düzenlemeleri yapmak.\nd) İşletmenin hizmet alanlarıyla ilgili yeni tesis ve birimlerin açılması, mevcut birimlerin üniversite tarafından işletilmesi veya kiraya verilmesi ya da kapatılması ile ilgili olarak Mütevelli Heyete öneri sunmak.\ne) İşletme Müdürü tarafından hazırlanıp sunulan aylık faaliyet raporlarını değerlendirmek.\nf) İlgili vergi kanunlar ve diğer kanunlar çerçevesinde mali yükümlülüklerin yerine getirilip getirilemediğini değerlendirerek elde edilen yıllık net karın tasarrufu konusunda karar alarak Mütevelli Heyete sunmak.\ng) Ürün ve hizmet bedellerini belirlemek.\nh) Yıl sonu itibariyle hazırlanan bilanço ve gelir tablolarını değerlendirmek.\ni) Bu yönergenin 5. maddesinde açıklanan faaliyetlerin yürütülmesini sağlamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu aşağıdaki görevleri yapar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İktisadi İşletme adına her türlü sözleşme yapma konusunda karar almak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İktisadi İşletmenin yönetimi hakkında genel ilke kararları almak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Uygulamaya yönelik öncelikleri belirlemek, gerekli düzenlemeleri yapmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşletmenin hizmet alanlarıyla ilgili yeni tesis ve birimlerin açılması, mevcut birimlerin üniversite tarafından işletilmesi veya kiraya verilmesi ya da kapatılması ile ilgili olarak Mütevelli Heyete öneri sunmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "İşletme Müdürü tarafından hazırlanıp sunulan aylık faaliyet raporlarını değerlendirmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "İlgili vergi kanunlar ve diğer kanunlar çerçevesinde mali yükümlülüklerin yerine getirilip getirilemediğini değerlendirerek elde edilen yıllık net karın tasarrufu konusunda karar alarak Mütevelli Heyete sunmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Ürün ve hizmet bedellerini belirlemek."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yıl sonu itibariyle hazırlanan bilanço ve gelir tablolarını değerlendirmek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Bu yönergenin 5. maddesinde açıklanan faaliyetlerin yürütülmesini sağlamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulunun Sorumlulukları",
+   "tam_metin": "(1) Yönetim Kurulu, bu Yönerge ve ilgili mevzuatla verilen görev ve yetkilerin en iyi şekilde yerine getirilmesinde Mütevelli Heyete karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, bu Yönerge ve ilgili mevzuatla verilen görev ve yetkilerin en iyi şekilde yerine getirilmesinde Mütevelli Heyete karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun Çalışma Esasları",
+   "tam_metin": "(1) Yönetim kurulunun çalışma esasları şunlardır:\na) Yönetim kurulu başkanı ve en az 3 üyenin mevcudiyeti ile toplanır.\nb) Yönetim kurulu bir yılda en az dört defa toplanır. Başkanın göreceği lüzum üzerine daha sık da toplanabilir. Yönetim kurulu toplantılarına ait gündem, İktisadi İşletme Müdürü’nün önerisi ve yönetim kurulu başkanı onayı ile belirlenir. Yönetim kurulu üyeleri gündeme ilişkin öneride bulunabilir.\nc) Kararlar oy çokluğu ile alınır. Oyların eşit olması durumunda Yönetim Kurulu başkanının katıldığı taraf çoğunluk sağlamış kabul edilir. Kararlar karar defterine tarih ve sıra numarası ile yazılır.\nd) Yönetim kurulunun sekretarya iş ve işlemlerini İşletme Müdürü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim kurulunun çalışma esasları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim kurulu başkanı ve en az 3 üyenin mevcudiyeti ile toplanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim kurulu bir yılda en az dört defa toplanır. Başkanın göreceği lüzum üzerine daha sık da toplanabilir. Yönetim kurulu toplantılarına ait gündem, İktisadi İşletme Müdürü’nün önerisi ve yönetim kurulu başkanı onayı ile belirlenir. Yönetim kurulu üyeleri gündeme ilişkin öneride bulunabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kararlar oy çokluğu ile alınır. Oyların eşit olması durumunda Yönetim Kurulu başkanının katıldığı taraf çoğunluk sağlamış kabul edilir. Kararlar karar defterine tarih ve sıra numarası ile yazılır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yönetim kurulunun sekretarya iş ve işlemlerini İşletme Müdürü yürütür."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yönetim Kurulu Başkanının Görevleri",
+   "tam_metin": "(1) Yönetim Kurulu Başkanı aşağıdaki görevleri yapar.\na) İktisadi İşletmeyi adli ve idari merciler ile resmi ve özel kuruluşlar nezdinde temsil eder.\nb) Yönetim kurulu tarafından kararlaştırılmış sözleşmeleri yapar.\nc) Rektör, Rektör Yardımcısı ve Genel Sekreter ile koordineli olarak çalışır.\nd) Yönetim kuruluna başkanlık eder.\ne) Yönetim kurulunu toplantıya çağırır.\nf) Yönetim kurulu üyelerinin çalışmalarında eşgüdümü sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu Başkanı aşağıdaki görevleri yapar.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İktisadi İşletmeyi adli ve idari merciler ile resmi ve özel kuruluşlar nezdinde temsil eder."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim kurulu tarafından kararlaştırılmış sözleşmeleri yapar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör, Rektör Yardımcısı ve Genel Sekreter ile koordineli olarak çalışır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yönetim kuruluna başkanlık eder."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim kurulunu toplantıya çağırır."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yönetim kurulu üyelerinin çalışmalarında eşgüdümü sağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Denetim Kurulu",
+   "tam_metin": "(1) Denetleme kurulu üç yıl süre ile Mütevelli heyet tarafından seçilen üç üyeden oluşur. Seçilen üyelerden biri herhangi bir sebeple görevden ayrıldığı takdirde, Mütevelli Heyeti tarafından yerine yenisi seçilir. Yeni seçilen üye bir önceki üyenin görev süresini tamamlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Denetleme kurulu üç yıl süre ile Mütevelli heyet tarafından seçilen üç üyeden oluşur. Seçilen üyelerden biri herhangi bir sebeple görevden ayrıldığı takdirde, Mütevelli Heyeti tarafından yerine yenisi seçilir. Yeni seçilen üye bir önceki üyenin görev süresini tamamlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Denetim Kurulunun Görevleri",
+   "tam_metin": "(1) Denetim kurulunun görevleri şunlardır.\na) İktisadi İşletmenin idaresinin yönerge hükümlerine uygun idare edilip edilmediğini yılda bir ve gerek gördüğü zaman idari ve mali yönlerden denetlemek.\nb) En geç izleyen yılın mart ayında yapılacak idari ve mali denetim sonunda, tüm gelir-gider ve mali raporların belgeleriyle birlikte incelenmesine dayanan bir rapor hazırlamak, Yönetim Kuruluna ve Mütevelli Heyete sunmak.\nc) Mütevelli Heyetin isteği doğrultusunda ara denetimler yapmak ve denetim raporu hazırlamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Denetim kurulunun görevleri şunlardır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İktisadi İşletmenin idaresinin yönerge hükümlerine uygun idare edilip edilmediğini yılda bir ve gerek gördüğü zaman idari ve mali yönlerden denetlemek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "En geç izleyen yılın mart ayında yapılacak idari ve mali denetim sonunda, tüm gelir-gider ve mali raporların belgeleriyle birlikte incelenmesine dayanan bir rapor hazırlamak, Yönetim Kuruluna ve Mütevelli Heyete sunmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mütevelli Heyetin isteği doğrultusunda ara denetimler yapmak ve denetim raporu hazırlamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 15",
+   "madde_basligi": "İktisadi İşletme Müdürü",
+   "tam_metin": "(1) İktisadi İşletmenin sorumlu müdürüdür. İktisadi işletme çalışanlarının amiridir. Yönetim kurulu tarafından görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İktisadi İşletmenin sorumlu müdürüdür. İktisadi işletme çalışanlarının amiridir. Yönetim kurulu tarafından görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İktisadi İşletmenin Organları ve Görevleri",
+   "madde_no": "Madde 16",
+   "madde_basligi": "İşletme Müdürünün Görevleri",
+   "tam_metin": "(1) İşletme müdürü aşağıdaki görevleri yapar.\na) İktisadi işletmenin sevk ve idaresini, mevzuat hükümleri, yönetim kurulu kararları ve yönetim kurulu yetkilendirmesine uygun olarak yerine getirir.\nb) İktisadi işletmenin tüm birimleri arasında gerekli eşgüdümü sağlar.\nc) Yönerge hükümleri ve yönetim kurulu kararları doğrultusunda işletmenin düzenini sağlar.\nd) Üniversite bünyesinde iktisadi işletme üzerinden verilen ve/veya alınan hizmetler ile ilgili mali iş ve işlemleri yürütür / denetler.\ne) İktisadi işletmenin üniversite bünyesinde ve üçüncü kişiler ile olan yazışmalarını yapar.\nf) Aylık faaliyet raporları hazırlar ve değerlendirilmek üzere yönetim kuruluna sunar.\ng) Hazırlanan raporları genel zaman aşımı süresince saklar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşletme müdürü aşağıdaki görevleri yapar.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İktisadi işletmenin sevk ve idaresini, mevzuat hükümleri, yönetim kurulu kararları ve yönetim kurulu yetkilendirmesine uygun olarak yerine getirir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İktisadi işletmenin tüm birimleri arasında gerekli eşgüdümü sağlar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yönerge hükümleri ve yönetim kurulu kararları doğrultusunda işletmenin düzenini sağlar."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite bünyesinde iktisadi işletme üzerinden verilen ve/veya alınan hizmetler ile ilgili mali iş ve işlemleri yürütür / denetler."
+      },
+      {
+       "bent_no": "e",
+       "metin": "İktisadi işletmenin üniversite bünyesinde ve üçüncü kişiler ile olan yazışmalarını yapar."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Aylık faaliyet raporları hazırlar ve değerlendirilmek üzere yönetim kuruluna sunar."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Hazırlanan raporları genel zaman aşımı süresince saklar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Mali Konular",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Gelirler",
+   "tam_metin": "(1) İktisadi işletmenin gelirleri;\na) Mal ve hizmet satış gelirleri,\nb) Faiz Gelirleri,\nc) Her türlü nakdi, ayni bağış ve yardımlar,\nd) Üniversitenin ayni ve nakdi destekleri,\ne) Diğer gelirlerden oluşur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İktisadi işletmenin gelirleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Mal ve hizmet satış gelirleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Faiz Gelirleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Her türlü nakdi, ayni bağış ve yardımlar,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversitenin ayni ve nakdi destekleri,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Diğer gelirlerden oluşur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Mali Konular",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Giderler",
+   "tam_metin": "(1) İktisadi işletmenin giderleri, İktisadi İşletme üzerinden gerçekleştirilmekte olan tüm iş ve işlemlere ilişkin harcamalardır. İktisadi işletmenin elde ettiği gelirler işletmenin amaç ve çalışmalarına uygun olarak harcanır. İktisadi işletme adına yapılacak her türlü giderin belgelendirilmesi esastır.\n(2) Ödemelerin banka veya finans kuruluşları aracılığıyla yapılması esastır. Ancak mal ve hizmet alımları ile ödemelerde aksama ve gecikmelere meydan vermemek ve çıkabilecek muhtemel acil ödemeleri yapabilmek amacıyla yönetim kurulunca belirlenen ve tayin edilen bir personele kasa avansı verilebilir.\n(3) İktisadi işletmenin mali yıl hesap dönemi 1 Ocak’ta başlar 31 Aralık’ta sona erer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İktisadi işletmenin giderleri, İktisadi İşletme üzerinden gerçekleştirilmekte olan tüm iş ve işlemlere ilişkin harcamalardır. İktisadi işletmenin elde ettiği gelirler işletmenin amaç ve çalışmalarına uygun olarak harcanır. İktisadi işletme adına yapılacak her türlü giderin belgelendirilmesi esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ödemelerin banka veya finans kuruluşları aracılığıyla yapılması esastır. Ancak mal ve hizmet alımları ile ödemelerde aksama ve gecikmelere meydan vermemek ve çıkabilecek muhtemel acil ödemeleri yapabilmek amacıyla yönetim kurulunca belirlenen ve tayin edilen bir personele kasa avansı verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İktisadi işletmenin mali yıl hesap dönemi 1 Ocak’ta başlar 31 Aralık’ta sona erer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Mali Konular",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Personel İstihdam edilmesi",
+   "tam_metin": "(1) Bedeli işletme gelirlerinden karşılanmak üzere üniversite bünyesinden ya da dışarıdan mesleki bilgi ve çalışmalar dikkate alınarak personel istihdam edilebilir. Personele ödenecek ücretler Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bedeli işletme gelirlerinden karşılanmak üzere üniversite bünyesinden ya da dışarıdan mesleki bilgi ve çalışmalar dikkate alınarak personel istihdam edilebilir. Personele ödenecek ücretler Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Mali Konular",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Bütçe, Satın Alma ve Mali işlemler",
+   "tam_metin": "(1) Mali işlemler iktisadi işletme için ayrı ve bağımsız bir muhasebe sistemi oluşturulmak ve ayrı banka hesapları açtırılmak suretiyle:\na) İktisadi işletme yönetimince hazırlanan bütçe her yıl karara bağlanmak üzere en geç Aralık ayının sonuna kadar Yönetim Kurulu’na ve Yönetim Kurulu’nun onayı ile Mütevelli Heyete sunulur.\nb) Mal ve hizmet satın alma işlemlerinde OSTİM Teknik Üniversitesi İhale Yönetmeliği hükümleri uygulanır.\nc) Harcamalar her takvim yılı başında yönetim kurulunca onaylanan ve Mütevelli Heyeti tarafından karara bağlanan takvim yılı bütçesinin uygulanmasına ilişkin esaslar ve harcamaya ilişkin verilen yetkiler çerçevesinde yapılır.\nç) İktisadi işletme tarafından hazırlanan mali yıl sonu bütçe kesin hesabı mali müşavir tarafından incelenip raporlanmasını müteakip karara bağlanmak üzere en geç Mart ayı sonuna kadar Yönetim Kurulu tarafından Mütevelli Heyete sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mali işlemler iktisadi işletme için ayrı ve bağımsız bir muhasebe sistemi oluşturulmak ve ayrı banka hesapları açtırılmak suretiyle:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İktisadi işletme yönetimince hazırlanan bütçe her yıl karara bağlanmak üzere en geç Aralık ayının sonuna kadar Yönetim Kurulu’na ve Yönetim Kurulu’nun onayı ile Mütevelli Heyete sunulur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mal ve hizmet satın alma işlemlerinde OSTİM Teknik Üniversitesi İhale Yönetmeliği hükümleri uygulanır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Harcamalar her takvim yılı başında yönetim kurulunca onaylanan ve Mütevelli Heyeti tarafından karara bağlanan takvim yılı bütçesinin uygulanmasına ilişkin esaslar ve harcamaya ilişkin verilen yetkiler çerçevesinde yapılır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İktisadi işletme tarafından hazırlanan mali yıl sonu bütçe kesin hesabı mali müşavir tarafından incelenip raporlanmasını müteakip karara bağlanmak üzere en geç Mart ayı sonuna kadar Yönetim Kurulu tarafından Mütevelli Heyete sunulur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m21",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Yönergede hüküm bulunmayan hâller",
+   "tam_metin": "(1) Bu yönergede hüküm bulunmayan hallerde ilgili yasal mevzuatlar ile Senato, Üniversite Yönetim Kurulu ve Mütevelli Heyet karar ve olurları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede hüküm bulunmayan hallerde ilgili yasal mevzuatlar ile Senato, Üniversite Yönetim Kurulu ve Mütevelli Heyet karar ve olurları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m22",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 22",
+   "madde_basligi": "İşletme’nin Feshi",
+   "tam_metin": "(1) İşletme’nin feshine karar verme yetkisi Mütevelli Heyeti’ne aittir. Feshedilen İşletme’nin bütün mal varlığı, hakları, alacakları ve borçları ile birlikte Üniversite tüzel kişiliğine intikal eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşletme’nin feshine karar verme yetkisi Mütevelli Heyeti’ne aittir. Feshedilen İşletme’nin bütün mal varlığı, hakları, alacakları ve borçları ile birlikte Üniversite tüzel kişiliğine intikal eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m23",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosu’nun kabulü ve Mütevelli Heyeti’nin onayını müteakip yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosu’nun kabulü ve Mütevelli Heyeti’nin onayını müteakip yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:iktisadi_isletme_calisma_yonergesi_m24",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 23/03/2020 21/8 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 18/06/2020 49/2"
+}

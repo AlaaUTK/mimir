@@ -1,0 +1,56 @@
+{
+ "mevzuat_id": "mevzuat:kanun_6098",
+ "ad": "6098 sayılı Türk Borçlar Kanunu",
+ "kisa_ad": "6098 s. Türk Borçlar Kanunu",
+ "madde_prefix": "kanun_6098",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "6098 Türk Borçlar Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_6098_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Borç İlişkisinin Kaynakları BİRİNCİ AYIRIM Sözleşmeden Doğan Borç İlişkileri A. Sözleşmenin kurulması I. İrade açıklaması 1. Genel olarak",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Sözleşme, tarafların iradelerini karşılıklı ve birbirine uygun olarak…",
+   "tam_metin": "(1) Sözleşme, tarafların iradelerini karşılıklı ve birbirine uygun olarak açıklamalarıyla kurulur.\n(2) İrade açıklaması, açık veya örtülü olabilir. 2. İkinci derecedeki noktalar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sözleşme, tarafların iradelerini karşılıklı ve birbirine uygun olarak açıklamalarıyla kurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İrade açıklaması, açık veya örtülü olabilir. 2. İkinci derecedeki noktalar",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_6098_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Borç İlişkisinin Kaynakları BİRİNCİ AYIRIM Sözleşmeden Doğan Borç İlişkileri A. Sözleşmenin kurulması I. İrade açıklaması 1. Genel olarak",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Taraflar sözleşmenin esaslı noktalarında uyuşmuşlarsa, ikinci derecedeki noktalar…",
+   "tam_metin": "(1) Taraflar sözleşmenin esaslı noktalarında uyuşmuşlarsa, ikinci derecedeki noktalar üzerinde durulmamış olsa bile, sözleşme kurulmuş sayılır.\n(2) İkinci derecedeki noktalarda uyuşulamazsa hâkim, uyuşmazlığı işin özelliğine bakarak karara bağlar.\n(3) Sözleşmelerin şekline ilişkin hükümler saklıdır. II. Öneri ve kabul 1. Süreli öneri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taraflar sözleşmenin esaslı noktalarında uyuşmuşlarsa, ikinci derecedeki noktalar üzerinde durulmamış olsa bile, sözleşme kurulmuş sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İkinci derecedeki noktalarda uyuşulamazsa hâkim, uyuşmazlığı işin özelliğine bakarak karara bağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sözleşmelerin şekline ilişkin hükümler saklıdır. II. Öneri ve kabul 1. Süreli öneri",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

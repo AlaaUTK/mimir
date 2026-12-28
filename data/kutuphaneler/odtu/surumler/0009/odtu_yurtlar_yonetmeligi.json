@@ -1,0 +1,1110 @@
+{
+ "mevzuat_id": "mevzuat:odtu_yurtlar_yonetmeligi",
+ "ad": "ODTÜ Yurtlar Yönetmeliği",
+ "kisa_ad": "Yurtlar Yönetmeliği",
+ "madde_prefix": "odtu_yurtlar_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2022-10-21",
+ "kaynak_dosya": "043 Yurtlar Yönetmeliği (Senato, 21.10.2022).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; öğrencilerin barınma ihtiyaçlarının, kültürel ve sosyal gelişimlerine olanak verecek, çağdaş, sağlıklı ve güvenli bir ortamda karşılanmasını sağlamak üzere Orta Doğu Teknik Üniversitesine bağlı öğrenci yurtlarının yönetimi, işletilmesi, denetimi ile öğrencilerin yurtlarda barınmaları ve disiplin işlemlerine ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; öğrencilerin barınma ihtiyaçlarının, kültürel ve sosyal gelişimlerine olanak verecek, çağdaş, sağlıklı ve güvenli bir ortamda karşılanmasını sağlamak üzere Orta Doğu Teknik Üniversitesine bağlı öğrenci yurtlarının yönetimi, işletilmesi, denetimi ile öğrencilerin yurtlarda barınmaları ve disiplin işlemlerine ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, Orta Doğu Teknik Üniversitesine bağlı tüm yurtların yönetimi, işletilmesi, yönetim organları, yönetim organlarının görevleri, denetimi ile öğrencilerin yurtlarda barınmaları ve disiplin işlemlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, Orta Doğu Teknik Üniversitesine bağlı tüm yurtların yönetimi, işletilmesi, yönetim organları, yönetim organlarının görevleri, denetimi ile öğrencilerin yurtlarda barınmaları ve disiplin işlemlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik; 04 Kasım 1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14’üncü Maddesi ile 47. Maddesinin (a) bendine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; 04 Kasım 1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14’üncü Maddesi ile 47. Maddesinin (a) bendine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Daire Başkanı: Sağlık, Kültür ve Spor Daire Başkanını,\nb) ODTÜ : Orta Doğu Teknik Üniversitesini,\nc) Öğrenci: Orta Doğu Teknik Üniversitesi Öğrencilerini\nç) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nd) Üniversite: Orta Doğu Teknik Üniversitesini,\ne) Yurt Müdürü: Yurt Müdürü veya Yöneticisini,\nf) Yurtlar Müdürü: Yurt Müdürleri arasından görevlendirilen ve yurtların eşgüdüm içerisinde yönetilmesini sağlayan kişiyi,\ng) Yurt Yönetimi: Yurt Müdürü, Yurt Müdür Yardımcısı veya görevlendireceği kişi ve/veya kişileri,\nğ) Yurtlar Yönetim Kurulu: Barınma birimleri yönetim kurulunu,\nh) Yurtlar Yönetim Kurulu Alt Komisyonu: Yurt Müdürlerinden oluşan komisyonu,\nı) Yurtlar: Barınma birimlerini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Daire Başkanı: Sağlık, Kültür ve Spor Daire Başkanını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ : Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci: Orta Doğu Teknik Üniversitesi Öğrencilerini"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurt Müdürü: Yurt Müdürü veya Yöneticisini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtlar Müdürü: Yurt Müdürleri arasından görevlendirilen ve yurtların eşgüdüm içerisinde yönetilmesini sağlayan kişiyi,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurt Yönetimi: Yurt Müdürü, Yurt Müdür Yardımcısı veya görevlendireceği kişi ve/veya kişileri,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yurtlar Yönetim Kurulu: Barınma birimleri yönetim kurulunu,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yurtlar Yönetim Kurulu Alt Komisyonu: Yurt Müdürlerinden oluşan komisyonu,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Yurtlar: Barınma birimlerini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Teşkilat, Görev, Yetki ve Sorumluluk",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yönetim Organları ve Yetkileri",
+   "tam_metin": "(1) Öğrenci yurtları, Daire Başkanına bağlı olarak yönetilir. Yurtların yönetim organları ve yetkilileri aşağıdaki gibidir.\na) Orta Doğu Teknik Üniversitesi Rektörü veya Rektör Yardımcısı\nb) Yurtlar Yönetim Kurulu\nc) Daire Başkanı\nç) Yurtlar Müdürü\nd) Yurt Müdürü\ne) Yurt Müdür Yardımcısı",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci yurtları, Daire Başkanına bağlı olarak yönetilir. Yurtların yönetim organları ve yetkilileri aşağıdaki gibidir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Orta Doğu Teknik Üniversitesi Rektörü veya Rektör Yardımcısı"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtlar Yönetim Kurulu"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Daire Başkanı"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurtlar Müdürü"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurt Müdürü"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurt Müdür Yardımcısı"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Teşkilat, Görev, Yetki ve Sorumluluk",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yurt yönetim organlarının görev ve yetkileri aşağıdaki gibidir.",
+   "tam_metin": "(1) Yurt yönetim organlarının görev ve yetkileri aşağıdaki gibidir.\n(1) Yurtlar Yönetim Kurulu; Üniversite Yönetim Kurulu tarafından üniversitede görevli öğretim elemanları arasından seçilecek 4 öğretim elemanı, Sağlık, Kültür ve Spor Daire Başkanı, Yurtlar Müdürü ve Yurt Müdürleri arasından seçilecek en az biri kadın biri erkek yurdu olmak üzere 3 Yurt Müdürü ile toplam 9 üyeden oluşur. Yurtlar Yönetim Kurulu Başkan ve Başkan Yardımcısı, Rektör tarafından kurul üyeleri arasından atanır. Kurul yılda en az 2 kez toplanır. Rektör veya Başkanın gerek görmesi veya üyelerden gelen çağrı üzerine de üye tam sayısının salt çoğunluğu ile toplanır. Yurtlar Yönetim Kurulu Başkanı toplantıya katılmadığı takdirde bu görevi Başkan Yardımcısı yürütür. Kurul üyeleri 1 yıl süre ile seçilir. Yurtlar Yönetim Kurulu Görevleri ve Yetkileri Şunlardır:\na) Yurtların genel yönetim ve denetimine ilişkin prensip kararları almak, öğrencilerin yaşama ve çalışma koşullarının düzenlenmesini, geliştirilmesini sağlamak ve bu doğrultuda yurtlarda uygulanacak kural ve ilkeleri belirlemek.\nb) Yurtlara alınacak öğrencilerde aranacak koşulları ve bunların yurtlara kabulüne ilişkin esasları tespit etmek.\nc) Madde 19’da tanımlanan görevler ile Yurtlar Yönetim Kurulunun vereceği diğer görevleri yerine getirmek üzere, Yurtlar Müdürü Başkanlığında, Yurt Müdürleri arasından seçilen 2 asil, 1 yedek üyeden oluşan Yurtlar Yönetim Kurulu Alt Komisyonunu belirlemek.\nç) Disiplin soruşturmalarını karara bağlamak, yönetmeliğin ilgili 17. ve 18. Maddelerine istinaden öğrencilerin yurttan geçici veya kesin olarak çıkarılmalarına karar vermek.\nd) Öğrencilerin yurtlarla ilgili istek, öneri ve itirazlarını inceleyerek gerekli düzenlemeleri yapmak.\ne) Bu yönetmelikte belirtilen diğer görevleri yapmak.\n(2) Daire Başkanı; Yurtların yönetimi ile ilgili Rektörlük Makamına bağlı olarak çalışır. Daire Başkanının yurtların yönetilmesine ilişkin görev ve yetkileri şunlardır:\na) Üniversiteye bağlı bütün yurtların aynı usul ve esaslarla eşgüdüm içerisinde işletilmesini sağlamak.\nb) Yurt Müdürleri tarafından Yurtlar Müdürüne iletilen, yurtlarla ilgili sorunları; Yurtlar Müdürü ve/ veya Yurtlar Yönetim Kurulu ile birlikte çözmek.\nc) Yurtların işletilmesi ile ilgili gerekli görülen aralıklarla Yurtlar Müdürü ve/veya Yurt Müdürleri ile toplantı yapıp, ihtiyaçları belirlemek, bilgi alışverişinde bulunmak. Oluşan önerileri Yurtlar Yönetim Kuruluna sunmak.\nç) Bu yönetmelikte belirtilen diğer görevleri yapmak.\n(3) Yurtlar Müdürü; Daire Başkanına bağlı olarak çalışır. Yurtlar Müdürünün ana görev ve yetkileri şunlardır:\na) Yurtların eşgüdüm içerisinde işletilmesini sağlamak.\nb) Yurtlar Müdürlüğü personelinin sevk ve idaresinden sorumlu olmak.\nc) Yurtlarda bulunması gereken evrak, belge ve yazışmaları kontrol etmek, denetimini sağlamak.\nç) Bu yönetmeliğin amacına uygun olarak yurtların düzenli ve temiz bir şekilde yönetilmesi için gerekli tedbirleri almak.\nd) Yurt Müdür ve Yöneticileri tarafından iletilen yurtlarla ilgili sorunları çözümlemek veya Daire Başkanlığı aracılığı ile Yurtlar Yönetim Kuruluna iletmek.\ne) Yurtlar Yönetim Kurulunun sekretarya görevini yürütmek.\nf) Yurtlar Yönetim Kurulu kararlarını uygulamak ve gerektiğinde önerilerini Daire Başkanına iletmek.\ng) Yurtlar Yönetim Kurulu Alt Komisyonuna başkanlık etmek.\nğ) Bu yönetmelikte belirtilen ve amirleri tarafından belirlenen diğer görevleri yapmak.\n(4) Yurt Müdürü; Yurtlar Müdürüne bağlı olarak çalışır. Yurt Müdürünün görev ve yetkileri şunlardır:\na) Bu yönetmeliğin amacına uygun olarak yurtların düzenli ve temiz bir şekilde yönetilmesini sağlamak.\nb) Öğrencilerin yaşam ve çalışma koşullarının düzenlenmesi ve geliştirilmesi için gerekli önlemleri almak, fiziki mekân vb. hususlardaki eksiklikleri tespit ederek Yurtlar Müdürlüğüne bilgi vermek.\nc) Yurtlar Yönetim Kurulu ve Yurtlar Müdürlüğü tarafından alınan kararları uygulamak, belirlenecek belge, kayıt, yazışma vs. evrak ve defterlerin düzenini sağlamak.\nç) Yurtlarda öğrencinin kullanımında olan tüm alanları kontrol etmek ve denetlemek.\nd) Yurtlarda kalan öğrencilerin kabul-kayıt işlemleri ile giriş-çıkış ve izinlerinin takibini yapmak.\ne) Yurt ve depozito ücretlerinin zamanında yatırılması işlemlerinin yürütülmesini sağlamak ve takibini yapmak.\nf) Yurtta çalışan personelin uyumlu ve verimli bir şekilde çalışmalarını sağlamak.\ng) Yurt binalarının temizlik işlerini programlayarak, yürütülmesini sağlamak.\nğ) Yurtta bulunan demirbaş malzemelerin korunmasıyla ilgili önlemleri almak.\nh) Yurt işleyişi, kuralları vb. konularda öğrencileri bilgilendirmek.\nı) Gerek duyulduğunda; öğrenci odalarını değiştirmek ve bu yönetmeliğin 4. Bölümünde yer alan “Uyarma ve Kınama” cezalarını vermek.\ni) Bu yönetmelikte belirtilen ve amirleri tarafından belirlenen diğer görevleri yapmak.\n(5) Yurt Müdür Yardımcısı; Yurt Müdürüne bağlı olarak çalışır. Yurt Müdür Yardımcısının görev ve yetkileri şunlardır:\na) Bu yönetmeliğin amacına uygun olarak yurtların düzenli ve temiz bir şekilde yönetilmesini sağlamak.\nb) Öğrencilerin yaşam ve çalışma koşullarının düzenlenmesi ve geliştirilmesi için gerekli önlemleri almak, fiziki mekân vb. hususlardaki eksiklikleri tespit ederek bağlı olduğu Yurt Müdürlüğüne veya Yurtlar Müdürlüğüne bilgi vermek.\nc) Yurtlar Yönetim Kurulu ve Yurtlar Müdürlüğü tarafından alınan kararları uygulamak, belirlenecek belge, kayıt, yazışma vs. evrak ve defterlerin düzenini sağlamak.\nç) Yurtlarda öğrencinin kullanımında olan tüm alanları kontrol etmek ve denetlemek.\nd) Yurtlarda kalan öğrencilerin kabul-kayıt işlemleri ile giriş-çıkış ve izinlerinin takibini yapmak.\ne) Yurt ve depozito ücretlerinin zamanında yatırılması işlemlerinin yürütülmesini sağlamak ve takibini yapmak.\nf) Yurtta çalışan personelin uyumlu ve verimli bir şekilde çalışmalarını sağlamak.\ng) Yurt binalarının temizlik işlerini programlayarak, yürütülmesini sağlamak.\nğ) Yurtta bulunan demirbaş malzemelerin korunmasıyla ilgili önlemleri almak.\nh) Yurt işleyişi, kuralları vb. konularda öğrencileri bilgilendirmek.\nı) Gerek duyulduğunda; öğrenci odalarını değiştirmek.\ni) Bu yönetmelikte belirtilen ve amirleri tarafından belirlenen diğer görevleri yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt yönetim organlarının görev ve yetkileri aşağıdaki gibidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": "Yurtlar Yönetim Kurulu; Üniversite Yönetim Kurulu tarafından üniversitede görevli öğretim elemanları arasından seçilecek 4 öğretim elemanı, Sağlık, Kültür ve Spor Daire Başkanı, Yurtlar Müdürü ve Yurt Müdürleri arasından seçilecek en az biri kadın biri erkek yurdu olmak üzere 3 Yurt Müdürü ile toplam 9 üyeden oluşur. Yurtlar Yönetim Kurulu Başkan ve Başkan Yardımcısı, Rektör tarafından kurul üyeleri arasından atanır. Kurul yılda en az 2 kez toplanır. Rektör veya Başkanın gerek görmesi veya üyelerden gelen çağrı üzerine de üye tam sayısının salt çoğunluğu ile toplanır. Yurtlar Yönetim Kurulu Başkanı toplantıya katılmadığı takdirde bu görevi Başkan Yardımcısı yürütür. Kurul üyeleri 1 yıl süre ile seçilir. Yurtlar Yönetim Kurulu Görevleri ve Yetkileri Şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurtların genel yönetim ve denetimine ilişkin prensip kararları almak, öğrencilerin yaşama ve çalışma koşullarının düzenlenmesini, geliştirilmesini sağlamak ve bu doğrultuda yurtlarda uygulanacak kural ve ilkeleri belirlemek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtlara alınacak öğrencilerde aranacak koşulları ve bunların yurtlara kabulüne ilişkin esasları tespit etmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Madde 19’da tanımlanan görevler ile Yurtlar Yönetim Kurulunun vereceği diğer görevleri yerine getirmek üzere, Yurtlar Müdürü Başkanlığında, Yurt Müdürleri arasından seçilen 2 asil, 1 yedek üyeden oluşan Yurtlar Yönetim Kurulu Alt Komisyonunu belirlemek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Disiplin soruşturmalarını karara bağlamak, yönetmeliğin ilgili 17. ve 18. Maddelerine istinaden öğrencilerin yurttan geçici veya kesin olarak çıkarılmalarına karar vermek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencilerin yurtlarla ilgili istek, öneri ve itirazlarını inceleyerek gerekli düzenlemeleri yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bu yönetmelikte belirtilen diğer görevleri yapmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Daire Başkanı; Yurtların yönetimi ile ilgili Rektörlük Makamına bağlı olarak çalışır. Daire Başkanının yurtların yönetilmesine ilişkin görev ve yetkileri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversiteye bağlı bütün yurtların aynı usul ve esaslarla eşgüdüm içerisinde işletilmesini sağlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurt Müdürleri tarafından Yurtlar Müdürüne iletilen, yurtlarla ilgili sorunları; Yurtlar Müdürü ve/ veya Yurtlar Yönetim Kurulu ile birlikte çözmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurtların işletilmesi ile ilgili gerekli görülen aralıklarla Yurtlar Müdürü ve/veya Yurt Müdürleri ile toplantı yapıp, ihtiyaçları belirlemek, bilgi alışverişinde bulunmak. Oluşan önerileri Yurtlar Yönetim Kuruluna sunmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bu yönetmelikte belirtilen diğer görevleri yapmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yurtlar Müdürü; Daire Başkanına bağlı olarak çalışır. Yurtlar Müdürünün ana görev ve yetkileri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurtların eşgüdüm içerisinde işletilmesini sağlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtlar Müdürlüğü personelinin sevk ve idaresinden sorumlu olmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurtlarda bulunması gereken evrak, belge ve yazışmaları kontrol etmek, denetimini sağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bu yönetmeliğin amacına uygun olarak yurtların düzenli ve temiz bir şekilde yönetilmesi için gerekli tedbirleri almak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurt Müdür ve Yöneticileri tarafından iletilen yurtlarla ilgili sorunları çözümlemek veya Daire Başkanlığı aracılığı ile Yurtlar Yönetim Kuruluna iletmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurtlar Yönetim Kurulunun sekretarya görevini yürütmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtlar Yönetim Kurulu kararlarını uygulamak ve gerektiğinde önerilerini Daire Başkanına iletmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurtlar Yönetim Kurulu Alt Komisyonuna başkanlık etmek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Bu yönetmelikte belirtilen ve amirleri tarafından belirlenen diğer görevleri yapmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yurt Müdürü; Yurtlar Müdürüne bağlı olarak çalışır. Yurt Müdürünün görev ve yetkileri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu yönetmeliğin amacına uygun olarak yurtların düzenli ve temiz bir şekilde yönetilmesini sağlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencilerin yaşam ve çalışma koşullarının düzenlenmesi ve geliştirilmesi için gerekli önlemleri almak, fiziki mekân vb. hususlardaki eksiklikleri tespit ederek Yurtlar Müdürlüğüne bilgi vermek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurtlar Yönetim Kurulu ve Yurtlar Müdürlüğü tarafından alınan kararları uygulamak, belirlenecek belge, kayıt, yazışma vs. evrak ve defterlerin düzenini sağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurtlarda öğrencinin kullanımında olan tüm alanları kontrol etmek ve denetlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurtlarda kalan öğrencilerin kabul-kayıt işlemleri ile giriş-çıkış ve izinlerinin takibini yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurt ve depozito ücretlerinin zamanında yatırılması işlemlerinin yürütülmesini sağlamak ve takibini yapmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtta çalışan personelin uyumlu ve verimli bir şekilde çalışmalarını sağlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurt binalarının temizlik işlerini programlayarak, yürütülmesini sağlamak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yurtta bulunan demirbaş malzemelerin korunmasıyla ilgili önlemleri almak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yurt işleyişi, kuralları vb. konularda öğrencileri bilgilendirmek."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Gerek duyulduğunda; öğrenci odalarını değiştirmek ve bu yönetmeliğin 4. Bölümünde yer alan “Uyarma ve Kınama” cezalarını vermek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Bu yönetmelikte belirtilen ve amirleri tarafından belirlenen diğer görevleri yapmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yurt Müdür Yardımcısı; Yurt Müdürüne bağlı olarak çalışır. Yurt Müdür Yardımcısının görev ve yetkileri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu yönetmeliğin amacına uygun olarak yurtların düzenli ve temiz bir şekilde yönetilmesini sağlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencilerin yaşam ve çalışma koşullarının düzenlenmesi ve geliştirilmesi için gerekli önlemleri almak, fiziki mekân vb. hususlardaki eksiklikleri tespit ederek bağlı olduğu Yurt Müdürlüğüne veya Yurtlar Müdürlüğüne bilgi vermek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurtlar Yönetim Kurulu ve Yurtlar Müdürlüğü tarafından alınan kararları uygulamak, belirlenecek belge, kayıt, yazışma vs. evrak ve defterlerin düzenini sağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurtlarda öğrencinin kullanımında olan tüm alanları kontrol etmek ve denetlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurtlarda kalan öğrencilerin kabul-kayıt işlemleri ile giriş-çıkış ve izinlerinin takibini yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurt ve depozito ücretlerinin zamanında yatırılması işlemlerinin yürütülmesini sağlamak ve takibini yapmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtta çalışan personelin uyumlu ve verimli bir şekilde çalışmalarını sağlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurt binalarının temizlik işlerini programlayarak, yürütülmesini sağlamak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yurtta bulunan demirbaş malzemelerin korunmasıyla ilgili önlemleri almak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yurt işleyişi, kuralları vb. konularda öğrencileri bilgilendirmek."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Gerek duyulduğunda; öğrenci odalarını değiştirmek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Bu yönetmelikte belirtilen ve amirleri tarafından belirlenen diğer görevleri yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yurtların İşleyişine İlişkin Hükümler",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yurtların açılması ve kapatılması",
+   "tam_metin": "(1) Yurtların açılma ve kapanma tarihleri Orta Doğu Teknik Üniversitesi akademik takvimi dikkate alınarak Yurtlar Yönetim Kurulu tarafından belirlenir.\na) Yaz ve sömestri tatillerinde, yurtta kayıtlı öğrencilerle yurttan yararlanmak isteyen yurtlara kayıtlı olmayan öğrencilerin veya üniversitedeki faaliyetlere katılacak misafir öğrencilerin, hangi koşullarda yurtlardan yararlanabilecekleri, Yurtlar Yönetim Kurulunun kararıyla belirlenir.\nb) Yurtların olağanüstü kapatılması: Yurtta kalan öğrencilerin huzur ve güvenliğini sarsan veya ortadan kaldıran olayların çıkması, yurdun genel düzeninin bozulması, yönetimin veya öğrencilerin çalışma, güven içerisinde barınma olanaklarının ortadan kalkması, sağlık sorunları, salgınlar ve diğer olağanüstü durumlarda Rektör doğrudan doğruya veya Yurtlar Yönetim Kurulunun önerisi üzerine yurtları kapatabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtların açılma ve kapanma tarihleri Orta Doğu Teknik Üniversitesi akademik takvimi dikkate alınarak Yurtlar Yönetim Kurulu tarafından belirlenir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yaz ve sömestri tatillerinde, yurtta kayıtlı öğrencilerle yurttan yararlanmak isteyen yurtlara kayıtlı olmayan öğrencilerin veya üniversitedeki faaliyetlere katılacak misafir öğrencilerin, hangi koşullarda yurtlardan yararlanabilecekleri, Yurtlar Yönetim Kurulunun kararıyla belirlenir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtların olağanüstü kapatılması: Yurtta kalan öğrencilerin huzur ve güvenliğini sarsan veya ortadan kaldıran olayların çıkması, yurdun genel düzeninin bozulması, yönetimin veya öğrencilerin çalışma, güven içerisinde barınma olanaklarının ortadan kalkması, sağlık sorunları, salgınlar ve diğer olağanüstü durumlarda Rektör doğrudan doğruya veya Yurtlar Yönetim Kurulunun önerisi üzerine yurtları kapatabilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yurtların İşleyişine İlişkin Hükümler",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yurtlara başvuru",
+   "tam_metin": "(1) Yurtlara başvuru koşulları, Yurtlarda kalmak isteyen öğrencilerden aşağıdaki koşulları sağlayanlar; Yurtlar Yönetim Kurulunca tespit edilen tarihlerde yurt başvurularını yaparlar. Başvuru formları ile birlikte kayıt için istenen belgeleri yurt yönetimine teslim etmek zorundadırlar. Yurt başvurularının değerlendirilmesi ve kayıt listelerinin oluşturulması, Yurtlar Yönetim Kurulunca belirlenen esaslar çerçevesinde Yurtlar Müdürü tarafından yürütülür.\na) Üniversitenin öğrencisi olmak veya değişim ve özel öğrenci statülerinde olmak.\nb) Lisans öğrencileri için 30, lisansüstü öğrencileri için 35 yaşını geçmemiş olmak.\nc) Yurtlar Yönetim Kurulu tarafından belirlenen, Rektörlük Makamı tarafından onaylanan yönteme göre, ilan edilen süre içerisinde kayıt için istenen belgelerle birlikte Yurtlar Müdürlüğüne başvurmuş olmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtlara başvuru koşulları, Yurtlarda kalmak isteyen öğrencilerden aşağıdaki koşulları sağlayanlar; Yurtlar Yönetim Kurulunca tespit edilen tarihlerde yurt başvurularını yaparlar. Başvuru formları ile birlikte kayıt için istenen belgeleri yurt yönetimine teslim etmek zorundadırlar. Yurt başvurularının değerlendirilmesi ve kayıt listelerinin oluşturulması, Yurtlar Yönetim Kurulunca belirlenen esaslar çerçevesinde Yurtlar Müdürü tarafından yürütülür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitenin öğrencisi olmak veya değişim ve özel öğrenci statülerinde olmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Lisans öğrencileri için 30, lisansüstü öğrencileri için 35 yaşını geçmemiş olmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurtlar Yönetim Kurulu tarafından belirlenen, Rektörlük Makamı tarafından onaylanan yönteme göre, ilan edilen süre içerisinde kayıt için istenen belgelerle birlikte Yurtlar Müdürlüğüne başvurmuş olmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yurtların İşleyişine İlişkin Hükümler",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yurtlara kabul",
+   "tam_metin": "(1) Yurtlara kabul koşulları,\na) Yurtlar Yönetim Kurulu her yıl mevcut kapasite ve yurtlara başvuran öğrenci sayısına göre yurtlara kabul ölçütlerini belirler. Bu koşullar Rektörlük Makamı tarafından onaylanır. Öğrencilerin başvuruları değerlendirilerek yurtlara kabul edilenler belirlenir ve ilan edilir.\nb) Üniversite tarafından düzenlenen spor, kurs, staj, seminer vb. etkinliklere katılacak olan öğrenciler ile yaz tatilinde yurtlarda misafir olarak kalmak isteyen öğrencilerin yurtlarda barındırılabilmeleri için Daire Başkanı veya Rektörlük Makamının onayı gerekir.\nc) Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %45 oranında fiziksel engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler öncelikli olarak yurtlara kabul edilir.\nç) Ailesi Ankara'da oturan öğrenciler, yurtta kalma süresi dolan öğrenciler ile özel öğrenciler yurt için sıra beklenen dönemlerde yurtlara alınmaz. Bu öğrencilerin yurtlara yerleştirilmeleriyle ilgili esaslar Yurtlar Yönetim Kurulu tarafından belirlenir.\nd) Yurt başvurusunda öğrencinin beyanına güven esastır. Yurtlar Müdürlüğü tarafından, yurt yerleştirmelerinde, başvuru sırasında verilen bilgilerin doğruluğu ilgili devlet kurum ve kuruluşlarından teyit edilebilir ve ilgili kurumlardan gelen bilgiler doğrultusunda puanlama yapılır. Konu ile ilgili itirazlar Yurtlar Yönetim Kuruluna yapılır.\ne) Lisans programından mezun olarak lisansüstü öğrenime ve lisansüstü programdan mezun olarak doktora programına devam edecek öğrenciler yeniden başvuru yapar ve sıraya girer.\nf) Affa uğramış olsalar dahi taksirli suçlar hariç herhangi bir suçtan dolayı hüküm giymiş veya haklarında idari-adli kovuşturma açılmış bulunan öğrencilerin yurda alınıp alınmayacağı veya yurtta kalmasına izin verilip verilmeyeceği Yurtlar Yönetim Kurulu tarafından karara bağlanarak Rektörlük Makamı onayına sunulur.\ng) Yurtlarda boş yer bulunması halinde kendi isteği ile yurt kaydını sildiren öğrenciler ile kayıt yenilememe nedeniyle yurttan ilişiği kesilen öğrenciler, tekrar yurtta kalmak istedikleri takdirde Yurtlar Yönetim Kurulunun belirlediği esaslar dahilinde yeniden başvuru yapar ve sıraya girer.\nğ) Yurtlarda ilan edilen ve yurtların resmi internet sitesinde duyurulan yurtlarla ilgili bütün kural ve kararlara aynen uymayı kabul ve taahhüt ettiklerine dair belgeyi imzalamayan öğrenciler yurtlara alınmaz.\nh) Toplu yerlerde yaşamaya engel olacak seviyede akıl ve ruh hastalığı veya bulaşıcı hastalığı olan öğrenciler yurtlara alınmaz. Bu hususlara ilişkin açıklayıcı maddeler Yurtlar Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtlara kabul koşulları,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurtlar Yönetim Kurulu her yıl mevcut kapasite ve yurtlara başvuran öğrenci sayısına göre yurtlara kabul ölçütlerini belirler. Bu koşullar Rektörlük Makamı tarafından onaylanır. Öğrencilerin başvuruları değerlendirilerek yurtlara kabul edilenler belirlenir ve ilan edilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite tarafından düzenlenen spor, kurs, staj, seminer vb. etkinliklere katılacak olan öğrenciler ile yaz tatilinde yurtlarda misafir olarak kalmak isteyen öğrencilerin yurtlarda barındırılabilmeleri için Daire Başkanı veya Rektörlük Makamının onayı gerekir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %45 oranında fiziksel engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler öncelikli olarak yurtlara kabul edilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Ailesi Ankara'da oturan öğrenciler, yurtta kalma süresi dolan öğrenciler ile özel öğrenciler yurt için sıra beklenen dönemlerde yurtlara alınmaz. Bu öğrencilerin yurtlara yerleştirilmeleriyle ilgili esaslar Yurtlar Yönetim Kurulu tarafından belirlenir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurt başvurusunda öğrencinin beyanına güven esastır. Yurtlar Müdürlüğü tarafından, yurt yerleştirmelerinde, başvuru sırasında verilen bilgilerin doğruluğu ilgili devlet kurum ve kuruluşlarından teyit edilebilir ve ilgili kurumlardan gelen bilgiler doğrultusunda puanlama yapılır. Konu ile ilgili itirazlar Yurtlar Yönetim Kuruluna yapılır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Lisans programından mezun olarak lisansüstü öğrenime ve lisansüstü programdan mezun olarak doktora programına devam edecek öğrenciler yeniden başvuru yapar ve sıraya girer."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Affa uğramış olsalar dahi taksirli suçlar hariç herhangi bir suçtan dolayı hüküm giymiş veya haklarında idari-adli kovuşturma açılmış bulunan öğrencilerin yurda alınıp alınmayacağı veya yurtta kalmasına izin verilip verilmeyeceği Yurtlar Yönetim Kurulu tarafından karara bağlanarak Rektörlük Makamı onayına sunulur."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurtlarda boş yer bulunması halinde kendi isteği ile yurt kaydını sildiren öğrenciler ile kayıt yenilememe nedeniyle yurttan ilişiği kesilen öğrenciler, tekrar yurtta kalmak istedikleri takdirde Yurtlar Yönetim Kurulunun belirlediği esaslar dahilinde yeniden başvuru yapar ve sıraya girer."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yurtlarda ilan edilen ve yurtların resmi internet sitesinde duyurulan yurtlarla ilgili bütün kural ve kararlara aynen uymayı kabul ve taahhüt ettiklerine dair belgeyi imzalamayan öğrenciler yurtlara alınmaz."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Toplu yerlerde yaşamaya engel olacak seviyede akıl ve ruh hastalığı veya bulaşıcı hastalığı olan öğrenciler yurtlara alınmaz. Bu hususlara ilişkin açıklayıcı maddeler Yurtlar Yönetim Kurulu tarafından belirlenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yurtların İşleyişine İlişkin Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yurtlara kayıt",
+   "tam_metin": "(1) Yurtlara kayıt koşulları,\na) Yurt kayıtları sırasında istenecek belge ve bilgiler Yurtlar Yönetim Kurulu tarafından belirlenir ve Yurtlar Müdürlüğü internet sayfasında yayınlanır.\nb) Yurtta kalma hakkı kazanan her öğrenci, bu yönetmelikle beraber yurtlarla ilgili bütün kural ve kararlara aynen uymayı kabul ve taahhüt ettiklerine dair Taahhütname imzalar.\nc) Yurtlarda kalma hakkı kazandıktan sonra yurttan ayrılan öğrenci aynı eğitim öğretim yılında tekrar yurtlara başvuru yapamaz.\nç) Uluslararası öğrencilerden ilgili kamu kurum ve kuruluşlarından alacakları Türkiye Cumhuriyeti oturma izni belgesi ile pasaportunun tasdikli fotokopisi istenir.\nd) On sekiz yaşından küçük Türkiye Cumhuriyeti uyruklu öğrenciler için evci çıkma izin belgesi istenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtlara kayıt koşulları,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt kayıtları sırasında istenecek belge ve bilgiler Yurtlar Yönetim Kurulu tarafından belirlenir ve Yurtlar Müdürlüğü internet sayfasında yayınlanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtta kalma hakkı kazanan her öğrenci, bu yönetmelikle beraber yurtlarla ilgili bütün kural ve kararlara aynen uymayı kabul ve taahhüt ettiklerine dair Taahhütname imzalar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurtlarda kalma hakkı kazandıktan sonra yurttan ayrılan öğrenci aynı eğitim öğretim yılında tekrar yurtlara başvuru yapamaz."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Uluslararası öğrencilerden ilgili kamu kurum ve kuruluşlarından alacakları Türkiye Cumhuriyeti oturma izni belgesi ile pasaportunun tasdikli fotokopisi istenir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "On sekiz yaşından küçük Türkiye Cumhuriyeti uyruklu öğrenciler için evci çıkma izin belgesi istenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yurtların İşleyişine İlişkin Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yurtlarda kalma süresi",
+   "tam_metin": "(1) Yurtlarda kalma süresi koşulları,\na) Lisans öğrencileri 30 yaşını, Lisansüstü öğrencileri 35 yaşını doldurmamış olmaları kaydı ile yurtlarda barınma süresi bir öğrenim yılıdır. Yurtlarda barınan öğrencilerin yeni eğitim-öğretim döneminde yurtta kalmak istemeleri halinde, Haziran ayında başvurular alınır ve bir sonraki eğitim öğretim yılının Eylül ve/ veya Ekim ayı yurt ücretini ödemeleri durumunda kayıt yenileme hakkı tanınır. Kayıt yenileme bilgileri ilgili birimce öğrencilere verilir. Yönetmeliğin Disiplin Bölümüne göre sicil durumu olumlu olan öğrenciler yurttan öncelikli olarak yararlanır.\nb) Yurtlarda kalma süresi, Temel İngilizce Bölümüne devam edenler için en fazla 6 yıl, diğerleri için en fazla 5 yıldır. Bu süre içerisinde öğrenimlerini tamamlamamış olanların yurtla ilişkileri kesilir.\nc) Ara sınıflarda yurda girenlerin yurtta kalma süreleri, 4 yıllık normal eğitim süresinden geri kalan eğitim süresinin 1 yıl fazlası kadardır.\nç) Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %45 oranında fiziki engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler yukarıda belirtilen yaş sınırını aşmamak kaydı ile öğrenimlerini tamamlayıncaya kadar yurtlarda kalabilirler.\nd) Yurtlara kabul-kayıt işlemleri eğitim öğretim yılı içerisinde hangi tarihte yapılmış olursa olsun yılsonunda öğrenci bir yıllık yurtta kalma hakkını kullanmış sayılır. Yurtta kalma süresi içerisinde 30 yaşını dolduran öğrenciler, eğitim yılı sonuna kadar yurtta kalabilir.\ne) Yurtlarda kaldığı sırada devam etmekte olduğu bölümünü değiştiren öğrencinin değişiklikten önceki öğrenim süresi yurtta kalma sürelerine sayılır.\nf) Ana dal programından mezun olup çift ana dal veya yan dal programına devam edenler için yurtta kalma süresine en fazla 1 yıl eklenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtlarda kalma süresi koşulları,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Lisans öğrencileri 30 yaşını, Lisansüstü öğrencileri 35 yaşını doldurmamış olmaları kaydı ile yurtlarda barınma süresi bir öğrenim yılıdır. Yurtlarda barınan öğrencilerin yeni eğitim-öğretim döneminde yurtta kalmak istemeleri halinde, Haziran ayında başvurular alınır ve bir sonraki eğitim öğretim yılının Eylül ve/ veya Ekim ayı yurt ücretini ödemeleri durumunda kayıt yenileme hakkı tanınır. Kayıt yenileme bilgileri ilgili birimce öğrencilere verilir. Yönetmeliğin Disiplin Bölümüne göre sicil durumu olumlu olan öğrenciler yurttan öncelikli olarak yararlanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtlarda kalma süresi, Temel İngilizce Bölümüne devam edenler için en fazla 6 yıl, diğerleri için en fazla 5 yıldır. Bu süre içerisinde öğrenimlerini tamamlamamış olanların yurtla ilişkileri kesilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ara sınıflarda yurda girenlerin yurtta kalma süreleri, 4 yıllık normal eğitim süresinden geri kalan eğitim süresinin 1 yıl fazlası kadardır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %45 oranında fiziki engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler yukarıda belirtilen yaş sınırını aşmamak kaydı ile öğrenimlerini tamamlayıncaya kadar yurtlarda kalabilirler."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurtlara kabul-kayıt işlemleri eğitim öğretim yılı içerisinde hangi tarihte yapılmış olursa olsun yılsonunda öğrenci bir yıllık yurtta kalma hakkını kullanmış sayılır. Yurtta kalma süresi içerisinde 30 yaşını dolduran öğrenciler, eğitim yılı sonuna kadar yurtta kalabilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurtlarda kaldığı sırada devam etmekte olduğu bölümünü değiştiren öğrencinin değişiklikten önceki öğrenim süresi yurtta kalma sürelerine sayılır."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Ana dal programından mezun olup çift ana dal veya yan dal programına devam edenler için yurtta kalma süresine en fazla 1 yıl eklenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yurtların İşleyişine İlişkin Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yurtlardan ilişiğin kesilmesi",
+   "tam_metin": "(1) Yurtlardan ilişiğin kesilmesi koşulları,\na) Yurtlara kayıtlı öğrencilerin her yarıyıl başında derslerin başladığı tarihten, ders ekleme bırakma süresinin sonuna kadar kayıtlı bulunduğu yurda giriş yapmamaları durumunda ilişikleri kesilir.\nb) Öğrencilerin yurtların açılma tarihinden itibaren 10 gün içinde yurda yerleşmesi ve/veya kayıtlı olduğu yurt yönetimine geçerli geç gelme mazeretini bildirmesi gerekir. 10 gün üst üste gelmeyen öğrencinin yurt ile ilişiği Yurtlar Yönetim Kurulu Kararı ile kesilir. Yurtlara devam zorunluluğu vardır. Dönemlik izin süreleri Yurtlar Yönetim Kurulu kararı ile belirlenir.\nc) İzinsiz ve mazeretsiz olarak yurda gelmeyen öğrencilere sözlü uyarı, devamı halinde yazılı uyarı ve kınama cezaları Yurt Müdürü tarafından, geçici süre ile yurttan çıkarma cezası Yurtlar Yönetim Kurulu Alt Komisyonu tarafından verilir.\nç) Yurtlar Yönetim Kurulu yurtta kalmasını uygun görmediği öğrencinin yurtla ilişiğini gerekçeli bir karara dayanarak kesebilir veya yurda alınmasını yasaklayabilir.\nd) Disiplin işlemlerine ilişkin esaslar doğrultusunda Yurtlar Yönetim Kurulu kararı ile öğrencinin yurtla ilişiği kesilir.\ne) Üniversiteden yarıyıl izni alan öğrenciler bu süre içerisinde yurtlarda kalamaz. Kaydı dondurulan öğrenciler bu süre sonunda sıraya bağlı olmaksızın yurda yeniden kabul edilir. Boş yer olmaması halinde yer açılıncaya kadar hakları saklı tutulur.\nf) Herhangi bir sebeple tutuklanan öğrencilerin tutukluluk halinin 30 günden fazla devam etmesi durumunda yurtlardan ilişikleri kesilir ve tutukluluk halinin bitiminde yurtlara başvurusu Yurtlar Yönetim Kurulu’nda yeniden değerlendirilir.\ng) Mezun olan veya herhangi bir nedenle Üniversiteden ayrılan öğrenciler en geç 1 hafta içerisinde yurttan ayrılmak zorundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtlardan ilişiğin kesilmesi koşulları,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurtlara kayıtlı öğrencilerin her yarıyıl başında derslerin başladığı tarihten, ders ekleme bırakma süresinin sonuna kadar kayıtlı bulunduğu yurda giriş yapmamaları durumunda ilişikleri kesilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencilerin yurtların açılma tarihinden itibaren 10 gün içinde yurda yerleşmesi ve/veya kayıtlı olduğu yurt yönetimine geçerli geç gelme mazeretini bildirmesi gerekir. 10 gün üst üste gelmeyen öğrencinin yurt ile ilişiği Yurtlar Yönetim Kurulu Kararı ile kesilir. Yurtlara devam zorunluluğu vardır. Dönemlik izin süreleri Yurtlar Yönetim Kurulu kararı ile belirlenir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İzinsiz ve mazeretsiz olarak yurda gelmeyen öğrencilere sözlü uyarı, devamı halinde yazılı uyarı ve kınama cezaları Yurt Müdürü tarafından, geçici süre ile yurttan çıkarma cezası Yurtlar Yönetim Kurulu Alt Komisyonu tarafından verilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurtlar Yönetim Kurulu yurtta kalmasını uygun görmediği öğrencinin yurtla ilişiğini gerekçeli bir karara dayanarak kesebilir veya yurda alınmasını yasaklayabilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Disiplin işlemlerine ilişkin esaslar doğrultusunda Yurtlar Yönetim Kurulu kararı ile öğrencinin yurtla ilişiği kesilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversiteden yarıyıl izni alan öğrenciler bu süre içerisinde yurtlarda kalamaz. Kaydı dondurulan öğrenciler bu süre sonunda sıraya bağlı olmaksızın yurda yeniden kabul edilir. Boş yer olmaması halinde yer açılıncaya kadar hakları saklı tutulur."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Herhangi bir sebeple tutuklanan öğrencilerin tutukluluk halinin 30 günden fazla devam etmesi durumunda yurtlardan ilişikleri kesilir ve tutukluluk halinin bitiminde yurtlara başvurusu Yurtlar Yönetim Kurulu’nda yeniden değerlendirilir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Mezun olan veya herhangi bir nedenle Üniversiteden ayrılan öğrenciler en geç 1 hafta içerisinde yurttan ayrılmak zorundadır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yurtların İşleyişine İlişkin Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yurt ücretleri",
+   "tam_metin": "(1) Yurt ücretleri koşulları,\na) Yurt ücret ve depozitolarının miktarı ile ödeme biçimi ve zamanı Yurtlar Yönetim Kurulu tarafından belirlenir ve Rektörlük Makamı tarafından onaylanır. Yurttan ayrılma halinde 1 yıl içerisinde geri alınmayan depozito ücretleri gelir kaydedilir.\nb) Kayıtlı öğrencilerden yurtların açıldığı tarihten itibaren, yeni kayıt olan öğrenciler ise kayıt hakkı elde ettikleri günden itibaren ücret alınır. Ödemesi yapılan ay içerisinde yurttan ayrılma durumunda ise yurtta kalınan sürenin ücreti alınır, kalan kısmın öğrenciye iadesi Yurt Müdürü tarafından düzenlenecek belge ile yapılır. 7 günden az olan yurt ücret iadesi yapılmaz.\nc) Herhangi bir nedenle borcu bulunan öğrencinin yurt kaydı ilgili eğitim öğretim yılı sonunda silinir ve borcu ödenene kadar depozitosu geri verilmez. Kaydı silindikten sonra borcunu ödeyen öğrenci yurtlara başvuru süresi içerisinde yeniden başvuru yapabilir. Aynı nedenle yurt kaydı iki kez silinen öğrenci bir daha yurtlara alınmaz.\nç) Yurtlara kayıtlı öğrencilerden yarıyıl tatilinde yurt ücreti alınır. Yaz aylarında ise sadece nöbetçi yurtta kalacak öğrencilerden yurt ücreti alınır.\nd) Öğrenci, yurt yönetimine haber vermeden yurttan ayrıldığı ya da ders ekleme bırakma süresinin sonuna kadar dönmediği takdirde, kayıt silme tarihine kadar geçen sürenin yurt ücretini öder.\ne) Öğrenci; sağlık raporu veya geçici çıkarma cezası gibi nedenlerle yurttan ayrıldığında, yerinin saklı tutulabilmesi için yurt ücretini öder. Yalnızca kayıt dondurma durumunda öğrenciden yurt ücreti alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt ücretleri koşulları,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt ücret ve depozitolarının miktarı ile ödeme biçimi ve zamanı Yurtlar Yönetim Kurulu tarafından belirlenir ve Rektörlük Makamı tarafından onaylanır. Yurttan ayrılma halinde 1 yıl içerisinde geri alınmayan depozito ücretleri gelir kaydedilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kayıtlı öğrencilerden yurtların açıldığı tarihten itibaren, yeni kayıt olan öğrenciler ise kayıt hakkı elde ettikleri günden itibaren ücret alınır. Ödemesi yapılan ay içerisinde yurttan ayrılma durumunda ise yurtta kalınan sürenin ücreti alınır, kalan kısmın öğrenciye iadesi Yurt Müdürü tarafından düzenlenecek belge ile yapılır. 7 günden az olan yurt ücret iadesi yapılmaz."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Herhangi bir nedenle borcu bulunan öğrencinin yurt kaydı ilgili eğitim öğretim yılı sonunda silinir ve borcu ödenene kadar depozitosu geri verilmez. Kaydı silindikten sonra borcunu ödeyen öğrenci yurtlara başvuru süresi içerisinde yeniden başvuru yapabilir. Aynı nedenle yurt kaydı iki kez silinen öğrenci bir daha yurtlara alınmaz."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurtlara kayıtlı öğrencilerden yarıyıl tatilinde yurt ücreti alınır. Yaz aylarında ise sadece nöbetçi yurtta kalacak öğrencilerden yurt ücreti alınır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrenci, yurt yönetimine haber vermeden yurttan ayrıldığı ya da ders ekleme bırakma süresinin sonuna kadar dönmediği takdirde, kayıt silme tarihine kadar geçen sürenin yurt ücretini öder."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci; sağlık raporu veya geçici çıkarma cezası gibi nedenlerle yurttan ayrıldığında, yerinin saklı tutulabilmesi için yurt ücretini öder. Yalnızca kayıt dondurma durumunda öğrenciden yurt ücreti alınmaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Disiplin cezaları",
+   "tam_metin": "(1) Yurtlarda kalan öğrencilere uygulanacak disiplin cezaları şunlardır:\na) Uyarma: Öğrenciye yurttaki davranışlarında daha dikkatli olması gerektiğinin yazı ile bildirilmesidir.\nb) Kınama: Öğrenciye yurttaki davranışlarında kusurlu bulunduğunun yazı ile bildirilmesidir,\nc) Yurttan geçici çıkarma: Öğrencinin bir haftadan az, bir aydan çok olmamak üzere, geçici bir süre için yurttan çıkartıldığının yazılı olarak bildirilmesidir.\nç) Yurttan kesin çıkarma: Öğrencinin bir daha Üniversite yurtlarına alınmamak üzere yurtla ilişiğinin kesildiğinin yazılı olarak bildirilmesidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtlarda kalan öğrencilere uygulanacak disiplin cezaları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarma: Öğrenciye yurttaki davranışlarında daha dikkatli olması gerektiğinin yazı ile bildirilmesidir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kınama: Öğrenciye yurttaki davranışlarında kusurlu bulunduğunun yazı ile bildirilmesidir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurttan geçici çıkarma: Öğrencinin bir haftadan az, bir aydan çok olmamak üzere, geçici bir süre için yurttan çıkartıldığının yazılı olarak bildirilmesidir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurttan kesin çıkarma: Öğrencinin bir daha Üniversite yurtlarına alınmamak üzere yurtla ilişiğinin kesildiğinin yazılı olarak bildirilmesidir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Uyarma cezası",
+   "tam_metin": "(1) Uyarma cezasını gerektiren fiil ve haller şunlardır:\na) Ziyaretçilerini bu amaçla ayrılmış yer ve zamanlar dışında kabul etmek.\nb) Yatakhane, kantin, okuma oda ve salonları, koridorlar vb. genel yerlerde gürültü yapmak, yüksek sesle konuşmak veya ses cihazları kullanmak.\nc) Yurdun demirbaş malzemesinin düzenine, temizliğine ve korunmasına özen göstermemek, yurt eşya ve malzemelerinin yerlerini izinsiz değiştirmek, oda ve ortak kullanım alanlarının kulanım düzeni, kuraları ve temizliğine özen göstermemek.\nç) Mazeretsiz yurda geç gelmek, geceyi izinsiz yurdun dışında geçirmek.\nd) Süresi içerisinde bilgi yenileme formunu doldurmamak.\ne) Yurt içerisinde yurt yöneticisince belirlenmiş yerlerden başka yerlere izinsiz yazı, afiş, görseller vb. asmak.\nf) Yurt yönetiminin bilgisi olmadan oda veya yatak değiştirmek.\ng) Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uyarma cezasını gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ziyaretçilerini bu amaçla ayrılmış yer ve zamanlar dışında kabul etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yatakhane, kantin, okuma oda ve salonları, koridorlar vb. genel yerlerde gürültü yapmak, yüksek sesle konuşmak veya ses cihazları kullanmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurdun demirbaş malzemesinin düzenine, temizliğine ve korunmasına özen göstermemek, yurt eşya ve malzemelerinin yerlerini izinsiz değiştirmek, oda ve ortak kullanım alanlarının kulanım düzeni, kuraları ve temizliğine özen göstermemek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mazeretsiz yurda geç gelmek, geceyi izinsiz yurdun dışında geçirmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Süresi içerisinde bilgi yenileme formunu doldurmamak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurt içerisinde yurt yöneticisince belirlenmiş yerlerden başka yerlere izinsiz yazı, afiş, görseller vb. asmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurt yönetiminin bilgisi olmadan oda veya yatak değiştirmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Kınama cezası",
+   "tam_metin": "(1) Kınama cezasını gerektiren fiil ve haller şunlardır:\na) Yurtta kayıtlı olmayan üniversitemiz öğrencilerini yurtta barındırmak.\nb) Yasal niteliği bulunmayan ve kazanç amacı ile oynanan kâr veya zarar getiren oyun oynamak.\nc) Yurt içerisinde alkollü içki bulundurmak, sarhoşluk nedeniyle yurt sakinlerini rahatsız edici davranışlarda bulunmak.\nç) Mutfak dışında yemek pişirmek, elektrikli, ispirtolu, gazlı ve benzer araç gereçler bulundurmak veya kullanmak, bulaşık biriktirmek (sahibi belirlenemediği takdirde odada barınan tüm öğrenciler için bu hüküm uygulanır).\nd) Yurt yönetiminin izin vermediği yangına yol açacak, binanın elektrik donanımını olumsuz etkileyecek, sistemsel kesintilere yol açacak, bununla birlikte can ve mal güvenliğini tehlikeye atacak, elektrikli araç-gereçler bulundurmak.\ne) Yurt yönetiminin çağrılarına uymamak, çağrı yazılarını almaktan kaçınmak.\nf) Yurt yönetimi tarafından asılmış duyuruları koparmak, yırtmak, karalamak veya değiştirmek.\ng) Yurt içerisinde ticari amaçlı satış yapmak, bağış toplamak.\nğ) Yurt oda ve ortak kullanım alanlarında sigara ve tütün mamulleri kullanmak (yurt oda ve ortak kullanım alanlarında sigara ve tütün mamulleri kullananlar için, 4207 Sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun gereği ayrıca para cezası uygulanır).\nh) Başkasına ait eşyayı izinsiz kullanmak.\nı) Evcil hayvan beslemek.\ni) Yurt eşya veya malzemesini yurttan çıkarmak, zarar vermek.\nj) Yurtlar Yönetim Kurulu tarafından belirlenen ve duyurulan kurallara uymamak.\nk) Geçerli mazereti olmaksızın Yurtlar Yönetim Kurulu tarafından belirlenen bir yarıyılda kullanılabilecek izin süresini aşmak.\nl) Yurtlarda görevlilere, arkadaşlarına veya başkalarına karşı yazılı veya sözlü küçük düşürücü ifadeler kullanmak.\nm) Aile ikamet adres değişikliğini en geç 10 gün içinde Yurt Müdürlüğüne bildirmemek.\nn) Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kınama cezasını gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurtta kayıtlı olmayan üniversitemiz öğrencilerini yurtta barındırmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yasal niteliği bulunmayan ve kazanç amacı ile oynanan kâr veya zarar getiren oyun oynamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurt içerisinde alkollü içki bulundurmak, sarhoşluk nedeniyle yurt sakinlerini rahatsız edici davranışlarda bulunmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mutfak dışında yemek pişirmek, elektrikli, ispirtolu, gazlı ve benzer araç gereçler bulundurmak veya kullanmak, bulaşık biriktirmek (sahibi belirlenemediği takdirde odada barınan tüm öğrenciler için bu hüküm uygulanır)."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurt yönetiminin izin vermediği yangına yol açacak, binanın elektrik donanımını olumsuz etkileyecek, sistemsel kesintilere yol açacak, bununla birlikte can ve mal güvenliğini tehlikeye atacak, elektrikli araç-gereçler bulundurmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurt yönetiminin çağrılarına uymamak, çağrı yazılarını almaktan kaçınmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurt yönetimi tarafından asılmış duyuruları koparmak, yırtmak, karalamak veya değiştirmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurt içerisinde ticari amaçlı satış yapmak, bağış toplamak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yurt oda ve ortak kullanım alanlarında sigara ve tütün mamulleri kullanmak (yurt oda ve ortak kullanım alanlarında sigara ve tütün mamulleri kullananlar için, 4207 Sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun gereği ayrıca para cezası uygulanır)."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Başkasına ait eşyayı izinsiz kullanmak."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Evcil hayvan beslemek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Yurt eşya veya malzemesini yurttan çıkarmak, zarar vermek."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Yurtlar Yönetim Kurulu tarafından belirlenen ve duyurulan kurallara uymamak."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Geçerli mazereti olmaksızın Yurtlar Yönetim Kurulu tarafından belirlenen bir yarıyılda kullanılabilecek izin süresini aşmak."
+      },
+      {
+       "bent_no": "l",
+       "metin": "Yurtlarda görevlilere, arkadaşlarına veya başkalarına karşı yazılı veya sözlü küçük düşürücü ifadeler kullanmak."
+      },
+      {
+       "bent_no": "m",
+       "metin": "Aile ikamet adres değişikliğini en geç 10 gün içinde Yurt Müdürlüğüne bildirmemek."
+      },
+      {
+       "bent_no": "n",
+       "metin": "Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yurttan geçici çıkarma",
+   "tam_metin": "(1) Yurttan geçici çıkarma cezasının verilmesini gerektiren fiil ve haller şunlardır;\na) Disiplin yönünden izleme ve soruşturmayı güçleştirmek, yurt yönetimini yanıltmaya yönelik bilgi vermek veya davranışta bulunmak.\nb) Yasaklanmış bir yayını örgütsel, ticari veya dağıtım amaçlı birden fazla sayıda bulundurmak.\nc) Yurt çalışanlarının çalışmalarını güçleştirici fiil ve davranışlarda bulunmak.\nç) Yurt içerisinde her türlü alkollü içki içmek.\nd) Üniversitemiz öğrencisi olmayanları yurtta barındırmak.\ne) Yasal niteliği olmayan ve kazanç amacı ile oynanan kâr veya zarar getirici oyun oynatmak.\nf) Yurtta yurt yönetiminin izni olmayan toplantı düzenlemek veya toplantıya katılmak.\ng) Blok ve oda denetimlerinde oda kapısını açmamak veya denetimi güçleştirmek.\nğ) Yükseköğrenim Kurumları Öğrenci Disiplin Yönetmeliğine göre, Üniversiteden uzaklaştırma cezası almak.\nh) İzinsiz ve mazeretsiz olarak 5 gün üst üste yurda gelmemek.\nı) Yurdun içerisinde genel ahlaka aykırı davranışta bulunmak.\ni) Yurt eşyasına veya donanımına kasıtlı zarar vermek.\nj) Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurttan geçici çıkarma cezasının verilmesini gerektiren fiil ve haller şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Disiplin yönünden izleme ve soruşturmayı güçleştirmek, yurt yönetimini yanıltmaya yönelik bilgi vermek veya davranışta bulunmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yasaklanmış bir yayını örgütsel, ticari veya dağıtım amaçlı birden fazla sayıda bulundurmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurt çalışanlarının çalışmalarını güçleştirici fiil ve davranışlarda bulunmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurt içerisinde her türlü alkollü içki içmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversitemiz öğrencisi olmayanları yurtta barındırmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yasal niteliği olmayan ve kazanç amacı ile oynanan kâr veya zarar getirici oyun oynatmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtta yurt yönetiminin izni olmayan toplantı düzenlemek veya toplantıya katılmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Blok ve oda denetimlerinde oda kapısını açmamak veya denetimi güçleştirmek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yükseköğrenim Kurumları Öğrenci Disiplin Yönetmeliğine göre, Üniversiteden uzaklaştırma cezası almak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "İzinsiz ve mazeretsiz olarak 5 gün üst üste yurda gelmemek."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Yurdun içerisinde genel ahlaka aykırı davranışta bulunmak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Yurt eşyasına veya donanımına kasıtlı zarar vermek."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yurttan kesin çıkarma cezası",
+   "tam_metin": "(1) Yurttan kesin çıkarma cezasını gerektiren fiil ve haller şunlardır:\na) Yurtlarda hırsızlık yapmak.\nb) Yasaların suç saydığı silah, patlayıcı, yanıcı veya yaralayıcı, zedeleyici araç-gereç bulundurmak, taşımak veya kullanmak.\nc) Yurdun bina ve tesislerinin bir bölümünü veya tümünü işgal etmek.\nç) Hangi nedenle olursa olsun yurt görevlilerinin görevlerini yapmasına engel olmak, yurt hizmetlerini güçleştirmek, yurdun bina ve tesislerini amacı dışında kullanmak.\nd) Yurtlarda uyuşturucu veya uyarıcı madde bulundurmak veya kullanmak.\ne) Yurtlarda yasa dışı örgütlere her ne biçimde olursa olsun yarar sağlayıcı etkinliklerde bulunmak veya bu etkinliklere katılmak, yurt binalarının herhangi bir yerine bu faaliyetlerle ilgili yazı yazmak veya asmak.\nf) Üniversite öğrencilerini veya çalışanlarını tehdit etmek, taciz etmek, fiili saldırıda bulunmak, başkalarını toplu olarak imza ve dilekçe vermeye zorlamak.\ng) Üniversitemiz emlakına, kişilere, çevreye zarar verici ve eğitimi engelleyici gösterilere ve eylemlere katılmak, zarar verici eylemlerin faili veya müsebbibi olmak, sosyal medyadan Üniversite yöneticileri hakkında hakaret içeren paylaşımlarda bulunmak.\nğ) Devletin güvenlik kuvvetlerine karşı gelmek, hakaret etmek, saldırıda bulunmak veya silah kullanmak.\nh) Yasalara ve ilgili düzenlemelere aykırı biçimde yurtlarda bayrak asmak, sembol kullanmak, marşlar söylemek, ideolojik resim taşımak veya benzer uğraşlarda bulunmak.\nı) Kesinleşmiş hapis cezasına mahkûm olmak veya Üniversiteden Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümlerine göre 3 ay veya daha fazla uzaklaştırma cezası almak.\ni) İzinsiz ve mazeretsiz olarak 10 gün üst üste yurda gelmemek.\nj) Yurtta kalmak için gerekli koşullardan birini kaybetmek ve bununla ilgili yurt yönetimine bilgi vermemek.\nk) Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurttan kesin çıkarma cezasını gerektiren fiil ve haller şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurtlarda hırsızlık yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yasaların suç saydığı silah, patlayıcı, yanıcı veya yaralayıcı, zedeleyici araç-gereç bulundurmak, taşımak veya kullanmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurdun bina ve tesislerinin bir bölümünü veya tümünü işgal etmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Hangi nedenle olursa olsun yurt görevlilerinin görevlerini yapmasına engel olmak, yurt hizmetlerini güçleştirmek, yurdun bina ve tesislerini amacı dışında kullanmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurtlarda uyuşturucu veya uyarıcı madde bulundurmak veya kullanmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurtlarda yasa dışı örgütlere her ne biçimde olursa olsun yarar sağlayıcı etkinliklerde bulunmak veya bu etkinliklere katılmak, yurt binalarının herhangi bir yerine bu faaliyetlerle ilgili yazı yazmak veya asmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite öğrencilerini veya çalışanlarını tehdit etmek, taciz etmek, fiili saldırıda bulunmak, başkalarını toplu olarak imza ve dilekçe vermeye zorlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversitemiz emlakına, kişilere, çevreye zarar verici ve eğitimi engelleyici gösterilere ve eylemlere katılmak, zarar verici eylemlerin faili veya müsebbibi olmak, sosyal medyadan Üniversite yöneticileri hakkında hakaret içeren paylaşımlarda bulunmak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Devletin güvenlik kuvvetlerine karşı gelmek, hakaret etmek, saldırıda bulunmak veya silah kullanmak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yasalara ve ilgili düzenlemelere aykırı biçimde yurtlarda bayrak asmak, sembol kullanmak, marşlar söylemek, ideolojik resim taşımak veya benzer uğraşlarda bulunmak."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Kesinleşmiş hapis cezasına mahkûm olmak veya Üniversiteden Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümlerine göre 3 ay veya daha fazla uzaklaştırma cezası almak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "İzinsiz ve mazeretsiz olarak 10 gün üst üste yurda gelmemek."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Yurtta kalmak için gerekli koşullardan birini kaybetmek ve bununla ilgili yurt yönetimine bilgi vermemek."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Disiplin cezası verme yetkisi",
+   "tam_metin": "(1) Uyarma ve kınama cezaları Yurt Müdürü tarafından, çıkarma cezaları Yurtlar Yönetim Kurulu Alt Komisyonu tarafından verilir. Kesin çıkarma kararları Yurtlar Yönetim Kurulu onayı ile kesinleşir.\na) Öğrencinin disiplin cezasını gerektiren fiilinin aynı zamanda 18 Ağustos 2012 tarih ve 28388 sayılı Resmî Gazetede yayınlanan “Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği” hükümlerine de aykırılık teşkil etmesi durumunda, fiilin niteliğine göre durum Rektörlük Makamına veya öğrencinin kayıtlı olduğu akademik birimin disiplin amirine bildirilir.\nb) Üniversite Yönetim Kurulu, Yurtlarda kalmasını sakıncalı gördüğü öğrencinin yurtla ilişiğini gerekçeli bir karara dayanarak kesebilir veya yurda alınmasını yasaklayabilir.\nc) Konusu suç teşkil eden fiiller için, yetkili resmi makamlara ayrıca suç duyurusunda bulunulur.\nç) Disiplin cezası tayin edilirken disiplin suçunu oluşturan fiilin sonuçları, öğrencinin amacı, daha önce ceza alıp almadığı, davranışı ve işlediği suç nedeniyle pişmanlık duyup duymadığı dikkate alınabilir ve iyi hal değerlendirilerek ceza indirimi yapılabilir.\nd) Toplu olarak işlenen suçlarda suçluların ayrı ayrı tespitinin mümkün olmadığı hallerde, topluluğu oluşturan öğrencilerin her birine yetkili amir veya kurulca uygun görülen cezalar verilir.\ne) Bu yönetmelikte belirtilen suçların işlenmesinde başkalarını zorlayan, teşvik eden veya göz yumanlara da suçu işleyenlere verilen ceza verilir.\nf) Disiplin cezası verilmesine sebep olan fiilin öğrencinin yurtta barındığı sürede tekrarında bir derece ağır ceza verilir. Ancak, öğrenciye mazeretsiz yurda geç gelmesi veya geceyi izinsiz yurdun dışında geçirmesi nedeni ile verilen cezaya ilişkin fiilin tekrarında, bir derece ağır ceza uygulanabilmesi için söz konusu fiilin içerisinde bulunulan öğretim yılında işlenmiş olması gerekmektedir.\ng) Aynı derecede ceza gerektiren farklı fiiller nedeniyle verilen disiplin cezalarının üçüncü tekrarında bir derece ağır ceza verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uyarma ve kınama cezaları Yurt Müdürü tarafından, çıkarma cezaları Yurtlar Yönetim Kurulu Alt Komisyonu tarafından verilir. Kesin çıkarma kararları Yurtlar Yönetim Kurulu onayı ile kesinleşir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencinin disiplin cezasını gerektiren fiilinin aynı zamanda 18 Ağustos 2012 tarih ve 28388 sayılı Resmî Gazetede yayınlanan “Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği” hükümlerine de aykırılık teşkil etmesi durumunda, fiilin niteliğine göre durum Rektörlük Makamına veya öğrencinin kayıtlı olduğu akademik birimin disiplin amirine bildirilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite Yönetim Kurulu, Yurtlarda kalmasını sakıncalı gördüğü öğrencinin yurtla ilişiğini gerekçeli bir karara dayanarak kesebilir veya yurda alınmasını yasaklayabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Konusu suç teşkil eden fiiller için, yetkili resmi makamlara ayrıca suç duyurusunda bulunulur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Disiplin cezası tayin edilirken disiplin suçunu oluşturan fiilin sonuçları, öğrencinin amacı, daha önce ceza alıp almadığı, davranışı ve işlediği suç nedeniyle pişmanlık duyup duymadığı dikkate alınabilir ve iyi hal değerlendirilerek ceza indirimi yapılabilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Toplu olarak işlenen suçlarda suçluların ayrı ayrı tespitinin mümkün olmadığı hallerde, topluluğu oluşturan öğrencilerin her birine yetkili amir veya kurulca uygun görülen cezalar verilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bu yönetmelikte belirtilen suçların işlenmesinde başkalarını zorlayan, teşvik eden veya göz yumanlara da suçu işleyenlere verilen ceza verilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Disiplin cezası verilmesine sebep olan fiilin öğrencinin yurtta barındığı sürede tekrarında bir derece ağır ceza verilir. Ancak, öğrenciye mazeretsiz yurda geç gelmesi veya geceyi izinsiz yurdun dışında geçirmesi nedeni ile verilen cezaya ilişkin fiilin tekrarında, bir derece ağır ceza uygulanabilmesi için söz konusu fiilin içerisinde bulunulan öğretim yılında işlenmiş olması gerekmektedir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Aynı derecede ceza gerektiren farklı fiiller nedeniyle verilen disiplin cezalarının üçüncü tekrarında bir derece ağır ceza verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Savunmanın alınması",
+   "tam_metin": "(1) Hakkında disiplin işlemi yapılacak öğrenciye atfedilen suçun neden ibaret olduğu savunmasını yapacağı tarihten en az 7 gün önce yazılı olarak bildirilir. Bu süre içerisinde savunma verilmediği takdirde, öğrenci savunma hakkından vazgeçmiş sayılır. Bu durumda fiiline karşılık gelen ceza aynen uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hakkında disiplin işlemi yapılacak öğrenciye atfedilen suçun neden ibaret olduğu savunmasını yapacağı tarihten en az 7 gün önce yazılı olarak bildirilir. Bu süre içerisinde savunma verilmediği takdirde, öğrenci savunma hakkından vazgeçmiş sayılır. Bu durumda fiiline karşılık gelen ceza aynen uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Disiplin cezalarının uygulanması ve tebliği",
+   "tam_metin": "(1) Disiplin cezalarının uygulanması ve tebliğinin koşulları,\na) Uyarma ve kınama cezaları verildiği tarihten itibaren kesinleşir. Diğer cezalar ise Yurtlar Yönetim Kurulu Alt Komisyonu ve Yurtlar Yönetim Kurulunun karar tarihinden itibaren kesinleşir. Ancak çıkarma cezaları uygulanmadan önce öğrenciye süre tanınıp tanınmayacağına Yurtlar Yönetim Kurulu Alt Komisyonu ve Yurtlar Yönetim Kurulu karar verir.\nb) Çıkarma cezaları; 18 yaş altında olan öğrencinin ailesine, Rektörlük Makamına, kayıtlı olduğu bölüm/ana bilim dalı başkanlığına ve Öğrenci İşleri Daire Başkanlığına yazılı olarak bildirilir. Çıkarma kararının uygulanması için bildirimin aileye ulaşması koşulu aranmaz. Hakkında çıkarma kararı verilen öğrencinin yurt kaydı silinir. Bu sürenin bitimini izleyen bir hafta içerisinde, öğrencinin yurt kaydını yenilemesi gerekir. Bu süre içerisinde kaydını yenilemeyen ve geçici çıkarma cezası alan öğrenci tekrar yurt başvurusunda bulunamaz.\nc) Affa uğramış olsalar dahi taksirli suçlar hariç herhangi bir suçtan dolayı hüküm giymiş veya haklarında idari-adli kovuşturma açılmış bulunan öğrencilerin yurda alınıp alınmayacağı veya yurtta kalmasına izin verilip verilmeyeceği Yurtlar Yönetim Kurulu tarafından karara bağlanarak Rektörlük onayına sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin cezalarının uygulanması ve tebliğinin koşulları,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarma ve kınama cezaları verildiği tarihten itibaren kesinleşir. Diğer cezalar ise Yurtlar Yönetim Kurulu Alt Komisyonu ve Yurtlar Yönetim Kurulunun karar tarihinden itibaren kesinleşir. Ancak çıkarma cezaları uygulanmadan önce öğrenciye süre tanınıp tanınmayacağına Yurtlar Yönetim Kurulu Alt Komisyonu ve Yurtlar Yönetim Kurulu karar verir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Çıkarma cezaları; 18 yaş altında olan öğrencinin ailesine, Rektörlük Makamına, kayıtlı olduğu bölüm/ana bilim dalı başkanlığına ve Öğrenci İşleri Daire Başkanlığına yazılı olarak bildirilir. Çıkarma kararının uygulanması için bildirimin aileye ulaşması koşulu aranmaz. Hakkında çıkarma kararı verilen öğrencinin yurt kaydı silinir. Bu sürenin bitimini izleyen bir hafta içerisinde, öğrencinin yurt kaydını yenilemesi gerekir. Bu süre içerisinde kaydını yenilemeyen ve geçici çıkarma cezası alan öğrenci tekrar yurt başvurusunda bulunamaz."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Affa uğramış olsalar dahi taksirli suçlar hariç herhangi bir suçtan dolayı hüküm giymiş veya haklarında idari-adli kovuşturma açılmış bulunan öğrencilerin yurda alınıp alınmayacağı veya yurtta kalmasına izin verilip verilmeyeceği Yurtlar Yönetim Kurulu tarafından karara bağlanarak Rektörlük onayına sunulur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m22",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin İşlemlerine İlişkin Esaslar",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Disiplin cezalarına itiraz",
+   "tam_metin": "(1) Öğrenci disiplin cezasının kendisine tebliğini izleyen 7 gün içerisinde bir üst makama itiraz edebilir. İtirazlar cezanın uygulanmasını durdurmaz. Yurtlar Yönetim Kurulu Alt Komisyonu kararına itiraz Yurtlar Yönetim Kuruluna, Yurtlar Yönetim Kurulunun kararına itiraz ise Rektörlük Makamına yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci disiplin cezasının kendisine tebliğini izleyen 7 gün içerisinde bir üst makama itiraz edebilir. İtirazlar cezanın uygulanmasını durdurmaz. Yurtlar Yönetim Kurulu Alt Komisyonu kararına itiraz Yurtlar Yönetim Kuruluna, Yurtlar Yönetim Kurulunun kararına itiraz ise Rektörlük Makamına yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m23",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Çeşitli hükümler",
+   "tam_metin": "a) Yurda getirilen, yurttan götürülen veya emanet deposuna teslim edilen eşya yurt yönetimince kontrol edilebilir. Yangın, su baskın vb. durumlarda zarara uğrayan özel eşyadan yurt yönetimi sorumlu tutulamaz. Durum bir tutanakla saptanır.\nb) Öğrenci yurda verdiği hasar veya varsa yurt borcu karşılığını, ödeme günündeki maliyet üzerinden öder.\nc) Yurtta kalan öğrenci, yurt yönetiminden teslim aldığı ve kullandığı bütün eşya ve malzemeden sorumludur.\nç) Yurt yönetimi kendisine teslim edilmeyen öğrenciye ait para, eşya, vb. malzemeden sorumlu değildir.\nd) Yüksek Lisans Yurtlarında başvuru, kabul, ücret, yurtta kalma süresi, taahhütname ve uyulması gereken diğer koşul ve kurallar Yurtlar Yönetim Kurulu tarafından iç yönerge ile belirlenir ve uygulanır.\ne) Yönetmeliğin uygulanmasında ve günün koşullarına göre gerçekleşen özel durumlarda uygulanacak değişiklikler Yurtlar İç Yönergesi ile Yurtlar Yönetim Kurulu tarafından belirlenir ve Rektörlük Makam onayı ile uygulanır.\nf) Bu yönetmelikte hüküm bulunmayan hallerde disiplin soruşturmasının açılması, yürütülmesi ve sonuçlandırılmasında “Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliğinin” ilgili hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurda getirilen, yurttan götürülen veya emanet deposuna teslim edilen eşya yurt yönetimince kontrol edilebilir. Yangın, su baskın vb. durumlarda zarara uğrayan özel eşyadan yurt yönetimi sorumlu tutulamaz. Durum bir tutanakla saptanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci yurda verdiği hasar veya varsa yurt borcu karşılığını, ödeme günündeki maliyet üzerinden öder."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurtta kalan öğrenci, yurt yönetiminden teslim aldığı ve kullandığı bütün eşya ve malzemeden sorumludur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurt yönetimi kendisine teslim edilmeyen öğrenciye ait para, eşya, vb. malzemeden sorumlu değildir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yüksek Lisans Yurtlarında başvuru, kabul, ücret, yurtta kalma süresi, taahhütname ve uyulması gereken diğer koşul ve kurallar Yurtlar Yönetim Kurulu tarafından iç yönerge ile belirlenir ve uygulanır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetmeliğin uygulanmasında ve günün koşullarına göre gerçekleşen özel durumlarda uygulanacak değişiklikler Yurtlar İç Yönergesi ile Yurtlar Yönetim Kurulu tarafından belirlenir ve Rektörlük Makam onayı ile uygulanır."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bu yönetmelikte hüküm bulunmayan hallerde disiplin soruşturmasının açılması, yürütülmesi ve sonuçlandırılmasında “Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliğinin” ilgili hükümleri uygulanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m24",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) 11 Ağustos 1990 tarih ve 20602 sayılı Resmî Gazetede yayınlanan Orta Doğu Teknik Üniversitesi Yurtlar Yönetmeliği değişiklikleri ile birlikte yürürlükten kaldırılmıştır. Bu yönetmelik Orta Doğu Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığı Yurtlar Müdürlüğü resmi internet sitesinde yayınlanmış olup 21.10.2022 tarihinden itibaren geçerlidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "11 Ağustos 1990 tarih ve 20602 sayılı Resmî Gazetede yayınlanan Orta Doğu Teknik Üniversitesi Yurtlar Yönetmeliği değişiklikleri ile birlikte yürürlükten kaldırılmıştır. Bu yönetmelik Orta Doğu Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığı Yurtlar Müdürlüğü resmi internet sitesinde yayınlanmış olup 21.10.2022 tarihinden itibaren geçerlidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurtlar_yonetmeligi_m25",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

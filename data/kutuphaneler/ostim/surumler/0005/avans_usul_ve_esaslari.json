@@ -1,0 +1,175 @@
+{
+ "mevzuat_id": "mevzuat:avans_usul_ve_esaslari",
+ "ad": "OSTİM Teknik Üniversitesi Avans Usul ve Esasları",
+ "kisa_ad": "Avans Usul ve Esasları",
+ "madde_prefix": "avans_usul_ve_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "083 AVANS USUL VE ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Usul ve Esasların amacı, idari ve akademik personele ihtiyacı halinde avans verilmesine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasların amacı, idari ve akademik personele ihtiyacı halinde avans verilmesine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Usul ve Esaslar, OSTİM Teknik Üniversitesi’nde görevli tüm idari ve akademik personeli kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, OSTİM Teknik Üniversitesi’nde görevli tüm idari ve akademik personeli kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda geçen:\na) Avans: İdari ve akademik personelin görevine ilişkin ihtiyaçlarını karşılamak üzere, belirli şartlar dahilinde ücretine mahsuben verilen avans ücretini,\nb) Avans Talebi: Avans almak isteyen idari ve akademik personelin avans talebini,\nc) Avans Sorumlusu: Avans başvuru sürecini yürüten ve takibini yapan OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını,\nç) Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,\nd) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\ne) Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,\nf) İnsan Kaynakları Daire Başkanlığı: OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda geçen:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Avans: İdari ve akademik personelin görevine ilişkin ihtiyaçlarını karşılamak üzere, belirli şartlar dahilinde ücretine mahsuben verilen avans ücretini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Avans Talebi: Avans almak isteyen idari ve akademik personelin avans talebini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Avans Sorumlusu: Avans başvuru sürecini yürüten ve takibini yapan OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İnsan Kaynakları Daire Başkanlığı: OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m4",
+   "bolum": "İKİNCİ BÖLÜM - Avans İşlemleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Şartlar",
+   "tam_metin": "(1) İdari ve akademik personelden Üniversitemizde en az bir yıl çalışmış olanlara evlilik, ikinci dereceye kadar kan ve sıhri akrabalarının vefatı, hastalanması, afet veya benzeri zaruri durumlarda nakde ihtiyacı olması halinde avans yılda en fazla bir defa avans verilebilir.\n(2) Avans tutarı, bir aylık brüt asgari ücreti geçemez.\n(3) İlk alınan avansın % 50 si kapatılmadan ikincisi istenemez.\n(4) Avanslar ücretten mahsup şeklinde en fazla 6 taksit şeklinde ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İdari ve akademik personelden Üniversitemizde en az bir yıl çalışmış olanlara evlilik, ikinci dereceye kadar kan ve sıhri akrabalarının vefatı, hastalanması, afet veya benzeri zaruri durumlarda nakde ihtiyacı olması halinde avans yılda en fazla bir defa avans verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Avans tutarı, bir aylık brüt asgari ücreti geçemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlk alınan avansın % 50 si kapatılmadan ikincisi istenemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Avanslar ücretten mahsup şeklinde en fazla 6 taksit şeklinde ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m5",
+   "bolum": "İKİNCİ BÖLÜM - Avans İşlemleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başvuru",
+   "tam_metin": "(1) Personel, avans ihtiyaç talebini gerekçesiyle birlikte ve uygun görüldüğü takdirde ücretinden mahsup edilmesini kabul eden dilekçeyle, birim amirinin bilgisi dahilinde İnsan Kaynakları Daire Başkanlığına iletir. Avans talebi İnsan Kaynakları Daire Başkanlığınca bu Usul ve Esaslara göre değerlendirilir ve uygun görülenler Rektörün onayına sunulur.\n(2) Usul ve esaslara uymayan dilekçeler İnsan Kaynakları Daire Başkanlığı ve Genel Sekreter tarafından değerlendirilerek karara bağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Personel, avans ihtiyaç talebini gerekçesiyle birlikte ve uygun görüldüğü takdirde ücretinden mahsup edilmesini kabul eden dilekçeyle, birim amirinin bilgisi dahilinde İnsan Kaynakları Daire Başkanlığına iletir. Avans talebi İnsan Kaynakları Daire Başkanlığınca bu Usul ve Esaslara göre değerlendirilir ve uygun görülenler Rektörün onayına sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Usul ve esaslara uymayan dilekçeler İnsan Kaynakları Daire Başkanlığı ve Genel Sekreter tarafından değerlendirilerek karara bağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m6",
+   "bolum": "İKİNCİ BÖLÜM - Avans İşlemleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Onay ve ödeme",
+   "tam_metin": "(1) Rektör tarafından onaylanan avans işlemleri İnsan Kaynakları Daire Başkanlığına iletilir. Avans ödemeler avans talep edenin ücretinin yatırıldığı banka hesabına yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektör tarafından onaylanan avans işlemleri İnsan Kaynakları Daire Başkanlığına iletilir. Avans ödemeler avans talep edenin ücretinin yatırıldığı banka hesabına yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar, Mütevelli Heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, Mütevelli Heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:avans_usul_ve_esaslari_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esasları OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasları OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 19.06.2025 152 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 28.08.2025 89"
+}

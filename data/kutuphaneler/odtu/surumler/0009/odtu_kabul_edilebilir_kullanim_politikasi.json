@@ -1,0 +1,643 @@
+{
+ "mevzuat_id": "mevzuat:odtu_kabul_edilebilir_kullanim_politikasi",
+ "ad": "ODTÜ Kabul Edilebilir Kullanım Politikası",
+ "kisa_ad": "Kabul Edilebilir Kullanım Politikası",
+ "madde_prefix": "odtu_kabul_edilebilir_kullanim_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "116 Kabul Edilebilir Kullanım Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "İlk Yayın Tarihi",
+   "tam_metin": "(1) İlk Yayın Tarihi\n(2) 27.10.2026 Revizyon Tarihi\n(3) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi REVİZYON DURUMU No Revizyon Tarihi Revizyon Detayı 1\n(4) 27.10.2026 İlk sürüm İlk Yayın Tarihi\n(5) 27.10.2026 Revizyon Tarihi\n(6) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi\n(7) 1. AMAÇ Bu politika, Orta Doğu Teknik Üniversitesi (ODTÜ), Bilgi Güvenliği Yönetim Sistemi (BGYS) kapsamında kullanıcıların, kendilerine tahsis edilen bilgi varlıklarını ve bilgi işleme olanaklarını kullanırken uymaları gereken kuralları belirlemek amacıyla hazırlanmıştır. Politika, bilgi varlıklarının gizliliğinin, bütünlüğünün ve erişilebilirliğinin korunmasını, Üniversite itibarının ve yasal yükümlülüklerinin gözetilmesini amaçlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi REVİZYON DURUMU No Revizyon Tarihi Revizyon Detayı 1",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "27.10.2026 İlk sürüm İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "1. AMAÇ Bu politika, Orta Doğu Teknik Üniversitesi (ODTÜ), Bilgi Güvenliği Yönetim Sistemi (BGYS) kapsamında kullanıcıların, kendilerine tahsis edilen bilgi varlıklarını ve bilgi işleme olanaklarını kullanırken uymaları gereken kuralları belirlemek amacıyla hazırlanmıştır. Politika, bilgi varlıklarının gizliliğinin, bütünlüğünün ve erişilebilirliğinin korunmasını, Üniversite itibarının ve yasal yükümlülüklerinin gözetilmesini amaçlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "2. KAPSAM",
+   "tam_metin": "(1) 2. KAPSAM Bu politika, ODTÜ tarafından sunulan bilgi varlıklarını ve bilgi işleme olanaklarını kullanan tüm personeli, öğrencileri ve üçüncü taraf personeli kapsar.\n(2) 3. TANIMLAR VE KISALTMALAR : Orta Doğu Teknik Üniversitesi BGYS : Bilgi Güvenliği Yönetim Sistemi BİDB : Bilgi İşlem Daire Başkanlığı BGB : Bilgi Güvenliği Birimi VPN : Virtual Private Network (Özel Sanal Ağ) Üniversite : Orta Doğu Teknik Üniversitesi Kullanıcı : Üniversite bilgi varlıklarına erişim yetkisi tanımlanmış gerçek kişi Bilgi varlığı : Üniversite için değer taşıyan her türlü bilgi ile bu bilgiyi işleyen donanım, yazılım, hizmet ve ortamlar Taşınabilir bellek aygıtı : USB bellek, harici disk, hafıza kartı, optik ortam ve benzeri taşınabilir veri depolama ortamları\n(3) 4. GENEL KURALLAR Bu politika kapsamında, Üniversite tarafından tahsis edilen bilgisayarlar ve mobil cihazlar, kurumsal ağ ve internet erişimi, kurumsal e-posta hizmeti, yazıcı, taşınabilir bellek aygıtları ile Üniversite bilgi sistemleri üzerinde işlenen tüm bilgilerin kullanıcı tarafından hangi amaçlarla kullanılacağına yönelik genel kurallar aşağıdaki gibidir:\n(4) İlk Yayın Tarihi\n(5) 27.10.2026 Revizyon Tarihi\n(6) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi\n(7) • Üniversite tarafından tahsis edilen bilgi varlıkları esas olarak kurumsal iş süreçlerinde kullanılmalıdır.\n(8) • Kullanıcılar, erişim yetkilerini yalnızca rol ve sorumluluklarının gerektirdiği amaçlarla kullanmalıdır. Yetkisi dışındaki bilgilere erişmeye teşebbüs etmemelidir.\n(9) • Kullanıcı adı, parola ve diğer kimlik doğrulama bilgileri kişiye özeldir, hiçbir koşulda üçüncü kişilerle paylaşılmaz, yazılı veya elektronik ortamda korunmasız biçimde saklanmaz.\n(10) • Üniversitenin sağladığı bilgi varlıkları kullanılarak; yasa dışı faaliyetlerde bulunulamaz, telif hakları ihlal edilemez, taciz, hakaret veya ayrımcılık içeren iletişim yapılamaz, ticari amaçlı faaliyet yürütülemez ve siyasi propaganda yapılamaz.\n(11) • Üniversite tarafından bilgiler, sınıflandırma seviyesine uygun şekilde işlenir; yetkisiz kişilere ifşa edilmez. Görevden ayrılma hâlinde dahi gizlilik yükümlülüğü devam eder.\n(12) • Kullanıcılar, Üniversite adına sosyal medya ve kamuya açık ortamlarda yetkilendirilmedikçe açıklama yapamaz; kişisel paylaşımlarında Üniversite’ye ait gizli bilgilere yer veremez.\n(13) • Şüpheli bir durum, güvenlik ihlali veya cihaz kaybı hâlinde durum gecikmeksizin BİDB’ye ve ilgili birim yöneticisine bildirilir.\n(14) • Personel ve öğrenciler, şüphelendikleri güvenlik açıklıklarını kanıtlamaya veya test etmeye çalışmamalıdır. Açıklıkların test edilmesi sistemin kötüye kullanımı olarak yorumlanabilir, sisteme zarar verebilir, dijital kanıtları bozabilir ve testi yapan kişi bakımından hukuki sorumluluk doğurabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. KAPSAM Bu politika, ODTÜ tarafından sunulan bilgi varlıklarını ve bilgi işleme olanaklarını kullanan tüm personeli, öğrencileri ve üçüncü taraf personeli kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "3. TANIMLAR VE KISALTMALAR : Orta Doğu Teknik Üniversitesi BGYS : Bilgi Güvenliği Yönetim Sistemi BİDB : Bilgi İşlem Daire Başkanlığı BGB : Bilgi Güvenliği Birimi VPN : Virtual Private Network (Özel Sanal Ağ) Üniversite : Orta Doğu Teknik Üniversitesi Kullanıcı : Üniversite bilgi varlıklarına erişim yetkisi tanımlanmış gerçek kişi Bilgi varlığı : Üniversite için değer taşıyan her türlü bilgi ile bu bilgiyi işleyen donanım, yazılım, hizmet ve ortamlar Taşınabilir bellek aygıtı : USB bellek, harici disk, hafıza kartı, optik ortam ve benzeri taşınabilir veri depolama ortamları",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "4. GENEL KURALLAR Bu politika kapsamında, Üniversite tarafından tahsis edilen bilgisayarlar ve mobil cihazlar, kurumsal ağ ve internet erişimi, kurumsal e-posta hizmeti, yazıcı, taşınabilir bellek aygıtları ile Üniversite bilgi sistemleri üzerinde işlenen tüm bilgilerin kullanıcı tarafından hangi amaçlarla kullanılacağına yönelik genel kurallar aşağıdaki gibidir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Üniversite tarafından tahsis edilen bilgi varlıkları esas olarak kurumsal iş süreçlerinde kullanılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Kullanıcılar, erişim yetkilerini yalnızca rol ve sorumluluklarının gerektirdiği amaçlarla kullanmalıdır. Yetkisi dışındaki bilgilere erişmeye teşebbüs etmemelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• Kullanıcı adı, parola ve diğer kimlik doğrulama bilgileri kişiye özeldir, hiçbir koşulda üçüncü kişilerle paylaşılmaz, yazılı veya elektronik ortamda korunmasız biçimde saklanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Üniversitenin sağladığı bilgi varlıkları kullanılarak; yasa dışı faaliyetlerde bulunulamaz, telif hakları ihlal edilemez, taciz, hakaret veya ayrımcılık içeren iletişim yapılamaz, ticari amaçlı faaliyet yürütülemez ve siyasi propaganda yapılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Üniversite tarafından bilgiler, sınıflandırma seviyesine uygun şekilde işlenir; yetkisiz kişilere ifşa edilmez. Görevden ayrılma hâlinde dahi gizlilik yükümlülüğü devam eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Kullanıcılar, Üniversite adına sosyal medya ve kamuya açık ortamlarda yetkilendirilmedikçe açıklama yapamaz; kişisel paylaşımlarında Üniversite’ye ait gizli bilgilere yer veremez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "• Şüpheli bir durum, güvenlik ihlali veya cihaz kaybı hâlinde durum gecikmeksizin BİDB’ye ve ilgili birim yöneticisine bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "• Personel ve öğrenciler, şüphelendikleri güvenlik açıklıklarını kanıtlamaya veya test etmeye çalışmamalıdır. Açıklıkların test edilmesi sistemin kötüye kullanımı olarak yorumlanabilir, sisteme zarar verebilir, dijital kanıtları bozabilir ve testi yapan kişi bakımından hukuki sorumluluk doğurabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "2. KAPSAM",
+   "tam_metin": "(1) • Üniversite bilgi varlıklarının kullanımına ilişkin kayıtlar (log), bilgi güvenliği olaylarının tespiti, araştırılması ve yasal yükümlülüklerin yerine getirilmesi amacıyla gerek görüldüğünde Bilgi İşlem Daire Başkanlığı tarafından incelenebilir. İnceleme, 6698 sayılı Kişisel Verilerin Korunması Kanunu ve Kişisel Verileri Koruma Kurulu kararları doğrultusunda, amaçla sınırlılık ve ölçülülük ilkelerine uygun olarak, yalnızca yetkilendirilmiş personel tarafından ve kayıt altına alınarak yapılır.\n(2) • Bilgi İşlem Daire Başkanlığı, bilgi güvenliği riskinin, olayın veya bu politikaya aykırılığın tespiti hâlinde ya da hizmet sürekliliği ve yasal yükümlülükler gerektirdiğinde, önceden bildirimde İlk Yayın Tarihi\n(3) 27.10.2026 Revizyon Tarihi\n(4) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi bulunmaksızın kullanıcıların Üniversite sistemlerine, hizmetlerine ve bilgi varlıklarına erişimini geçici veya kalıcı olarak sınırlayabilir, kısıtlayabilir veya sonlandırabilir. Uygulanan kısıtlamalar kayıt altına alınır ve ilgili birim yöneticisine bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "• Üniversite bilgi varlıklarının kullanımına ilişkin kayıtlar (log), bilgi güvenliği olaylarının tespiti, araştırılması ve yasal yükümlülüklerin yerine getirilmesi amacıyla gerek görüldüğünde Bilgi İşlem Daire Başkanlığı tarafından incelenebilir. İnceleme, 6698 sayılı Kişisel Verilerin Korunması Kanunu ve Kişisel Verileri Koruma Kurulu kararları doğrultusunda, amaçla sınırlılık ve ölçülülük ilkelerine uygun olarak, yalnızca yetkilendirilmiş personel tarafından ve kayıt altına alınarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Bilgi İşlem Daire Başkanlığı, bilgi güvenliği riskinin, olayın veya bu politikaya aykırılığın tespiti hâlinde ya da hizmet sürekliliği ve yasal yükümlülükler gerektirdiğinde, önceden bildirimde İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi bulunmaksızın kullanıcıların Üniversite sistemlerine, hizmetlerine ve bilgi varlıklarına erişimini geçici veya kalıcı olarak sınırlayabilir, kısıtlayabilir veya sonlandırabilir. Uygulanan kısıtlamalar kayıt altına alınır ve ilgili birim yöneticisine bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m4",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 4",
+   "madde_basligi": "4.1. İnternet Kullanımı",
+   "tam_metin": "(1) 4.1. İnternet Kullanımı Üniversite tarafından sunulan ağ üzerinden sağlanan internet erişimi, öncelikle eğitim ve araştırma faaliyetlerinin yürütülmesi ve kurumsal iş süreçlerinin desteklenmesi amacıyla sunulur. İnternet kullanımına ilişkin genel kurallar aşağıdaki gibidir:\n(2) • İnternet erişimi, güvenlik duvarı üzerinde çalışan web filtreleme çözümü ile denetlenir. Kötü amaçlı yazılım dağıtan, oltalama içeriği barındıran, zararlı yazılımların komuta ve kontrol sunucusu olarak kullanılan ve ilgili mevzuat uyarınca erişimi engellenmesi gereken sitelere erişim engellenir.\n(3) • Tarayıcı tarafından üretilen sertifika ve güvenlik uyarıları göz ardı edilerek ilgili siteye devam edilmez, güvenilir olmayan siteye ait alınan uyarılar Bilgi İşlem Daire Başkanlığı’na bildirilir.\n(4) • Personelin ve birimlerin Bilgi İşlem Daire Başkanlığı onayı olmaksızın kurumsal verileri ücretsiz veya bireysel bulut servislerine (Dropbox, WeTransfer, kişisel Google Drive/OneDrive vb.) yüklemesi yasaktır. Kurumsal bilgilerin ve kişisel verilerin, Bilgi İşlem Daire Başkanlığı'nın onayından geçmemiş, kurumsal sözleşmesi bulunmayan üçüncü taraf ticari veya ücretsiz bulut depolama, dosya paylaşım ve üretken yapay zekâ servislerine aktarılması kesinlikle yasaktır.\n(5) • Kaynağı bilinmeyen sitelerden yazılım, betik veya eklenti indirilmez ve çalıştırılmaz.\n(6) • Eğitim, araştırma veya güvenlik incelemesi gibi meşru gerekçelerle kısıtlanmış web kaynaklarına erişim ihtiyacı doğması hâlinde, talep gerekçesiyle birlikte BİDB’ye bildirilir. Uygun görülen talepler, belirli kullanıcı veya sistemlerle ve tanımlı süre ile sınırlı olacak şekilde karşılanır, verilen izinler kayıt altına alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4.1. İnternet Kullanımı Üniversite tarafından sunulan ağ üzerinden sağlanan internet erişimi, öncelikle eğitim ve araştırma faaliyetlerinin yürütülmesi ve kurumsal iş süreçlerinin desteklenmesi amacıyla sunulur. İnternet kullanımına ilişkin genel kurallar aşağıdaki gibidir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• İnternet erişimi, güvenlik duvarı üzerinde çalışan web filtreleme çözümü ile denetlenir. Kötü amaçlı yazılım dağıtan, oltalama içeriği barındıran, zararlı yazılımların komuta ve kontrol sunucusu olarak kullanılan ve ilgili mevzuat uyarınca erişimi engellenmesi gereken sitelere erişim engellenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Tarayıcı tarafından üretilen sertifika ve güvenlik uyarıları göz ardı edilerek ilgili siteye devam edilmez, güvenilir olmayan siteye ait alınan uyarılar Bilgi İşlem Daire Başkanlığı’na bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Personelin ve birimlerin Bilgi İşlem Daire Başkanlığı onayı olmaksızın kurumsal verileri ücretsiz veya bireysel bulut servislerine (Dropbox, WeTransfer, kişisel Google Drive/OneDrive vb.) yüklemesi yasaktır. Kurumsal bilgilerin ve kişisel verilerin, Bilgi İşlem Daire Başkanlığı'nın onayından geçmemiş, kurumsal sözleşmesi bulunmayan üçüncü taraf ticari veya ücretsiz bulut depolama, dosya paylaşım ve üretken yapay zekâ servislerine aktarılması kesinlikle yasaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Kaynağı bilinmeyen sitelerden yazılım, betik veya eklenti indirilmez ve çalıştırılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Eğitim, araştırma veya güvenlik incelemesi gibi meşru gerekçelerle kısıtlanmış web kaynaklarına erişim ihtiyacı doğması hâlinde, talep gerekçesiyle birlikte BİDB’ye bildirilir. Uygun görülen talepler, belirli kullanıcı veya sistemlerle ve tanımlı süre ile sınırlı olacak şekilde karşılanır, verilen izinler kayıt altına alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m5",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 5",
+   "madde_basligi": "4.2. E-Posta Kullanımı",
+   "tam_metin": "(1) 4.2. E-Posta Kullanımı\n(2) • Kurumsal e-posta hesapları, Üniversite adına yürütülen yazışmaların gerçekleştirilmesi amacıyla tahsis edilir ve kurumsal iletişim aracı niteliği taşır.\n(3) İlk Yayın Tarihi\n(4) 27.10.2026 Revizyon Tarihi\n(5) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi\n(6) • Kurumsal işlerle ilgili yazışmalar yalnızca kurumsal e-posta hesapları üzerinden yürütülür. Kişisel e-posta hesapları üzerinden kurumsal bilgi gönderilmez ve kurumsal e-postalar kişisel hesaplara yönlendirilmez.\n(7) • E-posta hesabı kişiye özeldir; başka bir kullanıcı adına e-posta gönderilmez. Görev devri gerektiren durumlarda yetkilendirme ilgili birim yöneticisinin onayı ile yapılır.\n(8) • Gönderilen iletilerin boyutu ve ek dosya türleri sistem tarafından denetlenir. Tanımlanan sınırların üzerindeki iletiler ile izin verilmeyen türdeki dosya ekleri (çalıştırılabilir dosyalar, riskli formatlar) engellenir.\n(9) • Şüpheli iletilerdeki bağlantılara tıklanmaz, ekler açılmaz.\n(10) • Boyut sınırı nedeniyle e-posta ile gönderilemeyen dosyalar için Üniversite tarafından sağlanan dosya paylaşım yöntemleri kullanılır; kişisel bulut depolama hizmetleri kullanılmaz.\n(11) • Kimlik bilgisi, parola veya kişisel veri talep eden iletilere yanıt verilmez. Üniversite hiçbir koşulda e-posta yoluyla parola talep etmez.\n(12) • Şüpheli iletiler silinmeden önce BİDB’ye bildirilir. Bildirim, olası bir saldırının diğer kullanıcılara ulaşmadan engellenmesini sağlar.\n(13) • Ödeme, hesap değişikliği veya acil işlem talep eden iletiler, gönderen ile farklı bir iletişim kanalı üzerinden doğrulanmadan işleme alınmaz.\n(14) • Gizlilik derecesi \"Gizli\" olan bilgiler, Üniversite dışına e-posta ile gönderilirken şifreli kanallar kullanılır veya dosya şifrelenerek gönderilir, şifre bilgisi farklı bir iletişim kanalı üzerinden alıcıya iletilir.\n(15) • Alıcı adresleri gönderim öncesinde kontrol edilir. Çok sayıda dış alıcıya yapılan gönderimlerde, alıcıların birbirinin adresini görmemesi için gizli kopya (BCC) alanı kullanılır.\n(16) • Ticari reklamlar, haber duyuruları, zincir e-postalar, istenmeyen toplu iletiler ve doğruluğu teyit edilmemiş uyarı mesajları kurumsal e-posta ile iletilmez.\n(17) İlk Yayın Tarihi\n(18) 27.10.2026 Revizyon Tarihi\n(19) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi\n(20) 4.3. Üniversite Bilgi Sistemlerine Uzaktan Erişim ve VPN Kullanımı Kuralları Üniversite ağına ve bilgi sistemlerine, Üniversite yerleşkesi dışından (evden çalışma, saha çalışması, tedarikçi uzaktan bakımı vb.) erişim, Bilgi İşlem Daire Başkanlığı tarafından sunulan VPN hizmeti üzerinden yapılır ve aşağıdaki kurallara tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4.2. E-Posta Kullanımı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Kurumsal e-posta hesapları, Üniversite adına yürütülen yazışmaların gerçekleştirilmesi amacıyla tahsis edilir ve kurumsal iletişim aracı niteliği taşır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Kurumsal işlerle ilgili yazışmalar yalnızca kurumsal e-posta hesapları üzerinden yürütülür. Kişisel e-posta hesapları üzerinden kurumsal bilgi gönderilmez ve kurumsal e-postalar kişisel hesaplara yönlendirilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• E-posta hesabı kişiye özeldir; başka bir kullanıcı adına e-posta gönderilmez. Görev devri gerektiren durumlarda yetkilendirme ilgili birim yöneticisinin onayı ile yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Gönderilen iletilerin boyutu ve ek dosya türleri sistem tarafından denetlenir. Tanımlanan sınırların üzerindeki iletiler ile izin verilmeyen türdeki dosya ekleri (çalıştırılabilir dosyalar, riskli formatlar) engellenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• Şüpheli iletilerdeki bağlantılara tıklanmaz, ekler açılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Boyut sınırı nedeniyle e-posta ile gönderilemeyen dosyalar için Üniversite tarafından sağlanan dosya paylaşım yöntemleri kullanılır; kişisel bulut depolama hizmetleri kullanılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Kimlik bilgisi, parola veya kişisel veri talep eden iletilere yanıt verilmez. Üniversite hiçbir koşulda e-posta yoluyla parola talep etmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Şüpheli iletiler silinmeden önce BİDB’ye bildirilir. Bildirim, olası bir saldırının diğer kullanıcılara ulaşmadan engellenmesini sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "• Ödeme, hesap değişikliği veya acil işlem talep eden iletiler, gönderen ile farklı bir iletişim kanalı üzerinden doğrulanmadan işleme alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "• Gizlilik derecesi \"Gizli\" olan bilgiler, Üniversite dışına e-posta ile gönderilirken şifreli kanallar kullanılır veya dosya şifrelenerek gönderilir, şifre bilgisi farklı bir iletişim kanalı üzerinden alıcıya iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "• Alıcı adresleri gönderim öncesinde kontrol edilir. Çok sayıda dış alıcıya yapılan gönderimlerde, alıcıların birbirinin adresini görmemesi için gizli kopya (BCC) alanı kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "• Ticari reklamlar, haber duyuruları, zincir e-postalar, istenmeyen toplu iletiler ve doğruluğu teyit edilmemiş uyarı mesajları kurumsal e-posta ile iletilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "4.3. Üniversite Bilgi Sistemlerine Uzaktan Erişim ve VPN Kullanımı Kuralları Üniversite ağına ve bilgi sistemlerine, Üniversite yerleşkesi dışından (evden çalışma, saha çalışması, tedarikçi uzaktan bakımı vb.) erişim, Bilgi İşlem Daire Başkanlığı tarafından sunulan VPN hizmeti üzerinden yapılır ve aşağıdaki kurallara tabidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m6",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 6",
+   "madde_basligi": "4.2. E-Posta Kullanımı",
+   "tam_metin": "(1) • Üniversite yerleşkesi dışından erişim yalnızca BİDB tarafından sağlanan ve yönetilen VPN hizmeti ve belirlenen istemci yazılımı kullanılarak yapılır. İstemci yazılımı yalnızca BİDB’nin yönlendirdiği kaynaklardan indirilir. Kullanıcılar tarafından ayrı VPN sunucusu, uzaktan erişim aracı veya tünelleme hizmeti kurulması ve kullanılması yasaktır.\n(2) • EBYS, e-imza vb. güvenlik açısından kritik servislere Üniversite dışından yalnızca VPN bağlantısı kurulduktan sonra erişim sağlanabilir. Diğer uzak masaüstü ve ekran paylaşım yazılımlarının kurulması ve kullanılması yasaktır.\n(3) • VPN hizmeti akademik, idari, eğitim ve araştırma amaçlı kullanım için sunulur. VPN ile bağlanan kullanıcılar, kampüs ağına yerel olarak bağlanan kullanıcılarla aynı kural ve sorumluluklara tabidir. Uzaktan erişim yetkisi en az ayrıcalık ilkesine göre tanımlanır ve yalnızca ihtiyaç duyulan sistemlerle sınırlandırılır.\n(4) • VPN bağlantısı, oturum açıldıktan 24 saat sonra otomatik olarak sonlandırılır. Ayrıca 60 dakika boyunca etkin olmayan oturumlar da otomatik olarak sonlandırılır.\n(5) • VPN hizmeti varsayılan olarak bölünmüş tünel yapısında çalışır; tünel üzerinden yalnızca ODTÜ kaynaklarına yönelik trafik iletilir, diğer bağlantılar için kullanıcının kendi internet bağlantısı kullanılır. BİDB, güvenlik gereksinimlerine göre belirli profiller için tüm trafiğin tünelden geçirilmesini zorunlu kılabilir.\n(6) • VPN ile bağlanılan cihazın işletim sistemi ve uygulamaları güncel olmalı; cihazda güncel ve etkin bir zararlı yazılımdan korunma yazılımı ile yerel güvenlik duvarı bulunmalıdır. Üniversiteye ait olmayan cihazlar VPN ve ağ politikalarına uygun biçimde yapılandırılmalıdır.\n(7) • İnternet kafe, kütüphane bilgisayarı gibi ortak kullanıma açık cihazlardan VPN bağlantısı kurulması yasaktır. VPN bağlantısı açıkken cihaz başkalarının kullanımına bırakılmaz, işlem İlk Yayın Tarihi\n(8) 27.10.2026 Revizyon Tarihi\n(9) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi tamamlandığında bağlantı sonlandırılır. Uzaktan erişimde kurumsal bilgi kişisel cihazlarda depolanmaz.\n(10) • VPN bağlantısı üzerinden proxy, DHCP, DNS, yönlendirme vb. servislerin sunulması veya Üniversite ağına başka ağların/cihazların köprülenmesi; port tarama, paket dinleme, parola kırma, hizmet engelleme gibi saldırı veya zafiyet tarama faaliyetleri (yetkili BİDB çalışmaları hariç); P2P dosya paylaşımı ve telif hakkı korumalı içeriğin paylaşılması; kişisel kazanç veya ticari amaçlı kullanım ile toplu/istenmeyen e-posta gönderimi; zararlı yazılım bulaşmış olduğu bilinen veya şüphelenilen cihazla bağlantı kurulması; erişim kısıtlamalarını, kayıt mekanizmalarını veya güvenlik kontrollerini atlatmaya yönelik girişimlerde bulunulması yasaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "• Üniversite yerleşkesi dışından erişim yalnızca BİDB tarafından sağlanan ve yönetilen VPN hizmeti ve belirlenen istemci yazılımı kullanılarak yapılır. İstemci yazılımı yalnızca BİDB’nin yönlendirdiği kaynaklardan indirilir. Kullanıcılar tarafından ayrı VPN sunucusu, uzaktan erişim aracı veya tünelleme hizmeti kurulması ve kullanılması yasaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• EBYS, e-imza vb. güvenlik açısından kritik servislere Üniversite dışından yalnızca VPN bağlantısı kurulduktan sonra erişim sağlanabilir. Diğer uzak masaüstü ve ekran paylaşım yazılımlarının kurulması ve kullanılması yasaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• VPN hizmeti akademik, idari, eğitim ve araştırma amaçlı kullanım için sunulur. VPN ile bağlanan kullanıcılar, kampüs ağına yerel olarak bağlanan kullanıcılarla aynı kural ve sorumluluklara tabidir. Uzaktan erişim yetkisi en az ayrıcalık ilkesine göre tanımlanır ve yalnızca ihtiyaç duyulan sistemlerle sınırlandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• VPN bağlantısı, oturum açıldıktan 24 saat sonra otomatik olarak sonlandırılır. Ayrıca 60 dakika boyunca etkin olmayan oturumlar da otomatik olarak sonlandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• VPN hizmeti varsayılan olarak bölünmüş tünel yapısında çalışır; tünel üzerinden yalnızca ODTÜ kaynaklarına yönelik trafik iletilir, diğer bağlantılar için kullanıcının kendi internet bağlantısı kullanılır. BİDB, güvenlik gereksinimlerine göre belirli profiller için tüm trafiğin tünelden geçirilmesini zorunlu kılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• VPN ile bağlanılan cihazın işletim sistemi ve uygulamaları güncel olmalı; cihazda güncel ve etkin bir zararlı yazılımdan korunma yazılımı ile yerel güvenlik duvarı bulunmalıdır. Üniversiteye ait olmayan cihazlar VPN ve ağ politikalarına uygun biçimde yapılandırılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• İnternet kafe, kütüphane bilgisayarı gibi ortak kullanıma açık cihazlardan VPN bağlantısı kurulması yasaktır. VPN bağlantısı açıkken cihaz başkalarının kullanımına bırakılmaz, işlem İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi tamamlandığında bağlantı sonlandırılır. Uzaktan erişimde kurumsal bilgi kişisel cihazlarda depolanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• VPN bağlantısı üzerinden proxy, DHCP, DNS, yönlendirme vb. servislerin sunulması veya Üniversite ağına başka ağların/cihazların köprülenmesi; port tarama, paket dinleme, parola kırma, hizmet engelleme gibi saldırı veya zafiyet tarama faaliyetleri (yetkili BİDB çalışmaları hariç); P2P dosya paylaşımı ve telif hakkı korumalı içeriğin paylaşılması; kişisel kazanç veya ticari amaçlı kullanım ile toplu/istenmeyen e-posta gönderimi; zararlı yazılım bulaşmış olduğu bilinen veya şüphelenilen cihazla bağlantı kurulması; erişim kısıtlamalarını, kayıt mekanizmalarını veya güvenlik kontrollerini atlatmaya yönelik girişimlerde bulunulması yasaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m7",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 7",
+   "madde_basligi": "4.2. E-Posta Kullanımı",
+   "tam_metin": "(1) • Üçüncü tarafların (yüklenici, tedarikçi, danışman vb.) VPN erişim talepleri, ilgili birim yöneticisi veya proje koordinatörü tarafından iş gerekçesi ve süre belirtilerek BİDB’ye iletilir. Üçüncü taraflara kişiye özel hesap tanımlanır, ortak hesap kullanılmaz; erişim yalnızca talep edilen sunucu/sistem ile sınırlı ve süreli verilir, çalışma tamamlandığında hesap kapatılır. Üçüncü taraf kullanıcının erişim ihtiyacı sona erdiğinde, bunu BİDB’ye bildirmek ilgili birim yöneticisinin/proje koordinatörünün sorumluluğundadır.\n(2) • BİDB’nin hizmet aldığı tedarikçi personelin uzaktan çalışması sırasında yapılan işlemler BİDB sunucularında ekran kaydı alınarak kaydedilir. Diğer birimlerde üçüncü taraf personelin VPN sonrası ilgili sunucuda yaptığı iş ve işlemler proje koordinatörünün sorumluluğundadır.\n(3) • VPN bağlantılarına ilişkin kayıtlar (kullanıcı kodu, bağlantı zamanı, süre, kaynak IP adresi, atanan iç IP adresi vb.) tutulur ve 5651 sayılı Kanun ile ilgili mevzuatta öngörülen süreler boyunca bütünlüğü korunarak saklanır. BİDB olağan dışı bağlantıları (eş zamanlı farklı konumlardan oturum, kısa sürede çok sayıda başarısız giriş, beklenmeyen ülkelerden bağlantı vb.) izler; şüpheli durumlarda oturumu sonlandırabilir ve hesabı geçici olarak askıya alabilir. Kayıtlar yalnızca bilgi güvenliği, hizmet sürekliliği ve yasal yükümlülükler amacıyla, KVKK hükümlerine uygun olarak işlenir.\n(4) • Bu kurallara aykırı kullanımın tespiti halinde BİDB, kullanıcının VPN erişimini uyarı yapmaksızın geçici veya kalıcı olarak kapatabilir. İhlaller, Bilgi Güvenliği İhlal Olayı Yönetimi Esaslarına göre İlk Yayın Tarihi\n(5) 27.10.2026 Revizyon Tarihi\n(6) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi ele alınır; gerekli görülmesi halinde disiplin soruşturması başlatılır veya yasal işlem yapılır, üçüncü taraflar için sözleşme hükümleri uygulanır. VPN hesabının yetkisiz kullanıldığından veya cihazın ele geçirildiğinden şüphelenen kullanıcılar durumu vakit kaybetmeden BİDB’ye bildirmekten sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "• Üçüncü tarafların (yüklenici, tedarikçi, danışman vb.) VPN erişim talepleri, ilgili birim yöneticisi veya proje koordinatörü tarafından iş gerekçesi ve süre belirtilerek BİDB’ye iletilir. Üçüncü taraflara kişiye özel hesap tanımlanır, ortak hesap kullanılmaz; erişim yalnızca talep edilen sunucu/sistem ile sınırlı ve süreli verilir, çalışma tamamlandığında hesap kapatılır. Üçüncü taraf kullanıcının erişim ihtiyacı sona erdiğinde, bunu BİDB’ye bildirmek ilgili birim yöneticisinin/proje koordinatörünün sorumluluğundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• BİDB’nin hizmet aldığı tedarikçi personelin uzaktan çalışması sırasında yapılan işlemler BİDB sunucularında ekran kaydı alınarak kaydedilir. Diğer birimlerde üçüncü taraf personelin VPN sonrası ilgili sunucuda yaptığı iş ve işlemler proje koordinatörünün sorumluluğundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• VPN bağlantılarına ilişkin kayıtlar (kullanıcı kodu, bağlantı zamanı, süre, kaynak IP adresi, atanan iç IP adresi vb.) tutulur ve 5651 sayılı Kanun ile ilgili mevzuatta öngörülen süreler boyunca bütünlüğü korunarak saklanır. BİDB olağan dışı bağlantıları (eş zamanlı farklı konumlardan oturum, kısa sürede çok sayıda başarısız giriş, beklenmeyen ülkelerden bağlantı vb.) izler; şüpheli durumlarda oturumu sonlandırabilir ve hesabı geçici olarak askıya alabilir. Kayıtlar yalnızca bilgi güvenliği, hizmet sürekliliği ve yasal yükümlülükler amacıyla, KVKK hükümlerine uygun olarak işlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Bu kurallara aykırı kullanımın tespiti halinde BİDB, kullanıcının VPN erişimini uyarı yapmaksızın geçici veya kalıcı olarak kapatabilir. İhlaller, Bilgi Güvenliği İhlal Olayı Yönetimi Esaslarına göre İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi ele alınır; gerekli görülmesi halinde disiplin soruşturması başlatılır veya yasal işlem yapılır, üçüncü taraflar için sözleşme hükümleri uygulanır. VPN hesabının yetkisiz kullanıldığından veya cihazın ele geçirildiğinden şüphelenen kullanıcılar durumu vakit kaybetmeden BİDB’ye bildirmekten sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m8",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 8",
+   "madde_basligi": "4.4. Son Kullanıcı Cihazlarının Kullanımı",
+   "tam_metin": "(1) 4.4. Son Kullanıcı Cihazlarının Kullanımı\n(2) • Kullanıcılara tahsis edilen cihazlar demirbaş/zimmet kayıtları üzerinden envantere alınır ve sahiplik atamaları yapılır. Zimmetli cihazın korunmasından kullanıcı sorumludur.\n(3) • Cihazlar, ilgili teknik grubun bilgisi dışında donanımsal veya yazılımsal olarak değiştirilmez;\n(4) Üniversite dışına çıkarılması gereken durumlarda ilgili birim yöneticisi bilgilendirilir.\n(5) • Cihazlara iş amacı dışında yazılım kurulmaz. Kurulabilecek yazılımlar; mevcut yazılımlara ait güncellemeler ve güvenlik yamaları ile Üniversite tarafından onaylanmış yazılımlarla sınırlıdır.\n(6) • Lisanssız yazılım, kaynağı bilinmeyen yazılım ve lisans koruma mekanizmalarını devre dışı bırakan araçlar kullanılmaz.\n(7) • Fikri mülkiyet haklarına sahip materyaller ile yazılım ürünlerinin kullanımı üzerindeki yasal, düzenleme ve anlaşmalardan kaynaklanan hakların korunması amacıyla işletim sistemleri, ofis uygulamaları ve diğer yazılım ürünleri lisanslı ya da açık kodlu olarak tedarik edilir.\n(8) • Lisanssız veya kopya (korsan) yazılım kurulamaz, kullanılamaz. Lisans anahtarı üretme, kırma (crack) vb. yöntemlerle lisans denetimi atlatılamaz. Lisanslı yazılımlar ve telif hakkı kapsamındaki materyaller, lisans koşullarına aykırı biçimde kopyalanamaz, çoğaltılamaz ve dağıtılamaz.\n(9) • İşletim sistemi ve uygulama güncellemeleri geciktirilmez, merkezî olarak dağıtılan güncellemelerin uygulanması engellenmez.\n(10) • Üniversite tarafından lisanslanan kötü amaçlı yazılım koruma çözümünün kurulu ve etkin tutulması zorunludur. Kullanıcılar tarafından devre dışı bırakılamaz veya kaldırılamaz.\n(11) • Kullanıcılar, cihazlarından ayrılırken oturumlarını kilitler. İş günü sonunda cihazlar kapatılır veya oturum kapatılır.\n(12) • Kişisel cihazlar üzerinde kurumsal bilgi depolanmaz ve işlenmez.\n(13) İlk Yayın Tarihi\n(14) 27.10.2026 Revizyon Tarihi\n(15) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi\n(16) • Kişisel mobil cihazlardan kurumsal e-posta hizmetine erişim, cihazda erişim kodu ve oturum kilidi bulunması koşuluyla yapılabilir. Bu erişim kurumsal veri depolama hakkı doğurmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4.4. Son Kullanıcı Cihazlarının Kullanımı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Kullanıcılara tahsis edilen cihazlar demirbaş/zimmet kayıtları üzerinden envantere alınır ve sahiplik atamaları yapılır. Zimmetli cihazın korunmasından kullanıcı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Cihazlar, ilgili teknik grubun bilgisi dışında donanımsal veya yazılımsal olarak değiştirilmez;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üniversite dışına çıkarılması gereken durumlarda ilgili birim yöneticisi bilgilendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Cihazlara iş amacı dışında yazılım kurulmaz. Kurulabilecek yazılımlar; mevcut yazılımlara ait güncellemeler ve güvenlik yamaları ile Üniversite tarafından onaylanmış yazılımlarla sınırlıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Lisanssız yazılım, kaynağı bilinmeyen yazılım ve lisans koruma mekanizmalarını devre dışı bırakan araçlar kullanılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Fikri mülkiyet haklarına sahip materyaller ile yazılım ürünlerinin kullanımı üzerindeki yasal, düzenleme ve anlaşmalardan kaynaklanan hakların korunması amacıyla işletim sistemleri, ofis uygulamaları ve diğer yazılım ürünleri lisanslı ya da açık kodlu olarak tedarik edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Lisanssız veya kopya (korsan) yazılım kurulamaz, kullanılamaz. Lisans anahtarı üretme, kırma (crack) vb. yöntemlerle lisans denetimi atlatılamaz. Lisanslı yazılımlar ve telif hakkı kapsamındaki materyaller, lisans koşullarına aykırı biçimde kopyalanamaz, çoğaltılamaz ve dağıtılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• İşletim sistemi ve uygulama güncellemeleri geciktirilmez, merkezî olarak dağıtılan güncellemelerin uygulanması engellenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Üniversite tarafından lisanslanan kötü amaçlı yazılım koruma çözümünün kurulu ve etkin tutulması zorunludur. Kullanıcılar tarafından devre dışı bırakılamaz veya kaldırılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Kullanıcılar, cihazlarından ayrılırken oturumlarını kilitler. İş günü sonunda cihazlar kapatılır veya oturum kapatılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Kişisel cihazlar üzerinde kurumsal bilgi depolanmaz ve işlenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "• Kişisel mobil cihazlardan kurumsal e-posta hizmetine erişim, cihazda erişim kodu ve oturum kilidi bulunması koşuluyla yapılabilir. Bu erişim kurumsal veri depolama hakkı doğurmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m9",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 9",
+   "madde_basligi": "4.5. Taşınabilir Bellek Aygıtlarının Kullanımı",
+   "tam_metin": "(1) 4.5. Taşınabilir Bellek Aygıtlarının Kullanımı Taşınabilir bellek aygıtları, veri sızıntısı ve zararlı yazılım bulaşması açısından yüksek risk taşıdığından kullanımı aşağıdaki kurallara tabidir.\n(2) • Taşınabilir bellek aygıtları yalnızca iş amaçlı ve zorunlu hâllerde kullanılır. Kurumsal verilerin merkezî sistemler ve Üniversite tarafından sağlanan paylaşım yöntemleri üzerinden taşınması esastır.\n(3) • Gizlilik derecesi \"Hizmete Özel\" ve üzeri olan bilgilerin taşınabilir bellek aygıtlarına kopyalanması yasaktır. Zorunlu hâllerde bu işlem şifrelenerek yapılır.\n(4) • Kişisel veri içeren dosyalar, ilgili birim yöneticisinin onayı olmaksızın taşınabilir bellek aygıtlarına aktarılmaz.\n(5) • Cihaza bağlanan taşınabilir bellek aygıtları, kullanılmadan önce kötü amaçlı yazılım koruma çözümü ile taranır.\n(6) • Kaynağı bilinmeyen, sahipsiz bulunan veya üçüncü taraflarca hediye/tanıtım amacıyla verilen bellek aygıtları Üniversite tarafından sağlanan cihazlara bağlanmaz.\n(7) • Taşınabilir bellek aygıtları gözetimsiz bırakılmaz, kullanılmadığı zamanlarda görünür olmayan bir alanda (dolap, çekmece vb.) muhafaza edilir.\n(8) • Aygıt üzerindeki kurumsal veriler, kullanım amacı sona erdiğinde geri döndürülemez şekilde silinir.\n(9) • Kurumsal veri içeren bir aygıtın kaybolması veya çalınması hâlinde durum gecikmeksizin BİDB'ye bildirilir.\n(10) • Kullanım ömrü sona eren aygıtlar, içerdiği veriler güvenli şekilde silindikten veya aygıt fiziksel olarak imha edildikten sonra elden çıkarılır.\n(11) İlk Yayın Tarihi\n(12) 27.10.2026 Revizyon Tarihi\n(13) - HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi\n(14) 4.6. Yazıcı veya Fotokopi Makinesi Kullanımı\n(15) • Yazıcı ve fotokopi cihazları iş amaçlı kullanılır, kişisel amaçlı toplu çıktı alınmaz.\n(16) • Gizlilik derecesi \"Hizmete Özel\" ve üzeri olan belgeler yazdırıldıktan sonra cihaz üzerinde bekletilmez. Yazdırma işleminin hemen ardından alınır.\n(17) • Yazıcı ve fotokopi cihazlarının üzerinde, yakınında veya çevresindeki atık kutularında gizlilik dereceli belge, çıktı veya taslak bırakılmaz.\n(18) • Gizlilik dereceli belgelerin imhası, evrak imha makinesi kullanılarak yapılır.\n(19) • Tarama işlevi kullanılarak oluşturulan belgeler, cihaz belleğinde veya paylaşımlı dizinlerde gereksiz süreyle bırakılmaz.\n(20) • Kullanıcılar çalışma alanlarını terk ederken, gizlilik dereceli belgeleri masa üzerinde açıkta bırakmaz. Bu kategorideki belgeler kilitli dolap veya çekmecelerde muhafaza edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4.5. Taşınabilir Bellek Aygıtlarının Kullanımı Taşınabilir bellek aygıtları, veri sızıntısı ve zararlı yazılım bulaşması açısından yüksek risk taşıdığından kullanımı aşağıdaki kurallara tabidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Taşınabilir bellek aygıtları yalnızca iş amaçlı ve zorunlu hâllerde kullanılır. Kurumsal verilerin merkezî sistemler ve Üniversite tarafından sağlanan paylaşım yöntemleri üzerinden taşınması esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Gizlilik derecesi \"Hizmete Özel\" ve üzeri olan bilgilerin taşınabilir bellek aygıtlarına kopyalanması yasaktır. Zorunlu hâllerde bu işlem şifrelenerek yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Kişisel veri içeren dosyalar, ilgili birim yöneticisinin onayı olmaksızın taşınabilir bellek aygıtlarına aktarılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Cihaza bağlanan taşınabilir bellek aygıtları, kullanılmadan önce kötü amaçlı yazılım koruma çözümü ile taranır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Kaynağı bilinmeyen, sahipsiz bulunan veya üçüncü taraflarca hediye/tanıtım amacıyla verilen bellek aygıtları Üniversite tarafından sağlanan cihazlara bağlanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Taşınabilir bellek aygıtları gözetimsiz bırakılmaz, kullanılmadığı zamanlarda görünür olmayan bir alanda (dolap, çekmece vb.) muhafaza edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Aygıt üzerindeki kurumsal veriler, kullanım amacı sona erdiğinde geri döndürülemez şekilde silinir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• Kurumsal veri içeren bir aygıtın kaybolması veya çalınması hâlinde durum gecikmeksizin BİDB'ye bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Kullanım ömrü sona eren aygıtlar, içerdiği veriler güvenli şekilde silindikten veya aygıt fiziksel olarak imha edildikten sonra elden çıkarılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "İlk Yayın Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "27.10.2026 Revizyon Tarihi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "- HAZIRLAYAN ONAYLAYAN Sayfa No BİDB Bilgi Güvenliği Birimi BGYS Üst Yönetim Temsilcisi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "4.6. Yazıcı veya Fotokopi Makinesi Kullanımı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "• Yazıcı ve fotokopi cihazları iş amaçlı kullanılır, kişisel amaçlı toplu çıktı alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "• Gizlilik derecesi \"Hizmete Özel\" ve üzeri olan belgeler yazdırıldıktan sonra cihaz üzerinde bekletilmez. Yazdırma işleminin hemen ardından alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "• Yazıcı ve fotokopi cihazlarının üzerinde, yakınında veya çevresindeki atık kutularında gizlilik dereceli belge, çıktı veya taslak bırakılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "• Gizlilik dereceli belgelerin imhası, evrak imha makinesi kullanılarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "• Tarama işlevi kullanılarak oluşturulan belgeler, cihaz belleğinde veya paylaşımlı dizinlerde gereksiz süreyle bırakılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "• Kullanıcılar çalışma alanlarını terk ederken, gizlilik dereceli belgeleri masa üzerinde açıkta bırakmaz. Bu kategorideki belgeler kilitli dolap veya çekmecelerde muhafaza edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kabul_edilebilir_kullanim_politikasi_m10",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 10",
+   "madde_basligi": "5. GÖZDEN GEÇİRME VE GÜNCELLEME",
+   "tam_metin": "(1) 5. GÖZDEN GEÇİRME VE GÜNCELLEME Bu politika, yılda en az bir kez gözden geçirilir.\n(2) 6. İLGİLİ DOKÜMANLAR İlgili dokümanların en güncel versiyonlarına (ayrıca bilgi verilmediği sürece) http://security.cc.metu.edu.tr adresinde “Belgeler” bağlantısından ulaşmak mümkündür.\n(3) • ISO/IEC 27001 Standardı\n(4) • ISO/IEC 27002 Standardı\n(5) • Bilgi Güvenliği İhlal Olayı Yönetimi Esasları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5. GÖZDEN GEÇİRME VE GÜNCELLEME Bu politika, yılda en az bir kez gözden geçirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "6. İLGİLİ DOKÜMANLAR İlgili dokümanların en güncel versiyonlarına (ayrıca bilgi verilmediği sürece) http://security.cc.metu.edu.tr adresinde “Belgeler” bağlantısından ulaşmak mümkündür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• ISO/IEC 27001 Standardı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• ISO/IEC 27002 Standardı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Bilgi Güvenliği İhlal Olayı Yönetimi Esasları",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

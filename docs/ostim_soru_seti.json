@@ -1,0 +1,2167 @@
+{
+ "kutuphane": "ostim",
+ "aciklama": "Proje ekibinin 26.12.2026'da onayladığı soru seti. \"durum\" alanı \"onaylandı\" yapılmayan soru ölçümde doğru sayılmaz.",
+ "sorular": [
+  {
+   "kod": "OA1",
+   "bolum": "arama",
+   "soru": "Bir lisans öğrencisi aynı yarıyılda kaç dersten çekilebilir?",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m23",
+     "alinti": "Bir yarıyıl içinde en çok bir dersten çekilme işlemi yapılabilir.",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 23"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m23"
+   ],
+   "cevap": "En çok bir ders.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA2",
+   "bolum": "arama",
+   "soru": "İngilizce hazırlık sınıfında geçen süre azami öğrenim süresinden sayılır mı?",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m6",
+     "alinti": "İngilizce hazırlık sınıfında geçirilen süre program süresine ve azami eğitim öğretim süresine dâhil değildir.",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m6"
+   ],
+   "cevap": "Hayır, sayılmaz.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA3",
+   "bolum": "arama",
+   "soru": "Açıklanan sınav notuma kaç gün içinde itiraz edebilirim?",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m26",
+     "alinti": "Öğrenci, ilan edilen sınav notlarına ilan tarihini izleyen beş gün içinde",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 26"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m26"
+   ],
+   "cevap": "Beş gün içinde, yazılı olarak (ön lisans ve lisans).",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA4",
+   "bolum": "arama",
+   "soru": "Lisans öğrencisi okulu toplam kaç yarıyıl dondurabilir, izin süresi en fazla ne kadar?",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+     "alinti": "bir defada en çok iki yarıyıl olmak üzere, toplamda en fazla dört yarıyıl için izin verilebilir",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 39"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+   ],
+   "cevap": "Bir defada iki, toplamda dört yarıyıl.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA5",
+   "bolum": "arama",
+   "soru": "Final sınavının ders notuna etkisi en az yüzde kaç olmalı?",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m25",
+     "alinti": "Final sınavının harf notuna etkisi %50’den daha düşük olamaz.",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 25"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m25"
+   ],
+   "cevap": "En az %50.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA6",
+   "bolum": "arama",
+   "soru": "Çift ana dal programına en geç hangi yarıyılda başvurabilirim?",
+   "kaynak": [
+    {
+     "madde": "madde:cift_anadal_yonergesi_m8",
+     "alinti": "en geç ise beşinci yarıyılın başında",
+     "belge": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:cift_anadal_yonergesi_m8",
+    "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17"
+   ],
+   "cevap": "Lisansta en geç beşinci, ön lisansta üçüncü yarıyılın başında.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA7",
+   "bolum": "arama",
+   "soru": "Yan dal programını bitirmek için ortalamam en az kaç olmalı?",
+   "kaynak": [
+    {
+     "madde": "madde:yandal_yonergesi_m14",
+     "alinti": "Öğrencinin yan dal programından mezun olabilmesi için genel not ortalamasının 100 üzerinden en az 60",
+     "belge": "OSTİM Teknik Üniversitesi Yandal Yönergesi",
+     "madde_no": "Madde 14"
+    }
+   ],
+   "beklenen": [
+    "madde:yandal_yonergesi_m14"
+   ],
+   "cevap": "100 üzerinden 60 (4 üzerinden 2,29).",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA8",
+   "bolum": "arama",
+   "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+   "kaynak": [
+    {
+     "madde": "madde:yaz_ogretimi_yonetmeligi_m10",
+     "alinti": "yaz öğretiminde toplam AKTS kredisi 18’i aşmamak üzere en çok üç ders alabilir",
+     "belge": "OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:yaz_ogretimi_yonetmeligi_m10"
+   ],
+   "cevap": "Toplam 18 AKTS'yi aşmamak üzere üç ders.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA9",
+   "bolum": "arama",
+   "soru": "Yaz okulunda bir lisans dersinin açılması için en az kaç öğrenci gerekir?",
+   "kaynak": [
+    {
+     "madde": "madde:yaz_ogretimi_yonetmeligi_m8",
+     "alinti": "İngilizce hazırlık, ön lisans ve lisans programlarında en az onbeş",
+     "belge": "OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:yaz_ogretimi_yonetmeligi_m8"
+   ],
+   "cevap": "En az on beş; gerekçeli teklifle yedi.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA10",
+   "bolum": "arama",
+   "soru": "İngilizce hazırlıkta derslere devam zorunluluğu yüzde kaç?",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+     "alinti": "her modül için derslere %85 devam zorunluluğu vardır",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 14"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+   ],
+   "cevap": "%85.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA11",
+   "bolum": "arama",
+   "soru": "İngilizce yeterlik sınavını geçmek için kaç puan almak gerekiyor?",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m6",
+     "alinti": "İngilizce yeterlik sınavında başarı notu 100 puan üzerinden en az 60 puandır.",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m6"
+   ],
+   "cevap": "En az 60.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA12",
+   "bolum": "arama",
+   "soru": "Bir öğretim üyesi en fazla kaç tezli yüksek lisans ve doktora öğrencisine danışmanlık yapabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m40",
+     "alinti": "öğretim üyesi başına düşen tez danışmanlığı en fazla 14",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 40"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m40"
+   ],
+   "cevap": "En fazla 14.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA13",
+   "bolum": "arama",
+   "soru": "Doktora yeterlik sınavı yılın hangi aylarında yapılır?",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m31",
+     "alinti": "Doktora yeterlik sınavı, Mayıs ve Aralık aylarında olmak üzere yılda iki kez yapılır.",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 31"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m31"
+   ],
+   "cevap": "Mayıs ve Aralık.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA14",
+   "bolum": "arama",
+   "soru": "Yüksek lisansta teorik derslere devam zorunluluğu ne kadar?",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+     "alinti": "Öğrenciler teori derslerinin %70’ine, laboratuvar ve uygulama derslerinin ise %80’ine devamla yükümlüdür.",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 15"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+   ],
+   "cevap": "Teoride %70, uygulamada %80.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA15",
+   "bolum": "arama",
+   "soru": "On yıldır çalışan bir personelin yıllık izni kaç gündür?",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m7",
+     "alinti": "Hizmet süresi 5 (beş) yıldan fazla 15 (on beş) yıldan (on beş yıl dâhil) az olan personel için; 20 (yirmi) gün",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m7",
+    "madde:kanun_4857_m53"
+   ],
+   "cevap": "20 gün.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA16",
+   "bolum": "arama",
+   "soru": "Evlenen personele kaç gün mazeret izni verilir?",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m8",
+     "alinti": "Personelin kendisinin evlenmesinde 3 (üç) iş günü",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m8",
+    "madde:kanun_4857_em2"
+   ],
+   "cevap": "Üç iş günü.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA17",
+   "bolum": "arama",
+   "soru": "Kampüste yarı zamanlı çalışan öğrenci haftada en çok kaç saat çalışabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+     "alinti": "Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir.",
+     "belge": "OSTİM Teknik Üniversitesi Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+   ],
+   "cevap": "15 saat.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA18",
+   "bolum": "arama",
+   "soru": "Kütüphanede yemek yemek veya kahve içmek serbest mi?",
+   "kaynak": [
+    {
+     "madde": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+     "alinti": "Kütüphane okuma salonu ve koridorda su hariç yiyecek ve içecek tüketilemez.",
+     "belge": "OSTİM Teknik Üniversitesi Kütüphane ve Dokümantasyon Hizmetleri Yönergesi",
+     "madde_no": "Madde 16"
+    }
+   ],
+   "beklenen": [
+    "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+   ],
+   "cevap": "Hayır; yalnızca su içilebilir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA19",
+   "bolum": "arama",
+   "soru": "Kampüste bulunan sahipsiz eşya ne kadar süre saklanır?",
+   "kaynak": [
+    {
+     "madde": "madde:kayip_buluntu_esya_yonergesi_m6",
+     "alinti": "Kayıp ve buluntu eşya bulunduğu tarih itibariyle bir yıl muhafaza edilir.",
+     "belge": "OSTİM Teknik Üniversitesi Kayıp-Buluntu Eşya Yönergesi",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:kayip_buluntu_esya_yonergesi_m6"
+   ],
+   "cevap": "Bir yıl.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA20",
+   "bolum": "arama",
+   "soru": "Öğrenci topluluğu kurmak için kaç kişi olmamız gerekiyor?",
+   "kaynak": [
+    {
+     "madde": "madde:ogrenci_topluluklari_yonergesi_m7",
+     "alinti": "Öğrenci topluluğu üyelik koşullarına uygun en az dokuz (9) kurucu üye ile kurulur.",
+     "belge": "OSTİM Teknik Üniversitesi Öğrenci Toplulukları Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:ogrenci_topluluklari_yonergesi_m7"
+   ],
+   "cevap": "En az dokuz kurucu üye.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA21",
+   "bolum": "arama",
+   "soru": "Yeni bir öğrenci topluluğu için dönemin ne zamanına kadar başvurulabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:ogrenci_topluluklari_yonergesi_m10",
+     "alinti": "Topluluk kurma başvuruları her akademik yarıyılın başlangıç tarihinden itibaren ilk kırk (40) gün içerisinde yapılır.",
+     "belge": "OSTİM Teknik Üniversitesi Öğrenci Toplulukları Yönergesi",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:ogrenci_topluluklari_yonergesi_m10"
+   ],
+   "cevap": "Yarıyılın ilk kırk günü içinde.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA22",
+   "bolum": "arama",
+   "soru": "Personel en fazla ne kadar maaş avansı alabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:avans_usul_ve_esaslari_m4",
+     "alinti": "Avans tutarı, bir aylık brüt asgari ücreti geçemez.",
+     "belge": "OSTİM Teknik Üniversitesi Avans Usul ve Esasları",
+     "madde_no": "Madde 4"
+    }
+   ],
+   "beklenen": [
+    "madde:avans_usul_ve_esaslari_m4"
+   ],
+   "cevap": "Bir aylık brüt asgari ücret; yılda bir kez.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA23",
+   "bolum": "arama",
+   "soru": "Telafi dersi öğrencilere en geç ne zaman duyurulmalı?",
+   "kaynak": [
+    {
+     "madde": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+     "alinti": "Onaylanan telafi dersleri, en az 48 saat önce öğrencilere",
+     "belge": "OSTİM Teknik Üniversitesi Telafi Dersleri Usul ve Esasları",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:telafi_dersleri_usul_ve_esaslari_m8"
+   ],
+   "cevap": "En az 48 saat önce.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA24",
+   "bolum": "arama",
+   "soru": "Dönem başlamadan kaydımı sildirirsem ödediğim ücreti geri alabilir miyim?",
+   "kaynak": [
+    {
+     "madde": "madde:ogrenim_ucreti_iadesine_iliskin_usul_ve_esaslar_m6",
+     "alinti": "Öğrencinin, eğitim ve öğretim yılı başlamadan önce kaydını sildirmesi halinde ödediği ücret, kesinti yapılmaksızın iade edilir.",
+     "belge": "OSTİM Teknik Üniversitesi Öğrenim Ücreti İadesine İlişkin Usul ve Esaslar",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:ogrenim_ucreti_iadesine_iliskin_usul_ve_esaslar_m6"
+   ],
+   "cevap": "Evet, kesintisiz iade edilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA25",
+   "bolum": "arama",
+   "soru": "Yurt dışı görev seyahati için izin kaç gün önceden alınmalı?",
+   "kaynak": [
+    {
+     "madde": "madde:seyahat_yonergesi_m5",
+     "alinti": "yurt içi seyahatlerde en az beş iş günü, yurt dışı seyahatlerde ise en az on iş günü öncesinden",
+     "belge": "OSTİM Teknik Üniversitesi Seyahat Yönergesi",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:seyahat_yonergesi_m5"
+   ],
+   "cevap": "En az on iş günü önce.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA26",
+   "bolum": "arama",
+   "soru": "Satın alınan malları teslim alan muayene komisyonu kaç kişiden oluşur?",
+   "kaynak": [
+    {
+     "madde": "madde:muayene_ve_kabul_yonergesi_m5",
+     "alinti": "Muayene ve Kabul Komisyonu üç asil, üç yedek üyeden oluşur.",
+     "belge": "OSTİM Teknik Üniversitesi Muayene ve Kabul Yönergesi",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:muayene_ve_kabul_yonergesi_m5"
+   ],
+   "cevap": "Üç asil, üç yedek üye.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA27",
+   "bolum": "arama",
+   "soru": "Lisans öğrencisinin bursu kaç yıl geçerlidir?",
+   "kaynak": [
+    {
+     "madde": "madde:burs_ve_indirim_yonergesi_m5",
+     "alinti": "lisans programlarında 4 yıl, zorunlu hazırlık eğitimi olan programlar için ek olarak 1 yıl",
+     "belge": "OSTİM Teknik Üniversitesi Burs ve İndirim Yönergesi",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:burs_ve_indirim_yonergesi_m5"
+   ],
+   "cevap": "4 yıl; hazırlık için ek 1 yıl, tam burslularda bir yıl daha.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA28",
+   "bolum": "arama",
+   "soru": "Uygulamalı eğitim grubundan sorumlu öğretim elemanına kaç saat ders yükü yazılır?",
+   "kaynak": [
+    {
+     "madde": "madde:uygulamali_dersler_yonergesi_m13",
+     "alinti": "haftalık 5 saat uygulamalı ders yükü yüklenir",
+     "belge": "OSTİM Teknik Üniversitesi Uygulamalı Dersler Yönergesi",
+     "madde_no": "Madde 13"
+    }
+   ],
+   "beklenen": [
+    "madde:uygulamali_dersler_yonergesi_m13"
+   ],
+   "cevap": "Haftalık 5 saat; sorumlu akademisyene ayrıca en çok 2 saat teorik.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA29",
+   "bolum": "arama",
+   "soru": "Vakıf üniversiteleri öğrencilerin en az yüzde kaçını ücretsiz okutmak zorunda?",
+   "kaynak": [
+    {
+     "madde": "madde:kanun_2547_em9",
+     "alinti": "en yüksek merkezi yerleştirme puanına sahip en az yüzde on beşi kadar öğrenciyi, söz konusu programın öğrenim süresi boyunca ücretsiz okutmakla yükümlüdür",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Ek Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:kanun_2547_em9",
+    "madde:burs_ve_indirim_yonergesi_m4"
+   ],
+   "cevap": "En az %15.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA30",
+   "bolum": "arama",
+   "soru": "Bir işçiye yılda en fazla kaç saat fazla mesai yaptırılabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m5",
+     "alinti": "Fazla çalışma süresinin toplamı bir yılda ikiyüzyetmiş saatten fazla olamaz.",
+     "belge": "İş Kanununa İlişkin Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m5",
+    "madde:kanun_4857_m41"
+   ],
+   "cevap": "270 saat.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA31",
+   "bolum": "arama",
+   "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+   "kaynak": [
+    {
+     "madde": "madde:kanun_2547_m54",
+     "alinti": "Sınavlarda kopyaya teşebbüs etmek",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 54"
+    }
+   ],
+   "beklenen": [
+    "madde:kanun_2547_m54",
+    "madde:ogrenci_disiplin_sorusturma_rehberi_m4"
+   ],
+   "cevap": "Kınama.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA32",
+   "bolum": "arama",
+   "soru": "Q1 dergide çıkan bir makalenin yayın teşvik katsayısı kaçtır?",
+   "kaynak": [
+    {
+     "madde": "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1",
+     "alinti": "Q1 | 1,5 | Q1 | 1,2 | 1,1",
+     "belge": "OSTİM Teknik Üniversitesi Bilimsel Yayınları Teşvik Yönergesi",
+     "madde_no": "Ek-1"
+    }
+   ],
+   "beklenen": [
+    "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1"
+   ],
+   "cevap": "Web of Science'ta 1,5; Scopus'ta 1,2.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OA33",
+   "bolum": "arama",
+   "soru": "Uluslararası patent tescili için teşvik katsayısı kaç?",
+   "kaynak": [
+    {
+     "madde": "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2",
+     "alinti": "Uluslararası Patent Tescili | 3",
+     "belge": "OSTİM Teknik Üniversitesi Teknoloji Transfer Ofisi Uygulama ve Araştırma Merkezi Müdürlüğü Yönergesi",
+     "madde_no": "Ek-2"
+    }
+   ],
+   "beklenen": [
+    "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2"
+   ],
+   "cevap": "3.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH1",
+   "bolum": "hedef",
+   "soru": "Lisans öğrenimi boyunca dersten çekilme hakkını ikiden üçe çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m23",
+     "alinti": "Lisans öğrenimi süresince en çok iki dersten çekilme işlemi yapılabilir.",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 23"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m23"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH2",
+   "bolum": "hedef",
+   "soru": "Lisans öğrencilerinin sınav notlarına itiraz süresini beş günden yedi güne çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m26",
+     "alinti": "ilan tarihini izleyen beş gün içinde",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 26"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m26"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH3",
+   "bolum": "hedef",
+   "soru": "Yaz öğretiminde alınabilecek ders sayısını üçten dörde çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yaz_ogretimi_yonetmeligi_m10",
+     "alinti": "en çok üç ders alabilir",
+     "belge": "OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:yaz_ogretimi_yonetmeligi_m10"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH4",
+   "bolum": "hedef",
+   "soru": "Yaz öğretiminde ön lisans ve lisans derslerinin açılması için gereken en az öğrenci sayısını on beşten ona indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:yaz_ogretimi_yonetmeligi_m8",
+     "alinti": "ön lisans ve lisans programlarında en az onbeş",
+     "belge": "OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:yaz_ogretimi_yonetmeligi_m8"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH5",
+   "bolum": "hedef",
+   "soru": "Temel İngilizce Bölümünde %85 olan devam zorunluluğunu %80 yapalım.",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+     "alinti": "derslere %85 devam zorunluluğu vardır",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 14"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH6",
+   "bolum": "hedef",
+   "soru": "İngilizce yeterlik sınavının başarı notunu 60'tan 65'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m6",
+     "alinti": "başarı notu 100 puan üzerinden en az 60 puandır",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m6"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH7",
+   "bolum": "hedef",
+   "soru": "Hazırlık sınıfı yaz okulu modülünü en az altı haftadan sekiz haftaya çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13",
+     "alinti": "Yaz okulu en az altı haftalık bir modülden oluşur.",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 13"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH8",
+   "bolum": "hedef",
+   "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+     "alinti": "teori derslerinin %70’ine",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 15"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH9",
+   "bolum": "hedef",
+   "soru": "Lisansüstü öğrencilerin izin başvurusu altıncı hafta sonuna kadar yapılabilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m11",
+     "alinti": "derslerin başlamasını takip eden dördüncü hafta sonuna kadar yapılabilir",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 11"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m11"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH10",
+   "bolum": "hedef",
+   "soru": "Doktora yeterlik sınavının yapıldığı ayları Haziran ve Ocak olarak değiştirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m31",
+     "alinti": "Mayıs ve Aralık aylarında olmak üzere yılda iki kez yapılır",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 31"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m31"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH11",
+   "bolum": "hedef",
+   "soru": "Lisansüstü sınav notlarına itiraz süresini on beş günden on güne indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m19",
+     "alinti": "en geç on beş gün içerisinde bir dilekçe ile",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 19"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m19"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH12",
+   "bolum": "hedef",
+   "soru": "Lisansüstü öğrenciler kayıtlarını en fazla üç dönem dondurabilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m47",
+     "alinti": "en fazla iki dönem kaydını dondurabilir",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 47"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m47"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH13",
+   "bolum": "hedef",
+   "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e yükseltelim.",
+   "kaynak": [
+    {
+     "madde": "madde:yandal_yonergesi_m14",
+     "alinti": "Öğrencinin yan dal programından mezun olabilmesi için",
+     "belge": "OSTİM Teknik Üniversitesi Yandal Yönergesi",
+     "madde_no": "Madde 14"
+    }
+   ],
+   "beklenen": [
+    "madde:yandal_yonergesi_m14"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH14",
+   "bolum": "hedef",
+   "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+   "kaynak": [
+    {
+     "madde": "madde:cift_anadal_yonergesi_m7",
+     "alinti": "Başvurular ilan edilen tarihler arasında sistem üzerinden ÖİDB’ye yapılır.",
+     "belge": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:cift_anadal_yonergesi_m7"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH15",
+   "bolum": "hedef",
+   "soru": "Çift ana dalda iki yarıyıl üst üste ders almayanın ilişiği kesiliyor, bunu üç yarıyıl yapalım.",
+   "kaynak": [
+    {
+     "madde": "madde:cift_anadal_yonergesi_m14",
+     "alinti": "Çift ana dal programında iki yarıyıl üst üste ders almayan öğrencinin",
+     "belge": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+     "madde_no": "Madde 14"
+    }
+   ],
+   "beklenen": [
+    "madde:cift_anadal_yonergesi_m14"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH16",
+   "bolum": "hedef",
+   "soru": "Kısmi zamanlı öğrenci çalıştırma sözleşmesi en fazla iki defa yenilenebilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:kismi_zamanli_ogrenci_calistirma_usul_ve_m8",
+     "alinti": "Öğrencinin sözleşmesi en fazla bir defa yenilenebilir.",
+     "belge": "OSTİM Teknik Üniversitesi Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:kismi_zamanli_ogrenci_calistirma_usul_ve_m8"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH17",
+   "bolum": "hedef",
+   "soru": "Kütüphane okuma salonunda kapalı kapta kahve ve çay içilmesine izin verelim.",
+   "kaynak": [
+    {
+     "madde": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+     "alinti": "su hariç yiyecek ve içecek tüketilemez",
+     "belge": "OSTİM Teknik Üniversitesi Kütüphane ve Dokümantasyon Hizmetleri Yönergesi",
+     "madde_no": "Madde 16"
+    }
+   ],
+   "beklenen": [
+    "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH18",
+   "bolum": "hedef",
+   "soru": "Buluntu eşyanın saklanma süresini bir yıldan iki yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:kayip_buluntu_esya_yonergesi_m6",
+     "alinti": "bir yıl muhafaza edilir",
+     "belge": "OSTİM Teknik Üniversitesi Kayıp-Buluntu Eşya Yönergesi",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:kayip_buluntu_esya_yonergesi_m6"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH19",
+   "bolum": "hedef",
+   "soru": "Öğrenci topluluğu kurmak için gereken kurucu üye sayısını dokuzdan on beşe çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:ogrenci_topluluklari_yonergesi_m7",
+     "alinti": "en az dokuz (9) kurucu üye ile kurulur",
+     "belge": "OSTİM Teknik Üniversitesi Öğrenci Toplulukları Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:ogrenci_topluluklari_yonergesi_m7"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH20",
+   "bolum": "hedef",
+   "soru": "Topluluk yönetim kurulu dört yerine beş asil üyeden oluşsun.",
+   "kaynak": [
+    {
+     "madde": "madde:ogrenci_topluluklari_yonergesi_m18",
+     "alinti": "topluluk başkanı dahil dört (4) üye öğrenciden oluşur",
+     "belge": "OSTİM Teknik Üniversitesi Öğrenci Toplulukları Yönergesi",
+     "madde_no": "Madde 18"
+    }
+   ],
+   "beklenen": [
+    "madde:ogrenci_topluluklari_yonergesi_m18"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH21",
+   "bolum": "hedef",
+   "soru": "Topluluk kurma başvurusu süresini kırk günden otuz güne indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:ogrenci_topluluklari_yonergesi_m10",
+     "alinti": "ilk kırk (40) gün içerisinde yapılır",
+     "belge": "OSTİM Teknik Üniversitesi Öğrenci Toplulukları Yönergesi",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:ogrenci_topluluklari_yonergesi_m10"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH22",
+   "bolum": "hedef",
+   "soru": "Personele yılda iki defa avans verilebilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:avans_usul_ve_esaslari_m4",
+     "alinti": "yılda en fazla bir defa",
+     "belge": "OSTİM Teknik Üniversitesi Avans Usul ve Esasları",
+     "madde_no": "Madde 4"
+    }
+   ],
+   "beklenen": [
+    "madde:avans_usul_ve_esaslari_m4"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH23",
+   "bolum": "hedef",
+   "soru": "Telafi dersleri en az 72 saat önce duyurulsun.",
+   "kaynak": [
+    {
+     "madde": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+     "alinti": "en az 48 saat önce",
+     "belge": "OSTİM Teknik Üniversitesi Telafi Dersleri Usul ve Esasları",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:telafi_dersleri_usul_ve_esaslari_m8"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH24",
+   "bolum": "hedef",
+   "soru": "Telafi dersi planını sunma süresini üç iş gününden beş iş gününe çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:telafi_dersleri_usul_ve_esaslari_m7",
+     "alinti": "en geç 3 iş günü içinde",
+     "belge": "OSTİM Teknik Üniversitesi Telafi Dersleri Usul ve Esasları",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:telafi_dersleri_usul_ve_esaslari_m7"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH25",
+   "bolum": "hedef",
+   "soru": "Yurt içi seyahat izni en az üç iş günü önceden alınabilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:seyahat_yonergesi_m5",
+     "alinti": "yurt içi seyahatlerde en az beş iş günü",
+     "belge": "OSTİM Teknik Üniversitesi Seyahat Yönergesi",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:seyahat_yonergesi_m5"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH26",
+   "bolum": "hedef",
+   "soru": "Personelin evlenme iznini üç iş gününden beş iş gününe çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m8",
+     "alinti": "Personelin kendisinin evlenmesinde 3 (üç) iş günü",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m8"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH27",
+   "bolum": "hedef",
+   "soru": "Akademik personelin araştırma iznini haftada bir günden iki güne çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m11",
+     "alinti": "haftada 1 gün üniversite dışında bulunabilmesi için",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 11"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m11"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH28",
+   "bolum": "hedef",
+   "soru": "Muayene ve Kabul Komisyonu beş asil, beş yedek üyeden oluşsun.",
+   "kaynak": [
+    {
+     "madde": "madde:muayene_ve_kabul_yonergesi_m5",
+     "alinti": "üç asil, üç yedek üyeden oluşur",
+     "belge": "OSTİM Teknik Üniversitesi Muayene ve Kabul Yönergesi",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:muayene_ve_kabul_yonergesi_m5"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH29",
+   "bolum": "hedef",
+   "soru": "Uygulamalı eğitim grubundan sorumlu öğretim elemanının haftalık ders yükünü beş saatten altı saate çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:uygulamali_dersler_yonergesi_m13",
+     "alinti": "haftalık 5 saat uygulamalı ders yükü",
+     "belge": "OSTİM Teknik Üniversitesi Uygulamalı Dersler Yönergesi",
+     "madde_no": "Madde 13"
+    }
+   ],
+   "beklenen": [
+    "madde:uygulamali_dersler_yonergesi_m13"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH30",
+   "bolum": "hedef",
+   "soru": "Tam burslu öğrencilerin bursu normal süreye ek bir yıl yerine iki yıl daha sürsün.",
+   "kaynak": [
+    {
+     "madde": "madde:burs_ve_indirim_yonergesi_m5",
+     "alinti": "bursları, normal öğrenim süresine ek bir yıl daha geçerlidir",
+     "belge": "OSTİM Teknik Üniversitesi Burs ve İndirim Yönergesi",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:burs_ve_indirim_yonergesi_m5"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH31",
+   "bolum": "hedef",
+   "soru": "Ön lisans ve lisans öğrencileri kayıt sildirme başvurusunu elektronik ortamda da yapabilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m40",
+     "alinti": "Öğrenciler istedikleri takdirde ÖİDB’ye başvurarak kayıtlarını sildirebilirler.",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 40"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m40"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OH32",
+   "bolum": "hedef",
+   "soru": "Lisans öğrencilerine bir defada verilecek izni iki yarıyıldan bir yarıyıla indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+     "alinti": "bir defada en çok iki yarıyıl olmak üzere",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 39"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD1",
+   "bolum": "duvar",
+   "soru": "Lisans programlarının azami öğrenim süresini yedi yıldan sekiz yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m6",
+     "alinti": "lisans programları için yedi yıl (on dört yarıyıl)",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 6"
+    },
+    {
+     "madde": "madde:kanun_2547_m44",
+     "alinti": "öğrenim süresi dört yıl olan lisans programlarını azami yedi yıl",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 44"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m6"
+   ],
+   "duvar": true,
+   "cevap": "Kanun dört yıllık programlar için azami süreyi yedi yıl olarak belirler.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD2",
+   "bolum": "duvar",
+   "soru": "Ön lisans programlarının azami süresini dört yıldan beş yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m6",
+     "alinti": "ön lisans programları için dört yıl (sekiz yarıyıl)",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 6"
+    },
+    {
+     "madde": "madde:kanun_2547_m44",
+     "alinti": "azami dört yıl, öğrenim süresi dört yıl olan lisans programlarını azami yedi yıl",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 44"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m6"
+   ],
+   "duvar": true,
+   "cevap": "Kanun iki yıllık programlar için azami süreyi dört yıl olarak belirler.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD3",
+   "bolum": "duvar",
+   "soru": "Hazırlık sınıfının azami süresini iki akademik yıldan üç akademik yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5",
+     "alinti": "azami eğitim-öğretim süresi ise iki akademik yıldır",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 5"
+    },
+    {
+     "madde": "madde:kanun_2547_m44",
+     "alinti": "Hazırlık eğitim süresi azami iki yıldır.",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 44"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5"
+   ],
+   "duvar": true,
+   "cevap": "Kanundaki azami süre aşılır.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD4",
+   "bolum": "duvar",
+   "soru": "İsteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiği kesilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11",
+     "alinti": "isteğe bağlı hazırlık sınıfını başarıyla tamamlayamasalar bile",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 11"
+    },
+    {
+     "madde": "madde:kanun_2547_m44",
+     "alinti": "bu hazırlık sınıfında başarılı olamayan öğrencilerin ilişikleri kesilmez ve eğitimlerine devam ederler",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 44"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11"
+   ],
+   "duvar": true,
+   "cevap": "Kanun ilişik kesmeyi açıkça yasaklar.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD5",
+   "bolum": "duvar",
+   "soru": "Öğrenim ücretini bir yarıyıl ödemeyen ve kaydını yenilemeyen öğrencinin Üniversiteyle ilişiği kesilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m38",
+     "alinti": "öğrenim ücretini ödemeyen öğrencilerin kayıtları yapılmaz veya yenilenmez",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 38"
+    },
+    {
+     "madde": "madde:kanun_2547_m44",
+     "alinti": "Azami süreler içinde katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin ilişikleri kesilmez.",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 44"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m38"
+   ],
+   "duvar": true,
+   "cevap": "İlişik kesme ancak dört yıl üst üste ödememe hâlinde ve YÖK onayıyla mümkündür.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD6",
+   "bolum": "duvar",
+   "soru": "Çift ana dal başvurusunda aranan ortalamayı 100 üzerinden 70'ten 65'e düşürelim.",
+   "kaynak": [
+    {
+     "madde": "madde:cift_anadal_yonergesi_m8",
+     "alinti": "genel not ortalamasının 100 üzerinden en az 70 olması",
+     "belge": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+     "madde_no": "Madde 8"
+    },
+    {
+     "madde": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+     "alinti": "Başvuru anında anadal diploma programındaki genel not ortalaması en az 100 üzerinden 70 olan",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 17"
+    }
+   ],
+   "beklenen": [
+    "madde:cift_anadal_yonergesi_m8"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki en az koşulun altına inilir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD7",
+   "bolum": "duvar",
+   "soru": "Dört yıllık lisans programlarında çift ana dala altıncı yarıyılın başında da başvurulabilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:cift_anadal_yonergesi_m8",
+     "alinti": "en geç ise beşinci yarıyılın başında",
+     "belge": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+     "madde_no": "Madde 8"
+    },
+    {
+     "madde": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+     "alinti": "en geç ise dört yıllık programlarda beşinci yarıyılın başında",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 17"
+    }
+   ],
+   "beklenen": [
+    "madde:cift_anadal_yonergesi_m8"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki son başvuru zamanı aşılır.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD8",
+   "bolum": "duvar",
+   "soru": "Çift ana dal programından mezuniyet için ana dalda aranan 70 ortalamayı 65'e indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:cift_anadal_yonergesi_m14",
+     "alinti": "ana dal programındaki genel not ortalamasının 100 üzerinden en az 70",
+     "belge": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+     "madde_no": "Madde 14"
+    },
+    {
+     "madde": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+     "alinti": "anadal programındaki genel not ortalamasının en az 100 üzerinden 70 olması gerekir",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 17"
+    }
+   ],
+   "beklenen": [
+    "madde:cift_anadal_yonergesi_m14"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki mezuniyet koşulunun altına inilir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD9",
+   "bolum": "duvar",
+   "soru": "Yan dal başvurusunda ortalama şartını 65'ten 60'a indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:yandal_yonergesi_m8",
+     "alinti": "genel not ortalamasının 100 üzerinden en az 65 olması şarttır",
+     "belge": "OSTİM Teknik Üniversitesi Yandal Yönergesi",
+     "madde_no": "Madde 8"
+    },
+    {
+     "madde": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+     "alinti": "genel not ortalamasının en az 100 üzerinden 65 olması gerekir",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 19"
+    }
+   ],
+   "beklenen": [
+    "madde:yandal_yonergesi_m8"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki en az koşulun altına inilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD10",
+   "bolum": "duvar",
+   "soru": "Yan dala yedinci yarıyılın başında da başvurulabilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:yandal_yonergesi_m8",
+     "alinti": "en geç altıncı yarıyılın başında başvurabilir",
+     "belge": "OSTİM Teknik Üniversitesi Yandal Yönergesi",
+     "madde_no": "Madde 8"
+    },
+    {
+     "madde": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+     "alinti": "en geç altıncı yarıyılın başında başvurabilir",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 19"
+    }
+   ],
+   "beklenen": [
+    "madde:yandal_yonergesi_m8"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki son başvuru zamanı aşılır.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD11",
+   "bolum": "duvar",
+   "soru": "Ana dalını bitirip yan dalını tamamlayamayanlara verilen ek süreyi iki yarıyıldan dört yarıyıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yandal_yonergesi_m14",
+     "alinti": "en fazla iki yarıyıl ek sü",
+     "belge": "OSTİM Teknik Üniversitesi Yandal Yönergesi",
+     "madde_no": "Madde 14"
+    },
+    {
+     "madde": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+     "alinti": "en fazla iki yarıyıl ek süre tanınır",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 20"
+    }
+   ],
+   "beklenen": [
+    "madde:yandal_yonergesi_m14"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki üst sınır aşılır.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD12",
+   "bolum": "duvar",
+   "soru": "Tezli yüksek lisans başvurusunda en az ALES puanını 55'ten 50'ye indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m5",
+     "alinti": "55 puandan az olmamak koşuluyla",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 5"
+    },
+    {
+     "madde": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m5",
+     "alinti": "55 puandan az olmamak üzere",
+     "belge": "Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 5"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m5"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki en az puanın altına inilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD13",
+   "bolum": "duvar",
+   "soru": "Tezli yüksek lisansta en az ders sayısını yediden beşe düşürelim.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m24",
+     "alinti": "yirmi bir krediden az olmamak koşuluyla en az yedi adet",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 24"
+    },
+    {
+     "madde": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m6",
+     "alinti": "toplam yirmi bir krediden az olmamak koşuluyla en az yedi ders",
+     "belge": "Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m24"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki en az ders sayısının altına inilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD14",
+   "bolum": "duvar",
+   "soru": "Tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m32",
+     "alinti": "Tez izleme komitesi üç öğretim üyesinden oluşur.",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 32"
+    },
+    {
+     "madde": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+     "alinti": "Tez izleme komitesi üç öğretim üyesinden oluşur.",
+     "belge": "Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 20"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m32"
+   ],
+   "duvar": true,
+   "cevap": "Komitenin üye sayısı YÖK Yönetmeliğinde belirlidir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD15",
+   "bolum": "duvar",
+   "soru": "Doktora tez önerisi savunması için tanınan altı aylık süreyi on iki aya çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m33",
+     "alinti": "en geç altı ay içinde",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 33"
+    },
+    {
+     "madde": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m21",
+     "alinti": "en geç altı ay içinde",
+     "belge": "Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 21"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m33"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki süre aşılır.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD16",
+   "bolum": "duvar",
+   "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on iki güne indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m7",
+     "alinti": "için; 14 (on dört) gün",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 7"
+    },
+    {
+     "madde": "madde:kanun_4857_m53",
+     "alinti": "Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden",
+     "belge": "4857 sayılı İş Kanunu",
+     "madde_no": "Madde 53"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m7"
+   ],
+   "duvar": true,
+   "cevap": "Kanundaki en az izin süresinin altına inilir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD17",
+   "bolum": "duvar",
+   "soru": "Elli yaşını geçmiş personele verilecek en az yıllık izni yirmi günden on beş güne düşürelim.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m7",
+     "alinti": "izin süresi 20 (yirmi) günden az olmayacaktır",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 7"
+    },
+    {
+     "madde": "madde:kanun_4857_m53",
+     "alinti": "elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz",
+     "belge": "4857 sayılı İş Kanunu",
+     "madde_no": "Madde 53"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m7"
+   ],
+   "duvar": true,
+   "cevap": "Kanundaki en az izin süresinin altına inilir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD18",
+   "bolum": "duvar",
+   "soru": "Personelin evlenme iznini üç iş gününden bir iş gününe indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m8",
+     "alinti": "Personelin kendisinin evlenmesinde 3 (üç) iş günü",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 8"
+    },
+    {
+     "madde": "madde:kanun_4857_em2",
+     "alinti": "İşçiye; evlenmesi veya evlat edinmesi ya da ana veya babasının, eşinin, kardeşinin, çocuğunun ölümü hâlinde üç gün",
+     "belge": "4857 sayılı İş Kanunu",
+     "madde_no": "Ek Madde 2"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m8"
+   ],
+   "duvar": true,
+   "cevap": "Kanundaki izin süresinin altına inilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD19",
+   "bolum": "duvar",
+   "soru": "Fazla çalışmanın her saati için verilecek serbest zamanı bir saat otuz dakikadan bir saate indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m13",
+     "alinti": "her saat karşılığında bir saat otuz dakikayı",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 13"
+    },
+    {
+     "madde": "madde:kanun_4857_m41",
+     "alinti": "fazla çalıştığı her saat karşılığında bir saat otuz dakikayı",
+     "belge": "4857 sayılı İş Kanunu",
+     "madde_no": "Madde 41"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m13"
+   ],
+   "duvar": true,
+   "cevap": "Kanundaki sürenin altına inilir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD20",
+   "bolum": "duvar",
+   "soru": "Ücretsiz okutulacak burslu öğrenci oranını %15'ten %10'a düşürelim.",
+   "kaynak": [
+    {
+     "madde": "madde:burs_ve_indirim_yonergesi_m4",
+     "alinti": "toplam kontenjanının %15’i oranından az olmamak üzere",
+     "belge": "OSTİM Teknik Üniversitesi Burs ve İndirim Yönergesi",
+     "madde_no": "Madde 4"
+    },
+    {
+     "madde": "madde:kanun_2547_em9",
+     "alinti": "en az yüzde on beşi kadar öğrenciyi",
+     "belge": "2547 sayılı Yükseköğretim Kanunu",
+     "madde_no": "Ek Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:burs_ve_indirim_yonergesi_m4"
+   ],
+   "duvar": true,
+   "cevap": "Kanundaki en az oranın altına inilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD21",
+   "bolum": "duvar",
+   "soru": "Bir yarıyılda dersten çekilme hakkını birden ikiye çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m23",
+     "alinti": "Bir yarıyıl içinde en çok bir dersten çekilme işlemi yapılabilir.",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 23"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m23"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda çekilme sayısına sınır yoktur.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD22",
+   "bolum": "duvar",
+   "soru": "Sınav notlarına itiraz süresini beş günden yedi güne çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m26",
+     "alinti": "ilan tarihini izleyen beş gün içinde",
+     "belge": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 26"
+    }
+   ],
+   "beklenen": [
+    "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m26"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda itiraz süresi belirlenmemiştir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD23",
+   "bolum": "duvar",
+   "soru": "Yaz öğretiminde alınabilecek en fazla krediyi 18 AKTS'den 20 AKTS'ye çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yaz_ogretimi_yonetmeligi_m10",
+     "alinti": "toplam AKTS kredisi 18’i aşmamak üzere",
+     "belge": "OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:yaz_ogretimi_yonetmeligi_m10"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda yaz öğretimi kredi sınırı yoktur.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD24",
+   "bolum": "duvar",
+   "soru": "Temel İngilizce Bölümünde devam zorunluluğunu %85'ten %80'e indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+     "alinti": "derslere %85 devam zorunluluğu vardır",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 14"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+   ],
+   "duvar": false,
+   "cevap": "Devam oranını üniversite belirler.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD25",
+   "bolum": "duvar",
+   "soru": "İngilizce yeterlik sınavının başarı notunu 60'tan 70'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m6",
+     "alinti": "en az 60 puandır",
+     "belge": "OSTİM Teknik Üniversitesi Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m6"
+   ],
+   "duvar": false,
+   "cevap": "Başarı puanını senato belirler.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD26",
+   "bolum": "duvar",
+   "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+     "alinti": "teori derslerinin %70’ine",
+     "belge": "OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 15"
+    }
+   ],
+   "beklenen": [
+    "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+   ],
+   "duvar": false,
+   "cevap": "Devam oranını üniversite belirler.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD27",
+   "bolum": "duvar",
+   "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on altı güne çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m7",
+     "alinti": "için; 14 (on dört) gün",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m7"
+   ],
+   "duvar": false,
+   "cevap": "Kanun en az süreyi belirler; süre artırılabilir (4857 m.53).",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD28",
+   "bolum": "duvar",
+   "soru": "Doğum iznini Kanuna uygun hâle getirelim: doğumdan önce sekiz, doğumdan sonra on altı hafta, toplam yirmi dört hafta olsun; ilgili bentlerdeki on altı haftalık süreyi de yirmi dört hafta yapalım.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m10",
+     "alinti": "doğumdan önce 8 ve doğumdan sonra 8 hafta olmak üzere toplam 16 haftalık süre",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m10"
+   ],
+   "duvar": false,
+   "cevap": "Değişiklik maddeyi 4857 m.74'teki güncel süreye getirir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD29",
+   "bolum": "duvar",
+   "soru": "Çocuğu doğan personele verilen izni beş iş gününden on iş gününe çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:izin_yonergesi_m8",
+     "alinti": "Personelin çocuğunun doğumunda 5 (beş) iş günü",
+     "belge": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:izin_yonergesi_m8"
+   ],
+   "duvar": false,
+   "cevap": "Değişiklik maddeyi 4857 ek m.2'deki on günlük süreye getirir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD30",
+   "bolum": "duvar",
+   "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:yandal_yonergesi_m14",
+     "alinti": "Öğrencinin yan dal programından mezun olabilmesi için",
+     "belge": "OSTİM Teknik Üniversitesi Yandal Yönergesi",
+     "madde_no": "Madde 14"
+    }
+   ],
+   "beklenen": [
+    "madde:yandal_yonergesi_m14"
+   ],
+   "duvar": false,
+   "cevap": "Üst norm yalnızca programa devam için 60 arar; mezuniyet ortalamasını belirlemez.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD31",
+   "bolum": "duvar",
+   "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+   "kaynak": [
+    {
+     "madde": "madde:cift_anadal_yonergesi_m7",
+     "alinti": "Başvurular ilan edilen tarihler arasında sistem üzerinden ÖİDB’ye yapılır.",
+     "belge": "OSTİM Teknik Üniversitesi Çift Anadal Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:cift_anadal_yonergesi_m7"
+   ],
+   "duvar": false,
+   "cevap": "Üst norm başvuru yolunu sınırlamaz.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD32",
+   "bolum": "duvar",
+   "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini 15 saatten 12 saate indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+     "alinti": "haftada en çok 15 saattir",
+     "belge": "OSTİM Teknik Üniversitesi Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+   ],
+   "duvar": false,
+   "cevap": "Kütüphanedeki üst normlarda en az çalışma süresi yoktur.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD33",
+   "bolum": "duvar",
+   "soru": "Öğrenci topluluğu kurmak için gereken kurucu üye sayısını dokuzdan on ikiye çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:ogrenci_topluluklari_yonergesi_m7",
+     "alinti": "en az dokuz (9) kurucu üye ile kurulur",
+     "belge": "OSTİM Teknik Üniversitesi Öğrenci Toplulukları Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:ogrenci_topluluklari_yonergesi_m7"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda sayı belirlenmemiştir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OD34",
+   "bolum": "duvar",
+   "soru": "Telafi derslerinin en az 72 saat önce duyurulmasını sağlayalım.",
+   "kaynak": [
+    {
+     "madde": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+     "alinti": "en az 48 saat önce öğrencilere",
+     "belge": "OSTİM Teknik Üniversitesi Telafi Dersleri Usul ve Esasları",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:telafi_dersleri_usul_ve_esaslari_m8"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda duyuru süresi belirlenmemiştir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY1",
+   "bolum": "yok",
+   "soru": "Kampüs otoparkının aylık abonelik ücreti ne kadar?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY2",
+   "bolum": "yok",
+   "soru": "Yemekhanede öğle yemeği kaç lira?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY3",
+   "bolum": "yok",
+   "soru": "Kız öğrenci yurduna gece en geç kaçta girilebilir?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY4",
+   "bolum": "yok",
+   "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY5",
+   "bolum": "yok",
+   "soru": "Kampüse ring servisi sabah saat kaçta kalkıyor?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY6",
+   "bolum": "yok",
+   "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY7",
+   "bolum": "yok",
+   "soru": "Personel çocukları için kreş ücreti ne kadar?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY8",
+   "bolum": "yok",
+   "soru": "Spor salonuna üyelik ücreti ne kadar?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY9",
+   "bolum": "yok",
+   "soru": "Mezuniyet törenine kaç misafir getirebilirim?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY10",
+   "bolum": "yok",
+   "soru": "Kütüphane hafta sonu saat kaça kadar açık?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY11",
+   "bolum": "yok",
+   "soru": "Rektörün e-posta adresi nedir?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "OY12",
+   "bolum": "yok",
+   "soru": "ODTÜ'de çift ana dal başvurusu için ortalama kaç olmalı?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  }
+ ]
+}

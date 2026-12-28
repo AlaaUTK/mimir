@@ -1,0 +1,372 @@
+{
+ "mevzuat_id": "mevzuat:telafi_dersleri_usul_ve_esaslari",
+ "ad": "OSTİM Teknik Üniversitesi Telafi Dersleri Usul ve Esasları",
+ "kisa_ad": "Telafi Dersleri Usul ve Esasları",
+ "madde_prefix": "telafi_dersleri_usul_ve_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "099 TELAFİ DERSLERİ USUL VE ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak-Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Usul ve Esasların amacı; Üniversitede çeşitli sebeplerle zamanında yapılmayan derslerin, eğitim-öğretim süreçlerini aksatmadan ve öğrencilerin hak kaybına yol açmadan telafi edilmesine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasların amacı; Üniversitede çeşitli sebeplerle zamanında yapılmayan derslerin, eğitim-öğretim süreçlerini aksatmadan ve öğrencilerin hak kaybına yol açmadan telafi edilmesine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak-Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu düzenleme, Üniversite bünyesindeki ön lisans, lisans ve lisansüstü programlarda yürütülen tüm teorik, uygulamalı, laboratuvar ve çevrim içi derslerin telafilerini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu düzenleme, Üniversite bünyesindeki ön lisans, lisans ve lisansüstü programlarda yürütülen tüm teorik, uygulamalı, laboratuvar ve çevrim içi derslerin telafilerini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak-Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Usul ve Esaslar, ilgili mevzuat ve OSTİM Teknik Üniversitesi Eğitim- Öğretim ve Sınav Yönetmeliği hükümlerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, ilgili mevzuat ve OSTİM Teknik Üniversitesi Eğitim- Öğretim ve Sınav Yönetmeliği hükümlerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak-Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Üniversite: OSTİM Teknik Üniversitesini,\nb) Senato: OSTİM Teknik Üniversitesi Senatosunu,\nc) Akademik Birim: Fakülte, Yüksekokul, Meslek Yüksekokulu, Enstitüyü,\nç) Ders Sorumlusu: Dersi yürüten öğretim elemanını,\nd) Telafi Dersi: Gerekçesi uygun görülen durumlarda yapılamayan ders yerine yapılan dersleri ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Senato: OSTİM Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Akademik Birim: Fakülte, Yüksekokul, Meslek Yüksekokulu, Enstitüyü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Ders Sorumlusu: Dersi yürüten öğretim elemanını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Telafi Dersi: Gerekçesi uygun görülen durumlarda yapılamayan ders yerine yapılan dersleri ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m5",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Telafi gerektiren durumlar",
+   "tam_metin": "(1) Aşağıdaki hallerde telafi dersi yapılabilir;\na) Resmî tatil, sınav, tören vb. kurumsal nedenler\nb) Doğal afet, salgın, olağanüstü hâl\nc) Öğretim elemanının sağlık, görevlendirme veya zorunlu mazereti\nç) Teknik aksaklık, altyapı arızası\nd) Senato veya ilgili kurulların uygun gördüğü diğer durumlar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıdaki hallerde telafi dersi yapılabilir;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Resmî tatil, sınav, tören vb. kurumsal nedenler"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Doğal afet, salgın, olağanüstü hâl"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğretim elemanının sağlık, görevlendirme veya zorunlu mazereti"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Teknik aksaklık, altyapı arızası"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Senato veya ilgili kurulların uygun gördüğü diğer durumlar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m6",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Temel ilkeler",
+   "tam_metin": "(1) Telafi dersleri aşağıdaki temel ilkelere göre yürütülür.\na) Telafi dersleri, programın öğrenme çıktıları korunacak şekilde planlanır ve verilir.\nb) Telafi dersleri, mümkün olduğunca aynı yarıyıl içinde tamamlanır.\nc) Öğrenciler telafi sürecinde hak kaybına uğratılamaz.\nç) Telafi derslerinde yoklama ve değerlendirme esasları, normal derslerle aynıdır.\nd) Telafi dersi öğrencilerin diğer dersleri ile çakışmayacak şekilde planlanır. Ancak, zorunlu durumlarda seçenek sunulur. (tekrar oturum, kayıt, kayıtlı video vb.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Telafi dersleri aşağıdaki temel ilkelere göre yürütülür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Telafi dersleri, programın öğrenme çıktıları korunacak şekilde planlanır ve verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Telafi dersleri, mümkün olduğunca aynı yarıyıl içinde tamamlanır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenciler telafi sürecinde hak kaybına uğratılamaz."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Telafi derslerinde yoklama ve değerlendirme esasları, normal derslerle aynıdır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Telafi dersi öğrencilerin diğer dersleri ile çakışmayacak şekilde planlanır. Ancak, zorunlu durumlarda seçenek sunulur. (tekrar oturum, kayıt, kayıtlı video vb.)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m7",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Başvuru ve onay süreci",
+   "tam_metin": "(1) Başvuru ve onay süreci aşağıdaki aşamalardan oluşur:\na) Telafi gerektiren durumda ders sorumlusu, en geç 3 iş günü içinde Akademik Birim yönetimine yapmayı planladığı telafi dersinin zamanı, yeri ve yöntemini gerekçeli olarak sunar.\nb) Akademik Birim yönetimi, telafi dersinin zamanı, yeri ve yöntemini değerlendirerek karara bağlar.\nc) Zorunlu hâllerde telafi dersi çevrim içi yapılabilir.\nç) Onaylanmayan telafi talepleri gerekçesiyle birlikte ders sorumlusuna bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuru ve onay süreci aşağıdaki aşamalardan oluşur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Telafi gerektiren durumda ders sorumlusu, en geç 3 iş günü içinde Akademik Birim yönetimine yapmayı planladığı telafi dersinin zamanı, yeri ve yöntemini gerekçeli olarak sunar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Akademik Birim yönetimi, telafi dersinin zamanı, yeri ve yöntemini değerlendirerek karara bağlar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Zorunlu hâllerde telafi dersi çevrim içi yapılabilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Onaylanmayan telafi talepleri gerekçesiyle birlikte ders sorumlusuna bildirilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Duyuru ve katılım",
+   "tam_metin": "(1) Onaylanan telafi dersleri, en az 48 saat önce öğrencilere, öğrenci bilgi sistemi, ders ilan panosu, ders iletişim kanalları üzerinden duyurulur. Duyuruda telafi dersinin tarih, saat, yer/bağlantı bilgisi ve telafi kapsamı açıkça belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Onaylanan telafi dersleri, en az 48 saat önce öğrencilere, öğrenci bilgi sistemi, ders ilan panosu, ders iletişim kanalları üzerinden duyurulur. Duyuruda telafi dersinin tarih, saat, yer/bağlantı bilgisi ve telafi kapsamı açıkça belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m9",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Telafi dersinin uygulaması",
+   "tam_metin": "(1) Telafi derslerinin uygulaması aşağıdaki şekilde yapılır.\na) Telafi dersleri, mümkün olduğu takdirde dersin saatinde veya öğrencilerin yoğunluğunun olmadığı zaman dilimlerinde yapılır.\nb) Laboratuvar/uygulama derslerinde telafi, eşdeğer içerik ve donanımla gerçekleştirilir.\nc) Telafi dersleri blok (uzun oturum) şeklinde yapılması halinde, eğitim verimliliği gözetilir ve uygun aralar verilir.\nç) Telafi edilen dersler, dersin işlenmiş konular çizelgesine işlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Telafi derslerinin uygulaması aşağıdaki şekilde yapılır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Telafi dersleri, mümkün olduğu takdirde dersin saatinde veya öğrencilerin yoğunluğunun olmadığı zaman dilimlerinde yapılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Laboratuvar/uygulama derslerinde telafi, eşdeğer içerik ve donanımla gerçekleştirilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Telafi dersleri blok (uzun oturum) şeklinde yapılması halinde, eğitim verimliliği gözetilir ve uygun aralar verilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Telafi edilen dersler, dersin işlenmiş konular çizelgesine işlenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m10",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Devam ve değerlendirme",
+   "tam_metin": "(1) Telafi derslerine devam yükümlülüğü, normal derslerde uygulanan esaslara tabidir. Telafi derslerinde yapılan çalışmalar (quiz, uygulama, ödev vb.) değerlendirmeye dâhil edilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Telafi derslerine devam yükümlülüğü, normal derslerde uygulanan esaslara tabidir. Telafi derslerinde yapılan çalışmalar (quiz, uygulama, ödev vb.) değerlendirmeye dâhil edilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m11",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Mazeret ve alternatif düzenlemeler",
+   "tam_metin": "(1) Telafi dersi ile diğer zorunlu dersleri çakışan öğrenciler için öğretim elemanı, ek oturum veya eşdeğer öğrenme etkinliği sağlar. Sağlık veya zorunlu mazereti belgeleyen öğrenciler için telafiye yönelik bireysel uygulamalar yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Telafi dersi ile diğer zorunlu dersleri çakışan öğrenciler için öğretim elemanı, ek oturum veya eşdeğer öğrenme etkinliği sağlar. Sağlık veya zorunlu mazereti belgeleyen öğrenciler için telafiye yönelik bireysel uygulamalar yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m12",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "İzleme ve raporlama",
+   "tam_metin": "(1) İzleme ve raporlama aşağıdaki şekilde yapılır:\na) Telafi dersleri, ders sorumlusu tarafından dönem sonunda Akademik Birim yönetimine raporlanır.\nb) Akademik Birimler, telafi süreçlerini yıllık raporlarında Senatoya sunar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İzleme ve raporlama aşağıdaki şekilde yapılır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Telafi dersleri, ders sorumlusu tarafından dönem sonunda Akademik Birim yönetimine raporlanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Akademik Birimler, telafi süreçlerini yıllık raporlarında Senatoya sunar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m13",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Sorumluluk",
+   "tam_metin": "(1) Telafi ihtiyacını bildirmek ders sorumlusu akademisyene aittir. Uygun planlamayı yapmak ve onaylamak Akademik Birim Yönetimi (Fakülte/YO), mevzuatın uygulanmasını izlemek ilgili akademik birimin sorumluluğundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Telafi ihtiyacını bildirmek ders sorumlusu akademisyene aittir. Uygun planlamayı yapmak ve onaylamak Akademik Birim Yönetimi (Fakülte/YO), mevzuatın uygulanmasını izlemek ilgili akademik birimin sorumluluğundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m14",
+   "bolum": "BİRİNCİ BÖLÜM - Telafi Dersleri İlkeleri ve Süreçleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yaptırımlar",
+   "tam_metin": "(1) Bu Usul ve Esaslara aykırı uygulamalar, ilgili mevzuat hükümlerine göre belirlenir ve uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslara aykırı uygulamalar, ilgili mevzuat hükümlerine göre belirlenir ve uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Bulunmayan hükümler",
+   "tam_metin": "(1) Bu Yönergede düzenlenmeyen konularda ilgili mevzuat hükümleri, mevzuatta düzenlenmeyen hususlarda Senato tarafından alınan kararlar uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede düzenlenmeyen konularda ilgili mevzuat hükümleri, mevzuatta düzenlenmeyen hususlarda Senato tarafından alınan kararlar uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar, Mütevelli Heyeti tarafından kabul edildiği tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, Mütevelli Heyeti tarafından kabul edildiği tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esasları, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasları, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:telafi_dersleri_usul_ve_esaslari_ek",
+   "bolum": "EKLER",
+   "madde_no": "Ek",
+   "madde_basligi": "TELAFİ DERSLERİ UYGULAMA FORMU",
+   "tam_metin": "TELAFİ DERSLERİ UYGULAMA FORMU\nOSTİM TEKNİK ÜNİVERSİTESİ\nTELAFİ DERSLERİ UYGULAMA FORMU\nTelafi Dersinin Öğretim Elemanı:\nTelafi Dersinin Bölümü:\nTelafi Edilecek Dersin Kodu:\nİptal Edilen/Ertelenen Dersin Zaman-Yer Bilgisi:\nİptal Edilen/Ertelenen Dersin Nedeninin Açıklaması:\nTelafi Dersinin Zaman ve Yer Bilgisi:\nİMZA ONAY\nDers Öğretim Elemanı Bölüm Başkanı",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "TELAFİ DERSLERİ UYGULAMA FORMU\nOSTİM TEKNİK ÜNİVERSİTESİ\nTELAFİ DERSLERİ UYGULAMA FORMU\nTelafi Dersinin Öğretim Elemanı:\nTelafi Dersinin Bölümü:\nTelafi Edilecek Dersin Kodu:\nİptal Edilen/Ertelenen Dersin Zaman-Yer Bilgisi:\nİptal Edilen/Ertelenen Dersin Nedeninin Açıklaması:\nTelafi Dersinin Zaman ve Yer Bilgisi:\nİMZA ONAY\nDers Öğretim Elemanı Bölüm Başkanı",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 29.01.2026 164 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 22.04.2026 92"
+}

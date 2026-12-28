@@ -1,0 +1,938 @@
+{
+ "mevzuat_id": "mevzuat:odtu_degisim_programlari_yonergesi",
+ "ad": "Orta Doğu Teknik Üniversitesi Değişim Programları Yönergesi",
+ "kisa_ad": "Değişim Prog. Yön.",
+ "madde_prefix": "odtu_degisim",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2012-01-01",
+ "kaynak_dosya": "11_odtu_degisim_programlari_yonergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_degisim_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı değişim programlarına ilişkin esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı değişim programlarına ilişkin esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Yönergede belirtilen esaslar değişim programlarına katılan öğrenci, akademik ve idari personelin hareketliliğine ilişkin süreci, ilgili birim ve kişilerin görev ve yetkilerini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönergede belirtilen esaslar değişim programlarına katılan öğrenci, akademik ve idari personelin hareketliliğine ilişkin süreci, ilgili birim ve kişilerin görev ve yetkilerini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, Orta Doğu Teknik Üniversitesi’nin Lisans Eğitim Öğretim Yönetmeliği ve Lisansüstü Eğitim Öğretim Yönetmeliği’nin değişim programlarını düzenleyen maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Orta Doğu Teknik Üniversitesi’nin Lisans Eğitim Öğretim Yönetmeliği ve Lisansüstü Eğitim Öğretim Yönetmeliği’nin değişim programlarını düzenleyen maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen;\na) Değişim programı, öğrencinin uluslararası ikili anlaşmalar veya Erasmus+, Mevlana ve benzeri programlar kapsamında anlaşmalı bir üniversitede veya kurumda ders almasını, araştırma/staj yapmasını,\nb) Erasmus programı, Erasmus+ ana programı kapsamında öğrencinin Erasmus ikili anlaşmaları yoluyla yurt dışında bir üniversitede eğitim görmesini, bir kurumda staj yapmasını ve personelin ders verme veya eğitim alma hareketliliğini gerçekleştirmesini,\nc) Mevlana programı, öğrencinin Mevlana ikili anlaşmaları yoluyla yurt dışında bir üniversitede eğitim görmesini, personelin ders verme hareketliliğini gerçekleştirmesini,\nç) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nd) Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Değişim programı, öğrencinin uluslararası ikili anlaşmalar veya Erasmus+, Mevlana ve benzeri programlar kapsamında anlaşmalı bir üniversitede veya kurumda ders almasını, araştırma/staj yapmasını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Erasmus programı, Erasmus+ ana programı kapsamında öğrencinin Erasmus ikili anlaşmaları yoluyla yurt dışında bir üniversitede eğitim görmesini, bir kurumda staj yapmasını ve personelin ders verme veya eğitim alma hareketliliğini gerçekleştirmesini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mevlana programı, öğrencinin Mevlana ikili anlaşmaları yoluyla yurt dışında bir üniversitede eğitim görmesini, personelin ders verme hareketliliğini gerçekleştirmesini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m5",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yetkili kişi ve birimler",
+   "tam_metin": "(1) Üniversite değişim programları koordinatörü: Rektör tarafından öğretim üyeleri arasından (tercihen Rektör Yardımcısı veya Danışmanı) atanır. Görevleri aşağıda belirtilmiştir.\na) Değişim programları ile ilgili her konuda Üniversite genelinde eşgüdümü sağlar.\nb) Değişim programları anlaşmalarını ve Öğrenim Anlaşması’nı imzalar.\nc) Üniversite Değişim Programları Komisyonu ile birlikte kararların alınması ve yürütülmesini sağlar.\n(2) Üniversite Değişim Programları Komisyonu: Üniversite değişim programları koordinatörü başkanlığında, fakülte ve enstitü değişim programları koordinatörleri ve Uluslararası İşbirliği Ofisi koordinatöründen oluşur. Görevleri aşağıda belirtilmiştir.\na) Üniversite genelinde değişim programları ile ilgili kararları alır. Değişim programlarının işleyişini koordine ve kontrol eder, öğrencilerin seçim ve yerleştirmelerini yapar.\nb) Süreçle ilgili takvime karar verir.\n(3) Fakülte değişim programları koordinatörü: İlgili fakülte dekanı tarafından öğretim üyeleri arasından (tercihen öğrenci işlerinden sorumlu dekan yardımcısı) atanır. Görevleri aşağıda belirtilmiştir.\na) Değişim programları ile ilgili gelişmeleri, alınan kararları bölüm değişim programları koordinatörlerine iletir.\nb) Bölüm değişim programları koordinatörleri arasında eşgüdümü ve alınan kararların işleme konulmasını sağlar.\n(4) Enstitü değişim programları koordinatörü: İlgili enstitü müdürü tarafından öğretim üyeleri arasından (tercihen öğrenci işlerinden sorumlu enstitü müdür yardımcısı) atanır. Görevleri aşağıda belirtilmiştir.\na) Değişim programları ile ilgili gelişmeleri ve alınan kararları enstitü anabilim dalı değişim programları koordinatörlerine iletir.\nb) Enstitü anabilim dalı koordinatörleri arasında eşgüdümü ve alınan kararların işleme konulmasını sağlar.\n(5) Bölüm değişim programları koordinatörü, ilgili bölüm başkanı tarafından öğretim üyeleri arasından (tercihen öğrenci işlerinden sorumlu bölüm başkan yardımcısı) atanır. Görevleri aşağıda belirtilmiştir.\na) Değişim programlarını ilgili bölümde tanıtır, bu program ile ilgili haberleri duyurur, değişim programlarından yararlanmak isteyen öğrencilere üniversite seçimlerinde yardımcı olur.\nb) Rektörlük, fakülte değişim programları koordinatörü, Uluslararası İşbirliği Ofisi ve bölüm başkanlığı ile eşgüdüm halinde programa katılmak isteyen öğrencilerin seçimi ve anlaşmaların yapılıp yürütülmesinden sorumlu olur.\nc) Değişim programlarından yararlanmaya hak kazanan öğrencilere ders seçimleri konusunda yardımcı olur.\nç) Değişim programını tamamlayıp dönen öğrencileri değişim döneminde aldıkları derslerin programlarına sayımları konusunda yönlendirir.\nd) Değişim programları ile yurt dışından gelen öğrencilere ders seçimleri konusunda danışmanlık yapar.\n(6) Enstitü anabilim dalı (EABD) değişim programları koordinatörü: İlgili EABD başkanlığı tarafından öğretim üyeleri arasından atanır. Lisansüstü programlarda ilgili bölüm değişim programları koordinatörü aynı zamanda EABD değişim programları koordinatörüdür. Disiplinlerarası programların değişim programları koordinatörleri EABD başkanlığı tarafından öğretim üyeleri arasından atanır. Görevleri aşağıda belirtilmiştir:\na) Değişim programlarını EABD'de tanıtır, bu program ile ilgili haberleri duyurur, değişim programlarından yararlanmak isteyen lisansüstü öğrencilere üniversite seçimlerinde yardımcı olur.\nb) Rektörlük, enstitü değişim programları koordinatörü, Uluslararası İşbirliği Ofisi ve EABD ile koordineli bir şekilde programa katılmak isteyen öğrencilerin seçimi ve anlaşmaların yapılıp yürütülmesinden sorumludur.\nc) Değişim programlarından yararlanmaya hak kazanan öğrencilere ders seçimleri konusunda yardımcı olur.\nç) Değişim programını tamamlayıp dönen öğrencileri değişim döneminde aldıkları derslerin programlarına sayımları konusunda yönlendirir.\nd) Değişim programları ile yurt dışından gelen öğrencilere ders seçimleri konusunda danışmanlık yapar.\n(7) Uluslararası İşbirliği Ofisi (UIO) Rektörlük bünyesinde çalışır. Görevleri aşağıda belirtilmiştir.\na) Değişim programları çerçevesinde gelen ve gitmek üzere seçilen öğrencilerin ve akademik/idari personelin idari işlemlerini yürütür.\nb) Değişim programlarını üniversite içinde tanıtır, tanıtım dokümanlarını hazırlar.\nc) İlgili üniversitelerle yazışmaları yürütür; anlaşmaları günceller; ilgili koordinatörlerle, Öğrenci İşleri Daire Başkanlığı ve Uluslararası Öğrenci Değişimi Topluluğu ile iletişim içinde çalışır.\n(8) Atanan veya görev süresi biten koordinatörlere ilişkin bilgiler ilgili bölüm/EABD başkanlıkları tarafından ilgili dekanlık/enstitü müdürlüklerine ve UIO'ya bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite değişim programları koordinatörü: Rektör tarafından öğretim üyeleri arasından (tercihen Rektör Yardımcısı veya Danışmanı) atanır. Görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Değişim programları ile ilgili her konuda Üniversite genelinde eşgüdümü sağlar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Değişim programları anlaşmalarını ve Öğrenim Anlaşması’nı imzalar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversite Değişim Programları Komisyonu ile birlikte kararların alınması ve yürütülmesini sağlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversite Değişim Programları Komisyonu: Üniversite değişim programları koordinatörü başkanlığında, fakülte ve enstitü değişim programları koordinatörleri ve Uluslararası İşbirliği Ofisi koordinatöründen oluşur. Görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite genelinde değişim programları ile ilgili kararları alır. Değişim programlarının işleyişini koordine ve kontrol eder, öğrencilerin seçim ve yerleştirmelerini yapar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Süreçle ilgili takvime karar verir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Fakülte değişim programları koordinatörü: İlgili fakülte dekanı tarafından öğretim üyeleri arasından (tercihen öğrenci işlerinden sorumlu dekan yardımcısı) atanır. Görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Değişim programları ile ilgili gelişmeleri, alınan kararları bölüm değişim programları koordinatörlerine iletir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bölüm değişim programları koordinatörleri arasında eşgüdümü ve alınan kararların işleme konulmasını sağlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Enstitü değişim programları koordinatörü: İlgili enstitü müdürü tarafından öğretim üyeleri arasından (tercihen öğrenci işlerinden sorumlu enstitü müdür yardımcısı) atanır. Görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Değişim programları ile ilgili gelişmeleri ve alınan kararları enstitü anabilim dalı değişim programları koordinatörlerine iletir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Enstitü anabilim dalı koordinatörleri arasında eşgüdümü ve alınan kararların işleme konulmasını sağlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bölüm değişim programları koordinatörü, ilgili bölüm başkanı tarafından öğretim üyeleri arasından (tercihen öğrenci işlerinden sorumlu bölüm başkan yardımcısı) atanır. Görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Değişim programlarını ilgili bölümde tanıtır, bu program ile ilgili haberleri duyurur, değişim programlarından yararlanmak isteyen öğrencilere üniversite seçimlerinde yardımcı olur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektörlük, fakülte değişim programları koordinatörü, Uluslararası İşbirliği Ofisi ve bölüm başkanlığı ile eşgüdüm halinde programa katılmak isteyen öğrencilerin seçimi ve anlaşmaların yapılıp yürütülmesinden sorumlu olur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Değişim programlarından yararlanmaya hak kazanan öğrencilere ders seçimleri konusunda yardımcı olur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Değişim programını tamamlayıp dönen öğrencileri değişim döneminde aldıkları derslerin programlarına sayımları konusunda yönlendirir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Değişim programları ile yurt dışından gelen öğrencilere ders seçimleri konusunda danışmanlık yapar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Enstitü anabilim dalı (EABD) değişim programları koordinatörü: İlgili EABD başkanlığı tarafından öğretim üyeleri arasından atanır. Lisansüstü programlarda ilgili bölüm değişim programları koordinatörü aynı zamanda EABD değişim programları koordinatörüdür. Disiplinlerarası programların değişim programları koordinatörleri EABD başkanlığı tarafından öğretim üyeleri arasından atanır. Görevleri aşağıda belirtilmiştir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Değişim programlarını EABD'de tanıtır, bu program ile ilgili haberleri duyurur, değişim programlarından yararlanmak isteyen lisansüstü öğrencilere üniversite seçimlerinde yardımcı olur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektörlük, enstitü değişim programları koordinatörü, Uluslararası İşbirliği Ofisi ve EABD ile koordineli bir şekilde programa katılmak isteyen öğrencilerin seçimi ve anlaşmaların yapılıp yürütülmesinden sorumludur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Değişim programlarından yararlanmaya hak kazanan öğrencilere ders seçimleri konusunda yardımcı olur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Değişim programını tamamlayıp dönen öğrencileri değişim döneminde aldıkları derslerin programlarına sayımları konusunda yönlendirir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Değişim programları ile yurt dışından gelen öğrencilere ders seçimleri konusunda danışmanlık yapar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Uluslararası İşbirliği Ofisi (UIO) Rektörlük bünyesinde çalışır. Görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Değişim programları çerçevesinde gelen ve gitmek üzere seçilen öğrencilerin ve akademik/idari personelin idari işlemlerini yürütür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Değişim programlarını üniversite içinde tanıtır, tanıtım dokümanlarını hazırlar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlgili üniversitelerle yazışmaları yürütür; anlaşmaları günceller; ilgili koordinatörlerle, Öğrenci İşleri Daire Başkanlığı ve Uluslararası Öğrenci Değişimi Topluluğu ile iletişim içinde çalışır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Atanan veya görev süresi biten koordinatörlere ilişkin bilgiler ilgili bölüm/EABD başkanlıkları tarafından ilgili dekanlık/enstitü müdürlüklerine ve UIO'ya bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m6",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Başvuru koşulları",
+   "tam_metin": "(1) Değişim programlarına başvuracak öğrencilerin başvuru aşamasında aşağıdaki koşulları sağlaması gerekir.\na) En az bir yarıyıl lisans veya lisansüstü programlarına devam etmiş olmaları,\nb) Genel not ortalamasının öğrencilerin programa başvurdukları ve programa katılmadan önceki son yarıyılda lisans öğrencileri için en az 2.50/4.00, lisansüstü öğrenciler için ise en az 3.00/4.00 olması,\nc) Kayıtlı bulunduğu programın varsa öngördüğü diğer başvuru koşullarını sağlamaları.\n(2) Çift ana dal öğrencileri ile iki lisansüstü programa kayıtlı öğrenciler bir başvuru döneminde iki programdan biri için değişim programlarına başvurabilirler.\n(3) Özel durumlar fakülte/enstitü yönetim kurulu tarafından değerlendirilir.\n(4) Araştırma Görevlileri görevli olduğu bölüm/EABD başkanlığının ve dekanlık/enstitü müdürlüğünün onayını başvuru aşamasında alır.\n(5) İngilizce hazırlık ve bilimsel hazırlık programı öğrencileri değişim programlarına başvuramaz.\n(6) Doktora programlarının aşağıda belirtilen aşamalarında değişim programlarından yararlanılamaz:\na) Doktora yeterlik sınavına girmemiş olan doktora öğrencileri için doktora yeterlik sınavına girilmesi gereken son yarıyılda,\nb) Tez önerisi savunmasına girilmesi gereken son yarıyılda,\nc) Programın azami süresinin son yarıyılında.\n(6) Programın kredili veya kredisiz ders yükünü tamamlamamış olan dördüncü dönemdeki tezli yüksek lisans ve doktora öğrencilerinin değişim programlarından yararlanıp yararlanamayacağı konusunda karar vermeye öğrencinin tez ve/veya akademik danışmanı ve EABD başkanlığı yetkilidir.\n(7) Program kapsamında alınacak dersler İngilizce dışında bir dilde verilmekte ise ilgili dilin yeterli düzeyde bilinmesi gerekir.\n(8) Bir öğrenci üniversite eğitimi boyunca her seviyede (lisans, yüksek lisans, doktora), Üniversiteye tahsis edilen hibe miktarı yeterli olduğu sürece, 12 aya kadar Erasmus programından hibeli olarak yararlanabilir. Erasmus staj programı kapsamında gerçekleştirilen hareketlilik de ilgili eğitim seviyesi için belirlenen 12 aylık süreye dahildir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Değişim programlarına başvuracak öğrencilerin başvuru aşamasında aşağıdaki koşulları sağlaması gerekir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "En az bir yarıyıl lisans veya lisansüstü programlarına devam etmiş olmaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Genel not ortalamasının öğrencilerin programa başvurdukları ve programa katılmadan önceki son yarıyılda lisans öğrencileri için en az 2.50/4.00, lisansüstü öğrenciler için ise en az 3.00/4.00 olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kayıtlı bulunduğu programın varsa öngördüğü diğer başvuru koşullarını sağlamaları."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çift ana dal öğrencileri ile iki lisansüstü programa kayıtlı öğrenciler bir başvuru döneminde iki programdan biri için değişim programlarına başvurabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Özel durumlar fakülte/enstitü yönetim kurulu tarafından değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Araştırma Görevlileri görevli olduğu bölüm/EABD başkanlığının ve dekanlık/enstitü müdürlüğünün onayını başvuru aşamasında alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İngilizce hazırlık ve bilimsel hazırlık programı öğrencileri değişim programlarına başvuramaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Doktora programlarının aşağıda belirtilen aşamalarında değişim programlarından yararlanılamaz:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Doktora yeterlik sınavına girmemiş olan doktora öğrencileri için doktora yeterlik sınavına girilmesi gereken son yarıyılda,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tez önerisi savunmasına girilmesi gereken son yarıyılda,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Programın azami süresinin son yarıyılında."
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Programın kredili veya kredisiz ders yükünü tamamlamamış olan dördüncü dönemdeki tezli yüksek lisans ve doktora öğrencilerinin değişim programlarından yararlanıp yararlanamayacağı konusunda karar vermeye öğrencinin tez ve/veya akademik danışmanı ve EABD başkanlığı yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Program kapsamında alınacak dersler İngilizce dışında bir dilde verilmekte ise ilgili dilin yeterli düzeyde bilinmesi gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bir öğrenci üniversite eğitimi boyunca her seviyede (lisans, yüksek lisans, doktora), Üniversiteye tahsis edilen hibe miktarı yeterli olduğu sürece, 12 aya kadar Erasmus programından hibeli olarak yararlanabilir. Erasmus staj programı kapsamında gerçekleştirilen hareketlilik de ilgili eğitim seviyesi için belirlenen 12 aylık süreye dahildir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m7",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Başvuru işlemleri",
+   "tam_metin": "(1) Her yıl UIO tarafından öğrencilere yönelik değişim programları tanıtım toplantıları yapılır.\n(2) Değişim programlarına başvurularla ilgili bilgi UIO’nun internet sayfalarında duyurulur.\n(3) Öğrenciler başvurularında Üniversite Değişim Programları Komisyonu’nun belirleyeceği sayıda üniversite tercihinde bulunabilirler. Bu tercihler belirlenirken, ilgili üniversitenin ders programı, derslerin yapısı ve içeriği, öğretim dili, derslerin Avrupa Kredi Transfer Sistemi (AKTS/ECTS) kredileri veya üniversitenin kredi sistemi ve benzeri koşullar; bölüm/EABD değişim programları koordinatörü ve öğrencilerin tez ve/veya akademik danışmanları tarafından göz önüne alınır.\n(4) Öğrenci, başvurmak istediği değişim programı için tercih ettiği üniversiteleri başvuru formunda belirtir ve son başvuru tarihinden önce başvurusunu tamamlar.\n(5) Üniversite Değişim Programları Komisyonu tarafından yürütülen öğrenci yerleştirmeleri sonucu boş kontenjan kalması durumunda Üniversite Değişim Programları Komisyonu boş kalan kontenjanlar için yeni bir başvuru ve değerlendirme takvimi belirleyebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Her yıl UIO tarafından öğrencilere yönelik değişim programları tanıtım toplantıları yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Değişim programlarına başvurularla ilgili bilgi UIO’nun internet sayfalarında duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrenciler başvurularında Üniversite Değişim Programları Komisyonu’nun belirleyeceği sayıda üniversite tercihinde bulunabilirler. Bu tercihler belirlenirken, ilgili üniversitenin ders programı, derslerin yapısı ve içeriği, öğretim dili, derslerin Avrupa Kredi Transfer Sistemi (AKTS/ECTS) kredileri veya üniversitenin kredi sistemi ve benzeri koşullar; bölüm/EABD değişim programları koordinatörü ve öğrencilerin tez ve/veya akademik danışmanları tarafından göz önüne alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrenci, başvurmak istediği değişim programı için tercih ettiği üniversiteleri başvuru formunda belirtir ve son başvuru tarihinden önce başvurusunu tamamlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Üniversite Değişim Programları Komisyonu tarafından yürütülen öğrenci yerleştirmeleri sonucu boş kontenjan kalması durumunda Üniversite Değişim Programları Komisyonu boş kalan kontenjanlar için yeni bir başvuru ve değerlendirme takvimi belirleyebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m8",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Değerlendirme ve yerleştirme",
+   "tam_metin": "(1) Erasmus veya Mevlana Programına başvurusu kabul edilen öğrencilerin, Yabancı Diller Yüksek Okulu tarafından düzenlenen İngilizce sınavına girmeleri zorunludur. Sınav sonucu iki yıl süre ile geçerlidir. Öğrenci bu sınava bir akademik yılda sadece bir kez girebilir.\n(2) Başvurular, o yıl için belirlenen ve başvuru sürecinden önce açıklanan ölçütler göz önüne alınarak değerlendirilir.\n(3) Öğrencilerin seçimi, belirlenen ve açıklanan ölçütlere göre aldıkları toplam puanları, tercih ettikleri üniversiteler, ilgili üniversitelerin kontenjanları, varsa Üniversiteye tahsis edilen hibe miktarı ve bölüm/EABD değişim programları koordinatörlerinin görüşü de göz önüne alınarak Üniversite Değişim Programları Komisyonu’nun belirlediği ilkeler çerçevesinde yapılır.\n(4) Değerlendirme ve yerleştirme sonuçları, UIO'nun internet sayfasında duyurulur.\n(5) Değişim programlarından yararlanma hakkı kazanan öğrencinin, gideceği yarıyıl öncesinde akademik durumu yeniden incelenir. Minimum başvuru koşullarını sağlamaması durumunda, öğrencinin durumu Üniversite Değişim Programları Komisyonu’nca yeniden değerlendirilir. Değişim programlarından yararlanma hakkı iptal edilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Erasmus veya Mevlana Programına başvurusu kabul edilen öğrencilerin, Yabancı Diller Yüksek Okulu tarafından düzenlenen İngilizce sınavına girmeleri zorunludur. Sınav sonucu iki yıl süre ile geçerlidir. Öğrenci bu sınava bir akademik yılda sadece bir kez girebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurular, o yıl için belirlenen ve başvuru sürecinden önce açıklanan ölçütler göz önüne alınarak değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencilerin seçimi, belirlenen ve açıklanan ölçütlere göre aldıkları toplam puanları, tercih ettikleri üniversiteler, ilgili üniversitelerin kontenjanları, varsa Üniversiteye tahsis edilen hibe miktarı ve bölüm/EABD değişim programları koordinatörlerinin görüşü de göz önüne alınarak Üniversite Değişim Programları Komisyonu’nun belirlediği ilkeler çerçevesinde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Değerlendirme ve yerleştirme sonuçları, UIO'nun internet sayfasında duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Değişim programlarından yararlanma hakkı kazanan öğrencinin, gideceği yarıyıl öncesinde akademik durumu yeniden incelenir. Minimum başvuru koşullarını sağlamaması durumunda, öğrencinin durumu Üniversite Değişim Programları Komisyonu’nca yeniden değerlendirilir. Değişim programlarından yararlanma hakkı iptal edilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m9",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Alınacak dersler, akademik onay formu ve öğrenim anlaşması",
+   "tam_metin": "(1) Yerleştirilen öğrenciler için bölüm/EABD değişim programları koordinatörü, öğrencilerin tez ve/veya akademik danışmanları ve bölüm/EABD başkanlığı tarafından gidecekleri üniversitede alacakları ders programı kararlaştırılır.\n(2) Kararlaştırılan ders programı varsa Öğrenim Anlaşması’nda belirtilir ve öğrenci, bölüm/EABD değişim programları koordinatörü ve Üniversite değişim programları koordinatörü tarafından imzalanır.\n(3) Değişim programları kapsamında yurt dışında alınacak dersler ve bu derslerin ODTÜ'deki karşılıkları Akademik Onay Formu’nda belirtilir. Bu form öğrenci, bölüm/EADB başkanı ve fakülte/enstitü değişim programları koordinatörü tarafından imzalanarak öğrenci tarafından UIO'ya iletilir.\n(4) Erasmus programına katılan öğrencilerin bir yarıyılda 30 AKTS (ECTS) kredilik ders almaları gerekir. Gerekçeli durumlarda bu kredi miktarı en az 20 olabilir.\n(5) Öğrenci yurt dışındaki üniversitede ilgili yarıyılı tamamlamadan önce ders programında yapılan tüm değişiklikleri bölüm/EABD değişim programları koordinatörüne bildirmek ve varsa Öğrenim Anlaşması ve Akademik Onay Formu kapsamında onay almakla yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yerleştirilen öğrenciler için bölüm/EABD değişim programları koordinatörü, öğrencilerin tez ve/veya akademik danışmanları ve bölüm/EABD başkanlığı tarafından gidecekleri üniversitede alacakları ders programı kararlaştırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kararlaştırılan ders programı varsa Öğrenim Anlaşması’nda belirtilir ve öğrenci, bölüm/EABD değişim programları koordinatörü ve Üniversite değişim programları koordinatörü tarafından imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Değişim programları kapsamında yurt dışında alınacak dersler ve bu derslerin ODTÜ'deki karşılıkları Akademik Onay Formu’nda belirtilir. Bu form öğrenci, bölüm/EADB başkanı ve fakülte/enstitü değişim programları koordinatörü tarafından imzalanarak öğrenci tarafından UIO'ya iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Erasmus programına katılan öğrencilerin bir yarıyılda 30 AKTS (ECTS) kredilik ders almaları gerekir. Gerekçeli durumlarda bu kredi miktarı en az 20 olabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenci yurt dışındaki üniversitede ilgili yarıyılı tamamlamadan önce ders programında yapılan tüm değişiklikleri bölüm/EABD değişim programları koordinatörüne bildirmek ve varsa Öğrenim Anlaşması ve Akademik Onay Formu kapsamında onay almakla yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m10",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yurt dışındaki üniversiteye başvuru ve kabul süreci",
+   "tam_metin": "(1) Yurt dışındaki üniversite ile yazışmalar UIO tarafından yapılır. Yurt dışındaki üniversite tarafından istenen belgelerin hazırlanması öğrencinin sorumluluğundadır. Ancak belgelerin hazırlanmasında UIO ilgili öğrenciye danışmanlık hizmeti verir.\n(2) Başvuru evrakları yurt dışındaki üniversitenin ilgili ofisine öğrenci tarafından, UIO ile koordineli bir şekilde, son başvuru tarihinden önce iletilir.\n(3) Seyahat detayları ve vize işlemleri öğrencilerin kendi sorumluluğundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt dışındaki üniversite ile yazışmalar UIO tarafından yapılır. Yurt dışındaki üniversite tarafından istenen belgelerin hazırlanması öğrencinin sorumluluğundadır. Ancak belgelerin hazırlanmasında UIO ilgili öğrenciye danışmanlık hizmeti verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvuru evrakları yurt dışındaki üniversitenin ilgili ofisine öğrenci tarafından, UIO ile koordineli bir şekilde, son başvuru tarihinden önce iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Seyahat detayları ve vize işlemleri öğrencilerin kendi sorumluluğundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m11",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Öğrencilerin ODTÜ' deki statüleri",
+   "tam_metin": "(1) Öğrenciler, değişim programları kapsamında yurt dışında bulunacakları süre içinde ilgili yönetmelik çerçevesinde izinli sayılmak üzere bölüm/EABD başkanlıklarına başvurur.\n(2) Değişim programları çerçevesinde yurt dışındaki üniversitede geçirilen süre, azami öğrenim süresine dahildir, ancak öğrencinin azami izin süresinden eksiltilmez.\n(3) Bu programdan yararlanmak isteyen araştırma görevlilerinin durumları ilgili yönetmelikler ve yönergeler çerçevesinde değerlendirilir.\n(4) Yurtta ikamet etmekte olan öğrenciler, yurt haklarının saklı tutulması için yurtlar yönetimine başvurur.\n(5) Değişim programına katılan burslu öğrencilerin burslarının devamı, dondurulması veya iptali konusu bursu veren ilgili kişi/ birimin takdirindedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler, değişim programları kapsamında yurt dışında bulunacakları süre içinde ilgili yönetmelik çerçevesinde izinli sayılmak üzere bölüm/EABD başkanlıklarına başvurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Değişim programları çerçevesinde yurt dışındaki üniversitede geçirilen süre, azami öğrenim süresine dahildir, ancak öğrencinin azami izin süresinden eksiltilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu programdan yararlanmak isteyen araştırma görevlilerinin durumları ilgili yönetmelikler ve yönergeler çerçevesinde değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yurtta ikamet etmekte olan öğrenciler, yurt haklarının saklı tutulması için yurtlar yönetimine başvurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Değişim programına katılan burslu öğrencilerin burslarının devamı, dondurulması veya iptali konusu bursu veren ilgili kişi/ birimin takdirindedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m12",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Erasmus ve mevlana programlarında sözleşme ve hibelerin ödenmesi",
+   "tam_metin": "(1) Öğrenci gitmeden önce ODTÜ ile öğrenci arasında bir hibe sözleşmesi imzalanır. Bu sözleşme ile öğrencinin değişim programına katılacağı kesinleşir. Hibe sözleşmesi imzalayan öğrencilerin isimleri UIO tarafından Öğrenci İşleri Daire Başkanlığı'na bildirilir.\n(2) Hibeler o yıl için belirlenen ve duyurulan şekilde ödenir.\n(3) Değişim programlarını tamamlayıp dönen öğrenci, sözleşme uyarınca, yurt dışındaki üniversitenin not çizelgesini, yurt dışındaki üniversitede yaptığı ders değişikliklerini de içeren, imzaları tamamlanmış Öğrenim Anlaşması ve Akademik Onay Formu’nu, değişim programında geçirdiği süreyi teyit eden Süre Formu’nu ve UIO’nun internet sitesinde yer alan Nihai Rapor Formu’nu UIO'ya teslim etmekle yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci gitmeden önce ODTÜ ile öğrenci arasında bir hibe sözleşmesi imzalanır. Bu sözleşme ile öğrencinin değişim programına katılacağı kesinleşir. Hibe sözleşmesi imzalayan öğrencilerin isimleri UIO tarafından Öğrenci İşleri Daire Başkanlığı'na bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Hibeler o yıl için belirlenen ve duyurulan şekilde ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Değişim programlarını tamamlayıp dönen öğrenci, sözleşme uyarınca, yurt dışındaki üniversitenin not çizelgesini, yurt dışındaki üniversitede yaptığı ders değişikliklerini de içeren, imzaları tamamlanmış Öğrenim Anlaşması ve Akademik Onay Formu’nu, değişim programında geçirdiği süreyi teyit eden Süre Formu’nu ve UIO’nun internet sitesinde yer alan Nihai Rapor Formu’nu UIO'ya teslim etmekle yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m13",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Ders saydırma işlemleri",
+   "tam_metin": "(1) Ders saydırma sürecinde temel alınacak belgeler varsa Öğrenim Anlaşması, Akademik Onay Formu ve yurt dışındaki üniversiteden gelen not çizelgesidir. İlgili akademik birimler gerekli görürlerse bunların dışında ek belge talep edebilirler.\n(2) Öğrenciler, ders saydırma işlemleri için yurt dışındaki üniversiteden alınmış not çizelgesinin aslı ile birlikte ilgili bölüm/EABD başkanlıklarına başvurur.\n(3) Ders sayımları; ilgili bölüm/EABD koordinatörünün, tez ve/veya akademik danışmanın ve bölüm/EABD başkanının önerisi üzerine fakülte/enstitü yönetim kurulu kararı ile yapılır. Not çizelgesinde belirtilen tüm dersler Akademik Onay Formu göz önüne alınarak ilgili kurullar tarafından değerlendirilir.\n(4) Varsa Öğrenim Anlaşması ve Akademik Onay Formu’nda belirtilmeyen dersler konusunda karar almaya ilgili yönetim kurulu yetkilidir.\n(5) Değişim programları kapsamında saydırılan dersler öğrencinin dönem ve genel not ortalamasına katılmaz.\n(6) Lisans öğrencileri için ODTÜ'de sayılacak derslerin sayıları veya eşdeğer kredileri toplamı, ilgili yönetmeliğin dönem ders yüküne ilişkin maddelerinde belirtilen sınırları aşamaz.\n(7) Yüksek lisans ve lisans sonrası doktora programı öğrencilerinin değişim programı kapsamında sayılan en fazla iki dersi (ODTÜ'de kayıtlı olduğu programda lisans dersi almamış olmak kaydı ile) lisans seviyesindeki derslerden oluşabilir.\n(8) Değişim programı kapsamında sayılacak derslerin kredisinin toplamı, kayıtlı olunan programın toplam kredisinin 1/3’ünden fazla olamaz.\n(9) Müfredatta yer alan dersler için ders saydırma işlemlerine ilişkin esaslar aşağıda belirtilmiştir.\na) Yurt dışındaki üniversiteden alınan not çizelgesinde yer alan; ODTÜ’de lisans derslerinde CC, lisansüstü derslerde BB ve üzeri nota karşılık gelen ve ilgili akademik birimin önerisi üzerine ilgili yönetim kurulunca uygun görülen dersler için, öğrenci ODTÜ’deki eşdeğeri derslerden “muaf” tutulur.\nb) Muaf tutulan derslerin kredileri öğrencinin kayıtlı olduğu diploma programındaki yükümlülüklerinin yerine sayılır.\nc) Yurt dışındaki üniversiteden alınan dersler, AKTS/ECTS kredileriyle birlikte, not çizelgesinin açıklamalar bölümünde yer alır.\n(10) Müfredatta yer almayan dersler için ders saydırma işlemlerine ilişkin esaslar aşağıda belirtilmiştir.\na) Yurt dışındaki üniversiteden alınan not çizelgesinde yer alan; ODTÜ’de lisans derslerinde CC, lisansüstü derslerde BB ve üzeri bir nota karşılık gelen ve ilgili akademik birimin önerisi üzerine ilgili yönetim kurulunca uygun görülen dersler, AKTS/ECTS veya Üniversitede kullanılan kredi sistemi kredileriyle birlikte, not çizelgesinin açıklamalar bölümünde NI statüde yer alır.\n(11) Ders sayımı işlemleri Öğrenci İşleri Daire Başkanlığı'nca öğrencinin not çizelgelerine işlendikten sonra not çizelgesinin bir kopyası ilgili bölüm/EABD başkanlığına ve UIO’ya gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ders saydırma sürecinde temel alınacak belgeler varsa Öğrenim Anlaşması, Akademik Onay Formu ve yurt dışındaki üniversiteden gelen not çizelgesidir. İlgili akademik birimler gerekli görürlerse bunların dışında ek belge talep edebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenciler, ders saydırma işlemleri için yurt dışındaki üniversiteden alınmış not çizelgesinin aslı ile birlikte ilgili bölüm/EABD başkanlıklarına başvurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ders sayımları; ilgili bölüm/EABD koordinatörünün, tez ve/veya akademik danışmanın ve bölüm/EABD başkanının önerisi üzerine fakülte/enstitü yönetim kurulu kararı ile yapılır. Not çizelgesinde belirtilen tüm dersler Akademik Onay Formu göz önüne alınarak ilgili kurullar tarafından değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Varsa Öğrenim Anlaşması ve Akademik Onay Formu’nda belirtilmeyen dersler konusunda karar almaya ilgili yönetim kurulu yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Değişim programları kapsamında saydırılan dersler öğrencinin dönem ve genel not ortalamasına katılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Lisans öğrencileri için ODTÜ'de sayılacak derslerin sayıları veya eşdeğer kredileri toplamı, ilgili yönetmeliğin dönem ders yüküne ilişkin maddelerinde belirtilen sınırları aşamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Yüksek lisans ve lisans sonrası doktora programı öğrencilerinin değişim programı kapsamında sayılan en fazla iki dersi (ODTÜ'de kayıtlı olduğu programda lisans dersi almamış olmak kaydı ile) lisans seviyesindeki derslerden oluşabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Değişim programı kapsamında sayılacak derslerin kredisinin toplamı, kayıtlı olunan programın toplam kredisinin 1/3’ünden fazla olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Müfredatta yer alan dersler için ders saydırma işlemlerine ilişkin esaslar aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt dışındaki üniversiteden alınan not çizelgesinde yer alan; ODTÜ’de lisans derslerinde CC, lisansüstü derslerde BB ve üzeri nota karşılık gelen ve ilgili akademik birimin önerisi üzerine ilgili yönetim kurulunca uygun görülen dersler için, öğrenci ODTÜ’deki eşdeğeri derslerden “muaf” tutulur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Muaf tutulan derslerin kredileri öğrencinin kayıtlı olduğu diploma programındaki yükümlülüklerinin yerine sayılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yurt dışındaki üniversiteden alınan dersler, AKTS/ECTS kredileriyle birlikte, not çizelgesinin açıklamalar bölümünde yer alır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Müfredatta yer almayan dersler için ders saydırma işlemlerine ilişkin esaslar aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt dışındaki üniversiteden alınan not çizelgesinde yer alan; ODTÜ’de lisans derslerinde CC, lisansüstü derslerde BB ve üzeri bir nota karşılık gelen ve ilgili akademik birimin önerisi üzerine ilgili yönetim kurulunca uygun görülen dersler, AKTS/ECTS veya Üniversitede kullanılan kredi sistemi kredileriyle birlikte, not çizelgesinin açıklamalar bölümünde NI statüde yer alır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Ders sayımı işlemleri Öğrenci İşleri Daire Başkanlığı'nca öğrencinin not çizelgelerine işlendikten sonra not çizelgesinin bir kopyası ilgili bölüm/EABD başkanlığına ve UIO’ya gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m14",
+   "bolum": "İKİNCİ BÖLÜM - Değişim Programları Kapsamında Giden Öğrenciler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Katkı payı/öğrenim ücretleri ve diğer ücretler",
+   "tam_metin": "(1) Katkı payı/öğrenim ücreti ödemesi gereken öğrencilerden değişim programına katılanlar, yurt dışındaki eğitimleri sırasında kendi üniversitelerine katkı payı/öğrenim ücreti öderler ayrıca yurt dışındaki üniversiteye öğrenim ücreti ödemezler.\n(2) Barınma, ulaşım, sağlık sigortası ve benzeri kişisel harcamalar öğrencilerin sorumluluğundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Katkı payı/öğrenim ücreti ödemesi gereken öğrencilerden değişim programına katılanlar, yurt dışındaki eğitimleri sırasında kendi üniversitelerine katkı payı/öğrenim ücreti öderler ayrıca yurt dışındaki üniversiteye öğrenim ücreti ödemezler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Barınma, ulaşım, sağlık sigortası ve benzeri kişisel harcamalar öğrencilerin sorumluluğundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Değişim Programları Kapsamında ODTÜ’ye Gelen Öğrenciler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "ODTÜ'ye başvuru",
+   "tam_metin": "(1) ODTÜ'ye değişim öğrencisi olarak gelmek isteyen öğrenci UIO internet sayfasından başvuru formunu temin eder, doldurur ve ODTÜ UIO'ya son başvuru tarihinden önce gönderir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ'ye değişim öğrencisi olarak gelmek isteyen öğrenci UIO internet sayfasından başvuru formunu temin eder, doldurur ve ODTÜ UIO'ya son başvuru tarihinden önce gönderir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Değişim Programları Kapsamında ODTÜ’ye Gelen Öğrenciler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Ders seçimi ve öğrenim anlaşması",
+   "tam_metin": "(1) Gelen öğrenci, ODTÜ internet sayfasından yararlanarak başvuru formunda alacağı dersleri belirtir.\n(2) Derslerin açılmaması durumunda başvuru formunda belirtilen derslerde değişiklik yapılabilir.\n(3) Bölüm/EABD değişim programları koordinatörleri, değişim programları kapsamında gelen öğrencilerin ders seçimlerinde yardımcı olur ve öğrencilerin kayıt formunu onaylar.\n(4) Erasmus ve Mevlana programı öğrencisi olarak gelecek olanlar Öğrenim Anlaşması’nı UIO’ya gönderir.\n(5) Gelen öğrencilerin derslerden geri çekilmeleri konusunda ODTÜ Lisans Eğitim Öğretim Yönetmeliğinin derslerden çekilme maddesinde yer alan bir yarıyılda en fazla bir dersten çekilme işlemi yapılma kuralı uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Gelen öğrenci, ODTÜ internet sayfasından yararlanarak başvuru formunda alacağı dersleri belirtir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Derslerin açılmaması durumunda başvuru formunda belirtilen derslerde değişiklik yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bölüm/EABD değişim programları koordinatörleri, değişim programları kapsamında gelen öğrencilerin ders seçimlerinde yardımcı olur ve öğrencilerin kayıt formunu onaylar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Erasmus ve Mevlana programı öğrencisi olarak gelecek olanlar Öğrenim Anlaşması’nı UIO’ya gönderir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Gelen öğrencilerin derslerden geri çekilmeleri konusunda ODTÜ Lisans Eğitim Öğretim Yönetmeliğinin derslerden çekilme maddesinde yer alan bir yarıyılda en fazla bir dersten çekilme işlemi yapılma kuralı uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Değişim Programları Kapsamında ODTÜ’ye Gelen Öğrenciler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Kabul mektubunun gönderilmesi",
+   "tam_metin": "(1) Başvuru evrakı ve Öğrenim Anlaşması alındıktan sonra, iki üniversite arasındaki değişim dengesi (giden-gelen öğrenci sayısı arasındaki oran) ve öğrencinin akademik durumu göz önüne alınarak başvurusu değerlendirilir.\n(2) Kabul edilen öğrencilere UIO tarafından kabul mektupları hazırlanır ve gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuru evrakı ve Öğrenim Anlaşması alındıktan sonra, iki üniversite arasındaki değişim dengesi (giden-gelen öğrenci sayısı arasındaki oran) ve öğrencinin akademik durumu göz önüne alınarak başvurusu değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kabul edilen öğrencilere UIO tarafından kabul mektupları hazırlanır ve gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m18",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Değişim Programları Kapsamında ODTÜ’ye Gelen Öğrenciler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Gelecek öğrencilerin bilgilendirilmesi",
+   "tam_metin": "(1) Öğrencilere kabul mektubu ile birlikte bilgi notları gönderilir. Bilgi notlarında vize işlemleri, akademik takvim, uyum programı ve benzeri bilgiler yer alır.\n(2) UIO gelen öğrencilerin ODTÜ içi idari işlemlerinde danışmanlık yapar.\n(3) Mevlana programı kapsamında gelen öğrenciler hibelerini almak için gerekli belgeleri UIO’ya teslim ederler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilere kabul mektubu ile birlikte bilgi notları gönderilir. Bilgi notlarında vize işlemleri, akademik takvim, uyum programı ve benzeri bilgiler yer alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "UIO gelen öğrencilerin ODTÜ içi idari işlemlerinde danışmanlık yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mevlana programı kapsamında gelen öğrenciler hibelerini almak için gerekli belgeleri UIO’ya teslim ederler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Değişim Programları Kapsamında ODTÜ’ye Gelen Öğrenciler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Gelen Öğrencilere Uyum (Oryantasyon) Programı",
+   "tam_metin": "(1) Öğrenciler için UIO tarafından her yarıyıl başında bir uyum programı düzenlenir.\n(2) Bu program kapsamında öğrencilere seminerler verilir, çeşitli sosyal ve kültürel etkinlikler, üniversite tanıtımı, geziler düzenlenir.\n(3) Bölüm/EABD değişim programları koordinatörleri gelen değişim programı öğrencilerine bölüme/programa uyumları konusunda danışmanlık yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler için UIO tarafından her yarıyıl başında bir uyum programı düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu program kapsamında öğrencilere seminerler verilir, çeşitli sosyal ve kültürel etkinlikler, üniversite tanıtımı, geziler düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bölüm/EABD değişim programları koordinatörleri gelen değişim programı öğrencilerine bölüme/programa uyumları konusunda danışmanlık yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Değişim Programları Kapsamında ODTÜ’ye Gelen Öğrenciler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "ODTÜ'de değişimini tamamlayan öğrenciler",
+   "tam_metin": "(1) ODTÜ'de programını tamamlayan değişim programları öğrencileri ülkelerine dönmeden önce ODTÜ öğrenci kimlik kartlarını ve Kayıt Sildirme Formu’nu UIO'ya teslim eder.\n(2) Öğrenciler yurtlara ödedikleri depozitoyu geri alır.\n(3) Bu işlemleri tamamlayan öğrencilerin yarıyıl içinde kullandıkları ODTÜ e-posta hesapları kapatılır ve kendi üniversitelerinin uluslararası işbirliği ofislerine UIO tarafından resmi not çizelgeleri gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ'de programını tamamlayan değişim programları öğrencileri ülkelerine dönmeden önce ODTÜ öğrenci kimlik kartlarını ve Kayıt Sildirme Formu’nu UIO'ya teslim eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenciler yurtlara ödedikleri depozitoyu geri alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu işlemleri tamamlayan öğrencilerin yarıyıl içinde kullandıkları ODTÜ e-posta hesapları kapatılır ve kendi üniversitelerinin uluslararası işbirliği ofislerine UIO tarafından resmi not çizelgeleri gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Staj Hareketliliği",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Staj hareketliliği",
+   "tam_metin": "(1) Erasmus öğrenci staj hareketliliği programına başvuracak öğrencilerin aşağıdaki koşulları sağlamış olması gerekir:\na) Genel not ortalamalarının lisans öğrencileri için en az 2.50, lisansüstü öğrenciler için en az 3.00 olması,\nb) Staj yapacakları işletmeyi/kurumu kendilerinin belirlemesi ve iletişim sağlaması,\nc) Son başvuru tarihine kadar staj yapacakları işletme/kurumdan kabul mektubu almış olması.\nç) Bir öğrenci üniversite eğitimi boyunca her seviyede (lisans, yüksek lisans, doktora), Üniversiteye tahsis edilen hibe miktarı yeterli olduğu sürece, 12 aya kadar Erasmus staj programından hibeli olarak yararlanabilir. Ancak öğrenim ve staj hareketlilik süreleri toplamı ilgili eğitim seviyesi için 12 ayı geçemez.\n(2) Son sınıf öğrencileri, öğrenci statüsünde iken staj hareketliliği için başvurabilir, ancak staj faaliyetinin mezuniyet tarihinden itibaren 12 ay içerisinde tamamlanması gerekir.\n(3) Öğrenciler stajın konusu, süresi ve benzeri konularda ilgili bölüm/EABD başkanlıklarının onayını alır.\n(4) Başvurular, başvuru sürecinden önce açıklanan ve o yıl için belirlenen ölçütler göz önüne alınarak Üniversite Değişim Programları Komisyonu’nun belirlediği ilkeler çerçevesinde yapılır.\n(5) Öğrenci gitmeden önce ODTÜ ile öğrenci arasında bir hibe sözleşmesi imzalanır. Bu sözleşme ile öğrencinin Erasmus staj hareketliliği programına katılacağı kesinleşir.\n(6) Hibeler o yıl için belirlenen ve duyurulan şekilde ödenir.\n(7) Stajlarını tamamlayıp dönen öğrenciler gerekli belgelerle bölüm/EABD başkanlıklarına başvurur. Staj faaliyetinde temel alınacak belgeler, Staj için Akademik Onay Formu, katılım belgesi, staj raporu ve staj programında geçirdiği süreyi teyit eden Süre Formu’dur. İlgili akademik birimler gerekli görürlerse bunların dışında ek belge talep edebilir.\n(8) Stajın programa sayımı; ilgili bölüm/EABD koordinatörünün ve bölüm/EABD başkanının önerisi üzerine, Staj için Akademik Onay Formu da göz önüne alınarak, fakülte/enstitü yönetim kurulu kararı ile yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Erasmus öğrenci staj hareketliliği programına başvuracak öğrencilerin aşağıdaki koşulları sağlamış olması gerekir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Genel not ortalamalarının lisans öğrencileri için en az 2.50, lisansüstü öğrenciler için en az 3.00 olması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Staj yapacakları işletmeyi/kurumu kendilerinin belirlemesi ve iletişim sağlaması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Son başvuru tarihine kadar staj yapacakları işletme/kurumdan kabul mektubu almış olması."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bir öğrenci üniversite eğitimi boyunca her seviyede (lisans, yüksek lisans, doktora), Üniversiteye tahsis edilen hibe miktarı yeterli olduğu sürece, 12 aya kadar Erasmus staj programından hibeli olarak yararlanabilir. Ancak öğrenim ve staj hareketlilik süreleri toplamı ilgili eğitim seviyesi için 12 ayı geçemez."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Son sınıf öğrencileri, öğrenci statüsünde iken staj hareketliliği için başvurabilir, ancak staj faaliyetinin mezuniyet tarihinden itibaren 12 ay içerisinde tamamlanması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrenciler stajın konusu, süresi ve benzeri konularda ilgili bölüm/EABD başkanlıklarının onayını alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Başvurular, başvuru sürecinden önce açıklanan ve o yıl için belirlenen ölçütler göz önüne alınarak Üniversite Değişim Programları Komisyonu’nun belirlediği ilkeler çerçevesinde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenci gitmeden önce ODTÜ ile öğrenci arasında bir hibe sözleşmesi imzalanır. Bu sözleşme ile öğrencinin Erasmus staj hareketliliği programına katılacağı kesinleşir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Hibeler o yıl için belirlenen ve duyurulan şekilde ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Stajlarını tamamlayıp dönen öğrenciler gerekli belgelerle bölüm/EABD başkanlıklarına başvurur. Staj faaliyetinde temel alınacak belgeler, Staj için Akademik Onay Formu, katılım belgesi, staj raporu ve staj programında geçirdiği süreyi teyit eden Süre Formu’dur. İlgili akademik birimler gerekli görürlerse bunların dışında ek belge talep edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Stajın programa sayımı; ilgili bölüm/EABD koordinatörünün ve bölüm/EABD başkanının önerisi üzerine, Staj için Akademik Onay Formu da göz önüne alınarak, fakülte/enstitü yönetim kurulu kararı ile yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m22",
+   "bolum": "BEŞİNCİ BÖLÜM - Personel Hareketliliği",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Ders verme hareketliliği ve eğitim alma hareketliliği",
+   "tam_metin": "(1) Personel hareketliliği, ders verme ve eğitim alma hareketliliği olmak üzere iki tip hareketliliği içerir.\n(2) Erasmus veya Mevlana programı kapsamındaki ders verme hareketliliğinden yararlanmak için aşağıdaki koşulların sağlanmış olması gerekir:\na) ODTÜ'de tam zamanlı öğretim elemanı olunması,\nb) Hareketliliğin gerçekleşeceği yurt dışındaki yükseköğretim kurumu ile ODTÜ arasında kurumlararası anlaşma olması,\nc) UIO tarafından bölümlere gönderilen teklif çağrısına yanıt verilmiş olması,\nç) ODTÜ ile gidilecek olan kurum tarafından kabul edilen bir \"öğretim programı\" nın olması,\nd) O yıl için Ulusal Ajans ya da YÖK tarafından belirlenen minimum ders verme saatini yurt dışındaki üniversitede yerine getirecek olması.\n(3) Erasmus kapsamındaki eğitim alma hareketliliğinden yararlanmak için aşağıdaki koşulların sağlanmış olması gerekir:\na) ODTÜ'de tam zamanlı olarak görev yapan öğretim elemanı veya idari personel olunması,\nb) Bir yıl önceden UIO tarafından bölümlere ve ilgili idari birimlere gönderilen teklif çağrısına yanıt verilmiş olması,\nc) İş Planı Formu’nun ODTÜ ile gidilecek olan kurum arasında onaylanmış olması,\nç) O yıl için belirlenen minimum hareketlilik süresinin sağlanacak olması.\n(4) Eğitim alma hareketliliği yurt dışındaki bir yükseköğretim kurumu veya bir işletmede gerçekleşebilir.\n(5) Başvurular, başvuru sürecinden önce açıklanan ve o yıl için belirlenen ölçütler göz önüne alınarak Üniversite Değişim Programları Komisyonu’nun belirlediği ilkeler çerçevesinde yapılır.\n(6) Başvurusu kabul edilen personel yurt dışında geçireceği süre için ilgili birim yöneticisinden izin almakla yükümlüdür.\n(7) İlgili personel gitmeden önce ODTÜ ile arasında bir hibe sözleşmesi imzalanır. Bu sözleşme ile ilgili personelin Erasmus personel hareketliliği programına katılacağı kesinleşir.\n(8) Hibeler o yıl için belirlenen ve duyurulan şekilde ödenir.\n(9) Hareketlilik süresini tamamlayan personel Personel hareketliliği faaliyet raporu formunu, seyahat belgelerini ve süre teyit formunu UIO'ya teslim etmekle yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Personel hareketliliği, ders verme ve eğitim alma hareketliliği olmak üzere iki tip hareketliliği içerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Erasmus veya Mevlana programı kapsamındaki ders verme hareketliliğinden yararlanmak için aşağıdaki koşulların sağlanmış olması gerekir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ODTÜ'de tam zamanlı öğretim elemanı olunması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Hareketliliğin gerçekleşeceği yurt dışındaki yükseköğretim kurumu ile ODTÜ arasında kurumlararası anlaşma olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "UIO tarafından bölümlere gönderilen teklif çağrısına yanıt verilmiş olması,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "ODTÜ ile gidilecek olan kurum tarafından kabul edilen bir \"öğretim programı\" nın olması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "O yıl için Ulusal Ajans ya da YÖK tarafından belirlenen minimum ders verme saatini yurt dışındaki üniversitede yerine getirecek olması."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Erasmus kapsamındaki eğitim alma hareketliliğinden yararlanmak için aşağıdaki koşulların sağlanmış olması gerekir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ODTÜ'de tam zamanlı olarak görev yapan öğretim elemanı veya idari personel olunması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bir yıl önceden UIO tarafından bölümlere ve ilgili idari birimlere gönderilen teklif çağrısına yanıt verilmiş olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İş Planı Formu’nun ODTÜ ile gidilecek olan kurum arasında onaylanmış olması,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "O yıl için belirlenen minimum hareketlilik süresinin sağlanacak olması."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Eğitim alma hareketliliği yurt dışındaki bir yükseköğretim kurumu veya bir işletmede gerçekleşebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Başvurular, başvuru sürecinden önce açıklanan ve o yıl için belirlenen ölçütler göz önüne alınarak Üniversite Değişim Programları Komisyonu’nun belirlediği ilkeler çerçevesinde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Başvurusu kabul edilen personel yurt dışında geçireceği süre için ilgili birim yöneticisinden izin almakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "İlgili personel gitmeden önce ODTÜ ile arasında bir hibe sözleşmesi imzalanır. Bu sözleşme ile ilgili personelin Erasmus personel hareketliliği programına katılacağı kesinleşir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Hibeler o yıl için belirlenen ve duyurulan şekilde ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Hareketlilik süresini tamamlayan personel Personel hareketliliği faaliyet raporu formunu, seyahat belgelerini ve süre teyit formunu UIO'ya teslim etmekle yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m23",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Kuzey Kıbrıs Kampusu",
+   "tam_metin": "(1) Kuzey Kıbrıs Kampusunda yürütülen değişim programlarının uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kuzey Kıbrıs Kampusunda yürütülen değişim programlarının uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m24",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosu tarafından onaylandığı 17.06.2014 tarihinden itibaren yürürlüğe girer ve 2014-2015 Eğitim Öğretim Yılında değişim programlarına katılacak öğrencileri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosu tarafından onaylandığı 17.06.2014 tarihinden itibaren yürürlüğe girer ve 2014-2015 Eğitim Öğretim Yılında değişim programlarına katılacak öğrencileri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_degisim_m25",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

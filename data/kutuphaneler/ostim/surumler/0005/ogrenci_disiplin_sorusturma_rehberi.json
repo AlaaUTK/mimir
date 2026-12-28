@@ -1,0 +1,1523 @@
+{
+ "mevzuat_id": "mevzuat:ogrenci_disiplin_sorusturma_rehberi",
+ "ad": "OSTİM Teknik Üniversitesi Öğrenci Disiplin Soruşturma Rehberi",
+ "kisa_ad": "Öğrenci Disiplin Soruşturma Rehberi",
+ "madde_prefix": "ogrenci_disiplin_sorusturma_rehberi",
+ "norm_turu": "Rehber",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "111 ÖĞRENCİ DİSİPLİN SORUŞTURMA REHBERİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "1 E-17946127-010.08-17146",
+   "tam_metin": "(1) 1 E-17946127-010.08-17146\n(2) 24.03.2023 ÖĞRENCİ DİSİPLİN SORUŞTURMA REHBERİ GİRİŞ 2547 sayılı Yükseköğretim Kanunun 54. maddesi ile öğrencilerin disiplin cezaları ve disiplin cezalarını gerektiren disiplin suçları düzenlenmiştir.\n(3) Disiplin cezası uygulanması gereken fiiller nedeni ile soruşturma açılması, yürütülmesi, sonuçlandırılmasına ilişkin esas ve usuller sunulmuştur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1 E-17946127-010.08-17146",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "24.03.2023 ÖĞRENCİ DİSİPLİN SORUŞTURMA REHBERİ GİRİŞ 2547 sayılı Yükseköğretim Kanunun 54. maddesi ile öğrencilerin disiplin cezaları ve disiplin cezalarını gerektiren disiplin suçları düzenlenmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Disiplin cezası uygulanması gereken fiiller nedeni ile soruşturma açılması, yürütülmesi, sonuçlandırılmasına ilişkin esas ve usuller sunulmuştur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "İÇİNDEKİLER",
+   "tam_metin": "(1) İÇİNDEKİLER 1-Öğrencilere uygulanacak disiplin mevzuatı 2-Disiplin cezaları\n(2) 2.1-Kınama cezasını gerektiren eylemler\n(3) 2.2-Üniversiteden bir haftadan bir aya kadar uzaklaştırma cezasını gerektiren eylemler\n(4) 2.3-Üniversiteden bir yarıyıl için uzaklaştırma cezasını gerektiren eylemler\n(5) 2.4-Üniversiteden iki yarıyıl için uzaklaştırma cezasını gerektiren eylemler\n(6) 2.5-Üniversiteden çıkarma cezasını gerektiren eylemler\n(7) 2.6-Disiplin suçunun tekerrürü 3-Disiplin soruşturması açmaya yetkili disiplin amirleri 4- Soruşturmanın süresi ve zaman aşımı 5-Savunma hakkı 6-Disiplin soruşturmasında uyulacak esaslar 7-Disiplin cezası verme yetkisi 8-Disiplin kurullarının çalışma usulü 9-Oylama, karar ve karar süreleri 10-Disiplin soruşturmasının sonucunun bildirilmesi, başvuru yolları ve cezaların uygulanması 11-Disiplin iş ve işlemlerinde dikkat edilecek hususlar 12-Yazı örnekleri\n(8) 12.1-Soruşturma emri yazısı.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İÇİNDEKİLER 1-Öğrencilere uygulanacak disiplin mevzuatı 2-Disiplin cezaları",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2.1-Kınama cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2.2-Üniversiteden bir haftadan bir aya kadar uzaklaştırma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "2.3-Üniversiteden bir yarıyıl için uzaklaştırma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "2.4-Üniversiteden iki yarıyıl için uzaklaştırma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "2.5-Üniversiteden çıkarma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "2.6-Disiplin suçunun tekerrürü 3-Disiplin soruşturması açmaya yetkili disiplin amirleri 4- Soruşturmanın süresi ve zaman aşımı 5-Savunma hakkı 6-Disiplin soruşturmasında uyulacak esaslar 7-Disiplin cezası verme yetkisi 8-Disiplin kurullarının çalışma usulü 9-Oylama, karar ve karar süreleri 10-Disiplin soruşturmasının sonucunun bildirilmesi, başvuru yolları ve cezaların uygulanması 11-Disiplin iş ve işlemlerinde dikkat edilecek hususlar 12-Yazı örnekleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "12.1-Soruşturma emri yazısı.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "12.2-Şikayetçi ifadeye çağrı yazısı",
+   "tam_metin": "(1) 12.2-Şikayetçi ifadeye çağrı yazısı\n(2) 12.3-Şikayetçi ifade tutanağı\n(3) 12.4-Savunmaya davet yazısı\n(4) 12.5-Savunma tutanağı\n(5) 12.6-Tanık davet yazısı.\n(6) 12.7-Tanık ifade tutanağı\n(7) 12.8-Daha önce disiplin cezası alıp almadığı belge istem yazısı\n(8) 12.9-Soruşturma raporu\n(9) 12.10-Disiplin cezası “daha önce disiplin cezası almayanlar için” öğrenciye tebliğ yazısı\n(10) 12.11-Disiplin cezası “daha önce disiplin cezası almış olanlar için” öğrenciye tebliğ yazısı 2 1-ÖĞRENCİLERE UYGULANACAK DİSİPLİN MEVZUATI\n(11) a) 2547 sayılı Kanunun 54. maddesi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "12.2-Şikayetçi ifadeye çağrı yazısı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "12.3-Şikayetçi ifade tutanağı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "12.4-Savunmaya davet yazısı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "12.5-Savunma tutanağı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "12.6-Tanık davet yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "12.7-Tanık ifade tutanağı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "12.8-Daha önce disiplin cezası alıp almadığı belge istem yazısı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "12.9-Soruşturma raporu",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "12.10-Disiplin cezası “daha önce disiplin cezası almayanlar için” öğrenciye tebliğ yazısı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "12.11-Disiplin cezası “daha önce disiplin cezası almış olanlar için” öğrenciye tebliğ yazısı 2 1-ÖĞRENCİLERE UYGULANACAK DİSİPLİN MEVZUATI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "a) 2547 sayılı Kanunun 54. maddesi.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m4",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 4",
+   "madde_basligi": "2-DİSİPLİN CEZALARI",
+   "tam_metin": "(1) 2-DİSİPLİN CEZALARI\n(2) a) Kınama.\n(3) b) Üniversiteden bir haftadan bir aya kadar uzaklaştırma.\n(4) c) Üniversiteden bir yarıyıl için uzaklaştırma.\n(5) d) Üniversiteden iki yarıyıl için uzaklaştırma.\n(6) e) Üniversiteden çıkarma.\n(7) 2.1-Kınama cezasını gerektiren eylemler\n(8) a) Üniversite yetkililerince istenilen bilgileri yanıltmak amacıyla eksik veya yanlış bildirmek.\n(9) b) Ders, seminer, sınav, uygulama, laboratuvar, atölye çalışması, bilimsel toplantı ve konferans gibi çalışmaların düzenini bozmak.\n(10) c) Üniversite içinde izinsiz olarak bildiri dağıtmak, afiş veya pankart asmak,\n(11) ç) Üniversitece veya Üniversitenin izniyle asılmış güncel duyuruları, program ve benzerlerini koparmak, yırtmak, değiştirmek, karalamak veya kirletmek.\n(12) d) Sınavlarda kopyaya teşebbüs etmek.\n(13) e) Üniversite kampüsünde üniversite senatosu tarafından belirlenen alanlar dışında, sigara ve diğer tütün ürünleri ile elektronik sigara kullanmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2-DİSİPLİN CEZALARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Kınama.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Üniversiteden bir haftadan bir aya kadar uzaklaştırma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Üniversiteden bir yarıyıl için uzaklaştırma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "d) Üniversiteden iki yarıyıl için uzaklaştırma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "e) Üniversiteden çıkarma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "2.1-Kınama cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "a) Üniversite yetkililerince istenilen bilgileri yanıltmak amacıyla eksik veya yanlış bildirmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "b) Ders, seminer, sınav, uygulama, laboratuvar, atölye çalışması, bilimsel toplantı ve konferans gibi çalışmaların düzenini bozmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "c) Üniversite içinde izinsiz olarak bildiri dağıtmak, afiş veya pankart asmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "ç) Üniversitece veya Üniversitenin izniyle asılmış güncel duyuruları, program ve benzerlerini koparmak, yırtmak, değiştirmek, karalamak veya kirletmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "d) Sınavlarda kopyaya teşebbüs etmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "e) Üniversite kampüsünde üniversite senatosu tarafından belirlenen alanlar dışında, sigara ve diğer tütün ürünleri ile elektronik sigara kullanmak.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m5",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 5",
+   "madde_basligi": "2.2-Üniversiteden bir haftadan bir aya kadar uzaklaştırma cezasını gerektiren eylemler",
+   "tam_metin": "(1) 2.2-Üniversiteden bir haftadan bir aya kadar uzaklaştırma cezasını gerektiren eylemler\n(2) a) Öğrenme ve öğretme hürriyetini engelleyici veya yükseköğretim kurumlarının işleyiş ve huzurunu bozucu eylemlerde bulunmak.\n(3) b) Disiplin soruşturmalarının usulüne uygun bir şekilde yürütülmesini engellemek.\n(4) c) Üniversiteden aldığı kendine hak sağlayan bir belgeyi başkasına vererek kullandırmak veya başkasına ait bir belgeyi kullanmak.\n(5) ç) Üniversitede kişilerin şeref ve haysiyetini zedeleyen sözlü veya yazılı eylemlerde bulunmak.\n(6) d) Üniversite personelinin, kurum içinde ya da dışında, şeref ve haysiyetini zedeleyen sözlü veya yazılı eylemlerde bulunmak.\n(7) e) Üniversitede alkollü içki içmek.\n(8) f) Üniversiteye ait kapalı veya açık mahallerde yetkililerden izin almadan toplantılar düzenlemek.\n(9) g) Üniversite personeli veya öğrencilerini tehdit etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2.2-Üniversiteden bir haftadan bir aya kadar uzaklaştırma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Öğrenme ve öğretme hürriyetini engelleyici veya yükseköğretim kurumlarının işleyiş ve huzurunu bozucu eylemlerde bulunmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Disiplin soruşturmalarının usulüne uygun bir şekilde yürütülmesini engellemek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Üniversiteden aldığı kendine hak sağlayan bir belgeyi başkasına vererek kullandırmak veya başkasına ait bir belgeyi kullanmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Üniversitede kişilerin şeref ve haysiyetini zedeleyen sözlü veya yazılı eylemlerde bulunmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) Üniversite personelinin, kurum içinde ya da dışında, şeref ve haysiyetini zedeleyen sözlü veya yazılı eylemlerde bulunmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "e) Üniversitede alkollü içki içmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "f) Üniversiteye ait kapalı veya açık mahallerde yetkililerden izin almadan toplantılar düzenlemek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "g) Üniversite personeli veya öğrencilerini tehdit etmek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m6",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 6",
+   "madde_basligi": "2.3-Üniversiteden bir yarıyıl için uzaklaştırma cezasını gerektiren eylemler",
+   "tam_metin": "(1) 2.3-Üniversiteden bir yarıyıl için uzaklaştırma cezasını gerektiren eylemler\n(2) a) Üniversitede işgal ve benzeri fiillerle yükseköğretim kurumunun hizmetlerini engelleyici eylemlerde bulunmak.\n(3) b) Üniversite personeli veya öğrencilerine fiili saldırıda bulunmak.\n(4) c) Üniversitede hırsızlık yapmak.\n(5) ç) Üniversite bünyesinde mevcut bina, demirbaş eşya ve benzeri malzemeyi tahrip etmek veya bilişim sistemine zarar vermek.\n(6) d) Sınavlarda kopya çekmek veya çektirmek.\n(7) e) Seminer, tez ve yayınlarında intihal yapmak veya bunları anket uygulaması, veri toplama gibi akademik değerlendirme içermeyen katkılar hariç olmak üzere, kişisel emeği ve akademik birikimi dışında kısmen ya da tamamen başkalarına yazdırmak.\n(8) f) Üniversiteden uzaklaştırma cezası almış olmasına rağmen bu karara uymamak.\n(9) g) 24/6/2004 tarihli ve 5199 sayılı Hayvanları Koruma Kanununun 28/A maddesinin üçüncü ve dördüncü “Hayvanlara cinsel saldırıda bulunan veya tecavüz eden / bir ev hayvanına veya evcil hayvana işkence eden veya acımasız ve zalimce muamelede bulunan” fıkralarında sayılan fiillerden birini üniversitede işlemek.\n(10) 3\n(11) 2.4-Üniversiteden iki yarıyıl için uzaklaştırma cezasını gerektiren eylemler\n(12) a) Üniversite görevlilerine karşı cebir ve şiddet kullanarak görevin yapılmasına engel olmak.\n(13) b) Öğrencilere karşı cebir ve şiddet kullanarak yükseköğretim hizmetlerinden yararlanmalarını engellemek.\n(14) c) Üniversite içerisinde uyuşturucu veya uyarıcı madde kullanmak, taşımak, bulundurmak.\n(15) ç) Sınavlarda tehditle kopya çekmek, kopya çeken öğrencilerin sınav salonundan çıkarılmasına engel olmak, kendi yerine başkasını sınava sokmak veya başkasının yerine sınava girmek.\n(16) d) Üniversitede cinsel tacizde bulunmak,\n(17) e) Üniversitede 10/7/1953 tarihli ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanuna aykırı olarak ateşli silahlarla mermilerini ve bıçaklarla saldırı ve savunmada kullanılmak üzere özel olarak yapılmış bulunan diğer aletleri, patlayıcı maddeleri taşımak ve bulundurmak.\n(18) f) Üniversitenin bilişim sistemine girerek kendisine veya başkasının yararına haksız bir çıkar sağlamak ya da kişilerin mağduriyetine neden olmak.\n(19) g) Soruşturma ile görevlendirilenleri tehdit etmek.\n(20) ğ) 5199 sayılı Kanunun 28/A maddesinin ikinci “bir ev hayvanını veya evcil hayvanı kasten öldüren” fıkrasında sayılan fiili üniversitede işlemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2.3-Üniversiteden bir yarıyıl için uzaklaştırma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Üniversitede işgal ve benzeri fiillerle yükseköğretim kurumunun hizmetlerini engelleyici eylemlerde bulunmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Üniversite personeli veya öğrencilerine fiili saldırıda bulunmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Üniversitede hırsızlık yapmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Üniversite bünyesinde mevcut bina, demirbaş eşya ve benzeri malzemeyi tahrip etmek veya bilişim sistemine zarar vermek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) Sınavlarda kopya çekmek veya çektirmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "e) Seminer, tez ve yayınlarında intihal yapmak veya bunları anket uygulaması, veri toplama gibi akademik değerlendirme içermeyen katkılar hariç olmak üzere, kişisel emeği ve akademik birikimi dışında kısmen ya da tamamen başkalarına yazdırmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "f) Üniversiteden uzaklaştırma cezası almış olmasına rağmen bu karara uymamak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "g) 24/6/2004 tarihli ve 5199 sayılı Hayvanları Koruma Kanununun 28/A maddesinin üçüncü ve dördüncü “Hayvanlara cinsel saldırıda bulunan veya tecavüz eden / bir ev hayvanına veya evcil hayvana işkence eden veya acımasız ve zalimce muamelede bulunan” fıkralarında sayılan fiillerden birini üniversitede işlemek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "3",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "2.4-Üniversiteden iki yarıyıl için uzaklaştırma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "a) Üniversite görevlilerine karşı cebir ve şiddet kullanarak görevin yapılmasına engel olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "b) Öğrencilere karşı cebir ve şiddet kullanarak yükseköğretim hizmetlerinden yararlanmalarını engellemek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "c) Üniversite içerisinde uyuşturucu veya uyarıcı madde kullanmak, taşımak, bulundurmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "ç) Sınavlarda tehditle kopya çekmek, kopya çeken öğrencilerin sınav salonundan çıkarılmasına engel olmak, kendi yerine başkasını sınava sokmak veya başkasının yerine sınava girmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "d) Üniversitede cinsel tacizde bulunmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "e) Üniversitede 10/7/1953 tarihli ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanuna aykırı olarak ateşli silahlarla mermilerini ve bıçaklarla saldırı ve savunmada kullanılmak üzere özel olarak yapılmış bulunan diğer aletleri, patlayıcı maddeleri taşımak ve bulundurmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "f) Üniversitenin bilişim sistemine girerek kendisine veya başkasının yararına haksız bir çıkar sağlamak ya da kişilerin mağduriyetine neden olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "g) Soruşturma ile görevlendirilenleri tehdit etmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "ğ) 5199 sayılı Kanunun 28/A maddesinin ikinci “bir ev hayvanını veya evcil hayvanı kasten öldüren” fıkrasında sayılan fiili üniversitede işlemek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m7",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 7",
+   "madde_basligi": "2.5-Üniversiteden çıkarma cezasını gerektiren eylemler",
+   "tam_metin": "(1) 2.5-Üniversiteden çıkarma cezasını gerektiren eylemler\n(2) a) Mahkeme kararıyla kesinleşmiş olmak kaydıyla suç işlemek amacıyla örgüt kurmak, böyle bir örgütü yönetmek veya bu amaçla kurulan örgüte üye olmak.\n(3) b) Suç işlemek amacıyla kurulan bir örgüte üye olmamakla birlikte, örgüt adına faaliyette bulunmak veya örgüte yardım etmek.\n(4) c) Uyuşturucu veya uyarıcı maddeleri satmak, başkalarına vermek ya da ticaretini yapmak.\n(5) ç) 6136 sayılı Kanuna aykırı olarak ateşli silahlarla, mermilerini ve bıçaklarla saldırı ve savunmada kullanılmak üzere özel olarak yapılmış bulunan diğer aletleri, patlayıcı maddeleri kullanmak.\n(6) d) Kişilerin vücudu üzerinde cinsel davranışlarda bulunmak suretiyle cinsel dokunulmazlıklarını ihlal etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2.5-Üniversiteden çıkarma cezasını gerektiren eylemler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Mahkeme kararıyla kesinleşmiş olmak kaydıyla suç işlemek amacıyla örgüt kurmak, böyle bir örgütü yönetmek veya bu amaçla kurulan örgüte üye olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Suç işlemek amacıyla kurulan bir örgüte üye olmamakla birlikte, örgüt adına faaliyette bulunmak veya örgüte yardım etmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Uyuşturucu veya uyarıcı maddeleri satmak, başkalarına vermek ya da ticaretini yapmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) 6136 sayılı Kanuna aykırı olarak ateşli silahlarla, mermilerini ve bıçaklarla saldırı ve savunmada kullanılmak üzere özel olarak yapılmış bulunan diğer aletleri, patlayıcı maddeleri kullanmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) Kişilerin vücudu üzerinde cinsel davranışlarda bulunmak suretiyle cinsel dokunulmazlıklarını ihlal etmek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m8",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 8",
+   "madde_basligi": "2.6-Disiplin suçunun tekerrürü",
+   "tam_metin": "(1) 2.6-Disiplin suçunun tekerrürü\n(2) a) Disiplin cezası verilmesine sebep olmuş bir eylemin, cezanın bildiriminden sonra ve disiplin ceza zamanaşımı süresi içerisinde tekerrüründe bir derece ağır ceza uygulanır.\n(3) b) Disiplin suçunun tekerrürü gerekçesiyle üniversiteden çıkarma cezası verilemez.\n(4) 3-DİSİPLİN SORUŞTURMASI AÇMAYA YETKİLİ DİSİPLİN AMİRLERİ\n(5) a) Fakülte, enstitü veya meslek yüksekokulu içinde öğrencilerin işlemiş oldukları disiplin suçlarından dolayı soruşturma açmaya ilgili fakülte dekanı, enstitü, meslek yüksekokulu müdürü yetkilidir.\n(6) b) Üniversite içinde veya dışında, müşterek alan ya da mekânlarda işlenen disiplin suçları, öğrencilerin toplu olarak işledikleri disiplin suçları ile birden çok fakülte, enstitü veya meslek yüksekokulu öğrencilerinin birlikte işledikleri disiplin suçlarında, soruşturma açmaya rektör yetkilidir.\n(7) c) Soruşturma, yetkili disiplin amirinin belirleyeceği soruşturmacı veya soruşturmacılar eliyle yürütülür. Disiplin amiri gerekli gördüğü takdirde başka bir yükseköğretim kurumundan soruşturmacı görevlendirilmesini de talep edebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2.6-Disiplin suçunun tekerrürü",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Disiplin cezası verilmesine sebep olmuş bir eylemin, cezanın bildiriminden sonra ve disiplin ceza zamanaşımı süresi içerisinde tekerrüründe bir derece ağır ceza uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Disiplin suçunun tekerrürü gerekçesiyle üniversiteden çıkarma cezası verilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "3-DİSİPLİN SORUŞTURMASI AÇMAYA YETKİLİ DİSİPLİN AMİRLERİ",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "a) Fakülte, enstitü veya meslek yüksekokulu içinde öğrencilerin işlemiş oldukları disiplin suçlarından dolayı soruşturma açmaya ilgili fakülte dekanı, enstitü, meslek yüksekokulu müdürü yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "b) Üniversite içinde veya dışında, müşterek alan ya da mekânlarda işlenen disiplin suçları, öğrencilerin toplu olarak işledikleri disiplin suçları ile birden çok fakülte, enstitü veya meslek yüksekokulu öğrencilerinin birlikte işledikleri disiplin suçlarında, soruşturma açmaya rektör yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "c) Soruşturma, yetkili disiplin amirinin belirleyeceği soruşturmacı veya soruşturmacılar eliyle yürütülür. Disiplin amiri gerekli gördüğü takdirde başka bir yükseköğretim kurumundan soruşturmacı görevlendirilmesini de talep edebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m9",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 9",
+   "madde_basligi": "4-SORUŞTURMANIN SÜRESİ VE ZAMANAŞIMI",
+   "tam_metin": "(1) 4-SORUŞTURMANIN SÜRESİ VE ZAMANAŞIMI\n(2) a) Disiplin soruşturmasına, disipline konu olay öğrenilince derhal başlanılır ve soruşturma en geç otuz gün içinde sonuçlandırılır. Soruşturma bu süre içinde tamamlanamaz ise soruşturmacı gerekçeli olarak ek süre talep edebilir. Disiplin amiri sunulan gerekçeyi ve zamanaşımı sürelerini dikkate alarak her defasında otuz günü geçmemek üzere altmış güne kadar, toplu olarak işlenen suçlarda ise doksan güne kadar ek süre verebilir.\n(3) 4\n(4) b) Disiplin suçu niteliğindeki eylemleri işleyen öğrenciler hakkında, bu eylemlerin işlendiğinin soruşturma açmaya yetkili amirlerce öğrenildiği tarihten itibaren;\n(5) Kınama, yükseköğretim kurumundan bir haftadan bir aya kadar uzaklaştırma cezalarında bir ay içinde, Üniversiteden bir veya iki yarıyıl için uzaklaştırma ile yükseköğretim kurumundan çıkarma cezalarında üç ay içinde, disiplin soruşturmasına başlanmadığı takdirde, disiplin cezası verme yetkisi zamanaşımına uğrar.\n(6) c) Disiplin cezasını gerektiren eylemlerin işlendiği tarihten itibaren, en geç iki yıl içinde disiplin cezası verilmediği takdirde, disiplin cezası verme yetkisi zamanaşımına uğrar. Ancak, “Mahkeme kararıyla kesinleşmiş olmak kaydıyla suç işlemek amacıyla örgüt kurmak, böyle bir örgütü yönetmek veya bu amaçla kurulan örgüte üye olmak” fiillerde; zamanaşımı süresi adli yargı hükmünün kesinleştiği günden itibaren başlar.\n(7) ç) Disiplin cezasının yargı kararıyla iptal edilmesi hâlinde, kararın idareye ulaştığı tarihten itibaren kalan disiplin ceza zamanaşımı süresi içerisinde, zamanaşımı süresinin dolması veya dolmasına üç aydan daha az süre kalması hâlinde en geç üç ay içerisinde kararın gereklerine göre yeniden disiplin cezası tesis edilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4-SORUŞTURMANIN SÜRESİ VE ZAMANAŞIMI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Disiplin soruşturmasına, disipline konu olay öğrenilince derhal başlanılır ve soruşturma en geç otuz gün içinde sonuçlandırılır. Soruşturma bu süre içinde tamamlanamaz ise soruşturmacı gerekçeli olarak ek süre talep edebilir. Disiplin amiri sunulan gerekçeyi ve zamanaşımı sürelerini dikkate alarak her defasında otuz günü geçmemek üzere altmış güne kadar, toplu olarak işlenen suçlarda ise doksan güne kadar ek süre verebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "4",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "b) Disiplin suçu niteliğindeki eylemleri işleyen öğrenciler hakkında, bu eylemlerin işlendiğinin soruşturma açmaya yetkili amirlerce öğrenildiği tarihten itibaren;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kınama, yükseköğretim kurumundan bir haftadan bir aya kadar uzaklaştırma cezalarında bir ay içinde, Üniversiteden bir veya iki yarıyıl için uzaklaştırma ile yükseköğretim kurumundan çıkarma cezalarında üç ay içinde, disiplin soruşturmasına başlanmadığı takdirde, disiplin cezası verme yetkisi zamanaşımına uğrar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "c) Disiplin cezasını gerektiren eylemlerin işlendiği tarihten itibaren, en geç iki yıl içinde disiplin cezası verilmediği takdirde, disiplin cezası verme yetkisi zamanaşımına uğrar. Ancak, “Mahkeme kararıyla kesinleşmiş olmak kaydıyla suç işlemek amacıyla örgüt kurmak, böyle bir örgütü yönetmek veya bu amaçla kurulan örgüte üye olmak” fiillerde; zamanaşımı süresi adli yargı hükmünün kesinleştiği günden itibaren başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "ç) Disiplin cezasının yargı kararıyla iptal edilmesi hâlinde, kararın idareye ulaştığı tarihten itibaren kalan disiplin ceza zamanaşımı süresi içerisinde, zamanaşımı süresinin dolması veya dolmasına üç aydan daha az süre kalması hâlinde en geç üç ay içerisinde kararın gereklerine göre yeniden disiplin cezası tesis edilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m10",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 10",
+   "madde_basligi": "5-SAVUNMA HAKKI",
+   "tam_metin": "(1) 5-SAVUNMA HAKKI\n(2) a) Hakkında disiplin soruşturması açılan öğrenciye isnat edilen suçun neden ibaret olduğu, savunmasını yapacağı tarihten en az yedi gün önce yazılı olarak bildirilir; ayrıca öğrenci bilgi sistemi üzerinden veya elektronik posta ya da kısa mesaj ile de bildirilebilir. Bu yazıda; öğrenciden belirtilen gün, saat ve yerde savunmasını yapmak üzere hazır bulunması istenilir.\n(3) b) Savunma yapmak üzere gelen kişi, savunmasını sözlü olarak yapabileceği gibi yazılı olarak da sunabilir. Yazılı savunma sunulduktan sonra soruşturmacı öğrenciye ek sorular yöneltebilir.\n(4) c) Öğrenciye gönderilecek davetiyede; çağrıya özürsüz olduğu halde uymadığı veya özrünü zamanında bildirmediği takdirde, savunma hakkından vazgeçmiş sayılacağı ve mevcut delillere dayanılmak suretiyle hakkında gerekli kararın verileceği belirtilir.\n(5) ç) Geçerli bir özür bildiren veya mücbir sebep dolayısıyla davete uymadığı anlaşılan öğrenciye uygun bir süre verilir. Tutuklu öğrencilere savunmalarını yazılı olarak gönderebilecekleri bildirilir.\n(6) d) Soruşturma öğrencinin kendini gereği gibi savunmasına imkân verecek şekilde yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5-SAVUNMA HAKKI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Hakkında disiplin soruşturması açılan öğrenciye isnat edilen suçun neden ibaret olduğu, savunmasını yapacağı tarihten en az yedi gün önce yazılı olarak bildirilir; ayrıca öğrenci bilgi sistemi üzerinden veya elektronik posta ya da kısa mesaj ile de bildirilebilir. Bu yazıda; öğrenciden belirtilen gün, saat ve yerde savunmasını yapmak üzere hazır bulunması istenilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Savunma yapmak üzere gelen kişi, savunmasını sözlü olarak yapabileceği gibi yazılı olarak da sunabilir. Yazılı savunma sunulduktan sonra soruşturmacı öğrenciye ek sorular yöneltebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Öğrenciye gönderilecek davetiyede; çağrıya özürsüz olduğu halde uymadığı veya özrünü zamanında bildirmediği takdirde, savunma hakkından vazgeçmiş sayılacağı ve mevcut delillere dayanılmak suretiyle hakkında gerekli kararın verileceği belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Geçerli bir özür bildiren veya mücbir sebep dolayısıyla davete uymadığı anlaşılan öğrenciye uygun bir süre verilir. Tutuklu öğrencilere savunmalarını yazılı olarak gönderebilecekleri bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) Soruşturma öğrencinin kendini gereği gibi savunmasına imkân verecek şekilde yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m11",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 11",
+   "madde_basligi": "6-DİSİPLİN SORUŞTURMASINDA UYULACAK ESASLAR",
+   "tam_metin": "(1) 6-DİSİPLİN SORUŞTURMASINDA UYULACAK ESASLAR\n(2) a) Soruşturmanın gizliliği esastır.\n(3) b) Soruşturmacı tanık dinleyebilir, keşif yapabilir ve bilirkişiye başvurabilir. Soruşturma işlemleri bir tutanakla tespit olunur. Tutanak; işlemin nerede ve ne zaman yapıldığı, işlemin mahiyeti, kimlerin katıldığı, ifade alınmış ise soruları ve cevapları belirtecek şekilde düzenlenir ve soruşturmacı, katip, ifade sahibi ve varsa keşif sırasında hazır bulunanlarca imzalanır. İfade alınırken tanığa ve bilirkişi tayini durumunda bilirkişiye yemin ettirilir; tanığın kimliği, adresi ve benzeri açıklayıcı bilgileri belirtilir.\n(4) c) Yükseköğretim kurumlarının personeli, soruşturmacıların istedikleri her türlü bilgi, dosya ve başka belgeleri hiçbir gecikmeye mahal bırakmaksızın verirler ve istenecek yardımları yerine getirirler.\n(5) ç) Soruşturmacı, hakkında soruşturma açılan kişi ve eylemlerle sınırlı olmak üzere soruşturmayı yürütür ve tamamlar. Soruşturma esnasında soruşturulan eylemin dışında başka disiplin suçlarının işlendiğini veya aynı suç kapsamında başka kişilerin soruşturmaya dahil edilmesi gerektiğini tespit eden soruşturmacı, durumu yetkili mercie bildirir.\n(6) d) Öğrencinin, disiplin suçunu işledikten sonra yükseköğretim kurumundan her ne sebeple olursa olsun ayrılmış olması, soruşturma açılmasına, devamına ve gerekli kararların alınmasına engel teşkil etmez.\n(7) e) Öğrenci başka bir yükseköğretim kurumunda eğitim aldığı sırada disiplin cezasını gerektiren bir suç işlediğinde soruşturma yapma ve disiplin cezası verme yetkisi o yükseköğretim kurumuna aittir.\n(8) Öğrenci hakkında verilen karar, uygulanmak üzere öğrencinin kayıtlı olduğu yükseköğretim kurumuna gecikmeksizin bildirilir.\n(9) 5\n(10) f) Üniversiteden bir veya iki yarıyıl uzaklaştırma cezası ile çıkarma cezasını gerektiren suçlarda soruşturma açmaya yetkili amirin teklifi üzerine veya re’sen, rektörün kararıyla otuz günü geçmemek üzere öğrencinin üniversite binalarına sokulmaması yönünde tedbir uygulanabilir.\n(11) g) Soruşturma sonuçlandığında bir rapor düzenlenir. Raporda soruşturma onayı, soruşturmaya başlama tarihi, soruşturulanın kimliği, isnat edilen suç konuları, soruşturmanın safhaları, deliller ve alınan savunma özetlenir. İsnat edilen suçun sabit olup olmadığı tartışılır ve sabit bulunması halinde eyleme uyan disiplin cezası teklif edilir. Soruşturmayla ilgili belgelerin asıl veya suretleri bir dizi pusulasına bağlanarak rapora eklenir. Soruşturma raporu, dosya ile birlikte soruşturmayı açan mercie tevdi edilir.\n(12) ğ) Aynı olaydan dolayı, öğrenci hakkında ceza kovuşturmasının başlamış olması, disiplin soruşturmasını geciktirmez. Öğrenci hakkında ceza kovuşturması açılmış olması, mahkûm olması veya olmaması disiplin cezasının verilmesine engel teşkil etmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "6-DİSİPLİN SORUŞTURMASINDA UYULACAK ESASLAR",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Soruşturmanın gizliliği esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Soruşturmacı tanık dinleyebilir, keşif yapabilir ve bilirkişiye başvurabilir. Soruşturma işlemleri bir tutanakla tespit olunur. Tutanak; işlemin nerede ve ne zaman yapıldığı, işlemin mahiyeti, kimlerin katıldığı, ifade alınmış ise soruları ve cevapları belirtecek şekilde düzenlenir ve soruşturmacı, katip, ifade sahibi ve varsa keşif sırasında hazır bulunanlarca imzalanır. İfade alınırken tanığa ve bilirkişi tayini durumunda bilirkişiye yemin ettirilir; tanığın kimliği, adresi ve benzeri açıklayıcı bilgileri belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Yükseköğretim kurumlarının personeli, soruşturmacıların istedikleri her türlü bilgi, dosya ve başka belgeleri hiçbir gecikmeye mahal bırakmaksızın verirler ve istenecek yardımları yerine getirirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Soruşturmacı, hakkında soruşturma açılan kişi ve eylemlerle sınırlı olmak üzere soruşturmayı yürütür ve tamamlar. Soruşturma esnasında soruşturulan eylemin dışında başka disiplin suçlarının işlendiğini veya aynı suç kapsamında başka kişilerin soruşturmaya dahil edilmesi gerektiğini tespit eden soruşturmacı, durumu yetkili mercie bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) Öğrencinin, disiplin suçunu işledikten sonra yükseköğretim kurumundan her ne sebeple olursa olsun ayrılmış olması, soruşturma açılmasına, devamına ve gerekli kararların alınmasına engel teşkil etmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "e) Öğrenci başka bir yükseköğretim kurumunda eğitim aldığı sırada disiplin cezasını gerektiren bir suç işlediğinde soruşturma yapma ve disiplin cezası verme yetkisi o yükseköğretim kurumuna aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Öğrenci hakkında verilen karar, uygulanmak üzere öğrencinin kayıtlı olduğu yükseköğretim kurumuna gecikmeksizin bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "5",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "f) Üniversiteden bir veya iki yarıyıl uzaklaştırma cezası ile çıkarma cezasını gerektiren suçlarda soruşturma açmaya yetkili amirin teklifi üzerine veya re’sen, rektörün kararıyla otuz günü geçmemek üzere öğrencinin üniversite binalarına sokulmaması yönünde tedbir uygulanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "g) Soruşturma sonuçlandığında bir rapor düzenlenir. Raporda soruşturma onayı, soruşturmaya başlama tarihi, soruşturulanın kimliği, isnat edilen suç konuları, soruşturmanın safhaları, deliller ve alınan savunma özetlenir. İsnat edilen suçun sabit olup olmadığı tartışılır ve sabit bulunması halinde eyleme uyan disiplin cezası teklif edilir. Soruşturmayla ilgili belgelerin asıl veya suretleri bir dizi pusulasına bağlanarak rapora eklenir. Soruşturma raporu, dosya ile birlikte soruşturmayı açan mercie tevdi edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "ğ) Aynı olaydan dolayı, öğrenci hakkında ceza kovuşturmasının başlamış olması, disiplin soruşturmasını geciktirmez. Öğrenci hakkında ceza kovuşturması açılmış olması, mahkûm olması veya olmaması disiplin cezasının verilmesine engel teşkil etmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m12",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 12",
+   "madde_basligi": "7-DİSİPLİN CEZASI VERME YETKİSİ",
+   "tam_metin": "(1) 7-DİSİPLİN CEZASI VERME YETKİSİ\n(2) a) Kınama ve üniversiteden bir haftadan bir aya kadar uzaklaştırma cezaları ilgili fakülte dekanı, enstitü, meslek yüksekokulu müdürünce verilir.\n(3) b) Müşterek mekânlarda işlenen disiplin suçlarından dolayı kınama ve üniversiteden bir aya kadar uzaklaştırma cezası verme yetkisi rektöre aittir.\n(4) c) Üniversiteden bir veya iki yarıyıl için uzaklaştırma cezası ile üniversiteden çıkarma cezaları, yetkili disiplin kurulunca verilir.\n(5) ç) Fakülte, enstitü, meslek yüksekokulunca yürütülen soruşturmalarda bu birimlerin yönetim kurulları, rektörlük tarafından yürütülen soruşturmalarda ise üniversite yönetim kurulu, disiplin kurulu görevini yerine getirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "7-DİSİPLİN CEZASI VERME YETKİSİ",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Kınama ve üniversiteden bir haftadan bir aya kadar uzaklaştırma cezaları ilgili fakülte dekanı, enstitü, meslek yüksekokulu müdürünce verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Müşterek mekânlarda işlenen disiplin suçlarından dolayı kınama ve üniversiteden bir aya kadar uzaklaştırma cezası verme yetkisi rektöre aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Üniversiteden bir veya iki yarıyıl için uzaklaştırma cezası ile üniversiteden çıkarma cezaları, yetkili disiplin kurulunca verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Fakülte, enstitü, meslek yüksekokulunca yürütülen soruşturmalarda bu birimlerin yönetim kurulları, rektörlük tarafından yürütülen soruşturmalarda ise üniversite yönetim kurulu, disiplin kurulu görevini yerine getirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m13",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 13",
+   "madde_basligi": "8-DİSİPLİN KURULLARININ ÇALIŞMA USULÜ",
+   "tam_metin": "(1) 8-DİSİPLİN KURULLARININ ÇALIŞMA USULÜ\n(2) a) Disiplin kurulu, başkanın çağrısı üzerine belirlenecek yer, gün ve saatte toplanır.\n(3) b) Toplantı gündeminin hazırlanması, ilgililere duyurulması, kurul çalışmalarının düzenli yürütülmesi, başkan tarafından sağlanır.\n(4) c) Disiplin kurulu olarak yönetim kurulunun toplantı nisabı, kurul üye tam sayısının salt çoğunluğudur.\n(5) ç) Disiplin kurullarında raportörlük görevi, başkanın görevlendireceği üye tarafından yürütülür.\n(6) Raportör üye, havale edilecek dosyanın incelenmesini en geç beş gün içinde tamamlar.\n(7) d) Kurulda öncelikle raportörün açıklamaları dinlenir. Kurul gerek görürse soruşturmacıları da dinleyebilir. Görüşmelerin bitiminde oylama yapılır ve karar başkan tarafından açıklanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "8-DİSİPLİN KURULLARININ ÇALIŞMA USULÜ",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Disiplin kurulu, başkanın çağrısı üzerine belirlenecek yer, gün ve saatte toplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Toplantı gündeminin hazırlanması, ilgililere duyurulması, kurul çalışmalarının düzenli yürütülmesi, başkan tarafından sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Disiplin kurulu olarak yönetim kurulunun toplantı nisabı, kurul üye tam sayısının salt çoğunluğudur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Disiplin kurullarında raportörlük görevi, başkanın görevlendireceği üye tarafından yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Raportör üye, havale edilecek dosyanın incelenmesini en geç beş gün içinde tamamlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "d) Kurulda öncelikle raportörün açıklamaları dinlenir. Kurul gerek görürse soruşturmacıları da dinleyebilir. Görüşmelerin bitiminde oylama yapılır ve karar başkan tarafından açıklanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m14",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 14",
+   "madde_basligi": "9-OYLAMA, KARAR VE KARAR SÜRELERİ",
+   "tam_metin": "(1) 9-OYLAMA, KARAR VE KARAR SÜRELERİ\n(2) a) Disiplin cezası vermeye yetkili makamlar, soruşturmada eksiklik olduğunun tespiti halinde eksikliklerin giderilmesi amacıyla dosyayı iade edebilir, soruşturmacı tarafından önerilen disiplin cezasını aynen verebilir, hafifletebilir veya reddedebilir.\n(3) b) Disiplin kurullarında kararlar toplantıya katılanların salt çoğunluğu ile alınır. Oyların eşitliği halinde, başkanın kullandığı oy yönünde çoğunluk sağlanmış sayılır.\n(4) c) Soruşturmacı, disiplin kurulu üyesi ise soruşturmasını yürüttüğü dosyanın toplantılarına katılamaz ve oy kullanamaz.\n(5) ç) Disiplin cezası vermeye yetkili amirler kınama, yükseköğretim kurumundan bir haftadan bir aya kadar uzaklaştırma cezalarına soruşturmanın tamamlandığı günden itibaren en geç on gün içinde karar vermek zorundadır. Diğer disiplin cezalarının verilmesini gerektiren hallerde, dosya derhal disiplin kuruluna havale edilir. Disiplin kurulu, dosyayı aldığı tarihten itibaren en geç on gün içinde karar verir.\n(6) d) Disiplin cezalarını vermeye yetkili amirler ile disiplin kurulları, disiplin suçunu oluşturan eylemlerin ağırlığını, soruşturulan öğrencinin daha önce bir disiplin cezası alıp almadığını, işlediği fiil dolayısıyla pişmanlık duyup duymadığını, yükseköğretim kurumundaki geçmiş davranış, çalışma ve 6 başarılarını dikkate alarak bir derece alt ceza verebilir. Bir derece alt cezayı, asıl cezayı vermeye yetkili makam verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "9-OYLAMA, KARAR VE KARAR SÜRELERİ",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Disiplin cezası vermeye yetkili makamlar, soruşturmada eksiklik olduğunun tespiti halinde eksikliklerin giderilmesi amacıyla dosyayı iade edebilir, soruşturmacı tarafından önerilen disiplin cezasını aynen verebilir, hafifletebilir veya reddedebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Disiplin kurullarında kararlar toplantıya katılanların salt çoğunluğu ile alınır. Oyların eşitliği halinde, başkanın kullandığı oy yönünde çoğunluk sağlanmış sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Soruşturmacı, disiplin kurulu üyesi ise soruşturmasını yürüttüğü dosyanın toplantılarına katılamaz ve oy kullanamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Disiplin cezası vermeye yetkili amirler kınama, yükseköğretim kurumundan bir haftadan bir aya kadar uzaklaştırma cezalarına soruşturmanın tamamlandığı günden itibaren en geç on gün içinde karar vermek zorundadır. Diğer disiplin cezalarının verilmesini gerektiren hallerde, dosya derhal disiplin kuruluna havale edilir. Disiplin kurulu, dosyayı aldığı tarihten itibaren en geç on gün içinde karar verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) Disiplin cezalarını vermeye yetkili amirler ile disiplin kurulları, disiplin suçunu oluşturan eylemlerin ağırlığını, soruşturulan öğrencinin daha önce bir disiplin cezası alıp almadığını, işlediği fiil dolayısıyla pişmanlık duyup duymadığını, yükseköğretim kurumundaki geçmiş davranış, çalışma ve 6 başarılarını dikkate alarak bir derece alt ceza verebilir. Bir derece alt cezayı, asıl cezayı vermeye yetkili makam verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m15",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 15",
+   "madde_basligi": "10-DİSİPLİN SORUŞTURMASININ SONUCUNUN BİLDİRİLMESİ, BAŞVURU YOLLARI VE",
+   "tam_metin": "(1) 10-DİSİPLİN SORUŞTURMASININ SONUCUNUN BİLDİRİLMESİ, BAŞVURU YOLLARI VE CEZALARIN UYGULANMASI\n(2) a) Disiplin soruşturmasının sonucu, hakkında disiplin soruşturması yürütülen öğrenci ile varsa mağdura bildirilir.\n(3) b) Disiplin soruşturması sonunda verilen disiplin cezası, soruşturma açmaya yetkili amir tarafından yukarıda sayılanlara ilaveten; öğrenciye burs veya kredi veren kuruluşa ve yükseköğretim kurumuna bildirilir.\n(4) c) Disiplin cezası vermeye yetkili amir veya kurul kararlarında hangi tarihten itibaren uygulanacağı belirtilmediği takdirde, disiplin cezaları verildikleri tarihten itibaren uygulanırlar.\n(5) ç) Disiplin amirleri ve kurullarınca verilen disiplin cezalarına karşı on beş gün içinde üniversite yönetim kuruluna itiraz edilebilir. Dosya kapsamında, disiplin suçunu oluşturan fiil sebebiyle doğrudan mağdur olan kişi de aynı usulle karara itiraz edebilir. Cezalar öğrencinin dosyasına işlenir.\n(6) d) İtiraz halinde, üniversite yönetim kurulu, on beş gün içinde itirazı kabul veya reddeder. İtirazın kabulü halinde yetkili disiplin amiri veya kurulu kabul gerekçesini dikkate alarak otuz gün içinde karar verir.\n(7) e) Öğrencilere verilen disiplin cezalarına karşı, itiraz hakkı kullanılmadan da idari yargı yoluna başvurulabilir.\n(8) f) Özel olarak düzenlenen haller hariç öğrenciye yapılacak tebligatta, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri uygulanır. Ancak yükseköğretim kurumuna kaydolurken bildirdiği adresi değiştirdiği halde, bunu mensubu bulunduğu yükseköğretim kurumuna bildirmeyen veya yanlış ya da eksik bildiren öğrenciye, yükseköğretim kurumunda kayıtlı adresine gönderilmiş tebligat, usulüne uygun tebligat sayılır.\n(9) g) Disiplin soruşturmasına ait dosyalar dizi pusulasıyla birlikte teslim edilir ve alınır. Dizi pusulasının altında teslim eden ve alanın imzaları bulunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "10-DİSİPLİN SORUŞTURMASININ SONUCUNUN BİLDİRİLMESİ, BAŞVURU YOLLARI VE CEZALARIN UYGULANMASI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Disiplin soruşturmasının sonucu, hakkında disiplin soruşturması yürütülen öğrenci ile varsa mağdura bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Disiplin soruşturması sonunda verilen disiplin cezası, soruşturma açmaya yetkili amir tarafından yukarıda sayılanlara ilaveten; öğrenciye burs veya kredi veren kuruluşa ve yükseköğretim kurumuna bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Disiplin cezası vermeye yetkili amir veya kurul kararlarında hangi tarihten itibaren uygulanacağı belirtilmediği takdirde, disiplin cezaları verildikleri tarihten itibaren uygulanırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Disiplin amirleri ve kurullarınca verilen disiplin cezalarına karşı on beş gün içinde üniversite yönetim kuruluna itiraz edilebilir. Dosya kapsamında, disiplin suçunu oluşturan fiil sebebiyle doğrudan mağdur olan kişi de aynı usulle karara itiraz edebilir. Cezalar öğrencinin dosyasına işlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) İtiraz halinde, üniversite yönetim kurulu, on beş gün içinde itirazı kabul veya reddeder. İtirazın kabulü halinde yetkili disiplin amiri veya kurulu kabul gerekçesini dikkate alarak otuz gün içinde karar verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "e) Öğrencilere verilen disiplin cezalarına karşı, itiraz hakkı kullanılmadan da idari yargı yoluna başvurulabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "f) Özel olarak düzenlenen haller hariç öğrenciye yapılacak tebligatta, 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümleri uygulanır. Ancak yükseköğretim kurumuna kaydolurken bildirdiği adresi değiştirdiği halde, bunu mensubu bulunduğu yükseköğretim kurumuna bildirmeyen veya yanlış ya da eksik bildiren öğrenciye, yükseköğretim kurumunda kayıtlı adresine gönderilmiş tebligat, usulüne uygun tebligat sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "g) Disiplin soruşturmasına ait dosyalar dizi pusulasıyla birlikte teslim edilir ve alınır. Dizi pusulasının altında teslim eden ve alanın imzaları bulunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m16",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 16",
+   "madde_basligi": "11-DİSİPLİN İŞ VE İŞLEMLERİNDE DİKKAT EDİLECEK HUSUSLAR",
+   "tam_metin": "(1) 11-DİSİPLİN İŞ VE İŞLEMLERİNDE DİKKAT EDİLECEK HUSUSLAR\n(2) a) Disiplin cezalarının disiplin amirlerince verilmesi gerekmektedir. kınama- bir haftadan bir aya kadar uzaklaştırma cezaları rektör/ dekan/müdür tarafından verilir.\n(3) b) Üniversiteden bir veya iki yarıyıl uzaklaştırma cezası ile üniversiteden çıkarma cezaları, ilgili disiplin kurulunca verilir.\n(4) c) Disiplin Kurullarında raportörlük görevi, başkanın görevlendireceği üye tarafından yürütülür.\n(5) ç) Ceza verirken disiplin amiri yerine disiplin kurulu veya disiplin kurlu yerine disiplin amiri karar vermemesi gerekmektedir. Örneğin “Bir yarıyıl uzaklaştırma cezası” ile cezalandırılması gerekmekte ise de yapılan iyi hal değerlendirmesi sonucu “Bir hafta uzaklaştırma cezası” ile cezalandırılması uygun görülen öğrencinin disiplin cezası “Disiplin Kurulu” tarafından verilmesi gerekmektedir.\n(6) d) Soruşturmacılar disiplin kurulu üyesi ise disiplin kuruluna katılarak soruşturmasını yaptığı öğrencilerin ceza takdirinde oy kullanamazlar.\n(7) e) Disiplin cezalarını vermeye yetkili amirler ile disiplin kurulları bu cezalardan birini verirken, disiplin suçunu oluşturan eylemlerin ağırlığını, soruşturulan öğrencinin daha önce bir disiplin cezası alıp almadığını, davranış, tavır ve hareketlerini, işlediği fiil ve yaptığı hareket dolayısıyla pişmanlık duyup duymadığını dikkate alırlar. Öğrencinin olumlu halinin ve geçmişte ceza almamış olmasının ceza tayininde dikkate alınarak eylemin karşılığı olan cezanın bir derece alt cezası ile cezalandırılması öngörülmektedir.\n(8) Bir derece hafif ceza uygulamasında asıl disiplin cezası vermeye yetkili merciin takdirinde olup, idare bu koşulları sağlayan ilgili hakkında hafifletici nedeni uygulamaması durumunda bunun gerekçesini göstermek zorundadır. Bir derece alt cezadan kasıt bir alt maddede yer alan cezadır.\n(9) f) Disiplin soruşturması sonucunda kınama cezası ile cezalandırılması teklif edilen öğrenci için disiplin amiri öğrencinin iyi hal değerlendirmesi sonucunda kınama cezasının en hafif ceza olması ve bir 7 derece alt cezanın olmaması nedeniyle takdir hakkını kullanarak cezanın kaldırılmasını hükmedebilecektir.\n(10) Ancak; disiplin suçunun tekerrürde ceza verilmemiş olan ilgili hakkında da bu tekerrür hükümlerinin uygulanması gerekmektedir.\n(11) g) Disiplin soruşturması sonunda verilen disiplin cezası, soruşturma açmaya yetkili amir tarafından öğrenciye tebliğ edilir.\n(12) ğ) Disiplin cezasının öğrenciye tebliğ yazısında; “…… disiplin cezasına karşı 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.” şeklinde belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "11-DİSİPLİN İŞ VE İŞLEMLERİNDE DİKKAT EDİLECEK HUSUSLAR",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a) Disiplin cezalarının disiplin amirlerince verilmesi gerekmektedir. kınama- bir haftadan bir aya kadar uzaklaştırma cezaları rektör/ dekan/müdür tarafından verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b) Üniversiteden bir veya iki yarıyıl uzaklaştırma cezası ile üniversiteden çıkarma cezaları, ilgili disiplin kurulunca verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c) Disiplin Kurullarında raportörlük görevi, başkanın görevlendireceği üye tarafından yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ç) Ceza verirken disiplin amiri yerine disiplin kurulu veya disiplin kurlu yerine disiplin amiri karar vermemesi gerekmektedir. Örneğin “Bir yarıyıl uzaklaştırma cezası” ile cezalandırılması gerekmekte ise de yapılan iyi hal değerlendirmesi sonucu “Bir hafta uzaklaştırma cezası” ile cezalandırılması uygun görülen öğrencinin disiplin cezası “Disiplin Kurulu” tarafından verilmesi gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d) Soruşturmacılar disiplin kurulu üyesi ise disiplin kuruluna katılarak soruşturmasını yaptığı öğrencilerin ceza takdirinde oy kullanamazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "e) Disiplin cezalarını vermeye yetkili amirler ile disiplin kurulları bu cezalardan birini verirken, disiplin suçunu oluşturan eylemlerin ağırlığını, soruşturulan öğrencinin daha önce bir disiplin cezası alıp almadığını, davranış, tavır ve hareketlerini, işlediği fiil ve yaptığı hareket dolayısıyla pişmanlık duyup duymadığını dikkate alırlar. Öğrencinin olumlu halinin ve geçmişte ceza almamış olmasının ceza tayininde dikkate alınarak eylemin karşılığı olan cezanın bir derece alt cezası ile cezalandırılması öngörülmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bir derece hafif ceza uygulamasında asıl disiplin cezası vermeye yetkili merciin takdirinde olup, idare bu koşulları sağlayan ilgili hakkında hafifletici nedeni uygulamaması durumunda bunun gerekçesini göstermek zorundadır. Bir derece alt cezadan kasıt bir alt maddede yer alan cezadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "f) Disiplin soruşturması sonucunda kınama cezası ile cezalandırılması teklif edilen öğrenci için disiplin amiri öğrencinin iyi hal değerlendirmesi sonucunda kınama cezasının en hafif ceza olması ve bir 7 derece alt cezanın olmaması nedeniyle takdir hakkını kullanarak cezanın kaldırılmasını hükmedebilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Ancak; disiplin suçunun tekerrürde ceza verilmemiş olan ilgili hakkında da bu tekerrür hükümlerinin uygulanması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "g) Disiplin soruşturması sonunda verilen disiplin cezası, soruşturma açmaya yetkili amir tarafından öğrenciye tebliğ edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "ğ) Disiplin cezasının öğrenciye tebliğ yazısında; “…… disiplin cezasına karşı 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.” şeklinde belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m17",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 17",
+   "madde_basligi": "11-DİSİPLİN İŞ VE İŞLEMLERİNDE DİKKAT EDİLECEK HUSUSLAR",
+   "tam_metin": "(1) h) Disiplin cezasının verildiği tarihten itibaren en geç 7 gün içerisinde Yükseköğretim Kurulu (YÖKSİS) sistemine işlenmesi için Disiplin soruşturma dosyasının (tüm belgeler ve disiplin cezası tebligatını içeren) ivedilikle Genel Sekreterliğe (Öğrenci İşleri Daire Başkanlığına) iletilir.\n(2) ı) Sınavda kopya işlem tutanağı Sınavlarda kopyaya teşebbüs etmek “kınama” cezası, Sınavlarda kopya çekmek veya çektirmek “Yükseköğretim Kurumundan bir yarıyıl için uzaklaştırma” cezası, Sınavlarda tehditle kopya çekmek, kopya yapan öğrencilerin dershaneden çıkarılmasına engel olmak, kendi yerine başkasını sınava sokmak veya başkasının yerine sınava girmek “Yükseköğretim Kurumundan iki yarıyıl için uzaklaştırma” cezası, gerektiren eylemler olarak düzenlenmiştir.\n(3) Burada uygulama açısından, öğrencinin kopya çekmesi ile kopya çekmeye teşebbüs etmesi hallerinin ayrımının tespitinde eldeki bulgu ve belgelerin dikkatle incelenmesi gerekmektedir.\n(4) Kopya çeken veya çekmeye teşebbüs eden öğrenciler hakkında sınav gözetmenleri derhal “kopya tutanağı” tutmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "h) Disiplin cezasının verildiği tarihten itibaren en geç 7 gün içerisinde Yükseköğretim Kurulu (YÖKSİS) sistemine işlenmesi için Disiplin soruşturma dosyasının (tüm belgeler ve disiplin cezası tebligatını içeren) ivedilikle Genel Sekreterliğe (Öğrenci İşleri Daire Başkanlığına) iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ı) Sınavda kopya işlem tutanağı Sınavlarda kopyaya teşebbüs etmek “kınama” cezası, Sınavlarda kopya çekmek veya çektirmek “Yükseköğretim Kurumundan bir yarıyıl için uzaklaştırma” cezası, Sınavlarda tehditle kopya çekmek, kopya yapan öğrencilerin dershaneden çıkarılmasına engel olmak, kendi yerine başkasını sınava sokmak veya başkasının yerine sınava girmek “Yükseköğretim Kurumundan iki yarıyıl için uzaklaştırma” cezası, gerektiren eylemler olarak düzenlenmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Burada uygulama açısından, öğrencinin kopya çekmesi ile kopya çekmeye teşebbüs etmesi hallerinin ayrımının tespitinde eldeki bulgu ve belgelerin dikkatle incelenmesi gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kopya çeken veya çekmeye teşebbüs eden öğrenciler hakkında sınav gözetmenleri derhal “kopya tutanağı” tutmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m18",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 18",
+   "madde_basligi": "12. YAZI ÖRNEKLERİ",
+   "tam_metin": "(1) 12. YAZI ÖRNEKLERİ Disiplin ve ceza işlerinin yürütülmesinde yazı örnekleri ekte sunulmuş olup, tüm iş ve işlemlerde gizlilik esasına riayet edilir ve yazışmalar antetli kağıt ile “Gizli” ibareli fiziksel ortamda yapılır.\n(2) EK:\n(3) 1-Soruşturma emri yazısı.\n(4) 2-Şikayetçi ifadeye çağrı yazısı.\n(5) 3-Şikayetçi İfade tutanağı.\n(6) 4-Savunmaya davet yazısı.\n(7) 5-Savunma tutanağı.\n(8) 6-Tanık davet yazısı.\n(9) 7-Tanık ifade tutanağı.\n(10) 8-Daha önce disiplin cezası alıp almadığı belge istem yazısı.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "12. YAZI ÖRNEKLERİ Disiplin ve ceza işlerinin yürütülmesinde yazı örnekleri ekte sunulmuş olup, tüm iş ve işlemlerde gizlilik esasına riayet edilir ve yazışmalar antetli kağıt ile “Gizli” ibareli fiziksel ortamda yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "EK:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1-Soruşturma emri yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "2-Şikayetçi ifadeye çağrı yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "3-Şikayetçi İfade tutanağı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "4-Savunmaya davet yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "5-Savunma tutanağı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "6-Tanık davet yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "7-Tanık ifade tutanağı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "8-Daha önce disiplin cezası alıp almadığı belge istem yazısı.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m19",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 19",
+   "madde_basligi": "9-Soruşturma raporu",
+   "tam_metin": "(1) 9-Soruşturma raporu 10-Disiplin cezası “daha önce disiplin cezası almayanlar için” öğrenciye tebliğ yazısı.\n(2) 11- Disiplin cezası “daha önce disiplin cezası almış olanlar için” öğrenciye tebliğ yazısı.\n(3) 12-Kopya tutanağı 8 …../…./…… G İ Z L İ SORUŞTURMA EMRİ Sayın ; (Soruşturmacının unvanı/adı-soyadı-birimi yazılacak) ……………………………………. Fakülte/Yüksekokulu öğrencisi (Öğrenci No/Ad-Soyad) hakkında …………………………………………………………….nedeniyle (Fiil veya iddianın ne olduğu açıkça belirtilir.) disiplin soruşturması açılması ve soruşturmacı olarak görevlendirilmeniz uygun görülmüştür.\n(4) 2547 sayılı Kanunun 54. maddesine göre soruşturmaya başlamanızı ve öğrencinin daha önce disiplin cezası alıp almadığını da sorgulayarak “disiplin suçunu oluşturan eylemlerin ağırlığını, soruşturulan öğrencinin daha önce bir disiplin cezası alıp almadığını, işlediği fiil dolayısıyla pişmanlık duyup duymadığını, üniversitedeki geçmiş davranış, çalışma ve başarılarını dikkate alarak bir derece alt ceza verebilir. Bir derece alt cezayı, asıl cezayı vermeye yetkili makam verir.” herhangi bir disiplin suçunun sübutu halinde adı geçenin fiiline karşılık gelen disiplin cezasını ve bir derece alt ceza uygulanıp uygulanmayacağı hususlarını da içeren disiplin soruşturma raporunun yasal süresinde (İş bu yazımızın tarafınıza tebliğinden itibaren 30 gün içinde) Dekanlığımıza/Müdürlüğümüze göndermenizi önemle rica ederim.\n(5) Disiplin Amiri Ek: Soruşturma Dosyası 9 …../…../…...",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "9-Soruşturma raporu 10-Disiplin cezası “daha önce disiplin cezası almayanlar için” öğrenciye tebliğ yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "11- Disiplin cezası “daha önce disiplin cezası almış olanlar için” öğrenciye tebliğ yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "12-Kopya tutanağı 8 …../…./…… G İ Z L İ SORUŞTURMA EMRİ Sayın ; (Soruşturmacının unvanı/adı-soyadı-birimi yazılacak) ……………………………………. Fakülte/Yüksekokulu öğrencisi (Öğrenci No/Ad-Soyad) hakkında …………………………………………………………….nedeniyle (Fiil veya iddianın ne olduğu açıkça belirtilir.) disiplin soruşturması açılması ve soruşturmacı olarak görevlendirilmeniz uygun görülmüştür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "2547 sayılı Kanunun 54. maddesine göre soruşturmaya başlamanızı ve öğrencinin daha önce disiplin cezası alıp almadığını da sorgulayarak “disiplin suçunu oluşturan eylemlerin ağırlığını, soruşturulan öğrencinin daha önce bir disiplin cezası alıp almadığını, işlediği fiil dolayısıyla pişmanlık duyup duymadığını, üniversitedeki geçmiş davranış, çalışma ve başarılarını dikkate alarak bir derece alt ceza verebilir. Bir derece alt cezayı, asıl cezayı vermeye yetkili makam verir.” herhangi bir disiplin suçunun sübutu halinde adı geçenin fiiline karşılık gelen disiplin cezasını ve bir derece alt ceza uygulanıp uygulanmayacağı hususlarını da içeren disiplin soruşturma raporunun yasal süresinde (İş bu yazımızın tarafınıza tebliğinden itibaren 30 gün içinde) Dekanlığımıza/Müdürlüğümüze göndermenizi önemle rica ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Disiplin Amiri Ek: Soruşturma Dosyası 9 …../…../…...",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m20",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 20",
+   "madde_basligi": "G İ Z L İ",
+   "tam_metin": "(1) G İ Z L İ İFADEYE ÇAĞRI YAZISI (Şikayetçi için) Sayın: ………………………… ……………….Rektörlük/Dekanlık/ Müdürlük Makamının …/…/…. tarih ve ……….. sayılı yazısı ile. ………… konusundaki şikayetiniz ile ilgili olarak 2547 sayılı Kanunun 54. maddesi hükümleri uyarınca açılan disiplin soruşturmasında soruşturmacı olarak görevlendirilmiş bulunmaktayım.\n(2) Söz konusu olayla ilgili olarak müşteki sıfatıyla ifadenize başvurulacağından …/…/….. tarihinde, saat …… da, …………………..’da hazır bulunmanızı rica ederim.\n(3) Soruşturmacı (Unvan/Ad-Soyad/İmza) 10 G İ Z L İ ŞİKAYETÇİ İFADE TUTANAĞI İFADENİN ALINDIĞI YER :",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "G İ Z L İ İFADEYE ÇAĞRI YAZISI (Şikayetçi için) Sayın: ………………………… ……………….Rektörlük/Dekanlık/ Müdürlük Makamının …/…/…. tarih ve ……….. sayılı yazısı ile. ………… konusundaki şikayetiniz ile ilgili olarak 2547 sayılı Kanunun 54. maddesi hükümleri uyarınca açılan disiplin soruşturmasında soruşturmacı olarak görevlendirilmiş bulunmaktayım.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Söz konusu olayla ilgili olarak müşteki sıfatıyla ifadenize başvurulacağından …/…/….. tarihinde, saat …… da, …………………..’da hazır bulunmanızı rica ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Soruşturmacı (Unvan/Ad-Soyad/İmza) 10 G İ Z L İ ŞİKAYETÇİ İFADE TUTANAĞI İFADENİN ALINDIĞI YER :",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m21",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 21",
+   "madde_basligi": "İFADENİN ALINDIĞI TARİH",
+   "tam_metin": "(1) İFADENİN ALINDIĞI TARİH :\n(2) ADI SOYADI :\n(3) DOĞUM / TARİHİ :\n(4) TC KİMLİK NO/YU NO/ÖĞR.NO :\n(5) ADRESİ :\n(6) TELEFON :\n(7) “………………………………………….” (burada soruşturma konusu olay yazılmalıdır) ile ilgili olarak hakkında disiplin soruşturması açılan ………..…………’e yöneltilen isnatlar, bu konuda şikayetçi sıfatıyla ifadesine başvurulan, yukarıda açık kimliği ve adresi yazılı ………………..…’e anlatıldı. Konu ile ilgili olarak iddia ve şikayetlerini şikayetçi sıfatıyla anlatması istendi.\n(8) Şikayetçi ifadesinde;\n(9) “…………………………………………………………………………………..\n(10) …......………………………………………………………………………………………………………… ……..………………………………………………………………………………………………………… …...……………...………………………………….…………………………………………………” dedi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İFADENİN ALINDIĞI TARİH :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ADI SOYADI :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "DOĞUM / TARİHİ :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "TC KİMLİK NO/YU NO/ÖĞR.NO :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ADRESİ :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "TELEFON :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "“………………………………………….” (burada soruşturma konusu olay yazılmalıdır) ile ilgili olarak hakkında disiplin soruşturması açılan ………..…………’e yöneltilen isnatlar, bu konuda şikayetçi sıfatıyla ifadesine başvurulan, yukarıda açık kimliği ve adresi yazılı ………………..…’e anlatıldı. Konu ile ilgili olarak iddia ve şikayetlerini şikayetçi sıfatıyla anlatması istendi.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Şikayetçi ifadesinde;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "“…………………………………………………………………………………..",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "…......………………………………………………………………………………………………………… ……..………………………………………………………………………………………………………… …...……………...………………………………….…………………………………………………” dedi.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m22",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 22",
+   "madde_basligi": "SORU 1",
+   "tam_metin": "(1) SORU 1:\n(2) CEVAP 1:\n(3) SORU 2:\n(4) CEVAP 2:\n(5) İlave edeceği başka bir şey olup olmadığı soruldu. “Yoktur” dedi. Tutanak kendisine okundu. Yazılanların söylediklerinin aynısı olduğunu beyan üzerine tutanak birlikte imzalandı. …/…/… ŞİKAYETÇİ KATİP SORUŞTURMACI (Ad-Soyad/İmza) (Bulunması halinde) (Ad-Soyad/İmza) 11 …../…./…… G İ Z L İ SAVUNMAYA DAVET YAZISI Sayın: ………………………… ………………Rektörlük/Dekanlık/ Müdürlük Makamının …/…/…. tarih ve ……….. sayılı yazısı ile ………… iddiaları ile ilgili olarak hakkınızda 2547 sayılı Kanunun 54. maddesi hükümleri uyarınca açılan disiplin soruşturmasında, soruşturmacı olarak görevlendirilmiş bulunmaktayım.\n(6) Söz konusu olayla ilgili olarak şüpheli sıfatıyla ifadenize başvurulacağından savunmanızı yapmak üzere …/…./….. günü, saat ……… da, ……….. da hazır bulunmanızı, çağrıya özürsüz olduğu halde uymadığınız veya özrünüzü zamanında bildirmediğiniz takdirde, savunma hakkından vazgeçmiş sayılacağınızı ve mevcut delillere dayanılmak suretiyle hakkınızda da gerekli kararın verileceği hususunda bilginizi rica ederim.\n(7) Soruşturmacı (Unvan/Ad-Soyad/İmza) 12 G İ Z L İ SAVUNMA TUTANAĞI İFADENİN ALINDIĞI YER :",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SORU 1:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "CEVAP 1:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "SORU 2:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "CEVAP 2:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İlave edeceği başka bir şey olup olmadığı soruldu. “Yoktur” dedi. Tutanak kendisine okundu. Yazılanların söylediklerinin aynısı olduğunu beyan üzerine tutanak birlikte imzalandı. …/…/… ŞİKAYETÇİ KATİP SORUŞTURMACI (Ad-Soyad/İmza) (Bulunması halinde) (Ad-Soyad/İmza) 11 …../…./…… G İ Z L İ SAVUNMAYA DAVET YAZISI Sayın: ………………………… ………………Rektörlük/Dekanlık/ Müdürlük Makamının …/…/…. tarih ve ……….. sayılı yazısı ile ………… iddiaları ile ilgili olarak hakkınızda 2547 sayılı Kanunun 54. maddesi hükümleri uyarınca açılan disiplin soruşturmasında, soruşturmacı olarak görevlendirilmiş bulunmaktayım.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Söz konusu olayla ilgili olarak şüpheli sıfatıyla ifadenize başvurulacağından savunmanızı yapmak üzere …/…./….. günü, saat ……… da, ……….. da hazır bulunmanızı, çağrıya özürsüz olduğu halde uymadığınız veya özrünüzü zamanında bildirmediğiniz takdirde, savunma hakkından vazgeçmiş sayılacağınızı ve mevcut delillere dayanılmak suretiyle hakkınızda da gerekli kararın verileceği hususunda bilginizi rica ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Soruşturmacı (Unvan/Ad-Soyad/İmza) 12 G İ Z L İ SAVUNMA TUTANAĞI İFADENİN ALINDIĞI YER :",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m23",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 23",
+   "madde_basligi": "İFADENİN ALINDIĞI TARİH",
+   "tam_metin": "(1) İFADENİN ALINDIĞI TARİH :\n(2) ADI SOYADI :\n(3) DOĞUM TARİHİ :\n(4) TC KİMLİK NO/YU/ÖĞR.NO :\n(5) ADRESİ :\n(6) TELEFON :\n(7) FAKÜLTE-ENS-MYO/PROG.\n(8) :\n(9) “………………………………………….” (burada soruşturma konusu olay yazılmalıdır) ile ilgili olarak açılan disiplin soruşturmasına konu isnatlar, şüpheli sıfatıyla ifadesine başvurulan, yukarıda açık kimliği ve adresi yazılı ……………..’e anlatıldı. Konu ile ilgili olarak şüpheli sıfatıyla savunmasını vermesi istendi.\n(10) Şüpheli alınan savunmasında;“……………………………………………………………………………… …………………………………………………………………………………………………..…………… ………………………………………………………………………………………………...………” dedi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İFADENİN ALINDIĞI TARİH :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ADI SOYADI :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "DOĞUM TARİHİ :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "TC KİMLİK NO/YU/ÖĞR.NO :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ADRESİ :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "TELEFON :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "FAKÜLTE-ENS-MYO/PROG.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": ":",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "“………………………………………….” (burada soruşturma konusu olay yazılmalıdır) ile ilgili olarak açılan disiplin soruşturmasına konu isnatlar, şüpheli sıfatıyla ifadesine başvurulan, yukarıda açık kimliği ve adresi yazılı ……………..’e anlatıldı. Konu ile ilgili olarak şüpheli sıfatıyla savunmasını vermesi istendi.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Şüpheli alınan savunmasında;“……………………………………………………………………………… …………………………………………………………………………………………………..…………… ………………………………………………………………………………………………...………” dedi.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m24",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 24",
+   "madde_basligi": "SORU 1",
+   "tam_metin": "(1) SORU 1:\n(2) CEVAP 1:\n(3) SORU 2:\n(4) CEVAP 2:\n(5) İlave edeceği başka bir şey olup olmadığı soruldu. “Yoktur” dedi. Tutanak kendisine okundu. Yazılanların söylediklerinin aynısı olduğunu beyan üzerine tutanak birlikte imzalandı. …/…/… ŞÜPHELİ KATİP SORUŞTURMACI (Ad-Soyad/İmza) (Bulunması halinde) (Ad-Soyad/İmza) …../…./…… 13 …../…./…… G İ Z L İ TANIK DAVET YAZISI Sayın: ………………………… ………………Dekanlık/ Müdürlük Makamının ………. tarih ve ……….. sayılı yazısı ile ……………………. olayı ile ilgili olarak …………….….. hakkında Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümleri uyarınca açılan disiplin soruşturmasında soruşturmacı olarak görevlendirilmiş bulunmaktayım.\n(6) Söz konusu olayla ilgili olarak tanık sıfatıyla ifadenize başvurulacağından …/…./….. günü, saat ……… da, ………………’da hazır bulunmanızı rica ederim.\n(7) Soruşturmacı (Unvan/Ad-Soyad/İmza) 14 G İ Z L İ TANIK İFADE TUTANAĞI İFADENİN ALINDIĞI YER :",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SORU 1:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "CEVAP 1:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "SORU 2:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "CEVAP 2:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İlave edeceği başka bir şey olup olmadığı soruldu. “Yoktur” dedi. Tutanak kendisine okundu. Yazılanların söylediklerinin aynısı olduğunu beyan üzerine tutanak birlikte imzalandı. …/…/… ŞÜPHELİ KATİP SORUŞTURMACI (Ad-Soyad/İmza) (Bulunması halinde) (Ad-Soyad/İmza) …../…./…… 13 …../…./…… G İ Z L İ TANIK DAVET YAZISI Sayın: ………………………… ………………Dekanlık/ Müdürlük Makamının ………. tarih ve ……….. sayılı yazısı ile ……………………. olayı ile ilgili olarak …………….….. hakkında Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümleri uyarınca açılan disiplin soruşturmasında soruşturmacı olarak görevlendirilmiş bulunmaktayım.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Söz konusu olayla ilgili olarak tanık sıfatıyla ifadenize başvurulacağından …/…./….. günü, saat ……… da, ………………’da hazır bulunmanızı rica ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Soruşturmacı (Unvan/Ad-Soyad/İmza) 14 G İ Z L İ TANIK İFADE TUTANAĞI İFADENİN ALINDIĞI YER :",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m25",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 25",
+   "madde_basligi": "İFADENİN ALINDIĞI TARİH",
+   "tam_metin": "(1) İFADENİN ALINDIĞI TARİH :\n(2) ADI SOYADI :\n(3) TC KİMLİK NO/YU NO/ÖĞR.NO :\n(4) DOĞUM TARİHİ :\n(5) ADRESİ :\n(6) TELEFON :\n(7) “………………………………………….” (burada soruşturma konusu olay yazılmalıdır) ile ilgili olarak hakkında disiplin soruşturması açılan ……’e yöneltilen isnatlar, bu konuda tanık sıfatıyla ifadesine başvurulan, yukarıda açık kimliği ve adresi yazılı ’e anlatıldı. Konu ile ilgili olarak tanık sıfatıyla bildiklerini anlatması istendi.\n(8) Tanığa usulüne uygun yemin ettirildi. (Yemin Şekli: Bir şey saklamaksızın ve bir şey katmaksızın kimseden korkmayarak bir tesire kapılmayarak bildiğimi namusum ve vicdanım üzerine dosdoğru söyleyeceğime yemin ederim.) Tanık ifadesinde;“…………………………………………………………………………………………… …………………………………………………………………………………………………..…………… ………………………………………………………………………………………………...………” dedi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İFADENİN ALINDIĞI TARİH :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ADI SOYADI :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "TC KİMLİK NO/YU NO/ÖĞR.NO :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "DOĞUM TARİHİ :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ADRESİ :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "TELEFON :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "“………………………………………….” (burada soruşturma konusu olay yazılmalıdır) ile ilgili olarak hakkında disiplin soruşturması açılan ……’e yöneltilen isnatlar, bu konuda tanık sıfatıyla ifadesine başvurulan, yukarıda açık kimliği ve adresi yazılı ’e anlatıldı. Konu ile ilgili olarak tanık sıfatıyla bildiklerini anlatması istendi.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Tanığa usulüne uygun yemin ettirildi. (Yemin Şekli: Bir şey saklamaksızın ve bir şey katmaksızın kimseden korkmayarak bir tesire kapılmayarak bildiğimi namusum ve vicdanım üzerine dosdoğru söyleyeceğime yemin ederim.) Tanık ifadesinde;“…………………………………………………………………………………………… …………………………………………………………………………………………………..…………… ………………………………………………………………………………………………...………” dedi.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m26",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 26",
+   "madde_basligi": "SORU 1",
+   "tam_metin": "(1) SORU 1:\n(2) CEVAP 1:\n(3) SORU 2:\n(4) CEVAP 2:\n(5) İlave edeceği başka bir şey olup olmadığı soruldu. “Yoktur” dedi. Tutanak kendisine okundu. Yazılanların söylediklerinin aynısı olduğunu beyan üzerine tutanak birlikte imzalandı. …/…/… TANIK KATİP SORUŞTURMACI (Ad-Soyad/İmza) (Bulunması halinde) (Ad-Soyad/İmza) 15 …../…./…… DİSİPLİN CEZASINA AİT BELGE İSTEME OSTİM TEKNİK ÜNİVERSİTESİ Genel Sekreterliğine (Öğrenci İşleri Daire Başkanlığı) ……………….Fakültesi/Enstitüsü/Yüksekokulu …………Programı ……….numaralı öğrencisi ………………. hakkında yürütmekte olduğum disiplin soruşturmasında kullanılmak üzere adı geçene ait daha önce herhangi bir disiplin cezası alıp almadığı, disiplin cezası almış ise hangi fiilden dolayı disiplin cezası aldığı bilgisine ihtiyaç duyulmaktadır.\n(6) Söz konusu bilgilerin ivedilikle tarafıma iletilmesini önemle arz ederim.\n(7) Soruşturmacı (Unvan/Ad-Soyad/İmza) 16 G İ Z L İ SORUŞTURMA RAPORU SORUŞTURMA ONAYINI VEREN MAKAM VE ONAYIN TARİH, SAYISI:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SORU 1:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "CEVAP 1:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "SORU 2:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "CEVAP 2:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İlave edeceği başka bir şey olup olmadığı soruldu. “Yoktur” dedi. Tutanak kendisine okundu. Yazılanların söylediklerinin aynısı olduğunu beyan üzerine tutanak birlikte imzalandı. …/…/… TANIK KATİP SORUŞTURMACI (Ad-Soyad/İmza) (Bulunması halinde) (Ad-Soyad/İmza) 15 …../…./…… DİSİPLİN CEZASINA AİT BELGE İSTEME OSTİM TEKNİK ÜNİVERSİTESİ Genel Sekreterliğine (Öğrenci İşleri Daire Başkanlığı) ……………….Fakültesi/Enstitüsü/Yüksekokulu …………Programı ……….numaralı öğrencisi ………………. hakkında yürütmekte olduğum disiplin soruşturmasında kullanılmak üzere adı geçene ait daha önce herhangi bir disiplin cezası alıp almadığı, disiplin cezası almış ise hangi fiilden dolayı disiplin cezası aldığı bilgisine ihtiyaç duyulmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Söz konusu bilgilerin ivedilikle tarafıma iletilmesini önemle arz ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Soruşturmacı (Unvan/Ad-Soyad/İmza) 16 G İ Z L İ SORUŞTURMA RAPORU SORUŞTURMA ONAYINI VEREN MAKAM VE ONAYIN TARİH, SAYISI:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m27",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 27",
+   "madde_basligi": "HAKKINDA SORUŞTURMA YAPILAN KİŞİNİN KİMLİĞİ",
+   "tam_metin": "(1) HAKKINDA SORUŞTURMA YAPILAN KİŞİNİN KİMLİĞİ:\n(2) Adı Soyadı :\n(3) Doğum Tarihi :\n(4) TC Kimlik No/YU/Öğr.No :\n(5) İkametgah Adresi :\n(6) Fakülte-Ens-Myo/Programı :\n(7) SORUŞTURMA KONUSU OLUŞTURAN SUÇLAR:\n(8) SORUŞTURMA SAFHALARININ, TANIK İFADELERİNİN, DELİLLERİN VE SANIK İFADESİNİN ÖZETLENMESİ:\n(9) OLAYIN TAHLİL EDİLEREK DELİLERE GÖRE SUÇUN SABİT OLUP OLMADIĞI:, UYGULANACAK CEZANIN 2547 SAYILI KANUNUN 54. MADDESİNİN (..) FIKRA (..) BENDİ BELİRTİLEREK TEKLİF EDİLMESİ:\n(10) Soruşturmacı (Unvan/Ad-Soyad/İmza) Dizi pusulasına bağlanarak bilgi ve belgelerin yer alması gerekmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "HAKKINDA SORUŞTURMA YAPILAN KİŞİNİN KİMLİĞİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Adı Soyadı :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Doğum Tarihi :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "TC Kimlik No/YU/Öğr.No :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İkametgah Adresi :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Fakülte-Ens-Myo/Programı :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "SORUŞTURMA KONUSU OLUŞTURAN SUÇLAR:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "SORUŞTURMA SAFHALARININ, TANIK İFADELERİNİN, DELİLLERİN VE SANIK İFADESİNİN ÖZETLENMESİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "OLAYIN TAHLİL EDİLEREK DELİLERE GÖRE SUÇUN SABİT OLUP OLMADIĞI:, UYGULANACAK CEZANIN 2547 SAYILI KANUNUN 54. MADDESİNİN (..) FIKRA (..) BENDİ BELİRTİLEREK TEKLİF EDİLMESİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Soruşturmacı (Unvan/Ad-Soyad/İmza) Dizi pusulasına bağlanarak bilgi ve belgelerin yer alması gerekmektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m28",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 28",
+   "madde_basligi": "1-Soruşturma onayı",
+   "tam_metin": "(1) 1-Soruşturma onayı 2-Şüpheliye …/…/… tarihli “sanık” savunmaya çağrı yazısı.\n(2) 3-Şüpheli savunma tutanağı 4-Tanığa …/…/… tarihli “tanık” ifadeye çağrı yazısı.\n(3) 5-Tanık ifade tutanağı 6-Öğrenci İşleri Daire Başkanlığına hitaben öğrencinin daha önce disiplin cezası alıp almadığına ilişkin belge talep yazısı ve gelen cevabi yazı.\n(4) Soruşturma dosyası soruşturmacı tarafından soruşturmayı başlatan disiplin amirine bir yazı ekinde ivedilikle verilmelidir.\n(5) 17 …../…./…… G İ Z L İ DİSİPLİN CEZASININ ÖĞRENCİYE TEBLİĞ YAZISI (2547 S.K. 54. md. 9. fıkra (d) bendi “daha önce disiplin cezası almamış olan” uygulandığı) Sayın;…………………………… Fakülte/Enstitü/Yüksekokulumuz ………….…. programı ……………… nolu öğrencisi olup, hakkınızda açılan disiplin soruşturması sonucunda; 2547 sayılı Kanunun 54. maddesinin (…) fıkrasının (…) bendi gereğince ………………………… cezası ile cezalandırılmanız gerekmekte ise de; 2547 S.K.\n(6) 54. md. (9) fık. (d) bendi uyarınca daha önce disiplin cezası almamış olmanız dikkate alınarak bir derece alt ceza olan 2547 S.K. 54. md. (..) fık. (..) bendi gereğince “ ……………….....………………” cezası ile cezalandırılmanız uygun görülmüştür.\n(7) Disiplin cezasına karşı 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.\n(8) Bilginizi rica ederim.\n(9) (Disiplin Amiri Dekan-Müdür) 18 …../…./…… G İ Z L İ DİSİPLİN CEZASININ ÖĞRENCİYE TEBLİĞ YAZISI (2547 S.K. 54. md. 9. fıkra (d) bendi “daha önce disiplin cezası alan için ” uygulanmadığı ) Sayın;………………………..\n(10) Fakülte/Enstitü/Yüksekokulumuz ………….…. programı ……………… nolu öğrencisi olup, hakkınızda açılan disiplin soruşturması sonucunda; 2547 sayılı Kanunun 54. maddesinin (…) fıkrasının (…) bendi gereğince …………………… cezası ile cezalandırılmanız uygun görülmüştür.\n(11) Daha önce disiplin cezası almanız nedeni ile 2547 S.K. 54. Md. (9) fık. (d) bendi uyarınca iyi hal değerlendirmeniz yapılmamıştır.\n(12) Disiplin cezasına karşı 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.\n(13) Bilginizi rica ederim.\n(14) (Disiplin Amiri Dekan-Müdür) 19 …../…./…… G İ Z L İ DİSİPLİN KURULUNCA VERİLEN DİSİPLİN CEZASININ ÖĞRENCİYE TEBLİĞ YAZISI Sayın;…………………………..\n(15) Fakülte/Enstitü/Yüksekokulumuz ………….…. programı ……………… nolu öğrencisi olup, hakkınızda açılan disiplin soruşturması sonucunda; 2547 sayılı Kanunun 54. maddesinin (…) fıkrasının (…) bendi gereğince ………………………… cezası ile cezalandırılmanız gerekmekte ise de; 2547 S.K.\n(16) 54. md. (9) fık. (d) bendi uyarınca daha önce disiplin cezası almamış olmanız dikkate alınarak bir derece alt ceza olan 2547 S.K. 54. md. (..) fık. (..) bendi gereğince “ ……………….....………………” cezası ile cezalandırılmanız Yönetim Kurulumuz (Disiplin Kurulunun) ……………. tarih ve ……… sayılı toplantısında uygun görülmüştür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1-Soruşturma onayı 2-Şüpheliye …/…/… tarihli “sanık” savunmaya çağrı yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "3-Şüpheli savunma tutanağı 4-Tanığa …/…/… tarihli “tanık” ifadeye çağrı yazısı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "5-Tanık ifade tutanağı 6-Öğrenci İşleri Daire Başkanlığına hitaben öğrencinin daha önce disiplin cezası alıp almadığına ilişkin belge talep yazısı ve gelen cevabi yazı.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Soruşturma dosyası soruşturmacı tarafından soruşturmayı başlatan disiplin amirine bir yazı ekinde ivedilikle verilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "17 …../…./…… G İ Z L İ DİSİPLİN CEZASININ ÖĞRENCİYE TEBLİĞ YAZISI (2547 S.K. 54. md. 9. fıkra (d) bendi “daha önce disiplin cezası almamış olan” uygulandığı) Sayın;…………………………… Fakülte/Enstitü/Yüksekokulumuz ………….…. programı ……………… nolu öğrencisi olup, hakkınızda açılan disiplin soruşturması sonucunda; 2547 sayılı Kanunun 54. maddesinin (…) fıkrasının (…) bendi gereğince ………………………… cezası ile cezalandırılmanız gerekmekte ise de; 2547 S.K.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "54. md. (9) fık. (d) bendi uyarınca daha önce disiplin cezası almamış olmanız dikkate alınarak bir derece alt ceza olan 2547 S.K. 54. md. (..) fık. (..) bendi gereğince “ ……………….....………………” cezası ile cezalandırılmanız uygun görülmüştür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Disiplin cezasına karşı 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bilginizi rica ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "(Disiplin Amiri Dekan-Müdür) 18 …../…./…… G İ Z L İ DİSİPLİN CEZASININ ÖĞRENCİYE TEBLİĞ YAZISI (2547 S.K. 54. md. 9. fıkra (d) bendi “daha önce disiplin cezası alan için ” uygulanmadığı ) Sayın;………………………..",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Fakülte/Enstitü/Yüksekokulumuz ………….…. programı ……………… nolu öğrencisi olup, hakkınızda açılan disiplin soruşturması sonucunda; 2547 sayılı Kanunun 54. maddesinin (…) fıkrasının (…) bendi gereğince …………………… cezası ile cezalandırılmanız uygun görülmüştür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Daha önce disiplin cezası almanız nedeni ile 2547 S.K. 54. Md. (9) fık. (d) bendi uyarınca iyi hal değerlendirmeniz yapılmamıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Disiplin cezasına karşı 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Bilginizi rica ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "(Disiplin Amiri Dekan-Müdür) 19 …../…./…… G İ Z L İ DİSİPLİN KURULUNCA VERİLEN DİSİPLİN CEZASININ ÖĞRENCİYE TEBLİĞ YAZISI Sayın;…………………………..",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Fakülte/Enstitü/Yüksekokulumuz ………….…. programı ……………… nolu öğrencisi olup, hakkınızda açılan disiplin soruşturması sonucunda; 2547 sayılı Kanunun 54. maddesinin (…) fıkrasının (…) bendi gereğince ………………………… cezası ile cezalandırılmanız gerekmekte ise de; 2547 S.K.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "54. md. (9) fık. (d) bendi uyarınca daha önce disiplin cezası almamış olmanız dikkate alınarak bir derece alt ceza olan 2547 S.K. 54. md. (..) fık. (..) bendi gereğince “ ……………….....………………” cezası ile cezalandırılmanız Yönetim Kurulumuz (Disiplin Kurulunun) ……………. tarih ve ……… sayılı toplantısında uygun görülmüştür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m29",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 29",
+   "madde_basligi": "1-Soruşturma onayı",
+   "tam_metin": "(1) Disiplin cezasına karşı Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliğinin 26. Maddesi uyarınca 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.\n(2) Bilginizi rica ederim.\n(3) (Disiplin Amiri Dekan-Müdür) 20 KOPYA TUTANAĞI …/…/…. tarihinde ………………..… Fak.-Ens-Myo ……….……..programı ……. nolu sınıfta yapılan …………….……….…dersi ………………… (ara/final/bütünleme) sınavı sırasında ………………………. numaralı öğrenci, …………..…………’ın “cebinden çıkardığı kağıda bakarak cevap kağıdına yazdığı” ….…………………………………………………..(kopyanın şekli yazılacak) Öğrencinin yararlandığı notlara ve cevap kağıdına el konulmuştur. Yapılan incelemede notların sınavda soru sorulan konuya ait bilgileri içerdiği anlaşılmış olup, böylece kopya çektiği anlaşılmış olup, işbu tutanak düzenlenerek imza altına alınmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin cezasına karşı Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliğinin 26. Maddesi uyarınca 15 gün içinde Üniversite Yönetim Kuruluna (Disiplin Kurulu) itiraz edilebilir veya itiraz hakkı kullanılmadan da 60 gün içinde idari yargı yoluna başvurulabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilginizi rica ederim.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Disiplin Amiri Dekan-Müdür) 20 KOPYA TUTANAĞI …/…/…. tarihinde ………………..… Fak.-Ens-Myo ……….……..programı ……. nolu sınıfta yapılan …………….……….…dersi ………………… (ara/final/bütünleme) sınavı sırasında ………………………. numaralı öğrenci, …………..…………’ın “cebinden çıkardığı kağıda bakarak cevap kağıdına yazdığı” ….…………………………………………………..(kopyanın şekli yazılacak) Öğrencinin yararlandığı notlara ve cevap kağıdına el konulmuştur. Yapılan incelemede notların sınavda soru sorulan konuya ait bilgileri içerdiği anlaşılmış olup, böylece kopya çektiği anlaşılmış olup, işbu tutanak düzenlenerek imza altına alınmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_disiplin_sorusturma_rehberi_m30",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 30",
+   "madde_basligi": "Tutanağın tutulduğu",
+   "tam_metin": "(1) Tutanağın tutulduğu:\n(2) Tarih : ……….\n(3) Saat : ……….\n(4) Yer : ……….\n(5) Açıklama :\n(6) Gözetmen Dersin Öğretim Üyesi/Görevlisi Unvan-Ad- Soyad /İmza Unvan-Ad- Soyad /İmza EKLER:\n(7) 1-Öğrenci sınav kağıdı 2-Kopya çekilen notlar (malzemeler)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tutanağın tutulduğu:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tarih : ……….",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Saat : ……….",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yer : ……….",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Açıklama :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Gözetmen Dersin Öğretim Üyesi/Görevlisi Unvan-Ad- Soyad /İmza Unvan-Ad- Soyad /İmza EKLER:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "1-Öğrenci sınav kağıdı 2-Kopya çekilen notlar (malzemeler)",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

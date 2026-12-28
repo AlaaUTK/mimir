@@ -1,0 +1,663 @@
+{
+ "mevzuat_id": "mevzuat:yok_ogrenci_konseyleri_ve_ulusal_ogrenci",
+ "ad": "Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Konseyi Yönetmeliği",
+ "kisa_ad": "Öğrenci Konseyleri ve Ulusal Öğrenci Konseyi Yönetmeliği",
+ "madde_prefix": "yok_ogrenci_konseyleri_ve_ulusal_ogrenci",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Öğrenci Konseyleri ve Ulusal Öğrenci Konseyi Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; Türkiye’deki yükseköğretim kurumlarına kayıtlı ön lisans ve lisans öğrencilerinin eğitim, sağlık, spor ve kültürel ihtiyaçlarının karşılanması ve geliştirilmesinde haklarını gözetmek, ulusal çıkarlar konusunda duyarlı olmalarını sağlamak, yükseköğretim kurumları yönetim organları ile öğrenciler arasında etkili bir iletişim kurarak öğrencilerin beklenti ve isteklerini yönetim organlarına iletmek ve öğrencilerin eğitim-öğretim konusundaki kararlara katılımını sağlamak amacıyla oluşturulan Yükseköğretim Kurumları Öğrenci Konseyleri ile bunları ulusal ve uluslararası düzeyde temsil etmek için Yükseköğretim Kurumları Ulusal Öğrenci Konseyinin kuruluş, görev, yetki ve çalışma esaslarını düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; Türkiye’deki yükseköğretim kurumlarına kayıtlı ön lisans ve lisans öğrencilerinin eğitim, sağlık, spor ve kültürel ihtiyaçlarının karşılanması ve geliştirilmesinde haklarını gözetmek, ulusal çıkarlar konusunda duyarlı olmalarını sağlamak, yükseköğretim kurumları yönetim organları ile öğrenciler arasında etkili bir iletişim kurarak öğrencilerin beklenti ve isteklerini yönetim organlarına iletmek ve öğrencilerin eğitim-öğretim konusundaki kararlara katılımını sağlamak amacıyla oluşturulan Yükseköğretim Kurumları Öğrenci Konseyleri ile bunları ulusal ve uluslararası düzeyde temsil etmek için Yükseköğretim Kurumları Ulusal Öğrenci Konseyinin kuruluş, görev, yetki ve çalışma esaslarını düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik; Türkiye’deki yükseköğretim kurumlarında ön lisans ve lisans öğrencilerini temsil etme yetkisiyle kurulan Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Konseyinin kuruluş, görev, yetki ve çalışma esaslarına ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; Türkiye’deki yükseköğretim kurumlarında ön lisans ve lisans öğrencilerini temsil etme yetkisiyle kurulan Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Konseyinin kuruluş, görev, yetki ve çalışma esaslarına ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci ve 65 inci maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci ve 65 inci maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisi: Bir yükseköğretim kurumunun; fakülte, yüksekokul, konservatuvar veya meslek yüksekokullarındaki her bir bölüm/program/anabilim dalı/anasanat dalı öğrencilerinin, kendi aralarından, bulundukları bölüm/program/anabilim dalı/anasanat dalı öğrencilerini, öğrenci konseyinde temsil etmesi için seçtiği öğrenciyi,\nb) Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisi: Bir yükseköğretim kurumunun; fakülte, yüksekokul, konservatuvar veya meslek yüksekokullarındaki bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerinin, kendi aralarından, bulundukları fakülte, yüksekokul, konservatuvar veya meslek yüksekokulu öğrencilerini öğrenci konseyinde temsil etmesi için seçtiği öğrenciyi,\nc) Öğrenci konseyi başkanı: Bir yükseköğretim kurumundaki öğrenci konseyinin ve öğrenci konseyi yönetim kurulunun başkanını,\nç) Öğrenci konseyi denetleme kurulu: Bir yükseköğretim kurumundaki öğrenci konseyinin denetleme organını,\nd) Öğrenci konseyi genel kurulu: Bir yükseköğretim kurumundaki fakülte/yüksekokul/ konservatuvar/meslek yüksekokulu öğrenci temsilcileri ile bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerinden oluşan kurulu,\ne) Öğrenci konseyi yönetim kurulu: Bir yükseköğretim kurumundaki fakülte/yüksekokul /konservatuvar/meslek yüksekokulu öğrenci temsilcilerinden oluşan kurulu,\nf) Yükseköğretim kurumları ulusal öğrenci konseyi: Türkiye’deki yükseköğretim kurumları öğrenci konseyleri başkanlarının bir araya gelerek kurduğu öğrenci birliğini,\ng) Yükseköğretim kurumu öğrenci konseyi: Yükseköğretim kurumlarında öğrencilerin kendi aralarında demokratik usullerle kurdukları öğrenci birliğini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisi: Bir yükseköğretim kurumunun; fakülte, yüksekokul, konservatuvar veya meslek yüksekokullarındaki her bir bölüm/program/anabilim dalı/anasanat dalı öğrencilerinin, kendi aralarından, bulundukları bölüm/program/anabilim dalı/anasanat dalı öğrencilerini, öğrenci konseyinde temsil etmesi için seçtiği öğrenciyi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisi: Bir yükseköğretim kurumunun; fakülte, yüksekokul, konservatuvar veya meslek yüksekokullarındaki bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerinin, kendi aralarından, bulundukları fakülte, yüksekokul, konservatuvar veya meslek yüksekokulu öğrencilerini öğrenci konseyinde temsil etmesi için seçtiği öğrenciyi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci konseyi başkanı: Bir yükseköğretim kurumundaki öğrenci konseyinin ve öğrenci konseyi yönetim kurulunun başkanını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci konseyi denetleme kurulu: Bir yükseköğretim kurumundaki öğrenci konseyinin denetleme organını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrenci konseyi genel kurulu: Bir yükseköğretim kurumundaki fakülte/yüksekokul/ konservatuvar/meslek yüksekokulu öğrenci temsilcileri ile bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerinden oluşan kurulu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci konseyi yönetim kurulu: Bir yükseköğretim kurumundaki fakülte/yüksekokul /konservatuvar/meslek yüksekokulu öğrenci temsilcilerinden oluşan kurulu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yükseköğretim kurumları ulusal öğrenci konseyi: Türkiye’deki yükseköğretim kurumları öğrenci konseyleri başkanlarının bir araya gelerek kurduğu öğrenci birliğini,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yükseköğretim kurumu öğrenci konseyi: Yükseköğretim kurumlarında öğrencilerin kendi aralarında demokratik usullerle kurdukları öğrenci birliğini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m5",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Öğrenci temsilcileri seçimlerine ilişkin genel esaslar",
+   "tam_metin": "(1) Bir yükseköğretim kurumunda öğrenci konseyi üyelerinin belirlenmesi ve organlarının oluşturulması için yapılacak seçimler, aralık ayına kadar rektörlükçe belirlenecek takvime göre ilgili yükseköğretim kurumu rektörlüğü tarafından gerçekleştirilir. Bu süre ve program içerisinde yapılan seçimlerde, bir birimde herhangi bir nedenle sonuç alınamaz ise o birimde temsilci seçilmemiş olur. Öğrenci temsilciliklerine aday olacak öğrenciler, seçim tarihinden en az bir hafta önce fakülte/yüksekokul/konservatuar/meslek yüksekokulunun dekanlık/müdürlüğüne adaylıklarını yazılı olarak bildirirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir yükseköğretim kurumunda öğrenci konseyi üyelerinin belirlenmesi ve organlarının oluşturulması için yapılacak seçimler, aralık ayına kadar rektörlükçe belirlenecek takvime göre ilgili yükseköğretim kurumu rektörlüğü tarafından gerçekleştirilir. Bu süre ve program içerisinde yapılan seçimlerde, bir birimde herhangi bir nedenle sonuç alınamaz ise o birimde temsilci seçilmemiş olur. Öğrenci temsilciliklerine aday olacak öğrenciler, seçim tarihinden en az bir hafta önce fakülte/yüksekokul/konservatuar/meslek yüksekokulunun dekanlık/müdürlüğüne adaylıklarını yazılı olarak bildirirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m6",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Öğrenci temsilci adaylarında aranacak nitelikler",
+   "tam_metin": "(1) Öğrenci temsilciliklerine aday olacak öğrencilerde;\na) İlgili fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun en az ikinci sınıfına kayıtlı öğrenci olması,\nb) Siyasi parti organlarında üye veya görevli olmaması,\nc) Yüz kızartıcı suçlardan dolayı adli sicil kaydı bulunmaması,\nç) Uyarma cezası dışında disiplin cezası almamış olması,\nd) Seçimin yapıldığı dönemde kayıt dondurmamış olması,\ne) Genel not ortalamasının 4 üzerinden 2,75 ve üstü veya 100 üzerinden 70 ve üstü olması,\nf) Terör örgütlerine aidiyeti veya iltisakı ya da bunlarla irtibatı olmaması, şartları aranır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci temsilciliklerine aday olacak öğrencilerde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgili fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun en az ikinci sınıfına kayıtlı öğrenci olması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Siyasi parti organlarında üye veya görevli olmaması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yüz kızartıcı suçlardan dolayı adli sicil kaydı bulunmaması,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Uyarma cezası dışında disiplin cezası almamış olması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Seçimin yapıldığı dönemde kayıt dondurmamış olması,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Genel not ortalamasının 4 üzerinden 2,75 ve üstü veya 100 üzerinden 70 ve üstü olması,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Terör örgütlerine aidiyeti veya iltisakı ya da bunlarla irtibatı olmaması, şartları aranır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m7",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Bölüm, program, anabilim dalı, anasanat dalı öğrenci temsilcisi seçimi",
+   "tam_metin": "(1) Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisi, bölüm/program/anabilim dalı/anasanat dalı öğrencilerince, kendi aralarından, seçime katılanların çoğunluğuyla bir defaya mahsus olmak üzere iki yıl için seçilir.\n(2) Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisinin seçilme niteliklerini kaybetmesi ya da herhangi bir nedenle süresi bitmeden önce görevinin sona ermesi halinde kalan süreyi tamamlamak üzere, ilgili bölüm/program/anabilim dalı/anasanat dalında bir ay içerisinde aynı usulle yeni bir temsilci seçilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisi, bölüm/program/anabilim dalı/anasanat dalı öğrencilerince, kendi aralarından, seçime katılanların çoğunluğuyla bir defaya mahsus olmak üzere iki yıl için seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisinin seçilme niteliklerini kaybetmesi ya da herhangi bir nedenle süresi bitmeden önce görevinin sona ermesi halinde kalan süreyi tamamlamak üzere, ilgili bölüm/program/anabilim dalı/anasanat dalında bir ay içerisinde aynı usulle yeni bir temsilci seçilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m8",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisinin görevleri",
+   "tam_metin": "(1) Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisinin görevleri şunlardır:\na) Temsil ettiği bölüm/program/anabilim dalı/anasanat dalında öğrenci konseyi çalışmalarını yürütmek.\nb) Öğrenci konseyi organlarının aldığı kararları temsil ettiği birimde duyurmak ve uygulamalarını izlemek.\nc) Temsil ettiği bölüm/program/anabilim dalı/anasanat dalındaki öğrenci sorunlarını belirlemek ve bunların çözümü için öğrenci konseyinin ve yükseköğretim kurumunun ilgili yönetim organlarına iletmek.\nç) Temsil ettiği bölüm/program/anabilim dalı/anasanat dalındaki öğrenci etkinliklerini koordine etmek.\nd) Kendi bölüm/program/anabilim dalı/anasanat dalı öğrencilerini, öğrenci etkinliklerinde temsil etmek.\ne) Temsil ettiği bölüm/program/anabilim dalı/anasanat dalındaki öğrencilerle bu birimlerin yönetim organları arasında iletişimi geliştirmek.\nf) Öğrencilerle ilgili konuların görüşülmesi sırasında temsil ettiği bölüm/program/anabilim dalı/anasanat dalının akademik toplantılarına katılmak.\ng) Çalışmaları ile ilgili raporlar hazırlamak ve arşiv oluşturmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisinin görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Temsil ettiği bölüm/program/anabilim dalı/anasanat dalında öğrenci konseyi çalışmalarını yürütmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci konseyi organlarının aldığı kararları temsil ettiği birimde duyurmak ve uygulamalarını izlemek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Temsil ettiği bölüm/program/anabilim dalı/anasanat dalındaki öğrenci sorunlarını belirlemek ve bunların çözümü için öğrenci konseyinin ve yükseköğretim kurumunun ilgili yönetim organlarına iletmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Temsil ettiği bölüm/program/anabilim dalı/anasanat dalındaki öğrenci etkinliklerini koordine etmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kendi bölüm/program/anabilim dalı/anasanat dalı öğrencilerini, öğrenci etkinliklerinde temsil etmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Temsil ettiği bölüm/program/anabilim dalı/anasanat dalındaki öğrencilerle bu birimlerin yönetim organları arasında iletişimi geliştirmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Öğrencilerle ilgili konuların görüşülmesi sırasında temsil ettiği bölüm/program/anabilim dalı/anasanat dalının akademik toplantılarına katılmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Çalışmaları ile ilgili raporlar hazırlamak ve arşiv oluşturmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m9",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisi seçimi",
+   "tam_metin": "(1) Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisi, bir yükseköğretim kurumunun; bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerince kendi aralarından, seçime katılanların çoğunluğuyla ve iki yıl için seçilir. Sadece bir bölüm/program/anabilim dalı/anasanat dalı bulunan fakülte/ yüksekokul/konservatuvar veya meslek yüksekokullarında var olan bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisi, söz konusu fakülte/yüksekokul/konservatuvar veya meslek yüksekokulunun temsilcisi olarak görev yapar.\n(2) Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisinin seçilme niteliklerini kaybetmesi ya da herhangi bir nedenle süresi bitmeden önce görevinden ayrılması halinde, kalan süreyi tamamlamak üzere, yükseköğretim kurumunun ilgili fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunda on beş gün içerisinde aynı usulle yeni bir temsilci seçilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisi, bir yükseköğretim kurumunun; bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerince kendi aralarından, seçime katılanların çoğunluğuyla ve iki yıl için seçilir. Sadece bir bölüm/program/anabilim dalı/anasanat dalı bulunan fakülte/ yüksekokul/konservatuvar veya meslek yüksekokullarında var olan bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcisi, söz konusu fakülte/yüksekokul/konservatuvar veya meslek yüksekokulunun temsilcisi olarak görev yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisinin seçilme niteliklerini kaybetmesi ya da herhangi bir nedenle süresi bitmeden önce görevinden ayrılması halinde, kalan süreyi tamamlamak üzere, yükseköğretim kurumunun ilgili fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunda on beş gün içerisinde aynı usulle yeni bir temsilci seçilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m10",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisinin görevleri",
+   "tam_metin": "(1) Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisinin görevleri şunlardır:\na) Temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokullarında öğrenci konseyi çalışmalarını yürütmek.\nb) Öğrenci konseyi organlarının aldığı kararları, temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunda duyurmak ve uygulamalarını izlemek.\nc) Temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun öğrenci sorunlarını belirlemek ve bunların çözümü için öğrenci konseyinin ve yükseköğretim kurumunun ilgili yönetim organlarına iletmek.\nç) Bulunduğu fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun öğrencilerini, öğrenci etkinliklerinde temsil etmek.\nd) Temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunda öğrenci etkinliklerini koordine etmek.\ne) Öğrencilerle ilgili konuların görüşülmesi sırasında, temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun yönetim kurulu ve akademik kurul toplantılarına katılmak.\nf) Bölüm/program/anabilim dalı/anasanat dalları öğrencileri arasında iletişimi geliştirmek için çalışmalar yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülte/yüksekokul/konservatuvar/meslek yüksekokulu öğrenci temsilcisinin görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokullarında öğrenci konseyi çalışmalarını yürütmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci konseyi organlarının aldığı kararları, temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunda duyurmak ve uygulamalarını izlemek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun öğrenci sorunlarını belirlemek ve bunların çözümü için öğrenci konseyinin ve yükseköğretim kurumunun ilgili yönetim organlarına iletmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bulunduğu fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun öğrencilerini, öğrenci etkinliklerinde temsil etmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunda öğrenci etkinliklerini koordine etmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrencilerle ilgili konuların görüşülmesi sırasında, temsil ettiği fakülte, yüksekokul, konservatuvar veya meslek yüksekokulunun yönetim kurulu ve akademik kurul toplantılarına katılmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bölüm/program/anabilim dalı/anasanat dalları öğrencileri arasında iletişimi geliştirmek için çalışmalar yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m11",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Öğrenci konseyi başkanı",
+   "tam_metin": "(1) Öğrenci konseyi başkanlığını, yükseköğretim kurumunun fakülte/ yüksekokul/konservatuvar adlarının alfabetik sıralamasına göre belirlenen birimin öğrenci temsilcisi üstlenir.\n(2) Konsey başkanının 6 ncı maddede sayılan nitelikleri kaybetmesi veya herhangi bir nedenle süresi bitmeden önce görevinden ayrılması halinde kalan süreyi tamamlamak üzere başkanın temsil ettiği fakülte/yüksekokul/konservatuvar öğrenci temsilciliği seçiminde en çok oy alan aday başkan olur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi başkanlığını, yükseköğretim kurumunun fakülte/ yüksekokul/konservatuvar adlarının alfabetik sıralamasına göre belirlenen birimin öğrenci temsilcisi üstlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Konsey başkanının 6 ncı maddede sayılan nitelikleri kaybetmesi veya herhangi bir nedenle süresi bitmeden önce görevinden ayrılması halinde kalan süreyi tamamlamak üzere başkanın temsil ettiği fakülte/yüksekokul/konservatuvar öğrenci temsilciliği seçiminde en çok oy alan aday başkan olur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m12",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Öğrenci konseyi başkanının görevleri",
+   "tam_metin": "(1) Öğrenci konseyi başkanının görevleri şunlardır:\na) Kendi yükseköğretim kurumu öğrencilerini ulusal ve uluslararası öğrenci etkinliklerinde temsil etmek.\nb) Öğrenci konseyi genel kurulu ve öğrenci konseyi yönetim kurulu toplantılarının gündemini belirlemek ve bu toplantılara başkanlık etmek.\nc) Öğrenci konseyi genel kurulunca ve öğrenci konseyi yönetim kurulunca alınan kararların duyurulmasını sağlamak ve uygulanmasını izlemek.\nç) Görev süresi bitiminde bir yıllık faaliyet raporunu bir sonraki öğrenci konseyi genel kuruluna sunmak.\nd) Öğrenciler ile ilgili konuların görüşülmesi sırasında ilgili yükseköğretim kurumunun senato ve yönetim kurulu toplantılarına katılmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi başkanının görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kendi yükseköğretim kurumu öğrencilerini ulusal ve uluslararası öğrenci etkinliklerinde temsil etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci konseyi genel kurulu ve öğrenci konseyi yönetim kurulu toplantılarının gündemini belirlemek ve bu toplantılara başkanlık etmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci konseyi genel kurulunca ve öğrenci konseyi yönetim kurulunca alınan kararların duyurulmasını sağlamak ve uygulanmasını izlemek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Görev süresi bitiminde bir yıllık faaliyet raporunu bir sonraki öğrenci konseyi genel kuruluna sunmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrenciler ile ilgili konuların görüşülmesi sırasında ilgili yükseköğretim kurumunun senato ve yönetim kurulu toplantılarına katılmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m13",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Öğrenci konseyi genel kurulu",
+   "tam_metin": "(1) Öğrenci konseyi genel kurulu, yükseköğretim kurumunun fakülte, yüksekokul, konservatuvar, meslek yüksekokulu temsilcileri ile bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerinden oluşur ve öğrenci konseyinde en yüksek karar organıdır.\n(2) Öğrenci konseyi genel kurulu, her yıl en az iki kere olmak üzere olağan toplantısını yapar. Öğrenci konseyi genel kurulu üyelerin salt çoğunluğu ile toplanır.\n(3) Öğrenci konseyi genel kurulu gündemi, öğrenci konseyi başkanı tarafından en az on beş gün önce üyelere yazılı olarak bildirilir. Yapılan duyuru üzerine bu Yönetmelikte belirtilen toplantı yeter sayısı sağlanamadığı takdirde duyuru işlemi aynı şekilde tekrarlanır.\n(4) Öğrenci konseyi genel kurulunda yönetim ve denetleme kurulu üyeleri, toplantıya katılanların salt çoğunluğuyla seçilir. Bu seçimler gizli oylama ve açık sayım ile yapılır. Bunların dışındaki kararlar, toplantıya katılanların salt çoğunluğu ve açık oylama ile alınır.\n(5) Öğrenci konseyi genel kurulu, öğrenci konseyi yönetim kurulunun kararı veya genel kurul üyelerinin 1/4'ünün yazılı başvurusu üzerine yönetim kurulu tarafından olağanüstü toplantıya çağrılabilir. Bu durumlarda genel kurul toplantısı en geç on beş gün içerisinde gerçekleştirilir. Öğrenci konseyinin olağanüstü yapılan genel kurul toplantılarını ve gündemini öğrenci konseyi yönetim kurulu belirler ve yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi genel kurulu, yükseköğretim kurumunun fakülte, yüksekokul, konservatuvar, meslek yüksekokulu temsilcileri ile bölüm/program/anabilim dalı/anasanat dalı öğrenci temsilcilerinden oluşur ve öğrenci konseyinde en yüksek karar organıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenci konseyi genel kurulu, her yıl en az iki kere olmak üzere olağan toplantısını yapar. Öğrenci konseyi genel kurulu üyelerin salt çoğunluğu ile toplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrenci konseyi genel kurulu gündemi, öğrenci konseyi başkanı tarafından en az on beş gün önce üyelere yazılı olarak bildirilir. Yapılan duyuru üzerine bu Yönetmelikte belirtilen toplantı yeter sayısı sağlanamadığı takdirde duyuru işlemi aynı şekilde tekrarlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrenci konseyi genel kurulunda yönetim ve denetleme kurulu üyeleri, toplantıya katılanların salt çoğunluğuyla seçilir. Bu seçimler gizli oylama ve açık sayım ile yapılır. Bunların dışındaki kararlar, toplantıya katılanların salt çoğunluğu ve açık oylama ile alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenci konseyi genel kurulu, öğrenci konseyi yönetim kurulunun kararı veya genel kurul üyelerinin 1/4'ünün yazılı başvurusu üzerine yönetim kurulu tarafından olağanüstü toplantıya çağrılabilir. Bu durumlarda genel kurul toplantısı en geç on beş gün içerisinde gerçekleştirilir. Öğrenci konseyinin olağanüstü yapılan genel kurul toplantılarını ve gündemini öğrenci konseyi yönetim kurulu belirler ve yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m14",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Öğrenci konseyi genel kurulunun görevleri",
+   "tam_metin": "(1) Öğrenci konseyi genel kurulunun görevleri şunlardır:\na) 11 inci maddedeki usule göre öğrenci konseyi başkanını belirlemek.\nb) Öğrenci konseyi yönetim kurulu üyelerini seçmek.\nc) Öğrenci konseyi denetleme kurulu üyelerini seçmek.\nç) Öğrenci konseyinin ve bağlı bulunduğu yükseköğretim kurumu öğrencilerinin sorunlarına ilişkin kararlar almak ve alınan kararları rektörlüğe iletmek.\nd) Öğrenci konseyinin dönem hedeflerini belirlemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi genel kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "11 inci maddedeki usule göre öğrenci konseyi başkanını belirlemek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci konseyi yönetim kurulu üyelerini seçmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci konseyi denetleme kurulu üyelerini seçmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci konseyinin ve bağlı bulunduğu yükseköğretim kurumu öğrencilerinin sorunlarına ilişkin kararlar almak ve alınan kararları rektörlüğe iletmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrenci konseyinin dönem hedeflerini belirlemek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m15",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Öğrenci konseyi yönetim kurulu",
+   "tam_metin": "(1) Öğrenci konseyi yönetim kurulu, öğrenci konseyi genel kurulu üyelerinin, kendi aralarından, seçime katılanların salt çoğunluğuyla ve iki yıl için seçeceği biri başkan yardımcısı olmak üzere sekiz öğrenci ve öğrenci konseyi başkanından oluşur. Öğrenci konseyi yönetim kurulu, öğrenci konseyi genel kuruluna karşı sorumludur.\n(2) Öğrenci konseyi yönetim kurulu; başkanın yokluğunda başkan yardımcısının yönetiminde üç ayda bir toplanır. Kurulun toplantı gündemi, yeri ve tarihi en az yedi gün önce başkan tarafından yönetim kurulu üyelerine duyurulur. Kurul, üye tam sayısının salt çoğunluğuyla toplanır, toplantıya katılanların salt çoğunluğuyla karar alır. Oylarda eşitlik olması durumunda başkanın bulunduğu taraf çoğunluk sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi yönetim kurulu, öğrenci konseyi genel kurulu üyelerinin, kendi aralarından, seçime katılanların salt çoğunluğuyla ve iki yıl için seçeceği biri başkan yardımcısı olmak üzere sekiz öğrenci ve öğrenci konseyi başkanından oluşur. Öğrenci konseyi yönetim kurulu, öğrenci konseyi genel kuruluna karşı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenci konseyi yönetim kurulu; başkanın yokluğunda başkan yardımcısının yönetiminde üç ayda bir toplanır. Kurulun toplantı gündemi, yeri ve tarihi en az yedi gün önce başkan tarafından yönetim kurulu üyelerine duyurulur. Kurul, üye tam sayısının salt çoğunluğuyla toplanır, toplantıya katılanların salt çoğunluğuyla karar alır. Oylarda eşitlik olması durumunda başkanın bulunduğu taraf çoğunluk sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m16",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Öğrenci konseyi yönetim kurulunun görevleri",
+   "tam_metin": "(1) Öğrenci konseyi yönetim kurulunun görevleri şunlardır:\na) Çalışmalarına ilişkin üyeleri arasında iş bölümü ve görev dağılımını yapmak.\nb) Öğrenci konseyi genel kurulunun aldığı kararların uygulanmasını sağlamak.\nc) Yükseköğretim kurumundaki öğrencilerin sorunlarını belirlemek, görüş ve düşüncelerini yükseköğretim kurumunun ilgili yönetim organlarına iletmek.\nç) Sivil toplum kuruluşları ile işbirliği yaparak, toplumsal duyarlılık projeleri geliştirmek ve bu projelere yükseköğretim kurumu içerisinde öğrenci katılımını teşvik etmek.\nd) Ulusal ve uluslararası eğitim ve gençlik programlarına öğrenci katılımına yönelik çalışmalar yapmak.\ne) Ulusal ve uluslararası öğrenci birlikleri ve organizasyonları ile ilişkileri geliştirmek.\nf) Yemek, ulaşım, barınma, kafeterya, kulüp, burs, eğitim, sanat, kültür ve spor alanlarında çalışma grupları oluşturmak ve bunların işlerliğini sağlamak.\ng) Çalışmaları hakkında öğrenci konseyi genel kurulu üyelerini bilgilendirmek.\nğ) Ulusal öğrenci konseyinin kararlarını bağlı bulunduğu yükseköğretim kurumunda duyurmak ve izlemek.\nh) Gerçekleştirilen çalışmaların raporlarını hazırlamak ve arşiv oluşturmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi yönetim kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çalışmalarına ilişkin üyeleri arasında iş bölümü ve görev dağılımını yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci konseyi genel kurulunun aldığı kararların uygulanmasını sağlamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yükseköğretim kurumundaki öğrencilerin sorunlarını belirlemek, görüş ve düşüncelerini yükseköğretim kurumunun ilgili yönetim organlarına iletmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sivil toplum kuruluşları ile işbirliği yaparak, toplumsal duyarlılık projeleri geliştirmek ve bu projelere yükseköğretim kurumu içerisinde öğrenci katılımını teşvik etmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ulusal ve uluslararası eğitim ve gençlik programlarına öğrenci katılımına yönelik çalışmalar yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ulusal ve uluslararası öğrenci birlikleri ve organizasyonları ile ilişkileri geliştirmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yemek, ulaşım, barınma, kafeterya, kulüp, burs, eğitim, sanat, kültür ve spor alanlarında çalışma grupları oluşturmak ve bunların işlerliğini sağlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Çalışmaları hakkında öğrenci konseyi genel kurulu üyelerini bilgilendirmek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Ulusal öğrenci konseyinin kararlarını bağlı bulunduğu yükseköğretim kurumunda duyurmak ve izlemek."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Gerçekleştirilen çalışmaların raporlarını hazırlamak ve arşiv oluşturmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m17",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Öğrenci konseyi denetleme kurulu",
+   "tam_metin": "(1) Öğrenci konseyi denetleme kurulu, öğrenci konseyi genel kurulu üyelerinin yönetim kuruluna seçilenler hariç olmak üzere kendi aralarından, seçime katılanların salt çoğunluğuyla ve iki yıl için seçeceği bir başkan ve dört üyeden oluşur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi denetleme kurulu, öğrenci konseyi genel kurulu üyelerinin yönetim kuruluna seçilenler hariç olmak üzere kendi aralarından, seçime katılanların salt çoğunluğuyla ve iki yıl için seçeceği bir başkan ve dört üyeden oluşur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m18",
+   "bolum": "İKİNCİ BÖLÜM - Öğrenci Temsilcileri ve Öğrenci Konseyi",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Öğrenci konseyi denetleme kurulunun görevleri",
+   "tam_metin": "(1) Öğrenci konseyi denetleme kurulunun görevleri şunlardır:\na) Öğrenci konseyi yönetim kurulunun bu Yönetmelik hükümlerine, ilgili yükseköğretim kurumunun hazırlayacağı yönergelere ve öğrenci konseyi genel kurulu kararlarına göre çalışıp çalışmadığını denetlemek.\nb) Yaptığı çalışmalar hakkında ilgili yükseköğretim kurumunun rektörlüğünü ve öğrenci konseyi genel kurulunu bilgilendirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi denetleme kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci konseyi yönetim kurulunun bu Yönetmelik hükümlerine, ilgili yükseköğretim kurumunun hazırlayacağı yönergelere ve öğrenci konseyi genel kurulu kararlarına göre çalışıp çalışmadığını denetlemek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yaptığı çalışmalar hakkında ilgili yükseköğretim kurumunun rektörlüğünü ve öğrenci konseyi genel kurulunu bilgilendirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ulusal Öğrenci Konseyi",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Ulusal Öğrenci Konseyi",
+   "tam_metin": "(1) Ulusal Öğrenci Konseyi, Türkiye’deki yükseköğretim kurumlarının öğrenci konseyleri başkanlarından oluşur.\n(2) Ulusal Öğrenci Konseyi toplantısı, Yükseköğretim Kurulunun belirleyeceği tarih ve program esas alınarak başkanın temsilcisi olduğu yükseköğretim kurumunda gerçekleştirilir. Toplantının sekretarya hizmetleri de bu yükseköğretim kurumu tarafından yürütülür.\n(3) Ulusal Öğrenci Konseyi, her yıl bir kez toplanır. Ulusal Öğrenci Konseyi gündemi, Ulusal Öğrenci Konseyi Başkanı tarafından en az on beş gün önce üyelere duyurulmak üzere yazıyla ilgili yükseköğretim kurumu rektörlüklerine bildirilir.\n(4) Ulusal Öğrenci Konseyi, üyelerin salt çoğunluğuyla toplanır, toplantı yeter sayısı sağlanamadığı takdirde bir ay içerisinde üye tam sayısının en az dörtte biriyle yeniden toplanır. Kararlar toplantıya katılanların salt çoğunluğu ile alınır ve açık oylama yapılır.\n(5) Ulusal Öğrenci Konseyi, öğrenci konseylerinin ilettiği sorunları tartışır ve çözüm önerilerinde bulunur, ulusal öğrenci konseyinin dönem hedeflerini belirler. Alınan kararlar Yükseköğretim Kurulu Başkanlığı ve yükseköğretim kurumlarına bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ulusal Öğrenci Konseyi, Türkiye’deki yükseköğretim kurumlarının öğrenci konseyleri başkanlarından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ulusal Öğrenci Konseyi toplantısı, Yükseköğretim Kurulunun belirleyeceği tarih ve program esas alınarak başkanın temsilcisi olduğu yükseköğretim kurumunda gerçekleştirilir. Toplantının sekretarya hizmetleri de bu yükseköğretim kurumu tarafından yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ulusal Öğrenci Konseyi, her yıl bir kez toplanır. Ulusal Öğrenci Konseyi gündemi, Ulusal Öğrenci Konseyi Başkanı tarafından en az on beş gün önce üyelere duyurulmak üzere yazıyla ilgili yükseköğretim kurumu rektörlüklerine bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ulusal Öğrenci Konseyi, üyelerin salt çoğunluğuyla toplanır, toplantı yeter sayısı sağlanamadığı takdirde bir ay içerisinde üye tam sayısının en az dörtte biriyle yeniden toplanır. Kararlar toplantıya katılanların salt çoğunluğu ile alınır ve açık oylama yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ulusal Öğrenci Konseyi, öğrenci konseylerinin ilettiği sorunları tartışır ve çözüm önerilerinde bulunur, ulusal öğrenci konseyinin dönem hedeflerini belirler. Alınan kararlar Yükseköğretim Kurulu Başkanlığı ve yükseköğretim kurumlarına bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ulusal Öğrenci Konseyi",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Ulusal Öğrenci Konseyi Başkanı ve görevleri",
+   "tam_metin": "(1) – (1) Ulusal Öğrenci Konseyi Başkanı, öğrenci konseyi başkanları arasından kayıtlı oldukları yükseköğretim kurumlarının 28/3/1983 tarihli ve 2809 sayılı Yükseköğretim Kurumları Teşkilatı Kanununda yer alan sırasına göre belirlenir ve bir yıl süreyle görev yapar.\n(2) Ulusal Öğrenci Konseyi Başkanı; Ulusal Öğrenci Konseyi toplantılarının gündemini belirler ve bu toplantılara başkanlık eder, Ulusal Öğrenci Konseyinin çalışmalarında koordinasyonu sağlar, alınan kararların bildirimini yapar ve uygulanmasını izler, Ulusal Öğrenci Konseyini ulusal ve uluslararası öğrenci etkinliklerinde temsil eder, görev süresi bitiminde bir yıllık faaliyet raporunu bir sonraki Ulusal Öğrenci Konseyi toplantısında sunar.\n(3) Ulusal Öğrenci Konseyi Başkanı, Yükseköğretim Genel Kurulunun öğrencilerle ilgili konuların görüşüldüğü toplantılarına, Yükseköğretim Kurulu Başkanının daveti üzerine katılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "– (1) Ulusal Öğrenci Konseyi Başkanı, öğrenci konseyi başkanları arasından kayıtlı oldukları yükseköğretim kurumlarının 28/3/1983 tarihli ve 2809 sayılı Yükseköğretim Kurumları Teşkilatı Kanununda yer alan sırasına göre belirlenir ve bir yıl süreyle görev yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ulusal Öğrenci Konseyi Başkanı; Ulusal Öğrenci Konseyi toplantılarının gündemini belirler ve bu toplantılara başkanlık eder, Ulusal Öğrenci Konseyinin çalışmalarında koordinasyonu sağlar, alınan kararların bildirimini yapar ve uygulanmasını izler, Ulusal Öğrenci Konseyini ulusal ve uluslararası öğrenci etkinliklerinde temsil eder, görev süresi bitiminde bir yıllık faaliyet raporunu bir sonraki Ulusal Öğrenci Konseyi toplantısında sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ulusal Öğrenci Konseyi Başkanı, Yükseköğretim Genel Kurulunun öğrencilerle ilgili konuların görüşüldüğü toplantılarına, Yükseköğretim Kurulu Başkanının daveti üzerine katılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Öğrenci konseylerine oda, araç ve gereç tahsisi",
+   "tam_metin": "(1) Öğrenci konseyine, bu Yönetmelikte yer alan görevleri gerçekleştirmek amacıyla ilgili yükseköğretim kurumu tarafından, kurum içinde uygun görülen bir oda tahsis edilir ve çalışmaları için gerekli araç ve gereç sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyine, bu Yönetmelikte yer alan görevleri gerçekleştirmek amacıyla ilgili yükseköğretim kurumu tarafından, kurum içinde uygun görülen bir oda tahsis edilir ve çalışmaları için gerekli araç ve gereç sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m22",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Ulusal öğrenci konseyi üyeliğinin sona ermesi",
+   "tam_metin": "(1) Öğrenci konseyi başkanlığı sona eren öğrencinin Ulusal Öğrenci Konseyi üyeliği de sona erer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci konseyi başkanlığı sona eren öğrencinin Ulusal Öğrenci Konseyi üyeliği de sona erer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m23",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Seçim usulü",
+   "tam_metin": "(1) Yükseköğretim kurumlarında yapılacak olan öğrenci konseyi seçimlerine ilişkin usul ve esaslar senatolar tarafından çıkarılacak yönerge ile belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumlarında yapılacak olan öğrenci konseyi seçimlerine ilişkin usul ve esaslar senatolar tarafından çıkarılacak yönerge ile belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m24",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 20/9/2005 tarihli ve 25942 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Konseyi Yönetmeliği yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "20/9/2005 tarihli ve 25942 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Konseyi Yönetmeliği yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m25",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m26",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

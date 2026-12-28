@@ -1,0 +1,82 @@
+{
+ "mevzuat_id": "mevzuat:odtu_bilgi_guvenligi_politikasi",
+ "ad": "ODTÜ Bilgi Güvenliği Politikası",
+ "kisa_ad": "Bilgi Güvenliği Politikası",
+ "madde_prefix": "odtu_bilgi_guvenligi_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "114 Bilgi Güvenliği Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_bilgi_guvenligi_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Bilgi Güvenliği Politikası Orta Doğu Teknik Üniversitesi olarak…",
+   "tam_metin": "(1) Bilgi Güvenliği Politikası Orta Doğu Teknik Üniversitesi olarak bilginin gizlilik, bütünlük ve erişilebilirlik kapsamında değerlendirilerek içeriden ve/veya dışarıdan gelebilecek, kasıtlı veya kazayla oluşabilecek tüm tehditlerden uygun şekilde korunması ve yürütülen faaliyetlerin etkin, doğru, hızlı ve güvenli olarak gerçekleştirilmesini temin etmek hedefimizdir. Bu hedefe ulaşmak ve risklerin yönetilmesi amacıyla, ISO/IEC 27001 Bilgi Güvenliği Yönetim Sistemi standardında tanımlandığı şekilde süreçler uygulanır. Standardın denetimi ve belgelendirmesi yapılır.\n(2) Bu amaçla Üniversitemiz;\n(3) ● Bilgi güvenliği ile ilgili yasal ve düzenleyici yükümlülüklere uyacağını,\n(4) ● Yönetim tarafından onaylanmış risk yönetimi metodolojisi uygulayacağını,\n(5) ● Güvenlik seviyesini ve BGYS'yi sürekli iyileştireceğini,\n(6) ● Akademik ve idari personelin, öğrencilerin ve paydaşların bilgi güvenliği farkındalığını artıracağını,\n(7) ● Kurumsal bilgi varlıklarını olası tehdit ve tehlikelere karşı koruyarak; yetkisiz erişime, değişikliğe ve hizmet kesintisine karşı gizlilik, bütünlük ve erişilebilirliğini temin edeceğini / güvence altına alacağını,\n(8) ● Kritik iş faaliyetlerinin, iş sürekliliği planları ve iş etki analizine dayalı olarak beklenmeyen hata, arıza ve olayların etkilerinden korunarak en az kesintiyle sürdürülmesini sağlayacağını,\n(9) ● Erişim yetkilerinin, en az ayrıcalık ve bilmesi gereken esasına uygun olarak görev gereksinimleriyle sınırlı tutulmasını sağlayacağını,\n(10) ● Bilgi güvenliği olaylarının zamanında raporlanmasını ve etkin şekilde müdahale edilmesini sağlayacağını,\n(11) ● Üçüncü taraflarla yapılan sözleşmelerden doğan yükümlülüklere ve bilgi güvenliği şartlarına uyacağını,\n(12) ● Bilgi güvenliği hedeflerini yıllık olarak belirleyeceğini, bu hedeflere ulaşmak için çalışmalar yürüteceğini ve hedefleri düzenli aralıklarla gözden geçireceğini taahhüt eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilgi Güvenliği Politikası Orta Doğu Teknik Üniversitesi olarak bilginin gizlilik, bütünlük ve erişilebilirlik kapsamında değerlendirilerek içeriden ve/veya dışarıdan gelebilecek, kasıtlı veya kazayla oluşabilecek tüm tehditlerden uygun şekilde korunması ve yürütülen faaliyetlerin etkin, doğru, hızlı ve güvenli olarak gerçekleştirilmesini temin etmek hedefimizdir. Bu hedefe ulaşmak ve risklerin yönetilmesi amacıyla, ISO/IEC 27001 Bilgi Güvenliği Yönetim Sistemi standardında tanımlandığı şekilde süreçler uygulanır. Standardın denetimi ve belgelendirmesi yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu amaçla Üniversitemiz;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "● Bilgi güvenliği ile ilgili yasal ve düzenleyici yükümlülüklere uyacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "● Yönetim tarafından onaylanmış risk yönetimi metodolojisi uygulayacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "● Güvenlik seviyesini ve BGYS'yi sürekli iyileştireceğini,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "● Akademik ve idari personelin, öğrencilerin ve paydaşların bilgi güvenliği farkındalığını artıracağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "● Kurumsal bilgi varlıklarını olası tehdit ve tehlikelere karşı koruyarak; yetkisiz erişime, değişikliğe ve hizmet kesintisine karşı gizlilik, bütünlük ve erişilebilirliğini temin edeceğini / güvence altına alacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "● Kritik iş faaliyetlerinin, iş sürekliliği planları ve iş etki analizine dayalı olarak beklenmeyen hata, arıza ve olayların etkilerinden korunarak en az kesintiyle sürdürülmesini sağlayacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "● Erişim yetkilerinin, en az ayrıcalık ve bilmesi gereken esasına uygun olarak görev gereksinimleriyle sınırlı tutulmasını sağlayacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "● Bilgi güvenliği olaylarının zamanında raporlanmasını ve etkin şekilde müdahale edilmesini sağlayacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "● Üçüncü taraflarla yapılan sözleşmelerden doğan yükümlülüklere ve bilgi güvenliği şartlarına uyacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "● Bilgi güvenliği hedeflerini yıllık olarak belirleyeceğini, bu hedeflere ulaşmak için çalışmalar yürüteceğini ve hedefleri düzenli aralıklarla gözden geçireceğini taahhüt eder.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

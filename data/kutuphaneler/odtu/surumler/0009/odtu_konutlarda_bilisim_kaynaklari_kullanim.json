@@ -1,0 +1,83 @@
+{
+ "mevzuat_id": "mevzuat:odtu_konutlarda_bilisim_kaynaklari_kullanim",
+ "ad": "ODTÜ Konutlarda Bilişim Kaynakları Kullanım Kuralları",
+ "kisa_ad": "Konutlarda Bilişim Kaynakları Kullanım Kuralları",
+ "madde_prefix": "odtu_konutlarda_bilisim_kaynaklari_kullanim",
+ "norm_turu": "Kurallar",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "121 Konutlarda Bilişim Kaynakları Kullanım Kuralları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_konutlarda_bilisim_kaynaklari_kullanim_giris",
+   "bolum": "GİRİŞ",
+   "madde_no": "Giriş",
+   "madde_basligi": "Dayanak ve karar",
+   "tam_metin": "(1) Sayfa No : 1 / 3 ODTÜ Personeline Tahsis Edilen Konutlarda Bilişim Kaynakları Kullanım Kuralları Amaç Bu belge, ODTÜ konutlarındaki bilişim altyapısının kullanımına ilişkin uyulması gereken kuralları tanımlamak amacıyla hazırlanmıştır. Kurallar ODTÜ konutlarındaki bilişim altyapısının kullanım kuralları aşağıda maddeler halinde açıklanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sayfa No : 1 / 3 ODTÜ Personeline Tahsis Edilen Konutlarda Bilişim Kaynakları Kullanım Kuralları Amaç Bu belge, ODTÜ konutlarındaki bilişim altyapısının kullanımına ilişkin uyulması gereken kuralları tanımlamak amacıyla hazırlanmıştır. Kurallar ODTÜ konutlarındaki bilişim altyapısının kullanım kuralları aşağıda maddeler halinde açıklanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_konutlarda_bilisim_kaynaklari_kullanim_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Konutlarda personelin kampus omurga ağına bağlı olarak kullanmakta…",
+   "tam_metin": "(1) Konutlarda personelin kampus omurga ağına bağlı olarak kullanmakta olduğu kişisel bilgisayarlar \"http://bilisim-etigi.metu.edu.tr\" adresinde tam metni bulunan \"ODTÜ Bilişim Kaynakları Kullanım Politikaları\" çerçevesinde kullanılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Konutlarda personelin kampus omurga ağına bağlı olarak kullanmakta olduğu kişisel bilgisayarlar \"http://bilisim-etigi.metu.edu.tr\" adresinde tam metni bulunan \"ODTÜ Bilişim Kaynakları Kullanım Politikaları\" çerçevesinde kullanılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_konutlarda_bilisim_kaynaklari_kullanim_m2",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar…",
+   "tam_metin": "(1) Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar kullanılarak akademik, idari, eğitim ve araştırma birincil amaçlarına hizmet etmek üzere yapılmıştır. Ağ üzerindeki kişisel ve/veya birincil kullanımlar hiçbir zaman diğer kullanıcıların birincil ağ erişim haklarını ve/veya gereksinimlerini (akademik, idari, eğitim, araştırma) olumsuz biçimde etkilememelidir. Bu doğrultuda, personelimizin kendisine tahsis edilmiş olan konuttaki bilişim altyapısını kullanırken sahip olduğu sorumluluklar aşağıda tanımlanmıştır : a. \"Peer-to-peer (P2P - noktadan noktaya)\" dosya paylaşım programları, ve dosya paylaşım siteleri (rapidshare vb.), telif hakları ve lisansları ihlal etmenin yanı sıra, yüksek bant genişliği tüketerek ağın birincil amaçlar için kullanımını olumsuz biçimde etkilemektedir. Bu nedenle, aşağıda sıralanan ve/veya bu kapsamda yer alan \"peer-to-peer\" dosya paylaşım araçları ile dosya paylaşım siteleri (rapidshare vb.) kullanılmamalıdır. KaZaA, iMesh, eDonkey2000, Gnutella, Napster, Aimster, Madster, FastTrack, Audiogalaxy, MFTP, eMule, Overnet, NeoModus, Direct Connect, Acquisition, BearShare, Gnucleus , GTK-Gnutella, LimeWire, Mactella, Morpheus, Phex, Qtella, Shareaza, XoLoX, OpenNap, WinMX, DC++, BitTorrent, Rapidshare vb. b. Konutta, İnternet servisi veren (web hosting servisi, e-posta servisi vb.) sunucu nitelikli bilgisayar bulundurulmamalıdır. Sayfa No : 2 / 3 c. Üniversite ağ kaynaklarının, bu kaynakları kullanma hakkına sahip olmayan kişiler tarafından üniversite dışından kullanılmasına sebep olabilecek ya da üniversite dışındaki bilgisayarların üniversite içindeymiş gibi tanıtılmalarına olanak verebilecek nitelikteki servisler ve/veya programlar (proxy, relay, IP sharer, NAT , VPN vb.) çalıştırılmamalıdır. d. Ağ güvenliğini tehdit edici faaliyetlerde (DoS saldırısı, port-network taraması, kendine ait olmayan ağ trafiğini dinleme vb.) bulunulmamalıdır. e. Her bilgisayar için bir IP numarası tahsis edilmiştir. Bu IP numarası ve/veya ağ arabiriminin donanım adresi (MAC address) değiştirilmemeli, başkasına ait kullanıcı bilgisi ile bilişim kaynakları kullanılmamalıdır. Değişikliğin zorunlu olduğu durumlarda (yeni bilgisayar alımı, ethernet kartının arızalanması vb.) değişiklik mutlaka Bilgi İşlem Daire Başkanlığı Lojmanlar Bölgesi Bilgisayar Koordinatörü’ne (l-koord@metu.edu.tr) bildirilmelidir. f. Konutlarda, adına kayıtlı bilgisayar bulunan her personel, üniversite tarafından kendisine tahsis edilen kaynakların (ağ bağlantısı, kullanıcı kodu, IP-MAC adresi ikilisi, kampus içi/dışı erişimi vb.) kullanımından, güvenliğinden ve bu kaynakların bilinçli ya da bilinçsiz olarak üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek uygun olmayan faaliyetlerden birinci derecede sorumludur. g. Lojmanlar bölgesinde bulunan ağ cihazları donanım ve yazılımlarına BIDB onayı dışında müdahele edilmemeli, yapısal kablolama elemanlarına ve cihazlara zarar verici faaliyetlerede bulunulmamalıdır. Uygulama ve Yaptırımlar 1. Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki yaptırımlardan bir ya da birkaçı uygulanabilir : Sözlü ve/veya yazılı uyarı, Kampus içi ve/veya kampus dışı ağ erişiminin sınırlandırılması, Kampus içi ve/veya kampus dışı ağ erişiminin kapatılması, Sunucu sistemler üzerindeki kullanıcı kodunun kapatılması, Üniversite bünyesindeki soruşturma mekanizmalarının harekete geçirilmesi, Adli yargı mekanizmalarının harekete geçirilmesi. 2. Kurallara uymadığı tespit edilen ve bu nedenle ağ erişimi kısıtlanan Sayfa No : 3 / 3 kullanıcıların bilgisayarlarına ilişkin IP ve MAC adresleri, kısıtlanma nedeni ile birlikte https://netregister.metu.edu.tr adresinde kişiye özel yayınlanır veya eposta adresi kayıtlı ise bilgi iletilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar kullanılarak akademik, idari, eğitim ve araştırma birincil amaçlarına hizmet etmek üzere yapılmıştır. Ağ üzerindeki kişisel ve/veya birincil kullanımlar hiçbir zaman diğer kullanıcıların birincil ağ erişim haklarını ve/veya gereksinimlerini (akademik, idari, eğitim, araştırma) olumsuz biçimde etkilememelidir. Bu doğrultuda, personelimizin kendisine tahsis edilmiş olan konuttaki bilişim altyapısını kullanırken sahip olduğu sorumluluklar aşağıda tanımlanmıştır : a. \"Peer-to-peer (P2P - noktadan noktaya)\" dosya paylaşım programları, ve dosya paylaşım siteleri (rapidshare vb.), telif hakları ve lisansları ihlal etmenin yanı sıra, yüksek bant genişliği tüketerek ağın birincil amaçlar için kullanımını olumsuz biçimde etkilemektedir. Bu nedenle, aşağıda sıralanan ve/veya bu kapsamda yer alan \"peer-to-peer\" dosya paylaşım araçları ile dosya paylaşım siteleri (rapidshare vb.) kullanılmamalıdır. KaZaA, iMesh, eDonkey2000, Gnutella, Napster, Aimster, Madster, FastTrack, Audiogalaxy, MFTP, eMule, Overnet, NeoModus, Direct Connect, Acquisition, BearShare, Gnucleus , GTK-Gnutella, LimeWire, Mactella, Morpheus, Phex, Qtella, Shareaza, XoLoX, OpenNap, WinMX, DC++, BitTorrent, Rapidshare vb. b. Konutta, İnternet servisi veren (web hosting servisi, e-posta servisi vb.) sunucu nitelikli bilgisayar bulundurulmamalıdır. Sayfa No : 2 / 3 c. Üniversite ağ kaynaklarının, bu kaynakları kullanma hakkına sahip olmayan kişiler tarafından üniversite dışından kullanılmasına sebep olabilecek ya da üniversite dışındaki bilgisayarların üniversite içindeymiş gibi tanıtılmalarına olanak verebilecek nitelikteki servisler ve/veya programlar (proxy, relay, IP sharer, NAT , VPN vb.) çalıştırılmamalıdır. d. Ağ güvenliğini tehdit edici faaliyetlerde (DoS saldırısı, port-network taraması, kendine ait olmayan ağ trafiğini dinleme vb.) bulunulmamalıdır. e. Her bilgisayar için bir IP numarası tahsis edilmiştir. Bu IP numarası ve/veya ağ arabiriminin donanım adresi (MAC address) değiştirilmemeli, başkasına ait kullanıcı bilgisi ile bilişim kaynakları kullanılmamalıdır. Değişikliğin zorunlu olduğu durumlarda (yeni bilgisayar alımı, ethernet kartının arızalanması vb.) değişiklik mutlaka Bilgi İşlem Daire Başkanlığı Lojmanlar Bölgesi Bilgisayar Koordinatörü’ne (l-koord@metu.edu.tr) bildirilmelidir. f. Konutlarda, adına kayıtlı bilgisayar bulunan her personel, üniversite tarafından kendisine tahsis edilen kaynakların (ağ bağlantısı, kullanıcı kodu, IP-MAC adresi ikilisi, kampus içi/dışı erişimi vb.) kullanımından, güvenliğinden ve bu kaynakların bilinçli ya da bilinçsiz olarak üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek uygun olmayan faaliyetlerden birinci derecede sorumludur. g. Lojmanlar bölgesinde bulunan ağ cihazları donanım ve yazılımlarına BIDB onayı dışında müdahele edilmemeli, yapısal kablolama elemanlarına ve cihazlara zarar verici faaliyetlerede bulunulmamalıdır. Uygulama ve Yaptırımlar 1. Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki yaptırımlardan bir ya da birkaçı uygulanabilir : Sözlü ve/veya yazılı uyarı, Kampus içi ve/veya kampus dışı ağ erişiminin sınırlandırılması, Kampus içi ve/veya kampus dışı ağ erişiminin kapatılması, Sunucu sistemler üzerindeki kullanıcı kodunun kapatılması, Üniversite bünyesindeki soruşturma mekanizmalarının harekete geçirilmesi, Adli yargı mekanizmalarının harekete geçirilmesi. 2. Kurallara uymadığı tespit edilen ve bu nedenle ağ erişimi kısıtlanan Sayfa No : 3 / 3 kullanıcıların bilgisayarlarına ilişkin IP ve MAC adresleri, kısıtlanma nedeni ile birlikte https://netregister.metu.edu.tr adresinde kişiye özel yayınlanır veya eposta adresi kayıtlı ise bilgi iletilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_konutlarda_bilisim_kaynaklari_kullanim_m3",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Konutlarda ağ…",
+   "tam_metin": "(1) Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Konutlarda ağ servislerinden yararlanan kullanıcılar, bu belgede yazılanları kabul etmiş sayılır. Gerekli görüldüğü durumlarda ODTÜ yetkili makamlarınca, metin üzerinde değişiklik yapılabilir. Bu nedenle kullanıcıların https://bidb.metu.edu.tr/politikalar-ve- kurallar adresinde yer alan güncel metinleri takip etmeleri önem taşımaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Konutlarda ağ servislerinden yararlanan kullanıcılar, bu belgede yazılanları kabul etmiş sayılır. Gerekli görüldüğü durumlarda ODTÜ yetkili makamlarınca, metin üzerinde değişiklik yapılabilir. Bu nedenle kullanıcıların https://bidb.metu.edu.tr/politikalar-ve- kurallar adresinde yer alan güncel metinleri takip etmeleri önem taşımaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_konutlarda_bilisim_kaynaklari_kullanim_m4",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Konutlardaki bilişim altyapısı ile ilgili soru ve öneriler…",
+   "tam_metin": "(1) Konutlardaki bilişim altyapısı ile ilgili soru ve öneriler için Lojmanlar Bölgesi Bilgisayar Koordinatörü ile iletişime geçilmelidir (Bkz. https://coordinators.metu.edu.tr/koordinator-listesi Yurt ve Lojman Koordinatörleri).",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Konutlardaki bilişim altyapısı ile ilgili soru ve öneriler için Lojmanlar Bölgesi Bilgisayar Koordinatörü ile iletişime geçilmelidir (Bkz. https://coordinators.metu.edu.tr/koordinator-listesi Yurt ve Lojman Koordinatörleri).",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

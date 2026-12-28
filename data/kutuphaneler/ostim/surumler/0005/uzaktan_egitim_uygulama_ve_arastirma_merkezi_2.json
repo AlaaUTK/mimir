@@ -1,0 +1,969 @@
+{
+ "mevzuat_id": "mevzuat:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2",
+ "ad": "OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönergesi",
+ "kisa_ad": "Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönergesi",
+ "madde_prefix": "uzaktan_egitim_uygulama_ve_arastirma_merkezi_2",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "079 UZAKTAN EĞİTİM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; OSTİM Teknik Üniversitesinde 2547 sayılı ve 4/11/1981 tarihli Yükseköğretim Kanununun 44. ve 46. maddeleri ile Yükseköğretim Kurulunca 1/02/2013 tarihinde kararlaştırılan “Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar” çerçevesinde üniversite senatosunca belirlenen bilgi ve iletişim teknolojilerine dayalı ön lisans, lisans ve yüksek lisans düzeyinde açılacak ve yürütülecek uzaktan öğretim program ve dersleri ile örgün öğretimde uzaktan öğretim yoluyla okutulacak derslere, Öğrenim Yönetim Sistemi üzerinden açılacak kurs, seminer ve sertifika programlarına ve sistemin yüz yüze eğitimi destekleme mahiyetinde kullanımına ilişkin genel ilkeleri ortaya koymaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; OSTİM Teknik Üniversitesinde 2547 sayılı ve 4/11/1981 tarihli Yükseköğretim Kanununun 44. ve 46. maddeleri ile Yükseköğretim Kurulunca 1/02/2013 tarihinde kararlaştırılan “Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar” çerçevesinde üniversite senatosunca belirlenen bilgi ve iletişim teknolojilerine dayalı ön lisans, lisans ve yüksek lisans düzeyinde açılacak ve yürütülecek uzaktan öğretim program ve dersleri ile örgün öğretimde uzaktan öğretim yoluyla okutulacak derslere, Öğrenim Yönetim Sistemi üzerinden açılacak kurs, seminer ve sertifika programlarına ve sistemin yüz yüze eğitimi destekleme mahiyetinde kullanımına ilişkin genel ilkeleri ortaya koymaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge; OSTİM Teknik Üniversitesinde bilgi ve iletişim teknolojilerine dayalı ön lisans, lisans ve yüksek lisans düzeyinde uzaktan öğretim programları açılmasına, uzaktan öğretim yöntemiyle verilecek derslerin işlenişine, faaliyet akışlarına, içerik ve ders materyalinin hazırlanması, sınavlarının yapılma şekli işlemleri ile bu faaliyetlerin yürütülmesinde görev alan ilgili kurul, birim ve temsilcilerin görevlerine ve Öğrenim Yönetim Sisteminin yüz yüze eğitimi destekleme mahiyetinde kullanımına ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; OSTİM Teknik Üniversitesinde bilgi ve iletişim teknolojilerine dayalı ön lisans, lisans ve yüksek lisans düzeyinde uzaktan öğretim programları açılmasına, uzaktan öğretim yöntemiyle verilecek derslerin işlenişine, faaliyet akışlarına, içerik ve ders materyalinin hazırlanması, sınavlarının yapılma şekli işlemleri ile bu faaliyetlerin yürütülmesinde görev alan ilgili kurul, birim ve temsilcilerin görevlerine ve Öğrenim Yönetim Sisteminin yüz yüze eğitimi destekleme mahiyetinde kullanımına ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge; 2547 sayılı Yükseköğretim Kanunu, Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar, OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönetmeliği, OSTİM Teknik Üniversitesi Ön lisans ve Lisans Eğitim Öğretim ve Sınav Yönetmeliği, OSTİM Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Yükseköğretim Kurulu Başkanlığı tarafından alınan kararlara dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; 2547 sayılı Yükseköğretim Kanunu, Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar, OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönetmeliği, OSTİM Teknik Üniversitesi Ön lisans ve Lisans Eğitim Öğretim ve Sınav Yönetmeliği, OSTİM Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği ile Yükseköğretim Kurulu Başkanlığı tarafından alınan kararlara dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen,\na) Üniversite: OSTİM Teknik Üniversitesini\nb) Rektör: OSTİM Teknik Üniversitesi Rektörünü\nc) Senato: OSTİM Teknik Üniversitesi Senatosunu\nç) Yönetim Kurulu: OSTİM Teknik Üniversitesi Yönetim Kurulunu\nd) OTUZEM: OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezini\ne) Uzaktan Eğitim Merkezi (OTUZEM) Yönetim Kurulu: Uzaktan eğitim faaliyetleri ile Öğrenim Yönetim Sisteminin yönetimi ve koordinasyonunu sağlamakla görevli OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi (OTUZEM) Yönetim Kurulunu\nf) Müdür: OTUZEM Yönetim Kurulu Başkanını\ng) İlgili Birim: OSTİM Teknik Üniversitesinde bir uzaktan eğitim programı veya dersini yürüten veya uzaktan eğitim ders ortamını (ÖYS, Öğrenim Yönetim Sistemini) kullanan Fakülte, Yüksekokul, Enstitü veya Bölümü\nğ) İlgili Birim Koordinatörü: İlgili birimin doktoralı öğretim elemanları arasından, Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları tarafından, OTUZEM ile uzaktan eğitim ve Öğrenim Yönetim Sistemi kullanım faaliyetlerini koordine etmek ve yürütmek üzere görevlendirilen akademik personeli\nh) Diğer Birim ve Merkezler: OSTİM Teknik Üniversitesinin YÖK tarafından onaylanan uzaktan eğitim diploma programı uygulayan, Senato kararı ile uzaktan eğitim yöntemiyle ders açan veya yüz yüze eğitim diploma programı yürüten birimlerinin dışında Üniversite içi veya dışı diğer tüm birim ve merkezleri\nı) Merkez Uzman Personeli: Öğrenim Yönetim Sistemi (ÖYS) ve bilişim teknolojileri, uzaktan eğitim ve e-öğrenme, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularının bir ya da birkaçında uzman olarak Merkez bünyesinde tam ya da kısmi zamanlı istihdam edilen personeli\ni) İlgili Birim Asistan/Destek Personeli: İlgili birimin doktorasız öğretim elemanları arasından, Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları tarafından, birimdeki ilgili faaliyetlerin akışında İlgili Birim Koordinatörüne yardım etmek ve kullanıcılara teknik destek sağlamak üzere görevlendirilen akademik personeli\nj) Ders İçeriği: Uzaktan eğitim uygulamalarının temel eğitim malzemeleri olan ders kitabı, yardımcı kitap, kaynak dokümanlar, çoklu ortam yazılımları, ses ve video kayıtları, etkileşimli ve etkileşimsiz alıştırmalar, ödev ve projeler, iş birliğine dayalı etkinlikler, ders izlencesi (programı) ve benzeri öğretim materyallerinin kapsadığı içeriği\nk) OTUZEM Öğretim Yönetim Sistemi: OTUZEM tarafından uzaktan eğitimi gerçekleştirmek üzere kullanılan dijital platformu (LMSCLUS) ve eğitim yöntemlerini\nl) Senkron (Eş Zamanlı) Eğitim: Öğretim elemanı ve öğrencilerin aynı anda bir araya geldikleri canlı uzaktan öğretim uygulamasını\nm) Asenkron (Eş Zamanlı Olmayan) Eğitim: Öğretim elemanı ve öğrencilerin aynı anda bir araya gelme zorunluluğu olmaksızın öğrencilerin ders materyallerine istedikleri zaman erişebildikleri uzaktan öğretim uygulamasını\nn) Uzaktan Eğitim Diploma Programı: Ön lisans, lisans veya lisansüstü düzeydeki uzaktan eğitim programını\no) Uzaktan Eğitim ile Açılan Senato Onaylı Ders: Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslara dayanarak Senatonun uzaktan eğitimine olur verdiği dersi\nö) Ortak Zorunlu Dersler: 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendinde yer alan Atatürk İlkeleri ve İnkılap Tarihi, Türk Dili, Yabancı Dil ve İş Sağlığı ve Güvenliği dersleri ile Senato tarafından kabul edilen diğer ortak zorunlu dersleri\np) E-öğrenme: Elektronik ortam aracılığıyla gerçekleştirilen web tabanlı öğrenim ve bilgi yönetimi faaliyetlerini\nr) Öğrenci Bilgi Sistemi (OBS): Öğrencinin akademik, öğrencilik, kişisel bilgilerini içeren ve öğrenim süresi boyunca bu bilgilerde meydana gelen değişikliklerin kaydedilmesini sağlayan elektronik ortamı ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Senato: OSTİM Teknik Üniversitesi Senatosunu"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yönetim Kurulu: OSTİM Teknik Üniversitesi Yönetim Kurulunu"
+      },
+      {
+       "bent_no": "d",
+       "metin": "OTUZEM: OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezini"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Uzaktan Eğitim Merkezi (OTUZEM) Yönetim Kurulu: Uzaktan eğitim faaliyetleri ile Öğrenim Yönetim Sisteminin yönetimi ve koordinasyonunu sağlamakla görevli OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi (OTUZEM) Yönetim Kurulunu"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Müdür: OTUZEM Yönetim Kurulu Başkanını"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İlgili Birim: OSTİM Teknik Üniversitesinde bir uzaktan eğitim programı veya dersini yürüten veya uzaktan eğitim ders ortamını (ÖYS, Öğrenim Yönetim Sistemini) kullanan Fakülte, Yüksekokul, Enstitü veya Bölümü"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "İlgili Birim Koordinatörü: İlgili birimin doktoralı öğretim elemanları arasından, Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları tarafından, OTUZEM ile uzaktan eğitim ve Öğrenim Yönetim Sistemi kullanım faaliyetlerini koordine etmek ve yürütmek üzere görevlendirilen akademik personeli"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Diğer Birim ve Merkezler: OSTİM Teknik Üniversitesinin YÖK tarafından onaylanan uzaktan eğitim diploma programı uygulayan, Senato kararı ile uzaktan eğitim yöntemiyle ders açan veya yüz yüze eğitim diploma programı yürüten birimlerinin dışında Üniversite içi veya dışı diğer tüm birim ve merkezleri"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Merkez Uzman Personeli: Öğrenim Yönetim Sistemi (ÖYS) ve bilişim teknolojileri, uzaktan eğitim ve e-öğrenme, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularının bir ya da birkaçında uzman olarak Merkez bünyesinde tam ya da kısmi zamanlı istihdam edilen personeli"
+      },
+      {
+       "bent_no": "i",
+       "metin": "İlgili Birim Asistan/Destek Personeli: İlgili birimin doktorasız öğretim elemanları arasından, Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları tarafından, birimdeki ilgili faaliyetlerin akışında İlgili Birim Koordinatörüne yardım etmek ve kullanıcılara teknik destek sağlamak üzere görevlendirilen akademik personeli"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Ders İçeriği: Uzaktan eğitim uygulamalarının temel eğitim malzemeleri olan ders kitabı, yardımcı kitap, kaynak dokümanlar, çoklu ortam yazılımları, ses ve video kayıtları, etkileşimli ve etkileşimsiz alıştırmalar, ödev ve projeler, iş birliğine dayalı etkinlikler, ders izlencesi (programı) ve benzeri öğretim materyallerinin kapsadığı içeriği"
+      },
+      {
+       "bent_no": "k",
+       "metin": "OTUZEM Öğretim Yönetim Sistemi: OTUZEM tarafından uzaktan eğitimi gerçekleştirmek üzere kullanılan dijital platformu (LMSCLUS) ve eğitim yöntemlerini"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Senkron (Eş Zamanlı) Eğitim: Öğretim elemanı ve öğrencilerin aynı anda bir araya geldikleri canlı uzaktan öğretim uygulamasını"
+      },
+      {
+       "bent_no": "m",
+       "metin": "Asenkron (Eş Zamanlı Olmayan) Eğitim: Öğretim elemanı ve öğrencilerin aynı anda bir araya gelme zorunluluğu olmaksızın öğrencilerin ders materyallerine istedikleri zaman erişebildikleri uzaktan öğretim uygulamasını"
+      },
+      {
+       "bent_no": "n",
+       "metin": "Uzaktan Eğitim Diploma Programı: Ön lisans, lisans veya lisansüstü düzeydeki uzaktan eğitim programını"
+      },
+      {
+       "bent_no": "o",
+       "metin": "Uzaktan Eğitim ile Açılan Senato Onaylı Ders: Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslara dayanarak Senatonun uzaktan eğitimine olur verdiği dersi"
+      },
+      {
+       "bent_no": "ö",
+       "metin": "Ortak Zorunlu Dersler: 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendinde yer alan Atatürk İlkeleri ve İnkılap Tarihi, Türk Dili, Yabancı Dil ve İş Sağlığı ve Güvenliği dersleri ile Senato tarafından kabul edilen diğer ortak zorunlu dersleri"
+      },
+      {
+       "bent_no": "p",
+       "metin": "E-öğrenme: Elektronik ortam aracılığıyla gerçekleştirilen web tabanlı öğrenim ve bilgi yönetimi faaliyetlerini"
+      },
+      {
+       "bent_no": "r",
+       "metin": "Öğrenci Bilgi Sistemi (OBS): Öğrencinin akademik, öğrencilik, kişisel bilgilerini içeren ve öğrenim süresi boyunca bu bilgilerde meydana gelen değişikliklerin kaydedilmesini sağlayan elektronik ortamı ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m5",
+   "bolum": "İKİNCİ BÖLÜM - Yetkili Kurullar, Görevliler, Kullanıcılar ve Sorumlulukları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yetkili Kurullar, Görevliler, Kullanıcılar ve Sorumlulukları",
+   "tam_metin": "(1) Üniversitede yürütülecek uzaktan eğitim faaliyetlerinin koordinasyonu OTUZEM ve İlgili Birim Koordinatörleri tarafından sağlanır. Bu Yönerge kapsamında gerçekleştirilen iletişim ve bilgi teknolojilerine dayalı uzaktan eğitim, OTUZEM Yönetim Kurulu tarafından yönetilen ÖYS üzerinden yürütülür. Uzaktan öğretim sürecinden OTUZEM, ilgili birim koordinatörü, ilgili bölüm başkanı, ilgili öğretim elemanları, ilgili asistan/destek personeli ve ilgili öğrenciler, kendi görev ve yetkileri kapsamında sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitede yürütülecek uzaktan eğitim faaliyetlerinin koordinasyonu OTUZEM ve İlgili Birim Koordinatörleri tarafından sağlanır. Bu Yönerge kapsamında gerçekleştirilen iletişim ve bilgi teknolojilerine dayalı uzaktan eğitim, OTUZEM Yönetim Kurulu tarafından yönetilen ÖYS üzerinden yürütülür. Uzaktan öğretim sürecinden OTUZEM, ilgili birim koordinatörü, ilgili bölüm başkanı, ilgili öğretim elemanları, ilgili asistan/destek personeli ve ilgili öğrenciler, kendi görev ve yetkileri kapsamında sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m6",
+   "bolum": "İKİNCİ BÖLÜM - Yetkili Kurullar, Görevliler, Kullanıcılar ve Sorumlulukları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "OSTİM Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezi",
+   "tam_metin": "(1) Üniversitede tüm uzaktan eğitim faaliyetleriyle ilgili çalışmaları yürütmek üzere kurulmuştur. Rektörlüğe bağlı olarak merkez müdürünün başkanlığında, Rektör tarafından görevlendirilen en az 5 (beş) üyeden oluşan bir yönetim kurulu ile yönetilir. Bu kurul Üniversitenin tüm uzaktan eğitim ve ÖYS süreçlerini belirler, eşgüdüm sağlar ve faaliyetleri izleyerek iyileştirme önerileri geliştirir.\n(2) Merkezin Amaçları:\na) Üniversitenin açık ve uzaktan öğrenim faaliyetlerinin daha etkin ve verimli yürütülmesini sağlamak\nb) Açık ve uzaktan öğrenim ile ilgili uygulama ve araştırma-geliştirme çalışmaları yapmak\nc) Kurum ve kuruluşların uzaktan öğrenim ihtiyaç ve isteklerine yardımcı olmak\nç) Ön lisans, lisans, lisansüstüne ilişkin e-öğrenme temelli ders ve programları geliştirmek\nd) Üniversitede verilmekte olan tüm dersleri e-öğrenme ile desteklemek\ne) Üniversite bünyesinde e-öğrenme yoluyla verilecek kurs, seminer ve sertifika programlarının açılması, yürütülmesi ve koordinasyonunu ilgili mevzuat çerçevesinde sağlamak\nf) Kamu ve özel sektör kurumlarının öğrenim programlarının e-öğrenmeye uyarlanması ve uzaktan öğrenim sistemlerinin geliştirilmesine katkıda bulunmak\ng) Üniversite ile ulusal ve uluslararası üniversiteler, kurum ve kuruluşlar arasında etkileşim ve yardımlaşmaya katkı sağlamak.\n(3) Merkezin Görevleri: Merkez, amaçları doğrultusunda aşağıda belirtilen faaliyetleri yürütür:\na) Üniversite tarafından açık ve uzaktan öğrenim yoluyla yürütülmekte olan derslerin standartlarının ve içeriklerinin belirlenmesi ve hazırlanmasına yardımcı olmak ve paydaşlara bu yönde gereken eğitimleri vermek\nb) ÖYS ve bilişim teknolojileri altyapılarını ilgili birimlerin desteği ile hazırlamak\nc) Gerek Üniversite içi gerekse Üniversite dışı projelerde ihtiyaç duyulan yazılım ve otomasyonları sağlamak, akreditasyonları gerçekleştirmek, bu konularda danışmanlık hizmeti vermek ve gerekli koordinasyonu sağlamak\nç) Üniversitede internet tabanlı uzaktan öğrenim yöntemiyle yürütülecek olan ön lisans, lisans, lisans tamamlama, lisansüstü programlar ile kurs, seminer ve sertifika programları ve ÖYS’nin kullanımına ilişkin esasları ilgili mevzuat çerçevesinde belirlemek\nd) İnternet tabanlı uzaktan eğitim-öğretim çalışmalarının etkin bir biçimde yürütülmesini sağlamak amacıyla gerekli altyapıyı hazırlamak, geliştirmek ve ÖYS’nin sorunsuz bir biçimde işlemesini sağlamak\ne) İlgili mevzuat kapsamında uzaktan öğrenim amacıyla ön lisans, lisans, lisans tamamlama, lisansüstü programlar ile kurs, seminer ve sertifika programlarını internet tabanlı uzaktan öğrenim yöntemiyle yürütmek; bu çerçevede, ders yükleme, sanal sınıf, çevrim içi sınav ve benzeri uzaktan öğrenim uygulamalarının koordinasyonunu sağlamak\nf) Uzaktan öğrenim programlarında görevli öğretim elemanlarına, e-öğrenme platformunun (ÖYS) kullanımı, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularında eğitim, öğrenim ve danışmanlık hizmeti sunmak\ng) Uzaktan öğrenim programlarına katılan öğrencilere ÖYS ile ilgili eğitimler vermek\nğ) Öğrencilerin derse katılımı, başarı durumları ve verimlilikle ilgili gerekli ölçme ve değerlendirmeleri yapmak, sistemle ilgili görüş ve önerileri değerlendirmek\nh) Uzaktan öğrenim sisteminin işleyişi ve verimliliği ile ilgili bilimsel araştırmalar yapmak ve sonuçlarını bilim dünyasıyla paylaşmak\nı) Uzaktan öğrenim ile ilgili araştırma ve uygulamalarda yerli ve yabancı kuruluşlarla iş birliği yapmak\ni) Merkezin amaçları doğrultusunda Rektörlükçe önerilen diğer faaliyetleri gerçekleştirmek.\n(4) Merkezin Organları: Merkezin organları şunlardır:\na) Müdür:\n1) Müdür, üç yıllık süre için Rektör tarafından Üniversitenin tam zamanlı öğretim üyeleri arasından görevlendirilir\n2) Müdür, Yönetim Kurulunun başkanıdır\n3) Görev süresi sona eren Müdür, tekrar görevlendirilebilir\n4) Müdür, kendisine yardımcı olmak üzere, Yönetim Kurulu üyelerinden birisini Müdür Yardımcısı olarak Rektörün onayına sunmak suretiyle görevlendirebilir. Müdür görevi başında olmadığı zaman, Müdür Yardımcısı kendisine vekalet eder\n5) Müdürün görev süresi bittiğinde veya görevinden ayrıldığında, yardımcısının da görevi kendiliğinden sona erer.\nb) Yönetim Kurulu: Müdür dahil en az beş kişiden oluşur. Diğer üyeler, Müdürün önerisi ve Rektörün onayıyla üç yıllık süre için görevlendirilir, süreleri dolan üyeler yeniden görevlendirilebilir. Süresi bitmeden ayrılanların veya altı aydan fazla Üniversite dışında görevlendirilenlerin yerine, süreyi doldurmak üzere yenileri görevlendirilir. Yönetim Kurulu olağan olarak ayda en az bir defa, gerekli olduğunda Müdürün çağrısı üzerine çoğunluk sağlanarak toplanır ve toplantıya katılan üyelerin çoğunluk oyu ile karar verir. Yönetim Kurulunun görevleri;\n1) Merkezin çalışma programını hazırlamak ve yürütmek\n2) Merkezin yıllık faaliyet raporunu hazırlamak\n3) İlgili mevzuat hükümleri kapsamında Üniversite dışı ulusal ve uluslararası kurum ve kuruluşlarla açık ve uzaktan öğrenime ilişkin iş birliği esaslarını belirlemek, protokol taslaklarını hazırlamak ve Rektörlüğe sunmak\n4) Üniversite birimleri veya öğretim elemanlarınca yürütülecek olan açık ve uzaktan öğrenime ilişkin danışmanlık, proje ve benzeri hizmetlerin bedelini ve dağıtım esaslarını tespit ederek Rektörlüğe önermek\n5) Merkeze gelen iş ve proje tekliflerini değerlendirip önerilerde bulunmak\n6) Merkezle ilgili araştırma ve uygulama projeleri ve benzeri çalışmalarda görevlendirilecek personeli ve birimleri belirlemek\n7) Merkez bünyesinde kurulacak çalışma grup ve komisyonlarını belirleyerek, görevlendirilecek personeli ve birimleri Rektörlüğe sunmak\n8) Merkezde görevlendirilecek idari ve teknik personelin seçimini yaparak Rektörlüğe önermek.\nc) Sekreterya: Müdürün talebiyle Genel Sekreterlik tarafından Ortak Dersler Bölüm Başkanlığı sekreterlerinden veya mevcut diğer fakülte ya da bölüm/birim sekreteri arasından ek (ikiz) görev ataması yoluyla veya tek görevi bu olacak şekilde gerek mevcut idari personel arasından gerekse yeni personel istihdamı biçiminde görevlendirilir. Merkez Sekreteryasının görevleri şunlardır:\n1) Merkezin iç ve dış paydaşlarının Merkez ile telefon, posta, e-posta yollarıyla veya yüz yüze kurmak istedikleri irtibatın ilk noktası olarak görev yapmak, muhatapları bilgilendirmek, sorularını cevaplamak ve gerektiğinde yönlendirmek\n2) Merkezce yapılacak toplantılar için salon tahsisi ve hazırlıklarını sağlamak\n3) Toplantı gündem maddelerinin üyelere duyurulmasın, toplantı tutanağı ve kararların yazımı ve arşivlenmesini sağlamak\n4) İç ve dış resmi yazışmaları yürütmek\n5) Merkez yönetimince kendisine verilecek diğer sekreterya görevlerini yürütmek\nd) Merkez Uzman Personeli: ÖYS ve bilişim teknolojileri, uzaktan eğitim ve e-öğrenme, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularının bir ya da birkaçında uzman olarak Merkez Müdürünün teklifi ve Rektörün onayıyla Merkez bünyesinde tam ya da kısmi zamanlı olarak istihdam edilirler. Görevleri şunlardır:\n1) ÖYS ve bilişim teknolojileri altyapılarını ilgili birimlerin desteği ile hazırlamak, geliştirmek, periyodik bakım ve güncellemelerini yapmak\n2) ÖYS yıllık kayıtlarının arşivlenmesini sağlamak\n3) İlgili Birim Koordinatörlerine ÖYS yetkilerini açmak ve teknik destek vermek\n4) ÖYS’nin kullanımı ve verimliliğiyle ilgili ölçme ve değerlendirmeleri yaparak raporlamak\n5) Gerek Üniversite içi gerekse Üniversite dışı projelerde ihtiyaç duyulan yazılım ve otomasyonları sağlamada görev almak, akreditasyonları gerçekleştirmek, bu konularda danışmanlık hizmeti vermek\n6) Uzaktan öğrenim programlarında görevli öğretim elemanlarına, e-öğrenme platformunun kullanımı, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularında eğitim, öğrenim ve danışmanlık hizmeti sunmak\n7) Öğrencilere e-öğrenme platformunu kullanmaya yönelik seminerler vermek Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları, İlgili Birim",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitede tüm uzaktan eğitim faaliyetleriyle ilgili çalışmaları yürütmek üzere kurulmuştur. Rektörlüğe bağlı olarak merkez müdürünün başkanlığında, Rektör tarafından görevlendirilen en az 5 (beş) üyeden oluşan bir yönetim kurulu ile yönetilir. Bu kurul Üniversitenin tüm uzaktan eğitim ve ÖYS süreçlerini belirler, eşgüdüm sağlar ve faaliyetleri izleyerek iyileştirme önerileri geliştirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezin Amaçları:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitenin açık ve uzaktan öğrenim faaliyetlerinin daha etkin ve verimli yürütülmesini sağlamak"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Açık ve uzaktan öğrenim ile ilgili uygulama ve araştırma-geliştirme çalışmaları yapmak"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kurum ve kuruluşların uzaktan öğrenim ihtiyaç ve isteklerine yardımcı olmak"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Ön lisans, lisans, lisansüstüne ilişkin e-öğrenme temelli ders ve programları geliştirmek"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversitede verilmekte olan tüm dersleri e-öğrenme ile desteklemek"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversite bünyesinde e-öğrenme yoluyla verilecek kurs, seminer ve sertifika programlarının açılması, yürütülmesi ve koordinasyonunu ilgili mevzuat çerçevesinde sağlamak"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kamu ve özel sektör kurumlarının öğrenim programlarının e-öğrenmeye uyarlanması ve uzaktan öğrenim sistemlerinin geliştirilmesine katkıda bulunmak"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite ile ulusal ve uluslararası üniversiteler, kurum ve kuruluşlar arasında etkileşim ve yardımlaşmaya katkı sağlamak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkezin Görevleri: Merkez, amaçları doğrultusunda aşağıda belirtilen faaliyetleri yürütür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite tarafından açık ve uzaktan öğrenim yoluyla yürütülmekte olan derslerin standartlarının ve içeriklerinin belirlenmesi ve hazırlanmasına yardımcı olmak ve paydaşlara bu yönde gereken eğitimleri vermek"
+      },
+      {
+       "bent_no": "b",
+       "metin": "ÖYS ve bilişim teknolojileri altyapılarını ilgili birimlerin desteği ile hazırlamak"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Gerek Üniversite içi gerekse Üniversite dışı projelerde ihtiyaç duyulan yazılım ve otomasyonları sağlamak, akreditasyonları gerçekleştirmek, bu konularda danışmanlık hizmeti vermek ve gerekli koordinasyonu sağlamak"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversitede internet tabanlı uzaktan öğrenim yöntemiyle yürütülecek olan ön lisans, lisans, lisans tamamlama, lisansüstü programlar ile kurs, seminer ve sertifika programları ve ÖYS’nin kullanımına ilişkin esasları ilgili mevzuat çerçevesinde belirlemek"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İnternet tabanlı uzaktan eğitim-öğretim çalışmalarının etkin bir biçimde yürütülmesini sağlamak amacıyla gerekli altyapıyı hazırlamak, geliştirmek ve ÖYS’nin sorunsuz bir biçimde işlemesini sağlamak"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İlgili mevzuat kapsamında uzaktan öğrenim amacıyla ön lisans, lisans, lisans tamamlama, lisansüstü programlar ile kurs, seminer ve sertifika programlarını internet tabanlı uzaktan öğrenim yöntemiyle yürütmek; bu çerçevede, ders yükleme, sanal sınıf, çevrim içi sınav ve benzeri uzaktan öğrenim uygulamalarının koordinasyonunu sağlamak"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Uzaktan öğrenim programlarında görevli öğretim elemanlarına, e-öğrenme platformunun (ÖYS) kullanımı, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularında eğitim, öğrenim ve danışmanlık hizmeti sunmak"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Uzaktan öğrenim programlarına katılan öğrencilere ÖYS ile ilgili eğitimler vermek"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Öğrencilerin derse katılımı, başarı durumları ve verimlilikle ilgili gerekli ölçme ve değerlendirmeleri yapmak, sistemle ilgili görüş ve önerileri değerlendirmek"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Uzaktan öğrenim sisteminin işleyişi ve verimliliği ile ilgili bilimsel araştırmalar yapmak ve sonuçlarını bilim dünyasıyla paylaşmak"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Uzaktan öğrenim ile ilgili araştırma ve uygulamalarda yerli ve yabancı kuruluşlarla iş birliği yapmak"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Merkezin amaçları doğrultusunda Rektörlükçe önerilen diğer faaliyetleri gerçekleştirmek."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Merkezin Organları: Merkezin organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür:",
+       "alt_bentler": [
+        "Müdür, üç yıllık süre için Rektör tarafından Üniversitenin tam zamanlı öğretim üyeleri arasından görevlendirilir",
+        "Müdür, Yönetim Kurulunun başkanıdır",
+        "Görev süresi sona eren Müdür, tekrar görevlendirilebilir",
+        "Müdür, kendisine yardımcı olmak üzere, Yönetim Kurulu üyelerinden birisini Müdür Yardımcısı olarak Rektörün onayına sunmak suretiyle görevlendirebilir. Müdür görevi başında olmadığı zaman, Müdür Yardımcısı kendisine vekalet eder",
+        "Müdürün görev süresi bittiğinde veya görevinden ayrıldığında, yardımcısının da görevi kendiliğinden sona erer."
+       ]
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu: Müdür dahil en az beş kişiden oluşur. Diğer üyeler, Müdürün önerisi ve Rektörün onayıyla üç yıllık süre için görevlendirilir, süreleri dolan üyeler yeniden görevlendirilebilir. Süresi bitmeden ayrılanların veya altı aydan fazla Üniversite dışında görevlendirilenlerin yerine, süreyi doldurmak üzere yenileri görevlendirilir. Yönetim Kurulu olağan olarak ayda en az bir defa, gerekli olduğunda Müdürün çağrısı üzerine çoğunluk sağlanarak toplanır ve toplantıya katılan üyelerin çoğunluk oyu ile karar verir. Yönetim Kurulunun görevleri;",
+       "alt_bentler": [
+        "Merkezin çalışma programını hazırlamak ve yürütmek",
+        "Merkezin yıllık faaliyet raporunu hazırlamak",
+        "İlgili mevzuat hükümleri kapsamında Üniversite dışı ulusal ve uluslararası kurum ve kuruluşlarla açık ve uzaktan öğrenime ilişkin iş birliği esaslarını belirlemek, protokol taslaklarını hazırlamak ve Rektörlüğe sunmak",
+        "Üniversite birimleri veya öğretim elemanlarınca yürütülecek olan açık ve uzaktan öğrenime ilişkin danışmanlık, proje ve benzeri hizmetlerin bedelini ve dağıtım esaslarını tespit ederek Rektörlüğe önermek",
+        "Merkeze gelen iş ve proje tekliflerini değerlendirip önerilerde bulunmak",
+        "Merkezle ilgili araştırma ve uygulama projeleri ve benzeri çalışmalarda görevlendirilecek personeli ve birimleri belirlemek",
+        "Merkez bünyesinde kurulacak çalışma grup ve komisyonlarını belirleyerek, görevlendirilecek personeli ve birimleri Rektörlüğe sunmak",
+        "Merkezde görevlendirilecek idari ve teknik personelin seçimini yaparak Rektörlüğe önermek."
+       ]
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sekreterya: Müdürün talebiyle Genel Sekreterlik tarafından Ortak Dersler Bölüm Başkanlığı sekreterlerinden veya mevcut diğer fakülte ya da bölüm/birim sekreteri arasından ek (ikiz) görev ataması yoluyla veya tek görevi bu olacak şekilde gerek mevcut idari personel arasından gerekse yeni personel istihdamı biçiminde görevlendirilir. Merkez Sekreteryasının görevleri şunlardır:",
+       "alt_bentler": [
+        "Merkezin iç ve dış paydaşlarının Merkez ile telefon, posta, e-posta yollarıyla veya yüz yüze kurmak istedikleri irtibatın ilk noktası olarak görev yapmak, muhatapları bilgilendirmek, sorularını cevaplamak ve gerektiğinde yönlendirmek",
+        "Merkezce yapılacak toplantılar için salon tahsisi ve hazırlıklarını sağlamak",
+        "Toplantı gündem maddelerinin üyelere duyurulmasın, toplantı tutanağı ve kararların yazımı ve arşivlenmesini sağlamak",
+        "İç ve dış resmi yazışmaları yürütmek",
+        "Merkez yönetimince kendisine verilecek diğer sekreterya görevlerini yürütmek"
+       ]
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez Uzman Personeli: ÖYS ve bilişim teknolojileri, uzaktan eğitim ve e-öğrenme, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularının bir ya da birkaçında uzman olarak Merkez Müdürünün teklifi ve Rektörün onayıyla Merkez bünyesinde tam ya da kısmi zamanlı olarak istihdam edilirler. Görevleri şunlardır:",
+       "alt_bentler": [
+        "ÖYS ve bilişim teknolojileri altyapılarını ilgili birimlerin desteği ile hazırlamak, geliştirmek, periyodik bakım ve güncellemelerini yapmak",
+        "ÖYS yıllık kayıtlarının arşivlenmesini sağlamak",
+        "İlgili Birim Koordinatörlerine ÖYS yetkilerini açmak ve teknik destek vermek",
+        "ÖYS’nin kullanımı ve verimliliğiyle ilgili ölçme ve değerlendirmeleri yaparak raporlamak",
+        "Gerek Üniversite içi gerekse Üniversite dışı projelerde ihtiyaç duyulan yazılım ve otomasyonları sağlamada görev almak, akreditasyonları gerçekleştirmek, bu konularda danışmanlık hizmeti vermek",
+        "Uzaktan öğrenim programlarında görevli öğretim elemanlarına, e-öğrenme platformunun kullanımı, ders materyali tasarımı ve geliştirilmesi ile ölçme ve değerlendirme konularında eğitim, öğrenim ve danışmanlık hizmeti sunmak",
+        "Öğrencilere e-öğrenme platformunu kullanmaya yönelik seminerler vermek Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları, İlgili Birim"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m7",
+   "bolum": "İKİNCİ BÖLÜM - Yetkili Kurullar, Görevliler, Kullanıcılar ve Sorumlulukları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Koordinatörleri, Öğretim Elemanları, İlgili Birim Asistan/Destek Personeli, Öğrenciler",
+   "tam_metin": "(1) Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları\na) Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları OTUZEM ile uzaktan eğitim ve ÖYS kullanım faaliyetlerini koordine edecek ve yürütecek İlgili Birim Koordinatörleri ile bu faaliyetlerde Koordinatöre yardımcı olacak ve teknik destek sağlayacak İlgili Birim Asistan/Destek Personelini görevlendirir ve bunu resmi yazı ile OTUZEM Müdürlüğüne bildirir.\nb) Birim Koordinatörü ile ders veren öğretim elemanları arasında koordinasyonu sağlar.\nc) YÖK tarafından onanarak uzaktan eğitim yapılmasına müsaade edilen program ve derslerin program öğrenci bilgi paketine göre yürütüldüğünü İlgili Birim Koordinatörü vasıtasıyla kontrol eder, ders içeriklerini denetler, öğretim elemanları tarafından çeşitli nedenlerle oluşturulamayan derslerin telafi içeriğinin oluşturulmasını sağlar.\nç) Fakülte/Enstitü/Yüksekokul/Bölümde verilen yüz yüze derslerde ÖYS kullanımını İlgili Birim Koordinatörü vasıtasıyla kontrol ve teşvik eder.\nd) OTUZEM vasıtası ile yürütülen uzaktan eğitim dersleri ile Fakülte / Enstitü / Yüksekokul / Bölümde verilen yüz yüze derslerin içeriği ve amaçlarını dikkate alarak, sistemin sunduğu çeşitli eğitim, ölçme ve değerlendirme yöntem, teknik ve araçların uygulanmasını teşvik eder.\n(2) İlgili Birim Koordinatörleri: İlgili birimin doktoralı öğretim elemanları arasından, Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları tarafından, OTUZEM ile uzaktan eğitim ve ÖYS kullanım faaliyetlerini koordine etmek ve yürütmek üzere görevlendirilen akademik personeldir. Birimde doktoralı öğretim elemanı yoksa diğer öğretim elemanları arasından aynı usulle görevlendirilir. Merkez Yönetim Kurulu tarafından, ÖYS’de ilgili birimin yöneticisi (admin) olarak yetkilendirilirler. Merkez Yönetim Kuruluna karşı aşağıdaki görevler açısından sorumludurlar:\na) İlgili birimin uzaktan eğitim ve ÖYS kullanımını koordine etmek, Merkez Yönetim Kurulu adına birim içi kontrolleri sağlamak\nb) İlgili birimde uzaktan eğitim sürecinde rol alacak veya ÖYS kullanacak akademik personel ile öğrencilere teknik destek sağlayacak asistanları belirlemek, isimlerini ve görev dağılımlarını birim amirine bildirerek görevlendirilmelerini sağlamak\nc) İlgili birimin idari personeli vasıtasıyla birime yeni katılan veya birimde DSÜ kapsamında ders verecek olan akademik personelin, uzaktan eğitim, ÖYS kullanımı ve bu Yönergenin 7. Madde 2. fıkra f) bendinde sıralanan şartlar hakkında bilgilendirilmelerini sağlamak\nç) ÖYS’de tanımlanan ilgili birim admin yetkisi ile gerçekleştirilebilecek ders birleştirme, derse eş yürütücü ve/veya asistan atama gibi talepleri değerlendirip yerine getirmek\nd) İlgili birimdeki Bölüm Başkanlarının, Uzaktan Eğitim ve ÖYS kullanımı kapsamındaki sorumluluklarını yürütmelerine yardımcı olmak\ne) Uzaktan eğitim ve ÖYS kullanımı sürecinde Öğrenci Bilgi Sistemi (OBS) üzerinde uyulması gereken aşağıdaki şartların ilgili birimde yerine getirilmesini sağlamak ve Merkez Yönetim Kurulu adına denetlemek:\n1) Resmi olarak OBS’de açılmayan dersler ÖYS’ye aktarılmaz\n2) OBS’de açıldığı halde yürütücüsü (dersi veren öğretim elemanı) kaydedilmemiş dersler ÖYS’ye aktarılmaz\n3) OBS’de açıldığı ve yürütücüsü kaydedildiği halde ders yürütücüsünün (Ders Saati Ücretli yürütücüler dahil) OSTİM Teknik Üniversitesi kurumsal e-posta adresi yoksa ya da bu adres yürütücünün OBS profil sayfasında birincil e-posta adresi olarak kaydedilmemişse ders ÖYS’ye aktarılmaz\n4) Yukarıdaki şartları sağladığı halde Akademik Takvimde belirtilen Ekle-Bırak süresinin sonuna kadar hiçbir öğrencinin kayıt yaptırmadığı dersler ÖYS’ye aktarılmaz\n5) Yukarıdaki şartları sağladığı halde yanlış kod, ad veya şube numarasıyla açılan, kodunda, adında ve yürütücüsünün kurumsal e-posta adresinde karakter veya yazım hatası olan derslerin ÖYS’ye aktarılmasıyla doğabilecek sorun ve karışıklıklardan dersi OBS’de hatalı açan personel sorumludur\nf) Birimin akademik personel veya öğrencilerinin ÖYS’ye ulaşamaması ya da sisteme giriş yapamaması gibi durum ve şikayetlerin birim içi muhatabı olarak sorunun kişiye özgü mü genel mi olduğunu, bu Yönergenin 7. Madde 2. fıkra f) bendinde sıralanan nedenlerden kaynaklanıp kaynaklamadığını tespit ederek çözüm kendi yetki ve sorumluluk alanında kalıyorsa çözmek, aksi takdirde Merkezin uzman personelini konu hakkında bilgilendirmek\ng) Uzaktan eğitim ve ÖYS kullanımı sürecinde, birimde karşılaşılan genel sorun ve zorlukları belirlemek, talep ve görüşleri toplamak ve Merkez Yönetim Kuruluna iletmek\nğ) Biriminin ve ona bağlı alt birimlerin Uzaktan Eğitim ve Öğrenim Yönetim Sistemi kullanımı kapasitesinin rasyonel bir şekilde kullanılmasında ve geliştirilmesinde, öğrencilere gerekli eğitim desteğinin sağlanmasında, bütün faaliyetlerin gözetim ve denetiminin yapılmasında, takip ve kontrol edilmesinde ve sonuçların alınmasında Merkez Yönetim Kuruluna karşı sorumludur.\n(3) Öğretim Elemanları: Uzaktan eğitim sürecinde Öğretim Elemanının sorumlulukları şunlardır:\na) Öğretim Elemanları OBS sisteminde birincil e-posta olarak üniversite tarafından kendilerine tahsis edilen elektronik postayı kaydetmeli ve diğer iletişim bilgilerini güncel tutmalıdır\nb) Danışmanı olduğu öğrencilerin OBS ders kayıtlarını zamanında onaylamalıdır, zira kaydı danışmanı tarafından onaylanmayan öğrencinin ders kaydı ÖYS’ye aktarılmaz\nc) Verdiği derslerin ÖYS üzerinde açılıp açılmadığını, derse kayıtlı öğrencilerin OBS sistemindeki sınıf listeleri ile uyumlu olup olmadığını kontrol etmelidir\nç) Birden fazla şubede aynı ders veriliyorsa ve ÖYS üzerinde açılan sınıfları birleştirmek istiyorsa İlgili Birim Koordinatörüne başvurmalı ve gerekli düzenlenmenin yapılmasını talep etmelidir\nd) ÖYS’de yarı-otomatik ders kayıtları tüm üniversite çapında periyodik olarak ancak akademik takvimde belirtilen Ekle-Bırak süresinin son gününe kadar yapılabildiğinden dersine bu tarihten sonra kaydolan öğrencilerin ÖYS ders kaydını sistem üzerinde elle kendisi yapmalıdır\ne) Verdiği derse yardımcı olacak asistanın ÖYS ders kaydını sistem üzerinde elle kendisi yapmalıdır\nf) YÖK tarafından onaylanarak yürütülen uzaktan eğitim programları ve derslerin içerikleri, işleyişi, ölçme değerlendirme, sınavların icrası ve ders dokümanlarının yüklenmesi hususlarında, üniversite senatosu tarafından alınan kararlara uygun olacak şekilde ve ilgili fakülte, enstitü ve bölüm başkanlıklarıyla koordinasyon içinde gerekli tedbirleri almalı, aksaklığa sebebiyet vermemelidir\ng) Öğretim elemanı sınav, proje ve ödev teslim tarihlerini öğrencilere bildirmekle; öğrencinin ders kapsamında ulaşması beklenen okuma, sunu, alıştırma, animasyon, film, görüntü ve ses kaydı gibi öğretim materyallerini öğrenciler için erişilebilir hale getirmekle sorumludur\nğ) Öğretim materyalleri hazırlanırken, kullanılan görsel ve işitsel medyaya ait telif haklarının gözetilmesinden, dijital platformlarda bulunan açık erişim kaynaklarından, üreticinin izin verdiği ölçüde faydalanılması öğretim elemanının sorumluluğundadır.\n(4) İlgili Birim Asistan/Destek Personeli: İlgili birimin doktorasız öğretim elemanları arasından, Fakülte Dekanları/Enstitü Müdürleri/Bölüm Başkanları tarafından, birimdeki ilgili faaliyetlerin akışında İlgili Birim Koordinatörüne yardım etmek ve kullanıcılara teknik destek sağlamak üzere görevlendirilen akademik personeldir. Merkez Yönetim Kurulu adına İlgili Birim Koordinatörüne, birimde uzaktan eğitim sürecinde rol alan veya ÖYS’yi kullanan akademik personel ile öğrencilere şu konularda teknik destek sağlamak bakımından sorumludurlar:\na) Birimin akademik personel veya öğrencilerinin ÖYS’ye ulaşamaması ya da sisteme giriş yapamaması gibi durum ve şikayetlerin birim içi ilk muhatabı olarak sorunun kişiye özgü mü genel mi olduğunu, bu Yönergenin 7. Madde 2. fıkra f) bendinde sıralanan nedenlerden kaynaklanıp kaynaklamadığını tespit ederek çözüm kendi yetki ve sorumluluk alanında kalıyorsa çözmek, aksi takdirde İlgili Birim Koordinatörünü bilgilendirmek\nb) Birimin akademik personel ve öğrencilerinin ÖYS’yi kullanırken karşılaştıkları zorluk ve problemlerin çözümünde teknik destek sağlamak\nc) Biriminin ve ona bağlı alt birimlerin uzaktan eğitim ve ÖYS kullanımında akademik personel ve öğrencilere gerekli eğitim desteğinin sağlanmasında İlgili Birim Koordinatörüne yardımcı olmak\n(5) Öğrenciler: Uzaktan eğitim sürecinde eğitim alan veya ÖYS’den istifade eden kullanıcılardır. Öğrenci sorumlulukları şunlardır:\na) ÖYS’ne giriş yapabilmek için üniversite e-postasının alınması, güncel halde açık bulundurulması ve gerekli takibin yapılması öğrencinin kendi sorumluluğundadır\nb) Uzaktan eğitim almak, derslerin takibi ve ÖYS’nin kullanımı için gerekli teknik donanımın (internet, bilgisayar, tablet, cep telefonu, kamera, mikrofon vb.) temini, derslere özgü yazılım ve/veya donanımın nasıl kullanıldığının bilinmesi öğrencinin kendi sorumluluğundadır\nc) YÖK onaylı programlar ve derslere katılım ile derslerin takibi öğrencinin kendi sorumluluğundadır. Bu kapsamda yürütülen derslerde devamsızlık esasları OSTİM Teknik Üniversitesinin ilgili yönetmelik ve yönergeleri ile öğretimi sürdüren ilgili birim kurullarının belirlediği ve dönem başlamadan önce ders izlencelerinde duyurulan kurallara göre yürütülür\nç) Canlı derslerde ve forum ortamlarında, öğrencinin konuyu dağıtıcı, argo ve/veya küfürlü konuşmalardan kaçınması gerekmektedir\nd) Canlı derslerde ve çevrim içi görüşmelerde Senato tarafından belirlenen kurallara ve Öğretim Elemanının uygun gördüğü zamana uymakla yükümlüdür\ne) Ödevlerin ve sınavların belirli tarih ve saatlerde teslim edilmesi gerekir; a) ve b) bendindeki hususlar yüzünden bir aksilik yaşanması durumunda sorumluluk öğrenciye aittir\nf) Bulunduğu ortamdaki elektrik kesintisi, kullandığı cihazlardaki teknik arızalar, yazılımsal ve donanımsal sorunlardan öğrenci sorumludur\ng) Öğretim elemanları tarafından paylaşılan ders materyallerinin erişim izni olmayan kişilerle veya ÖYS dışında paylaşılmasından kaynaklanan telif ihlallerinden öğrenci sorumludur\nğ) Öğrenci, ÖYS’ye yüklemesi gereken (ödev, proje vb.) dokümanların başarılı bir şekilde yüklenmesinden kendisi sorumludur\nh) Öğretim elemanlarının ÖYS’de yayımladığı ölçme değerlendirme sonuçları, bilgilendirme amaçlı olup resmî ve nihai sonuçlar OBS’de yayımlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları OTUZEM ile uzaktan eğitim ve ÖYS kullanım faaliyetlerini koordine edecek ve yürütecek İlgili Birim Koordinatörleri ile bu faaliyetlerde Koordinatöre yardımcı olacak ve teknik destek sağlayacak İlgili Birim Asistan/Destek Personelini görevlendirir ve bunu resmi yazı ile OTUZEM Müdürlüğüne bildirir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Birim Koordinatörü ile ders veren öğretim elemanları arasında koordinasyonu sağlar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "YÖK tarafından onanarak uzaktan eğitim yapılmasına müsaade edilen program ve derslerin program öğrenci bilgi paketine göre yürütüldüğünü İlgili Birim Koordinatörü vasıtasıyla kontrol eder, ders içeriklerini denetler, öğretim elemanları tarafından çeşitli nedenlerle oluşturulamayan derslerin telafi içeriğinin oluşturulmasını sağlar."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Fakülte/Enstitü/Yüksekokul/Bölümde verilen yüz yüze derslerde ÖYS kullanımını İlgili Birim Koordinatörü vasıtasıyla kontrol ve teşvik eder."
+      },
+      {
+       "bent_no": "d",
+       "metin": "OTUZEM vasıtası ile yürütülen uzaktan eğitim dersleri ile Fakülte / Enstitü / Yüksekokul / Bölümde verilen yüz yüze derslerin içeriği ve amaçlarını dikkate alarak, sistemin sunduğu çeşitli eğitim, ölçme ve değerlendirme yöntem, teknik ve araçların uygulanmasını teşvik eder."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İlgili Birim Koordinatörleri: İlgili birimin doktoralı öğretim elemanları arasından, Fakülte Dekanları/Enstitü ve Yüksekokul Müdürleri/Bölüm Başkanları tarafından, OTUZEM ile uzaktan eğitim ve ÖYS kullanım faaliyetlerini koordine etmek ve yürütmek üzere görevlendirilen akademik personeldir. Birimde doktoralı öğretim elemanı yoksa diğer öğretim elemanları arasından aynı usulle görevlendirilir. Merkez Yönetim Kurulu tarafından, ÖYS’de ilgili birimin yöneticisi (admin) olarak yetkilendirilirler. Merkez Yönetim Kuruluna karşı aşağıdaki görevler açısından sorumludurlar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgili birimin uzaktan eğitim ve ÖYS kullanımını koordine etmek, Merkez Yönetim Kurulu adına birim içi kontrolleri sağlamak"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili birimde uzaktan eğitim sürecinde rol alacak veya ÖYS kullanacak akademik personel ile öğrencilere teknik destek sağlayacak asistanları belirlemek, isimlerini ve görev dağılımlarını birim amirine bildirerek görevlendirilmelerini sağlamak"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlgili birimin idari personeli vasıtasıyla birime yeni katılan veya birimde DSÜ kapsamında ders verecek olan akademik personelin, uzaktan eğitim, ÖYS kullanımı ve bu Yönergenin 7. Madde 2. fıkra f) bendinde sıralanan şartlar hakkında bilgilendirilmelerini sağlamak"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "ÖYS’de tanımlanan ilgili birim admin yetkisi ile gerçekleştirilebilecek ders birleştirme, derse eş yürütücü ve/veya asistan atama gibi talepleri değerlendirip yerine getirmek"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İlgili birimdeki Bölüm Başkanlarının, Uzaktan Eğitim ve ÖYS kullanımı kapsamındaki sorumluluklarını yürütmelerine yardımcı olmak"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Uzaktan eğitim ve ÖYS kullanımı sürecinde Öğrenci Bilgi Sistemi (OBS) üzerinde uyulması gereken aşağıdaki şartların ilgili birimde yerine getirilmesini sağlamak ve Merkez Yönetim Kurulu adına denetlemek:",
+       "alt_bentler": [
+        "Resmi olarak OBS’de açılmayan dersler ÖYS’ye aktarılmaz",
+        "OBS’de açıldığı halde yürütücüsü (dersi veren öğretim elemanı) kaydedilmemiş dersler ÖYS’ye aktarılmaz",
+        "OBS’de açıldığı ve yürütücüsü kaydedildiği halde ders yürütücüsünün (Ders Saati Ücretli yürütücüler dahil) OSTİM Teknik Üniversitesi kurumsal e-posta adresi yoksa ya da bu adres yürütücünün OBS profil sayfasında birincil e-posta adresi olarak kaydedilmemişse ders ÖYS’ye aktarılmaz",
+        "Yukarıdaki şartları sağladığı halde Akademik Takvimde belirtilen Ekle-Bırak süresinin sonuna kadar hiçbir öğrencinin kayıt yaptırmadığı dersler ÖYS’ye aktarılmaz",
+        "Yukarıdaki şartları sağladığı halde yanlış kod, ad veya şube numarasıyla açılan, kodunda, adında ve yürütücüsünün kurumsal e-posta adresinde karakter veya yazım hatası olan derslerin ÖYS’ye aktarılmasıyla doğabilecek sorun ve karışıklıklardan dersi OBS’de hatalı açan personel sorumludur"
+       ]
+      },
+      {
+       "bent_no": "f",
+       "metin": "Birimin akademik personel veya öğrencilerinin ÖYS’ye ulaşamaması ya da sisteme giriş yapamaması gibi durum ve şikayetlerin birim içi muhatabı olarak sorunun kişiye özgü mü genel mi olduğunu, bu Yönergenin 7. Madde 2. fıkra f) bendinde sıralanan nedenlerden kaynaklanıp kaynaklamadığını tespit ederek çözüm kendi yetki ve sorumluluk alanında kalıyorsa çözmek, aksi takdirde Merkezin uzman personelini konu hakkında bilgilendirmek"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Uzaktan eğitim ve ÖYS kullanımı sürecinde, birimde karşılaşılan genel sorun ve zorlukları belirlemek, talep ve görüşleri toplamak ve Merkez Yönetim Kuruluna iletmek"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Biriminin ve ona bağlı alt birimlerin Uzaktan Eğitim ve Öğrenim Yönetim Sistemi kullanımı kapasitesinin rasyonel bir şekilde kullanılmasında ve geliştirilmesinde, öğrencilere gerekli eğitim desteğinin sağlanmasında, bütün faaliyetlerin gözetim ve denetiminin yapılmasında, takip ve kontrol edilmesinde ve sonuçların alınmasında Merkez Yönetim Kuruluna karşı sorumludur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğretim Elemanları: Uzaktan eğitim sürecinde Öğretim Elemanının sorumlulukları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğretim Elemanları OBS sisteminde birincil e-posta olarak üniversite tarafından kendilerine tahsis edilen elektronik postayı kaydetmeli ve diğer iletişim bilgilerini güncel tutmalıdır"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Danışmanı olduğu öğrencilerin OBS ders kayıtlarını zamanında onaylamalıdır, zira kaydı danışmanı tarafından onaylanmayan öğrencinin ders kaydı ÖYS’ye aktarılmaz"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Verdiği derslerin ÖYS üzerinde açılıp açılmadığını, derse kayıtlı öğrencilerin OBS sistemindeki sınıf listeleri ile uyumlu olup olmadığını kontrol etmelidir"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Birden fazla şubede aynı ders veriliyorsa ve ÖYS üzerinde açılan sınıfları birleştirmek istiyorsa İlgili Birim Koordinatörüne başvurmalı ve gerekli düzenlenmenin yapılmasını talep etmelidir"
+      },
+      {
+       "bent_no": "d",
+       "metin": "ÖYS’de yarı-otomatik ders kayıtları tüm üniversite çapında periyodik olarak ancak akademik takvimde belirtilen Ekle-Bırak süresinin son gününe kadar yapılabildiğinden dersine bu tarihten sonra kaydolan öğrencilerin ÖYS ders kaydını sistem üzerinde elle kendisi yapmalıdır"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Verdiği derse yardımcı olacak asistanın ÖYS ders kaydını sistem üzerinde elle kendisi yapmalıdır"
+      },
+      {
+       "bent_no": "f",
+       "metin": "YÖK tarafından onaylanarak yürütülen uzaktan eğitim programları ve derslerin içerikleri, işleyişi, ölçme değerlendirme, sınavların icrası ve ders dokümanlarının yüklenmesi hususlarında, üniversite senatosu tarafından alınan kararlara uygun olacak şekilde ve ilgili fakülte, enstitü ve bölüm başkanlıklarıyla koordinasyon içinde gerekli tedbirleri almalı, aksaklığa sebebiyet vermemelidir"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Öğretim elemanı sınav, proje ve ödev teslim tarihlerini öğrencilere bildirmekle; öğrencinin ders kapsamında ulaşması beklenen okuma, sunu, alıştırma, animasyon, film, görüntü ve ses kaydı gibi öğretim materyallerini öğrenciler için erişilebilir hale getirmekle sorumludur"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Öğretim materyalleri hazırlanırken, kullanılan görsel ve işitsel medyaya ait telif haklarının gözetilmesinden, dijital platformlarda bulunan açık erişim kaynaklarından, üreticinin izin verdiği ölçüde faydalanılması öğretim elemanının sorumluluğundadır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlgili Birim Asistan/Destek Personeli: İlgili birimin doktorasız öğretim elemanları arasından, Fakülte Dekanları/Enstitü Müdürleri/Bölüm Başkanları tarafından, birimdeki ilgili faaliyetlerin akışında İlgili Birim Koordinatörüne yardım etmek ve kullanıcılara teknik destek sağlamak üzere görevlendirilen akademik personeldir. Merkez Yönetim Kurulu adına İlgili Birim Koordinatörüne, birimde uzaktan eğitim sürecinde rol alan veya ÖYS’yi kullanan akademik personel ile öğrencilere şu konularda teknik destek sağlamak bakımından sorumludurlar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Birimin akademik personel veya öğrencilerinin ÖYS’ye ulaşamaması ya da sisteme giriş yapamaması gibi durum ve şikayetlerin birim içi ilk muhatabı olarak sorunun kişiye özgü mü genel mi olduğunu, bu Yönergenin 7. Madde 2. fıkra f) bendinde sıralanan nedenlerden kaynaklanıp kaynaklamadığını tespit ederek çözüm kendi yetki ve sorumluluk alanında kalıyorsa çözmek, aksi takdirde İlgili Birim Koordinatörünü bilgilendirmek"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Birimin akademik personel ve öğrencilerinin ÖYS’yi kullanırken karşılaştıkları zorluk ve problemlerin çözümünde teknik destek sağlamak"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Biriminin ve ona bağlı alt birimlerin uzaktan eğitim ve ÖYS kullanımında akademik personel ve öğrencilere gerekli eğitim desteğinin sağlanmasında İlgili Birim Koordinatörüne yardımcı olmak"
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenciler: Uzaktan eğitim sürecinde eğitim alan veya ÖYS’den istifade eden kullanıcılardır. Öğrenci sorumlulukları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ÖYS’ne giriş yapabilmek için üniversite e-postasının alınması, güncel halde açık bulundurulması ve gerekli takibin yapılması öğrencinin kendi sorumluluğundadır"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Uzaktan eğitim almak, derslerin takibi ve ÖYS’nin kullanımı için gerekli teknik donanımın (internet, bilgisayar, tablet, cep telefonu, kamera, mikrofon vb.) temini, derslere özgü yazılım ve/veya donanımın nasıl kullanıldığının bilinmesi öğrencinin kendi sorumluluğundadır"
+      },
+      {
+       "bent_no": "c",
+       "metin": "YÖK onaylı programlar ve derslere katılım ile derslerin takibi öğrencinin kendi sorumluluğundadır. Bu kapsamda yürütülen derslerde devamsızlık esasları OSTİM Teknik Üniversitesinin ilgili yönetmelik ve yönergeleri ile öğretimi sürdüren ilgili birim kurullarının belirlediği ve dönem başlamadan önce ders izlencelerinde duyurulan kurallara göre yürütülür"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Canlı derslerde ve forum ortamlarında, öğrencinin konuyu dağıtıcı, argo ve/veya küfürlü konuşmalardan kaçınması gerekmektedir"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Canlı derslerde ve çevrim içi görüşmelerde Senato tarafından belirlenen kurallara ve Öğretim Elemanının uygun gördüğü zamana uymakla yükümlüdür"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ödevlerin ve sınavların belirli tarih ve saatlerde teslim edilmesi gerekir; a) ve b) bendindeki hususlar yüzünden bir aksilik yaşanması durumunda sorumluluk öğrenciye aittir"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bulunduğu ortamdaki elektrik kesintisi, kullandığı cihazlardaki teknik arızalar, yazılımsal ve donanımsal sorunlardan öğrenci sorumludur"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Öğretim elemanları tarafından paylaşılan ders materyallerinin erişim izni olmayan kişilerle veya ÖYS dışında paylaşılmasından kaynaklanan telif ihlallerinden öğrenci sorumludur"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Öğrenci, ÖYS’ye yüklemesi gereken (ödev, proje vb.) dokümanların başarılı bir şekilde yüklenmesinden kendisi sorumludur"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Öğretim elemanlarının ÖYS’de yayımladığı ölçme değerlendirme sonuçları, bilgilendirme amaçlı olup resmî ve nihai sonuçlar OBS’de yayımlanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Uzaktan Eğitim Programlarının ve Derslerinin Oluşturulması ve Açılması",
+   "madde_no": "Madde 8",
+   "madde_basligi": "OTUZEM Öğrenim Yönetim Sistemi",
+   "tam_metin": "(1) OTUZEM tarafından yönetilen ÖYS, muhtelif eğitim yöntem ve materyallerinin kullanılmasına imkân sağlayarak uzaktan eğitim diploma programlarını, Senato onaylı uzaktan eğitim derslerini ve yüz yüze verilen dersleri destekleyecek şekilde eğitim öğretim faaliyetlerinin gerek senkron gerekse asenkron biçimde yürütülebilmesini amaçlamaktadır. OTUZEM Öğrenim Yönetim Sistemi (LMSCLUS), yük dengeleyici, Moodle, veri tabanı, depolama, önbellek (cache) ve kod çalıştırma sunucularından oluşmaktadır. LMSCLUS mimarisi, çok sayıda kullanıcıya kesintisiz hizmet sunabilecek şekilde tasarlanmıştır. LMSCLUS sistemine kaydolma ve girişlerde kimlik doğrulama Microsoft Azure üzerinden kurumsal e-posta adresleriyle sağlanmakta, derslerin sistemde açılması, öğretim elemanı ve öğrenci kayıtları Proliz Öğrenci Bilgi Sisteminden (OBS) okunan dosyalar aracılığıyla Merkez tarafından yarı-otomatik biçimde gerçekleştirilmektedir.\n(2) Eğitim Yöntemleri: LMSCLUS Sisteminde uygulanabilen eğitim yöntemleri şunlardır:\na) Senkron (Eş Zamanlı) Eğitim: Öğrenciler ve eğitmenler aynı anda çevrimiçi olur. Canlı dersler, MS Teams Meeting, Zoom, BigBlueButton gibi araçlar üzerinden yapılır. Anlık etkileşim, soru cevap, tartışma mümkündür.\nb) Asenkron (Eş Zamanlı Olmayan) Eğitim: Öğrenciler materyallere istedikleri zaman erişir. Ders içerikleri, videolar, belgeler ve ödevlerle desteklenir. Forumlar, quizler, ödevler bu yönteme uygundur.\nc) Karma Eğitim: Yüz yüze eğitim ile LMSCLUS içeriği birlikte kullanılır. Sınıfta işlenen konular LMSCLUS’da ödev, test veya video ile desteklenir.\nç) Etkin Katılım / İş birlikli Öğrenme: Öğrencilerin birlikte çalışarak öğrenmesini destekler. Forum, Wiki, Veri tabanı, Gruplar gibi etkileşimli modüller kullanılır.\nd) Öz-Yönelimli Öğrenme: Öğrenci kendi hızında ilerler. Koşullu etkinlikler, tamamlanma izleme, kişisel ilerleme araçları ile desteklenir.\ne) Değerlendirme Odaklı Eğitim: LMSCLUS’da çeşitli sınav ve ödev modülleriyle ölçme değerlendirme yapılabilir. Kısa sınav (quiz) (çoktan seçmeli, boşluk doldurma vs.), Turnitin entegrasyonu, Dereceli puanlama anahtarları (rubrics) kullanılır.\nf) Senaryo Tabanlı / Problem Çözme Temelli Eğitim: Gerçek yaşam senaryoları verilir, öğrencilerden çözüm üretmeleri istenir. Ders, etiket, ödev, forum modülleri ile yapılandırılır.\n(3) Eğitim-Öğretim Materyalleri: Sistemde kullanılan eğitim-öğretim materyalleri şunlardır:\na) Dosya (File): PDF, Word, PowerPoint, Excel gibi belgeler yüklenebilir. Öğrencilere kaynak veya yönerge sağlamak için kullanılır.\nb) Sayfa (Page): LMSCLUS içinde metin, görsel, ses, video veya bağlantılar içeren bir HTML sayfası oluşturulmasını sağlar. Dışa bağlı dosya gerekmeden içerik gösterimi sağlar. Örneğin: “Dersin Amacı ve Hedefleri” gibi bölümler için uygundur.\nc) Klasör (Folder): Birden çok dosyayı tek bir materyal altında toplamak için kullanılır. Dosyalar sıkıştırılmış (.zip) şekilde de yüklenebilir.\nç) Bağlantı (URL): Harici web sayfalarına, videolara, makalelere veya platformlara doğrudan bağlantı verir. Örnek: YouTube videosu, açık ders kitapları, Google Docs vb.\nd) Kitap (Book): Çok sayfalı, bölümlü ve alt bölümlü içerikler sunar. Özellikle ders kitabı, eğitim modülü gibi yapılar için idealdir. Öğrenci ilerleme takibi yapılabilir.\ne) Video, Ses ve Multimedya İçeriği: LMSCLUS, video (MP4), ses (MP3), gömülü YouTube ve Vimeo içeriklerini destekler. H5P veya BigBlueButton gibi eklentilerle etkileşimli video, canlı ders kaydı eklenebilir.\nf) Etiket (Label): Ana sayfada başlık, açıklama veya görsel gibi kısa içerikler yerleştirmek için kullanılır. Görsel ayrım ve yönlendirme sağlar (örneğin: “1. Hafta”, “Duyurular”).\ng) SCORM Paketleri: Articulate, iSpring gibi araçlarla hazırlanan SCORM paketleri, Moodle’a etkinlik olarak entegre edilebilir. Öğrenciler bu içerikleri tamamladıkça, tamamlama durumu, ilerleme, puan, deneme sayısı gibi veriler Moodle üzerinde izlenebilir ve raporlanabilir. Moodle, SCORM 1.2 ve SCORM 2004 standartlarını destekler.\nğ) H5P Etkileşimli İçerikler: Kısa sınav, etkileşimli video, kart eşleştirme, bilgi kartı gibi araçlarla zengin öğrenme deneyimi sunar. Özellikle dikkat çekici, öğrenci katılımını artıran materyaller için idealdir.\n(4) Ders İçeriklerinin Hazırlanması ve Eğitim Materyallerinin Kullanımı\na) Uzaktan öğretim yoluyla verilecek ders içeriklerinin tasarımı, OTUZEM tarafından geliştirilen “Uzaktan Öğretimde İçerik Geliştirme Kılavuzunda” belirtilen esaslara göre yapılır.\nb) Öğretim elemanlarının OTUZEM Öğrenim Yönetim Sisteminde içerik yükleme yetkisi, dersin OBS’de açılması ve öğretim elemanının OBS sistemine birincil e-posta ile kaydının yapılmasından sonra yarı-otomatik olarak gerçekleştirilir. Öğretim elemanı için ilave yetkilendirme isteniyorsa İlgili Birim Koordinatörü vasıtasıyla OTUZEM müdürlüğüne başvuru yapılarak yetkilendirme talebinde bulunulur.\nc) Bir eğitim öğretim yılı ders döneminin Ekle-Bırak süresinin tamamlanmasının ardından gerçekleşen öğretim elemanı değişikliklerinin takibi ve gerekli düzenlemelerin yapılması İlgili Birim Koordinatörleri ve onların destek personelinin sorumluluğundadır.\nç) Sisteme yüklenecek ve kullanılacak tüm materyaller açısından Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine uyulması öğretim elemanlarının sorumluluğundadır.\nd) Dersin video ve ses kayıtları ile diğer ders materyalleri, öğrenciler tarafından, Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine aykırı olarak içerik/materyal üreticisi ve kurumun rızası ve onayı olmadan kopyalanamaz, başka ortamlarda paylaşılamaz. Aksi halde doğabilecek her türlü hukuki, idari ve cezai sorumluluk öğrenciye aittir. Uzaktan Eğitim Diploma Programları, Senatonun Uzaktan Eğitimle Verilmesine Karar Verdiği Dersler, Destek Maksatlı Açılacak Dersler ve Diğer Birim ve Merkezlerin",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OTUZEM tarafından yönetilen ÖYS, muhtelif eğitim yöntem ve materyallerinin kullanılmasına imkân sağlayarak uzaktan eğitim diploma programlarını, Senato onaylı uzaktan eğitim derslerini ve yüz yüze verilen dersleri destekleyecek şekilde eğitim öğretim faaliyetlerinin gerek senkron gerekse asenkron biçimde yürütülebilmesini amaçlamaktadır. OTUZEM Öğrenim Yönetim Sistemi (LMSCLUS), yük dengeleyici, Moodle, veri tabanı, depolama, önbellek (cache) ve kod çalıştırma sunucularından oluşmaktadır. LMSCLUS mimarisi, çok sayıda kullanıcıya kesintisiz hizmet sunabilecek şekilde tasarlanmıştır. LMSCLUS sistemine kaydolma ve girişlerde kimlik doğrulama Microsoft Azure üzerinden kurumsal e-posta adresleriyle sağlanmakta, derslerin sistemde açılması, öğretim elemanı ve öğrenci kayıtları Proliz Öğrenci Bilgi Sisteminden (OBS) okunan dosyalar aracılığıyla Merkez tarafından yarı-otomatik biçimde gerçekleştirilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim Yöntemleri: LMSCLUS Sisteminde uygulanabilen eğitim yöntemleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Senkron (Eş Zamanlı) Eğitim: Öğrenciler ve eğitmenler aynı anda çevrimiçi olur. Canlı dersler, MS Teams Meeting, Zoom, BigBlueButton gibi araçlar üzerinden yapılır. Anlık etkileşim, soru cevap, tartışma mümkündür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Asenkron (Eş Zamanlı Olmayan) Eğitim: Öğrenciler materyallere istedikleri zaman erişir. Ders içerikleri, videolar, belgeler ve ödevlerle desteklenir. Forumlar, quizler, ödevler bu yönteme uygundur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Karma Eğitim: Yüz yüze eğitim ile LMSCLUS içeriği birlikte kullanılır. Sınıfta işlenen konular LMSCLUS’da ödev, test veya video ile desteklenir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Etkin Katılım / İş birlikli Öğrenme: Öğrencilerin birlikte çalışarak öğrenmesini destekler. Forum, Wiki, Veri tabanı, Gruplar gibi etkileşimli modüller kullanılır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öz-Yönelimli Öğrenme: Öğrenci kendi hızında ilerler. Koşullu etkinlikler, tamamlanma izleme, kişisel ilerleme araçları ile desteklenir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Değerlendirme Odaklı Eğitim: LMSCLUS’da çeşitli sınav ve ödev modülleriyle ölçme değerlendirme yapılabilir. Kısa sınav (quiz) (çoktan seçmeli, boşluk doldurma vs.), Turnitin entegrasyonu, Dereceli puanlama anahtarları (rubrics) kullanılır."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Senaryo Tabanlı / Problem Çözme Temelli Eğitim: Gerçek yaşam senaryoları verilir, öğrencilerden çözüm üretmeleri istenir. Ders, etiket, ödev, forum modülleri ile yapılandırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Eğitim-Öğretim Materyalleri: Sistemde kullanılan eğitim-öğretim materyalleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Dosya (File): PDF, Word, PowerPoint, Excel gibi belgeler yüklenebilir. Öğrencilere kaynak veya yönerge sağlamak için kullanılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sayfa (Page): LMSCLUS içinde metin, görsel, ses, video veya bağlantılar içeren bir HTML sayfası oluşturulmasını sağlar. Dışa bağlı dosya gerekmeden içerik gösterimi sağlar. Örneğin: “Dersin Amacı ve Hedefleri” gibi bölümler için uygundur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Klasör (Folder): Birden çok dosyayı tek bir materyal altında toplamak için kullanılır. Dosyalar sıkıştırılmış (.zip) şekilde de yüklenebilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bağlantı (URL): Harici web sayfalarına, videolara, makalelere veya platformlara doğrudan bağlantı verir. Örnek: YouTube videosu, açık ders kitapları, Google Docs vb."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kitap (Book): Çok sayfalı, bölümlü ve alt bölümlü içerikler sunar. Özellikle ders kitabı, eğitim modülü gibi yapılar için idealdir. Öğrenci ilerleme takibi yapılabilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Video, Ses ve Multimedya İçeriği: LMSCLUS, video (MP4), ses (MP3), gömülü YouTube ve Vimeo içeriklerini destekler. H5P veya BigBlueButton gibi eklentilerle etkileşimli video, canlı ders kaydı eklenebilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Etiket (Label): Ana sayfada başlık, açıklama veya görsel gibi kısa içerikler yerleştirmek için kullanılır. Görsel ayrım ve yönlendirme sağlar (örneğin: “1. Hafta”, “Duyurular”)."
+      },
+      {
+       "bent_no": "g",
+       "metin": "SCORM Paketleri: Articulate, iSpring gibi araçlarla hazırlanan SCORM paketleri, Moodle’a etkinlik olarak entegre edilebilir. Öğrenciler bu içerikleri tamamladıkça, tamamlama durumu, ilerleme, puan, deneme sayısı gibi veriler Moodle üzerinde izlenebilir ve raporlanabilir. Moodle, SCORM 1.2 ve SCORM 2004 standartlarını destekler."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "H5P Etkileşimli İçerikler: Kısa sınav, etkileşimli video, kart eşleştirme, bilgi kartı gibi araçlarla zengin öğrenme deneyimi sunar. Özellikle dikkat çekici, öğrenci katılımını artıran materyaller için idealdir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ders İçeriklerinin Hazırlanması ve Eğitim Materyallerinin Kullanımı",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uzaktan öğretim yoluyla verilecek ders içeriklerinin tasarımı, OTUZEM tarafından geliştirilen “Uzaktan Öğretimde İçerik Geliştirme Kılavuzunda” belirtilen esaslara göre yapılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğretim elemanlarının OTUZEM Öğrenim Yönetim Sisteminde içerik yükleme yetkisi, dersin OBS’de açılması ve öğretim elemanının OBS sistemine birincil e-posta ile kaydının yapılmasından sonra yarı-otomatik olarak gerçekleştirilir. Öğretim elemanı için ilave yetkilendirme isteniyorsa İlgili Birim Koordinatörü vasıtasıyla OTUZEM müdürlüğüne başvuru yapılarak yetkilendirme talebinde bulunulur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir eğitim öğretim yılı ders döneminin Ekle-Bırak süresinin tamamlanmasının ardından gerçekleşen öğretim elemanı değişikliklerinin takibi ve gerekli düzenlemelerin yapılması İlgili Birim Koordinatörleri ve onların destek personelinin sorumluluğundadır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sisteme yüklenecek ve kullanılacak tüm materyaller açısından Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine uyulması öğretim elemanlarının sorumluluğundadır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dersin video ve ses kayıtları ile diğer ders materyalleri, öğrenciler tarafından, Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine aykırı olarak içerik/materyal üreticisi ve kurumun rızası ve onayı olmadan kopyalanamaz, başka ortamlarda paylaşılamaz. Aksi halde doğabilecek her türlü hukuki, idari ve cezai sorumluluk öğrenciye aittir. Uzaktan Eğitim Diploma Programları, Senatonun Uzaktan Eğitimle Verilmesine Karar Verdiği Dersler, Destek Maksatlı Açılacak Dersler ve Diğer Birim ve Merkezlerin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Uzaktan Eğitim Programlarının ve Derslerinin Oluşturulması ve Açılması",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Açacağı Dersler",
+   "tam_metin": "(1) OTUZEM Öğrenim Yönetim Sistemi (LMSCLUS) farklı birimlere şu dört şekilde hizmet vermektedir:\na) Yükseköğretim Kurulunun onayladığı uzaktan eğitim diploma programları,\nb) “Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar”ın 6. maddesinin c) fıkrasına göre; her yarıyılda eğitim-öğretim dönemi başlamadan en geç dört hafta önce üniversite senatosu tarafından uygun görülmesi ve Yükseköğretim Kurulu’na bildirilmesi halinde örgün öğretim programlarındaki derslerin en fazla %30’u uzaktan öğretim yoluyla verilebilir ibaresine dayanarak uzaktan verilecek dersler,\nc) Öğretim Yönetim Sisteminin sağladığı imkanların uzaktan eğitim yöntemiyle icra edilmeyen diğer tüm derslerde de kullanıma açık olması,\nç) Talep edildiğinde ve Senatonun uygun görüşüyle Diğer Birim ve Merkezlerin yürüteceği kurslar ve sertifika programları.\n(2) LMSCLUS Sisteminde diploma programları, Senato onaylı dersler ve destek amaçlı tüm derslerin oluşturulması ve öğretim elemanı, asistan ve öğrencilerin kendi rolleriyle derslere kaydedilmeleri şu aşamalardan oluşur:\na) Onaylı diploma programları ve Senato onaylı dersler ile diğer tüm dersler kapsamında her dönemin başında fakülte/enstitü/bölüm başkanlıkları tarafından görevlendirilen bölüm sekreterleri (ya da ilgili idari/akademik personel) o dönem o bölümde açılacak dersleri, dersi verecek öğretim üyesinin adı ve şube numarasıyla birlikte OBS sisteminde oluşturur.\nb) LMSCLUS sistemindeki derslere ancak @ostimteknik.edu.tr uzantılı kurumsal e-posta adresi sahipleri erişebileceğinden üniversiteye yeni katılan tam ya da yarı zamanlı (ders saati ücretli) öğretim elemanlarının kurumsal e-posta adreslerinin oluşturulmuş ve aktif olması gerekir.\nc) E-posta alma ve açılma işlemi Bilgi Yönetimi Daire Başkanlığı tarafından gerçekleştirilmekte olup ders saati ücretli öğretim elemanları dahil olmak üzere kurumsal e- posta alınmasıyla ilgili süreç İnsan Kaynakları Daire Başkanlığı tarafından başlatılmaktadır. Bu süreç Bölüm Başkanlıkları tarafından takip, İlgili Birim Koordinatörleri tarafından kontrol edilmelidir.\nç) Kuruma yeni başlayan tam ve yarı zamanlı akademik personel ile ders saati ücretli öğretim elemanlarının OBS kayıtları Öğrenci İşleri Daire Başkanlığı tarafından gerçekleştirilmektedir. Öğrenci İşleri Daire Başkanlığı, söz konusu akademik personel ile öğretim elemanlarının OBS kayıtlarını, birincil e-posta adresleri, Bilgi Yönetimi Daire Başkanlığınca oluşturulan kurumsal adres olacak şekilde yapmalıdır. Aksi takdirde o öğretim elemanı tarafından yürütülen dersler ÖYS’ye aktarılamamaktadır. Öğretim elemanlarının OBS’ye bu şekilde kaydedilme süreci Bölüm Başkanlıkları tarafından takip, İlgili Birim Koordinatörleri tarafından kontrol edilmelidir.\nd) Öğrencilerin, OBS üzerinde açılan, yürütücüsü atanan ve e-posta tanımlaması yapılan derslere akademik takvimde öngörülen tarihlerde kaydolması ve söz konusu kayıtların öğrenci danışmanlarınca onaylanmasının ardından Merkez Uzman Personeli, Ekle-Bırak süresi sonuna kadar, belli bir bilgisayar kodunu günlük olarak çalıştırarak ÖYS’ye aktarılacak dosyaları oluşturur ve bu dosyaları tek tek sisteme yükler. Böylece OBS’de resmi olarak açılmış olan dersler, yürütücü ve öğrenci kayıtlarıyla birlikte ÖYS’ye aktarılmış olur.\ne) Ekle-Bırak süresi bittikten sonra Merkez Uzman Personeli OBS ile ÖYS arasındaki veri paylaşımını o dönem için son kez gerçekleştirir. Bu aşamadan sonra OBS’de yapılan değişikliklerin ÖYS’ye aktarılması İlgili Birim Koordinatörleri ile İlgili Birim Asistan/Destek Personeli tarafından sağlanır ve takip edilir.\n(3) Diğer Birim ve Merkezlerin OTUZEM Öğrenim Yönetim Sisteminden istifade ile kurs, ders ve sertifika programları açmaları şu aşamalardan oluşur:\na) İlgili birim veya merkez, faaliyet için gerekli onayları Senatodan alır.\nb) İlgili birim veya merkez, Senatoda onaylanan kurs ve programlar için bir Birim Koordinatörü belirlenir ve OTUZEM Müdürlüğüne bildirir.\nc) OTUZEM Müdürlüğü, belirlenen birim yetkilisine ÖYS üzerinde gerekli yetkileri verir.\nç) Yetkilendirilen personel kurs veya faaliyet kapsamında açılacak dersleri, derslerin öğretim elemanlarını ve derslere katılacak öğrencilerin sisteme kaydını gerçekleştirir.\nd) Ders materyallerinin yüklenmesi İlgili Birim Koordinatörü tarafından yapılabileceği gibi ders veya kursu verecek uzman tarafından da gerçekleştirilebilir.\ne) İlgili birim veya merkez, kurs veya faaliyet bitiminde İlgili Birim Koordinatörüne verilen yetkilerin iptali takip eder ve OTUZEM Müdürlüğü ile koordinasyon içinde iptal işlemlerinin gerçekleştirilmesi sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OTUZEM Öğrenim Yönetim Sistemi (LMSCLUS) farklı birimlere şu dört şekilde hizmet vermektedir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yükseköğretim Kurulunun onayladığı uzaktan eğitim diploma programları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "“Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar”ın 6. maddesinin c) fıkrasına göre; her yarıyılda eğitim-öğretim dönemi başlamadan en geç dört hafta önce üniversite senatosu tarafından uygun görülmesi ve Yükseköğretim Kurulu’na bildirilmesi halinde örgün öğretim programlarındaki derslerin en fazla %30’u uzaktan öğretim yoluyla verilebilir ibaresine dayanarak uzaktan verilecek dersler,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğretim Yönetim Sisteminin sağladığı imkanların uzaktan eğitim yöntemiyle icra edilmeyen diğer tüm derslerde de kullanıma açık olması,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Talep edildiğinde ve Senatonun uygun görüşüyle Diğer Birim ve Merkezlerin yürüteceği kurslar ve sertifika programları."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "LMSCLUS Sisteminde diploma programları, Senato onaylı dersler ve destek amaçlı tüm derslerin oluşturulması ve öğretim elemanı, asistan ve öğrencilerin kendi rolleriyle derslere kaydedilmeleri şu aşamalardan oluşur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Onaylı diploma programları ve Senato onaylı dersler ile diğer tüm dersler kapsamında her dönemin başında fakülte/enstitü/bölüm başkanlıkları tarafından görevlendirilen bölüm sekreterleri (ya da ilgili idari/akademik personel) o dönem o bölümde açılacak dersleri, dersi verecek öğretim üyesinin adı ve şube numarasıyla birlikte OBS sisteminde oluşturur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "LMSCLUS sistemindeki derslere ancak @ostimteknik.edu.tr uzantılı kurumsal e-posta adresi sahipleri erişebileceğinden üniversiteye yeni katılan tam ya da yarı zamanlı (ders saati ücretli) öğretim elemanlarının kurumsal e-posta adreslerinin oluşturulmuş ve aktif olması gerekir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "E-posta alma ve açılma işlemi Bilgi Yönetimi Daire Başkanlığı tarafından gerçekleştirilmekte olup ders saati ücretli öğretim elemanları dahil olmak üzere kurumsal e- posta alınmasıyla ilgili süreç İnsan Kaynakları Daire Başkanlığı tarafından başlatılmaktadır. Bu süreç Bölüm Başkanlıkları tarafından takip, İlgili Birim Koordinatörleri tarafından kontrol edilmelidir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kuruma yeni başlayan tam ve yarı zamanlı akademik personel ile ders saati ücretli öğretim elemanlarının OBS kayıtları Öğrenci İşleri Daire Başkanlığı tarafından gerçekleştirilmektedir. Öğrenci İşleri Daire Başkanlığı, söz konusu akademik personel ile öğretim elemanlarının OBS kayıtlarını, birincil e-posta adresleri, Bilgi Yönetimi Daire Başkanlığınca oluşturulan kurumsal adres olacak şekilde yapmalıdır. Aksi takdirde o öğretim elemanı tarafından yürütülen dersler ÖYS’ye aktarılamamaktadır. Öğretim elemanlarının OBS’ye bu şekilde kaydedilme süreci Bölüm Başkanlıkları tarafından takip, İlgili Birim Koordinatörleri tarafından kontrol edilmelidir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencilerin, OBS üzerinde açılan, yürütücüsü atanan ve e-posta tanımlaması yapılan derslere akademik takvimde öngörülen tarihlerde kaydolması ve söz konusu kayıtların öğrenci danışmanlarınca onaylanmasının ardından Merkez Uzman Personeli, Ekle-Bırak süresi sonuna kadar, belli bir bilgisayar kodunu günlük olarak çalıştırarak ÖYS’ye aktarılacak dosyaları oluşturur ve bu dosyaları tek tek sisteme yükler. Böylece OBS’de resmi olarak açılmış olan dersler, yürütücü ve öğrenci kayıtlarıyla birlikte ÖYS’ye aktarılmış olur."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ekle-Bırak süresi bittikten sonra Merkez Uzman Personeli OBS ile ÖYS arasındaki veri paylaşımını o dönem için son kez gerçekleştirir. Bu aşamadan sonra OBS’de yapılan değişikliklerin ÖYS’ye aktarılması İlgili Birim Koordinatörleri ile İlgili Birim Asistan/Destek Personeli tarafından sağlanır ve takip edilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diğer Birim ve Merkezlerin OTUZEM Öğrenim Yönetim Sisteminden istifade ile kurs, ders ve sertifika programları açmaları şu aşamalardan oluşur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgili birim veya merkez, faaliyet için gerekli onayları Senatodan alır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili birim veya merkez, Senatoda onaylanan kurs ve programlar için bir Birim Koordinatörü belirlenir ve OTUZEM Müdürlüğüne bildirir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "OTUZEM Müdürlüğü, belirlenen birim yetkilisine ÖYS üzerinde gerekli yetkileri verir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yetkilendirilen personel kurs veya faaliyet kapsamında açılacak dersleri, derslerin öğretim elemanlarını ve derslere katılacak öğrencilerin sisteme kaydını gerçekleştirir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ders materyallerinin yüklenmesi İlgili Birim Koordinatörü tarafından yapılabileceği gibi ders veya kursu verecek uzman tarafından da gerçekleştirilebilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "İlgili birim veya merkez, kurs veya faaliyet bitiminde İlgili Birim Koordinatörüne verilen yetkilerin iptali takip eder ve OTUZEM Müdürlüğü ile koordinasyon içinde iptal işlemlerinin gerçekleştirilmesi sağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Uzaktan Eğitim Programlarının ve Derslerinin Oluşturulması ve Açılması",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Derslerin yürütülmesi",
+   "tam_metin": "(1) Uzaktan eğitim yöntemiyle verilen derslerin yürütülmesi esnasında aşağıdaki hususlara dikkat edilmelidir:\n(1) Uzaktan eğitimle yürütülen diploma programlarında veya Senato onayı ile uzaktan verilen derslerde her ders ya da ders şubesinde öğrenci sayısı ön lisans programında 200, lisans programında 150, yüksek lisans programında ise 50 öğrenci ile sınırlıdır. Bu sınırlar aşıldığında birden fazla şube açılabilir ancak bir öğretim elemanı en fazla iki şubeye atanabilir.\n(2) Her dönem, uzaktan öğretim yöntemi ile verilecek derslere ait bilgiler, Senato onayı sonrası OBS’de veya İlgili Birimin web sayfasında ilan edilir.\n(3) Ders senkron eğitim şeklinde yürütülecekse, dönem başında belirlenen gün ve saatte her hafta öğretim elemanı ve öğrencilerin eşzamanlı olarak katıldıkları sanal sınıflarda yapılır.\n(4) Senkron eğitim sürecinde verilen dersler gerekli görülürse öğretim elemanı tarafından https://ostimteknikuniversitesi.sharepoint.com/ adresinin ilgili bölümüne kaydedilebilir ve ÖYS üzerinden öğrencilerin erişimine açılabilir. Senkron eğitim kayıtları kurumun “share point” adresinin izin verdiği süre boyunca erişilebilir durumda tutulur.\n(5) Asenkron dersler için öğretim elemanları ihtiyaç duyulan ders materyallerini ÖYS’ye yüklerler ve eş zamanlı katılıma ihtiyaç duyulmaksızın yürütürler.\n(6) Her dönem sonunda uzaktan öğretim yoluyla verilen derslerin arşivi, dersin yürütücüsü tarafından yüz yüze gerçekleştirilen derslerin fiziksel arşivi gibi hazırlanarak ilgili akademik birimin fiziksel arşivine teslim edilir. Uzaktan öğretim yoluyla verilen dersler ile ÖYS’nin yüz yüze eğitimde kullanılmasıyla oluşan kayıtların dijital arşivi Merkez Uzman Personeli tarafından LMSCLUS’ta tutulur.\n(7) Uzaktan eğitim, yüz yüze ders ve uygulamalarla da desteklenebilir. Ders harmanlanmış öğretim yöntemi ile verilmek istendiğinde, kuramsal ve uygulama saatlerinin ne kadarının uzaktan öğretim teknolojileri ile yürütüleceğine, harmanlanmış eğitimin yüz yüze olan kısmının hangi dershanelerde yürütüleceğine ilgili birimin kurul kararı ve önerisiyle Senato karar verir.\n(8) Öğretim elemanları tarafından ders materyali olarak kullanılacak olan video, ses dosyası, resim, ders notu, makale, kitap veya kitap bölümü gibi eserlerde, Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine uyulması, bu konuda gereken özenin gösterilmesi, etik ve yasal sorunlara yol açmamak için gerekli tedbirlerin alınması gerekir. Öğretim elemanları, aksi durumda doğabilecek her türlü hukuki, idari ve cezai sorumluluğu kabul etmiş sayılır.\n(9) Öğrenciler tarafından dersin video ve ses kayıtları ile diğer ders materyalleri Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine aykırı olarak içerik/materyal üreticisi ve kurumun rızası ve onayı olmadan kopyalanamaz, başka ortamlarda paylaşılamaz. Aksi durumda doğabilecek her türlü hukuki, idari ve cezai sorumluluk öğrenciye aittir.\n(10) Uzaktan öğretim yöntemiyle verilen tüm derslerde öğretim elemanları hazırladıkları ders materyallerini (canlı ders kayıtlarının haricinde, yazılı ve görsel ders notlarını) ÖYS’ye yüklemelidir. Bu materyallerin içeriğinden öğretim elemanı sorumludur.\n(11) Öğretim elemanları, dersin yürütülmesi kapsamında öğrencilerle ÖYS üzerinden iletişim kurmalı ve tüm dosya paylaşımları, notlandırma, yazışmalar, duyurular vb. bu sistem üzerinden yürütülmelidir. ÖYS, uzaktan eğitimin dezavantajlarını ortadan kaldırmak amacıyla öğrencilerle iletişim bağlamında aktif olarak kullanılmalıdır.\n(12) Öğretim elemanları ve öğrencilerin ÖYS’yi etkin bir şekilde kullanabilmeleri için gerekli rehberler Merkez tarafından hazırlanır, yayınlanır ve tüm koordinatör, destek personeli ve kullanıcılar için gerekli eğitimler planlanır.\n(13) Söz konusu eğitimlerin yürütülmesiyle ilgili süreçler Merkezin bağlı bulunduğu Rektör Yardımcılığı tarafından denetlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uzaktan eğitim yöntemiyle verilen derslerin yürütülmesi esnasında aşağıdaki hususlara dikkat edilmelidir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": "Uzaktan eğitimle yürütülen diploma programlarında veya Senato onayı ile uzaktan verilen derslerde her ders ya da ders şubesinde öğrenci sayısı ön lisans programında 200, lisans programında 150, yüksek lisans programında ise 50 öğrenci ile sınırlıdır. Bu sınırlar aşıldığında birden fazla şube açılabilir ancak bir öğretim elemanı en fazla iki şubeye atanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Her dönem, uzaktan öğretim yöntemi ile verilecek derslere ait bilgiler, Senato onayı sonrası OBS’de veya İlgili Birimin web sayfasında ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ders senkron eğitim şeklinde yürütülecekse, dönem başında belirlenen gün ve saatte her hafta öğretim elemanı ve öğrencilerin eşzamanlı olarak katıldıkları sanal sınıflarda yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Senkron eğitim sürecinde verilen dersler gerekli görülürse öğretim elemanı tarafından https://ostimteknikuniversitesi.sharepoint.com/ adresinin ilgili bölümüne kaydedilebilir ve ÖYS üzerinden öğrencilerin erişimine açılabilir. Senkron eğitim kayıtları kurumun “share point” adresinin izin verdiği süre boyunca erişilebilir durumda tutulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Asenkron dersler için öğretim elemanları ihtiyaç duyulan ders materyallerini ÖYS’ye yüklerler ve eş zamanlı katılıma ihtiyaç duyulmaksızın yürütürler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Her dönem sonunda uzaktan öğretim yoluyla verilen derslerin arşivi, dersin yürütücüsü tarafından yüz yüze gerçekleştirilen derslerin fiziksel arşivi gibi hazırlanarak ilgili akademik birimin fiziksel arşivine teslim edilir. Uzaktan öğretim yoluyla verilen dersler ile ÖYS’nin yüz yüze eğitimde kullanılmasıyla oluşan kayıtların dijital arşivi Merkez Uzman Personeli tarafından LMSCLUS’ta tutulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Uzaktan eğitim, yüz yüze ders ve uygulamalarla da desteklenebilir. Ders harmanlanmış öğretim yöntemi ile verilmek istendiğinde, kuramsal ve uygulama saatlerinin ne kadarının uzaktan öğretim teknolojileri ile yürütüleceğine, harmanlanmış eğitimin yüz yüze olan kısmının hangi dershanelerde yürütüleceğine ilgili birimin kurul kararı ve önerisiyle Senato karar verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Öğretim elemanları tarafından ders materyali olarak kullanılacak olan video, ses dosyası, resim, ders notu, makale, kitap veya kitap bölümü gibi eserlerde, Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine uyulması, bu konuda gereken özenin gösterilmesi, etik ve yasal sorunlara yol açmamak için gerekli tedbirlerin alınması gerekir. Öğretim elemanları, aksi durumda doğabilecek her türlü hukuki, idari ve cezai sorumluluğu kabul etmiş sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Öğrenciler tarafından dersin video ve ses kayıtları ile diğer ders materyalleri Fikir ve Sanat Eserleri Kanunu, Kişisel Verilerin Korunması Kanunu ve ilgili diğer mevzuat hükümlerine aykırı olarak içerik/materyal üreticisi ve kurumun rızası ve onayı olmadan kopyalanamaz, başka ortamlarda paylaşılamaz. Aksi durumda doğabilecek her türlü hukuki, idari ve cezai sorumluluk öğrenciye aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Uzaktan öğretim yöntemiyle verilen tüm derslerde öğretim elemanları hazırladıkları ders materyallerini (canlı ders kayıtlarının haricinde, yazılı ve görsel ders notlarını) ÖYS’ye yüklemelidir. Bu materyallerin içeriğinden öğretim elemanı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Öğretim elemanları, dersin yürütülmesi kapsamında öğrencilerle ÖYS üzerinden iletişim kurmalı ve tüm dosya paylaşımları, notlandırma, yazışmalar, duyurular vb. bu sistem üzerinden yürütülmelidir. ÖYS, uzaktan eğitimin dezavantajlarını ortadan kaldırmak amacıyla öğrencilerle iletişim bağlamında aktif olarak kullanılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Öğretim elemanları ve öğrencilerin ÖYS’yi etkin bir şekilde kullanabilmeleri için gerekli rehberler Merkez tarafından hazırlanır, yayınlanır ve tüm koordinatör, destek personeli ve kullanıcılar için gerekli eğitimler planlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Söz konusu eğitimlerin yürütülmesiyle ilgili süreçler Merkezin bağlı bulunduğu Rektör Yardımcılığı tarafından denetlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Uzaktan Eğitim Programlarının ve Derslerinin Oluşturulması ve Açılması",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Devam zorunluluğu",
+   "tam_metin": "(1) Uzaktan öğretim programlarına kayıtlı öğrencilerin derslerde devam gerektiren faaliyetlerini, öğretimi sürdüren ilgili birim kurulları belirler ve dönem başlamadan önce ders izlence sayfalarından duyururlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uzaktan öğretim programlarına kayıtlı öğrencilerin derslerde devam gerektiren faaliyetlerini, öğretimi sürdüren ilgili birim kurulları belirler ve dönem başlamadan önce ders izlence sayfalarından duyururlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Uzaktan Eğitim Programlarının ve Derslerinin Oluşturulması ve Açılması",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Ölçme değerlendirme",
+   "tam_metin": "(1) Uzaktan öğretim programlarında yürütülen dersler ile Senato kararı ile uzaktan yürütülen derslere ilişkin ölçme değerlendirme faaliyetleri, yüz yüze ve gözetimli olarak, yükseköğretim kurumlarının senatolarınca onaylanan müfredat programı uyarınca belirlenen ölçme değerlendirme yöntemleri (ödev, proje, uygulama, yazılı, sözlü vb.) kullanılarak veya merkezi bir sınav şeklinde gerçekleştirilebilir.\n(2) Ara sınavlar, dönem sonu sınavları ile bütünleme sınavlarının basılı evrak ya da elektronik ortamlarda yüz yüze ve gözetimli olarak yapılması esastır. Bu sınavların nerede ve ne şekilde yapılacağı ile temel olarak belirlenen sınavlara ek olarak sözlü sınav, performans, proje, tez ve portfolyo gibi ölçme değerlendirme yöntemlerinden hangilerinin uygulanacağına, öğretimi sürdüren ilgili birimin önerisi üzerine Senato karar verilir.\n(3) Performans, proje, ödev, tez ve portfolyo gibi sürece yayılmış değerlendirmelerin genel başarıya etkisi, uzaktan öğretimde %40’tan fazla olamaz. Uzaktan öğretim programları müfredatında yer alan derslere ilişkin ölçme değerlendirmeyle ilgili usuller, yeni kaydolan öğrenciler için tercih aşamasından önce ilan edilir.\n(4) Eğitimde Ölçme ve Değerlendirme Uygulamaları: LMSCLUS’da yürütülebilen ölçme ve değerlendirme uygulamaları gerek formatif (biçimlendirici) gerekse summatif (toplama yönelik) değerlendirmeleri destekler. Bu kapsamda kullanılabilecek uygulamalar şunlardır:\na) Sınav (Quiz) Modülü: Çoktan seçmeli, doğru-yanlış, kısa yanıt, eşleştirme, boşluk doldurma gibi birçok soru tipi içerir. Otomatik puanlama ve geri bildirim sağlar. Zaman sınırlaması, rasgele soru seçimi, deneme sayısı, negatif puanlama gibi gelişmiş seçenekler mevcuttur. Soru bankası ile aynı sorular farklı sınavlarda tekrar kullanılabilir.\nb) Ödev (Assignment) Modülü: Öğrenciler dosya yükleyerek veya çevrimiçi metin yazarak ödev teslim eder. Eğitmen, yorum yapabilir, not verebilir, dereceli puanlama (rubric) veya ölçüt listesi (marking guide) kullanabilir. Teslim tarihi, gecikme cezası ve tekrar teslim gibi seçenekler vardır.\nc) Not Defteri (Gradebook): Tüm değerlendirme türlerinin sonuçlarını merkezi olarak gösterir. Kategori ve ağırlıklandırma ile not hesaplamaları yapılabilir. Her öğrenci kendi notunu görebilir.\nç) Dereceli Puanlama (Rubric) ve Ölçüt Listesi: Özellikle ödev değerlendirmelerinde kullanılır. Öğrencilere şeffaf değerlendirme ölçütleri sunar. Eğitmenin değerlendirme sürecini kolaylaştırır.\nd) Forum ve Geri Bildirim Modülleri: Tartışma forumları biçimlendirici değerlendirme amacıyla kullanılabilir. Feedback modülü ile anketler veya yansıma formları oluşturulabilir.\ne) Eşler Arası Değerlendirme (Workshop Modülü): Öğrenciler birbirlerinin çalışmalarını değerlendirir. Hem öğrencinin kendi çalışması hem de değerlendirme kalitesi puanlanabilir.\nf) İzleme ve Tamamlama Takibi: Öğrencilerin etkinlikleri ne zaman ve nasıl tamamladıkları izlenebilir. Koşullu erişim ile belirli görevleri tamamlamadan ilerleme engellenebilir.\n(5) Sınavların OTUZEM Öğrenim Yönetim Sistemi üzerinde oluşturulması, sınav planlamaları, notların OBS sistemine aktarılması, girilmesi, başarı değerlendirmesi, itiraz, değişiklik vb. işlemler dersi veren öğretim elemanı tarafından örgün öğretimdeki esaslara göre yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uzaktan öğretim programlarında yürütülen dersler ile Senato kararı ile uzaktan yürütülen derslere ilişkin ölçme değerlendirme faaliyetleri, yüz yüze ve gözetimli olarak, yükseköğretim kurumlarının senatolarınca onaylanan müfredat programı uyarınca belirlenen ölçme değerlendirme yöntemleri (ödev, proje, uygulama, yazılı, sözlü vb.) kullanılarak veya merkezi bir sınav şeklinde gerçekleştirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ara sınavlar, dönem sonu sınavları ile bütünleme sınavlarının basılı evrak ya da elektronik ortamlarda yüz yüze ve gözetimli olarak yapılması esastır. Bu sınavların nerede ve ne şekilde yapılacağı ile temel olarak belirlenen sınavlara ek olarak sözlü sınav, performans, proje, tez ve portfolyo gibi ölçme değerlendirme yöntemlerinden hangilerinin uygulanacağına, öğretimi sürdüren ilgili birimin önerisi üzerine Senato karar verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Performans, proje, ödev, tez ve portfolyo gibi sürece yayılmış değerlendirmelerin genel başarıya etkisi, uzaktan öğretimde %40’tan fazla olamaz. Uzaktan öğretim programları müfredatında yer alan derslere ilişkin ölçme değerlendirmeyle ilgili usuller, yeni kaydolan öğrenciler için tercih aşamasından önce ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Eğitimde Ölçme ve Değerlendirme Uygulamaları: LMSCLUS’da yürütülebilen ölçme ve değerlendirme uygulamaları gerek formatif (biçimlendirici) gerekse summatif (toplama yönelik) değerlendirmeleri destekler. Bu kapsamda kullanılabilecek uygulamalar şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sınav (Quiz) Modülü: Çoktan seçmeli, doğru-yanlış, kısa yanıt, eşleştirme, boşluk doldurma gibi birçok soru tipi içerir. Otomatik puanlama ve geri bildirim sağlar. Zaman sınırlaması, rasgele soru seçimi, deneme sayısı, negatif puanlama gibi gelişmiş seçenekler mevcuttur. Soru bankası ile aynı sorular farklı sınavlarda tekrar kullanılabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ödev (Assignment) Modülü: Öğrenciler dosya yükleyerek veya çevrimiçi metin yazarak ödev teslim eder. Eğitmen, yorum yapabilir, not verebilir, dereceli puanlama (rubric) veya ölçüt listesi (marking guide) kullanabilir. Teslim tarihi, gecikme cezası ve tekrar teslim gibi seçenekler vardır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Not Defteri (Gradebook): Tüm değerlendirme türlerinin sonuçlarını merkezi olarak gösterir. Kategori ve ağırlıklandırma ile not hesaplamaları yapılabilir. Her öğrenci kendi notunu görebilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dereceli Puanlama (Rubric) ve Ölçüt Listesi: Özellikle ödev değerlendirmelerinde kullanılır. Öğrencilere şeffaf değerlendirme ölçütleri sunar. Eğitmenin değerlendirme sürecini kolaylaştırır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Forum ve Geri Bildirim Modülleri: Tartışma forumları biçimlendirici değerlendirme amacıyla kullanılabilir. Feedback modülü ile anketler veya yansıma formları oluşturulabilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Eşler Arası Değerlendirme (Workshop Modülü): Öğrenciler birbirlerinin çalışmalarını değerlendirir. Hem öğrencinin kendi çalışması hem de değerlendirme kalitesi puanlanabilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "İzleme ve Tamamlama Takibi: Öğrencilerin etkinlikleri ne zaman ve nasıl tamamladıkları izlenebilir. Koşullu erişim ile belirli görevleri tamamlamadan ilerleme engellenebilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Sınavların OTUZEM Öğrenim Yönetim Sistemi üzerinde oluşturulması, sınav planlamaları, notların OBS sistemine aktarılması, girilmesi, başarı değerlendirmesi, itiraz, değişiklik vb. işlemler dersi veren öğretim elemanı tarafından örgün öğretimdeki esaslara göre yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Uzaktan Eğitim ile İlgili Mali Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Öğrenim ve materyal ücretleri, bütçeleştirme işlemleri, ek ders ücreti diğer ödemeler",
+   "tam_metin": "(1) Uzaktan eğitim diploma programları kapsamında öğrenim ücretleri Mütevelli Heyeti tarafından belirlenen esaslara göre uygulanır.\n(2) Uzaktan eğitim diploma programlarından elde edilen gelirlerin, Rektörün teklifi ve Mütevelli Heyetin onayıyla belirlenen yüzdesi OTUZEM bütçesine gelir olarak kaydedilir ve teknolojik altyapıyı geliştirmek amacıyla mal ve hizmet alımlarında kullanılır.\n(3) “Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslarının” 6. maddesinin (c) fıkrasına göre; her yarıyılda eğitim-öğretim dönemi başlamadan en geç dört hafta önce üniversite senatosu tarafından uygun görülmesi ve Yükseköğretim Kurulu’na bildirilmesi halinde örgün öğretim programlarındaki derslerin en fazla %30’u uzaktan öğretim yoluyla verilebilir ibaresi doğrultusunda uygulanacak uzaktan eğitim dersleri kapsamında öğrencilerin kayıt olduğu programlardan (yaz okulunda açılsa dahi) alınan ücretlerden herhangi bir gelir aktarımı yapılmaz, OTUZEM bütçesine gelir olarak kaydedilmez.\n(4) OTUZEM Öğretim Yönetimi Sisteminin Diğer Birim ve Merkezler tarafından kullanımı dahilinde elde edilen gelirlerin, Rektörün teklifi ve Mütevelli Heyetin onayıyla belirlenen yüzdesi OTUZEM bütçesine gelir olarak kaydedilir ve teknolojik altyapıyı geliştirmek amacıyla, mal ve hizmet alımlarında kullanılır.\n(5) Uzaktan eğitim programlarında Diğer Birim ve Merkezlere uygulanacak materyal ve hizmet ücretleri her yıl maliyet esaslı olarak tespit edilerek, Merkez Yönetim Kurulu Kararı ile Rektörlük ve Mütevelli Heyet onayına sunulur; onaylanan ücretler ilan edilerek uygulanır.\n(6) Uzaktan öğretim diploma programlarında görev alan veya Senato kararı ile uzaktan verilmesine karar verilen dersleri yürüten öğretim elemanlarına yapılacak ek ders ücreti ödemeleri OSTİM Teknik Üniversitesi Ders Yükü Tespiti ve Ek Ders Ücreti Yönergesinde belirlenen esaslara göre yapılır.\n(7) Uzaktan öğretimin yürütülmesine fiilen katkıda bulunan öğretim elemanlarına yapılacak diğer ödemeler Rektörlük ve Mütevelli Heyet onayı ile Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslarda yer alan ilgili cetvellere göre hesaplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uzaktan eğitim diploma programları kapsamında öğrenim ücretleri Mütevelli Heyeti tarafından belirlenen esaslara göre uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Uzaktan eğitim diploma programlarından elde edilen gelirlerin, Rektörün teklifi ve Mütevelli Heyetin onayıyla belirlenen yüzdesi OTUZEM bütçesine gelir olarak kaydedilir ve teknolojik altyapıyı geliştirmek amacıyla mal ve hizmet alımlarında kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "“Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslarının” 6. maddesinin (c) fıkrasına göre; her yarıyılda eğitim-öğretim dönemi başlamadan en geç dört hafta önce üniversite senatosu tarafından uygun görülmesi ve Yükseköğretim Kurulu’na bildirilmesi halinde örgün öğretim programlarındaki derslerin en fazla %30’u uzaktan öğretim yoluyla verilebilir ibaresi doğrultusunda uygulanacak uzaktan eğitim dersleri kapsamında öğrencilerin kayıt olduğu programlardan (yaz okulunda açılsa dahi) alınan ücretlerden herhangi bir gelir aktarımı yapılmaz, OTUZEM bütçesine gelir olarak kaydedilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "OTUZEM Öğretim Yönetimi Sisteminin Diğer Birim ve Merkezler tarafından kullanımı dahilinde elde edilen gelirlerin, Rektörün teklifi ve Mütevelli Heyetin onayıyla belirlenen yüzdesi OTUZEM bütçesine gelir olarak kaydedilir ve teknolojik altyapıyı geliştirmek amacıyla, mal ve hizmet alımlarında kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Uzaktan eğitim programlarında Diğer Birim ve Merkezlere uygulanacak materyal ve hizmet ücretleri her yıl maliyet esaslı olarak tespit edilerek, Merkez Yönetim Kurulu Kararı ile Rektörlük ve Mütevelli Heyet onayına sunulur; onaylanan ücretler ilan edilerek uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Uzaktan öğretim diploma programlarında görev alan veya Senato kararı ile uzaktan verilmesine karar verilen dersleri yürüten öğretim elemanlarına yapılacak ek ders ücreti ödemeleri OSTİM Teknik Üniversitesi Ders Yükü Tespiti ve Ek Ders Ücreti Yönergesinde belirlenen esaslara göre yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Uzaktan öğretimin yürütülmesine fiilen katkıda bulunan öğretim elemanlarına yapılacak diğer ödemeler Rektörlük ve Mütevelli Heyet onayı ile Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslarda yer alan ilgili cetvellere göre hesaplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m14",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Diğer hususlar",
+   "tam_metin": "(1) Bu yönergede yer almayan diğer hususlarla ilgili olarak Yükseköğretim Genel Kurulu’nun 19.06.2014 tarihli kararıyla yürürlüğe giren Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar ile diğer mevzuat hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede yer almayan diğer hususlarla ilgili olarak Yükseköğretim Genel Kurulu’nun 19.06.2014 tarihli kararıyla yürürlüğe giren Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar ile diğer mevzuat hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m15",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:uzaktan_egitim_uygulama_ve_arastirma_merkezi_2_m16",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 27.08.2025 156 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 28.08.2025 89"
+}

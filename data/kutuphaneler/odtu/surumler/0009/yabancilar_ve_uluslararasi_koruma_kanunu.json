@@ -1,0 +1,46 @@
+{
+ "mevzuat_id": "mevzuat:yabancilar_ve_uluslararasi_koruma_kanunu",
+ "ad": "Yabancılar ve Uluslararası Koruma Kanunu Uygulama Yönetmeliği",
+ "kisa_ad": "Yabancılar ve Uluslararası Koruma Kanunu Uygulama Yönetmeliği",
+ "madde_prefix": "yabancilar_ve_uluslararasi_koruma_kanunu",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Yabancılar ve Uluslararası Koruma Kanunu Uygulama Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yabancilar_ve_uluslararasi_koruma_kanunu_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; yabancıların Türkiye’ye girişleri, Türkiye’de kalışları ve Türkiye’den çıkışları ile Türkiye’den koruma talep eden yabancılara sağlanacak korumanın kapsamına ve uygulanmasına ilişkin usul ve esasları düzenlemektir.\n(2) Bu Yönetmelik; 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu çerçevesinde yabancılarla ilgili iş ve işlemler ile sınırlarda, sınır kapılarında ya da Türkiye içinde yabancıların Türkiye’den münferit koruma talepleri üzerine sağlanacak uluslararası korumanın uygulanmasına ilişkin usul ve esasları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; yabancıların Türkiye’ye girişleri, Türkiye’de kalışları ve Türkiye’den çıkışları ile Türkiye’den koruma talep eden yabancılara sağlanacak korumanın kapsamına ve uygulanmasına ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmelik; 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu çerçevesinde yabancılarla ilgili iş ve işlemler ile sınırlarda, sınır kapılarında ya da Türkiye içinde yabancıların Türkiye’den münferit koruma talepleri üzerine sağlanacak uluslararası korumanın uygulanmasına ilişkin usul ve esasları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yabancilar_ve_uluslararasi_koruma_kanunu_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanununun 121 inci maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanununun 121 inci maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "mevzuat_id": "mevzuat:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari",
+ "ad": "ODTÜ Sosyal Bilimler Enstitüsü Uygulama Esasları",
+ "kisa_ad": "Sosyal Bilimler Enstitüsü Uygulama Esasları",
+ "madde_prefix": "odtu_sosyal_bilimler_enstitusu_uygulama_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "096 Sosyal Bilimler Enstitüsü Uygulama Esasları (içindekiler hariç).txt",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "SOSYAL BİLİMLER ENSTİTÜSÜ UYGULAMA ESASLARI",
+   "tam_metin": "(1) Tezli/Tezsiz Yüksek Lisans Programlarında Ders Saydırma İşlemi;\na) Aşağıda belirtilen statüde alınan dersler, öğrencinin kayıtlı olduğu programına saydırılabilir: Lisans eğitimi sırasında “Not Included” statüsünde alınan dersler, Bilimsel Hazırlık Programında “Not Included” statüsünde alınan dersler, Daha önce ODTÜ’de bir yüksek lisans programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Yurt içi (ODTÜ hariç) veya yurt dışında bir yüksek lisans programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Özel öğrenci statüsünde alınan dersler (Programa kayıtlı iken özel öğrenci statüsünde alınacak dersler için “yurt içi/yurt dışı yükseköğretim kurumlarından”; ders alınmadan önce Enstitü Yönetim Kurulu’nun onayı ile alınması şartı aranır).\nb) Saydırılan dersler programın ders yükünün yarısının bir eksiği olan ders sayısına denk geldiği koşulda, öğrencinin eğitim süresinden bir dönem eksiltilir. Bu ders sayısı tam bir sayıya denk gelmediğinde (örn. 4,5) bir üst tam sayıya yuvarlanır (örn. 5). Programın ders yükü, Tezli Yüksek Lisans Programlarında kredili derslerin toplamı hesaplanarak belirlenir. Tezsiz Yüksek Lisans Programlarında ise kredili ve kredisiz tüm derslerin toplamı hesaplanarak belirlenir.\nc) Saydırılan dersler, ilgili lisansüstü programın ders yükünün (Tezli Yüksek Lisans Programları için kredili derslerin toplamı, Tezsiz Yüksek Lisans Programları için ise kredili ve kredisiz derslerin toplamı) %50’sini geçemez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3).\nd) ODTÜ’den alınan ders/derslerin sayımı işlemi, ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 18. Maddesinin 3. Fıkrasında belirtilen %50 sınırına dahil değildir.\ne) Öğrencinin normal dönem içerisinde Üniversitelerarası Protokol kapsamında başka bir yükseköğretim kurumundan yüksek lisans veya doktora dersleri alabilmesi için, eşdeğer dersin ODTÜ lisansüstü programlarında bulunmaması ya da o dönem açılmamış olması koşulu aranır. Bu koşulu karşılayan ve Anabilim Dalı Başkanlığı’nın önerisi ve Enstitü Yönetim Kurulu tarafından onaylanan, en fazla 2 ders alınabilir ve bu dersler öğrencinin programına sayılabilir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3). Sayımı yapılan bu dersler için dönem eksiltmesi işlemi yapılmaz.\nf) Derece alınan bir programdan, kayıtlı olunan programa hiçbir şekilde ders sayımı yapılmaz (1. Maddenin “a” Fıkrasında belirtilen statüler hariç).\ng) Bilimsel Hazırlık Programına kayıtlı iken, ders saydırma işlemi yapılmaz.\nh) İkinci Öğretim Tezsiz Yüksek Lisans Programlarında ders saydırma işlemleri, İkinci Öğretim Tezsiz Yüksek Lisans Programları Yönergesinde belirtildiği şekilde uygulanır. 3",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezli/Tezsiz Yüksek Lisans Programlarında Ders Saydırma İşlemi;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Aşağıda belirtilen statüde alınan dersler, öğrencinin kayıtlı olduğu programına saydırılabilir: Lisans eğitimi sırasında “Not Included” statüsünde alınan dersler, Bilimsel Hazırlık Programında “Not Included” statüsünde alınan dersler, Daha önce ODTÜ’de bir yüksek lisans programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Yurt içi (ODTÜ hariç) veya yurt dışında bir yüksek lisans programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Özel öğrenci statüsünde alınan dersler (Programa kayıtlı iken özel öğrenci statüsünde alınacak dersler için “yurt içi/yurt dışı yükseköğretim kurumlarından”; ders alınmadan önce Enstitü Yönetim Kurulu’nun onayı ile alınması şartı aranır)."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Saydırılan dersler programın ders yükünün yarısının bir eksiği olan ders sayısına denk geldiği koşulda, öğrencinin eğitim süresinden bir dönem eksiltilir. Bu ders sayısı tam bir sayıya denk gelmediğinde (örn. 4,5) bir üst tam sayıya yuvarlanır (örn. 5). Programın ders yükü, Tezli Yüksek Lisans Programlarında kredili derslerin toplamı hesaplanarak belirlenir. Tezsiz Yüksek Lisans Programlarında ise kredili ve kredisiz tüm derslerin toplamı hesaplanarak belirlenir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Saydırılan dersler, ilgili lisansüstü programın ders yükünün (Tezli Yüksek Lisans Programları için kredili derslerin toplamı, Tezsiz Yüksek Lisans Programları için ise kredili ve kredisiz derslerin toplamı) %50’sini geçemez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3)."
+      },
+      {
+       "bent_no": "d",
+       "metin": "ODTÜ’den alınan ders/derslerin sayımı işlemi, ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 18. Maddesinin 3. Fıkrasında belirtilen %50 sınırına dahil değildir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrencinin normal dönem içerisinde Üniversitelerarası Protokol kapsamında başka bir yükseköğretim kurumundan yüksek lisans veya doktora dersleri alabilmesi için, eşdeğer dersin ODTÜ lisansüstü programlarında bulunmaması ya da o dönem açılmamış olması koşulu aranır. Bu koşulu karşılayan ve Anabilim Dalı Başkanlığı’nın önerisi ve Enstitü Yönetim Kurulu tarafından onaylanan, en fazla 2 ders alınabilir ve bu dersler öğrencinin programına sayılabilir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3). Sayımı yapılan bu dersler için dönem eksiltmesi işlemi yapılmaz."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Derece alınan bir programdan, kayıtlı olunan programa hiçbir şekilde ders sayımı yapılmaz (1. Maddenin “a” Fıkrasında belirtilen statüler hariç)."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilimsel Hazırlık Programına kayıtlı iken, ders saydırma işlemi yapılmaz."
+      },
+      {
+       "bent_no": "h",
+       "metin": "İkinci Öğretim Tezsiz Yüksek Lisans Programlarında ders saydırma işlemleri, İkinci Öğretim Tezsiz Yüksek Lisans Programları Yönergesinde belirtildiği şekilde uygulanır. 3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Lisans Sonrası Doktora Programlarında Ders Saydırma İşlemi",
+   "tam_metin": "(1) Lisans Sonrası Doktora Programlarında Ders Saydırma İşlemi;\na) Aşağıda belirtilen statüde alınan dersler, öğrencinin kayıtlı olduğu programına saydırılabilir: Bu programa başvurmadan önceki Lisans veya Yüksek Lisans eğitimi sırasında “Not Included” statüsünde alınan dersler, Bilimsel Hazırlık Programında “Not Included” statüsünde alınan dersler, Daha önce ODTÜ’de bir yüksek lisans veya doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Yurt içi (ODTÜ hariç) veya yurt dışında bir yüksek lisans veya doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Özel öğrenci statüsünde alınan dersler (Programa kayıtlı iken özel öğrenci statüsünde alınacak dersler için “yurt içi/yurt dışı yükseköğretim kurumlarından”; ders alınmadan önce Enstitü Yönetim Kurulu’nun onayı ile alınması şartı aranır).\nb) Saydırılan dersler programın ders yükünün yarısının bir eksiği olan ders sayısına denk geldiği koşulda, öğrencinin eğitim süresinden bir dönem eksiltilir. Bu ders sayısı tam bir sayıya denk gelmediğinde (örn. 4,5) bir üst tam sayıya yuvarlanır (örn. 5). Programın ders yükü, kredili derslerin toplamı hesaplanarak belirlenir.\nc) Saydırılan dersler, ilgili lisansüstü programın ders yükünün %50’sini geçemez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3).\nd) ODTÜ’den alınan ders/derslerin sayımının yapılması halinde, ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 18. Maddesinin 3. Fıkrasında belirtilen %50 sınırına dahil değildir.\ne) Öğrencinin normal dönem içerisinde Üniversitelerarası Protokol kapsamında başka bir yükseköğretim kurumundan yüksek lisans veya doktora dersleri alabilmesi için, eşdeğer dersin ODTÜ lisansüstü programlarında bulunmaması ya da o dönem açılmamış olması koşulu aranır. Bu koşulu karşılayan ve Anabilim Dalı Başkanlığı’nın önerisi ve Enstitü Yönetim Kurulu tarafından onaylanan, en fazla 4 ders alınabilir ve bu dersler öğrencinin programına sayılabilir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 40-5). Sayımı yapılan bu dersler için dönem eksiltmesi işlemi yapılmaz.\nf) Derece alınan bir programdan, kayıtlı olunan programa hiçbir şekilde ders sayımı yapılmaz (2. Maddenin “a” Fıkrasında belirtilen statüler hariç).\ng) Bilimsel Hazırlık Programına kayıtlı iken, ders saydırma işlemi yapılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisans Sonrası Doktora Programlarında Ders Saydırma İşlemi;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Aşağıda belirtilen statüde alınan dersler, öğrencinin kayıtlı olduğu programına saydırılabilir: Bu programa başvurmadan önceki Lisans veya Yüksek Lisans eğitimi sırasında “Not Included” statüsünde alınan dersler, Bilimsel Hazırlık Programında “Not Included” statüsünde alınan dersler, Daha önce ODTÜ’de bir yüksek lisans veya doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Yurt içi (ODTÜ hariç) veya yurt dışında bir yüksek lisans veya doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Özel öğrenci statüsünde alınan dersler (Programa kayıtlı iken özel öğrenci statüsünde alınacak dersler için “yurt içi/yurt dışı yükseköğretim kurumlarından”; ders alınmadan önce Enstitü Yönetim Kurulu’nun onayı ile alınması şartı aranır)."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Saydırılan dersler programın ders yükünün yarısının bir eksiği olan ders sayısına denk geldiği koşulda, öğrencinin eğitim süresinden bir dönem eksiltilir. Bu ders sayısı tam bir sayıya denk gelmediğinde (örn. 4,5) bir üst tam sayıya yuvarlanır (örn. 5). Programın ders yükü, kredili derslerin toplamı hesaplanarak belirlenir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Saydırılan dersler, ilgili lisansüstü programın ders yükünün %50’sini geçemez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3)."
+      },
+      {
+       "bent_no": "d",
+       "metin": "ODTÜ’den alınan ders/derslerin sayımının yapılması halinde, ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 18. Maddesinin 3. Fıkrasında belirtilen %50 sınırına dahil değildir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrencinin normal dönem içerisinde Üniversitelerarası Protokol kapsamında başka bir yükseköğretim kurumundan yüksek lisans veya doktora dersleri alabilmesi için, eşdeğer dersin ODTÜ lisansüstü programlarında bulunmaması ya da o dönem açılmamış olması koşulu aranır. Bu koşulu karşılayan ve Anabilim Dalı Başkanlığı’nın önerisi ve Enstitü Yönetim Kurulu tarafından onaylanan, en fazla 4 ders alınabilir ve bu dersler öğrencinin programına sayılabilir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 40-5). Sayımı yapılan bu dersler için dönem eksiltmesi işlemi yapılmaz."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Derece alınan bir programdan, kayıtlı olunan programa hiçbir şekilde ders sayımı yapılmaz (2. Maddenin “a” Fıkrasında belirtilen statüler hariç)."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilimsel Hazırlık Programına kayıtlı iken, ders saydırma işlemi yapılmaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Yüksek Lisans Sonrası Doktora Programlarında Ders Saydırma İşlemi",
+   "tam_metin": "(1) Yüksek Lisans Sonrası Doktora Programlarında Ders Saydırma İşlemi;\na) Aşağıda belirtilen statüde alınan dersler, öğrencinin kayıtlı olduğu programına saydırılabilir: Yüksek Lisans eğitimi sırasında “Not Included” statüsünde alınan dersler, Bilimsel Hazırlık Programında “Not Included” statüsünde alınan dersler, Daha önce ODTÜ’de bir doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, 4 Yurt içi (ODTÜ hariç) veya yurt dışında bir doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Özel öğrenci statüsünde alınan dersler (Programa kayıtlı iken özel öğrenci statüsünde alınacak dersler için “yurt içi/yurt dışı yükseköğretim kurumlarından”; ders alınmadan önce Enstitü Yönetim Kurulu’nun onayı ile alınması şartı aranır).\nb) Saydırılan dersler programın ders yükünün yarısının bir eksiği olan ders sayısına denk geldiği koşulda, öğrencinin eğitim süresinden bir dönem eksiltilir. Bu ders sayısı tam bir sayıya denk gelmediğinde (örn. 4,5) bir üst tam sayıya yuvarlanır (örn. 5). Programın ders yükü, kredili derslerin toplamı hesaplanarak belirlenir.\nc) Saydırılan dersler, ilgili lisansüstü programın ders yükünün %50’sini geçemez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3).\nd) ODTÜ’den alınan ders/derslerin sayımının yapılması halinde, ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 18. Maddesinin 3. Fıkrasında belirtilen %50 sınırına dahil değildir.\ne) Öğrencinin normal dönem içerisinde Üniversitelerarası Protokol kapsamında başka bir yükseköğretim kurumundan yüksek lisans veya doktora dersleri alabilmesi için, eşdeğer dersin ODTÜ lisansüstü programlarında bulunmaması ya da o dönem açılmamış olması koşulu aranır. Bu koşulu karşılayan ve Anabilim Dalı Başkanlığı’nın önerisi ve Enstitümüz Yönetim Kurulu tarafından onaylanan, en fazla 2 ders alınabilir ve bu dersler öğrencinin programına sayılabilir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 40-5). Sayımı yapılan bu dersler için dönem eksiltmesi işlemi yapılmaz.\nf) Derece alınan bir programdan, kayıtlı olunan programa hiçbir şekilde ders sayımı yapılmaz (3. Maddenin “a” Fıkrasında belirtilen statüler hariç).\ng) Bilimsel Hazırlık Programına kayıtlı iken, ders saydırma işlemi yapılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yüksek Lisans Sonrası Doktora Programlarında Ders Saydırma İşlemi;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Aşağıda belirtilen statüde alınan dersler, öğrencinin kayıtlı olduğu programına saydırılabilir: Yüksek Lisans eğitimi sırasında “Not Included” statüsünde alınan dersler, Bilimsel Hazırlık Programında “Not Included” statüsünde alınan dersler, Daha önce ODTÜ’de bir doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, 4 Yurt içi (ODTÜ hariç) veya yurt dışında bir doktora programını tamamlamadan ilişiğini kestirenlerin eski programından aldığı dersler, Özel öğrenci statüsünde alınan dersler (Programa kayıtlı iken özel öğrenci statüsünde alınacak dersler için “yurt içi/yurt dışı yükseköğretim kurumlarından”; ders alınmadan önce Enstitü Yönetim Kurulu’nun onayı ile alınması şartı aranır)."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Saydırılan dersler programın ders yükünün yarısının bir eksiği olan ders sayısına denk geldiği koşulda, öğrencinin eğitim süresinden bir dönem eksiltilir. Bu ders sayısı tam bir sayıya denk gelmediğinde (örn. 4,5) bir üst tam sayıya yuvarlanır (örn. 5). Programın ders yükü, kredili derslerin toplamı hesaplanarak belirlenir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Saydırılan dersler, ilgili lisansüstü programın ders yükünün %50’sini geçemez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 18-3)."
+      },
+      {
+       "bent_no": "d",
+       "metin": "ODTÜ’den alınan ders/derslerin sayımının yapılması halinde, ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 18. Maddesinin 3. Fıkrasında belirtilen %50 sınırına dahil değildir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrencinin normal dönem içerisinde Üniversitelerarası Protokol kapsamında başka bir yükseköğretim kurumundan yüksek lisans veya doktora dersleri alabilmesi için, eşdeğer dersin ODTÜ lisansüstü programlarında bulunmaması ya da o dönem açılmamış olması koşulu aranır. Bu koşulu karşılayan ve Anabilim Dalı Başkanlığı’nın önerisi ve Enstitümüz Yönetim Kurulu tarafından onaylanan, en fazla 2 ders alınabilir ve bu dersler öğrencinin programına sayılabilir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 40-5). Sayımı yapılan bu dersler için dönem eksiltmesi işlemi yapılmaz."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Derece alınan bir programdan, kayıtlı olunan programa hiçbir şekilde ders sayımı yapılmaz (3. Maddenin “a” Fıkrasında belirtilen statüler hariç)."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilimsel Hazırlık Programına kayıtlı iken, ders saydırma işlemi yapılmaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Statü Değişikliği ve Yerine Saydırma (Replacement) İşlemleri",
+   "tam_metin": "(1) Statü Değişikliği ve Yerine Saydırma (Replacement) İşlemleri;\na) Alınan tüm derslerin statüsü, kayıtlar sırasında bilgisayar ortamında belirtilmelidir. Eğer söz konusu işlem kayıtlar sırasında bilgisayar ortamında yapılmamışsa, öğrenci ilgili Anabilim Dalı Başkanlığı’na dilekçe ile en geç ilgili yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur ve söz konusu işlem Enstitü Yönetim Kurulu kararı ile yapılır. Bu süre sonunda gelen talepler gerekçesine göre değerlendirilir. Ancak “Not Included” olarak alınan derslerin statüsü, ilgili yarıyıla ait kayıt süreci bittikten sonra değiştirilmez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 19/1-b). “Not Included” olarak alınmayan derslerin statüsü ise, ilgili yarıyıla ait kayıt süreci bittikten sonra “Not Included” olarak değiştirilmez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 19/1-ç).\nb) Başarısız olunan veya notu yükseltilmek için alınan derslerin, bir başka dersin yerine saydırılması (replacement) işlemi öğrenciler tarafından, kayıtlar sırasında bilgisayar ortamında yapılmalıdır. Eğer söz konusu işlem kayıtlar sırasında bilgisayar ortamında yapılmamışsa, öğrenci ilgili Anabilim Dalı Başkanlığı’na dilekçe ile en geç ilgili yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur ve 5 söz konusu işlem Enstitü Yönetim Kurulu kararı ile yapılır. Bu süre sonunda gelen talepler gerekçesine göre değerlendirilir. Ancak, notu belli olan hiçbir ders başka bir dersin yerine (replacement) saydırılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Statü Değişikliği ve Yerine Saydırma (Replacement) İşlemleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Alınan tüm derslerin statüsü, kayıtlar sırasında bilgisayar ortamında belirtilmelidir. Eğer söz konusu işlem kayıtlar sırasında bilgisayar ortamında yapılmamışsa, öğrenci ilgili Anabilim Dalı Başkanlığı’na dilekçe ile en geç ilgili yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur ve söz konusu işlem Enstitü Yönetim Kurulu kararı ile yapılır. Bu süre sonunda gelen talepler gerekçesine göre değerlendirilir. Ancak “Not Included” olarak alınan derslerin statüsü, ilgili yarıyıla ait kayıt süreci bittikten sonra değiştirilmez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 19/1-b). “Not Included” olarak alınmayan derslerin statüsü ise, ilgili yarıyıla ait kayıt süreci bittikten sonra “Not Included” olarak değiştirilmez (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 19/1-ç)."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Başarısız olunan veya notu yükseltilmek için alınan derslerin, bir başka dersin yerine saydırılması (replacement) işlemi öğrenciler tarafından, kayıtlar sırasında bilgisayar ortamında yapılmalıdır. Eğer söz konusu işlem kayıtlar sırasında bilgisayar ortamında yapılmamışsa, öğrenci ilgili Anabilim Dalı Başkanlığı’na dilekçe ile en geç ilgili yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur ve 5 söz konusu işlem Enstitü Yönetim Kurulu kararı ile yapılır. Bu süre sonunda gelen talepler gerekçesine göre değerlendirilir. Ancak, notu belli olan hiçbir ders başka bir dersin yerine (replacement) saydırılamaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yüksek Lisans/Doktora Bilimsel Hazırlık Programı İşlemleri",
+   "tam_metin": "(1) Yüksek Lisans/Doktora Bilimsel Hazırlık Programı İşlemleri;\na) Yüksek Lisans/Doktora Programlarına Bilimsel Hazırlık Programı öğrencisi olarak kabul edilenlerin, Bilimsel Hazırlık Programı Kayıt Form’larının; öğrencilerin programlara kabul listeleriyle birlikte hazırlanarak Enstitümüze gönderilir ve sonrasında bu formlarda değişiklik yapılmaz (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 15-3). Öğrencinin alması gereken dersler belirlenirken eşdeğer nitelikteki dersler arasında tereddüt yaşanması durumunda veya dersin ilgili dönemde açılmama ihtimali gözetilerek, Bilimsel Hazırlık Programı Kayıt Formlarında öğrencinin alacağı dersler belirtilirken aynı satıra birbirinin muadili olabilecek ve eşit krediye sahip en fazla üç ders yazılabilir. Bu durumda öğrencinin Bilimsel Hazırlık Programı Kayıt Formu’nda aynı satırda belirtilen en fazla üç dersten birini alması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yüksek Lisans/Doktora Bilimsel Hazırlık Programı İşlemleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yüksek Lisans/Doktora Programlarına Bilimsel Hazırlık Programı öğrencisi olarak kabul edilenlerin, Bilimsel Hazırlık Programı Kayıt Form’larının; öğrencilerin programlara kabul listeleriyle birlikte hazırlanarak Enstitümüze gönderilir ve sonrasında bu formlarda değişiklik yapılmaz (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 15-3). Öğrencinin alması gereken dersler belirlenirken eşdeğer nitelikteki dersler arasında tereddüt yaşanması durumunda veya dersin ilgili dönemde açılmama ihtimali gözetilerek, Bilimsel Hazırlık Programı Kayıt Formlarında öğrencinin alacağı dersler belirtilirken aynı satıra birbirinin muadili olabilecek ve eşit krediye sahip en fazla üç ders yazılabilir. Bu durumda öğrencinin Bilimsel Hazırlık Programı Kayıt Formu’nda aynı satırda belirtilen en fazla üç dersten birini alması zorunludur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Lisansüstü Programlarda Dönem İzinleri; 1- Yeni Kabul Edilen…",
+   "tam_metin": "(1) Lisansüstü Programlarda Dönem İzinleri; 1- Yeni Kabul Edilen Öğrencilerin Dönem İzinleri\na) Doğrudan lisansüstü programa kabul alan ilk dönem öğrencilerine izin verilmez. Ancak, kamu görevine atananlar için; öğrencinin programa kabul tarihinden sonra ataması yapıldı ise bu talepler, gerekçelerin belgeleriyle sunulması şartıyla Enstitü Yönetim Kurulu tarafından değerlendirilir.\nb) Bilimsel Hazırlık Programı öğrencilerine “sağlık gerekçesi hariç” izin verilmez.\nc) Sağlık nedeni ile istenen izin taleplerinde, izin istenen dönemi kapsayan en az 35 günlük sağlık raporu sunulması gerekir (ODTÜ Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi Madde 12-3). 2- Yeni Kabul Edilmeyen Öğrencilerin Dönem İzinleri\na) ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 52. Maddesinin 1. Fıkrasında belirtilen en fazla dönem izni alabileceği süreyi kullanan öğrencilere “sağlık” haricinde izin verilmez.\nb) Bilimsel Hazırlık Programı öğrencilerine “sağlık gerekçesi hariç” izin verilmez.\nc) Tez savunma jürisine girip uzatma alan lisansüstü öğrencilere izin verilmez.\nd) Sağlık nedeni ile istenen izin taleplerinde, izin istenen dönemi kapsayan en az 35 günlük sağlık raporu sunulması gerekir (ODTÜ Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi Madde 12-3).\ne) Doktora programlarının aşağıda belirtilen aşamalarında “değişim programı” gerekçesiyle izin verilmez (ODTÜ Değişim Programları Yönergesi): Doktora Yeterlik Sınavına girmemiş veya ilk hakkına girip başarısız olan doktora öğrencileri için; Doktora Yeterlik Sınavı’na girilmesi gereken son yarıyılda Doktora Tez Önerisi Savunmasına girilmesi gereken son yarıyılda,\nf) Yüksek Lisans ve Doktora Programlarının azami sürelerinin son yarıyılında “değişim programı” gerekçesiyle izin verilmez (ODTÜ Değişim Programları Yönergesi). 6",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü Programlarda Dönem İzinleri; 1- Yeni Kabul Edilen Öğrencilerin Dönem İzinleri",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Doğrudan lisansüstü programa kabul alan ilk dönem öğrencilerine izin verilmez. Ancak, kamu görevine atananlar için; öğrencinin programa kabul tarihinden sonra ataması yapıldı ise bu talepler, gerekçelerin belgeleriyle sunulması şartıyla Enstitü Yönetim Kurulu tarafından değerlendirilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilimsel Hazırlık Programı öğrencilerine “sağlık gerekçesi hariç” izin verilmez."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sağlık nedeni ile istenen izin taleplerinde, izin istenen dönemi kapsayan en az 35 günlük sağlık raporu sunulması gerekir (ODTÜ Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi Madde 12-3). 2- Yeni Kabul Edilmeyen Öğrencilerin Dönem İzinleri"
+      },
+      {
+       "bent_no": "a",
+       "metin": "ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nin 52. Maddesinin 1. Fıkrasında belirtilen en fazla dönem izni alabileceği süreyi kullanan öğrencilere “sağlık” haricinde izin verilmez."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilimsel Hazırlık Programı öğrencilerine “sağlık gerekçesi hariç” izin verilmez."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Tez savunma jürisine girip uzatma alan lisansüstü öğrencilere izin verilmez."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Sağlık nedeni ile istenen izin taleplerinde, izin istenen dönemi kapsayan en az 35 günlük sağlık raporu sunulması gerekir (ODTÜ Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi Madde 12-3)."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Doktora programlarının aşağıda belirtilen aşamalarında “değişim programı” gerekçesiyle izin verilmez (ODTÜ Değişim Programları Yönergesi): Doktora Yeterlik Sınavına girmemiş veya ilk hakkına girip başarısız olan doktora öğrencileri için; Doktora Yeterlik Sınavı’na girilmesi gereken son yarıyılda Doktora Tez Önerisi Savunmasına girilmesi gereken son yarıyılda,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yüksek Lisans ve Doktora Programlarının azami sürelerinin son yarıyılında “değişim programı” gerekçesiyle izin verilmez (ODTÜ Değişim Programları Yönergesi). 6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Tez Danışman Atama/Değiştirme İşlemleri",
+   "tam_metin": "(1) Tez Danışman Atama/Değiştirme İşlemleri;\na) Dönem kayıtları sırasında tez danışman derslerinin eklenmesi zorunlu olduğundan, tez danışmanı atama ve değiştirme işlemleri kayıt sürecinden önce yapılmalıdır. Kayıt süreci bittikten sonra, dönem ortası veya dönemin bitimine yakın tez danışmanı değişikliği yapılmaz.\nb) Uzatma alınan jürilerde, jüri üye değişikliği yapılmaz (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 34-6/Madde 45-5). Jüri üyesi değişiklik talebi ancak, zorunlu hallerde (belgelenen sağlık veya uzun süreli yurt dışı görevlendirme durumlarında) tez danışmanının gerekçeli talebi ve Anabilim Dalı Başkanlığı’nın görüşü ile Enstitü Yönetim Kurulu tarafından değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tez Danışman Atama/Değiştirme İşlemleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Dönem kayıtları sırasında tez danışman derslerinin eklenmesi zorunlu olduğundan, tez danışmanı atama ve değiştirme işlemleri kayıt sürecinden önce yapılmalıdır. Kayıt süreci bittikten sonra, dönem ortası veya dönemin bitimine yakın tez danışmanı değişikliği yapılmaz."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Uzatma alınan jürilerde, jüri üye değişikliği yapılmaz (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 34-6/Madde 45-5). Jüri üyesi değişiklik talebi ancak, zorunlu hallerde (belgelenen sağlık veya uzun süreli yurt dışı görevlendirme durumlarında) tez danışmanının gerekçeli talebi ve Anabilim Dalı Başkanlığı’nın görüşü ile Enstitü Yönetim Kurulu tarafından değerlendirilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Doktora Programlarında Tez İzleme Komitesi Atama İşlemleri",
+   "tam_metin": "(1) Doktora Programlarında Tez İzleme Komitesi Atama İşlemleri;\na) Tez İzleme Komitesi Atama Formu; ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nde belirtilen sürede Enstitümüze gönderilmelidir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 43-1).",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktora Programlarında Tez İzleme Komitesi Atama İşlemleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tez İzleme Komitesi Atama Formu; ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği’nde belirtilen sürede Enstitümüze gönderilmelidir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 43-1)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Lisansüstü Öğrencilerin Sağlık Raporlarının Geçerliliği",
+   "tam_metin": "(1) Lisansüstü Öğrencilerin Sağlık Raporlarının Geçerliliği;\na) Sosyal Güvenlik Kurumu tarafından tanınan hastane ve sağlık kuruluşlarından alınan raporlar geçerlidir (ODTÜ Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi Madde 10-1). Öğrencilerin hastane ve sağlık kuruluşlarından almış oldukları tüm raporların ODTÜ Sağlık ve Rehberlik Merkezi (SRM) Başhekimliği’ne sunularak onay alınması zorunludur.\nb) Öğrencilerin 9. Maddenin “a” Fıkrasında tanımlanan sağlık raporlarına istinaden dönem izni talep etmeleri halinde; İlgili Anabilim Dalı Başkanlığı bu raporu ODTÜ SRM’nin görüş ve onayını almak üzere gönderir. ODTÜ SRM’nin onay ve görüş yazısı da öğrencinin izin talebine eklenerek Enstitü Yönetim Kurulu’na değerlendirilmek üzere gönderilir.\nc) Öğrencilerin sağlık raporlarına istinaden tez savunma jürisi tarihlerinin ertelenmesini talep etmeleri halinde; İlgili Anabilim Dalı Başkanlığı bu raporu ODTÜ SRM’nin onayını almak üzere gönderir. ODTÜ SRM’nin onayı alındıktan sonra öğrencinin tez savunma jürisi erteme talebi Enstitü Yönetim Kurulu’na değerlendirilmek üzere gönderilir.\nd) Sağlık raporuna istinaden öğrencinin azami eğitim süresi ve/veya tez jürisinde düzeltme kararı sonucu verilen uzatma süresi içinde kalan erteleme talepleri kabul edilir. Ancak, talep edilen jüri ertelemeleri azami eğitim süresini ve/veya tez jürisinde düzeltme kararı sonucu verilen uzatma süresini hiçbir şekilde aşamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü Öğrencilerin Sağlık Raporlarının Geçerliliği;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sosyal Güvenlik Kurumu tarafından tanınan hastane ve sağlık kuruluşlarından alınan raporlar geçerlidir (ODTÜ Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi Madde 10-1). Öğrencilerin hastane ve sağlık kuruluşlarından almış oldukları tüm raporların ODTÜ Sağlık ve Rehberlik Merkezi (SRM) Başhekimliği’ne sunularak onay alınması zorunludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencilerin 9. Maddenin “a” Fıkrasında tanımlanan sağlık raporlarına istinaden dönem izni talep etmeleri halinde; İlgili Anabilim Dalı Başkanlığı bu raporu ODTÜ SRM’nin görüş ve onayını almak üzere gönderir. ODTÜ SRM’nin onay ve görüş yazısı da öğrencinin izin talebine eklenerek Enstitü Yönetim Kurulu’na değerlendirilmek üzere gönderilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencilerin sağlık raporlarına istinaden tez savunma jürisi tarihlerinin ertelenmesini talep etmeleri halinde; İlgili Anabilim Dalı Başkanlığı bu raporu ODTÜ SRM’nin onayını almak üzere gönderir. ODTÜ SRM’nin onayı alındıktan sonra öğrencinin tez savunma jürisi erteme talebi Enstitü Yönetim Kurulu’na değerlendirilmek üzere gönderilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Sağlık raporuna istinaden öğrencinin azami eğitim süresi ve/veya tez jürisinde düzeltme kararı sonucu verilen uzatma süresi içinde kalan erteleme talepleri kabul edilir. Ancak, talep edilen jüri ertelemeleri azami eğitim süresini ve/veya tez jürisinde düzeltme kararı sonucu verilen uzatma süresini hiçbir şekilde aşamaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Lisansüstü Öğrencilerin Geç Kayıt Talepleri",
+   "tam_metin": "(1) Lisansüstü Öğrencilerin Geç Kayıt Talepleri;\na) Öğrenciler her yarıyıl, akademik takvimde ilan edilen etkileşimli kayıt tarihlerinde kayıtlarını yenilemekle yükümlüdür (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 20-1). Program süresi veya azami süresi içinde kayıtsız duruma düşen öğrencilerden yarıyıl kaydını yaptırmak isteyenler, gerekçelerini belirterek ve belgeleyerek ilgili Anabilim Dalı Başkanlığı’na en geç o yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur. Mazereti ilgili yönetim kurulunca uygun görülen 7 ve gerekli kayıt koşullarını sağlamış olan öğrencinin yarıyıl kaydı ÖİDB tarafından yenilenir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 20-5).\nb) 10. Madde’nin “a” Fıkrasına dayanarak, sadece aşağıda belirtilen gerekçeler ile geç kayıt hakkı talep edilebilir: Belgelendirmek şartıyla daha önce hiç geç kayıt hakkı verilmemiş olmak, Belgelenen kayıt süresini kapsayan sağlık raporuna istinaden yarıyıl kaydını yapmamış olmak, Belgelenen kayıt süresini kapsayan resmi görevlendirme nedeniyle yarıyıl kaydını yapmamış olmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü Öğrencilerin Geç Kayıt Talepleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenciler her yarıyıl, akademik takvimde ilan edilen etkileşimli kayıt tarihlerinde kayıtlarını yenilemekle yükümlüdür (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 20-1). Program süresi veya azami süresi içinde kayıtsız duruma düşen öğrencilerden yarıyıl kaydını yaptırmak isteyenler, gerekçelerini belirterek ve belgeleyerek ilgili Anabilim Dalı Başkanlığı’na en geç o yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur. Mazereti ilgili yönetim kurulunca uygun görülen 7 ve gerekli kayıt koşullarını sağlamış olan öğrencinin yarıyıl kaydı ÖİDB tarafından yenilenir (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 20-5)."
+      },
+      {
+       "bent_no": "b",
+       "metin": "10. Madde’nin “a” Fıkrasına dayanarak, sadece aşağıda belirtilen gerekçeler ile geç kayıt hakkı talep edilebilir: Belgelendirmek şartıyla daha önce hiç geç kayıt hakkı verilmemiş olmak, Belgelenen kayıt süresini kapsayan sağlık raporuna istinaden yarıyıl kaydını yapmamış olmak, Belgelenen kayıt süresini kapsayan resmi görevlendirme nedeniyle yarıyıl kaydını yapmamış olmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Lisansüstü Öğrencilerin Ders Saydırma/Muafiyet/Ders Ekleme- Bırakma Talepleri",
+   "tam_metin": "(1) Lisansüstü Öğrencilerin Ders Saydırma/Muafiyet/Ders Ekleme- Bırakma Talepleri;\na) Ders saydırma işlemi, muaf sayılma işlemi ve ilgili yarıyıla ait ders ekleme-bırakma taleplerinin en geç ders ekleme-bırakma haftası ve takip eden 1 (bir) hafta içerisinde yapılması halinde, Enstitü Yönetim Kurulunca değerlendirmeye alınır. Ancak, söz konusu sürelerde yapılmayan ders saydırma işlemi ve muafiyet talepleri, ilgili dönem sonu notlarının ilanından sonra da Enstitü Yönetim Kurulunca değerlendirilmek üzere gönderilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü Öğrencilerin Ders Saydırma/Muafiyet/Ders Ekleme- Bırakma Talepleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ders saydırma işlemi, muaf sayılma işlemi ve ilgili yarıyıla ait ders ekleme-bırakma taleplerinin en geç ders ekleme-bırakma haftası ve takip eden 1 (bir) hafta içerisinde yapılması halinde, Enstitü Yönetim Kurulunca değerlendirmeye alınır. Ancak, söz konusu sürelerde yapılmayan ders saydırma işlemi ve muafiyet talepleri, ilgili dönem sonu notlarının ilanından sonra da Enstitü Yönetim Kurulunca değerlendirilmek üzere gönderilebilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Tezsiz Programdan Tezli Programa Geçiş Kriteri",
+   "tam_metin": "(1) Tezsiz Programdan Tezli Programa Geçiş Kriteri;\na) Tezsiz Yüksek Lisans Programından Tezli Yüksek Lisans Programına geçiş talep eden öğrenciler için, genel not ortalamasının en az 3.00 olması şartı aranır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezsiz Programdan Tezli Programa Geçiş Kriteri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tezsiz Yüksek Lisans Programından Tezli Yüksek Lisans Programına geçiş talep eden öğrenciler için, genel not ortalamasının en az 3.00 olması şartı aranır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Açık Kalacak Derslerde Öğrenci Sayısı Kriteri",
+   "tam_metin": "(1) Açık Kalacak Derslerde Öğrenci Sayısı Kriteri;\na) Bir dersin kredi değeri, o dersin haftalık teorik ders saatlerinin tamamı ile laboratuvar, uygulama, atölye, stüdyo, staj ve benzeri çalışmaların haftalık saatlerinin yarısının toplamından oluşur (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 17-6).\nb) Güz ve Bahar dönemlerinde verilecek olan derslerin açık kalabilmesi için o derse en az 3(üç) öğrencinin kayıtlı olması şartı aranır. Bu öğrenci sayısına; o derse “NI” statüsünde kayıt olanlar, özel öğrenci statüsünde kayıt olanlar ve lisans öğrencileri dâhil değildir (ODTÜ Senato kararı).\nc) Öğrencilerin “Independent Study” gibi derslerde uygulamalı çalışmalar yürütmesi bekleniyorsa, laboratuvar/uygulama/atölye/stüdyo/staj vb. kredisinin “sıfır olmaması” gerekir. Örneğin; bu derslerin kredisi “3” ise, söz konusu dersin kredisi yapılacak uygulamanın yoğunluğuna göre (2-2)3 veya (1-4)3 olabilir. Sadece bu dersler için, kayıtlı 3(üç) öğrenci koşulu aranmaksızın açık bırakılması için gerekçeli talepler Enstitü Yönetim Kurulu tarafından değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açık Kalacak Derslerde Öğrenci Sayısı Kriteri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bir dersin kredi değeri, o dersin haftalık teorik ders saatlerinin tamamı ile laboratuvar, uygulama, atölye, stüdyo, staj ve benzeri çalışmaların haftalık saatlerinin yarısının toplamından oluşur (ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 17-6)."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Güz ve Bahar dönemlerinde verilecek olan derslerin açık kalabilmesi için o derse en az 3(üç) öğrencinin kayıtlı olması şartı aranır. Bu öğrenci sayısına; o derse “NI” statüsünde kayıt olanlar, özel öğrenci statüsünde kayıt olanlar ve lisans öğrencileri dâhil değildir (ODTÜ Senato kararı)."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencilerin “Independent Study” gibi derslerde uygulamalı çalışmalar yürütmesi bekleniyorsa, laboratuvar/uygulama/atölye/stüdyo/staj vb. kredisinin “sıfır olmaması” gerekir. Örneğin; bu derslerin kredisi “3” ise, söz konusu dersin kredisi yapılacak uygulamanın yoğunluğuna göre (2-2)3 veya (1-4)3 olabilir. Sadece bu dersler için, kayıtlı 3(üç) öğrenci koşulu aranmaksızın açık bırakılması için gerekçeli talepler Enstitü Yönetim Kurulu tarafından değerlendirilir."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

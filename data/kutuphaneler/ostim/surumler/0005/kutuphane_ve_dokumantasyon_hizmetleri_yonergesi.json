@@ -1,0 +1,730 @@
+{
+ "mevzuat_id": "mevzuat:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Kütüphane ve Dokümantasyon Hizmetleri Yönergesi",
+ "kisa_ad": "Kütüphane ve Dokümantasyon Hizmetleri Yönergesi",
+ "madde_prefix": "kutuphane_ve_dokumantasyon_hizmetleri_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "051 KÜTÜPHANE VE DOKÜMANTASYON HİZMETLERİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak, Misyon Vizyon ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı, Üniversitenin Ana Yönetmeliğinde tanımlanmış misyonunda hedeflenmiş olan eğitim-öğretim düzeyine erişilmesi ve araştırma faaliyetlerinin gerçekleştirilebilmesi amacına yönelik, üniversitemiz bünyesinde bulunan akademik ve idari personel, öğrenci ve diğer kullanıcılar için gerekli olan materyalleri sağlamak, düzenlemek ve kullanıcılara en yararlı ve en hızlı şekilde sunmaktır. Elektronik ortamda ise kullanıcıların bilgiye erişimlerini en hızlı ve en kolay şekilde sağlayarak eğitime direkt katkıda bulunmak, bilgi ve belge hizmetlerini uluslararası standartlarda ve en son teknoloji ile veren bir kütüphane olmak için gerekli yöntem ve sorumlulukları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı, Üniversitenin Ana Yönetmeliğinde tanımlanmış misyonunda hedeflenmiş olan eğitim-öğretim düzeyine erişilmesi ve araştırma faaliyetlerinin gerçekleştirilebilmesi amacına yönelik, üniversitemiz bünyesinde bulunan akademik ve idari personel, öğrenci ve diğer kullanıcılar için gerekli olan materyalleri sağlamak, düzenlemek ve kullanıcılara en yararlı ve en hızlı şekilde sunmaktır. Elektronik ortamda ise kullanıcıların bilgiye erişimlerini en hızlı ve en kolay şekilde sağlayarak eğitime direkt katkıda bulunmak, bilgi ve belge hizmetlerini uluslararası standartlarda ve en son teknoloji ile veren bir kütüphane olmak için gerekli yöntem ve sorumlulukları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak, Misyon Vizyon ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, Üniversitede görev yapan idari ve akademik personel ile tüm öğrencileri ve kütüphaneden yararlanma izni verilen 3.kişileri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Üniversitede görev yapan idari ve akademik personel ile tüm öğrencileri ve kütüphaneden yararlanma izni verilen 3.kişileri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak, Misyon Vizyon ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, 2547 sayılı Yükseköğretim Kanununun 14’üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, 2547 sayılı Yükseköğretim Kanununun 14’üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak, Misyon Vizyon ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Misyon ve Vizyon",
+   "tam_metin": "(1) Daire Başkanlığının misyonu; Üniversite öğrencilerinin, öğretim elemanlarının ve tüm okuyucuların eğitim ve araştırma faaliyetlerinde bilgiye hızlı bir şekilde erişimlerini sağlamak, kullanıcılarımızın, kütüphane kaynaklarından en yüksek seviyede yararlanarak üniversitenin ve araştırmacıların bilgi ihtiyacını karşılamaktır.\n(2) Daire Başkanlığının vizyonu: Üniversitenin “Bilimde evrensellik” ilkesini benimseyerek uluslararası standartlarda kütüphane hizmetlerini uygulamak, teknolojik gelişmelere açık bir sisteme sahip olmak ve bilgi kaynaklarına erişimi hızlandırmaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Daire Başkanlığının misyonu; Üniversite öğrencilerinin, öğretim elemanlarının ve tüm okuyucuların eğitim ve araştırma faaliyetlerinde bilgiye hızlı bir şekilde erişimlerini sağlamak, kullanıcılarımızın, kütüphane kaynaklarından en yüksek seviyede yararlanarak üniversitenin ve araştırmacıların bilgi ihtiyacını karşılamaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Daire Başkanlığının vizyonu: Üniversitenin “Bilimde evrensellik” ilkesini benimseyerek uluslararası standartlarda kütüphane hizmetlerini uygulamak, teknolojik gelişmelere açık bir sisteme sahip olmak ve bilgi kaynaklarına erişimi hızlandırmaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m5",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak, Misyon Vizyon ve Tanımlar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Tanımlar ve Kısaltmalar",
+   "tam_metin": "(1) Bu Yönergede geçen; ANKOS : Anadolu Üniversiteleri Konsorsiyumunu, Daire : Kütüphane ve Dokümantasyon Dairesini, Daire Başkanı : Kütüphane ve Dokümantasyon Daire Başkanını, DDC : Dewey Decimal Classification (Dewey Onlu Sınıflama Sistemi)’ nı, Kullanıcı : Üniversitenin öğrencileri, akademik ve idari personeli ile Rektörlükçe onaylanan dış kullanıcıları, KİTS : Kütüphaneler Arası İşbirliği Takip Sistemini, LCC : Library of Congress Classification (Kongre Kütüphanesi Sınıflama Sistemi)’ ni, TÜBES : Türkiye Belge Sağlama ve Ödünç Verme Sistemini, ULAKBİM : Ulusal Akademik Ağ ve Bilgi Merkezini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen; ANKOS : Anadolu Üniversiteleri Konsorsiyumunu, Daire : Kütüphane ve Dokümantasyon Dairesini, Daire Başkanı : Kütüphane ve Dokümantasyon Daire Başkanını, DDC : Dewey Decimal Classification (Dewey Onlu Sınıflama Sistemi)’ nı, Kullanıcı : Üniversitenin öğrencileri, akademik ve idari personeli ile Rektörlükçe onaylanan dış kullanıcıları, KİTS : Kütüphaneler Arası İşbirliği Takip Sistemini, LCC : Library of Congress Classification (Kongre Kütüphanesi Sınıflama Sistemi)’ ni, TÜBES : Türkiye Belge Sağlama ve Ödünç Verme Sistemini, ULAKBİM : Ulusal Akademik Ağ ve Bilgi Merkezini, ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Kuruluş, Örgütlenme ve Yönetim",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kuruluş",
+   "tam_metin": "(1) Kütüphane; bilimsel çalışma, eğitim ve araştırmalarda yararlanmak üzere gerekli bilgi kaynaklarının seçimi, sağlanması, hizmete sunulması, bakımı ve korunması hizmetini vermek ve ayrıca kütüphane kaynaklarından yararlanmayı artırmak amacıyla, kullanıcı eğitimi programlarını planlamak ve geliştirmek amacıyla kurulmuştur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphane; bilimsel çalışma, eğitim ve araştırmalarda yararlanmak üzere gerekli bilgi kaynaklarının seçimi, sağlanması, hizmete sunulması, bakımı ve korunması hizmetini vermek ve ayrıca kütüphane kaynaklarından yararlanmayı artırmak amacıyla, kullanıcı eğitimi programlarını planlamak ve geliştirmek amacıyla kurulmuştur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Kuruluş, Örgütlenme ve Yönetim",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Örgütlenme ve Yönetim",
+   "tam_metin": "(1) Kütüphanenin yönetim ve koordinasyonu, Kütüphane ve Dokümantasyon Daire Başkanlığı tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphanenin yönetim ve koordinasyonu, Kütüphane ve Dokümantasyon Daire Başkanlığı tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Kuruluş, Örgütlenme ve Yönetim",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Kütüphane ve Dokümantasyon Daire Başkanlığının Görev ve Yetkileri",
+   "tam_metin": "(1) Kütüphane ve Dokümantasyon Daire Başkanlığı’nın görevleri şunlardır;\na) Üniversitedeki eğitim-öğretim ve araştırma faaliyetlerini desteklemek amacı ile kütüphane koleksiyonun oluşturulması, geliştirilmesi, hizmete sunulması ve korunmasını sağlamak,\nb) Kütüphane personeli ile ilgili yönetim, iş bölümü, koordinasyon, hizmet içi eğitim ve denetim, teknolojik gelişmelerin izlenmesi ve uygulanması görevlerini yerine getirmek,\nc) Çağdaş Kütüphanecilik hizmetlerinin aksamadan yürütülmesini sağlamak üzere yeterli sayıda ve nitelikte personel kadrolarının oluşturulması, bunların gözetim ve denetimi,\nd) Kütüphanecilik alanındaki gelişmelerle ilgili yurtiçi ve yurtdışındaki seminer ve konferansları takip ederek katılımın sağlanması,\ne) Kütüphanelerarası işbirliğinin geliştirilmesi,\nf) Üniversite öğrencilerine ve kütüphanecilik eğitimi gören üniversite öğrencilerine staj ve uygulama çalışmaları için gerekenleri yapmak,\ng) Kütüphane Komisyonunun sekretaryasını yürütmek ve komisyon toplantılarını organize etmek,\nh) Kütüphane faaliyetleri ile ilgili raporların Rektörlük Makamına sunulması,\ni) Rektörlük tarafından verilecek olan benzeri diğer görevlerin yürütülmesi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphane ve Dokümantasyon Daire Başkanlığı’nın görevleri şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitedeki eğitim-öğretim ve araştırma faaliyetlerini desteklemek amacı ile kütüphane koleksiyonun oluşturulması, geliştirilmesi, hizmete sunulması ve korunmasını sağlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kütüphane personeli ile ilgili yönetim, iş bölümü, koordinasyon, hizmet içi eğitim ve denetim, teknolojik gelişmelerin izlenmesi ve uygulanması görevlerini yerine getirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çağdaş Kütüphanecilik hizmetlerinin aksamadan yürütülmesini sağlamak üzere yeterli sayıda ve nitelikte personel kadrolarının oluşturulması, bunların gözetim ve denetimi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kütüphanecilik alanındaki gelişmelerle ilgili yurtiçi ve yurtdışındaki seminer ve konferansları takip ederek katılımın sağlanması,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kütüphanelerarası işbirliğinin geliştirilmesi,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite öğrencilerine ve kütüphanecilik eğitimi gören üniversite öğrencilerine staj ve uygulama çalışmaları için gerekenleri yapmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kütüphane Komisyonunun sekretaryasını yürütmek ve komisyon toplantılarını organize etmek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Kütüphane faaliyetleri ile ilgili raporların Rektörlük Makamına sunulması,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Rektörlük tarafından verilecek olan benzeri diğer görevlerin yürütülmesi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kütüphane Hizmetleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Kütüphane Hizmetleri",
+   "tam_metin": "(1) Kütüphane hizmetleri Teknik Hizmetler ve Okuyucu Hizmetleri olmak üzere iki grup halinde düzenlenir ve yürütülür.\na) Teknik Hizmetler: Üniversite Kütüphanelerinde teknik hizmetler ve bu hizmetlerin yürütülme esasları aşağıda belirtilmiştir:\n1) Aksesyon (Seçim ve Sağlama) Birimi: Üniversitede eğitim ve öğretimi desteklemek, araştırmalarda yardımcı olmak üzere tüm bilgi kaynaklarının (kitap, süreli yayın, tez, broşür, kitap dışı materyal, elektronik veri tabanları vb.) satın alınması veya bağış/değişim yoluyla seçimi ve sağlanmasıdır.\n2) Kataloglama ve Sınıflandırma Birimi: Sağlanan kütüphane materyallerini kataloglamak, sınıflandırmak, etiketleme vb. işleri yapmak ve kütüphane otomasyon programına kaydetmek, kullanıcıların yararlanmasına hazır hale getirmek,\n3) Süreli Yayınlar Birimi: Üniversite eğitim-öğretimini destekleyecek, araştırmalarda yardımcı olacak süreli yayın koleksiyonunu oluşturmak ve geliştirmek üzere bunları seçerek, satın alma, bağış ve değişim yoluyla temin etmek ve belli bir düzen içinde kullanıma sunulmasını sağlamak,\n4) Ayıklama ve Kayıttan Düşme: Envanter sayımı sonucunda tespit edilen güncelliğini yitirmiş çok yıpranmış nedeni bilinmeyen bir şekilde kayıp olan bilgi kaynaklarının kütüphane koleksiyonundan ayıklanması ve taşınır kayıtlarından düşülmesidir.\n5) Ciltleme ve Onarım: Kütüphane koleksiyonun düzen, görünürlük ve kullanılabilirliğini arttırmak amacıyla uygun görülen bilgi kaynaklarının ciltlenmesi, restore edilmesi ve tekrar kullanıma sunulmasıdır.\nb) Okuyucu Hizmetleri Kütüphane kaynaklarından okuyucuların etkin bir biçimde yararlanmalarını sağlayan bölümlerin oluşturduğu birimdir. Okuyucu hizmetleri birimi şu bölümlerden oluşur;\n1) Danışma Birimi: Kütüphane ve Kütüphane kaynaklarının etkin bir şekilde kullanımını sağlamak amacıyla hizmetlerin ve kaynakların tanıtılması ve bu amaçla kullanıcı eğitimi programlarının düzenlenmesidir.\n2) Ödünç Verme Birimi: Kullanıcı üye kayıtlarının sisteme girilmesi ve/veya entegre edilmesi ile bu kayıtların güncel tutulması, ödünç alınan materyallerin işlenmesi, izlenmesi ve iade işlemlerinin yapılması hizmetidir.\n3) Kütüphanelerarası Ödünç Verme (ILL-Inter Library Loan) Birimi: Kütüphane koleksiyonunda bulunmayan bilgi kaynaklarının, Türkiye'deki diğer üniversite ve araştırma kurumu kütüphanelerinden ödünç alınabilmesi amacıyla verilen bir hizmettir.\n4) Eğitim ve oryantasyon hizmetleri: Üniversitelerin bilgi ve belge yönetimi bölümlerinde öğrenim gören öğrencilere uygulama ve staj programları, kütüphane personeline hizmet içi eğitim programları, öğrenciler ve öğretim elemanları için kütüphane kaynak ve hizmetlerinin verimli kullanılmasını sağlayacak kullanıcı eğitimi programları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphane hizmetleri Teknik Hizmetler ve Okuyucu Hizmetleri olmak üzere iki grup halinde düzenlenir ve yürütülür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Teknik Hizmetler: Üniversite Kütüphanelerinde teknik hizmetler ve bu hizmetlerin yürütülme esasları aşağıda belirtilmiştir:",
+       "alt_bentler": [
+        "Aksesyon (Seçim ve Sağlama) Birimi: Üniversitede eğitim ve öğretimi desteklemek, araştırmalarda yardımcı olmak üzere tüm bilgi kaynaklarının (kitap, süreli yayın, tez, broşür, kitap dışı materyal, elektronik veri tabanları vb.) satın alınması veya bağış/değişim yoluyla seçimi ve sağlanmasıdır.",
+        "Kataloglama ve Sınıflandırma Birimi: Sağlanan kütüphane materyallerini kataloglamak, sınıflandırmak, etiketleme vb. işleri yapmak ve kütüphane otomasyon programına kaydetmek, kullanıcıların yararlanmasına hazır hale getirmek,",
+        "Süreli Yayınlar Birimi: Üniversite eğitim-öğretimini destekleyecek, araştırmalarda yardımcı olacak süreli yayın koleksiyonunu oluşturmak ve geliştirmek üzere bunları seçerek, satın alma, bağış ve değişim yoluyla temin etmek ve belli bir düzen içinde kullanıma sunulmasını sağlamak,",
+        "Ayıklama ve Kayıttan Düşme: Envanter sayımı sonucunda tespit edilen güncelliğini yitirmiş çok yıpranmış nedeni bilinmeyen bir şekilde kayıp olan bilgi kaynaklarının kütüphane koleksiyonundan ayıklanması ve taşınır kayıtlarından düşülmesidir.",
+        "Ciltleme ve Onarım: Kütüphane koleksiyonun düzen, görünürlük ve kullanılabilirliğini arttırmak amacıyla uygun görülen bilgi kaynaklarının ciltlenmesi, restore edilmesi ve tekrar kullanıma sunulmasıdır."
+       ]
+      },
+      {
+       "bent_no": "b",
+       "metin": "Okuyucu Hizmetleri Kütüphane kaynaklarından okuyucuların etkin bir biçimde yararlanmalarını sağlayan bölümlerin oluşturduğu birimdir. Okuyucu hizmetleri birimi şu bölümlerden oluşur;",
+       "alt_bentler": [
+        "Danışma Birimi: Kütüphane ve Kütüphane kaynaklarının etkin bir şekilde kullanımını sağlamak amacıyla hizmetlerin ve kaynakların tanıtılması ve bu amaçla kullanıcı eğitimi programlarının düzenlenmesidir.",
+        "Ödünç Verme Birimi: Kullanıcı üye kayıtlarının sisteme girilmesi ve/veya entegre edilmesi ile bu kayıtların güncel tutulması, ödünç alınan materyallerin işlenmesi, izlenmesi ve iade işlemlerinin yapılması hizmetidir.",
+        "Kütüphanelerarası Ödünç Verme (ILL-Inter Library Loan) Birimi: Kütüphane koleksiyonunda bulunmayan bilgi kaynaklarının, Türkiye'deki diğer üniversite ve araştırma kurumu kütüphanelerinden ödünç alınabilmesi amacıyla verilen bir hizmettir.",
+        "Eğitim ve oryantasyon hizmetleri: Üniversitelerin bilgi ve belge yönetimi bölümlerinde öğrenim gören öğrencilere uygulama ve staj programları, kütüphane personeline hizmet içi eğitim programları, öğrenciler ve öğretim elemanları için kütüphane kaynak ve hizmetlerinin verimli kullanılmasını sağlayacak kullanıcı eğitimi programları düzenlemektir."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kütüphaneden Yararlanma Koşulları",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Kütüphane kullanım esasları",
+   "tam_metin": "(1) Üniversite mütevelli heyet üyeleri, kurucu vakıf yönetim kurulu üyeleri ve çalışanları, Üniversitede görev yapan idari ve akademik personel ile tüm öğrenciler kütüphanenin doğal üyesidir.\n(2) Üniversite dışı kişilerin kütüphaneyi kullanmalarına ilişkin esaslar mütevelli heyeti tarafından belirlenir.\n(3) Üniversite dışından olup kütüphaneden hizmet almasına izin verilen kişiler (dış kullanıcılar) için Daire Başkanlığınca Kütüphane üyelik kartı çıkarılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite mütevelli heyet üyeleri, kurucu vakıf yönetim kurulu üyeleri ve çalışanları, Üniversitede görev yapan idari ve akademik personel ile tüm öğrenciler kütüphanenin doğal üyesidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversite dışı kişilerin kütüphaneyi kullanmalarına ilişkin esaslar mütevelli heyeti tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversite dışından olup kütüphaneden hizmet almasına izin verilen kişiler (dış kullanıcılar) için Daire Başkanlığınca Kütüphane üyelik kartı çıkarılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kütüphaneden Yararlanma Koşulları",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Materyal Ödünç Verme",
+   "tam_metin": "(1) Kütüphaneden ödünç materyal almak isteyen kişiler, personel kartı veya öğrenci kimlik kartıyla, dış kullanıcılar ise üyelik kartı ile kütüphane memuruna başvurur.\n(2) Ödünç materyal almak isteyen doğal üyeler ile dış kullanıcıların kimlik ve iletişim bilgileri Kütüphane Otomasyon Sistemine girilir.\n(3) Materyallerin ödünç verme işlemi, Yönergede yer alan Kütüphaneden Yararlanma Koşullarına göre Kütüphane Otomasyon Sistemine kaydedilerek yapılır. Akademik personel en fazla 10 materyali 30 gün süreyle, idari personel ve öğrenciler en fazla 5 materyali 20 gün süreyle ödünç alabilir.\n(4) Kullanıcı, kütüphaneden almış olduğu materyali ödünç işlemlerini yaptırmak üzere kütüphane memuruna götürür.\n(5) Kütüphaneden ödünç materyal almak isteyenlerin üyelik durumları kontrol edilir, üye olmayan kişilere yeni üyelik işlemi uygulanır.\n(6) Ödünç verilen materyalin iade tarihi okuyucuya otomasyon sistemi üzerinden bildirilir.\n(7) Ödünç verilen materyalin güvenlik alarmları pasif hale getirilerek, güvenlik kapısından geçişi sağlanır.\n(8) Nadir eserler, tezler ve referans kitaplar ödünç verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphaneden ödünç materyal almak isteyen kişiler, personel kartı veya öğrenci kimlik kartıyla, dış kullanıcılar ise üyelik kartı ile kütüphane memuruna başvurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ödünç materyal almak isteyen doğal üyeler ile dış kullanıcıların kimlik ve iletişim bilgileri Kütüphane Otomasyon Sistemine girilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Materyallerin ödünç verme işlemi, Yönergede yer alan Kütüphaneden Yararlanma Koşullarına göre Kütüphane Otomasyon Sistemine kaydedilerek yapılır. Akademik personel en fazla 10 materyali 30 gün süreyle, idari personel ve öğrenciler en fazla 5 materyali 20 gün süreyle ödünç alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kullanıcı, kütüphaneden almış olduğu materyali ödünç işlemlerini yaptırmak üzere kütüphane memuruna götürür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kütüphaneden ödünç materyal almak isteyenlerin üyelik durumları kontrol edilir, üye olmayan kişilere yeni üyelik işlemi uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Ödünç verilen materyalin iade tarihi okuyucuya otomasyon sistemi üzerinden bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Ödünç verilen materyalin güvenlik alarmları pasif hale getirilerek, güvenlik kapısından geçişi sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Nadir eserler, tezler ve referans kitaplar ödünç verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kütüphaneden Yararlanma Koşulları",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Materyal İadesi",
+   "tam_metin": "(1) Kullanıcı, ödünç almış olduğu materyali iade işlemlerini yaptırmak üzere kütüphane memuruna götürür.\n(2) Kullanıcının iade etmek istediği materyal Kütüphane Otomasyon Sisteminden işlem yapılarak iade alınır.\n(3) Üzerinde iade tarihi yaklaşan veya geçen başka materyal olup olmadığı kontrol edilerek ödünç alan kullanıcıya bilgi verilir.\n(4) Gerekli görülmesi halinde, kullanıcının talebi üzerine uzatma işlemi yapılabilir. Materyal başka bir üye tarafından ayırtılmadığı takdirde, ödünç alınan kaynağın süresi en fazla 2 (iki) defa uzatılabilir.\n(5) Süresi uzatılan materyalin iade tarihi kullanıcıya bildirilir.\n(6) Ödünç alma süresi dolduktan sonra iade edilmeyen materyaller için günlük, ayrılmış ders materyalleri için ise saatlik gecikme bedeli uygulanır. Geciktirme Ücreti: Normal materyaller için günlük: 50 (elli) Kuruş, Reserve materyaller için saatlik: 1 (Bir) TL alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kullanıcı, ödünç almış olduğu materyali iade işlemlerini yaptırmak üzere kütüphane memuruna götürür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kullanıcının iade etmek istediği materyal Kütüphane Otomasyon Sisteminden işlem yapılarak iade alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üzerinde iade tarihi yaklaşan veya geçen başka materyal olup olmadığı kontrol edilerek ödünç alan kullanıcıya bilgi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Gerekli görülmesi halinde, kullanıcının talebi üzerine uzatma işlemi yapılabilir. Materyal başka bir üye tarafından ayırtılmadığı takdirde, ödünç alınan kaynağın süresi en fazla 2 (iki) defa uzatılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Süresi uzatılan materyalin iade tarihi kullanıcıya bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Ödünç alma süresi dolduktan sonra iade edilmeyen materyaller için günlük, ayrılmış ders materyalleri için ise saatlik gecikme bedeli uygulanır. Geciktirme Ücreti: Normal materyaller için günlük: 50 (elli) Kuruş, Reserve materyaller için saatlik: 1 (Bir) TL alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kütüphaneden Yararlanma Koşulları",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Kütüphaneler Arası Ödünç Verme",
+   "tam_metin": "(1) Diğer kütüphanelerce KİTS ve TÜBES üzerinden talep edilen materyalin durumu kütüphane koleksiyonunda kontrol edilir. Talep edilen materyal hakkında olumlu ya da olumsuz yanıt talep eden kütüphaneye iletilir.\n(2) KİTS ve TÜBES üzerinden talep edilen materyal için Kütüphaneler Arası Online Kitap Ödünç Verme Formu hazırlanarak elektronik ortamda karşı kütüphaneye gönderilir. (http://kits.ankos.gen.tr/Books/enterNewBooks.php)\n(3) Materyali talep eden kütüphane, aldığı materyali verilen süreyi geçirmeden kütüphaneye iade eder.\n(4) Karşı kütüphaneden iade edilen materyal, Kütüphane Otomasyon Sistemine girilip güvenlik alarmları aktif hâle getirilerek ilgili raflara kaldırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diğer kütüphanelerce KİTS ve TÜBES üzerinden talep edilen materyalin durumu kütüphane koleksiyonunda kontrol edilir. Talep edilen materyal hakkında olumlu ya da olumsuz yanıt talep eden kütüphaneye iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "KİTS ve TÜBES üzerinden talep edilen materyal için Kütüphaneler Arası Online Kitap Ödünç Verme Formu hazırlanarak elektronik ortamda karşı kütüphaneye gönderilir. (http://kits.ankos.gen.tr/Books/enterNewBooks.php)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Materyali talep eden kütüphane, aldığı materyali verilen süreyi geçirmeden kütüphaneye iade eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Karşı kütüphaneden iade edilen materyal, Kütüphane Otomasyon Sistemine girilip güvenlik alarmları aktif hâle getirilerek ilgili raflara kaldırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kütüphaneden Yararlanma Koşulları",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Kütüphaneler Arası Ödünç Alma",
+   "tam_metin": "(1) Doğal üyeler, istediği materyali gerekli bilgileri ile kütüphanede bulunan KİTS ve TÜBES sorumlusuna iletir.\n(2) Kütüphanede çalışan KİTS ve TÜBES sorumlusu, KİTS üzerinden elektronik olarak talepte bulunur. Bu talep, sistem tarafından istekte bulunulan üniversite kütüphanesine iletilir.\n(3) Kütüphaneye ödünç alınan materyal ulaşınca, talepte bulunan kişilere elektronik ortamda haber verilir.\n(4) Talepte bulunan kullanıcı, kütüphaneye gelerek talepte bulunduğu materyali teslim alır. Kütüphane memuru materyali teslim ederken iade tarihi bilgisi verir.\n(5) Materyal talebinde bulunan kullanıcı materyali iade günü geçmeden KİTS ve TÜBES sorumlusuna iade eder.\n(6) Materyal geri alınır ve ödünç alınan üniversiteye gitmek üzere kargoya verilir. Kargo ücreti Üniversite veya talep eden tarafından karşılanır. Kargo ücretinin kim tarafından ödeneceği Daire Başkanı tarafından kararlaştırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doğal üyeler, istediği materyali gerekli bilgileri ile kütüphanede bulunan KİTS ve TÜBES sorumlusuna iletir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kütüphanede çalışan KİTS ve TÜBES sorumlusu, KİTS üzerinden elektronik olarak talepte bulunur. Bu talep, sistem tarafından istekte bulunulan üniversite kütüphanesine iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kütüphaneye ödünç alınan materyal ulaşınca, talepte bulunan kişilere elektronik ortamda haber verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Talepte bulunan kullanıcı, kütüphaneye gelerek talepte bulunduğu materyali teslim alır. Kütüphane memuru materyali teslim ederken iade tarihi bilgisi verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Materyal talebinde bulunan kullanıcı materyali iade günü geçmeden KİTS ve TÜBES sorumlusuna iade eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Materyal geri alınır ve ödünç alınan üniversiteye gitmek üzere kargoya verilir. Kargo ücreti Üniversite veya talep eden tarafından karşılanır. Kargo ücretinin kim tarafından ödeneceği Daire Başkanı tarafından kararlaştırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kütüphaneden Yararlanma Koşulları",
+   "madde_no": "Madde 15",
+   "madde_basligi": "İlişik Kesme",
+   "tam_metin": "(1) Herhangi bir nedenle Üniversite’den ilişiğini kesecek olan bir üye, üzerindeki tüm bilgi kaynaklarını iade etmek zorundadır.\n(2) İlişik kesmek isteyen öğrenci veya personelin üzerinde sisteme kayıtlı materyal olup olmadığı kontrol edilir. İşlemlerin tamamlanması için kişinin sistemine kayıtlı materyal bulunmaması gerekir. 3) Ödünç alınan materyal iade alınır. Ödünç alınan materyal getirilemiyorsa, materyalin aynısı veya Daire Başkanlığınca belirlenen eş değeri satın alınarak teslim edilmelidir. Aksi takdirde, materyalin Daire Başkanı tarafından tespit edilecek bedeli nakit olarak Üniversite hesabına yatırılır.\n(4) İşlemler tamamlandıktan sonra ilişik kesilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Herhangi bir nedenle Üniversite’den ilişiğini kesecek olan bir üye, üzerindeki tüm bilgi kaynaklarını iade etmek zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İlişik kesmek isteyen öğrenci veya personelin üzerinde sisteme kayıtlı materyal olup olmadığı kontrol edilir. İşlemlerin tamamlanması için kişinin sistemine kayıtlı materyal bulunmaması gerekir. 3) Ödünç alınan materyal iade alınır. Ödünç alınan materyal getirilemiyorsa, materyalin aynısı veya Daire Başkanlığınca belirlenen eş değeri satın alınarak teslim edilmelidir. Aksi takdirde, materyalin Daire Başkanı tarafından tespit edilecek bedeli nakit olarak Üniversite hesabına yatırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşlemler tamamlandıktan sonra ilişik kesilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+   "bolum": "BEŞİNCİ BÖLÜM - Kütüphane İçerisinde Uyulması Gereken Kurallar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Kütüphanede Uyulması Gereken Kurallar",
+   "tam_metin": "(1) Kütüphanede uyulması gereken kurallar şunlardır;\na) Kütüphane okuma salonu ve koridorda su hariç yiyecek ve içecek tüketilemez.\nb) Kütüphane binasının hiçbir bölümünde tütün ve alkol ürünleri içilemez.\nc) Kütüphane binası içerisinde cep telefonları sessiz konumda bulundurulmalıdır.\nd) Kullanıcılar, sesli ve sessiz çalışma alanları için belirlenmiş kurallara uymakla yükümlüdür.\ne) Kullanıcılar kendi eşyalarından sorumludur. Kaybolan ya da çalınan eşyalardan Kütüphane veDokümantasyon Daire Başkanlığı sorumlu değildir.\nf) Kütüphaneye giriş ve çıkışlarda, gerekli görüldüğü durumlarda kimlik, çanta vb. kişisel eşyalar güvenlik personeli tarafından kontrol edilir.\ng) Grup çalışma odalarında yüksek sesle konuşulamaz. Odaların özensiz kullanımından gruptaki öğrenciler sorumludur.\nh) Kütüphane kurallarına uyulmaması durumunda kullanıcı, kütüphane personelinin uyarılarını dikkate almakla yükümlüdür.\nı) Kütüphane koleksiyonu elektronik güvenlik sistemi ile korunmaktadır. Hiçbir yayın kütüphane dışına izinsiz çıkartılamaz. Böyle bir durumda yasal işlem uygulanır.\ni) Bir eserin tümünün fotokopisinin çekilmesi yasaktır.\nj) Kütüphane bilgi kaynaklarına ve eşyalarına (bilgisayar, masa, sandalye, vb.) herhangi bir şekilde zarar veren kullanıcı hakkında yasal işlem uygulanır.\nk) Kütüphaneyi kullanan kişiler yukarıdaki kurallara uymayı kabul etmiş sayılırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphanede uyulması gereken kurallar şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kütüphane okuma salonu ve koridorda su hariç yiyecek ve içecek tüketilemez."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kütüphane binasının hiçbir bölümünde tütün ve alkol ürünleri içilemez."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kütüphane binası içerisinde cep telefonları sessiz konumda bulundurulmalıdır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kullanıcılar, sesli ve sessiz çalışma alanları için belirlenmiş kurallara uymakla yükümlüdür."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kullanıcılar kendi eşyalarından sorumludur. Kaybolan ya da çalınan eşyalardan Kütüphane veDokümantasyon Daire Başkanlığı sorumlu değildir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kütüphaneye giriş ve çıkışlarda, gerekli görüldüğü durumlarda kimlik, çanta vb. kişisel eşyalar güvenlik personeli tarafından kontrol edilir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Grup çalışma odalarında yüksek sesle konuşulamaz. Odaların özensiz kullanımından gruptaki öğrenciler sorumludur."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Kütüphane kurallarına uyulmaması durumunda kullanıcı, kütüphane personelinin uyarılarını dikkate almakla yükümlüdür."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Kütüphane koleksiyonu elektronik güvenlik sistemi ile korunmaktadır. Hiçbir yayın kütüphane dışına izinsiz çıkartılamaz. Böyle bir durumda yasal işlem uygulanır."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Bir eserin tümünün fotokopisinin çekilmesi yasaktır."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Kütüphane bilgi kaynaklarına ve eşyalarına (bilgisayar, masa, sandalye, vb.) herhangi bir şekilde zarar veren kullanıcı hakkında yasal işlem uygulanır."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Kütüphaneyi kullanan kişiler yukarıdaki kurallara uymayı kabul etmiş sayılırlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m17",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Kütüphane Web Sayfası",
+   "tam_metin": "(1) Kütüphane web sayfası gerektiğinde anlık olarak Daire tarafından güncellenir.\n(2) Web sayfasının güncellenmesinden ve yönetiminden Daire Başkanı sorumludur.\n(3) WEB sayfasından online veri tabanlarına erişim linkleri açılır ve bu linklerin sağlıklı çalışıp çalışmadığı Daire tarafından periyodik olarak kontrol edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphane web sayfası gerektiğinde anlık olarak Daire tarafından güncellenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Web sayfasının güncellenmesinden ve yönetiminden Daire Başkanı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "WEB sayfasından online veri tabanlarına erişim linkleri açılır ve bu linklerin sağlıklı çalışıp çalışmadığı Daire tarafından periyodik olarak kontrol edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m18",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Elektronik Kaynak Kullanım Eğitimi",
+   "tam_metin": "(1) Akademik birimlerin ve öğrencilerin talepleri doğrultusunda Elektronik Kaynak Kullanımı Eğitimi Daire Başkanlığı tarafından düzenlenir.\n(2) Yeni abone olunan/deneme erişimine açılan e-kaynaklar, doğal üyelerin bilgisine e-posta yoluyla duyurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik birimlerin ve öğrencilerin talepleri doğrultusunda Elektronik Kaynak Kullanımı Eğitimi Daire Başkanlığı tarafından düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yeni abone olunan/deneme erişimine açılan e-kaynaklar, doğal üyelerin bilgisine e-posta yoluyla duyurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m19",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Kütüphane Tanıtımı ve Kullanıcı Eğitimi",
+   "tam_metin": "(1) Kütüphanenin tanıtımı ve kullanıcı eğitimi esnasında, kütüphane koleksiyonu, elektronik veri tabanları, katalog tarama, raf düzeni, sessiz ve sesli çalışma alanları, grup çalışma odaları, kütüphane yer bilgisi, acil çıkış kapıları, kütüphaneler arası işbirliğinden yararlanma olanakları ve yeni dönem çalışma saatleri hakkında bilgi verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphanenin tanıtımı ve kullanıcı eğitimi esnasında, kütüphane koleksiyonu, elektronik veri tabanları, katalog tarama, raf düzeni, sessiz ve sesli çalışma alanları, grup çalışma odaları, kütüphane yer bilgisi, acil çıkış kapıları, kütüphaneler arası işbirliğinden yararlanma olanakları ve yeni dönem çalışma saatleri hakkında bilgi verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m20",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Raf Düzeni Sağlama",
+   "tam_metin": "(1) Kütüphanede açık raf sistemi uygulanır. Yeni gelen yayınlar, kullanıcıdan dönen yayınlar ve kütüphanede kullanılan yayınlar sınıflama düzenine göre ilgili raflara yerleştirilir.\n(2) Karışıklık olmaması için her gün raf okuması yapılır.\n(3) Nadir eserler ve özel koleksiyonlar için kapalı raf sistemi uygulanır.\n(4) Günlük olarak kullanılan materyaller, görevli personel tarafından mesai saati bitiminden önce ilgili raflarına konulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphanede açık raf sistemi uygulanır. Yeni gelen yayınlar, kullanıcıdan dönen yayınlar ve kütüphanede kullanılan yayınlar sınıflama düzenine göre ilgili raflara yerleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Karışıklık olmaması için her gün raf okuması yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Nadir eserler ve özel koleksiyonlar için kapalı raf sistemi uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Günlük olarak kullanılan materyaller, görevli personel tarafından mesai saati bitiminden önce ilgili raflarına konulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m21",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Materyal Seçimi ve Sağlanması",
+   "tam_metin": "(1) Kütüphaneye materyal, satın alma ve bağış yollarıyla sağlanır.\n(2) Akademik birimlerin talepleri doğrultusunda e-kaynaklar da dahil olmak üzere kütüphaneye kazandırılacak yeni materyal listesi belirlenir.\n(3) E-kaynaklarla ilgili olarak:\na) E-kaynakların içeriği değerlendirilir, deneme erişimi sağlanır. Kullanım süresi sonunda geribildirimler değerlendirilir.\nb) Olumlu geribildirim alınan kaynaklar için piyasa araştırması yapılır ve satın alma sürecini başlatmak üzere üst yönetimin onayına sunulur.\nc) Açık kaynaklara öncelik verilir.\nç) Erişilemeyen veri tabanı, veri tabanı sorumlusu firmaya bildirilir.\n(4) Diğer materyallerle ilgili olarak:\na) Talep edilen materyalin katalog kontrolü yapılarak satın alma listesi oluşturulur.\nb) Talep edilen materyalle ilgili piyasa araştırması yapılır ve satın alma sürecini başlatmak üzere üst yönetimin onayına sunulur.\nc) Satın alınan materyal kontrol edilir.\n(5) Bağış yoluyla gelen materyallerle ilgili olarak:\na) Bağış yoluyla gelen materyalin uygunluğu kontrol edilir, kullanılabilir olan materyal yayın türüne göre ayırılır.\nb) Yayınları bağışlayan kişi, kurum ve kuruluşlara teşekkür yazısı yazılır.\n(6) Yayın bağışı kabul ilkeleri şunlardır:\na) Bağış yapmak isteyen kişi veya kurumların bağış yapacakları yayınlar, Daire Başkanlığınca Üniversite kütüphanesine uygun niteliklere sahip, güncelliğini ve bilimsel özelliğini yitirmemiş, Üniversitede verilen eğitime uygun, araştırmacıları sosyal ve kültürel açıdan destekleyici nitelikte olup olmadığı yönlerinden incelenir.\nb) Fiziksel açıdan temiz kullanılmamış, sayfaları eksik, kaşelenmiş, notlar yazılmış, çizilmiş ve karalanmış yayınlar bağış olarak kabul edilmez.\nc) Süreli yayınlarda ve ansiklopedilerde kendi içinde cilt bütünlüğü sağlamayan yayınlarla, mevcut koleksiyon ile bütünlük sağlamayan yayınlar ve tek sayılar bağış olarak kabul edilmez.\nç) Yayınların raftan çıkarılması veya fazla nüsha olanlar için başka birim ya da kurum kütüphanesine bağış ve değişim olarak gönderilmesine Daire Başkanlığınca karar verilir.\nd) Bağış yapan kişiler sonradan yaptıkları bağışlarla ilgili herhangi bir hak ve istekte bulunamazlar.\n(7) Satın Alma ve Bağış Yoluyla Gelen Materyalin Katalog Kaydı\na) Demirbaş numarası ve yer numarası verilerek Kütüphane Otomasyon Sistemi üzerinden katalog girişleri yapılır.\nb) Kütüphane Otomasyon Sisteminden sırt etiketi çıktısı alınır ve manyetik güvenlik şeritleri ile birlikte materyalin ilgili yerlerine yapıştırılır.\nc) Kullanıcıların hizmetine sunulmak üzere kütüphanenin ilgili salonlarına aktarılır ve raf tanzimleri yapılır.\n(8) Kütüphane Otomasyon ve Güvenlik Sistemi\na) Kütüphane Otomasyon ve güvenlik sistemi günlük olarak kontrol edilir.\nb) Tespit edilen uygunsuzluklar derhal Kütüphane Otomasyon Sistemi firma yetkilisi ile yapılan koordinasyonla düzeltilir.\n(9) Onarım ve Ciltleme\na) Yıpranmış materyalin kütüphanede onarımı yapılır veya onarılmak üzere cilde gönderilir.\nb) Yıpranmış materyal, yıpranma derecesine göre Daire Başkanı kararı ile kayıttan silinebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kütüphaneye materyal, satın alma ve bağış yollarıyla sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademik birimlerin talepleri doğrultusunda e-kaynaklar da dahil olmak üzere kütüphaneye kazandırılacak yeni materyal listesi belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "E-kaynaklarla ilgili olarak:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "E-kaynakların içeriği değerlendirilir, deneme erişimi sağlanır. Kullanım süresi sonunda geribildirimler değerlendirilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Olumlu geribildirim alınan kaynaklar için piyasa araştırması yapılır ve satın alma sürecini başlatmak üzere üst yönetimin onayına sunulur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Açık kaynaklara öncelik verilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Erişilemeyen veri tabanı, veri tabanı sorumlusu firmaya bildirilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Diğer materyallerle ilgili olarak:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Talep edilen materyalin katalog kontrolü yapılarak satın alma listesi oluşturulur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Talep edilen materyalle ilgili piyasa araştırması yapılır ve satın alma sürecini başlatmak üzere üst yönetimin onayına sunulur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Satın alınan materyal kontrol edilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bağış yoluyla gelen materyallerle ilgili olarak:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bağış yoluyla gelen materyalin uygunluğu kontrol edilir, kullanılabilir olan materyal yayın türüne göre ayırılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yayınları bağışlayan kişi, kurum ve kuruluşlara teşekkür yazısı yazılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yayın bağışı kabul ilkeleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bağış yapmak isteyen kişi veya kurumların bağış yapacakları yayınlar, Daire Başkanlığınca Üniversite kütüphanesine uygun niteliklere sahip, güncelliğini ve bilimsel özelliğini yitirmemiş, Üniversitede verilen eğitime uygun, araştırmacıları sosyal ve kültürel açıdan destekleyici nitelikte olup olmadığı yönlerinden incelenir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Fiziksel açıdan temiz kullanılmamış, sayfaları eksik, kaşelenmiş, notlar yazılmış, çizilmiş ve karalanmış yayınlar bağış olarak kabul edilmez."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Süreli yayınlarda ve ansiklopedilerde kendi içinde cilt bütünlüğü sağlamayan yayınlarla, mevcut koleksiyon ile bütünlük sağlamayan yayınlar ve tek sayılar bağış olarak kabul edilmez."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yayınların raftan çıkarılması veya fazla nüsha olanlar için başka birim ya da kurum kütüphanesine bağış ve değişim olarak gönderilmesine Daire Başkanlığınca karar verilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bağış yapan kişiler sonradan yaptıkları bağışlarla ilgili herhangi bir hak ve istekte bulunamazlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Satın Alma ve Bağış Yoluyla Gelen Materyalin Katalog Kaydı",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Demirbaş numarası ve yer numarası verilerek Kütüphane Otomasyon Sistemi üzerinden katalog girişleri yapılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kütüphane Otomasyon Sisteminden sırt etiketi çıktısı alınır ve manyetik güvenlik şeritleri ile birlikte materyalin ilgili yerlerine yapıştırılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kullanıcıların hizmetine sunulmak üzere kütüphanenin ilgili salonlarına aktarılır ve raf tanzimleri yapılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Kütüphane Otomasyon ve Güvenlik Sistemi",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kütüphane Otomasyon ve güvenlik sistemi günlük olarak kontrol edilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tespit edilen uygunsuzluklar derhal Kütüphane Otomasyon Sistemi firma yetkilisi ile yapılan koordinasyonla düzeltilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Onarım ve Ciltleme",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yıpranmış materyalin kütüphanede onarımı yapılır veya onarılmak üzere cilde gönderilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yıpranmış materyal, yıpranma derecesine göre Daire Başkanı kararı ile kayıttan silinebilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m22",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosunun kabulü, Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosunun kabulü, Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m23",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge Ostim Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Ostim Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 23/02/2019 24/2 Yönergede Değişiklik Yapan Senato Toplantısının Tarihi Sayısı 11/10/2019 15/5 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 18/10/2019 44/6"
+}

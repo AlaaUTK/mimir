@@ -1,0 +1,57 @@
+{
+ "mevzuat_id": "mevzuat:odtu_yonetim_sistemi_politikasi",
+ "ad": "ODTÜ Yönetim Sistemi Politikası",
+ "kisa_ad": "Yönetim Sistemi Politikası",
+ "madde_prefix": "odtu_yonetim_sistemi_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "112 Yönetim Sistemi Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_yonetim_sistemi_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Yönetim Sistemi Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ YÖNETİM…",
+   "tam_metin": "(1) Yönetim Sistemi Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ YÖNETİM SİSTEMİ POLİTİKASI ODTÜ, tüm faaliyetlerini gerçekleştirirken aşağıdaki yönetim sistemi ilkelerini benimser:\n(2) • ODTÜ, misyon ve vizyonu doğrultusunda kurumsal gelişimini sürdürmek,\n(3) • Özgün yaklaşımlar ile Türkiye’de öncü olmak,\n(4) • İdari ve fiziki altyapının her duruma hazır ve/veya uyumlanabilir olmasını sağlamak,\n(5) • Sistemin bir bütün olarak ve yüksek verimlilikle işlerliğini sağlamak,\n(6) • Tüm paydaşlar ile etkin iletişim ve iş birliği mekanizmaları oluşturmak, geri bildirimleri sistematik olarak takip etmek, tüm süreçlere yansıtmak,\n(7) • Yönetim alanında yasal düzenlemelere uymak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Sistemi Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ YÖNETİM SİSTEMİ POLİTİKASI ODTÜ, tüm faaliyetlerini gerçekleştirirken aşağıdaki yönetim sistemi ilkelerini benimser:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• ODTÜ, misyon ve vizyonu doğrultusunda kurumsal gelişimini sürdürmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Özgün yaklaşımlar ile Türkiye’de öncü olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• İdari ve fiziki altyapının her duruma hazır ve/veya uyumlanabilir olmasını sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Sistemin bir bütün olarak ve yüksek verimlilikle işlerliğini sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Tüm paydaşlar ile etkin iletişim ve iş birliği mekanizmaları oluşturmak, geri bildirimleri sistematik olarak takip etmek, tüm süreçlere yansıtmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Yönetim alanında yasal düzenlemelere uymak.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

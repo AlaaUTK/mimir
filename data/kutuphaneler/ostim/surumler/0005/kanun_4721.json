@@ -1,0 +1,75 @@
+{
+ "mevzuat_id": "mevzuat:kanun_4721",
+ "ad": "4721 sayılı Türk Medeni Kanunu",
+ "kisa_ad": "4721 s. Türk Medeni Kanunu",
+ "madde_prefix": "kanun_4721",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "4721 Türk Medeni Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_4721_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "A. Hukukun uygulanması ve kaynakları",
+   "tam_metin": "(1) Kanun, sözüyle ve özüyle değindiği bütün konularda uygulanır.\n(2) Kanunda uygulanabilir bir hüküm yoksa, hâkim, örf ve âdet hukukuna göre, bu da yoksa kendisi kanun koyucu olsaydı nasıl bir kural koyacak idiyse ona göre karar verir.\n(3) Hâkim, karar verirken bilimsel görüşlerden ve yargı kararlarından yararlanır. B. Hukukî ilişkilerin kapsamı",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanun, sözüyle ve özüyle değindiği bütün konularda uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kanunda uygulanabilir bir hüküm yoksa, hâkim, örf ve âdet hukukuna göre, bu da yoksa kendisi kanun koyucu olsaydı nasıl bir kural koyacak idiyse ona göre karar verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Hâkim, karar verirken bilimsel görüşlerden ve yargı kararlarından yararlanır. B. Hukukî ilişkilerin kapsamı",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4721_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "I. Dürüst davranma",
+   "tam_metin": "(1) Herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır.\n(2) Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4721_m981",
+   "bolum": "BİRİNCİ BÖLÜM - ZİLYETLİK A. Zilyetlik kavramı ve türleri",
+   "madde_no": "Madde 981",
+   "madde_basligi": "Zilyet, her türlü gasp veya saldırıyı kuvvet kullanarak…",
+   "tam_metin": "(1) Zilyet, her türlü gasp veya saldırıyı kuvvet kullanarak defedebilir.\n(2) Zilyet, rızası dışında kendisinden alınan şeyi taşınmazlarda el koyanı kovarak, taşınırlarda ise eylem sırasında veya kaçarken yakalananın elinden alarak zilyetliğini koruyabilir. Ancak, zilyet durumun haklı göstermediği derecede kuvvet kullanmaktan kaçınmak zorundadır. 2. Zilyetliğin gasbında dava hakkı",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Zilyet, her türlü gasp veya saldırıyı kuvvet kullanarak defedebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Zilyet, rızası dışında kendisinden alınan şeyi taşınmazlarda el koyanı kovarak, taşınırlarda ise eylem sırasında veya kaçarken yakalananın elinden alarak zilyetliğini koruyabilir. Ancak, zilyet durumun haklı göstermediği derecede kuvvet kullanmaktan kaçınmak zorundadır. 2. Zilyetliğin gasbında dava hakkı",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,308 @@
+{
+ "mevzuat_id": "mevzuat:odtu_imza_yetkileri_yonergesi",
+ "ad": "ODTÜ İmza Yetkileri Yönergesi",
+ "kisa_ad": "İmza Yetkileri Yönergesi",
+ "madde_prefix": "odtu_imza_yetkileri_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "072 İmza Yetkileri Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, Orta Doğu Teknik Üniversitesi yöneticilerinin görev, yetki sorumluluklarını belirlemek, yetki ve sorumluluğu yönetimin her kademesine dağıtmak, yetki kullanımının ilke ve usullerini belirlemek, kalite yönetim sistemine göre hizmette verimliliği ve etkinliği arttırmak, bürokratik işlemleri azaltarak iş akışını hızlandırmaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, Orta Doğu Teknik Üniversitesi yöneticilerinin görev, yetki sorumluluklarını belirlemek, yetki ve sorumluluğu yönetimin her kademesine dağıtmak, yetki kullanımının ilke ve usullerini belirlemek, kalite yönetim sistemine göre hizmette verimliliği ve etkinliği arttırmak, bürokratik işlemleri azaltarak iş akışını hızlandırmaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, Orta Doğu Teknik Üniversitesi ve bağlı birimlerinde görev alan yöneticilerin imza yetkileri ile yetki devrini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Orta Doğu Teknik Üniversitesi ve bağlı birimlerinde görev alan yöneticilerin imza yetkileri ile yetki devrini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge,\na) 2547 Sayılı Yükseköğretim Kanunu,\nb) 657 Sayılı Devlet Memurları Kanunu,\nc) 5070 Sayılı Elektronik İmza Kanunu,\nç) 5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanunu\nd) 124 Sayılı Yükseköğretim Üst Kuruluşları ile Yükseköğretim Kurumlarının İdari Teşkilatı Hakkında Kanun Hükmünde Kararname,\ne) 02 Şubat 2015 tarih ve 29255 Sayılı Resmi Gazete’de yayımlanan “Resmi Yazışmalarda Uygulanacak Esas ve Usuller Hakkında Yönetmelik” hükümlerine,\nf) Diğer ilgili mevzuatlar, dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "2547 Sayılı Yükseköğretim Kanunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "657 Sayılı Devlet Memurları Kanunu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "5070 Sayılı Elektronik İmza Kanunu,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "5018 Sayılı Kamu Mali Yönetimi ve Kontrol Kanunu"
+      },
+      {
+       "bent_no": "d",
+       "metin": "124 Sayılı Yükseköğretim Üst Kuruluşları ile Yükseköğretim Kurumlarının İdari Teşkilatı Hakkında Kanun Hükmünde Kararname,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "02 Şubat 2015 tarih ve 29255 Sayılı Resmi Gazete’de yayımlanan “Resmi Yazışmalarda Uygulanacak Esas ve Usuller Hakkında Yönetmelik” hükümlerine,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Diğer ilgili mevzuatlar, dayanılarak hazırlanmıştır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Orta Doğu Teknik Üniversitesi Yetki Devri ve İmza Yetki/Yetkilileri Yönergesinin uygulanmasında; Üniversite: Orta Doğu Teknik Üniversitesini, Yönerge: Orta Doğu Teknik Üniversitesi Yetki Devri ve İmza Yetki/Yetkilileri Yönergesini, Yetki Devri: Kurum içinde üst kademe yöneticisinin, kendi iradesiyle kanunların izin verdiği konularda karar almak, eylemde bulunmak veya emir vermek hakkını parasal tutarı veya konu itibariyle sınırları açıkça gösterilecek şekilde, yazılı olarak, hiyerarşik yapı içinde astlarına devredilmesini, İmza Devri: Yetkili makamın, karar alma yetkisi saklı kalmak kaydı ile yetkili olduğu işlemlerden bir kısmının imzalanması yetkisini yardımcılarına veya astlarına devretmesini, Yönetmelik: Resmi Yazışmalarda Uygulanacak Esas ve Usuller Hakkında Yönetmeliğini, Senato: Orta Doğu Teknik Üniversitesi Senatosunu, Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu, Rektör: Orta Doğu Teknik Üniversitesi Rektörünü, Rektör Yardımcısı: Orta Doğu Teknik Üniversitesi Rektör Yardımcılarını, Dekan: Orta Doğu Teknik Üniversitesi Fakülte Dekanlarını, Enstitü Müdürü: Orta Doğu Teknik Üniversitesi Enstitü Müdürlerini, Yüksekokul Müdürü: Orta Doğu Teknik Üniversitesi Yüksekokul Müdürünü, Meslek Yüksekokulu Müdürü: Orta Doğu Teknik Üniversitesi Meslek Yüksekokul Müdürünü, Araştırma Merkezi Başkanı/ Müdürü: Orta Doğu Teknik Üniversitesi Araştırma Merkez Başkanlarını/Müdürlerini, Bölüm Başkanı: Orta Doğu Teknik Üniversitesi Bölüm Başkanlarını, Akademik Birim Amiri: 2547 sayılı Kanun ve Üniversitelerde Akademik Teşkilat Yönetmeliğine göre oluşturulan üst birim ve alt birim yöneticilerini, Genel Sekreter: Orta Doğu Teknik Üniversitesi Genel Sekreterini, Genel Sekreter Yardımcısı: Orta Doğu Teknik Üniversitesi Genel Sekreter Yardımcılarını, İç Denetçi: Orta Doğu Teknik Üniversitesi İç Denetçilerini, Daire Başkanı: Orta Doğu Teknik Üniversitesi Daire Başkanlarını, Hukuk Müşaviri: Orta Doğu Teknik Üniversitesi Hukuk Müşavirini, Fakülte/Enstitü/Yüksekokul Sekreteri: Orta Doğu Teknik Üniversitesi Fakülte/Enstitü/Yüksekokul Sekreterlerini, İşletme Müdürü: Döner Sermaye İşletme Müdürünü, İdari Birim Amiri: 124 sayılı Kanun Hükmünde Kararname ile düzenlenen Üniversitemiz İdari Teşkilat Birimlerini, 2547 Sayılı Kanunun 51. Maddesinde belirtilen Yönetim Birimleri ve benzeri Birim Amirlerini, Harcama Yetkilisi: Ödenek gönderme belgesiyle ödenek gönderilen harcama biriminin en üst yöneticisini, Gerçekleştirme Görevlisi: Harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürüten personeli, Muhasebe Yetkilisi: Muhasebe hizmetlerinin yürütülmesinden ve muhasebe biriminin yönetiminden sorumlu, usulüne göre atanmış yetkiliyi, Disiplin Amiri: 657 Sayılı Devlet Memurları Kanununda ve Yükseköğretim Kurumları Yönetici, Öğretim Elemanı ve Memurları Disiplin Yönetmeliğinde sayılan amirleri, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Orta Doğu Teknik Üniversitesi Yetki Devri ve İmza Yetki/Yetkilileri Yönergesinin uygulanmasında; Üniversite: Orta Doğu Teknik Üniversitesini, Yönerge: Orta Doğu Teknik Üniversitesi Yetki Devri ve İmza Yetki/Yetkilileri Yönergesini, Yetki Devri: Kurum içinde üst kademe yöneticisinin, kendi iradesiyle kanunların izin verdiği konularda karar almak, eylemde bulunmak veya emir vermek hakkını parasal tutarı veya konu itibariyle sınırları açıkça gösterilecek şekilde, yazılı olarak, hiyerarşik yapı içinde astlarına devredilmesini, İmza Devri: Yetkili makamın, karar alma yetkisi saklı kalmak kaydı ile yetkili olduğu işlemlerden bir kısmının imzalanması yetkisini yardımcılarına veya astlarına devretmesini, Yönetmelik: Resmi Yazışmalarda Uygulanacak Esas ve Usuller Hakkında Yönetmeliğini, Senato: Orta Doğu Teknik Üniversitesi Senatosunu, Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu, Rektör: Orta Doğu Teknik Üniversitesi Rektörünü, Rektör Yardımcısı: Orta Doğu Teknik Üniversitesi Rektör Yardımcılarını, Dekan: Orta Doğu Teknik Üniversitesi Fakülte Dekanlarını, Enstitü Müdürü: Orta Doğu Teknik Üniversitesi Enstitü Müdürlerini, Yüksekokul Müdürü: Orta Doğu Teknik Üniversitesi Yüksekokul Müdürünü, Meslek Yüksekokulu Müdürü: Orta Doğu Teknik Üniversitesi Meslek Yüksekokul Müdürünü, Araştırma Merkezi Başkanı/ Müdürü: Orta Doğu Teknik Üniversitesi Araştırma Merkez Başkanlarını/Müdürlerini, Bölüm Başkanı: Orta Doğu Teknik Üniversitesi Bölüm Başkanlarını, Akademik Birim Amiri: 2547 sayılı Kanun ve Üniversitelerde Akademik Teşkilat Yönetmeliğine göre oluşturulan üst birim ve alt birim yöneticilerini, Genel Sekreter: Orta Doğu Teknik Üniversitesi Genel Sekreterini, Genel Sekreter Yardımcısı: Orta Doğu Teknik Üniversitesi Genel Sekreter Yardımcılarını, İç Denetçi: Orta Doğu Teknik Üniversitesi İç Denetçilerini, Daire Başkanı: Orta Doğu Teknik Üniversitesi Daire Başkanlarını, Hukuk Müşaviri: Orta Doğu Teknik Üniversitesi Hukuk Müşavirini, Fakülte/Enstitü/Yüksekokul Sekreteri: Orta Doğu Teknik Üniversitesi Fakülte/Enstitü/Yüksekokul Sekreterlerini, İşletme Müdürü: Döner Sermaye İşletme Müdürünü, İdari Birim Amiri: 124 sayılı Kanun Hükmünde Kararname ile düzenlenen Üniversitemiz İdari Teşkilat Birimlerini, 2547 Sayılı Kanunun 51. Maddesinde belirtilen Yönetim Birimleri ve benzeri Birim Amirlerini, Harcama Yetkilisi: Ödenek gönderme belgesiyle ödenek gönderilen harcama biriminin en üst yöneticisini, Gerçekleştirme Görevlisi: Harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürüten personeli, Muhasebe Yetkilisi: Muhasebe hizmetlerinin yürütülmesinden ve muhasebe biriminin yönetiminden sorumlu, usulüne göre atanmış yetkiliyi, Disiplin Amiri: 657 Sayılı Devlet Memurları Kanununda ve Yükseköğretim Kurumları Yönetici, Öğretim Elemanı ve Memurları Disiplin Yönetmeliğinde sayılan amirleri, ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İmza Yetki/Yetkilileri",
+   "tam_metin": "(1) Rektör veya Görevlendirmiş Olduğu Rektör Yardımcısı, Genel Sekreterin Havale Edeceği Yazılar 1- Cumhurbaşkanlığı ve bağlı birimlerinden gelen yazılar, 2- TBMM ve TBMM'nin birim ve komisyon başkanlıklarından gelen yazılar, 3- Başbakan, Bakan ve Müsteşar imzası ile gelen yazılar, 4- Yükseköğretim Kurulu Başkanlığı, Üniversitelerarası Kurul Başkanlığı ve ÖSYM Başkanlığından gelen yazılar, 5- İç Denetim Koordinasyon Kurulundan ve Müstakil Genel Müdürlüklerden Genel Müdür imzası ile gelen yazılar, 6- Vali, Garnizon Komutanı ve Büyükşehir Belediye Başkanı imzası ile gelen yazılar. 7- Milli Güvenlik Kurulu Genel Sekreterliği'nden gelen yazılar, 8- Diğer Üniversitelerden Rektör imzası ile gelen yazılar, 9- Çeşitli kurum, birim ve kişilerden Rektörlük Makamına “Kişiye Özel”, “Çok Gizli” ve “Gizli” kaydıyla gelen yazılar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektör veya Görevlendirmiş Olduğu Rektör Yardımcısı, Genel Sekreterin Havale Edeceği Yazılar 1- Cumhurbaşkanlığı ve bağlı birimlerinden gelen yazılar, 2- TBMM ve TBMM'nin birim ve komisyon başkanlıklarından gelen yazılar, 3- Başbakan, Bakan ve Müsteşar imzası ile gelen yazılar, 4- Yükseköğretim Kurulu Başkanlığı, Üniversitelerarası Kurul Başkanlığı ve ÖSYM Başkanlığından gelen yazılar, 5- İç Denetim Koordinasyon Kurulundan ve Müstakil Genel Müdürlüklerden Genel Müdür imzası ile gelen yazılar, 6- Vali, Garnizon Komutanı ve Büyükşehir Belediye Başkanı imzası ile gelen yazılar. 7- Milli Güvenlik Kurulu Genel Sekreterliği'nden gelen yazılar, 8- Diğer Üniversitelerden Rektör imzası ile gelen yazılar, 9- Çeşitli kurum, birim ve kişilerden Rektörlük Makamına “Kişiye Özel”, “Çok Gizli” ve “Gizli” kaydıyla gelen yazılar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Rektör veya Görevlendirmiş Olduğu Rektör Yardımcısı, Genel Sekreter…",
+   "tam_metin": "(1) Rektör veya Görevlendirmiş Olduğu Rektör Yardımcısı, Genel Sekreter Tarafından İmzalanacak Yazı ve Onaylar 1- 2547 sayılı Yükseköğretim Kanununun 13. maddesinde hüküm altına alınan görev, yetki ve sorumluluklar ile ilgili karar, onay, iş ve işlemler, 2- Gerekli görülen hallerde, Senatoyu, Üniversite Yönetim Kurulunu, toplantıya çağırma konusundaki karar, onay, iş ve işlemler, 3- Fakülte ve bağlı bölümlerinin temsilcisi olan dekan atanması ile ilgili öneriyi Yükseköğretim Kuruluna sunma ile ilgili karar, onay, iş ve işlemler, 4- ODTÜ Kuzey Kıbrıs Kampüsü (KKK) Rektör ve Rektör Yardımcıları, Enstitü Müdürü, Yüksekokul Müdürü, Merkez Müdür/Başkanları atamaları ile ilgili karar, onay, iş ve işlemler, 5- Profesör/Doçent jüri ve tebrik yazışmaları, 6- Profesörlük, doçentlik, yardımcı doçentlik atamalarına ilişkin karar, onay, iş ve işlemler, 7- Öğretim görevlileri, okutmanlar, araştırma görevlileri, uzman, çevirici ve eğitim- öğretim planlamacısı atamalarına ilişkin karar, onay, iş ve işlemler, 8- Rektörün imzasına sunulacak yazıların paraflanması, 9- 2547 sayılı Kanunun 13. maddesinde hüküm altına alınan, rektörün birinci derecede yetkili ve sorumlu olduğu görevler dışında ve 57. maddeye dayanılarak devredilmesi uygun görülen yetki ve görevlere ilişkin yazılar, kararlar, onaylar, iş ve işlemler, 10- Doçentlik sınavları (eser inceleme, sözlü sınav) ile jüri ödemelerine ilişkin ilgili yazışmaların imzalanması, 11- Kuzey Kıbrıs Kampusu görevlendirmeleri ile ilgili yazışmaların imzalanması, 12- DOSAP, DSA, Ziyaretçi Araştırmacı, Konuk Bilim İnsanı yazışmalarının onaylanması/imzalanması, 13- 2547 sayılı Kanunun 31. maddesi uyarınca üniversitelerde ve bağlı birimlerinde atanmış öğretim üyesi bulunmayan, dersler veya herhangi bir dersin özel bilgi ve uzmanlık isteyen konularının eğitim- öğretim ve uygulamaları için, kendi uzmanlık alanlarındaki çalışma ve eserleri ile tanınmış kişilerin süreli veya ders saati ücretiyle görevlendirilmeleri önerilerinin onaylanması ile ilgili karar, onay, iş ve işlemler, 14- 2547 sayılı Kanunun 38. maddesi uyarınca, öğretim elemanlarının, üniversiteler dışındaki diğer kamu kurum ve kuruluşları ile vakıflarda geçici olarak görevlendirilebilmelerine ilişkin karar, onay, iş ve işlemler, 15- 2547 sayılı Kanunun 39. maddesi kapsamında geçici görevlendirmeler ile ilgili karar, onay, iş ve işlemler, 16- 2547 sayılı Kanunun 40. maddesi kapsamında, kurumlar arası yardımlaşma görevlendirmelerine ilişkin karar, onay, iş ve işlemler, 17- Öğretim Elemanları ve İdari Personellerin, 657 sayılı Kanunun 108.maddesinin A, D ve E bendleri uyarınca verilecek aylıksız izin ile ilgili karar onay iş ve işlemler, 18- Yabancı uyruklu öğretim elemanlarının atamaları ile sözleşmelerine ilişkin karar, onay, iş ve işlemler, 19- Öğretim elemanlarının bilimsel yönden denetlenmeleri konusunda düzenlenen rapor ve görüşlerin değerlendirilmesi ile ilgili karar, onay, iş ve işlemler, 20- 2547 sayılı Yükseköğretim Kanununun 52. maddesi; “Genel Sekreter ile daire başkanları, müdürler, hukuk müşavirleri ve uzmanlar üniversite yönetim kurulunun görüşü alınarak, fakülte, enstitü ve yüksekokul sekreterinin atanması ise ilgili dekan ve müdürün önerisi üzerine rektör tarafından yapılır. “ Bu kapsamdaki onay, iş ve işlemler, 21- Üniversitenin disiplin amiri olarak, 2547 Sayılı Yükseköğretim Kanunun “Disiplin ve Ceza” başlıklı 53. maddesi ile 657 Sayılı Devlet Memurları Kanununun “Disiplin cezalarının çeşitleri ile ceza uygulanacak fiil ve haller” başlıklı 125. Maddesi ile hüküm altına alınan disiplin cezaları ile ilgili karar, onay, iş ve işlemler, 22- 2547 sayılı Kanunun 56 ncı maddesinin (d) fıkrası uyarınca, bu fıkrada belirtilen tutara kadar bir hakkın veya menfaatin terkinini gerektiren, maddi ve hukuki nedenlerle kovuşturulmasında yüksek mahkeme ve mercilerde incelenmesini istemekte yarar bulunmayan, açılacak ve açılmış olan dava, icra ve benzeri takiplerden vazgeçilmesine veya uygun ödeme kararı alınmasına ilişkin, onay, iş ve işlemler, 23- Döner Sermaye İşletme Müdürlüğüne ilişkin karar, onay, iş ve işlemler, 24- Bilimsel Araştırma Projelerine ilişkin karar, onay, iş ve işlemler, 25- Öğretim elemanlarının, derece yükseltilmesi ve kademe ilerlemesine ilişkin karar, onay, iş ve işlemler, 26- Adaylık süresi sonunda başarısız olanlarla, adaylık süresi sonunda hal ve hareketlerinde memuriyetle bağdaşmayacak durumları, göreve devamsızlıkları, tespit edilenlerin ilişiklerinin kesilmesi ile ilgili karar, onay, iş ve işlemler, 27- Aday memurların asli memurluğa atanmalarına ilişkin karar, onay, iş ve işlemler, 28- Derece ilerlemesine hak kazanan memurların derece ilerlemesi ile ilgili karar, onay, iş ve işlemler 29- İdari görevlere atama ve yer değiştirmelere ilişkin karar, onay, iş ve işlemler, 30- 657 sayılı Kanuna tabi kurumlarda çalışan devlet memurlarının esas görevleri yanında, ikinci görev verilecek memur ve görevlere ilişkin karar, onay, iş ve işlemler, 31- 657 Sayılı Devlet Memurları Kanunun 4/B maddesi uyarınca sözleşmeli pozisyonlarda görev yapan personelin sözleşmeleri ve 4857 Sayılı İş Kanununa tabi çalışan kapsam dışı personelin, sözleşmelerine ilişkin karar, onay, iş ve işlemler. 32- Disiplin cezalarının, kanunda düzenlenen belli sürelerden sonra özlük dosyasından silinmesi başvuruları hakkında verilecek karar, onay, iş ve işlemler, 33- Gerektiği hallerde görevi başında kalmasında sakınca görülen memurların, görevden uzaklaştırılması kararları ve de görevden uzaklaştırılma tedbirine lüzum kalmayan kararların uygulanmasına ilişkin karar, onay, iş ve işlemler, 34- 657 sayılı Kanunun 122. maddesi uyarınca, kurum personelinin başarı, üstün başarı belgeleri ile para ödülü almaları konusunun ilgili Bakanlığa teklif edilmesi ile ilgili karar, onay, iş ve işlemler, 35- Öğrencilerin yurtdışı kültür, spor, proje faaliyetlerinde görevlendirilmelerine ilişkin karar, onay iş ve işlemler, 36- Akademik ve idari kadrolara ilişkin; atama izni, tahsis-tenkis, iptal-ihdas, kadro unvan ve derece değişikliği ile benzeri konularda Yükseköğretim Kurulu Başkanlığı, Maliye Bakanlığı ve Devlet Personel Başkanlığı ile yapılan her türlü yazışma, karar, onay, iş ve işlemler, 37- 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunun 11. maddesinde hüküm altına alınan, görev, yetki ve sorumlulukların yerine getirilmesine ilişkin karar onay iş ve işlemler, 38- Niteliğinden dolayı, mali yılla sınırlı tutulmayan ve sürekliliği bulunan ertesi yıla geçen, yüklenmeye girişilebilecek iş ve hizmetlerle ilgili karar onay iş ve işlemler, 39- Mali yıl içinde tamamlanması mümkün olmayan yatırım projeleri için gelecek yıllara yaygın yüklenmeye girişilmesine ilişkin karar, onay iş ve işlemler, 40- Bütçelerinde harcama birimleri sınıflandırılmayan hallerde harcama yetkisinin belirlenmesi ve yürütülmesine ilişkin karar, onay iş ve işlemler, 41- Açılmış akreditiflere ilişkin, kredi artıklarının ertesi yıla, idare bütçesinin ilgili tertibine ödenek kaydolma işlemlerine ilişkin karar, onay iş ve işlemler, 42- Toplanan gelirlere ilişkin 5018/37 madde hükümlerinin uygulanmasına yönelik karar, onay iş ve işlemler, 43- Kamu yararına kullanılmak üzere kamu idarelerine yapılan şartlı bağış ve yardımlar, dış finansman kaynağından sağlananlarda 4749 sayılı Kanun hükümleri saklı kalmak kaydıyla uygun görülmesine ilişkin karar, onay iş ve işlemler, 44- Harcama yetkilileri tarafından her yıl hazırlanan, birim faaliyet raporları esas alınarak, idare faaliyet raporunun düzenlenmesi, kamuoyuna açıklanması, Sayıştay ve Maliye Bakanlığına gönderilmesine ilişkin karar, onay, iş ve işlemler, 45- Kamu idareleri, mali yönetim ve kontrol sistemlerinin işleyişi konusunda, yetki ve sorumluluklar göz önünde bulundurularak, gerekli önlemlerin, kararların alınmasına ilişkin karar, onay, iş ve işlemler, 46- İç Denetim Birimi Başkanlığı kurulabilmesine ilişkin kararlar, iç denetçiler tarafından hazırlanan yıllık iç denetim programının onaylanmasına ilişkin karar, onay, iş ve işlemler, 47- 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanunun ilgili hükümleri uyarınca alınacak kararlara ilişkin karar, onay, iş ve işlemler, 48- İşin gereğine göre zorunlu olması halinde Harcırah Kanununda hüküm altına alınan, mutat yol ve taşıt araçları dışında, bir yol veya taşıt aracının kullanılmasına ilişkin karar, onay iş ve işlemler, 49- Harcama birimlerinin teklifleri dikkate alınarak, Strateji Geliştirme Daire Başkanlığı tarafından hazırlanan ayrıntılı harcama ve finansman programlarının onaylanmasına ilişkin karar, onay, iş ve işlemler, 50- Strateji Geliştirme Daire Başkanlığı tarafından ön mali kontrol sonucu, uygun görüş verilmeyen ve üst yöneticiye bildirilmek zorunda olan işlemlere ilişkin karar, onay, iş ve işlemler, 51- Strateji Geliştirme Daire Başkanlığı tarafından hazırlanan Üniversitemiz kesin hesabının onaylanması ile ilgili iş ve işlemler, 52- Strateji Geliştirme Daire Başkanının sınırları açıkça belirtilen görev ve yetkilerinden bazılarını ön mali kontrol alt birim yöneticisine devretmesine ilişkin karar, onay iş ve işlemler, 53- Bütçe Kanunu uyarınca, idare bütçeleri içinde yapılacak ödenek aktarma işlemlerine ilişkin karar, onay, iş ve işlemler, 54- Personel Daire Başkanlığı tarafından hazırlanan, Strateji Geliştirme Daire Başkanlığı tarafından kontrol edilen yan ödeme cetvellerine ilişkin onay iş ve işlemler, 55- İç Kontrol ve Ön Mali Kontrole İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 27. maddesi ve üniversitemiz Ön Mali Kontrol Yönergesinin 11.maddesinde belirtilen ön mali kontrol işlemlerinde esas alınacak işler ve parasal limitlerin, her mali yıl veya gerekli görüldüğü hallerde limitlerin yükseltilmesine ilişkin karar, onay, iş ve işlemler, 56- 4734 sayılı Kamu İhale Kanununun 62 nci maddesinin (ı) bendi ile Kamu İhale Genel Tebliğinin 21.4 üncü maddesi gereğince, KİK 21/f ve 22/d maddeleri kapsamında yapılacak mal ve hizmet alımı ile yapım işleri harcamalarında, üniversite bütçemizin yıllık ödenek toplamı üzerinden her biri için ayrı ayrı %10 limiti oranının aşılması zorunluluğu doğması durumunda buna ilişkin Kamu İhale Kurumundan uygun görüş alınması hususunda, Yükseköğretim Kurulu ve Milli Eğitim Bakanlığı ile yapılacak olan yazışmalar, 57- Taşınır Mal Yönetmeliğinin 39. maddesi gereğince, taşınırların devir, imha, hurdaya ayırma, satış ve terkini suretiyle kayıtlardan çıkartılmasında Maliye Bakanlığınca “Parasal Sınırlar ve Oranlar Tebliğinde” belirlenen parasal limitlerin üzerinde olan taşınırların kayıtlardan çıkartılmasına ilişkin karar, onay, iş ve işlemler, 58- 2942 sayılı Kamulaştırma Kanunu’nun 6 ncı maddesinin (c) fıkrası uyarınca üniversitemiz adına kamulaştırılacak taşınmazlarla ilgili “Kamu Yararı” kararı alınmasına ilişkin onay, iş ve işlemler, 59- Kamu Zararlarının Tahsiline İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin 6 ve 7 nci maddeleri uyarınca tespit edilen kamu zararları ile ilgili değerlendirmelere ilişkin onay, iş ve işlemler, 60- Özel mevzuatındaki hükümler saklı kalmak üzere idare hesaplarında kayıtlı olup, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun kapsamında izlenen kurum alacakları dışında kalan, zaruri veya mücbir sebeplerle takip ve tahsil imkânı kalmayan ve tahsili yapılacak takip giderlerinin asıl alacak tutarından fazla olacağı anlaşılan, Merkezi Yönetim Bütçe Kanunu (İ) cetvelinde gösterilen tutarlara kadar olan kamu alacaklarının kayıtlardan çıkartılmasına ilişkin karar, onay, iş ve işlemler, 61- Yazılı, görsel ve işitsel medyada yer alan Orta Doğu Teknik Üniversitesi'ni doğrudan ya da dolaylı yollardan ilgilendiren, 5187 sayılı Basın Kanunu kapsamında cevap ve düzeltme haklarına ilişkin karar, onay, iş ve işlemler, 62- Yukarıda belirtilen karar onay, iş ve işlemler dışında kanun, yönetmelik ve diğer ikincil mevzuatlarda düzenlenen Rektörün görev yetki ve sorumluluğunda olan, yetki devri yapılmamış konulardaki iş ve işlemler ile Rektörün imzalamayı uygun gördüğü, kararlar, onaylar ve diğer yazılar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektör veya Görevlendirmiş Olduğu Rektör Yardımcısı, Genel Sekreter Tarafından İmzalanacak Yazı ve Onaylar 1- 2547 sayılı Yükseköğretim Kanununun 13. maddesinde hüküm altına alınan görev, yetki ve sorumluluklar ile ilgili karar, onay, iş ve işlemler, 2- Gerekli görülen hallerde, Senatoyu, Üniversite Yönetim Kurulunu, toplantıya çağırma konusundaki karar, onay, iş ve işlemler, 3- Fakülte ve bağlı bölümlerinin temsilcisi olan dekan atanması ile ilgili öneriyi Yükseköğretim Kuruluna sunma ile ilgili karar, onay, iş ve işlemler, 4- ODTÜ Kuzey Kıbrıs Kampüsü (KKK) Rektör ve Rektör Yardımcıları, Enstitü Müdürü, Yüksekokul Müdürü, Merkez Müdür/Başkanları atamaları ile ilgili karar, onay, iş ve işlemler, 5- Profesör/Doçent jüri ve tebrik yazışmaları, 6- Profesörlük, doçentlik, yardımcı doçentlik atamalarına ilişkin karar, onay, iş ve işlemler, 7- Öğretim görevlileri, okutmanlar, araştırma görevlileri, uzman, çevirici ve eğitim- öğretim planlamacısı atamalarına ilişkin karar, onay, iş ve işlemler, 8- Rektörün imzasına sunulacak yazıların paraflanması, 9- 2547 sayılı Kanunun 13. maddesinde hüküm altına alınan, rektörün birinci derecede yetkili ve sorumlu olduğu görevler dışında ve 57. maddeye dayanılarak devredilmesi uygun görülen yetki ve görevlere ilişkin yazılar, kararlar, onaylar, iş ve işlemler, 10- Doçentlik sınavları (eser inceleme, sözlü sınav) ile jüri ödemelerine ilişkin ilgili yazışmaların imzalanması, 11- Kuzey Kıbrıs Kampusu görevlendirmeleri ile ilgili yazışmaların imzalanması, 12- DOSAP, DSA, Ziyaretçi Araştırmacı, Konuk Bilim İnsanı yazışmalarının onaylanması/imzalanması, 13- 2547 sayılı Kanunun 31. maddesi uyarınca üniversitelerde ve bağlı birimlerinde atanmış öğretim üyesi bulunmayan, dersler veya herhangi bir dersin özel bilgi ve uzmanlık isteyen konularının eğitim- öğretim ve uygulamaları için, kendi uzmanlık alanlarındaki çalışma ve eserleri ile tanınmış kişilerin süreli veya ders saati ücretiyle görevlendirilmeleri önerilerinin onaylanması ile ilgili karar, onay, iş ve işlemler, 14- 2547 sayılı Kanunun 38. maddesi uyarınca, öğretim elemanlarının, üniversiteler dışındaki diğer kamu kurum ve kuruluşları ile vakıflarda geçici olarak görevlendirilebilmelerine ilişkin karar, onay, iş ve işlemler, 15- 2547 sayılı Kanunun 39. maddesi kapsamında geçici görevlendirmeler ile ilgili karar, onay, iş ve işlemler, 16- 2547 sayılı Kanunun 40. maddesi kapsamında, kurumlar arası yardımlaşma görevlendirmelerine ilişkin karar, onay, iş ve işlemler, 17- Öğretim Elemanları ve İdari Personellerin, 657 sayılı Kanunun 108.maddesinin A, D ve E bendleri uyarınca verilecek aylıksız izin ile ilgili karar onay iş ve işlemler, 18- Yabancı uyruklu öğretim elemanlarının atamaları ile sözleşmelerine ilişkin karar, onay, iş ve işlemler, 19- Öğretim elemanlarının bilimsel yönden denetlenmeleri konusunda düzenlenen rapor ve görüşlerin değerlendirilmesi ile ilgili karar, onay, iş ve işlemler, 20- 2547 sayılı Yükseköğretim Kanununun 52. maddesi; “Genel Sekreter ile daire başkanları, müdürler, hukuk müşavirleri ve uzmanlar üniversite yönetim kurulunun görüşü alınarak, fakülte, enstitü ve yüksekokul sekreterinin atanması ise ilgili dekan ve müdürün önerisi üzerine rektör tarafından yapılır. “ Bu kapsamdaki onay, iş ve işlemler, 21- Üniversitenin disiplin amiri olarak, 2547 Sayılı Yükseköğretim Kanunun “Disiplin ve Ceza” başlıklı 53. maddesi ile 657 Sayılı Devlet Memurları Kanununun “Disiplin cezalarının çeşitleri ile ceza uygulanacak fiil ve haller” başlıklı 125. Maddesi ile hüküm altına alınan disiplin cezaları ile ilgili karar, onay, iş ve işlemler, 22- 2547 sayılı Kanunun 56 ncı maddesinin (d) fıkrası uyarınca, bu fıkrada belirtilen tutara kadar bir hakkın veya menfaatin terkinini gerektiren, maddi ve hukuki nedenlerle kovuşturulmasında yüksek mahkeme ve mercilerde incelenmesini istemekte yarar bulunmayan, açılacak ve açılmış olan dava, icra ve benzeri takiplerden vazgeçilmesine veya uygun ödeme kararı alınmasına ilişkin, onay, iş ve işlemler, 23- Döner Sermaye İşletme Müdürlüğüne ilişkin karar, onay, iş ve işlemler, 24- Bilimsel Araştırma Projelerine ilişkin karar, onay, iş ve işlemler, 25- Öğretim elemanlarının, derece yükseltilmesi ve kademe ilerlemesine ilişkin karar, onay, iş ve işlemler, 26- Adaylık süresi sonunda başarısız olanlarla, adaylık süresi sonunda hal ve hareketlerinde memuriyetle bağdaşmayacak durumları, göreve devamsızlıkları, tespit edilenlerin ilişiklerinin kesilmesi ile ilgili karar, onay, iş ve işlemler, 27- Aday memurların asli memurluğa atanmalarına ilişkin karar, onay, iş ve işlemler, 28- Derece ilerlemesine hak kazanan memurların derece ilerlemesi ile ilgili karar, onay, iş ve işlemler 29- İdari görevlere atama ve yer değiştirmelere ilişkin karar, onay, iş ve işlemler, 30- 657 sayılı Kanuna tabi kurumlarda çalışan devlet memurlarının esas görevleri yanında, ikinci görev verilecek memur ve görevlere ilişkin karar, onay, iş ve işlemler, 31- 657 Sayılı Devlet Memurları Kanunun 4/B maddesi uyarınca sözleşmeli pozisyonlarda görev yapan personelin sözleşmeleri ve 4857 Sayılı İş Kanununa tabi çalışan kapsam dışı personelin, sözleşmelerine ilişkin karar, onay, iş ve işlemler. 32- Disiplin cezalarının, kanunda düzenlenen belli sürelerden sonra özlük dosyasından silinmesi başvuruları hakkında verilecek karar, onay, iş ve işlemler, 33- Gerektiği hallerde görevi başında kalmasında sakınca görülen memurların, görevden uzaklaştırılması kararları ve de görevden uzaklaştırılma tedbirine lüzum kalmayan kararların uygulanmasına ilişkin karar, onay, iş ve işlemler, 34- 657 sayılı Kanunun 122. maddesi uyarınca, kurum personelinin başarı, üstün başarı belgeleri ile para ödülü almaları konusunun ilgili Bakanlığa teklif edilmesi ile ilgili karar, onay, iş ve işlemler, 35- Öğrencilerin yurtdışı kültür, spor, proje faaliyetlerinde görevlendirilmelerine ilişkin karar, onay iş ve işlemler, 36- Akademik ve idari kadrolara ilişkin; atama izni, tahsis-tenkis, iptal-ihdas, kadro unvan ve derece değişikliği ile benzeri konularda Yükseköğretim Kurulu Başkanlığı, Maliye Bakanlığı ve Devlet Personel Başkanlığı ile yapılan her türlü yazışma, karar, onay, iş ve işlemler, 37- 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunun 11. maddesinde hüküm altına alınan, görev, yetki ve sorumlulukların yerine getirilmesine ilişkin karar onay iş ve işlemler, 38- Niteliğinden dolayı, mali yılla sınırlı tutulmayan ve sürekliliği bulunan ertesi yıla geçen, yüklenmeye girişilebilecek iş ve hizmetlerle ilgili karar onay iş ve işlemler, 39- Mali yıl içinde tamamlanması mümkün olmayan yatırım projeleri için gelecek yıllara yaygın yüklenmeye girişilmesine ilişkin karar, onay iş ve işlemler, 40- Bütçelerinde harcama birimleri sınıflandırılmayan hallerde harcama yetkisinin belirlenmesi ve yürütülmesine ilişkin karar, onay iş ve işlemler, 41- Açılmış akreditiflere ilişkin, kredi artıklarının ertesi yıla, idare bütçesinin ilgili tertibine ödenek kaydolma işlemlerine ilişkin karar, onay iş ve işlemler, 42- Toplanan gelirlere ilişkin 5018/37 madde hükümlerinin uygulanmasına yönelik karar, onay iş ve işlemler, 43- Kamu yararına kullanılmak üzere kamu idarelerine yapılan şartlı bağış ve yardımlar, dış finansman kaynağından sağlananlarda 4749 sayılı Kanun hükümleri saklı kalmak kaydıyla uygun görülmesine ilişkin karar, onay iş ve işlemler, 44- Harcama yetkilileri tarafından her yıl hazırlanan, birim faaliyet raporları esas alınarak, idare faaliyet raporunun düzenlenmesi, kamuoyuna açıklanması, Sayıştay ve Maliye Bakanlığına gönderilmesine ilişkin karar, onay, iş ve işlemler, 45- Kamu idareleri, mali yönetim ve kontrol sistemlerinin işleyişi konusunda, yetki ve sorumluluklar göz önünde bulundurularak, gerekli önlemlerin, kararların alınmasına ilişkin karar, onay, iş ve işlemler, 46- İç Denetim Birimi Başkanlığı kurulabilmesine ilişkin kararlar, iç denetçiler tarafından hazırlanan yıllık iç denetim programının onaylanmasına ilişkin karar, onay, iş ve işlemler, 47- 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanunun ilgili hükümleri uyarınca alınacak kararlara ilişkin karar, onay, iş ve işlemler, 48- İşin gereğine göre zorunlu olması halinde Harcırah Kanununda hüküm altına alınan, mutat yol ve taşıt araçları dışında, bir yol veya taşıt aracının kullanılmasına ilişkin karar, onay iş ve işlemler, 49- Harcama birimlerinin teklifleri dikkate alınarak, Strateji Geliştirme Daire Başkanlığı tarafından hazırlanan ayrıntılı harcama ve finansman programlarının onaylanmasına ilişkin karar, onay, iş ve işlemler, 50- Strateji Geliştirme Daire Başkanlığı tarafından ön mali kontrol sonucu, uygun görüş verilmeyen ve üst yöneticiye bildirilmek zorunda olan işlemlere ilişkin karar, onay, iş ve işlemler, 51- Strateji Geliştirme Daire Başkanlığı tarafından hazırlanan Üniversitemiz kesin hesabının onaylanması ile ilgili iş ve işlemler, 52- Strateji Geliştirme Daire Başkanının sınırları açıkça belirtilen görev ve yetkilerinden bazılarını ön mali kontrol alt birim yöneticisine devretmesine ilişkin karar, onay iş ve işlemler, 53- Bütçe Kanunu uyarınca, idare bütçeleri içinde yapılacak ödenek aktarma işlemlerine ilişkin karar, onay, iş ve işlemler, 54- Personel Daire Başkanlığı tarafından hazırlanan, Strateji Geliştirme Daire Başkanlığı tarafından kontrol edilen yan ödeme cetvellerine ilişkin onay iş ve işlemler, 55- İç Kontrol ve Ön Mali Kontrole İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 27. maddesi ve üniversitemiz Ön Mali Kontrol Yönergesinin 11.maddesinde belirtilen ön mali kontrol işlemlerinde esas alınacak işler ve parasal limitlerin, her mali yıl veya gerekli görüldüğü hallerde limitlerin yükseltilmesine ilişkin karar, onay, iş ve işlemler, 56- 4734 sayılı Kamu İhale Kanununun 62 nci maddesinin (ı) bendi ile Kamu İhale Genel Tebliğinin 21.4 üncü maddesi gereğince, KİK 21/f ve 22/d maddeleri kapsamında yapılacak mal ve hizmet alımı ile yapım işleri harcamalarında, üniversite bütçemizin yıllık ödenek toplamı üzerinden her biri için ayrı ayrı %10 limiti oranının aşılması zorunluluğu doğması durumunda buna ilişkin Kamu İhale Kurumundan uygun görüş alınması hususunda, Yükseköğretim Kurulu ve Milli Eğitim Bakanlığı ile yapılacak olan yazışmalar, 57- Taşınır Mal Yönetmeliğinin 39. maddesi gereğince, taşınırların devir, imha, hurdaya ayırma, satış ve terkini suretiyle kayıtlardan çıkartılmasında Maliye Bakanlığınca “Parasal Sınırlar ve Oranlar Tebliğinde” belirlenen parasal limitlerin üzerinde olan taşınırların kayıtlardan çıkartılmasına ilişkin karar, onay, iş ve işlemler, 58- 2942 sayılı Kamulaştırma Kanunu’nun 6 ncı maddesinin (c) fıkrası uyarınca üniversitemiz adına kamulaştırılacak taşınmazlarla ilgili “Kamu Yararı” kararı alınmasına ilişkin onay, iş ve işlemler, 59- Kamu Zararlarının Tahsiline İlişkin Usul ve Esaslar Hakkındaki Yönetmeliğin 6 ve 7 nci maddeleri uyarınca tespit edilen kamu zararları ile ilgili değerlendirmelere ilişkin onay, iş ve işlemler, 60- Özel mevzuatındaki hükümler saklı kalmak üzere idare hesaplarında kayıtlı olup, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun kapsamında izlenen kurum alacakları dışında kalan, zaruri veya mücbir sebeplerle takip ve tahsil imkânı kalmayan ve tahsili yapılacak takip giderlerinin asıl alacak tutarından fazla olacağı anlaşılan, Merkezi Yönetim Bütçe Kanunu (İ) cetvelinde gösterilen tutarlara kadar olan kamu alacaklarının kayıtlardan çıkartılmasına ilişkin karar, onay, iş ve işlemler, 61- Yazılı, görsel ve işitsel medyada yer alan Orta Doğu Teknik Üniversitesi'ni doğrudan ya da dolaylı yollardan ilgilendiren, 5187 sayılı Basın Kanunu kapsamında cevap ve düzeltme haklarına ilişkin karar, onay, iş ve işlemler, 62- Yukarıda belirtilen karar onay, iş ve işlemler dışında kanun, yönetmelik ve diğer ikincil mevzuatlarda düzenlenen Rektörün görev yetki ve sorumluluğunda olan, yetki devri yapılmamış konulardaki iş ve işlemler ile Rektörün imzalamayı uygun gördüğü, kararlar, onaylar ve diğer yazılar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Genel Sekreter Tarafından İmzalanacak Yazı ve Onaylar Genel…",
+   "tam_metin": "(1) Genel Sekreter Tarafından İmzalanacak Yazı ve Onaylar Genel Sekreter, üniversite idari teşkilatının başıdır, çalışmalarında 124 sayılı KHK nin 27. maddesinde hüküm altına alınan görevlerin yerine getirilmesinde rektöre karşı sorumludur. 1. Üniversite idari teşkilatında bulunan birimlerin verimli, düzenli ve uyumlu şekilde çalışmasını sağlamak, 2. Üniversite Senatosu ile Üniversite Yönetim Kurulunda oya katılmaksızın raportörlük görevi yapmak; bu kurullarda alınan kararların yazılması, korunması ve saklanmasını sağlamak, 3. Üniversite Senatosu ile Üniversite Yönetim Kurulunun kararlarını üniversiteye bağlı birimlere iletmek, 4. Üniversite idari teşkilatında görevlendirilecek personel hakkında rektöre öneride bulunmak, 5. Basın ve halkla ilişkiler hizmetinin yürütülmesini sağlamak, 6. Rektör Makamının yazışmalarını yürütmek, 7. Rektörlüğün protokol, ziyaret ve tören işlerini düzenlemek, 8. Rektör tarafından verilecek benzeri görevleri yapmak, yukarıda sayılan görevlerin yerine getirilmesine ilişkin karar, onay, iş ve işlemler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel Sekreter Tarafından İmzalanacak Yazı ve Onaylar Genel Sekreter, üniversite idari teşkilatının başıdır, çalışmalarında 124 sayılı KHK nin 27. maddesinde hüküm altına alınan görevlerin yerine getirilmesinde rektöre karşı sorumludur. 1. Üniversite idari teşkilatında bulunan birimlerin verimli, düzenli ve uyumlu şekilde çalışmasını sağlamak, 2. Üniversite Senatosu ile Üniversite Yönetim Kurulunda oya katılmaksızın raportörlük görevi yapmak; bu kurullarda alınan kararların yazılması, korunması ve saklanmasını sağlamak, 3. Üniversite Senatosu ile Üniversite Yönetim Kurulunun kararlarını üniversiteye bağlı birimlere iletmek, 4. Üniversite idari teşkilatında görevlendirilecek personel hakkında rektöre öneride bulunmak, 5. Basın ve halkla ilişkiler hizmetinin yürütülmesini sağlamak, 6. Rektör Makamının yazışmalarını yürütmek, 7. Rektörlüğün protokol, ziyaret ve tören işlerini düzenlemek, 8. Rektör tarafından verilecek benzeri görevleri yapmak, yukarıda sayılan görevlerin yerine getirilmesine ilişkin karar, onay, iş ve işlemler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Fakülte Dekanları, Enstitü, Yüksekokul, Meslek Yüksekokulu ve Araştırma…",
+   "tam_metin": "(1) Fakülte Dekanları, Enstitü, Yüksekokul, Meslek Yüksekokulu ve Araştırma Merkezi Başkanları /Müdürleri Tarafından İmzalanacak Yazı ve Onaylar İlgili Kanun, Kanun Hükmünde Kararname, Yönetmelik, Tebliğ ve Genelge hükümleri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülte Dekanları, Enstitü, Yüksekokul, Meslek Yüksekokulu ve Araştırma Merkezi Başkanları /Müdürleri Tarafından İmzalanacak Yazı ve Onaylar İlgili Kanun, Kanun Hükmünde Kararname, Yönetmelik, Tebliğ ve Genelge hükümleri",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "uyarınca ve Rektör tarafından verilen görevlerin yerine getirilmesine ilişkin imzalanacak yazılar, karar, onay iş ve işlemler,",
+   "tam_metin": "(1) Genel Sekreter Yardımcıları Tarafından İmzalanacak Yazı ve Onaylar Rektör ve Genel Sekreter tarafından verilen görevlere ilişkin yazılar, onaylar, iş ve işlemler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel Sekreter Yardımcıları Tarafından İmzalanacak Yazı ve Onaylar Rektör ve Genel Sekreter tarafından verilen görevlere ilişkin yazılar, onaylar, iş ve işlemler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İç Denetim Biriminde Görevli İç Denetçiler Tarafından İmzalanacak…",
+   "tam_metin": "(1) İç Denetim Biriminde Görevli İç Denetçiler Tarafından İmzalanacak Yazı ve Onaylar Kamu idarelerinin yıllık iç denetim programı rektörün önerileri de dikkate alınarak iç denetçiler tarafından hazırlanır ve üst yönetici (Rektör) tarafından onaylanır,\na) Nesnel risk analizlerine dayanarak kamu idarelerinin yönetim ve kontrol yapılarını değerlendirmek,\nb) Kaynakların etkili, ekonomik ve verimli kullanılması bakımından incelemeler yapmak ve önerilerde bulunmak,\nc) Harcama sonrasında yasal uygunluk denetimi yapmak,\nd) İdarenin harcamalarının, malî işlemlere ilişkin karar ve tasarruflarının, amaç ve politikalara, kalkınma planına, programlara, stratejik planlara ve performans programlarına uygunluğunu izlemek ve değerlendirmek,\ne) Malî yönetim ve kontrol süreçlerinin sistem denetimini yapmak ve bu konularda önerilerde bulunmak,\nf) Denetim sonuçları çerçevesinde iyileştirmelere yönelik önerilerde bulunmak,\ng) Denetim sırasında veya denetim sonuçlarına göre soruşturma açılmasını gerektirecek bir duruma rastlandığında, ilgili idarenin en üst amirine (Rektöre) bildirmek, Yukarıda sayılan görevlerin yerine getirilmesine ilişkin karar, onay, iş ve işlemler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç Denetim Biriminde Görevli İç Denetçiler Tarafından İmzalanacak Yazı ve Onaylar Kamu idarelerinin yıllık iç denetim programı rektörün önerileri de dikkate alınarak iç denetçiler tarafından hazırlanır ve üst yönetici (Rektör) tarafından onaylanır,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Nesnel risk analizlerine dayanarak kamu idarelerinin yönetim ve kontrol yapılarını değerlendirmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kaynakların etkili, ekonomik ve verimli kullanılması bakımından incelemeler yapmak ve önerilerde bulunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Harcama sonrasında yasal uygunluk denetimi yapmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İdarenin harcamalarının, malî işlemlere ilişkin karar ve tasarruflarının, amaç ve politikalara, kalkınma planına, programlara, stratejik planlara ve performans programlarına uygunluğunu izlemek ve değerlendirmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Malî yönetim ve kontrol süreçlerinin sistem denetimini yapmak ve bu konularda önerilerde bulunmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Denetim sonuçları çerçevesinde iyileştirmelere yönelik önerilerde bulunmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Denetim sırasında veya denetim sonuçlarına göre soruşturma açılmasını gerektirecek bir duruma rastlandığında, ilgili idarenin en üst amirine (Rektöre) bildirmek, Yukarıda sayılan görevlerin yerine getirilmesine ilişkin karar, onay, iş ve işlemler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Daire Başkanları Tarafından İmzalanacak Yazı ve Onaylar Daire…",
+   "tam_metin": "(1) Daire Başkanları Tarafından İmzalanacak Yazı ve Onaylar Daire başkanları 124 sayılı KHK’nın ilgili maddelerinde hüküm altına alınan görevler ve rektör tarafından verilen diğer görevlere ilişkin yazılar, onaylar, iş ve işlemler. Strateji Geliştirme Daire Başkanı; 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunun 60. maddesi ile 5436 sayılı Kanunun 15. maddesine dayanılarak, hazırlanan Strateji Geliştirme Birimlerinin Çalışma Usul ve Esasları Hakkında Yönetmeliğin ilgili hükümlerinde sayılan görevler ve rektör tarafından verilen diğer görevlere ilişkin yazılar, onaylar, iş ve işlemler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Daire Başkanları Tarafından İmzalanacak Yazı ve Onaylar Daire başkanları 124 sayılı KHK’nın ilgili maddelerinde hüküm altına alınan görevler ve rektör tarafından verilen diğer görevlere ilişkin yazılar, onaylar, iş ve işlemler. Strateji Geliştirme Daire Başkanı; 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunun 60. maddesi ile 5436 sayılı Kanunun 15. maddesine dayanılarak, hazırlanan Strateji Geliştirme Birimlerinin Çalışma Usul ve Esasları Hakkında Yönetmeliğin ilgili hükümlerinde sayılan görevler ve rektör tarafından verilen diğer görevlere ilişkin yazılar, onaylar, iş ve işlemler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Hukuk Müşaviri Tarafından İmzalanacak Yazı ve Onaylar",
+   "tam_metin": "(1) Hukuk Müşaviri Tarafından İmzalanacak Yazı ve Onaylar\na. Üniversitenin genel idarî işleyişi, mevzuatın uygulanması ve yorumlanması, öğrenci, personel ve diğer kişi ve kurumlarla ilgili tesis edeceği işlemler ve/veya uygulamalarına esas teşkil etmek üzere hukukî mütalaalar ve benzeri diğer yazışmalar Hukuk Müşavirinin imzasını taşır.\nb. Üniversitenin öğrencileri, personeli, diğer kişi ve kurumlarla olan anlaşmazlık ve uyuşmazlıklarda adli ve idarî mercilerde Üniversite’nin haklarını savunma ile ilgili yazılar.\nc. Üniversitenin tasarruflarının yürürlükteki kanunlara uygun olarak icra edilmesinde idareye yardımcı olma ve verilecek benzeri diğer görevleri yerine getirmeye ilişkin karar, onay, iş ve işlemler Avukatların imzasını taşır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hukuk Müşaviri Tarafından İmzalanacak Yazı ve Onaylar",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitenin genel idarî işleyişi, mevzuatın uygulanması ve yorumlanması, öğrenci, personel ve diğer kişi ve kurumlarla ilgili tesis edeceği işlemler ve/veya uygulamalarına esas teşkil etmek üzere hukukî mütalaalar ve benzeri diğer yazışmalar Hukuk Müşavirinin imzasını taşır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitenin öğrencileri, personeli, diğer kişi ve kurumlarla olan anlaşmazlık ve uyuşmazlıklarda adli ve idarî mercilerde Üniversite’nin haklarını savunma ile ilgili yazılar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversitenin tasarruflarının yürürlükteki kanunlara uygun olarak icra edilmesinde idareye yardımcı olma ve verilecek benzeri diğer görevleri yerine getirmeye ilişkin karar, onay, iş ve işlemler Avukatların imzasını taşır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Diğer Hususlar",
+   "tam_metin": "(1) Yönergede hüküm altına alınan iş ve işlemlere ilişkin ilgili mevzuatlar gereğince ortaya çıkabilecek düzenlemeler/değişiklikler, Genel Sekreterin önerisi ile Rektör tarafından yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönergede hüküm altına alınan iş ve işlemlere ilişkin ilgili mevzuatlar gereğince ortaya çıkabilecek düzenlemeler/değişiklikler, Genel Sekreterin önerisi ile Rektör tarafından yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Bu Yönergede hüküm bulunmayan hususlarda, Üniversitenin tabi olduğu…",
+   "tam_metin": "(1) Bu Yönergede hüküm bulunmayan hususlarda, Üniversitenin tabi olduğu diğer mevzuat hükümleri uygulanır. Bu Yönergenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Üniversite yetkilidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede hüküm bulunmayan hususlarda, Üniversitenin tabi olduğu diğer mevzuat hükümleri uygulanır. Bu Yönergenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Üniversite yetkilidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge .. /.. /…. tarihinden geçerli olmak üzere 16 madde olarak, Üniversite Yönetim Kurulu kararı ile Rektörün onayına müteakip yürürlüğe girer ve yeni bir düzenleme yapılıncaya kadar yürürlükte kalır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge .. /.. /…. tarihinden geçerli olmak üzere 16 madde olarak, Üniversite Yönetim Kurulu kararı ile Rektörün onayına müteakip yürürlüğe girer ve yeni bir düzenleme yapılıncaya kadar yürürlükte kalır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_imza_yetkileri_yonergesi_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönergeyi Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeyi Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

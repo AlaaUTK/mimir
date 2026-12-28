@@ -1,0 +1,777 @@
+{
+ "mevzuat_id": "mevzuat:ic_denetim_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi İç Denetim Yönergesi",
+ "kisa_ad": "İç Denetim Yönergesi",
+ "madde_prefix": "ic_denetim_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "041 İÇ DENETİM YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönergenin amacı, OSTİM Teknik Üniversitesi İç Denetim Biriminin işleyişi, yönetimi ile iç denetim faaliyetlerinin yürütülmesine ilişkin usul ve esasları düzenlemektir.\n(2) Bu Yönerge, iç denetim faaliyetlerini, iç denetim birimi ile denetlenen birimleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, OSTİM Teknik Üniversitesi İç Denetim Biriminin işleyişi, yönetimi ile iç denetim faaliyetlerinin yürütülmesine ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönerge, iç denetim faaliyetlerini, iç denetim birimi ile denetlenen birimleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu ile 28/3/1983 tarihli ve 2809 sayılı Yükseköğretim Kurumları Teşkilatı Kanununun ek 174’üncü maddesine ve 03/12/2018 tarihli ve 30614 sayılı Resmî Gazetede yayımlanarak yürürlüğe girmiş bulunan OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 11 inci maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu ile 28/3/1983 tarihli ve 2809 sayılı Yükseköğretim Kurumları Teşkilatı Kanununun ek 174’üncü maddesine ve 03/12/2018 tarihli ve 30614 sayılı Resmî Gazetede yayımlanarak yürürlüğe girmiş bulunan OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 11 inci maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönerge’de geçen;\na) Yönerge: Bu Yönerge’yi,\nb) Üniversite: OSTİM Teknik Üniversitesini,\nc) Mütevelli Heyeti: OSTİM Teknik Üniversitesi Mütevelli Heyetini,\nç) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nd) İç Denetim: Üniversitenin çalışmalarına değer katmak ve geliştirmek için kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendirmek ve rehberlik yapmak amacıyla yapılan bağımsız, nesnel güvence sağlama ve danışmanlık faaliyetini,\ne) İç Denetçi: Bu Yönerge’ye göre iç denetim faaliyetlerini gerçekleştirmekle görevli ve sorumlu İç Denetim Birimi Yöneticisini ve iç denetçileri,\nf) İç Denetim Birimi: İç denetim yapmak üzere oluşturulan birimi,\ng) Ekonomiklik: Bir faaliyetin planlanmış sonuçlarına ya da çıktılarına ulaşmak için kullanılan kaynakların maliyetini en aza indirmeyi,\nğ) Etkililik: Bir faaliyetin, planlanan ve gerçekleşen etkisi arasındaki ilişkiyi; hedefe ulaşma derecesini ve yerindeliğini,\nh) İç Kontrol: Üniversitenin amaçlarına, belirlenmiş politikalara ve mevzuata uygun olarak faaliyetlerin etkili, ekonomik ve verimli bir şekilde yürütülmesini, varlık ve kaynakların korunmasını, muhasebe kayıtlarının doğru ve tam olarak tutulmasını, malî bilgi ve yönetim bilgisinin zamanında ve güvenilir olarak üretilmesini sağlamak üzere Üniversite tarafından oluşturulan organizasyon, yöntem ve süreçle iç denetimi kapsayan malî ve diğer kontroller bütününü,\nı) Risk: Üniversitenin kuruluş amaçları ile stratejik hedeflerine ulaşmasına ve görevlerinin ifasına engel olabilecek veya beklenmeyen zararlara yol açabilecek muhtemel durum ya da olayları,\ni) Risk Analizi: Üniversiteye, kaynaklarına ve varlıklarına yönelik risklerin değerlendirilmesini,\nj) Risk Yönetimi: Risklerin tanımlanması, değerlendirilmesi ve etkisinin kabul edilebilir bir seviyede tutulabilmesi için gerekli kontrollerin uygulanması, gözden geçirilmesi ve raporlanmasını sağlayan yönetimi,\nk) Verimlilik: Kullanılan kaynaklarla, bir faaliyetin sonuçlarını ya da çıktılarını azamiye çıkarmayı, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge’de geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönerge: Bu Yönerge’yi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mütevelli Heyeti: OSTİM Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İç Denetim: Üniversitenin çalışmalarına değer katmak ve geliştirmek için kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendirmek ve rehberlik yapmak amacıyla yapılan bağımsız, nesnel güvence sağlama ve danışmanlık faaliyetini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İç Denetçi: Bu Yönerge’ye göre iç denetim faaliyetlerini gerçekleştirmekle görevli ve sorumlu İç Denetim Birimi Yöneticisini ve iç denetçileri,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İç Denetim Birimi: İç denetim yapmak üzere oluşturulan birimi,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Ekonomiklik: Bir faaliyetin planlanmış sonuçlarına ya da çıktılarına ulaşmak için kullanılan kaynakların maliyetini en aza indirmeyi,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Etkililik: Bir faaliyetin, planlanan ve gerçekleşen etkisi arasındaki ilişkiyi; hedefe ulaşma derecesini ve yerindeliğini,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İç Kontrol: Üniversitenin amaçlarına, belirlenmiş politikalara ve mevzuata uygun olarak faaliyetlerin etkili, ekonomik ve verimli bir şekilde yürütülmesini, varlık ve kaynakların korunmasını, muhasebe kayıtlarının doğru ve tam olarak tutulmasını, malî bilgi ve yönetim bilgisinin zamanında ve güvenilir olarak üretilmesini sağlamak üzere Üniversite tarafından oluşturulan organizasyon, yöntem ve süreçle iç denetimi kapsayan malî ve diğer kontroller bütününü,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Risk: Üniversitenin kuruluş amaçları ile stratejik hedeflerine ulaşmasına ve görevlerinin ifasına engel olabilecek veya beklenmeyen zararlara yol açabilecek muhtemel durum ya da olayları,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Risk Analizi: Üniversiteye, kaynaklarına ve varlıklarına yönelik risklerin değerlendirilmesini,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Risk Yönetimi: Risklerin tanımlanması, değerlendirilmesi ve etkisinin kabul edilebilir bir seviyede tutulabilmesi için gerekli kontrollerin uygulanması, gözden geçirilmesi ve raporlanmasını sağlayan yönetimi,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Verimlilik: Kullanılan kaynaklarla, bir faaliyetin sonuçlarını ya da çıktılarını azamiye çıkarmayı, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m4",
+   "bolum": "İKİNCİ BÖLÜM - İç Denetimin İlkeleri ve Hedefleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "İç denetimin ilkeleri",
+   "tam_metin": "(1) İç denetim faaliyetlerinin yürütülmesinde bu maddede belirlenen ilkelere uyulur.\n(2) İç denetim ile ilgili ana ilkeler aşağıda belirtilmiştir:\na) Dürüst, adil ve faziletli davranmak.\nb) Yetkinlik ve profesyonel özen sergilemek.\nc) Objektif olmak ve etki altında kalmadan çalışmak.\nç) Üniversitenin stratejileri, hedefleri ve riskleri ile uyumlu çalışmak.\nd) Faaliyetlerin yerine getirilmesinde kalite ve sürekli gelişimi esas almak.\ne) Etkili bir şekilde iletişim kurmak.\nf) Risk bazlı güvence sağlamak.\ng) İç görülü, proaktif ve gelecek odaklı olmak.\nğ) Kurumsal gelişimi teşvik etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetim faaliyetlerinin yürütülmesinde bu maddede belirlenen ilkelere uyulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetim ile ilgili ana ilkeler aşağıda belirtilmiştir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Dürüst, adil ve faziletli davranmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yetkinlik ve profesyonel özen sergilemek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Objektif olmak ve etki altında kalmadan çalışmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversitenin stratejileri, hedefleri ve riskleri ile uyumlu çalışmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Faaliyetlerin yerine getirilmesinde kalite ve sürekli gelişimi esas almak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Etkili bir şekilde iletişim kurmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Risk bazlı güvence sağlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "İç görülü, proaktif ve gelecek odaklı olmak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Kurumsal gelişimi teşvik etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - İç Denetimin İlkeleri ve Hedefleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Gizlilik",
+   "tam_metin": "(1) İç Denetim Biriminde görevli olanlar; denetim sırasında sahip oldukları bilgileri gizli tutmayı, gizliliğin sağlanması ve güvenliği için gerekli teknik ve idari her türlü tedbiri almayı ve gerekli özeni göstermeyi taahhüt ederler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç Denetim Biriminde görevli olanlar; denetim sırasında sahip oldukları bilgileri gizli tutmayı, gizliliğin sağlanması ve güvenliği için gerekli teknik ve idari her türlü tedbiri almayı ve gerekli özeni göstermeyi taahhüt ederler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - İç Denetimin İlkeleri ve Hedefleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "İç denetimin hedefleri",
+   "tam_metin": "(1) İç denetim faaliyeti; Üniversitenin faaliyetlerinin amaç ve politikalara, kalkınma planına, programlara, stratejik planlara, performans programlarına ve mevzuata uygun olarak planlanmasını ve yürütülmesini, kaynakların etkili, ekonomik ve verimli kullanılmasını, bilgilerin güvenilirliğini, bütünlüğünü ve zamanında elde edilebilirliğini sağlamayı hedefler.\n(2) İç denetim faaliyeti; sistematik, disiplinli ve risk esaslı bir yaklaşımla, kurumsal yönetim, risk yönetimi ve kontrol süreçlerini değerlendirir ve bu süreçlerin iyileştirilmesine katkıda bulunur.\n(3) İç denetim faaliyeti sonucunda, Üniversitenin varlıklarının güvence altına alınması, iç kontrol sisteminin etkinliği ve risklerin asgariye indirilmesi için Üniversitenin faaliyetlerini olumsuz etkileyebilecek risklerin tanımlanması, gerekli önlemlerin alınması, sürekli gözden geçirilmesi ve mümkünse sayısallaştırılması konularında önerilerde bulunur. İç denetim, nesnel güvence sağlamanın yanında, özellikle risk yönetimi, kontrol ve yönetim süreçlerini geliştirmede Üniversiteye yardımcı olmak üzere bağımsız ve tarafsız bir danışmanlık hizmeti sağlar. Nesnel güvence sağlama, Üniversitenin risk yönetimi ile kontrol ve yönetim süreçlerinin etkin bir şekilde işlediğine, üretilen bilgilerin doğruluğuna ve tamlığına, faaliyetlerin etkili, ekonomik, verimli ve mevzuata uygun bir şekilde gerçekleştirildiğine, varlıkların korunduğuna dair Üniversite içine ve Üniversite dışına yeterli güvencenin verilmesidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetim faaliyeti; Üniversitenin faaliyetlerinin amaç ve politikalara, kalkınma planına, programlara, stratejik planlara, performans programlarına ve mevzuata uygun olarak planlanmasını ve yürütülmesini, kaynakların etkili, ekonomik ve verimli kullanılmasını, bilgilerin güvenilirliğini, bütünlüğünü ve zamanında elde edilebilirliğini sağlamayı hedefler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetim faaliyeti; sistematik, disiplinli ve risk esaslı bir yaklaşımla, kurumsal yönetim, risk yönetimi ve kontrol süreçlerini değerlendirir ve bu süreçlerin iyileştirilmesine katkıda bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İç denetim faaliyeti sonucunda, Üniversitenin varlıklarının güvence altına alınması, iç kontrol sisteminin etkinliği ve risklerin asgariye indirilmesi için Üniversitenin faaliyetlerini olumsuz etkileyebilecek risklerin tanımlanması, gerekli önlemlerin alınması, sürekli gözden geçirilmesi ve mümkünse sayısallaştırılması konularında önerilerde bulunur. İç denetim, nesnel güvence sağlamanın yanında, özellikle risk yönetimi, kontrol ve yönetim süreçlerini geliştirmede Üniversiteye yardımcı olmak üzere bağımsız ve tarafsız bir danışmanlık hizmeti sağlar. Nesnel güvence sağlama, Üniversitenin risk yönetimi ile kontrol ve yönetim süreçlerinin etkin bir şekilde işlediğine, üretilen bilgilerin doğruluğuna ve tamlığına, faaliyetlerin etkili, ekonomik, verimli ve mevzuata uygun bir şekilde gerçekleştirildiğine, varlıkların korunduğuna dair Üniversite içine ve Üniversite dışına yeterli güvencenin verilmesidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m7",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - İç Denetim Birimi",
+   "madde_no": "Madde 7",
+   "madde_basligi": "İç Denetim Biriminin yapısı ve işleyişi",
+   "tam_metin": "(1) İç Denetim Biriminin yapısı ve işleyişi aşağıdaki gibidir.\n(2) İç Denetim Birimi, İç Denetim Birimi Yöneticisi ve iç denetçiler ile görevlendirilen diğer personelden oluşur.\n(3) İç Denetim Birimi, tüm faaliyetlerini doğrudan Rektöre bağlı olarak yürütür.\n(4) İç Denetim Birimi, İç Denetim Birimi Yöneticisi tarafından yönetilir.\n(5) İç Denetim Biriminde, özellikli alanlarda ve ihtisas gerektiren konularda yapılan denetim faaliyetleri kapsamında, Rektörün onayı ile Üniversite içinden konunun uzmanı bilirkişi görevlendirilebilir ya da Üniversite dışından konunun uzmanı bilirkişiden hizmet satın alınabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç Denetim Biriminin yapısı ve işleyişi aşağıdaki gibidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç Denetim Birimi, İç Denetim Birimi Yöneticisi ve iç denetçiler ile görevlendirilen diğer personelden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İç Denetim Birimi, tüm faaliyetlerini doğrudan Rektöre bağlı olarak yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İç Denetim Birimi, İç Denetim Birimi Yöneticisi tarafından yönetilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İç Denetim Biriminde, özellikli alanlarda ve ihtisas gerektiren konularda yapılan denetim faaliyetleri kapsamında, Rektörün onayı ile Üniversite içinden konunun uzmanı bilirkişi görevlendirilebilir ya da Üniversite dışından konunun uzmanı bilirkişiden hizmet satın alınabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m8",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - İç Denetim Birimi",
+   "madde_no": "Madde 8",
+   "madde_basligi": "İç Denetim Biriminin görevleri",
+   "tam_metin": "(1) İç Denetim Birimi, Rektöre bağlı olarak aşağıdaki görevleri yürütür:\na) Üniversitede iç denetim yapmak.\nb) Üniversite kaynaklarının ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini, nesnel risk analizlerine dayalı olarak değerlendirmek, rehberlik ve danışmanlık yapmak.\nc) Üniversitenin kurumsal yönetim, risk yönetimi ve kontrol süreçlerinin etkinlik ve yeterliliğini değerlendirmek.\nç) Risk analizlerine dayalı iç denetim plan ve programlarını hazırlamak ve geliştirmek, denetim ve danışmanlık faaliyetlerini yürütmek, Mütevelli Heyeti, tarafından talep edilen görevleri gerçekleştirmek.\nd) İç denetim faaliyetlerinin sonuçları hakkında Rektöre belirli aralıklarla bilgi sunmak.\ne) İç Denetim faaliyeti ve iç denetçilerle ilgili diğer işlemleri yürütmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç Denetim Birimi, Rektöre bağlı olarak aşağıdaki görevleri yürütür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitede iç denetim yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite kaynaklarının ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini, nesnel risk analizlerine dayalı olarak değerlendirmek, rehberlik ve danışmanlık yapmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversitenin kurumsal yönetim, risk yönetimi ve kontrol süreçlerinin etkinlik ve yeterliliğini değerlendirmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Risk analizlerine dayalı iç denetim plan ve programlarını hazırlamak ve geliştirmek, denetim ve danışmanlık faaliyetlerini yürütmek, Mütevelli Heyeti, tarafından talep edilen görevleri gerçekleştirmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İç denetim faaliyetlerinin sonuçları hakkında Rektöre belirli aralıklarla bilgi sunmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "İç Denetim faaliyeti ve iç denetçilerle ilgili diğer işlemleri yürütmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m9",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - İç Denetim Birimi",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İç Denetim Birimi Yöneticisinin görev, yetki ve sorumlulukları",
+   "tam_metin": "(1) İç Denetim Birimi Yöneticisinin görev, yetki ve sorumlulukları şunlardır:\na) İç Denetim Birimini ve iç denetim çalışmaların yönetmek ve koordine etmek.\nb) İç denetim planı ve iç denetim programını hazırlamak ve bunları Rektörün onayına sunmak; plan, program ve yönergede revizyon gereken durumlarda revizyon faaliyetlerini yürütmek.\nc) İç denetçilerin program kapsamında ve program dışı görevlendirmelerini yapmak.\nç) İç denetçilerin, iç denetim plan ve programlarına uygun olarak faaliyet yürütmelerini sağlamak ve bu yönde gerekli tedbirleri almak.\nd) İç denetim raporlarını kontrol etmek.\ne) Denetim sonuçlarını izlemek, denetlenen birim yöneticisi ile mutabık kalınan hususların yerine getirilip getirilmediğini takip etmek.\nf) Yıllık iç denetim faaliyet raporunu, iç kontrol sistemine ilişkin genel değerlendirmeyi de kapsayacak şekilde hazırlamak.\ng) İç denetim faaliyetinin kalitesini gözetmek ve iç denetçilerin performansını takip etmek.\nğ) Dış değerlendirme sonuçlarına ilişkin düzeltici ve iyileştirici önlemleri almak.\nh) İç denetçilerin, meslek içi eğitim programına uygun bir şekilde, bilgi ve becerilerini düzenli olarak artırmalarını sağlamak.\nı) İdari ve/veya cezai yönden suç teşkil eden, soruşturma veya ön inceleme yapılmasını gerektiren durumlara ilişkin iç denetçilerin tespitlerini Rektöre sunmak.\ni) İç denetim yönergesine ilişkin değişiklik önerilerini Rektöre sunmak.\nj) Mevzuatla verilen diğer görevler ile iç denetim faaliyetleriyle ilgili olarak Mütevelli Heyeti tarafından verilen diğer görevleri yapmak.\n(2) İç Denetim Birimi Yöneticisi, ayrıca iç denetçi görev ve yetkisine sahiptir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç Denetim Birimi Yöneticisinin görev, yetki ve sorumlulukları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İç Denetim Birimini ve iç denetim çalışmaların yönetmek ve koordine etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İç denetim planı ve iç denetim programını hazırlamak ve bunları Rektörün onayına sunmak; plan, program ve yönergede revizyon gereken durumlarda revizyon faaliyetlerini yürütmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İç denetçilerin program kapsamında ve program dışı görevlendirmelerini yapmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İç denetçilerin, iç denetim plan ve programlarına uygun olarak faaliyet yürütmelerini sağlamak ve bu yönde gerekli tedbirleri almak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İç denetim raporlarını kontrol etmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Denetim sonuçlarını izlemek, denetlenen birim yöneticisi ile mutabık kalınan hususların yerine getirilip getirilmediğini takip etmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yıllık iç denetim faaliyet raporunu, iç kontrol sistemine ilişkin genel değerlendirmeyi de kapsayacak şekilde hazırlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "İç denetim faaliyetinin kalitesini gözetmek ve iç denetçilerin performansını takip etmek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Dış değerlendirme sonuçlarına ilişkin düzeltici ve iyileştirici önlemleri almak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "İç denetçilerin, meslek içi eğitim programına uygun bir şekilde, bilgi ve becerilerini düzenli olarak artırmalarını sağlamak."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "İdari ve/veya cezai yönden suç teşkil eden, soruşturma veya ön inceleme yapılmasını gerektiren durumlara ilişkin iç denetçilerin tespitlerini Rektöre sunmak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "İç denetim yönergesine ilişkin değişiklik önerilerini Rektöre sunmak."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Mevzuatla verilen diğer görevler ile iç denetim faaliyetleriyle ilgili olarak Mütevelli Heyeti tarafından verilen diğer görevleri yapmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç Denetim Birimi Yöneticisi, ayrıca iç denetçi görev ve yetkisine sahiptir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - İç Denetim Birimi",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İç denetçinin görev, yetki ve sorumlulukları",
+   "tam_metin": "(1) İç denetçi, İç Denetim Yöneticisinin görevlendirmesi ile iç denetim görevini yapar.\n(2) İç denetçinin görev, yetki ve sorumlulukları aşağıdaki gibidir.\na) Üniversitede iç denetim yapmak.\nb) Üniversite yönetim ve kontrol yapılarını nesnel risk analizlerine dayanarak değerlendirmek.\nc) Kaynakların etkili, ekonomik ve verimli kullanılması bakımından incelemeler yapmak ve önerilerde bulunmak.\nç) Üniversite faaliyet ve işlemlerinin ilgili kanun, tüzük, yönetmelik ve diğer mevzuata uygunluğunu denetlemek.\nd) Üniversitenin harcamalarının, malî işlemlere ilişkin karar ve tasarruflarının, stratejik planlara ve performans programlarına, bütçesine uygunluğunu denetlemek ve değerlendirmek.\ne) Malî yönetim ve kontrol süreçlerinin sistem denetimini yapmak ve bu konularda önerilerde bulunmak.\nf) Denetim sonuçları çerçevesinde iyileştirmelere yönelik önerilerde bulunmak ve bunları takip etmek.\ng) Denetim sırasında veya denetim sonuçlarına göre idari ve/veya cezai yönden suç teşkil eden, soruşturma veya ön inceleme yapılmasını gerektiren durumlara ilişkin tespitlerini İç Denetim Birimi Yöneticisine bildirmek.\nğ) Performans göstergelerini belirlemede yardımcı olmak, belirlenen performans göstergelerinin uygulanabilirliğini değerlendirmek.\nh) Birimlere gönderilen rapor ve yazıların sonuçlarını takip ederek İç Denetim Yöneticisine bilgi vermek.\nı) Birim Yöneticisi tarafından verilen diğer işleri yapmak.\ni) İç denetim faaliyetleriyle ilgili olarak elektronik ortamdakiler dâhil her türlü bilgi, belge ve dokümanlar ile nakit, kıymetli evrak ve diğer varlıkların ibrazını talep etmek.\nj) Denetlenen birim çalışanlarından veya yürütülen görevin ilgili olduğu birim personelinden iç denetim faaliyetlerinin gereği olarak yardım almak, yazılı ve sözlü bilgi istemek.\nk) Mevzuata, iç denetim yönergesine, etik kurallara ve kalite politikasına uygun hareket etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetçi, İç Denetim Yöneticisinin görevlendirmesi ile iç denetim görevini yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetçinin görev, yetki ve sorumlulukları aşağıdaki gibidir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitede iç denetim yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite yönetim ve kontrol yapılarını nesnel risk analizlerine dayanarak değerlendirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kaynakların etkili, ekonomik ve verimli kullanılması bakımından incelemeler yapmak ve önerilerde bulunmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite faaliyet ve işlemlerinin ilgili kanun, tüzük, yönetmelik ve diğer mevzuata uygunluğunu denetlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversitenin harcamalarının, malî işlemlere ilişkin karar ve tasarruflarının, stratejik planlara ve performans programlarına, bütçesine uygunluğunu denetlemek ve değerlendirmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Malî yönetim ve kontrol süreçlerinin sistem denetimini yapmak ve bu konularda önerilerde bulunmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Denetim sonuçları çerçevesinde iyileştirmelere yönelik önerilerde bulunmak ve bunları takip etmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Denetim sırasında veya denetim sonuçlarına göre idari ve/veya cezai yönden suç teşkil eden, soruşturma veya ön inceleme yapılmasını gerektiren durumlara ilişkin tespitlerini İç Denetim Birimi Yöneticisine bildirmek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Performans göstergelerini belirlemede yardımcı olmak, belirlenen performans göstergelerinin uygulanabilirliğini değerlendirmek."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Birimlere gönderilen rapor ve yazıların sonuçlarını takip ederek İç Denetim Yöneticisine bilgi vermek."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Birim Yöneticisi tarafından verilen diğer işleri yapmak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "İç denetim faaliyetleriyle ilgili olarak elektronik ortamdakiler dâhil her türlü bilgi, belge ve dokümanlar ile nakit, kıymetli evrak ve diğer varlıkların ibrazını talep etmek."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Denetlenen birim çalışanlarından veya yürütülen görevin ilgili olduğu birim personelinden iç denetim faaliyetlerinin gereği olarak yardım almak, yazılı ve sözlü bilgi istemek."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Mevzuata, iç denetim yönergesine, etik kurallara ve kalite politikasına uygun hareket etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m11",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 11",
+   "madde_basligi": "İç denetim uygulamaları",
+   "tam_metin": "(1) Üniversitede yapılacak iç denetim, aşağıda belirtilen uygulamaları kapsar:\na) Uygunluk denetimi: Üniversitenin faaliyet ve işlemlerinin ilgili kanun, tüzük, yönetmelik ve diğer mevzuata uygunluğunun incelenmesidir.\nb) Performans denetimi: Yönetimin bütün kademelerinde gerçekleştirilen faaliyet ve işlemlerin planlanması, uygulanması ve kontrolü aşamalarındaki etkililiğin, ekonomikliğin ve verimliliğin değerlendirilmesidir.\nc) Mali denetim: Gelir, gider, varlık ve yükümlülüklere ilişkin hesap ve işlemlerin doğruluğunun; mali sistem ve tabloların güvenilirliğinin, mali yapının sürdürülebilirliğinin denetlenmesidir.\nç) Bilgi teknolojisi denetimi: Denetlenen faaliyet ve işlemlerdeki elektronik bilgi sistemlerinin sürekliliğinin ve güvenilirliğinin değerlendirilmesidir.\nd) Sistem denetimi: Denetlenen birimin faaliyetlerinin ve iç kontrol sisteminin; organizasyon yapısına katkı sağlayıcı bir yaklaşımla analiz edilmesi, eksikliklerinin tespit edilmesi, kalite ve uygunluğunun araştırılması, kaynakların ve uygulanan yöntemlerin yeterliliğinin ölçülmesi suretiyle değerlendirilmesidir.\ne) Süreç Denetimi: Üniversitenin birimlerinin veya fonksiyonlarının yürüttükleri iş ve işlemlere ilişkin süreçlerin ve iş akışlarının etkinlik, maliyet ve iç kontrole uygunluk bakımından denetlenmesidir.\n(2) İç denetim, birinci fıkrada belirtilen denetim uygulamalarından bir veya birkaçını kapsayacak şekilde risk odaklı olarak yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitede yapılacak iç denetim, aşağıda belirtilen uygulamaları kapsar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uygunluk denetimi: Üniversitenin faaliyet ve işlemlerinin ilgili kanun, tüzük, yönetmelik ve diğer mevzuata uygunluğunun incelenmesidir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Performans denetimi: Yönetimin bütün kademelerinde gerçekleştirilen faaliyet ve işlemlerin planlanması, uygulanması ve kontrolü aşamalarındaki etkililiğin, ekonomikliğin ve verimliliğin değerlendirilmesidir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mali denetim: Gelir, gider, varlık ve yükümlülüklere ilişkin hesap ve işlemlerin doğruluğunun; mali sistem ve tabloların güvenilirliğinin, mali yapının sürdürülebilirliğinin denetlenmesidir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bilgi teknolojisi denetimi: Denetlenen faaliyet ve işlemlerdeki elektronik bilgi sistemlerinin sürekliliğinin ve güvenilirliğinin değerlendirilmesidir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Sistem denetimi: Denetlenen birimin faaliyetlerinin ve iç kontrol sisteminin; organizasyon yapısına katkı sağlayıcı bir yaklaşımla analiz edilmesi, eksikliklerinin tespit edilmesi, kalite ve uygunluğunun araştırılması, kaynakların ve uygulanan yöntemlerin yeterliliğinin ölçülmesi suretiyle değerlendirilmesidir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Süreç Denetimi: Üniversitenin birimlerinin veya fonksiyonlarının yürüttükleri iş ve işlemlere ilişkin süreçlerin ve iş akışlarının etkinlik, maliyet ve iç kontrole uygunluk bakımından denetlenmesidir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetim, birinci fıkrada belirtilen denetim uygulamalarından bir veya birkaçını kapsayacak şekilde risk odaklı olarak yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m12",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Denetimde risk odaklılık",
+   "tam_metin": "(1) İç denetim, Üniversitenin karşı karşıya olduğu riskler esas alınarak hazırlanan risk odaklı iç denetim programı çerçevesinde yapılır.\n(2) Üniversitenin belirlenen riskleri, İç Denetim Birimi Yöneticisi tarafından kapsamlı bir risk analizine tabi tutulur. Bu analiz sonucunda riskler, oran ve önem dereceleri belirlenerek sıralanır. İç Denetim Birimi Yöneticisince; Üniversitenin hedefleri, faaliyetleri ve varlıklarını etkileyebilecek önemli risklere ilişkin olarak yapılan analiz sonucunda, en yüksek risk içeren alan ve konulardan başlanarak iç denetim planı ve iç denetim uygulamasına ilişkin programlar hazırlanır.\n(3) Denetim programına; yeni birim ve faaliyetler, yüksek tutarlı harcamalar, bir önceki yıla göre dikkat çekecek şekilde olumsuz değişiklik gösteren işlemler, insan kaynaklarındaki önemli değişiklikler yüksek risk içerebileceğinden öncelikle alınır.\n(4) Plan ve programların hazırlanmasında; Mütevelli Heyetinin ve Rektörün riskli gördüğü ve öncelik verilmesini istediği hususlara yer verilir.\n(5) Denetim sonuçlarına göre mevcut riskler her yılın sonunda yeniden gözden geçirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetim, Üniversitenin karşı karşıya olduğu riskler esas alınarak hazırlanan risk odaklı iç denetim programı çerçevesinde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversitenin belirlenen riskleri, İç Denetim Birimi Yöneticisi tarafından kapsamlı bir risk analizine tabi tutulur. Bu analiz sonucunda riskler, oran ve önem dereceleri belirlenerek sıralanır. İç Denetim Birimi Yöneticisince; Üniversitenin hedefleri, faaliyetleri ve varlıklarını etkileyebilecek önemli risklere ilişkin olarak yapılan analiz sonucunda, en yüksek risk içeren alan ve konulardan başlanarak iç denetim planı ve iç denetim uygulamasına ilişkin programlar hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Denetim programına; yeni birim ve faaliyetler, yüksek tutarlı harcamalar, bir önceki yıla göre dikkat çekecek şekilde olumsuz değişiklik gösteren işlemler, insan kaynaklarındaki önemli değişiklikler yüksek risk içerebileceğinden öncelikle alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Plan ve programların hazırlanmasında; Mütevelli Heyetinin ve Rektörün riskli gördüğü ve öncelik verilmesini istediği hususlara yer verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Denetim sonuçlarına göre mevcut riskler her yılın sonunda yeniden gözden geçirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m13",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 13",
+   "madde_basligi": "İç denetim programı",
+   "tam_metin": "(1) İç denetim programı; iç denetim faaliyetinin etkili, ekonomik ve verimli bir şekilde yürütülmesini sağlamak amacıyla en riskli alan ve konulara öncelik verilmek suretiyle yöneticilerin ve gerektiğinde ilgili personelin görüşleri de alınarak denetimin kapsamı ile denetlenecek alan ve konuları içerecek şekilde, İç Denetim Birim Yöneticisi tarafından hazırlanır ve Rektörün onayı ile kesinleşir. Bu program, risk değerlemesi sonuçlarına veya ihtiyaca göre gözden geçirilerek, gerektiğinde değiştirilebilir.\n(2) İç denetim programı akademik yıl bazında yapılır ve denetlenecek birimleri, denetim konularını, görevlendirilen denetçi ve zaman planlamasını içerir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetim programı; iç denetim faaliyetinin etkili, ekonomik ve verimli bir şekilde yürütülmesini sağlamak amacıyla en riskli alan ve konulara öncelik verilmek suretiyle yöneticilerin ve gerektiğinde ilgili personelin görüşleri de alınarak denetimin kapsamı ile denetlenecek alan ve konuları içerecek şekilde, İç Denetim Birim Yöneticisi tarafından hazırlanır ve Rektörün onayı ile kesinleşir. Bu program, risk değerlemesi sonuçlarına veya ihtiyaca göre gözden geçirilerek, gerektiğinde değiştirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetim programı akademik yıl bazında yapılır ve denetlenecek birimleri, denetim konularını, görevlendirilen denetçi ve zaman planlamasını içerir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m14",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 14",
+   "madde_basligi": "İç denetçinin görevlendirilmesi",
+   "tam_metin": "(1) İç denetim programının Rektör tarafından onaylanmasından sonra, İç Denetim Birimi Yöneticisi tarafından, denetime başlama tarihinden en geç bir hafta önce iç denetçi görevlendirme yazısı görevlendirilir.\n(2) İç denetçiye gönderilen görevlendirme yazısında; denetimin adı, denetimin türü, planlanan denetim süresi, kapsamı, varsa görevlendirilen diğer iç denetçilere ait bilgiler, gerek duyulması halinde denetim sırasında dikkate alınması gereken mevzuat, standart ve diğer hususlar belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetim programının Rektör tarafından onaylanmasından sonra, İç Denetim Birimi Yöneticisi tarafından, denetime başlama tarihinden en geç bir hafta önce iç denetçi görevlendirme yazısı görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetçiye gönderilen görevlendirme yazısında; denetimin adı, denetimin türü, planlanan denetim süresi, kapsamı, varsa görevlendirilen diğer iç denetçilere ait bilgiler, gerek duyulması halinde denetim sırasında dikkate alınması gereken mevzuat, standart ve diğer hususlar belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m15",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Denetlenen birime bildirim",
+   "tam_metin": "(1) İç Denetim Birimi Yöneticisi tarafından denetlenecek birimin yöneticisine, denetim başlamadan önce denetim hakkında temel bilgileri içeren bir bilgilendirme yazısı gönderilir.\n(2) Denetim bilgilendirme yazısında; denetimin dayanağı olan Rektörün Onayı, denetim programının yılı, denetimin amaç ve kapsamı, denetimin türü, denetime başlama ve bitiş tarihi, varsa görevlendirilen iç denetçiler ait bilgiler yer alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç Denetim Birimi Yöneticisi tarafından denetlenecek birimin yöneticisine, denetim başlamadan önce denetim hakkında temel bilgileri içeren bir bilgilendirme yazısı gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Denetim bilgilendirme yazısında; denetimin dayanağı olan Rektörün Onayı, denetim programının yılı, denetimin amaç ve kapsamı, denetimin türü, denetime başlama ve bitiş tarihi, varsa görevlendirilen iç denetçiler ait bilgiler yer alır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m16",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Ön çalışma",
+   "tam_metin": "(1) Denetim faaliyetlerinin hazırlık aşaması, “Ön Çalışma” olarak adlandırılır. Ön çalışmada iç denetçiler, görevlendirildikleri konu ile ilgili gerekli inceleme ve araştırmaları yaparak denetimin kapsamını tespit eder. Ayrıca, denetlenecek alana ilişkin mevzuat, politika ve prosedürleri, yetki devirlerini, mevcut kontrolleri, iş akış süreçlerini, organizasyon ve yönetim yapısını, süreçte kullanılan bilgi teknolojilerini belirlerler.\n(2) İç denetçiler; denetim konusuna göre belirleyecekleri toplantı, mülakat, anket, yerinde gözlem gibi yöntemler ile denetlenecek birim ve süreç hakkında bilgi toplayarak mevcut risk ve kontrolleri tespit eder ve bunların bir değerlendirmesini yapar.\n(3) Ön çalışma aşaması; denetim görev süre planının oluşturulması, ön araştırma, açılış toplantısı, risklerin belirlenmesi ve değerlendirilmesi aşamalarından oluşur.\n(4) Çalışma planlarında Üniversitenin stratejileri, hedefleri ve denetim kapsamındaki riskler dikkate alınmalıdır.\n(5) İç denetçi, saha çalışmasına başlamadan önce, ilgili birimin yöneticisi ve diğer personel ile denetimin kapsamı, denetimde kullanılacak yöntemler, tahmini denetim süresi, denetimden beklentileri, denetim sonuçlarının raporlanması konularında açılış toplantısı yapar. Toplantıda ele alınan konuları bir çalışma kağıdıyla kayıt altına alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Denetim faaliyetlerinin hazırlık aşaması, “Ön Çalışma” olarak adlandırılır. Ön çalışmada iç denetçiler, görevlendirildikleri konu ile ilgili gerekli inceleme ve araştırmaları yaparak denetimin kapsamını tespit eder. Ayrıca, denetlenecek alana ilişkin mevzuat, politika ve prosedürleri, yetki devirlerini, mevcut kontrolleri, iş akış süreçlerini, organizasyon ve yönetim yapısını, süreçte kullanılan bilgi teknolojilerini belirlerler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetçiler; denetim konusuna göre belirleyecekleri toplantı, mülakat, anket, yerinde gözlem gibi yöntemler ile denetlenecek birim ve süreç hakkında bilgi toplayarak mevcut risk ve kontrolleri tespit eder ve bunların bir değerlendirmesini yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ön çalışma aşaması; denetim görev süre planının oluşturulması, ön araştırma, açılış toplantısı, risklerin belirlenmesi ve değerlendirilmesi aşamalarından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Çalışma planlarında Üniversitenin stratejileri, hedefleri ve denetim kapsamındaki riskler dikkate alınmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İç denetçi, saha çalışmasına başlamadan önce, ilgili birimin yöneticisi ve diğer personel ile denetimin kapsamı, denetimde kullanılacak yöntemler, tahmini denetim süresi, denetimden beklentileri, denetim sonuçlarının raporlanması konularında açılış toplantısı yapar. Toplantıda ele alınan konuları bir çalışma kağıdıyla kayıt altına alır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m17",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 17",
+   "madde_basligi": "İç denetimin yapılması",
+   "tam_metin": "(1) İç denetçi açılış toplantısından sonra, saha çalışmasına geçer ve iç denetim programında yer alan konuların ayrıntılı ve eksiksiz bir şekilde denetimini yapar.\n(2) İç denetçi tarafından yapılan denetim faaliyetlerinin tamamlanmasından sonra, birim yöneticilerinin katılımı ile görev sonuçları, raporda yer alacak tespit ve tavsiyeler konusunda kapanış toplantısı yapılır. Kapanış toplantısında yapılan denetimler sonucunda tespit edilen eksiklikler denetlenen birim yöneticisine bildirilir. Kapanış toplantısında bulguların sebepleri üzerinde de durulur. Tüm konular birlikte gözden geçirildikten ve değerlendirildikten sonra, ilgili yönetici, denetimde tespit edilen eksikliklere ilişkin yazılı görüşünü bir hafta içerisinde iç denetçiye sunar. İç denetçi, denetlenen birim ile aynı görüşte olduğu bulgu ve eylem planlarına denetim raporunda yer verir. İç denetçi, bulgulara ilişkin denetlenen birim görüşlerine neden katılmadığını gerekçesi ile denetim raporunu yazar ve tamamladığı denetim raporunu İç Denetim Birimi Yöneticisine sunar.\n(3) İç Denetim Birimi Yöneticisi tarafından denetim raporu incelenir. Varsa denetim raporundaki eksiklikler giderilir. İç Denetim Birimi Yöneticisi tarafından incelenen denetim raporu Rektöre sunulur.\n(4) Rektör, iç denetim raporundaki tespit ve öneriler konusunda nihai olarak Üniversite tarafından yapılacak işlemlere onay verir. Üniversite tarafından denetim raporları konusunda Rektörün onayı doğrultusunda işlem yapılır.\n(5) Denetimin Üniversitede yapılması esastır. Defter, kayıt ve belgeler denetim yeri dışına çıkartılamaz.\n(6) İç denetçi, incelediği her türlü defter, kayıt, belge, kâğıt üzerinde herhangi bir değişiklik ve/veya düzeltme yapamaz.\n(7) Denetim süresince, denetlenen birimlerin günlük işlerinin aksatılmamasına özen gösterilir.\n(8) Denetimin kolaylaştırılması ve/veya gecikmemesini sağlamak bakımından kayıt ve/veya döküm karşılaştırmalarında, düzenlemelerinde vb. hususlarda birim personelinden yardım istenebilir.\n(9) Denetim faaliyetleri sırasında hazırlanan çalışma kağıtları, konu, birim, işlem, tarih gibi hususlar dikkate alınarak dosyalanır, muhafaza edilir ve sonraki denetime hazır halde tutulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetçi açılış toplantısından sonra, saha çalışmasına geçer ve iç denetim programında yer alan konuların ayrıntılı ve eksiksiz bir şekilde denetimini yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İç denetçi tarafından yapılan denetim faaliyetlerinin tamamlanmasından sonra, birim yöneticilerinin katılımı ile görev sonuçları, raporda yer alacak tespit ve tavsiyeler konusunda kapanış toplantısı yapılır. Kapanış toplantısında yapılan denetimler sonucunda tespit edilen eksiklikler denetlenen birim yöneticisine bildirilir. Kapanış toplantısında bulguların sebepleri üzerinde de durulur. Tüm konular birlikte gözden geçirildikten ve değerlendirildikten sonra, ilgili yönetici, denetimde tespit edilen eksikliklere ilişkin yazılı görüşünü bir hafta içerisinde iç denetçiye sunar. İç denetçi, denetlenen birim ile aynı görüşte olduğu bulgu ve eylem planlarına denetim raporunda yer verir. İç denetçi, bulgulara ilişkin denetlenen birim görüşlerine neden katılmadığını gerekçesi ile denetim raporunu yazar ve tamamladığı denetim raporunu İç Denetim Birimi Yöneticisine sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İç Denetim Birimi Yöneticisi tarafından denetim raporu incelenir. Varsa denetim raporundaki eksiklikler giderilir. İç Denetim Birimi Yöneticisi tarafından incelenen denetim raporu Rektöre sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Rektör, iç denetim raporundaki tespit ve öneriler konusunda nihai olarak Üniversite tarafından yapılacak işlemlere onay verir. Üniversite tarafından denetim raporları konusunda Rektörün onayı doğrultusunda işlem yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Denetimin Üniversitede yapılması esastır. Defter, kayıt ve belgeler denetim yeri dışına çıkartılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İç denetçi, incelediği her türlü defter, kayıt, belge, kâğıt üzerinde herhangi bir değişiklik ve/veya düzeltme yapamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Denetim süresince, denetlenen birimlerin günlük işlerinin aksatılmamasına özen gösterilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Denetimin kolaylaştırılması ve/veya gecikmemesini sağlamak bakımından kayıt ve/veya döküm karşılaştırmalarında, düzenlemelerinde vb. hususlarda birim personelinden yardım istenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Denetim faaliyetleri sırasında hazırlanan çalışma kağıtları, konu, birim, işlem, tarih gibi hususlar dikkate alınarak dosyalanır, muhafaza edilir ve sonraki denetime hazır halde tutulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m18",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Denetim raporları",
+   "tam_metin": "(1) İç denetim faaliyetleri sonucunda duruma göre aşağıdaki denetim raporu/raporları düzenlenir.\na) Uygunluk denetimi, performans denetimi, mali denetim, bilgi teknolojileri denetimi, sistem denetimi ve süreç denetim sonucunda; denetim raporu düzenlenir.\nb) İç Denetim Biriminin yıllık faaliyet sonuçlarıyla ilgili olarak iç denetim faaliyet raporu hazırlanır.\nc) Yolsuzluk ve usulsüzlük iddia ve tespitlerine ilişkin olarak inceleme raporu tanzim edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İç denetim faaliyetleri sonucunda duruma göre aşağıdaki denetim raporu/raporları düzenlenir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uygunluk denetimi, performans denetimi, mali denetim, bilgi teknolojileri denetimi, sistem denetimi ve süreç denetim sonucunda; denetim raporu düzenlenir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İç Denetim Biriminin yıllık faaliyet sonuçlarıyla ilgili olarak iç denetim faaliyet raporu hazırlanır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yolsuzluk ve usulsüzlük iddia ve tespitlerine ilişkin olarak inceleme raporu tanzim edilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m19",
+   "bolum": "BEŞİNCİ BÖLÜM - İç Denetim",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Denetim raporunda bulunması gereken temel unsurlar",
+   "tam_metin": "(1) Denetim raporunda bulunması gereken temel unsurlar şunlardır;\na) Denetimin amacı,\nb) Denetimin kapsamı,\nc) Denetimin yöntemi,\nç) Bulgular ve tespitler,\nd) Denetlenen birimin bulgu ve tespitlere cevapları,\ne) Öneriler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Denetim raporunda bulunması gereken temel unsurlar şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Denetimin amacı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Denetimin kapsamı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Denetimin yöntemi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bulgular ve tespitler,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Denetlenen birimin bulgu ve tespitlere cevapları,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öneriler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m20",
+   "bolum": "ALTINCI BÖLÜM - Yolsuzluk ve Usulsüzlüklere İlişkin İncelemeler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yolsuzluk ve usulsüzlüklere ilişkin incelemeler",
+   "tam_metin": "(1) Konusu suç teşkil eden fiillere ve şikayetlere ilişkin inceleme raporu düzenlenir. İç denetçiler tarafından bu Madde kapsamında İnceleme Raporlarının düzenlenmesinde kamu idarelerinin genel inceleme ve soruşturma usulleri izlenir. İç Denetçi tarafından düzenlenen inceleme raporu İç Denetim Birimi Yöneticisine sunulur. İç Denetim Birimi Yöneticisi de inceleme raporunu Rektöre sunar. Rektörün onayına göre inceleme raporu konusunda işlem yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Konusu suç teşkil eden fiillere ve şikayetlere ilişkin inceleme raporu düzenlenir. İç denetçiler tarafından bu Madde kapsamında İnceleme Raporlarının düzenlenmesinde kamu idarelerinin genel inceleme ve soruşturma usulleri izlenir. İç Denetçi tarafından düzenlenen inceleme raporu İç Denetim Birimi Yöneticisine sunulur. İç Denetim Birimi Yöneticisi de inceleme raporunu Rektöre sunar. Rektörün onayına göre inceleme raporu konusunda işlem yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m21",
+   "bolum": "YEDİNCİ BÖLÜM - Diğer Hususlar",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Denetlenen Birimlerin ve İlgili Personelin Sorumlulukları",
+   "tam_metin": "(1) Bu Yönerge gereğince yürütülen iç denetimin yerine getirilebilmesi için, Üniversitenin her düzeydeki personeli, herhangi bir nedenle geciktirme veya ertelemeye meydan vermeden; mali yönetim ve kontrol sistemleri ile bütçenin hazırlanması, uygulanması, sonuçlandırılması, muhasebeleştirilmesi, raporlanması işlemleri ile mali olmayan işlem ve faaliyetlere ait bilgi ve belgeleri, gizli dahi olsa, ilk isteklerinde iç denetçilere göstermek, gerektiğinde bunların sayılması ve incelenmesine yardım etmek, iç denetçilere görevleri ile ilgili konularda her türlü yardımı yapmak, talep edecekleri bilgi ve belgeleri vermek, isteyecekleri yardımcı elemanı sağlamak, iç denetim görevinin sağlıklı bir şekilde yapılabilmesi için araç, gereç, fiziki ortam ve donanımı temin etmek zorundadırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge gereğince yürütülen iç denetimin yerine getirilebilmesi için, Üniversitenin her düzeydeki personeli, herhangi bir nedenle geciktirme veya ertelemeye meydan vermeden; mali yönetim ve kontrol sistemleri ile bütçenin hazırlanması, uygulanması, sonuçlandırılması, muhasebeleştirilmesi, raporlanması işlemleri ile mali olmayan işlem ve faaliyetlere ait bilgi ve belgeleri, gizli dahi olsa, ilk isteklerinde iç denetçilere göstermek, gerektiğinde bunların sayılması ve incelenmesine yardım etmek, iç denetçilere görevleri ile ilgili konularda her türlü yardımı yapmak, talep edecekleri bilgi ve belgeleri vermek, isteyecekleri yardımcı elemanı sağlamak, iç denetim görevinin sağlıklı bir şekilde yapılabilmesi için araç, gereç, fiziki ortam ve donanımı temin etmek zorundadırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m22",
+   "bolum": "YEDİNCİ BÖLÜM - Diğer Hususlar",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ic_denetim_yonergesi_m23",
+   "bolum": "YEDİNCİ BÖLÜM - Diğer Hususlar",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü ile İç Denetim Birimi Yöneticisi tarafından birlikte yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü ile İç Denetim Birimi Yöneticisi tarafından birlikte yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

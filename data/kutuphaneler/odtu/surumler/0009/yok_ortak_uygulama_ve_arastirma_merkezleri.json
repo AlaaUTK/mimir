@@ -1,0 +1,418 @@
+{
+ "mevzuat_id": "mevzuat:yok_ortak_uygulama_ve_arastirma_merkezleri",
+ "ad": "Ortak Uygulama ve Araştırma Merkezleri Yönetmeliği",
+ "kisa_ad": "Ortak Uygulama ve Araştırma Merkezleri Yönetmeliği",
+ "madde_prefix": "yok_ortak_uygulama_ve_arastirma_merkezleri",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Ortak Uygulama ve Araştırma Merkezleri Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı ulusal hedef ve politikalar kapsamında belirlenen öncelikli alanlarda bilimsel ve teknolojik gelişmeye katkı sağlayacak nitelikteki araştırma için birden fazla devlet yükseköğretim kurumunun iş birliği ile koordinatör yükseköğretim kurumunun bünyesinde ortak uygulama ve araştırma merkezinin kurulması ve merkezlerin işleyişi ile ilgili usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı ulusal hedef ve politikalar kapsamında belirlenen öncelikli alanlarda bilimsel ve teknolojik gelişmeye katkı sağlayacak nitelikteki araştırma için birden fazla devlet yükseköğretim kurumunun iş birliği ile koordinatör yükseköğretim kurumunun bünyesinde ortak uygulama ve araştırma merkezinin kurulması ve merkezlerin işleyişi ile ilgili usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 6 ncı, 7 nci ve ek 43 üncü maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 6 ncı, 7 nci ve ek 43 üncü maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) İzleme ve Değerlendirme Komitesi: Merkez başvurularının değerlendirilmesi ile merkezlerin performanslarının ve ortaklık yapılarının izlenmesinden sorumlu komiteyi,\nb) Koordinatör yükseköğretim kurumu: Ortak uygulama ve araştırma merkezinin başvurusu ve işletilmesi sürecinde gerekli koordinasyonu sağlamakla yükümlü ve merkezin yönetiminden Yükseköğretim Kuruluna karşı sorumlu yükseköğretim kurumunu,\nc) Merkez: Bir koordinatör yükseköğretim kurumunun bünyesinde birden fazla yükseköğretim kurumunun iş birliği ile kalkınma planları hedefleri doğrultusunda bilimsel ve teknolojik gelişmeye katkı sağlayacak nitelikte bir ortak araştırma programı doğrultusunda kurulacak ortak uygulama ve araştırma merkezini,\nç) Ortak araştırma planı: Merkez bünyesinde odaklanılan misyon çerçevesinde belirlenen stratejik hedeflere ulaşmak için ortak Ar-Ge çalışmaları ve teknolojik ilerleme adımlarına, insan kaynağı ve altyapı imkanları dahil ihtiyaç duyulan disiplinler ve teknolojik yeteneklere ilişkin mevcut durum ve öngörülere, ortakların kaynak paylaşımı ve katkı düzeylerine yönelik uzun vadeli planlamaları içeren dokümanı,\nd) Ortaklık protokolü: Merkezin kurulma amacı ve öncelikleri, ortaklığın tanımı, merkezin fizikî alt yapısına ilişkin planlamaları, ortak insan kaynakları yönetimi, tarafların hak ve yükümlülükleri, işletim usulleri, mali ve ayni katkı oranları, fikri mülkiyet haklarının paylaşımına ilişkin çerçeve hükümlerin yer aldığı protokolü,\ne) Teknik Değerlendirme Heyeti: Başvuru döneminde merkez başvurularının ve/veya izleme döneminde merkez faaliyetlerine yönelik gelişmelerin teknik açıdan değerlendirilmesi amacıyla gerekli görülen durumlarda İzleme ve Değerlendirme Komitesi tarafından oluşturulan heyeti,\nf) Yükseköğretim kurumu: 2547 sayılı Kanun hükümleri uyarınca kurulmuş bulunan Devlet üniversiteleri ile yüksek teknoloji enstitülerini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İzleme ve Değerlendirme Komitesi: Merkez başvurularının değerlendirilmesi ile merkezlerin performanslarının ve ortaklık yapılarının izlenmesinden sorumlu komiteyi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Koordinatör yükseköğretim kurumu: Ortak uygulama ve araştırma merkezinin başvurusu ve işletilmesi sürecinde gerekli koordinasyonu sağlamakla yükümlü ve merkezin yönetiminden Yükseköğretim Kuruluna karşı sorumlu yükseköğretim kurumunu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez: Bir koordinatör yükseköğretim kurumunun bünyesinde birden fazla yükseköğretim kurumunun iş birliği ile kalkınma planları hedefleri doğrultusunda bilimsel ve teknolojik gelişmeye katkı sağlayacak nitelikte bir ortak araştırma programı doğrultusunda kurulacak ortak uygulama ve araştırma merkezini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Ortak araştırma planı: Merkez bünyesinde odaklanılan misyon çerçevesinde belirlenen stratejik hedeflere ulaşmak için ortak Ar-Ge çalışmaları ve teknolojik ilerleme adımlarına, insan kaynağı ve altyapı imkanları dahil ihtiyaç duyulan disiplinler ve teknolojik yeteneklere ilişkin mevcut durum ve öngörülere, ortakların kaynak paylaşımı ve katkı düzeylerine yönelik uzun vadeli planlamaları içeren dokümanı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ortaklık protokolü: Merkezin kurulma amacı ve öncelikleri, ortaklığın tanımı, merkezin fizikî alt yapısına ilişkin planlamaları, ortak insan kaynakları yönetimi, tarafların hak ve yükümlülükleri, işletim usulleri, mali ve ayni katkı oranları, fikri mülkiyet haklarının paylaşımına ilişkin çerçeve hükümlerin yer aldığı protokolü,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Teknik Değerlendirme Heyeti: Başvuru döneminde merkez başvurularının ve/veya izleme döneminde merkez faaliyetlerine yönelik gelişmelerin teknik açıdan değerlendirilmesi amacıyla gerekli görülen durumlarda İzleme ve Değerlendirme Komitesi tarafından oluşturulan heyeti,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yükseköğretim kurumu: 2547 sayılı Kanun hükümleri uyarınca kurulmuş bulunan Devlet üniversiteleri ile yüksek teknoloji enstitülerini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m4",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru, Değerlendirme ve İzleme",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Başvuru süreci",
+   "tam_metin": "(1) Ulusal hedef ve politikalar çerçevesinde öncelikli olarak belirlenen alanlarda yükseköğretim kurumlarının iş birliğinde önerilen ortak uygulama ve araştırma merkezleri Yükseköğretim Kurulu kararı ile kurulur.\n(2) Başvuru tarihi itibarıyla, ortaklık protokolünün yükseköğretim kurumlarının senatolarınca onaylanmış ve rektörleri tarafından imzalanmış olması gerekir.\n(3) Ortak uygulama ve araştırma merkezlerine yönelik başvurular, ortaklık protokolü ile birlikte, koordinatör yükseköğretim kurumu tarafından Yükseköğretim Kuruluna yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ulusal hedef ve politikalar çerçevesinde öncelikli olarak belirlenen alanlarda yükseköğretim kurumlarının iş birliğinde önerilen ortak uygulama ve araştırma merkezleri Yükseköğretim Kurulu kararı ile kurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvuru tarihi itibarıyla, ortaklık protokolünün yükseköğretim kurumlarının senatolarınca onaylanmış ve rektörleri tarafından imzalanmış olması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ortak uygulama ve araştırma merkezlerine yönelik başvurular, ortaklık protokolü ile birlikte, koordinatör yükseköğretim kurumu tarafından Yükseköğretim Kuruluna yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m5",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru, Değerlendirme ve İzleme",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Değerlendirme",
+   "tam_metin": "(1) Ortak uygulama ve araştırma merkezi başvurularının değerlendirilmesinde aranacak şartlar:\na) Merkezin odaklanacağı alanın, kalkınma planları hedefleri ve ülkemizin stratejik öncelikleri ile uyumlu olması,\nb) Yükseköğretim kurumlarının ulusal/uluslararası bilimsel düzeydeki çalışmalarıyla merkezin odaklanacağı alan/alanlarda temayüz etmiş olması,\nc) Yükseköğretim kurumlarının merkez bünyesinde birlikte yürütecekleri çalışmalara ilişkin ortak araştırma planı ile yönetim modelinin hazırlanmış olması,\nç) Yükseköğretim kurumları bünyesinde merkez ile ilişkilendirilmesi planlanan mevcut altyapı ve laboratuvar imkânlarının gösterilmiş olması,\nd) Merkez için gerekli bina, laboratuvar gibi fiziki altyapı imkânlarının yeterli olmadığı durumlarda bu ihtiyaçların nasıl karşılanacağı ile ilgili planlama yapılması ve ortak araştırma programı ile ilişkisinin kurulması,\ne) Merkez bünyesindeki çalışmalarda yer alacak mevcut araştırmacı insan kaynağı ile gelecek dönem ihtiyaç duyulabilecek araştırmacı insan kaynağına ilişkin planlamanın yapılması,\nf) Kurulması önerilen merkezle ilgili yükseköğretim kurumları bünyesinde halen faaliyet gösteren bölümler ve bu bölümlerde uygulanmakta olan lisans ve/veya lisansüstü programların var olması,\ng) Kaynakların mükerrer kullanımına engel olacak şekilde merkez faaliyetlerinin bu bölümlerde halen yürütülmekte olan programlar ve yer alan araştırmacılar ile etkileşiminin/entegrasyonunun veya farklılaşmasının nasıl sağlanacağının planlanması,\nğ) Merkez faaliyetlerinin, yükseköğretim kurumlarında merkez ile ilişkilendirilen bölümlerde yürütülen programların uygulama boyutuna katkı sağlaması,\nh) Merkez tarafından yürütülmesi planlanan araştırma projelerinin finansmanına ilişkin planlamanın yapılması,\nı) Merkez faaliyetlerinin ortaklık içinde yer alan yükseköğretim kurumlarına, ülkemizin rekabet gücü kazanımına ve topluma yapabileceği katkının planlanması, gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ortak uygulama ve araştırma merkezi başvurularının değerlendirilmesinde aranacak şartlar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin odaklanacağı alanın, kalkınma planları hedefleri ve ülkemizin stratejik öncelikleri ile uyumlu olması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yükseköğretim kurumlarının ulusal/uluslararası bilimsel düzeydeki çalışmalarıyla merkezin odaklanacağı alan/alanlarda temayüz etmiş olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yükseköğretim kurumlarının merkez bünyesinde birlikte yürütecekleri çalışmalara ilişkin ortak araştırma planı ile yönetim modelinin hazırlanmış olması,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yükseköğretim kurumları bünyesinde merkez ile ilişkilendirilmesi planlanan mevcut altyapı ve laboratuvar imkânlarının gösterilmiş olması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez için gerekli bina, laboratuvar gibi fiziki altyapı imkânlarının yeterli olmadığı durumlarda bu ihtiyaçların nasıl karşılanacağı ile ilgili planlama yapılması ve ortak araştırma programı ile ilişkisinin kurulması,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkez bünyesindeki çalışmalarda yer alacak mevcut araştırmacı insan kaynağı ile gelecek dönem ihtiyaç duyulabilecek araştırmacı insan kaynağına ilişkin planlamanın yapılması,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kurulması önerilen merkezle ilgili yükseköğretim kurumları bünyesinde halen faaliyet gösteren bölümler ve bu bölümlerde uygulanmakta olan lisans ve/veya lisansüstü programların var olması,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kaynakların mükerrer kullanımına engel olacak şekilde merkez faaliyetlerinin bu bölümlerde halen yürütülmekte olan programlar ve yer alan araştırmacılar ile etkileşiminin/entegrasyonunun veya farklılaşmasının nasıl sağlanacağının planlanması,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Merkez faaliyetlerinin, yükseköğretim kurumlarında merkez ile ilişkilendirilen bölümlerde yürütülen programların uygulama boyutuna katkı sağlaması,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Merkez tarafından yürütülmesi planlanan araştırma projelerinin finansmanına ilişkin planlamanın yapılması,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Merkez faaliyetlerinin ortaklık içinde yer alan yükseköğretim kurumlarına, ülkemizin rekabet gücü kazanımına ve topluma yapabileceği katkının planlanması, gerekir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m6",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru, Değerlendirme ve İzleme",
+   "madde_no": "Madde 6",
+   "madde_basligi": "İzleme ve Değerlendirme Komitesi",
+   "tam_metin": "(1) İzleme ve Değerlendirme Komitesi, merkez başvurularının değerlendirilmesi, merkezlerin performanslarının ve ortaklık yapılarının izlenmesi amacıyla Yükseköğretim Kurulu tarafından oluşturulur.\n(2) İzleme ve Değerlendirme Komitesi, Yükseköğretim Kurulu Başkan Vekili, TÜBİTAK Başkanı, Hazine ve Maliye Bakanlığından ve Stratej ve Bütçe Başkanlığından en az genel müdür düzeyinde birer üst düzey yetkili ve Yükseköğretim Kurulu tarafından belirlenecek araştırma odaklı bir yükseköğretim kurumunda en az bir dönem rektörlük yapmış ve belirlendiği tarih itibarıyla rektörlük görevinde bulunmayan iki öğretim üyesinden oluşur. İzleme ve Değerlendirme Komitesi Yükseköğretim Kurulu Başkan Vekili başkanlığında ayda bir kez toplanır; kararlarını oy çokluğu ile alır ve oyların eşit olması halinde başkanın oyu iki oy sayılır.\n(3) Alınan kararlar Yükseköğretim Kuruluna sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İzleme ve Değerlendirme Komitesi, merkez başvurularının değerlendirilmesi, merkezlerin performanslarının ve ortaklık yapılarının izlenmesi amacıyla Yükseköğretim Kurulu tarafından oluşturulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İzleme ve Değerlendirme Komitesi, Yükseköğretim Kurulu Başkan Vekili, TÜBİTAK Başkanı, Hazine ve Maliye Bakanlığından ve Stratej ve Bütçe Başkanlığından en az genel müdür düzeyinde birer üst düzey yetkili ve Yükseköğretim Kurulu tarafından belirlenecek araştırma odaklı bir yükseköğretim kurumunda en az bir dönem rektörlük yapmış ve belirlendiği tarih itibarıyla rektörlük görevinde bulunmayan iki öğretim üyesinden oluşur. İzleme ve Değerlendirme Komitesi Yükseköğretim Kurulu Başkan Vekili başkanlığında ayda bir kez toplanır; kararlarını oy çokluğu ile alır ve oyların eşit olması halinde başkanın oyu iki oy sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alınan kararlar Yükseköğretim Kuruluna sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m7",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru, Değerlendirme ve İzleme",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Teknik Değerlendirme Heyeti",
+   "tam_metin": "(1) İzleme ve Değerlendirme Komitesi, başvuru sürecinde merkez başvurularının ve/veya izleme sürecinde merkez faaliyetlerine yönelik gelişmelerin teknik açıdan değerlendirilmesi amacıyla Teknik Değerlendirme Heyeti oluşturabilir.\n(2) Teknik Değerlendirme Heyeti araştırma merkezi yöneticisi veya araştırma altyapısı yönetimi konusunda deneyimli öğretim üyelerinden ve gerekli görülen durumlarda kamu ve özel sektör yetkililerinden oluşturulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İzleme ve Değerlendirme Komitesi, başvuru sürecinde merkez başvurularının ve/veya izleme sürecinde merkez faaliyetlerine yönelik gelişmelerin teknik açıdan değerlendirilmesi amacıyla Teknik Değerlendirme Heyeti oluşturabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Teknik Değerlendirme Heyeti araştırma merkezi yöneticisi veya araştırma altyapısı yönetimi konusunda deneyimli öğretim üyelerinden ve gerekli görülen durumlarda kamu ve özel sektör yetkililerinden oluşturulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m8",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru, Değerlendirme ve İzleme",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Başvurunun değerlendirilmesi",
+   "tam_metin": "(1) Merkez başvurularının değerlendirilmesinden İzleme ve Değerlendirme Komitesi sorumludur.\n(2) Başvuruların değerlendirilmesinde Teknik Değerlendirme Heyetinin görevlendirildiği durumlarda heyet, başvuruları teknik açıdan inceleyerek bir değerlendirme raporu hazırlar ve İzleme ve Değerlendirme Komitesine sunar.\n(3) İzleme ve Değerlendirme Komitesi yetkilileri, teknik değerlendirme raporlarını da dikkate alarak ülke öncelikleri, stratejik ihtiyaçlar ve kurumlarının görev alanına giren konular doğrultusunda başvuruları değerlendirir.\n(4) İzleme ve Değerlendirme Komitesi gerekli gördüğü takdirde merkez başvuru sahiplerini bilgi almak üzere davet eder.\n(5) Başvuruda odaklanılacağı belirtilen araştırma alanında, hâlihazırda yükseköğretim kurumları arasındaki uzun vadeli araştırma iş birliklerine yönelik kamu kurum/kuruluşlarından alınan bir destek olması durumunda bu yükseköğretim kurumlarının başvurularına öncelik verilebilir.\n(6) İzleme ve Değerlendirme Komitesinin değerlendirme sonucuna ilişkin tavsiye kararı Yükseköğretim Kurulu tarafından nihai olarak karara bağlanır.\n(7) İzleme ve Değerlendirme Komitesinin sekretaryası Yükseköğretim Kurulu bünyesinde görevlendirilecek bir birim tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez başvurularının değerlendirilmesinden İzleme ve Değerlendirme Komitesi sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvuruların değerlendirilmesinde Teknik Değerlendirme Heyetinin görevlendirildiği durumlarda heyet, başvuruları teknik açıdan inceleyerek bir değerlendirme raporu hazırlar ve İzleme ve Değerlendirme Komitesine sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İzleme ve Değerlendirme Komitesi yetkilileri, teknik değerlendirme raporlarını da dikkate alarak ülke öncelikleri, stratejik ihtiyaçlar ve kurumlarının görev alanına giren konular doğrultusunda başvuruları değerlendirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İzleme ve Değerlendirme Komitesi gerekli gördüğü takdirde merkez başvuru sahiplerini bilgi almak üzere davet eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Başvuruda odaklanılacağı belirtilen araştırma alanında, hâlihazırda yükseköğretim kurumları arasındaki uzun vadeli araştırma iş birliklerine yönelik kamu kurum/kuruluşlarından alınan bir destek olması durumunda bu yükseköğretim kurumlarının başvurularına öncelik verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İzleme ve Değerlendirme Komitesinin değerlendirme sonucuna ilişkin tavsiye kararı Yükseköğretim Kurulu tarafından nihai olarak karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "İzleme ve Değerlendirme Komitesinin sekretaryası Yükseköğretim Kurulu bünyesinde görevlendirilecek bir birim tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m9",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru, Değerlendirme ve İzleme",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İzleme süreci",
+   "tam_metin": "(1) Ortak uygulama ve araştırma merkezi statüsü verilen her bir merkez için Yükseköğretim Yürütme Kurulu tarafından belirlenecek tarihlerde ara dönem değerlendirmeleri gerçekleştirilir.\n(2) İzleme ve Değerlendirme Komitesi tarafından belirlenecek formata uygun olarak, ara dönemlere ilişkin hazırlanan ve ortaklık içinde yer alan yükseköğretim kurumlarının rektörlerince de onaylanan gelişme raporları, koordinatör yükseköğretim kurumu tarafından Yükseköğretim Kuruluna gönderilir.\n(3) Gelişme raporlarının ve merkez performanslarının değerlendirilmesi İzleme ve Değerlendirme Komitesi tarafından gerçekleştirilir.\n(4) İzleme sürecinde Teknik Değerlendirme Heyetinin görevlendirildiği durumlarda heyet, koordinatör yükseköğretim kurumu tarafından iletilen gelişme raporlarını teknik açıdan inceler, yapılan faaliyetlerin merkez başvurusuna uygunluğunu denetler, gerektiğinde merkezi yerinde inceleyerek değerlendirme raporunu hazırlar ve İzleme ve Değerlendirme Komitesine sunar.\n(5) İzleme ve Değerlendirme Komitesi, gelişme raporlarının yanı sıra, merkezlerin performanslarının izlenmesine yönelik ek ölçütler getirebilir.\n(6) İzleme ve Değerlendirme Komitesi, gerekli görmesi halinde merkezin gelişimini izlemek ve denetimini yapmak amacıyla merkez yetkililerini bilgi almak üzere davet edebilir.\n(7) Onay verilen tüm merkezlere ilişkin gelişmeler İzleme ve Değerlendirme Komitesi tarafından Yükseköğretim Yürütme Kuruluna sunulur.\n(8) Merkezlerin performans değerlendirmeleri sonucunda merkez statüsünün iptaline ilişkin hususlar, İzleme ve Değerlendirme Komitesi tarafından alınan tavsiye kararı üzerine Yükseköğretim Kurulu tarafından karara bağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ortak uygulama ve araştırma merkezi statüsü verilen her bir merkez için Yükseköğretim Yürütme Kurulu tarafından belirlenecek tarihlerde ara dönem değerlendirmeleri gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İzleme ve Değerlendirme Komitesi tarafından belirlenecek formata uygun olarak, ara dönemlere ilişkin hazırlanan ve ortaklık içinde yer alan yükseköğretim kurumlarının rektörlerince de onaylanan gelişme raporları, koordinatör yükseköğretim kurumu tarafından Yükseköğretim Kuruluna gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Gelişme raporlarının ve merkez performanslarının değerlendirilmesi İzleme ve Değerlendirme Komitesi tarafından gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İzleme sürecinde Teknik Değerlendirme Heyetinin görevlendirildiği durumlarda heyet, koordinatör yükseköğretim kurumu tarafından iletilen gelişme raporlarını teknik açıdan inceler, yapılan faaliyetlerin merkez başvurusuna uygunluğunu denetler, gerektiğinde merkezi yerinde inceleyerek değerlendirme raporunu hazırlar ve İzleme ve Değerlendirme Komitesine sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İzleme ve Değerlendirme Komitesi, gelişme raporlarının yanı sıra, merkezlerin performanslarının izlenmesine yönelik ek ölçütler getirebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İzleme ve Değerlendirme Komitesi, gerekli görmesi halinde merkezin gelişimini izlemek ve denetimini yapmak amacıyla merkez yetkililerini bilgi almak üzere davet edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Onay verilen tüm merkezlere ilişkin gelişmeler İzleme ve Değerlendirme Komitesi tarafından Yükseköğretim Yürütme Kuruluna sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Merkezlerin performans değerlendirmeleri sonucunda merkez statüsünün iptaline ilişkin hususlar, İzleme ve Değerlendirme Komitesi tarafından alınan tavsiye kararı üzerine Yükseköğretim Kurulu tarafından karara bağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m10",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru, Değerlendirme ve İzleme",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Merkez bünyesindeki ortaklıklara ilişkin hükümler",
+   "tam_metin": "(1) Merkez bünyesindeki ortaklığa dahil olmak isteyen veya ortaklıktan ayrılmak isteyen bir yükseköğretim kurumu olduğunda veya koordinatör kurumun değiştirilmesi istendiğinde, bu durum gerekçelendirilerek Yükseköğretim Kuruluna bildirilir.\n(2) Ortak sayısının azalması veya koordinatör kurumun değiştirilmesi durumlarında, merkezin mevcut işleyişinin sürdürülebilirliği değerlendirilerek merkez statüsü iptal edilebilir.\n(3) Ortaklık yapılarını etkileyen taleplere yönelik kararlar, İzleme ve Değerlendirme Komitesi önerisiyle Yükseköğretim Kurulu tarafından verilir.\n(4) Bu maddenin birinci, ikinci ve üçüncü fıkralarında belirtilen hallerde, Yükseköğretim Kurulu tarafından olumlu yönde karar verilmesi durumunda, merkezin ortak araştırma planı ve ortaklık protokolü güncellenerek Yükseköğretim Kuruluna gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez bünyesindeki ortaklığa dahil olmak isteyen veya ortaklıktan ayrılmak isteyen bir yükseköğretim kurumu olduğunda veya koordinatör kurumun değiştirilmesi istendiğinde, bu durum gerekçelendirilerek Yükseköğretim Kuruluna bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ortak sayısının azalması veya koordinatör kurumun değiştirilmesi durumlarında, merkezin mevcut işleyişinin sürdürülebilirliği değerlendirilerek merkez statüsü iptal edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ortaklık yapılarını etkileyen taleplere yönelik kararlar, İzleme ve Değerlendirme Komitesi önerisiyle Yükseköğretim Kurulu tarafından verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu maddenin birinci, ikinci ve üçüncü fıkralarında belirtilen hallerde, Yükseköğretim Kurulu tarafından olumlu yönde karar verilmesi durumunda, merkezin ortak araştırma planı ve ortaklık protokolü güncellenerek Yükseköğretim Kuruluna gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Diğer hükümler",
+   "tam_metin": "(1) Merkezlerin yönetişime ilişkin yönetmelikleri, merkez ortağı olan diğer yükseköğretim kurumlarının yönetim kurullarının uygunluk görüşleri alınarak koordinatör yükseköğretim kurumu tarafından hazırlanır. Hazırlanan yönetmelikte ortak yükseköğretim kurumlarının kurumsal kimliklerine ayrı ayrı yer verilir.\n(2) Koordinatör yükseköğretim kurumu, merkezin idari, hukuki ve mali olarak ve Yükseköğretim Kurulu tarafından kabul edilen şekline uygun yürütülmesinden sorumludur.\n(3) Yükseköğretim kurumlarının ortağı oldukları merkezlere yapacakları görevlendirmeler, görevlendirmeyi yapan yükseköğretim kurumunun kendi birimine yapılmış sayılır.\n(4) Ortak araştırma merkezlerinde görev yapmak üzere atama yapılacak akademik ve idari personel sayısı her yıl Cumhurbaşkanlığı Kararı ile belirlenen atama sayısından kullanılmak üzere YÖK tarafından belirlenir.\n(5) Merkez statüsü verilme kararları ile merkezlere ilişkin yıllık performans değerlendirme sonuçları, kamu desteklerine yönelik karar verme süreçlerinde dikkate alınması amacıyla ilgili Bakanlıklar ve diğer ilgili tüm kamu kurum/kuruluşlarına bildirilebilir.\n(6) Aynı ad, görev ve misyonla kurulacak ortak uygulama ve araştırma merkezi sayısı ikiden fazla olamaz.\n(7) Merkez statüsü kapsamında tanımlanan ortaklıklar, Devlet yükseköğretim kurumlarıyla sınırlıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezlerin yönetişime ilişkin yönetmelikleri, merkez ortağı olan diğer yükseköğretim kurumlarının yönetim kurullarının uygunluk görüşleri alınarak koordinatör yükseköğretim kurumu tarafından hazırlanır. Hazırlanan yönetmelikte ortak yükseköğretim kurumlarının kurumsal kimliklerine ayrı ayrı yer verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Koordinatör yükseköğretim kurumu, merkezin idari, hukuki ve mali olarak ve Yükseköğretim Kurulu tarafından kabul edilen şekline uygun yürütülmesinden sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yükseköğretim kurumlarının ortağı oldukları merkezlere yapacakları görevlendirmeler, görevlendirmeyi yapan yükseköğretim kurumunun kendi birimine yapılmış sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ortak araştırma merkezlerinde görev yapmak üzere atama yapılacak akademik ve idari personel sayısı her yıl Cumhurbaşkanlığı Kararı ile belirlenen atama sayısından kullanılmak üzere YÖK tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Merkez statüsü verilme kararları ile merkezlere ilişkin yıllık performans değerlendirme sonuçları, kamu desteklerine yönelik karar verme süreçlerinde dikkate alınması amacıyla ilgili Bakanlıklar ve diğer ilgili tüm kamu kurum/kuruluşlarına bildirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Aynı ad, görev ve misyonla kurulacak ortak uygulama ve araştırma merkezi sayısı ikiden fazla olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Merkez statüsü kapsamında tanımlanan ortaklıklar, Devlet yükseköğretim kurumlarıyla sınırlıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönetmelikte hüküm bulunmayan hallerde 2547 sayılı Yükseköğretim Kanunu, ilgili diğer mevzuat hükümleri ve Yükseköğretim Kurulu kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte hüküm bulunmayan hallerde 2547 sayılı Yükseköğretim Kanunu, ilgili diğer mevzuat hükümleri ve Yükseköğretim Kurulu kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ortak_uygulama_ve_arastirma_merkezleri_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

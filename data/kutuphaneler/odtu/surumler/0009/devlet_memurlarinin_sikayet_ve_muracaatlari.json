@@ -1,0 +1,302 @@
+{
+ "mevzuat_id": "mevzuat:devlet_memurlarinin_sikayet_ve_muracaatlari",
+ "ad": "Devlet Memurlarının Şikâyet ve Müracaatları Yönetmeliği",
+ "kisa_ad": "Devlet Memurlarının Şikâyet ve Müracaatları Yönetmeliği",
+ "madde_prefix": "devlet_memurlarinin_sikayet_ve_muracaatlari",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Devlet Memurlarının Şikâyet ve Müracaatları Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmelik, Devlet Memurlarının Şikayet ve Müracaatları ile ilgili usul ve esasları belirlemek amacıyla 657 sayılı Devlet Memurları Kanununun değişik 21 inci maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, Devlet Memurlarının Şikayet ve Müracaatları ile ilgili usul ve esasları belirlemek amacıyla 657 sayılı Devlet Memurları Kanununun değişik 21 inci maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik hükümleri 657 sayılı Devlet Memurları Kanununun değişik birinci fıkrasında sayılan kurum ve kuruluşlarda çalışan memurlar hakkında uygulanır.\n(2) Türk Silahlı Kuvvetlerinde görevli subay, astsubay, sivil memur, sözleşmeli ve yevmiyeli personel; Anayasa ve Uyuşmazlık Mahkemesi Üye ve Yedek Üyeleri ile raportörleri; 2656 sayılı Hakimler Kanununun 2661 sayılı Kanunla değiştirilen 18 ve 19 uncu maddeleri uyarınca bu Kanuna eklenen (1) ve (2) sayılı cetvellerde gösterilen Adli ve İdari Yargı mensupları; Danıştay ve Sayıştay meslek mensupları ve Sayıştay Savcı ve Savcı Yardımcıları; 2547 sayılı Yükseköğretim Kanununa tabi kurumlarda çalışan öğretim elemanları hakkında bu Yönetmelik hükümleri uygulanmaz. İKİNCİ KISIM Şikayet",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümleri 657 sayılı Devlet Memurları Kanununun değişik birinci fıkrasında sayılan kurum ve kuruluşlarda çalışan memurlar hakkında uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Türk Silahlı Kuvvetlerinde görevli subay, astsubay, sivil memur, sözleşmeli ve yevmiyeli personel; Anayasa ve Uyuşmazlık Mahkemesi Üye ve Yedek Üyeleri ile raportörleri; 2656 sayılı Hakimler Kanununun 2661 sayılı Kanunla değiştirilen 18 ve 19 uncu maddeleri uyarınca bu Kanuna eklenen (1) ve (2) sayılı cetvellerde gösterilen Adli ve İdari Yargı mensupları; Danıştay ve Sayıştay meslek mensupları ve Sayıştay Savcı ve Savcı Yardımcıları; 2547 sayılı Yükseköğretim Kanununa tabi kurumlarda çalışan öğretim elemanları hakkında bu Yönetmelik hükümleri uygulanmaz. İKİNCİ KISIM Şikayet",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Şikayet Hakkı",
+   "tam_metin": "(1) Devlet Memurları amirleri veya kurumları tarafından kendilerine uygulanan idari eylem ve işlemlerden dolayı şikayet hakkına sahiptirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Devlet Memurları amirleri veya kurumları tarafından kendilerine uygulanan idari eylem ve işlemlerden dolayı şikayet hakkına sahiptirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yapılma Şekli",
+   "tam_metin": "(1) Şikayetler söz veya yazı ile en yakın amirden başlanarak silsile yolu ile ve şikayet edilen amirler atlanarak yapılır.\n(2) Yazılı şikayetler maksadı en iyi ifade edecek şekilde ve mevzuat hükümlerine uygun olarak yazılan bir dilekçe ile yapılır. Dilekçede tespit edilen eksiklikler ile suç teşkil etmeyen usulsüzlüklerin giderilmesi şikayeti kabul eden amirlerce sağlanır. (Örnek: 1).\n(3) Sözlü şikayetlerde de bu esaslara uyulur.\n(4) Sözlü olarak yapılan şikayetler, şikayeti yapanın istemi halinde yapıldıkları anda şikayetçi ile şikayeti kabul eden amir tarafından birlikte imzalanan bir tutanakla tespit olunur ve iki tarafa verilir.\n(5) Amir de şikayetin tutanağa geçirilmesini isteyebilir. Şikayetçi tutanak düzenlenmesinden kaçınırsa şikayet yapılmamış sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Şikayetler söz veya yazı ile en yakın amirden başlanarak silsile yolu ile ve şikayet edilen amirler atlanarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yazılı şikayetler maksadı en iyi ifade edecek şekilde ve mevzuat hükümlerine uygun olarak yazılan bir dilekçe ile yapılır. Dilekçede tespit edilen eksiklikler ile suç teşkil etmeyen usulsüzlüklerin giderilmesi şikayeti kabul eden amirlerce sağlanır. (Örnek: 1).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sözlü şikayetlerde de bu esaslara uyulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Sözlü olarak yapılan şikayetler, şikayeti yapanın istemi halinde yapıldıkları anda şikayetçi ile şikayeti kabul eden amir tarafından birlikte imzalanan bir tutanakla tespit olunur ve iki tarafa verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Amir de şikayetin tutanağa geçirilmesini isteyebilir. Şikayetçi tutanak düzenlenmesinden kaçınırsa şikayet yapılmamış sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Karar Mercii",
+   "tam_metin": "(1) Şikayet hakkında karar verme yetkisi şikayet edilenin ilk disiplin amirine aittir.\n(2) Şikayeti kabul eden ancak karar verme yetkisi bulunmayan amirler bunları silsile yolu ile ve kendi görüşlerini de ilave etmek suretiyle birinci fıkrada belirtilen amirlere 3 gün içinde intikal ettirirler. Şikayet edene de durum hakkında bilgi verirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Şikayet hakkında karar verme yetkisi şikayet edilenin ilk disiplin amirine aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Şikayeti kabul eden ancak karar verme yetkisi bulunmayan amirler bunları silsile yolu ile ve kendi görüşlerini de ilave etmek suretiyle birinci fıkrada belirtilen amirlere 3 gün içinde intikal ettirirler. Şikayet edene de durum hakkında bilgi verirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yapılacak İşlemler",
+   "tam_metin": "(1) Bu Yönetmelikte belirtilen usul ve esaslara uygun olarak yapılan şikayetler karar vermeye yetkili amirlerce incelenir ve karara bağlanır. Kararlar şikayet sahiplerine ve lüzum görülürse şikayet edilene yazı ile bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte belirtilen usul ve esaslara uygun olarak yapılan şikayetler karar vermeye yetkili amirlerce incelenir ve karara bağlanır. Kararlar şikayet sahiplerine ve lüzum görülürse şikayet edilene yazı ile bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Süre",
+   "tam_metin": "(1) Şikayetlerin incelenmesi ve bir karara bağlanarak şikayet sahiplerine tebliğ edilmesi ile ilgili bütün işlemlerin en geç şikayet dilekçesinin karar merciine intikal ettiği tarihi izleyen 30 gün içinde tamamlanması zorunludur.\n(2) Adli ve idari tahkikata konu olacak nitelikteki şikayetler hakkında ilgili mevzuat hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Şikayetlerin incelenmesi ve bir karara bağlanarak şikayet sahiplerine tebliğ edilmesi ile ilgili bütün işlemlerin en geç şikayet dilekçesinin karar merciine intikal ettiği tarihi izleyen 30 gün içinde tamamlanması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Adli ve idari tahkikata konu olacak nitelikteki şikayetler hakkında ilgili mevzuat hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İtiraz",
+   "tam_metin": "(1) Şikayette bulunan ve şikayet edilen memurlar yetkili amirlerce verilen kararlara karşı bir defaya mahsus olmak üzere kararın kendilerine tebliğini izleyen 10 gün içinde bir üst mercie itiraz edebilirler.\n(2) İtirazların yapılmasında ve incelenip karara bağlanmasında şikayetler hakkında bu Yönetmelikte belirtilen usul ve esaslar geçerlidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Şikayette bulunan ve şikayet edilen memurlar yetkili amirlerce verilen kararlara karşı bir defaya mahsus olmak üzere kararın kendilerine tebliğini izleyen 10 gün içinde bir üst mercie itiraz edebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İtirazların yapılmasında ve incelenip karara bağlanmasında şikayetler hakkında bu Yönetmelikte belirtilen usul ve esaslar geçerlidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Şikayet Edenin Sorumluluğu",
+   "tam_metin": "(1) Şikayet haklarını kullanan Devlet Memurlarına şikayetlerinden dolayı bir ceza verilemez.\n(2) Ancak, şikayet haklarını bu Yönetmelikte tespit edilen usul ve esaslara aykırı surette kullananların veya her ne surette olursa olsun bu haklarını kullanırken bir suç işleyenlerin sorumlulukları saklıdır. ÜÇÜNCÜ KISIM Müracaat ve İhbar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Şikayet haklarını kullanan Devlet Memurlarına şikayetlerinden dolayı bir ceza verilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ancak, şikayet haklarını bu Yönetmelikte tespit edilen usul ve esaslara aykırı surette kullananların veya her ne surette olursa olsun bu haklarını kullanırken bir suç işleyenlerin sorumlulukları saklıdır. ÜÇÜNCÜ KISIM Müracaat ve İhbar",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Müracaat Hakkı ve İhbar Yükümlülüğü",
+   "tam_metin": "(1) (Değişik: 14/9/2009-2009/15428 K.) Devlet memurları, kurumları ile ilgili resmi ve şahsi işlerinden dolayı müracaat hakkına sahiptirler. Ayrıca Devlet memurları, görevleri sırasında haberdar oldukları konusu suç teşkil eden durumları yetkili makamlara bildirmekle yükümlüdürler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 14/9/2009-2009/15428 K.) Devlet memurları, kurumları ile ilgili resmi ve şahsi işlerinden dolayı müracaat hakkına sahiptirler. Ayrıca Devlet memurları, görevleri sırasında haberdar oldukları konusu suç teşkil eden durumları yetkili makamlara bildirmekle yükümlüdürler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Karar Mercii",
+   "tam_metin": "(1) Müracaatlar hakkında karar verme yetkisi, kurumların çalışma usul ve esaslarını belirleyen Kanun, Tüzük ve Yönetmelikler ile müracaat konusunu çözümlemeye yetkili kılınan mercilere aittir.\n(2) Müracaatı kabul eden ancak sorunu çözümleme yetkisi bulunmayan amirler bunları silsile yolu ile birinci fıkrada belirtilen mercilere 3 gün içinde intikal ettirilir.\n(3) Toplu müracaat yasağı, şekil, yapılacak işlemler, süre, itiraz, müracaat edenin sorumluluğu konularında uygulanacak hükümler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müracaatlar hakkında karar verme yetkisi, kurumların çalışma usul ve esaslarını belirleyen Kanun, Tüzük ve Yönetmelikler ile müracaat konusunu çözümlemeye yetkili kılınan mercilere aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müracaatı kabul eden ancak sorunu çözümleme yetkisi bulunmayan amirler bunları silsile yolu ile birinci fıkrada belirtilen mercilere 3 gün içinde intikal ettirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Toplu müracaat yasağı, şekil, yapılacak işlemler, süre, itiraz, müracaat edenin sorumluluğu konularında uygulanacak hükümler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Müracaata ilişkin usul ve esaslar",
+   "tam_metin": "(1) (Değişik: 5/5/2011-2011/1837 K.) Bu Yönetmeliğin 5 inci, 7 nci, 8 inci, 9 uncu ve 10 uncu maddeleri ile belirlenen usul ve esaslar Devlet memurlarının yapacakları müracaatlar hakkında da geçerlidir. DÖRDÜNCÜ KISIM Diğer Hükümler",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 5/5/2011-2011/1837 K.) Bu Yönetmeliğin 5 inci, 7 nci, 8 inci, 9 uncu ve 10 uncu maddeleri ile belirlenen usul ve esaslar Devlet memurlarının yapacakları müracaatlar hakkında da geçerlidir. DÖRDÜNCÜ KISIM Diğer Hükümler",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Amirlerin sorumlulukları",
+   "tam_metin": "(1) Bu Yönetmelikte belirlenen usul ve esaslara uygun olarak yapılmış bulunan şikayet ve müracaatlar hakkında Yönetmelikte öngörülen görevlerini zamanında ve eksiksiz olarak yerine getirmeyen amirlere durumun niteliğine ve ağırlık derecesine göre 657 sayılı Devlet Memurları Kanununun değişik 125 nci maddesinde sayılan disiplin cezalarından birisi verilir.\n(2) (Ek fıkra: 14/9/2009-2009/15428 K.) İhbar yükümlülüğünü yerine getiren Devlet memurlarına ihbarlarından dolayı bir ceza verilemez, doğrudan veya dolaylı olarak hizmet koşulları kısmen de olsa ağırlaştırılamaz ve değiştirilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte belirlenen usul ve esaslara uygun olarak yapılmış bulunan şikayet ve müracaatlar hakkında Yönetmelikte öngörülen görevlerini zamanında ve eksiksiz olarak yerine getirmeyen amirlere durumun niteliğine ve ağırlık derecesine göre 657 sayılı Devlet Memurları Kanununun değişik 125 nci maddesinde sayılan disiplin cezalarından birisi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek fıkra: 14/9/2009-2009/15428 K.) İhbar yükümlülüğünü yerine getiren Devlet memurlarına ihbarlarından dolayı bir ceza verilemez, doğrudan veya dolaylı olarak hizmet koşulları kısmen de olsa ağırlaştırılamaz ve değiştirilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Diğer kamu görevlilerinin durumu",
+   "tam_metin": "(1) Bu Yönetmelik hükümleri 657 sayılı Devlet Memurları Kanununun değişik 1 inci maddesinin 1 inci fıkrasında sayılan kurumlarda çalışan sözleşmeli ve geçici personel; aynı Kanunun ek geçici 12,13 ve 14 ncü maddeleri kapsamına giren personel; ek geçici 9 ncu maddede sayılan kurumlarda çalışan memurlar ile sözleşmeli ve geçici personel hakkında da uygulanır.\n(2) Birinci fıkra kapsamına giren ve memur olmayan personelin bu Yönetmelikte belirlenen usul ve esaslara aykırı şikayet ve müracaatları hakkında tabi oldukları mevzuat hükümleri uyarınca işlem yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümleri 657 sayılı Devlet Memurları Kanununun değişik 1 inci maddesinin 1 inci fıkrasında sayılan kurumlarda çalışan sözleşmeli ve geçici personel; aynı Kanunun ek geçici 12,13 ve 14 ncü maddeleri kapsamına giren personel; ek geçici 9 ncu maddede sayılan kurumlarda çalışan memurlar ile sözleşmeli ve geçici personel hakkında da uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birinci fıkra kapsamına giren ve memur olmayan personelin bu Yönetmelikte belirlenen usul ve esaslara aykırı şikayet ve müracaatları hakkında tabi oldukları mevzuat hükümleri uyarınca işlem yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımlandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımlandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:devlet_memurlarinin_sikayet_ve_muracaatlari_m17",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Bakanlar Kurulu yürütür. ÖRNEK - 1 YAZILI MÜRACAAT/ŞİKAYET DİLEKÇE ÖRNEĞİ TARİH GÖREVİ : ÜNVANI : ADI SOYADI : BABA ADI : MEMLEKETİ : DOĞUM TARİHİ : MEMURİYETE BAŞLAMA TARİHİ : SİCİL NO : ÖZÜ.: DİLEKÇENİN VERİLECEĞİ AMİR'İN MAKAM ÜNVANI DİLEKÇENİN METNİ İMZA PUL 28/11/1982 TARİHLİ VE 8/5743 SAYILI BAKANLAR KURULU KARARI İLE",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Bakanlar Kurulu yürütür. ÖRNEK - 1 YAZILI MÜRACAAT/ŞİKAYET DİLEKÇE ÖRNEĞİ TARİH GÖREVİ : ÜNVANI : ADI SOYADI : BABA ADI : MEMLEKETİ : DOĞUM TARİHİ : MEMURİYETE BAŞLAMA TARİHİ : SİCİL NO : ÖZÜ.: DİLEKÇENİN VERİLECEĞİ AMİR'İN MAKAM ÜNVANI DİLEKÇENİN METNİ İMZA PUL 28/11/1982 TARİHLİ VE 8/5743 SAYILI BAKANLAR KURULU KARARI İLE",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

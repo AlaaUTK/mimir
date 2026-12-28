@@ -1,0 +1,366 @@
+{
+ "mevzuat_id": "mevzuat:kkk_lisans_bilimsel_hazirlik_programi_yonergesi",
+ "ad": "ODTÜ Kuzey Kıbrıs Kampusu Lisans Bilimsel Hazırlık Programı Yönergesi",
+ "kisa_ad": "KKK Lisans Bilimsel Hazırlık Programı Yönergesi",
+ "madde_prefix": "kkk_lisans_bilimsel_hazirlik_programi_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "134 KKK Lisans Bilimsel Hazırlık Programı Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu mühendislik lisans programınlarına başvurarak Lisans Bilimsel Hazırlık Programına kabul edilen öğrencilerin kabul ve kayıt işlemleri ile Lisans Bilimsel Hazırlık Programı eğitim öğretimi ve sınavlarına ilişkin esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu mühendislik lisans programınlarına başvurarak Lisans Bilimsel Hazırlık Programına kabul edilen öğrencilerin kabul ve kayıt işlemleri ile Lisans Bilimsel Hazırlık Programı eğitim öğretimi ve sınavlarına ilişkin esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Lisans Bilimsel Hazırlık Programı için kabul ve kayıt işlemleri ile Bilimsel Hazırlık Programı eğitim öğretimi ve sınavlarına ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Lisans Bilimsel Hazırlık Programı için kabul ve kayıt işlemleri ile Bilimsel Hazırlık Programı eğitim öğretimi ve sınavlarına ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği hükümlerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği hükümlerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nb) Senato: Orta Doğu Teknik Üniversitesi Senatosunu\nc) TİB: Orta Doğu Teknik Üniversitesi Temel İngilizce Bölümünü\nç) Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini\nd) Üniversite Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu\ne) YDO: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Yabancı Diller Okulunu,\nf) Yönerge: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Lisans Bilimsel Hazırlık Programı Yönergesini,\ng) Bilimsel Hazırlık Programı: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Lisans Bilimsel Hazırlık Programını\nğ) MFAK: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Mühendislik ve Fen Bilimleri Akademik Kurulunu ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Senato: Orta Doğu Teknik Üniversitesi Senatosunu"
+      },
+      {
+       "bent_no": "c",
+       "metin": "TİB: Orta Doğu Teknik Üniversitesi Temel İngilizce Bölümünü"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu"
+      },
+      {
+       "bent_no": "e",
+       "metin": "YDO: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Yabancı Diller Okulunu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yönerge: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Lisans Bilimsel Hazırlık Programı Yönergesini,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilimsel Hazırlık Programı: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Lisans Bilimsel Hazırlık Programını"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "MFAK: Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Mühendislik ve Fen Bilimleri Akademik Kurulunu ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Hazırlık Programı",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bilimsel Hazırlık Programı",
+   "tam_metin": "(1) Bilimsel Hazırlık Programı, Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Mühendislik Programlarına başvuracak T.C. ve K.K.T.C. vatandaşı olmayan aday öğrencilerin matematik ve fen bilimleri alanlarında temel bilgilerinini güçlendirmeye yönelik, yarıyıl sonu sınav süreleri de dahil olmak üzere en az 16 haftalık bir programdır.\n(2) Bilimsel Hazırlık Programında verilecek dersler Mühendislik ve Fen Bilimleri Akademik Kurulu’nun önerisiyle Kampus Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programı, Orta Doğu Teknik Üniversitesi Kuzey Kıbrıs Kampusu Mühendislik Programlarına başvuracak T.C. ve K.K.T.C. vatandaşı olmayan aday öğrencilerin matematik ve fen bilimleri alanlarında temel bilgilerinini güçlendirmeye yönelik, yarıyıl sonu sınav süreleri de dahil olmak üzere en az 16 haftalık bir programdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilimsel Hazırlık Programında verilecek dersler Mühendislik ve Fen Bilimleri Akademik Kurulu’nun önerisiyle Kampus Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Hazırlık Programı",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Eğitim Öğretim Dili",
+   "tam_metin": "(1) Bilimsel Hazırlık Programında eğitim öğretim dili İngilizcedir.\n(2) Bilimsel Hazırlık Programına kabul edilen öğrencilerin kayıtları İngilize yeterlikleri belgelendikten sonra yapılır.\n(3) Öğrencilerin İngilizce yeterliklerinin belirlenmesi, “Orta Doğu Teknik Üniversitesi Yabancı Diller Yüksekokulu Temel İngilizce Bölümü Hazırlık Sınıfı Yönetmeliği” hükümlerine göre yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programında eğitim öğretim dili İngilizcedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilimsel Hazırlık Programına kabul edilen öğrencilerin kayıtları İngilize yeterlikleri belgelendikten sonra yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencilerin İngilizce yeterliklerinin belirlenmesi, “Orta Doğu Teknik Üniversitesi Yabancı Diller Yüksekokulu Temel İngilizce Bölümü Hazırlık Sınıfı Yönetmeliği” hükümlerine göre yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Hazırlık Programı",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Eğitim Öğretim Süresi",
+   "tam_metin": "(1) Bilimsel Hazırlık Programı süresi bir akademik yarıyıldır.\n(2) Öğrencilerin Bilimsel Hazırlık Programında geçirdikleri süre kabul edildiği lisans programı için 2547 sayılı Kanunun 44. Maddesinde belirtilen sürelere dahil değildir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programı süresi bir akademik yarıyıldır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencilerin Bilimsel Hazırlık Programında geçirdikleri süre kabul edildiği lisans programı için 2547 sayılı Kanunun 44. Maddesinde belirtilen sürelere dahil değildir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Hazırlık Programı",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Bilimsel Hazırlık Programına Kabul ve Kayıt",
+   "tam_metin": "(1) Bilimsel Hazırlık Programına başvuru, kabul ve kayıt işlemlerine ilişkin esaslar Senato tarafından belirlenir.\n(2) Bilimsel Hazırlık Programı öğrencilerinin yarıyıl kayıtları akademik takvimde belirtilen tarihlerde ODTÜ KKK resmi internet sayfasında ilan edildiği şekilde yapılır.\n(3) İlan edilen kayıt gereklerini yerine getirmeyen öğrencilerin üniversite ile ilişikleri kesilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programına başvuru, kabul ve kayıt işlemlerine ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilimsel Hazırlık Programı öğrencilerinin yarıyıl kayıtları akademik takvimde belirtilen tarihlerde ODTÜ KKK resmi internet sayfasında ilan edildiği şekilde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlan edilen kayıt gereklerini yerine getirmeyen öğrencilerin üniversite ile ilişikleri kesilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Hazırlık Programı",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Devam Durumu",
+   "tam_metin": "(1) Bilimsel Hazırlık Programında derslere devam zorunludur.\n(2) Öğrenciler derslere %80’den az olmamak üzere Mühendislik ve Fen Bilimleri Akademik Kurulu tarafından belirlenen oranda devam etmekle yükümlüdür.\n(3) İlan edilen devamsızlık koşulunu sağlayamayan öğrenciler programa devam hakkını kaybeder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programında derslere devam zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenciler derslere %80’den az olmamak üzere Mühendislik ve Fen Bilimleri Akademik Kurulu tarafından belirlenen oranda devam etmekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlan edilen devamsızlık koşulunu sağlayamayan öğrenciler programa devam hakkını kaybeder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Hazırlık Programı",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Başarı ve Değerlendirme",
+   "tam_metin": "(1) Öğrencilere kayıtlı oldukları yarıyıl sonunda her ders için bir harf notu verilir. Harf notlarının belirlenmesi ile ilgili olarak ODTÜ Lisans Eğitim Öğretim Yönetmeliği hükümleri geçerlidir. Bilimsel hazırlık programında dersten çekilme işlemi yapılamaz.\n(2) Yarıyıl not ortalaması en az 2,00 olan ve ilgili yarıyılda FF, FD, NA veya U notu olmayan öğrenciler Bilimsel Hazırlık Programında başarılı sayılır ve lisans programlarına kayıtları yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilere kayıtlı oldukları yarıyıl sonunda her ders için bir harf notu verilir. Harf notlarının belirlenmesi ile ilgili olarak ODTÜ Lisans Eğitim Öğretim Yönetmeliği hükümleri geçerlidir. Bilimsel hazırlık programında dersten çekilme işlemi yapılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yarıyıl not ortalaması en az 2,00 olan ve ilgili yarıyılda FF, FD, NA veya U notu olmayan öğrenciler Bilimsel Hazırlık Programında başarılı sayılır ve lisans programlarına kayıtları yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m11",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Hazırlık Programı",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Program Tekrarı",
+   "tam_metin": "(1) Bilimsel Hazırlık Programında FF, FD, NA, U harf notu alınan dersleri tekrarlanması gerekir. Bu durumdaki öğrencilere 1 dönem ek süre verilir. İkinci yarıyıl sonunda genel not ortalaması 2.00 nin altında olan veya FF, FD, NA veya U notu olan öğrencilerin üniversite ile ilişikleri kesilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programında FF, FD, NA, U harf notu alınan dersleri tekrarlanması gerekir. Bu durumdaki öğrencilere 1 dönem ek süre verilir. İkinci yarıyıl sonunda genel not ortalaması 2.00 nin altında olan veya FF, FD, NA veya U notu olan öğrencilerin üniversite ile ilişikleri kesilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışmanlık",
+   "tam_metin": "(1) Bilimsel Hazırlık Programı için MFAK tarafından tam zamanlı öğretim üye ve görevlileri arasından danışmanlar belirlenir.\n(2) Bilimsel Hazırlık Danışmanlarının işlevleri aşağıda belirtilmiştir: 1. Öğrenci ile yüz yüze görüşerek etkileşimli kaydı için onay verir. 2. Öğrencinin alacağı derslerle ve Bilimsel Hazırlık Programının kural ve koşullarıyla ilgili öğrenciyi bilgilendirir. 3. Öğrenciyi dönem boyunca takip eder, gerekli değerlendirmeleri yapar ve gerekli gördükçe öğrenciyle toplantı gerçekleştirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programı için MFAK tarafından tam zamanlı öğretim üye ve görevlileri arasından danışmanlar belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilimsel Hazırlık Danışmanlarının işlevleri aşağıda belirtilmiştir: 1. Öğrenci ile yüz yüze görüşerek etkileşimli kaydı için onay verir. 2. Öğrencinin alacağı derslerle ve Bilimsel Hazırlık Programının kural ve koşullarıyla ilgili öğrenciyi bilgilendirir. 3. Öğrenciyi dönem boyunca takip eder, gerekli değerlendirmeleri yapar ve gerekli gördükçe öğrenciyle toplantı gerçekleştirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 13",
+   "madde_basligi": "İzin",
+   "tam_metin": "(1) Bilimsel Hazırlık Programı öğrencileri izin başvurusu yaparak öğrenimlerine ara veremezler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programı öğrencileri izin başvurusu yaparak öğrenimlerine ara veremezler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Katkı Payı, Öğrenim Ücreti ve Diğer Ücretler",
+   "tam_metin": "(1) Katkı payları, öğrenim ücretleri ile diğer ücretler Üniversite Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Katkı payları, öğrenim ücretleri ile diğer ücretler Üniversite Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Kayıt Sildirme",
+   "tam_metin": "(1) Öğrenciler istedikleri takdirde Öğrenci İşeri Müdürlüğü’ne başvuru yaparak kayıtlarını sildirebilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler istedikleri takdirde Öğrenci İşeri Müdürlüğü’ne başvuru yaparak kayıtlarını sildirebilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Sertifika ve Belgeler",
+   "tam_metin": "(1) Bilimsel Hazırlık Programına devam eden öğrenciler için diploma ya da sertifika düzenlenmez. Öğrencilerin derslerdeki başarı durumunu belgelemek için Öğrenci İşleri Müdürlüğü tarafından Not Çizelgesi düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel Hazırlık Programına devam eden öğrenciler için diploma ya da sertifika düzenlenmez. Öğrencilerin derslerdeki başarı durumunu belgelemek için Öğrenci İşleri Müdürlüğü tarafından Not Çizelgesi düzenlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yönergede Yer Almayan Hususlar",
+   "tam_metin": "(1) Bu Yönergede yer almayan hususlar ODTÜ Lisans Eğitim Öğretim Yönetmeliği, ODTÜ Yabancı Diller Yüksekokulu Temel İngilizce Bölümü Yönetmeliği ve ilgili diğer mevzuat çerçevesinde değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede yer almayan hususlar ODTÜ Lisans Eğitim Öğretim Yönetmeliği, ODTÜ Yabancı Diller Yüksekokulu Temel İngilizce Bölümü Yönetmeliği ve ilgili diğer mevzuat çerçevesinde değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m18",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge 2018-2019 Eğitim Öğretim Yılı başından geçerli olmak üzere yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge 2018-2019 Eğitim Öğretim Yılı başından geçerli olmak üzere yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Danışmanlık",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

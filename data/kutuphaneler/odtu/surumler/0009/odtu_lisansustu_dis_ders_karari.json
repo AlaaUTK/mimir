@@ -1,0 +1,27 @@
+{
+ "mevzuat_id": "mevzuat:odtu_lisansustu_dis_ders_karari",
+ "ad": "Lisansüstü Programlarda ODTÜ Dışından Ders Alınmasına İlişkin Senato Kararı",
+ "kisa_ad": "Lisansüstü Dış Ders Kararı",
+ "madde_prefix": "odtu_lu_dis_ders",
+ "norm_turu": "Senato Kararı",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "20_odtu_lisansustu_dis_ders_senato_karari.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_lu_dis_ders_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Lisansüstü Dış Ders Kararı",
+   "tam_metin": "(1) Lisansüstü programlarımızda, ODTÜ dışındaki yükseköğretim kurumlarından alınan derslerin, ilgili Enstitü Yönetim Kurulu Kararı ile öğrencinin ders yüküne sayılması durumunda; alınan derslerin notu öğrencinin not ortalamasına katılmaz ve EX (muaf) notu ile değerlendirilir. Ancak ortak lisansüstü programlarda, Üniversitelerarası Protokol çerçevesinde alınan dersler bu kapsamda değerlendirilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü programlarımızda, ODTÜ dışındaki yükseköğretim kurumlarından alınan derslerin, ilgili Enstitü Yönetim Kurulu Kararı ile öğrencinin ders yüküne sayılması durumunda; alınan derslerin notu öğrencinin not ortalamasına katılmaz ve EX (muaf) notu ile değerlendirilir. Ancak ortak lisansüstü programlarda, Üniversitelerarası Protokol çerçevesinde alınan dersler bu kapsamda değerlendirilmez.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

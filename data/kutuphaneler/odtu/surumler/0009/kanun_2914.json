@@ -1,0 +1,811 @@
+{
+ "mevzuat_id": "mevzuat:kanun_2914",
+ "ad": "2914 sayılı Yükseköğretim Personel Kanunu",
+ "kisa_ad": "2914 s. Yükseköğretim Personel Kanunu",
+ "madde_prefix": "kanun_2914",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "2914 Yükseköğretim Personel Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_2914_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı, 4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununda yer alan öğretim elemanları tanımına giren personeli sınıflandırmak, aylıklarını ve ek göstergelerini düzenlemek, derece yükseltilmesi ve kademe ilerlemesinin şekil ve şartları ile, sosyal haklardan yararlanma, ek ders ücreti, üniversite, idari görev ve geliştirme ödeneklerinin miktarını tespit etmek, emekli ve yabancı öğretim elemanlarının sözleşmeli olarak çalıştırılma usul ve esaslarını belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı, 4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununda yer alan öğretim elemanları tanımına giren personeli sınıflandırmak, aylıklarını ve ek göstergelerini düzenlemek, derece yükseltilmesi ve kademe ilerlemesinin şekil ve şartları ile, sosyal haklardan yararlanma, ek ders ücreti, üniversite, idari görev ve geliştirme ödeneklerinin miktarını tespit etmek, emekli ve yabancı öğretim elemanlarının sözleşmeli olarak çalıştırılma usul ve esaslarını belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun 4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununa tabi üniversite öğretim elamanlarının aylık, ödenek ve sair özlük haklarını kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun 4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununa tabi üniversite öğretim elamanlarının aylık, ödenek ve sair özlük haklarını kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Öğretim elemanlarının sınıflandırılması",
+   "tam_metin": "(1) (Değişik: 22/2/2018-7100/13 md.) Bu Kanuna tabi öğretim elemanlarının sınıfları ile başlangıç dereceleri aşağıda gösterilmiştir. A) Öğretim üyeleri sınıfı:\n(2) Bu sınıf; profesörler, doçentler ve doktor öğretim üyelerinden oluşur.\na) Profesörler, profesör kadrosuna atandıkları tarihi izleyen aybaşından itibaren birinci derecenin,\nb) Doçentler, doçent kadrosuna atandıkları tarihi izleyen aybaşından itibaren üçüncü derecenin,\nc) Doktor öğretim üyeleri, doktor öğretim üyesi kadrosuna atandıkları tarihi izleyen aybaşından itibaren beşinci derecenin, ilk kademe aylığını alırlar.\n(3) Yukarıdaki (a), (b) ve (c) bentlerine göre üst dereceye atananlar, bu dereceleri kazanılmış hak olarak aldıktan sonra geçirecekleri her yıl için bir kademe ilerlemesinden yararlanırlar. B) Öğretim görevlileri sınıfı:\n(4) Bu sınıf, öğretim görevlilerinden oluşur. C) Araştırma görevlileri sınıfı:\n(5) Bu sınıf, araştırma görevlilerinden oluşur.\n(6) Öğretim görevlileri ve araştırma görevlilerinin giriş dereceleri (657 sayılı Devlet Memurları Kanununun değişik 36 ncı maddesinin “Ortak Hükümler”i ile getirilen kademe ilerlemesi ve derece yükselmesine ilişkin hükümleri hariç) Devlet Memurları Kanunu hükümleri uyarınca öğrenim niteliğine ve süresine göre tespit edilecek kazanılmış hak aylık derece ve kademelerine iki derece eklenmek suretiyle belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 22/2/2018-7100/13 md.) Bu Kanuna tabi öğretim elemanlarının sınıfları ile başlangıç dereceleri aşağıda gösterilmiştir. A) Öğretim üyeleri sınıfı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu sınıf; profesörler, doçentler ve doktor öğretim üyelerinden oluşur.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Profesörler, profesör kadrosuna atandıkları tarihi izleyen aybaşından itibaren birinci derecenin,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Doçentler, doçent kadrosuna atandıkları tarihi izleyen aybaşından itibaren üçüncü derecenin,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Doktor öğretim üyeleri, doktor öğretim üyesi kadrosuna atandıkları tarihi izleyen aybaşından itibaren beşinci derecenin, ilk kademe aylığını alırlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yukarıdaki (a), (b) ve (c) bentlerine göre üst dereceye atananlar, bu dereceleri kazanılmış hak olarak aldıktan sonra geçirecekleri her yıl için bir kademe ilerlemesinden yararlanırlar. B) Öğretim görevlileri sınıfı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu sınıf, öğretim görevlilerinden oluşur. C) Araştırma görevlileri sınıfı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu sınıf, araştırma görevlilerinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Öğretim görevlileri ve araştırma görevlilerinin giriş dereceleri (657 sayılı Devlet Memurları Kanununun değişik 36 ncı maddesinin “Ortak Hükümler”i ile getirilen kademe ilerlemesi ve derece yükselmesine ilişkin hükümleri hariç) Devlet Memurları Kanunu hükümleri uyarınca öğrenim niteliğine ve süresine göre tespit edilecek kazanılmış hak aylık derece ve kademelerine iki derece eklenmek suretiyle belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Öğretim elemanlarının görev aylıkları",
+   "tam_metin": "(1) Öğretim elemanlarının bu Kanunun 3 üncü maddesine göre tespit edilen görev aylıkları kazanılmış hak teşkil etmeyip, aylık ödemelerine esas tutulur ve bu Kanun kapsamından çıkmaları halinde dikkate alınmaz.\n(2) Öğretim üyelerinden 3 üncü maddenin (A) bendinde gösterilen kadrolara atandıkları tarihte kazanılmış hak aylık dereceleri; unvanları için öngörülen giriş derecelerinin üzerinde olanlar ile, bu kadrolara derece yükselmesi suretiyle ulaşanlar hakkında 657 sayılı Devlet Memurları Kanununun değişik 161 inci maddesi uygulanır ve kazanılmış hak aylıkları başlangıç derecelerinin ileri kademelerine gelenlerin aylıkları, bu kademeler üzerinden ödenir. Bunların başarılı geçen hizmet süreleri, kazanılmış hak derecelerinde kademe ilerlemesi yapılmak suretiyle değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elemanlarının bu Kanunun 3 üncü maddesine göre tespit edilen görev aylıkları kazanılmış hak teşkil etmeyip, aylık ödemelerine esas tutulur ve bu Kanun kapsamından çıkmaları halinde dikkate alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğretim üyelerinden 3 üncü maddenin (A) bendinde gösterilen kadrolara atandıkları tarihte kazanılmış hak aylık dereceleri; unvanları için öngörülen giriş derecelerinin üzerinde olanlar ile, bu kadrolara derece yükselmesi suretiyle ulaşanlar hakkında 657 sayılı Devlet Memurları Kanununun değişik 161 inci maddesi uygulanır ve kazanılmış hak aylıkları başlangıç derecelerinin ileri kademelerine gelenlerin aylıkları, bu kademeler üzerinden ödenir. Bunların başarılı geçen hizmet süreleri, kazanılmış hak derecelerinde kademe ilerlemesi yapılmak suretiyle değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Gösterge tablosu ve ek göstergeler",
+   "tam_metin": "(1) Üniversite öğretim elamanlarının aylıklarının hesaplanmasında, Devlet memurlarının aylıklarına esas olan gösterge tablosu ve katsayı dikkate alınır.\n(2) (Değişik: 9/4/1990- KHK -418/28 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 Sayılı Kararı ile; yeniden düzenleme: 18/5/1994- KHK/527/20 md.) Aylıkların hesabında ayrıca, bu Kanuna ekli ek gösterge cetvelinde unvan ve derecelere göre belirlenen ek gösterge rakamları dikkate alınır.\n(3) (Üçüncü fıkra mülga : 9/4/1990 - KHK - 418/28 md.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite öğretim elamanlarının aylıklarının hesaplanmasında, Devlet memurlarının aylıklarına esas olan gösterge tablosu ve katsayı dikkate alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik: 9/4/1990- KHK -418/28 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 Sayılı Kararı ile; yeniden düzenleme: 18/5/1994- KHK/527/20 md.) Aylıkların hesabında ayrıca, bu Kanuna ekli ek gösterge cetvelinde unvan ve derecelere göre belirlenen ek gösterge rakamları dikkate alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Üçüncü fıkra mülga : 9/4/1990 - KHK - 418/28 md.)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Doktora veya tıpta uzmanlık öğrenimi, doçent kadrosuna atanma",
+   "tam_metin": "(1) Yükseköğrenimi tamamladıktan sonra, hizmete girmeden önce veya hizmet sırasında yüksek lisans veya yükseköğrenim üstü uzmanlık öğrenimi görenlere, bir kademe ilerlemesi; tıpta uzmanlık belgesi alanlara veya doktora yapanlara ve doçentlik unvanını alarak doçent kadrosuna atananlara bir derece yükselmesi uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğrenimi tamamladıktan sonra, hizmete girmeden önce veya hizmet sırasında yüksek lisans veya yükseköğrenim üstü uzmanlık öğrenimi görenlere, bir kademe ilerlemesi; tıpta uzmanlık belgesi alanlara veya doktora yapanlara ve doçentlik unvanını alarak doçent kadrosuna atananlara bir derece yükselmesi uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Derece yükseltilmesi",
+   "tam_metin": "(1) Öğretim elemanları;\na) Yükselebilecekleri derecede aynı unvanla boş bir kadronun bulunması,\nb) Derecesi içinde en az üç yıl bulunmuş ve bu derecenin üçüncü kademe aylığını bir yıl fiilen almış olmaları,\nc) Bu süre içinde olumlu sicil almış bulunmaları, Şartıyla bir üst dereceye yükseltilebilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elemanları;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yükselebilecekleri derecede aynı unvanla boş bir kadronun bulunması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Derecesi içinde en az üç yıl bulunmuş ve bu derecenin üçüncü kademe aylığını bir yıl fiilen almış olmaları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bu süre içinde olumlu sicil almış bulunmaları, Şartıyla bir üst dereceye yükseltilebilirler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Kademe ilerlemesi",
+   "tam_metin": "(1) Öğretim elemanlarının kademe ilerlemesi, bulundukları kademede en az bir yıl çalışmış ve olumlu sicil almış olmalarına ve aynı derecede ilerlenebilecek bir kademenin bulunmasına bağlıdır.\n(2) Kademe ilerlemesi, ilgililerin hak kazandıkları tarihten geçerli olmak üzere yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elemanlarının kademe ilerlemesi, bulundukları kademede en az bir yıl çalışmış ve olumlu sicil almış olmalarına ve aynı derecede ilerlenebilecek bir kademenin bulunmasına bağlıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kademe ilerlemesi, ilgililerin hak kazandıkları tarihten geçerli olmak üzere yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Derece yükseltilmesi ve kademe ilerlemesinde onay makamı",
+   "tam_metin": "(1) Derece yükseltilmesi ve kademe ilerlemesi, üniversite rektörünün onayı ile yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Derece yükseltilmesi ve kademe ilerlemesi, üniversite rektörünün onayı ile yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Haklardan yararlanma",
+   "tam_metin": "(1) Öğretim elamanları, 657 sayılı Devlet Memurları Kanununun 187- 213 üncü maddeleri ile düzenlenen sosyal hak ve yardımlardan faydalanırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elamanları, 657 sayılı Devlet Memurları Kanununun 187- 213 üncü maddeleri ile düzenlenen sosyal hak ve yardımlardan faydalanırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Ek ders ücreti",
+   "tam_metin": "(1) (Değişik : 27/6/1989 - KHK - 375/17 md.) (Değişik birinci fıkra : 26/6/2001 - 4689/4 md.) 2547 Sayılı Yükseköğretim Kanununun 36 ncı maddesine göre haftalık okutulması mecburi ders yükü saati dışında, kısmi statüde bulunanlar dahil öğretim elamanlarına görev unvanlarına göre Maliye Bakanlığının görüşü üzerine Yükseköğretim Kurulu tarafından belirlenen mecburi ve isteğe bağlı dersler ve diğer faaliyetler için bu ders ve faaliyetlerin haftalık ders programında yer alması ve fiilen yapılması şartıyla en çok yirmi saate kadar, ikinci öğretimde ise en çok on saate kadar ek ders ücreti ödenir. Ders yüklerinin tamamlanmasında öncelikle normal örgün öğretimde verilen ders ve faaliyetler dikkate alınır.\n(2) (Değişik : 26/6/2001 - 4689/4 md.) Öğretim elemanlarının teorik derslerle yaptırdıkları uygulama, yönettikleri tez, seminer ve doktora çalışmalarının ve ara sınavların ne ölçüde ders yükünden sayılacağı Yükseköğretim Kurulunca belirlenir. Ara sınavlar için Yükseköğretim Kurulunca öğrenci sayısı gözönünde bulundurulmak suretiyle tespit edilecek ders yükü beş saati, diğer faaliyetler için belirlenecek ders yükü ise bir saati geçemez. Teorik dersler dışındaki faaliyetlerin ders yükünün tamamlanmasından sonraki kısmı ek ders ücretinin hesabında dikkate alınır. Ancak mecburi ders yükünün tamamlanmasında ve ek ders ücretinin hesabında, teorik dersler dışındaki faaliyetlerin haftalık en fazla on saatlik kısmı dikkate alınır, kalan kısmı ise maaş karşılığı sayılır.\n(3) (Değişik: 9/4/1990 - KHK - 418/29 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 Sayılı Kararı ile; Yeniden düzenleme: 18/5/1994- KHK/527/21 md.) Dersi veren öğretim elemanına her ders için ayrı ayrı olmak üzere yarı yıl ve yıl sonu dönemlerinde her 50 öğrenci için 300 gösterge rakamının Devlet Memurları Kanununa göre aylıklar için belirlenen katsayı ile çarpımı sonucu bulunacak tutarda sınav ücreti ödenir. Öğrenci sayısının hesabında küsurlar tama iblağ edilir ve 500 öğrenciden fazlası dikkate alınmaz. Ara sınavlar ve bütünleme sınavları için sınav ücreti ödenmez.\n(4) Ek ders ücreti, aşağıdaki göstergelerin Devlet Memurları Kanununa göre aylıklar için belirlenen katsayı ile çarpımından oluşur.\n(5) Unvanı Ek Ders Ücreti Göstergesi Profesör 300 Doçent 250 Doktor Öğretim Üyesi 200 Öğretim Görevlisi (…) 160 (Beşinci fıkra mülga : 9/4/1990 - KHK - 418/29 md.)\n(6) Yükseköğretim Kurumlarının kadrolarında olmayıp bu unvanları taşıyanlardan ders saati başına görevlendirilenlerin sosyal güvenlik kuruluşlarından almakta oldukları aylıklar bu şekilde görevlendirilmeleri nedeniyle kesilmez.\n(7) Müfredat programları uyarınca normal çalışma günlerinde çalışma saatinin bitiminden ve saat 17.00'den sonra başlayan gece öğretimi ile hafta tatili, yarı yıl veya yaz tatillerinde yapılan öğretimde yukarıdaki şekilde hesaplanan ek ders ücretleri % 60 zamlı ödenir. Yaz ve yarı yıl tatillerinde yapılan öğretim için verilecek ek ders ücretinin hesabında ders yükü dikkate alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik : 27/6/1989 - KHK - 375/17 md.) (Değişik birinci fıkra : 26/6/2001 - 4689/4 md.) 2547 Sayılı Yükseköğretim Kanununun 36 ncı maddesine göre haftalık okutulması mecburi ders yükü saati dışında, kısmi statüde bulunanlar dahil öğretim elamanlarına görev unvanlarına göre Maliye Bakanlığının görüşü üzerine Yükseköğretim Kurulu tarafından belirlenen mecburi ve isteğe bağlı dersler ve diğer faaliyetler için bu ders ve faaliyetlerin haftalık ders programında yer alması ve fiilen yapılması şartıyla en çok yirmi saate kadar, ikinci öğretimde ise en çok on saate kadar ek ders ücreti ödenir. Ders yüklerinin tamamlanmasında öncelikle normal örgün öğretimde verilen ders ve faaliyetler dikkate alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik : 26/6/2001 - 4689/4 md.) Öğretim elemanlarının teorik derslerle yaptırdıkları uygulama, yönettikleri tez, seminer ve doktora çalışmalarının ve ara sınavların ne ölçüde ders yükünden sayılacağı Yükseköğretim Kurulunca belirlenir. Ara sınavlar için Yükseköğretim Kurulunca öğrenci sayısı gözönünde bulundurulmak suretiyle tespit edilecek ders yükü beş saati, diğer faaliyetler için belirlenecek ders yükü ise bir saati geçemez. Teorik dersler dışındaki faaliyetlerin ders yükünün tamamlanmasından sonraki kısmı ek ders ücretinin hesabında dikkate alınır. Ancak mecburi ders yükünün tamamlanmasında ve ek ders ücretinin hesabında, teorik dersler dışındaki faaliyetlerin haftalık en fazla on saatlik kısmı dikkate alınır, kalan kısmı ise maaş karşılığı sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik: 9/4/1990 - KHK - 418/29 md.; İptal: Anayasa Mahkemesinin 5/2/1992 tarihli ve E.1990/22, K.1992/6 Sayılı Kararı ile; Yeniden düzenleme: 18/5/1994- KHK/527/21 md.) Dersi veren öğretim elemanına her ders için ayrı ayrı olmak üzere yarı yıl ve yıl sonu dönemlerinde her 50 öğrenci için 300 gösterge rakamının Devlet Memurları Kanununa göre aylıklar için belirlenen katsayı ile çarpımı sonucu bulunacak tutarda sınav ücreti ödenir. Öğrenci sayısının hesabında küsurlar tama iblağ edilir ve 500 öğrenciden fazlası dikkate alınmaz. Ara sınavlar ve bütünleme sınavları için sınav ücreti ödenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ek ders ücreti, aşağıdaki göstergelerin Devlet Memurları Kanununa göre aylıklar için belirlenen katsayı ile çarpımından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Unvanı Ek Ders Ücreti Göstergesi Profesör 300 Doçent 250 Doktor Öğretim Üyesi 200 Öğretim Görevlisi (…) 160 (Beşinci fıkra mülga : 9/4/1990 - KHK - 418/29 md.)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yükseköğretim Kurumlarının kadrolarında olmayıp bu unvanları taşıyanlardan ders saati başına görevlendirilenlerin sosyal güvenlik kuruluşlarından almakta oldukları aylıklar bu şekilde görevlendirilmeleri nedeniyle kesilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Müfredat programları uyarınca normal çalışma günlerinde çalışma saatinin bitiminden ve saat 17.00'den sonra başlayan gece öğretimi ile hafta tatili, yarı yıl veya yaz tatillerinde yapılan öğretimde yukarıdaki şekilde hesaplanan ek ders ücretleri % 60 zamlı ödenir. Yaz ve yarı yıl tatillerinde yapılan öğretim için verilecek ek ders ücretinin hesabında ders yükü dikkate alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Üniversite Ödeneği",
+   "tam_metin": "(1) (Değişik : 20/3/1997 - KHK - 570/4 md.) 657 sayılı Devlet Memurları Kanununa tabi en yüksek Devlet memuru bürüt aylık (ek gösterge dahil) tutarının; 1) Profesörlerden Rektör, Rektör Yardımcısı, Dekan, Dekan Yardımcısı, Yüksekokul Müdürü olanlar ile Profesör kadrosunda üç yılını tamamlamış bulunanlara % 245'i, 2) Diğer Profesör kadrosunda bulunanlara % 215'i, 3) Doçent kadrosunda bulunanlara % 175'i, 4) (Değişik: 22/2/2018-7100/14 md.) Doktor öğretim üyesi kadrosunda bulunanlara % 175 5); Diğer Öğretim elemanlarından % 130'u, % 117'si, % 110'u, % 104'ü, % 98'i, Her ay üniversite ödeneği olarak ödenir.\n(2) Bu ödenek damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve kısmi statüde görev yapanlara ödenmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik : 20/3/1997 - KHK - 570/4 md.) 657 sayılı Devlet Memurları Kanununa tabi en yüksek Devlet memuru bürüt aylık (ek gösterge dahil) tutarının; 1) Profesörlerden Rektör, Rektör Yardımcısı, Dekan, Dekan Yardımcısı, Yüksekokul Müdürü olanlar ile Profesör kadrosunda üç yılını tamamlamış bulunanlara % 245'i, 2) Diğer Profesör kadrosunda bulunanlara % 215'i, 3) Doçent kadrosunda bulunanlara % 175'i, 4) (Değişik: 22/2/2018-7100/14 md.) Doktor öğretim üyesi kadrosunda bulunanlara % 175 5); Diğer Öğretim elemanlarından % 130'u, % 117'si, % 110'u, % 104'ü, % 98'i, Her ay üniversite ödeneği olarak ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu ödenek damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve kısmi statüde görev yapanlara ödenmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "İdari görev ödeneği",
+   "tam_metin": "(1) (Değişik birinci fıkra: 20/3/1997 - KHK - 570/5 md.) Almakta oldukları aylık gösterge ve ek gösterge brüt tutarının; Rektörlere %70'i, Rektör Yardımcıları ve Dekanlara %30'u, Dekan Yardımcıları, Enstitü ve Yüksekokul Müdürleri, Konservatuar Müdürleri ile Bölüm Başkanlarına %20'si, Enstitü, Yüksekokul ve Konservatuar Müdür Yardımcılarına %15 'i idari görev ödeneği olarak ayrıca ödenir. Birden fazla idari görevi bulunanlara İdari Görev Ödeneğinden en yüksek olanı verilir.\n(2) Bu Kanuna tabi olmayan kişiler arasından tayin olunan rektörlere, 657 sayılı Devlet Memurları Kanununa göre birinci derece memur son kademe aylığı (en yüksek ek gösterge dahil) ile bunun bir katı tutarında ek ödemede bulunulur. Bu Kanunun 10 uncu maddesi hükümleri, bunlar hakkında da uygulanır. Bunlardan emekli iken atananların emekli aylıklarının ödenmesine devam olunur, diğerleri genel hükümlere göre T.C. Emekli Sandığı ile ilgilendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik birinci fıkra: 20/3/1997 - KHK - 570/5 md.) Almakta oldukları aylık gösterge ve ek gösterge brüt tutarının; Rektörlere %70'i, Rektör Yardımcıları ve Dekanlara %30'u, Dekan Yardımcıları, Enstitü ve Yüksekokul Müdürleri, Konservatuar Müdürleri ile Bölüm Başkanlarına %20'si, Enstitü, Yüksekokul ve Konservatuar Müdür Yardımcılarına %15 'i idari görev ödeneği olarak ayrıca ödenir. Birden fazla idari görevi bulunanlara İdari Görev Ödeneğinden en yüksek olanı verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Kanuna tabi olmayan kişiler arasından tayin olunan rektörlere, 657 sayılı Devlet Memurları Kanununa göre birinci derece memur son kademe aylığı (en yüksek ek gösterge dahil) ile bunun bir katı tutarında ek ödemede bulunulur. Bu Kanunun 10 uncu maddesi hükümleri, bunlar hakkında da uygulanır. Bunlardan emekli iken atananların emekli aylıklarının ödenmesine devam olunur, diğerleri genel hükümlere göre T.C. Emekli Sandığı ile ilgilendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Geliştirme ödeneği",
+   "tam_metin": "(1) (Değişik: 3/4/1998 - 4359/15 md.) Diğer yükseköğretim kurumlarına göre sosyo-ekonomik açıdan daha az gelişmiş yerlerde öğretim yapan ve/veya yeterli sayıda öğretim elemanı sağlanamayan yükseköğretim kurumları ile bunların bölümlerinde görevli öğretim elemanlarına; almakta oldukları aylık gösterge ve ek gösterge toplamının 657 sayılı Devlet Memurları Kanunu uyarınca belirlenen aylık katsayı ile çarpımı sonucu bulunacak miktarın beş katına kadar geliştirme ödeneği ödenebilir.\n(2) Geliştirme ödeneği verilecek yükseköğretim kurumları, ödeneğin verilmesine ilişkin usul ve esaslar ile oran veya miktarları, bu ödenekten yararlanma süresi ile yararlanamayacak olanlar ve diğer hususlar Cumhurbaşkanı Kararı ile tespit edilir.\n(3) Bu ödenek damga vergisi hariç herhangi bir vergi ve kesintiye tabi tutulmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 3/4/1998 - 4359/15 md.) Diğer yükseköğretim kurumlarına göre sosyo-ekonomik açıdan daha az gelişmiş yerlerde öğretim yapan ve/veya yeterli sayıda öğretim elemanı sağlanamayan yükseköğretim kurumları ile bunların bölümlerinde görevli öğretim elemanlarına; almakta oldukları aylık gösterge ve ek gösterge toplamının 657 sayılı Devlet Memurları Kanunu uyarınca belirlenen aylık katsayı ile çarpımı sonucu bulunacak miktarın beş katına kadar geliştirme ödeneği ödenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Geliştirme ödeneği verilecek yükseköğretim kurumları, ödeneğin verilmesine ilişkin usul ve esaslar ile oran veya miktarları, bu ödenekten yararlanma süresi ile yararlanamayacak olanlar ve diğer hususlar Cumhurbaşkanı Kararı ile tespit edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu ödenek damga vergisi hariç herhangi bir vergi ve kesintiye tabi tutulmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Devlet konservatuvarlarının öğretim elemanları",
+   "tam_metin": "(1) (Değişik: 22/8/1989 - KHK - 378/8 md.) Yükseköğretim kurumlarının 657 sayılı Devlet Memurları Kanununun değişik ek geçici 16 ncı maddesinde unvanları belirtilen personeli, Yükseköğretim Kurulunun onayı ile sözleşmeli olarak istihdam edilebilir. Bu elemanların sözleşme esasları, bunlara ödenebilecek ücretin üst sınırları ve sağlanacak sosyal yardımlar ile diğer mali haklar; Cumhurbaşkanınca kararlaştırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 22/8/1989 - KHK - 378/8 md.) Yükseköğretim kurumlarının 657 sayılı Devlet Memurları Kanununun değişik ek geçici 16 ncı maddesinde unvanları belirtilen personeli, Yükseköğretim Kurulunun onayı ile sözleşmeli olarak istihdam edilebilir. Bu elemanların sözleşme esasları, bunlara ödenebilecek ücretin üst sınırları ve sağlanacak sosyal yardımlar ile diğer mali haklar; Cumhurbaşkanınca kararlaştırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yabancı öğretim elemanlarına ödenecek ücretler",
+   "tam_metin": "(1) 2547 sayılı Yükseköğretim Kanununun 34 üncü maddesine göre sözleşmeli olarak çalıştırılacak yabancı uyruklu öğretim elemanlarına ödenecek ücret, Cumhurbaşkanınca belirlenecek esaslar dahilinde Yükseköğretim Kurulunca tespit edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2547 sayılı Yükseköğretim Kanununun 34 üncü maddesine göre sözleşmeli olarak çalıştırılacak yabancı uyruklu öğretim elemanlarına ödenecek ücret, Cumhurbaşkanınca belirlenecek esaslar dahilinde Yükseköğretim Kurulunca tespit edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m17",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Emekli öğretim elemanlarının sözleşmeli istihdamı",
+   "tam_metin": "(1) Üniversiteler, ihtiyaç duydukları dallarda 5434 sayılı T. C. Emekli Sandığı veya 506 sayılı Sosyal Sigortalar Kanununa göre 65 yaşını doldurmak suretiyle emekli olmuş öğretim elemanlarını emekli aylıkları kesilmeksizin ve yaş kaydı aranmaksızın sözleşme ile çalıştırabilirler. Bu gibilere ödenecek ücret Cumhurbaşkanınca belirlenecek esaslar dahilinde Yükseköğretim Kurulu tarafından tespit edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversiteler, ihtiyaç duydukları dallarda 5434 sayılı T. C. Emekli Sandığı veya 506 sayılı Sosyal Sigortalar Kanununa göre 65 yaşını doldurmak suretiyle emekli olmuş öğretim elemanlarını emekli aylıkları kesilmeksizin ve yaş kaydı aranmaksızın sözleşme ile çalıştırabilirler. Bu gibilere ödenecek ücret Cumhurbaşkanınca belirlenecek esaslar dahilinde Yükseköğretim Kurulu tarafından tespit edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m18",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Geçici görev",
+   "tam_metin": "(1) Öğretim elemanları ile tabi oldukları özel kanunlarda mani hüküm bulunmayan diğer kamu görevlileri, rektörün görüşü veya ilgili kuruluşun muvafakatı ile yükseköğretim üst kuruluşlarında her seferinde altı ayı geçmemek üzere geçici olarak görevlendirilebilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elemanları ile tabi oldukları özel kanunlarda mani hüküm bulunmayan diğer kamu görevlileri, rektörün görüşü veya ilgili kuruluşun muvafakatı ile yükseköğretim üst kuruluşlarında her seferinde altı ayı geçmemek üzere geçici olarak görevlendirilebilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m19",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Diğer kurum mensuplarını ilgilendiren hükümler",
+   "tam_metin": "(1) Bu Kanun hükümleri, 7163 sayılı Kanunla kurulan Türkiye ve Orta Doğu Amme İdaresi Enstitüsü kadrosunda çalışan profesörler, öğretim ve araştırma mütehassısları (doçentler gibi), öğretim görevlileri (…) ve asistanlar hakkında da uygulanır.\n(2) Bu Enstitüde görevli asistanlar hakkında araştırma görevlisi gibi işlem yapılır.\n(3) Bu Kanun hükümleri gereğince Yükseköğretim Kurulu, 2547 sayılı Yükseköğretim Kanunu gereğince de Üniversitelerarası Kurul tarafından alınan kararlar bu Enstitü mensuplarına da aynen uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun hükümleri, 7163 sayılı Kanunla kurulan Türkiye ve Orta Doğu Amme İdaresi Enstitüsü kadrosunda çalışan profesörler, öğretim ve araştırma mütehassısları (doçentler gibi), öğretim görevlileri (…) ve asistanlar hakkında da uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Enstitüde görevli asistanlar hakkında araştırma görevlisi gibi işlem yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu Kanun hükümleri gereğince Yükseköğretim Kurulu, 2547 sayılı Yükseköğretim Kanunu gereğince de Üniversitelerarası Kurul tarafından alınan kararlar bu Enstitü mensuplarına da aynen uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m20",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Uygulanacak diğer kanun hükümleri",
+   "tam_metin": "(1) Bu Kanunda hüküm bulunmayan hallerde 2547 sayılı Yükseköğretim Kanunu ile 657 sayılı Devlet Memurları Kanunu hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunda hüküm bulunmayan hallerde 2547 sayılı Yükseköğretim Kanunu ile 657 sayılı Devlet Memurları Kanunu hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m21",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Kaldırılan hükümler",
+   "tam_metin": "(1) 25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_em1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 1",
+   "madde_basligi": "Eğitim Öğretim Ödeneği",
+   "tam_metin": "(1) (Ek: 24/11/1994 - 4048/4 md.; Değişik: 20/3/1997 - KHK-570/6 md.) 4.11.1981 tarih ve 2547 sayılı Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunun 38 inci maddesine göre diğer kurum ve kuruluşlarda görevlendirilenlerden yüksek öğretim kurumlarındaki kadro görevini yapmayanlar hariç olmak üzere Yükseköğretim Kurumlarında görevli öğretim elemanlarına en yüksek Devlet memuru aylığı (ek gösterge dahil) brüt tutarının on ikide biri, her ay aylıklarla birlikte Eğitim Öğretim Ödeneği olarak ödenir. Bu ödenek damga vergisi hariç herhangi bir vergi ve kesintiye tabi tutulmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: 24/11/1994 - 4048/4 md.; Değişik: 20/3/1997 - KHK-570/6 md.) 4.11.1981 tarih ve 2547 sayılı Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunun 38 inci maddesine göre diğer kurum ve kuruluşlarda görevlendirilenlerden yüksek öğretim kurumlarındaki kadro görevini yapmayanlar hariç olmak üzere Yükseköğretim Kurumlarında görevli öğretim elemanlarına en yüksek Devlet memuru aylığı (ek gösterge dahil) brüt tutarının on ikide biri, her ay aylıklarla birlikte Eğitim Öğretim Ödeneği olarak ödenir. Bu ödenek damga vergisi hariç herhangi bir vergi ve kesintiye tabi tutulmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_em2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 2",
+   "madde_basligi": "Makam Tazminatı",
+   "tam_metin": "(1) (Ek: 20/3/1997 - KHK - 570/7 md.) Bu Kanuna ekli Makam Tazminatı Cetvelinde yazılı kadro ve görev unvanlarına atananlara hizalarında belirtilen gösterge rakamlarının memur aylıklarına uygulanan katsayı ile çarpımı sonucu bulunan miktarda Makam Tazminatı ödenir. Makam Tazminatı damga vergisi hariç herhangi bir vergiye tabi tutulmaz. Makam tazminatının hakedilmesinde ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu tazminattan yararlananlara ayrıca diğer kanunlarda belirtilen Yüksek Hakimlik Tazminatı ve Makam Tazminatı ödenmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: 20/3/1997 - KHK - 570/7 md.) Bu Kanuna ekli Makam Tazminatı Cetvelinde yazılı kadro ve görev unvanlarına atananlara hizalarında belirtilen gösterge rakamlarının memur aylıklarına uygulanan katsayı ile çarpımı sonucu bulunan miktarda Makam Tazminatı ödenir. Makam Tazminatı damga vergisi hariç herhangi bir vergiye tabi tutulmaz. Makam tazminatının hakedilmesinde ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu tazminattan yararlananlara ayrıca diğer kanunlarda belirtilen Yüksek Hakimlik Tazminatı ve Makam Tazminatı ödenmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_em3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 3",
+   "madde_basligi": "Yükseköğretim tazminatı",
+   "tam_metin": "(1) (Ek: 5/11/2014-6564/1 md.) Devlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;\na) Profesör kadrosunda bulunanlara %100’ü,\nb) Doçent kadrosunda bulunanlara %100’ü,\nc) Doktor Öğretim Üyesi kadrosunda bulunanlara %100’ü,\nd) Araştırma Görevlisi kadrosunda bulunanlara %115’i,\ne) Öğretim Görevlisi (…) kadrosunda bulunanlara %115’i,\nf) (Mülga: 22/2/2018-7100/15 md.) oranında her ay yükseköğretim tazminatı ödenir.\n(2) Bu tazminata hak kazanılmasında ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu maddeye göre ödenecek tazminat, damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve ilgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: 5/11/2014-6564/1 md.) Devlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Profesör kadrosunda bulunanlara %100’ü,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Doçent kadrosunda bulunanlara %100’ü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Doktor Öğretim Üyesi kadrosunda bulunanlara %100’ü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Araştırma Görevlisi kadrosunda bulunanlara %115’i,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğretim Görevlisi (…) kadrosunda bulunanlara %115’i,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "(Mülga: 22/2/2018-7100/15 md.) oranında her ay yükseköğretim tazminatı ödenir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu tazminata hak kazanılmasında ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu maddeye göre ödenecek tazminat, damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve ilgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_em4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 4",
+   "madde_basligi": "Akademik teşvik ödeneği",
+   "tam_metin": "(1) (Ek: 5/11/2014-6564/2 md.) Her bir takvim yılı için, bir önceki yıl, bilim, teknoloji ve sanata katkı sağlayıcı nitelikte yurt içinde veya yurt dışında sonuçlandırılan proje, araştırma, yayın, tasarım, sergi, patent ile çalışmalarına yapılan atıflar, bilim kurulu bulunan uluslararası düzeydeki toplantılarda tebliğ sunma ve almış olduğu akademik ödüller esas alınarak öğretim elemanları için yüz puan üzerinden yıllık akademik teşvik puanı hesaplanır.\n(2) Akademik teşvik puanı otuz ve üzerinde olanlara, Devlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;\na) Profesör kadrosunda bulunanlar için %100’üne,\nb) Doçent kadrosunda bulunanlar için %90’ına,\nc) Doktor Öğretim Üyesi kadrosunda bulunanlar için %80’ine,\nd) Araştırma Görevlisi kadrosunda bulunanlar için %70’ine,\ne) Öğretim Görevlisi (…) kadrosunda bulunanlar için %70’ine,\nf) (Mülga: 22/2/2018-7100/15 md.) aldıkları akademik teşvik puanının yüze bölünmesi suretiyle bulunacak oranın uygulanması suretiyle hesaplanan tutarda akademik teşvik ödeneği verilir.\n(3) Bu madde uyarınca yapılacak ödeme; bu Kanun uyarınca aylık ödendiği sürece ve kadrolarının bulunduğu yükseköğretim kurumları tarafından şubat ayının on beşinden itibaren on iki ay süreyle her ayın on beşinde yapılır, damga vergisi hariç herhangi bir vergiye tabi tutulmaz. İlgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz.\n(4) Bilim alanlarının özellikleri ve öğretim elemanlarının unvanlarına göre akademik teşvik puanlarının hesaplanmasında esas alınacak faaliyetlerin ayrıntılı özellikleri ve bu faaliyetlerin puan karşılıkları, akademik teşvik toplam puanının %30’unu geçmemek üzere her bir akademik faaliyet türünün toplam puanın hesaplanmasındaki ağırlıkları, akademik teşvik puanının hesaplanmasına ilişkin usul ve esaslar ile bu hesaplamaları yapacak komisyonun oluşumu ile diğer hususlar Cumhurbaşkanı tarafından yürürlüğe konulan yönetmelikle belirlenir.\n(5) Bu madde hükümleri, Türk Silahlı Kuvvetleri kadrolarında bulunan öğretim elemanları hakkında da uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: 5/11/2014-6564/2 md.) Her bir takvim yılı için, bir önceki yıl, bilim, teknoloji ve sanata katkı sağlayıcı nitelikte yurt içinde veya yurt dışında sonuçlandırılan proje, araştırma, yayın, tasarım, sergi, patent ile çalışmalarına yapılan atıflar, bilim kurulu bulunan uluslararası düzeydeki toplantılarda tebliğ sunma ve almış olduğu akademik ödüller esas alınarak öğretim elemanları için yüz puan üzerinden yıllık akademik teşvik puanı hesaplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademik teşvik puanı otuz ve üzerinde olanlara, Devlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Profesör kadrosunda bulunanlar için %100’üne,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Doçent kadrosunda bulunanlar için %90’ına,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Doktor Öğretim Üyesi kadrosunda bulunanlar için %80’ine,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Araştırma Görevlisi kadrosunda bulunanlar için %70’ine,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğretim Görevlisi (…) kadrosunda bulunanlar için %70’ine,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "(Mülga: 22/2/2018-7100/15 md.) aldıkları akademik teşvik puanının yüze bölünmesi suretiyle bulunacak oranın uygulanması suretiyle hesaplanan tutarda akademik teşvik ödeneği verilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu madde uyarınca yapılacak ödeme; bu Kanun uyarınca aylık ödendiği sürece ve kadrolarının bulunduğu yükseköğretim kurumları tarafından şubat ayının on beşinden itibaren on iki ay süreyle her ayın on beşinde yapılır, damga vergisi hariç herhangi bir vergiye tabi tutulmaz. İlgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bilim alanlarının özellikleri ve öğretim elemanlarının unvanlarına göre akademik teşvik puanlarının hesaplanmasında esas alınacak faaliyetlerin ayrıntılı özellikleri ve bu faaliyetlerin puan karşılıkları, akademik teşvik toplam puanının %30’unu geçmemek üzere her bir akademik faaliyet türünün toplam puanın hesaplanmasındaki ağırlıkları, akademik teşvik puanının hesaplanmasına ilişkin usul ve esaslar ile bu hesaplamaları yapacak komisyonun oluşumu ile diğer hususlar Cumhurbaşkanı tarafından yürürlüğe konulan yönetmelikle belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu madde hükümleri, Türk Silahlı Kuvvetleri kadrolarında bulunan öğretim elemanları hakkında da uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "657 sayılı Devlet Memurları Kanununa tabi öğretmenlerden 28/3/1993…",
+   "tam_metin": "(1) 657 sayılı Devlet Memurları Kanununa tabi öğretmenlerden 28/3/1993 tarih ve 2809 sayılı Kanunun geçici 3 üncü maddesi ile aynı Kanun kapsamına alınanlardan yükseköğrenim kurumlarında istihdamına ihtiyaç duyulanların bu Kanun hükümlerine göre intibakları, 30/6/1984 tarihi itibariyle yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "657 sayılı Devlet Memurları Kanununa tabi öğretmenlerden 28/3/1993 tarih ve 2809 sayılı Kanunun geçici 3 üncü maddesi ile aynı Kanun kapsamına alınanlardan yükseköğrenim kurumlarında istihdamına ihtiyaç duyulanların bu Kanun hükümlerine göre intibakları, 30/6/1984 tarihi itibariyle yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "Öğretim elemanlarına ve geçici 1 inci madde kapsamına…",
+   "tam_metin": "(1) Öğretim elemanlarına ve geçici 1 inci madde kapsamına girenler bu Kanunun 12 inci maddesi uyarınca ödenecek Üniversite Ödeneğinin, 1765 sayılı Üniversite Personel Kanununun değişik 16 ncı maddesi uyarınca halen ödenmekte olan iş güçlüğü, iş riski, temininde güçlük zammı ile tamgün ödeneği tutarından az olması halinde aradaki net fark, üniversite ödeneği bu miktara ulaşıncaya kadar, hiçbir vergi ve kesintiye tabi tutulmaksızın ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elemanlarına ve geçici 1 inci madde kapsamına girenler bu Kanunun 12 inci maddesi uyarınca ödenecek Üniversite Ödeneğinin, 1765 sayılı Üniversite Personel Kanununun değişik 16 ncı maddesi uyarınca halen ödenmekte olan iş güçlüğü, iş riski, temininde güçlük zammı ile tamgün ödeneği tutarından az olması halinde aradaki net fark, üniversite ödeneği bu miktara ulaşıncaya kadar, hiçbir vergi ve kesintiye tabi tutulmaksızın ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 3",
+   "madde_basligi": "Öğretim elemanlarına bu Kanunun 5 inci maddesine göre…",
+   "tam_metin": "(1) Öğretim elemanlarına bu Kanunun 5 inci maddesine göre verilecek ek göstergeleri, 31/12/1983 tarihinde yararlanmakta oldukları ek göstergelerden düşük olamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elemanlarına bu Kanunun 5 inci maddesine göre verilecek ek göstergeleri, 31/12/1983 tarihinde yararlanmakta oldukları ek göstergelerden düşük olamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 4",
+   "madde_basligi": "1/1/1984 tarihinde yükseköğretim kurumlarında görev yapmakta olanlar ile…",
+   "tam_metin": "(1) 1/1/1984 tarihinde yükseköğretim kurumlarında görev yapmakta olanlar ile bu kurumların kadroları ile ilişkileri devam eden, askerlik görevlerini yapmakta olan ve bu Kanun kapsamına giren öğretim elemanlarının intibakları, 657 sayılı Devlet Memurları Kanunu hükümleri uyarınca öğrenim niteliğine ve süresine göre (657 sayılı Kanunun değişik 36 ncı maddesinin \"Ortak Hükümleri\" ile getirilen kademe ilerlemesi ve derece yükselmesi hariç) başlayabilecekleri derece ve kademe esas alınmak suretiyle bu Kanun ve Devlet Memurları Kanununa göre rektörlüklerce (Geçici 1 inci madde kapsamına girenler hariç) üç ay içinde yapılır.\n(2) İntibak sonucunda kazanılmış hak aylık dereceleri kadro derecelerinin üzerinde olanlara, kazanılmış hak aylıkları esas alınarak ödemede bulunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1/1/1984 tarihinde yükseköğretim kurumlarında görev yapmakta olanlar ile bu kurumların kadroları ile ilişkileri devam eden, askerlik görevlerini yapmakta olan ve bu Kanun kapsamına giren öğretim elemanlarının intibakları, 657 sayılı Devlet Memurları Kanunu hükümleri uyarınca öğrenim niteliğine ve süresine göre (657 sayılı Kanunun değişik 36 ncı maddesinin \"Ortak Hükümleri\" ile getirilen kademe ilerlemesi ve derece yükselmesi hariç) başlayabilecekleri derece ve kademe esas alınmak suretiyle bu Kanun ve Devlet Memurları Kanununa göre rektörlüklerce (Geçici 1 inci madde kapsamına girenler hariç) üç ay içinde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İntibak sonucunda kazanılmış hak aylık dereceleri kadro derecelerinin üzerinde olanlara, kazanılmış hak aylıkları esas alınarak ödemede bulunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 5",
+   "madde_basligi": "Geçici 4 üncü madde hükmü saklı kalmak üzere…",
+   "tam_metin": "(1) Geçici 4 üncü madde hükmü saklı kalmak üzere bu Kanunun yürürlüğe girdiği tarihten önce doçent kadrosuna atanmış bulunanların görev aylıkları, bir üst derecenin aynı kademesine yükseltilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Geçici 4 üncü madde hükmü saklı kalmak üzere bu Kanunun yürürlüğe girdiği tarihten önce doçent kadrosuna atanmış bulunanların görev aylıkları, bir üst derecenin aynı kademesine yükseltilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 6",
+   "madde_basligi": "6/11/1981 tarihinde Boğaziçi Üniversitesi ile Orta Doğu Teknik…",
+   "tam_metin": "(1) 6/11/1981 tarihinde Boğaziçi Üniversitesi ile Orta Doğu Teknik Üniversitesinde 657 sayılı Devlet Memurları Kanunu hükümlerine tabi olmadan çalışan öğretim elemanları dışında kalan personelden 657 sayılı Kanuna göre intibaklarının yapılmasını istemeyerek, 1/1/1984 tarihinden itibaren 30 gün içinde müracaat edenlere, kıdem tazminatları ödenir ve kurumları ile ilişkileri kesilir.\n(2) Bunlara ödenecek kıdem tazminatı, görevden ayrıldıkları tarihteki kazanılmış hakları dikkate alınarak hesaplanır. Ancak, bu şekilde hesaplanacak kıdem tazminatının miktarı 30/9/1982 tarihinde hak kazanabilecekleri kıdem tazminatından fazla olamaz.\n(3) 2547 sayılı Yükseköğretim Kanununun yürürlüğe girdiği 6/11/1981 tarihi ile bu Kanunun yürürlüğe girdiği tarih arasında görevden ayrılanlar hakkında da, görevden ayrıldıkları tarih dikkate alınarak yukarıdaki hükümler uygulanır.\n(4) 30/9/1982 tarihinden sonra görevden ayrılanların bu tarih ile görevden ayrıldıkları tarih arasında geçen hizmetleri, primlerinin ödenmesi kaydıyla 506 sayılı Sosyal Sigortalar Kanununa tabi olarak geçmiş sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "6/11/1981 tarihinde Boğaziçi Üniversitesi ile Orta Doğu Teknik Üniversitesinde 657 sayılı Devlet Memurları Kanunu hükümlerine tabi olmadan çalışan öğretim elemanları dışında kalan personelden 657 sayılı Kanuna göre intibaklarının yapılmasını istemeyerek, 1/1/1984 tarihinden itibaren 30 gün içinde müracaat edenlere, kıdem tazminatları ödenir ve kurumları ile ilişkileri kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bunlara ödenecek kıdem tazminatı, görevden ayrıldıkları tarihteki kazanılmış hakları dikkate alınarak hesaplanır. Ancak, bu şekilde hesaplanacak kıdem tazminatının miktarı 30/9/1982 tarihinde hak kazanabilecekleri kıdem tazminatından fazla olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2547 sayılı Yükseköğretim Kanununun yürürlüğe girdiği 6/11/1981 tarihi ile bu Kanunun yürürlüğe girdiği tarih arasında görevden ayrılanlar hakkında da, görevden ayrıldıkları tarih dikkate alınarak yukarıdaki hükümler uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "30/9/1982 tarihinden sonra görevden ayrılanların bu tarih ile görevden ayrıldıkları tarih arasında geçen hizmetleri, primlerinin ödenmesi kaydıyla 506 sayılı Sosyal Sigortalar Kanununa tabi olarak geçmiş sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 7",
+   "madde_basligi": "4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununun 24/9/1982…",
+   "tam_metin": "(1) 4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununun 24/9/1982 tarih ve 2708 sayılı Kanun ile değişik geçici 23 üncü maddesinde belirtilen ve sözleşmeli olarak çalıştırılan öğretim elemanları ile idari personel 30/9/1984 tarihine kadar sahip oldukları statü içinde çalıştırılırlar. Bu tarihten sonra genel hükümlere tabi olurlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununun 24/9/1982 tarih ve 2708 sayılı Kanun ile değişik geçici 23 üncü maddesinde belirtilen ve sözleşmeli olarak çalıştırılan öğretim elemanları ile idari personel 30/9/1984 tarihine kadar sahip oldukları statü içinde çalıştırılırlar. Bu tarihten sonra genel hükümlere tabi olurlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 8",
+   "madde_basligi": "İlgili kanunda gerekli değişiklik yapılıncaya kadar, Yükseköğretim Kurulu…",
+   "tam_metin": "(1) İlgili kanunda gerekli değişiklik yapılıncaya kadar, Yükseköğretim Kurulu üyeleri ile Yükseköğretim Denetleme Kurulu üyeleri, 657 sayılı Devlet Memurları Kanununun 187 - 213 üncü maddeleri ile düzenlenen sosyal haklardan yararlanırlar.\n(2) Ancak, bu üyelerden T. C. Emekli Sandığı ile Sosyal Sigortalar Kurumundan emekli olanlar bu kuruluşlarca aynı sosyal haklardan ayrıca yararlandırılmazlar.\n(3) (Ek: 26/6/1984 - KHK - 241/32 md.; Değişik: 24/11/1994 - 4048/5 md.) T. C. Emekli Sandığı iştirakçisi olan Yükseköğretim Kurulu Başkanı, Yükseköğretim Yürütme Kurulu Üyeleri ile Yükseköğretim Denetleme Kurulu üyelerinin emekli keseneklerinin hesabında aşağıdaki ek göstergeler esas alınır. Emekli İken Yükseköğretim Yürütme Kurulu veya Yükseköğretim Denetleme Kurulu Üyeliklerine geçirilenlerin emekli aylıklarının ödenmesinde de aynı göstergeler esas alınır.\n(4) (Değişik:1/7/2022-7417/10 md.)\n(5) Unvanı Derece Ek Göstergeler Yükseköğretim Kurulu Başkanı 1 8000 Yükseköğretim Kurulu Üyeleri 1 7800 Yükseköğretim Denetim Kurulu Üyeleri 1 7800",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili kanunda gerekli değişiklik yapılıncaya kadar, Yükseköğretim Kurulu üyeleri ile Yükseköğretim Denetleme Kurulu üyeleri, 657 sayılı Devlet Memurları Kanununun 187 - 213 üncü maddeleri ile düzenlenen sosyal haklardan yararlanırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ancak, bu üyelerden T. C. Emekli Sandığı ile Sosyal Sigortalar Kurumundan emekli olanlar bu kuruluşlarca aynı sosyal haklardan ayrıca yararlandırılmazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Ek: 26/6/1984 - KHK - 241/32 md.; Değişik: 24/11/1994 - 4048/5 md.) T. C. Emekli Sandığı iştirakçisi olan Yükseköğretim Kurulu Başkanı, Yükseköğretim Yürütme Kurulu Üyeleri ile Yükseköğretim Denetleme Kurulu üyelerinin emekli keseneklerinin hesabında aşağıdaki ek göstergeler esas alınır. Emekli İken Yükseköğretim Yürütme Kurulu veya Yükseköğretim Denetleme Kurulu Üyeliklerine geçirilenlerin emekli aylıklarının ödenmesinde de aynı göstergeler esas alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Değişik:1/7/2022-7417/10 md.)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Unvanı Derece Ek Göstergeler Yükseköğretim Kurulu Başkanı 1 8000 Yükseköğretim Kurulu Üyeleri 1 7800 Yükseköğretim Denetim Kurulu Üyeleri 1 7800",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 9",
+   "madde_basligi": "2547 sayılı Yükseköğretim Kanunun yürürlüğe girmesinden önce Profesörlük…",
+   "tam_metin": "(1) (Ek: 14/1/1988 - KHK - 311/8 md.) 2547 sayılı Yükseköğretim Kanunun yürürlüğe girmesinden önce Profesörlük unvanını almış olup da 78 sayılı Kanun Hükmünde Kararname ile ihdas edilen profesörlük kadrolarına atanamamış olanlar, bu Kanunun 5 inci maddesinde profesör kadrosunda bulunanlar için öngörülen ek göstergeler ile 241 sayılı Kanun Hükmünde Kararname'nin değişik 39 uncu maddesine göre profesör kadrosunda üç yılı tamamlamış olanlar için öngörülen makam tazminatından profesör kadrosuna atanma şartı aranmaksızın yararlandırılırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: 14/1/1988 - KHK - 311/8 md.) 2547 sayılı Yükseköğretim Kanunun yürürlüğe girmesinden önce Profesörlük unvanını almış olup da 78 sayılı Kanun Hükmünde Kararname ile ihdas edilen profesörlük kadrolarına atanamamış olanlar, bu Kanunun 5 inci maddesinde profesör kadrosunda bulunanlar için öngörülen ek göstergeler ile 241 sayılı Kanun Hükmünde Kararname'nin değişik 39 uncu maddesine göre profesör kadrosunda üç yılı tamamlamış olanlar için öngörülen makam tazminatından profesör kadrosuna atanma şartı aranmaksızın yararlandırılırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_gm10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 10",
+   "madde_basligi": "Ek 4 üncü maddede belirtilen yönetmelik dört ay…",
+   "tam_metin": "(1) (Ek: 5/11/2014-6564/3 md.) Ek 4 üncü maddede belirtilen yönetmelik dört ay içinde yürürlüğe konur. Ek 4 üncü maddenin birinci fıkrasına göre ilk defa akademik teşvik puanı hesaplanması, 2015 yılında yapılan faaliyetler esas alınmak suretiyle 2016 yılı için yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: 5/11/2014-6564/3 md.) Ek 4 üncü maddede belirtilen yönetmelik dört ay içinde yürürlüğe konur. Ek 4 üncü maddenin birinci fıkrasına göre ilk defa akademik teşvik puanı hesaplanması, 2015 yılında yapılan faaliyetler esas alınmak suretiyle 2016 yılı için yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m22",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Kanunun;\na) Geçici 7 nci maddesi hükümleri; 30/9/1983 tarihinden geçerli olmak üzere yayımı tarihinde,\nb) Geçici 8 inci maddesi ile atıfta bulunulan 657 sayılı Devlet Memurları Kanununun 208- 210 uncu maddelerine ilişkin hükümleri yayımı tarihinde,\nc) Diğer hükümleri 1/1/1984 tarihinde, Yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Geçici 7 nci maddesi hükümleri; 30/9/1983 tarihinden geçerli olmak üzere yayımı tarihinde,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Geçici 8 inci maddesi ile atıfta bulunulan 657 sayılı Devlet Memurları Kanununun 208- 210 uncu maddelerine ilişkin hükümleri yayımı tarihinde,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Diğer hükümleri 1/1/1984 tarihinde, Yürürlüğe girer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2914_m23",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Kanun hükümlerini Bakanlar Kurulu yürütür. EK GÖSTERGE CETVELİ: (Ek:18/5/1994-KHK-527/19 md.) (Değişik:1/7/2022-7417/10 md.) Kadro Unvanı Derece Ek Göstergeler\na) Profesörlerden Rektör, Rektör Yardımcısı, Dekan, Dekan Yardımcısı, Yüksekokul Müdürü olanlar ile Profesörlük kadrosunda dört yılını tamamlamış bulunanlar 1 7000\nb) Profesörler 1 5900\nc) Doçentler 1-3 5400\nd) Doktor Öğretim Üyeleri 1-5 4200\ne) Öğretim Görevlisi ve Araştırma Görevlileri 1 2 3-7 4200 3300 2900 MAKAM TAZMİNATI CETVELİ (Ek: 20/3/1997-KHK-570/7 md.) Sıra No Kadro ve Görev Unvanı Tazminat Göstergeleri 1 Rektörler 7.000 2 Profesörler (Bu kadroda üç yılını tamamlamış olmak şartıyla) 6.000 3 Profesörler 4.500 4 Doçentler (Kazanılmış hak aylıkları birinci derece olmak şartıyla)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür. EK GÖSTERGE CETVELİ: (Ek:18/5/1994-KHK-527/19 md.) (Değişik:1/7/2022-7417/10 md.) Kadro Unvanı Derece Ek Göstergeler",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Profesörlerden Rektör, Rektör Yardımcısı, Dekan, Dekan Yardımcısı, Yüksekokul Müdürü olanlar ile Profesörlük kadrosunda dört yılını tamamlamış bulunanlar 1 7000"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Profesörler 1 5900"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Doçentler 1-3 5400"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Doktor Öğretim Üyeleri 1-5 4200"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğretim Görevlisi ve Araştırma Görevlileri 1 2 3-7 4200 3300 2900 MAKAM TAZMİNATI CETVELİ (Ek: 20/3/1997-KHK-570/7 md.) Sıra No Kadro ve Görev Unvanı Tazminat Göstergeleri 1 Rektörler 7.000 2 Profesörler (Bu kadroda üç yılını tamamlamış olmak şartıyla) 6.000 3 Profesörler 4.500 4 Doçentler (Kazanılmış hak aylıkları birinci derece olmak şartıyla)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

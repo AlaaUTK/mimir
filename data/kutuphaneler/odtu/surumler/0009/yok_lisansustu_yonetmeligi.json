@@ -1,0 +1,1165 @@
+{
+ "mevzuat_id": "mevzuat:yok_lisansustu_yonetmeligi",
+ "ad": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+ "kisa_ad": "YÖK Lisansüstü Yön.",
+ "madde_prefix": "yok_lisansustu",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": "2016-04-20",
+ "kaynak_dosya": "16_yok_lisansustu_egitim_ve_ogretim_yonetmeligi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_lisansustu_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönetmelik yükseköğretim kurumlarında yürütülen yüksek lisans, doktora ve sanatta yeterlik programlarından oluşan lisansüstü eğitim ve öğretimi düzenler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yükseköğretim kurumlarında yürütülen yüksek lisans, doktora ve sanatta yeterlik programlarından oluşan lisansüstü eğitim ve öğretimi düzenler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 44 üncü maddesinin (c) fıkrasına dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 44 üncü maddesinin (c) fıkrasına dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) ALES: Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavını,\nb) AKTS: Avrupa Kredi Transfer Sistemini,\nc) İntihal: Başkalarının fikirlerini, metotlarını, verilerini veya eserlerini bilimsel kurallara uygun biçimde atıf yapmadan kısmen veya tamamen kendi eseri gibi göstermeyi,\nç) ÖSYM: Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını,\nd) (Ek:RG-15/1/2026-33138) Eşdeğer diploma programı: İsimleri aynı olan veya enstitü yönetim kurulu tarafından içeriklerinin en az %80’inin aynı olduğu tespit edilen diploma programlarını, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ALES: Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "AKTS: Avrupa Kredi Transfer Sistemini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İntihal: Başkalarının fikirlerini, metotlarını, verilerini veya eserlerini bilimsel kurallara uygun biçimde atıf yapmadan kısmen veya tamamen kendi eseri gibi göstermeyi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "ÖSYM: Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "(Ek:RG-15/1/2026-33138) Eşdeğer diploma programı: İsimleri aynı olan veya enstitü yönetim kurulu tarafından içeriklerinin en az %80’inin aynı olduğu tespit edilen diploma programlarını, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m4",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Genel esaslar",
+   "tam_metin": "(1) Yüksek lisans programı, tezli ve tezsiz olmak üzere iki şekilde yürütülebilir. Bu programların hangi enstitü anabilim/anasanat dallarında ve nasıl yürütüleceği ile yükseköğretim kurumlarının yetkisinde olan tezli ve tezsiz yüksek lisans programları arasında geçişe izin hususları senatolar tarafından çıkarılan yönetmelikle düzenlenir.\n(2) Yükseköğretim Kurulu kararı üzerine yükseköğretim kurumlarında; öğretim elemanı ve öğrencilerin aynı mekânda bulunma zorunluluğu olmaksızın, bilgi ve iletişim teknolojilerine dayalı olarak öğretim faaliyetlerinin planlandığı ve yürütüldüğü lisansüstü uzaktan öğretim programları açılabilir. Uzaktan öğretim programlarının açılabileceği alanlar, uzaktan öğretim yoluyla verilecek dersler ve kredi ile AKTS kredi miktarları, ders materyallerinin hazırlanması, sınavlarının yapılma şekli, yükseköğretim kurumları arasında bu amaçla yapılacak protokoller ile uzaktan öğretime ilişkin diğer hususlar Yükseköğretim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yüksek lisans programı, tezli ve tezsiz olmak üzere iki şekilde yürütülebilir. Bu programların hangi enstitü anabilim/anasanat dallarında ve nasıl yürütüleceği ile yükseköğretim kurumlarının yetkisinde olan tezli ve tezsiz yüksek lisans programları arasında geçişe izin hususları senatolar tarafından çıkarılan yönetmelikle düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yükseköğretim Kurulu kararı üzerine yükseköğretim kurumlarında; öğretim elemanı ve öğrencilerin aynı mekânda bulunma zorunluluğu olmaksızın, bilgi ve iletişim teknolojilerine dayalı olarak öğretim faaliyetlerinin planlandığı ve yürütüldüğü lisansüstü uzaktan öğretim programları açılabilir. Uzaktan öğretim programlarının açılabileceği alanlar, uzaktan öğretim yoluyla verilecek dersler ve kredi ile AKTS kredi miktarları, ders materyallerinin hazırlanması, sınavlarının yapılma şekli, yükseköğretim kurumları arasında bu amaçla yapılacak protokoller ile uzaktan öğretime ilişkin diğer hususlar Yükseköğretim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m5",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başvuru ve kabul",
+   "tam_metin": "(1) (Değişik:RG-14/4/2020-31099) Yüksek lisans programına başvurabilmek için adayların, lisans diplomasına ve başvurduğu programın puan türünde 55 puandan az olmamak üzere senato tarafından belirlenecek ALES puanına sahip olmaları gerekir. Ancak,\na) Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarına öğrenci kabulünde,\nb) Doktora/sanatta yeterlik/tıpta uzmanlık/diş hekimliğinde uzmanlık/veteriner hekimliğinde uzmanlık/eczacılıkta uzmanlık mezunlarının yüksek lisans programlarına başvurularında, ALES şartı aranmaz.\n(2) Tezsiz yüksek lisans programlarına öğrenci kabulünde, yükseköğretim kurumları ALES puanı aramayabilir, ALES puanı istenildiği takdirde taban puan senatolar tarafından belirlenir.\n(3) Mezun durumda olan/olabilecek adayların başvurusuna ilişkin esaslar, ALES puanının %50'den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı ve lisansüstü eğitim-öğretime öğrenci kabulüne dair diğer hususlar senato tarafından belirlenir.\n(4) Yükseköğretim kurumları yüksek lisans programlarına yalnız ALES puanı ile de öğrenci kabul edebileceği gibi ALES puanına ek olarak lisans not ortalaması, yazılı olarak yapılacak bilimsel değerlendirme ve/veya mülakat sonucunu da değerlendirmeye alabilir.\n(5) (Ek:RG-14/4/2020-31099) Birinci fıkranın (b) bendi kapsamındaki adayların değerlendirme işlemleri için;\na) Üniversite senatoları tarafından mezun olduğu lisansüstü programa girişteki puan türü veya uzmanlık alanı dikkate alınmaksızın, 55’ten düşük 75’ten fazla olmamak üzere bir puan belirlenir ve ilgili programın şartlarında ilan edilir.\nb) Bu adaylar daha önceden aldığı puan türü veya doktora/sanatta yeterlik/uzmanlık alanından, farklı bir alanda başvuru yapabilir.\nc) İlan edilen puan, puan türüne bakılmaksızın ALES puanı olarak hesaplamalara dahil edilir.\n(6) (Ek:RG-18/5/2021-31485) Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarındaki öğretim dili Türkçe olan programlarına başvurularda Devlet hastanesi veya Devlet üniversitesi hastanesinden alınmış sağlık raporu ile belgelenmesi şartıyla,\na) Düzeltilmemiş engeli en az %70 veya düzeltilmiş engeli en az %40 ve üzeri olan işitme engelli adaylarda,\nb) Engel düzeyi %50 ve üzeri olmak üzere zihin yetersizliği bulunan engelli adaylarda,\nc) Engel düzeyi %40 ve üzeri ''yaygın gelişimsel bozukluk'' (Otizm spektrum bozukluğu/çocukluk otizmi/atipik otizm, Rett Sendromu, Asperger Sendromu) tanısı bulunan engelli adaylarda, başvuru yapabilmeleri için yabancı dil puanı aranmaz. Bu adaylar yabancı dil puanı olarak üniversite tarafından aranan yabancı dil taban puanı şartını sağlamış sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-14/4/2020-31099) Yüksek lisans programına başvurabilmek için adayların, lisans diplomasına ve başvurduğu programın puan türünde 55 puandan az olmamak üzere senato tarafından belirlenecek ALES puanına sahip olmaları gerekir. Ancak,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarına öğrenci kabulünde,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Doktora/sanatta yeterlik/tıpta uzmanlık/diş hekimliğinde uzmanlık/veteriner hekimliğinde uzmanlık/eczacılıkta uzmanlık mezunlarının yüksek lisans programlarına başvurularında, ALES şartı aranmaz."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tezsiz yüksek lisans programlarına öğrenci kabulünde, yükseköğretim kurumları ALES puanı aramayabilir, ALES puanı istenildiği takdirde taban puan senatolar tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mezun durumda olan/olabilecek adayların başvurusuna ilişkin esaslar, ALES puanının %50'den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı ve lisansüstü eğitim-öğretime öğrenci kabulüne dair diğer hususlar senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yükseköğretim kurumları yüksek lisans programlarına yalnız ALES puanı ile de öğrenci kabul edebileceği gibi ALES puanına ek olarak lisans not ortalaması, yazılı olarak yapılacak bilimsel değerlendirme ve/veya mülakat sonucunu da değerlendirmeye alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Ek:RG-14/4/2020-31099) Birinci fıkranın (b) bendi kapsamındaki adayların değerlendirme işlemleri için;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite senatoları tarafından mezun olduğu lisansüstü programa girişteki puan türü veya uzmanlık alanı dikkate alınmaksızın, 55’ten düşük 75’ten fazla olmamak üzere bir puan belirlenir ve ilgili programın şartlarında ilan edilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bu adaylar daha önceden aldığı puan türü veya doktora/sanatta yeterlik/uzmanlık alanından, farklı bir alanda başvuru yapabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlan edilen puan, puan türüne bakılmaksızın ALES puanı olarak hesaplamalara dahil edilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "(Ek:RG-18/5/2021-31485) Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarındaki öğretim dili Türkçe olan programlarına başvurularda Devlet hastanesi veya Devlet üniversitesi hastanesinden alınmış sağlık raporu ile belgelenmesi şartıyla,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Düzeltilmemiş engeli en az %70 veya düzeltilmiş engeli en az %40 ve üzeri olan işitme engelli adaylarda,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Engel düzeyi %50 ve üzeri olmak üzere zihin yetersizliği bulunan engelli adaylarda,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Engel düzeyi %40 ve üzeri ''yaygın gelişimsel bozukluk'' (Otizm spektrum bozukluğu/çocukluk otizmi/atipik otizm, Rett Sendromu, Asperger Sendromu) tanısı bulunan engelli adaylarda, başvuru yapabilmeleri için yabancı dil puanı aranmaz. Bu adaylar yabancı dil puanı olarak üniversite tarafından aranan yabancı dil taban puanı şartını sağlamış sayılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m6",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Tezli yüksek lisans programı",
+   "tam_metin": "(1) Tezli yüksek lisans programı öğrencinin bilimsel araştırma yöntemlerini kullanarak bilgilere erişme, bilgiyi derleme, yorumlama ve değerlendirme yeteneğini kazanmasını sağlar.\n(2) Tezli yüksek lisans programı toplam yirmi bir krediden az olmamak koşuluyla en az yedi ders, bir seminer dersi ve tez çalışmasından oluşur. Seminer dersi ve tez çalışması kredisiz olup başarılı veya başarısız olarak değerlendirilir. Tezli yüksek lisans programı bir eğitim-öğretim dönemi 60 AKTS kredisinden az olmamak koşuluyla seminer dersi dahil en az sekiz ders ve tez çalışması olmak üzere toplam en az 120 AKTS kredisinden oluşur. Öğrenci, en geç danışman atanmasını izleyen dönemden itibaren her yarıyıl tez dönemi için kayıt yaptırmak zorundadır.\n(3) Öğrencinin alacağı derslerin en çok ikisi, lisans öğrenimi sırasında alınmamış olması kaydıyla, lisans derslerinden seçilebilir. Ayrıca enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile diğer yükseköğretim kurumlarında verilmekte olan derslerden en fazla iki ders seçilebilir.\n(4) Tezli yüksek lisans programı ikinci lisansüstü öğretim programı olarak yürütülebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezli yüksek lisans programı öğrencinin bilimsel araştırma yöntemlerini kullanarak bilgilere erişme, bilgiyi derleme, yorumlama ve değerlendirme yeteneğini kazanmasını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tezli yüksek lisans programı toplam yirmi bir krediden az olmamak koşuluyla en az yedi ders, bir seminer dersi ve tez çalışmasından oluşur. Seminer dersi ve tez çalışması kredisiz olup başarılı veya başarısız olarak değerlendirilir. Tezli yüksek lisans programı bir eğitim-öğretim dönemi 60 AKTS kredisinden az olmamak koşuluyla seminer dersi dahil en az sekiz ders ve tez çalışması olmak üzere toplam en az 120 AKTS kredisinden oluşur. Öğrenci, en geç danışman atanmasını izleyen dönemden itibaren her yarıyıl tez dönemi için kayıt yaptırmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencinin alacağı derslerin en çok ikisi, lisans öğrenimi sırasında alınmamış olması kaydıyla, lisans derslerinden seçilebilir. Ayrıca enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile diğer yükseköğretim kurumlarında verilmekte olan derslerden en fazla iki ders seçilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tezli yüksek lisans programı ikinci lisansüstü öğretim programı olarak yürütülebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m7",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Süre",
+   "tam_metin": "(1) Tezli yüksek lisans programının süresi bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın dört yarıyıl olup, program en çok altı yarıyılda tamamlanır.\n(2) Dört yarıyıl sonunda öğretim planında yer alan kredili derslerini ve seminer dersini başarıyla tamamlayamayan veya bu süre içerisinde yükseköğretim kurumunun öngördüğü başarı koşullarını/ölçütlerini yerine getiremeyen; azami süreler içerisinde ise tez çalışmasında başarısız olan veya tez savunmasına girmeyen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.\n(3) Yüksek lisans programından süresinden önce mezun olabilecek öğrenciler ile ilgili düzenlemeler senato tarafından kabul edilen yönetmelikle belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezli yüksek lisans programının süresi bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın dört yarıyıl olup, program en çok altı yarıyılda tamamlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Dört yarıyıl sonunda öğretim planında yer alan kredili derslerini ve seminer dersini başarıyla tamamlayamayan veya bu süre içerisinde yükseköğretim kurumunun öngördüğü başarı koşullarını/ölçütlerini yerine getiremeyen; azami süreler içerisinde ise tez çalışmasında başarısız olan veya tez savunmasına girmeyen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yüksek lisans programından süresinden önce mezun olabilecek öğrenciler ile ilgili düzenlemeler senato tarafından kabul edilen yönetmelikle belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m8",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Tez danışmanı atanması",
+   "tam_metin": "(1) Tezli yüksek lisans programında, enstitü anabilim/anasanat dalı başkanlığı her öğrenci için kendi üniversitesinin kadrosunda bulunan bir tez danışmanını en geç birinci yarıyılın sonuna kadar; öğrencinin danışmanıyla beraber belirlediği tez konusunu da en geç ikinci yarıyılın sonuna kadar enstitüye önerir. Tez danışmanı ve tez konusu enstitü yönetim kurulu onayı ile kesinleşir.\n(2) Tez danışmanı, senatonun belirleyeceği niteliklere sahip öğretim üyeleri arasından seçilir. (Ek cümleler:RG-15/1/2023-32074) 2547 sayılı Kanunun ek 46 ncı maddesi kapsamında kısmi zamanlı olarak görevlendirilen en az doktora derecesine sahip araştırmacılar da tez danışmanı olarak seçilebilir. Ancak bu kişilerin danışman olarak görevlendirilebilmesi için öğrencinin talebi, ilgili araştırmacının yazılı muvafakati ve enstitü yönetim kurulunun kararı şarttır. Yükseköğretim kurumunda belirlenen niteliklere sahip öğretim üyesi bulunmaması halinde üniversite senatosunun belirlediği ilkeler çerçevesinde enstitü yönetim kurulu tarafından başka bir yükseköğretim kurumundan öğretim üyesi danışman olarak seçilebilir. (Değişik cümle:RG-1/3/2017-29994) Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda atanacak ikinci tez danışmanı, üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezli yüksek lisans programında, enstitü anabilim/anasanat dalı başkanlığı her öğrenci için kendi üniversitesinin kadrosunda bulunan bir tez danışmanını en geç birinci yarıyılın sonuna kadar; öğrencinin danışmanıyla beraber belirlediği tez konusunu da en geç ikinci yarıyılın sonuna kadar enstitüye önerir. Tez danışmanı ve tez konusu enstitü yönetim kurulu onayı ile kesinleşir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tez danışmanı, senatonun belirleyeceği niteliklere sahip öğretim üyeleri arasından seçilir. (Ek cümleler:RG-15/1/2023-32074) 2547 sayılı Kanunun ek 46 ncı maddesi kapsamında kısmi zamanlı olarak görevlendirilen en az doktora derecesine sahip araştırmacılar da tez danışmanı olarak seçilebilir. Ancak bu kişilerin danışman olarak görevlendirilebilmesi için öğrencinin talebi, ilgili araştırmacının yazılı muvafakati ve enstitü yönetim kurulunun kararı şarttır. Yükseköğretim kurumunda belirlenen niteliklere sahip öğretim üyesi bulunmaması halinde üniversite senatosunun belirlediği ilkeler çerçevesinde enstitü yönetim kurulu tarafından başka bir yükseköğretim kurumundan öğretim üyesi danışman olarak seçilebilir. (Değişik cümle:RG-1/3/2017-29994) Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda atanacak ikinci tez danışmanı, üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m9",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yüksek lisans tezinin sonuçlanması",
+   "tam_metin": "(1) Tezli yüksek lisans programında eğitim alan bir öğrenci, elde ettiği sonuçları senato tarafından belirlenen yazım kurallarına uygun biçimde yazar ve tezini jüri önünde sözlü olarak savunur.\n(2) Yüksek lisans tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar. Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder. Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak danışmana ve jüri üyelerine gönderir. Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir.\n(3) Yüksek lisans tez jürisi, tez danışmanı ve ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile atanır. Jüri, biri öğrencinin tez danışmanı, en az biri de kendi yükseköğretim kurumu dışından olmak üzere üç veya beş öğretim üyesinden oluşur. Jürinin üç kişiden oluşması durumunda ikinci tez danışmanı jüri üyesi olamaz.\n(4) Tez çalışmasını tamamlayan öğrenci, tezin istenen sayıda nüshasını tez danışmanına teslim eder. Danışman, tezin yazım kurallarına uygunluğu yönünden yazılı olarak belirttiği görüşü ile tezin nüshalarını anabilim/anasanat/bilim/sanat dalı/program başkanlığı aracılığıyla ilgili enstitüye gönderir.\n(5) Jüri üyeleri, söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez sınavına alır. Tez sınavı, tez çalışmasının sunulması ve bunu izleyen soru-cevap bölümünden oluşur. Tez sınavı, öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık ortamlarda gerçekleştirilir.\n(6) Tez sınavının tamamlanmasından sonra jüri tez hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir. Bu karar enstitü anabilim/anasanat dalı başkanlığınca tez sınavını izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir.\n(7) Tezi başarısız bulunarak reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.\n(8) Tezi hakkında düzeltme kararı verilen öğrenci en geç üç ay içinde düzeltmeleri yapılan tezi aynı jüri önünde yeniden savunur. Bu savunma sonunda da başarısız bulunarak tezi kabul edilmeyen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.\n(9) Tezi reddedilen öğrencinin talepte bulunması halinde, tezsiz yüksek lisans programının ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmiş olmak kaydıyla kendisine tezsiz yüksek lisans diploması verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezli yüksek lisans programında eğitim alan bir öğrenci, elde ettiği sonuçları senato tarafından belirlenen yazım kurallarına uygun biçimde yazar ve tezini jüri önünde sözlü olarak savunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yüksek lisans tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar. Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder. Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak danışmana ve jüri üyelerine gönderir. Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yüksek lisans tez jürisi, tez danışmanı ve ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile atanır. Jüri, biri öğrencinin tez danışmanı, en az biri de kendi yükseköğretim kurumu dışından olmak üzere üç veya beş öğretim üyesinden oluşur. Jürinin üç kişiden oluşması durumunda ikinci tez danışmanı jüri üyesi olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tez çalışmasını tamamlayan öğrenci, tezin istenen sayıda nüshasını tez danışmanına teslim eder. Danışman, tezin yazım kurallarına uygunluğu yönünden yazılı olarak belirttiği görüşü ile tezin nüshalarını anabilim/anasanat/bilim/sanat dalı/program başkanlığı aracılığıyla ilgili enstitüye gönderir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Jüri üyeleri, söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez sınavına alır. Tez sınavı, tez çalışmasının sunulması ve bunu izleyen soru-cevap bölümünden oluşur. Tez sınavı, öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık ortamlarda gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Tez sınavının tamamlanmasından sonra jüri tez hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir. Bu karar enstitü anabilim/anasanat dalı başkanlığınca tez sınavını izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Tezi başarısız bulunarak reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Tezi hakkında düzeltme kararı verilen öğrenci en geç üç ay içinde düzeltmeleri yapılan tezi aynı jüri önünde yeniden savunur. Bu savunma sonunda da başarısız bulunarak tezi kabul edilmeyen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Tezi reddedilen öğrencinin talepte bulunması halinde, tezsiz yüksek lisans programının ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmiş olmak kaydıyla kendisine tezsiz yüksek lisans diploması verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m10",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Diploma",
+   "tam_metin": "(1) Tez sınavında başarılı olmak ve senato tarafından belirlenen mezuniyet için gerekli diğer koşulları da sağlamak kaydıyla, yüksek lisans tezinin ciltlenmiş en az üç kopyasını tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim eden ve tezi şekil yönünden uygun bulunan yüksek lisans öğrencisine tezli yüksek lisans diploması verilir. Enstitü yönetim kurulu talep halinde teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde ilişiği kesilir.\n(2) Tezli yüksek lisans diploması üzerinde öğrencinin kayıtlı olduğu enstitü anabilim/anasanat dalındaki programın Yükseköğretim Kurulu tarafından onaylanmış adı bulunur. (Değişik cümle:RG-1/3/2017-29994) Mezuniyet tarihi tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir.\n(3) Tezin tesliminden itibaren üç ay içinde yüksek lisans tezinin bir kopyası elektronik ortamda, bilimsel araştırma ve faaliyetlerin hizmetine sunulmak üzere enstitü tarafından Yükseköğretim Kurulu Başkanlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tez sınavında başarılı olmak ve senato tarafından belirlenen mezuniyet için gerekli diğer koşulları da sağlamak kaydıyla, yüksek lisans tezinin ciltlenmiş en az üç kopyasını tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim eden ve tezi şekil yönünden uygun bulunan yüksek lisans öğrencisine tezli yüksek lisans diploması verilir. Enstitü yönetim kurulu talep halinde teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tezli yüksek lisans diploması üzerinde öğrencinin kayıtlı olduğu enstitü anabilim/anasanat dalındaki programın Yükseköğretim Kurulu tarafından onaylanmış adı bulunur. (Değişik cümle:RG-1/3/2017-29994) Mezuniyet tarihi tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tezin tesliminden itibaren üç ay içinde yüksek lisans tezinin bir kopyası elektronik ortamda, bilimsel araştırma ve faaliyetlerin hizmetine sunulmak üzere enstitü tarafından Yükseköğretim Kurulu Başkanlığına gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m11",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Tezsiz yüksek lisans programı",
+   "tam_metin": "(1) Tezsiz yüksek lisans programı, öğrenciye mesleki konularda bilgi kazandırarak mevcut bilginin uygulamada nasıl kullanılacağını gösterir.\n(2) (Değişik cümle:RG-1/3/2017-29994) Tezsiz yüksek lisans programı toplam otuz krediden ve 60 AKTS’den az olmamak kaydıyla en az on ders ile dönem projesi dersinden oluşur. Öğrenci, dönem projesi dersinin alındığı yarıyılda dönem projesi dersine kayıt yaptırmak ve yarıyıl sonunda yazılı proje ve/veya rapor vermek zorundadır. Dönem projesi dersi kredisiz olup başarılı veya başarısız olarak değerlendirilir.\n(3) Öğrencinin alacağı derslerin en çok üçü, lisans öğrenimi sırasında alınmamış olması kaydıyla, lisans derslerinden seçilebilir.\n(4) Senato tarafından belirlenen esaslara göre tezsiz yüksek lisans programının sonunda yeterlik sınavı uygulanabilir.\n(5) Tezsiz yüksek lisans programı ikinci lisansüstü öğretimde de yürütülebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezsiz yüksek lisans programı, öğrenciye mesleki konularda bilgi kazandırarak mevcut bilginin uygulamada nasıl kullanılacağını gösterir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik cümle:RG-1/3/2017-29994) Tezsiz yüksek lisans programı toplam otuz krediden ve 60 AKTS’den az olmamak kaydıyla en az on ders ile dönem projesi dersinden oluşur. Öğrenci, dönem projesi dersinin alındığı yarıyılda dönem projesi dersine kayıt yaptırmak ve yarıyıl sonunda yazılı proje ve/veya rapor vermek zorundadır. Dönem projesi dersi kredisiz olup başarılı veya başarısız olarak değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencinin alacağı derslerin en çok üçü, lisans öğrenimi sırasında alınmamış olması kaydıyla, lisans derslerinden seçilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Senato tarafından belirlenen esaslara göre tezsiz yüksek lisans programının sonunda yeterlik sınavı uygulanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Tezsiz yüksek lisans programı ikinci lisansüstü öğretimde de yürütülebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m12",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Süre",
+   "tam_metin": "(1) Tezsiz yüksek lisans programını tamamlama süresi, bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın en az iki yarıyıl, en çok üç yarıyıldır. Bu sürenin sonunda başarısız olan veya programı tamamlayamayan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezsiz yüksek lisans programını tamamlama süresi, bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın en az iki yarıyıl, en çok üç yarıyıldır. Bu sürenin sonunda başarısız olan veya programı tamamlayamayan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m13",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Danışman atanması",
+   "tam_metin": "(1) Tezsiz yüksek lisans programında enstitü anabilim/anasanat dalı başkanlığı her öğrenci için ders seçiminde ve dönem projesinin yürütülmesinde danışmanlık yapacak bir öğretim üyesi veya ilgili senato tarafından belirlenen niteliklere sahip doktora derecesine sahip bir öğretim görevlisini en geç birinci yarıyılın sonuna kadar belirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tezsiz yüksek lisans programında enstitü anabilim/anasanat dalı başkanlığı her öğrenci için ders seçiminde ve dönem projesinin yürütülmesinde danışmanlık yapacak bir öğretim üyesi veya ilgili senato tarafından belirlenen niteliklere sahip doktora derecesine sahip bir öğretim görevlisini en geç birinci yarıyılın sonuna kadar belirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m14",
+   "bolum": "İKİNCİ BÖLÜM - Yüksek Lisans Programları",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Diploma",
+   "tam_metin": "(1) Kredili derslerini ve dönem projesini başarıyla tamamlayan öğrenciye tezsiz yüksek lisans diploması verilir.\n(2) Tezsiz yüksek lisans diploması üzerinde öğrencinin kayıtlı olduğu enstitü anabilim/anasanat dalındaki programın Yükseköğretim Kurulu tarafından onaylanmış adı bulunur.\n(3) Tezsiz yüksek lisans programına devam edenler, başvurdukları yükseköğretim kurumunca tezli yüksek lisans programı için belirlenmiş olan asgari şartları yerine getirmek kaydıyla, tezli yüksek lisans programına geçiş yapabilirler. Bu durumda tezsiz yüksek lisans programında alınan dersler enstitü yönetim kurulu kararıyla tezli yüksek lisans programındaki derslerin yerine sayılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kredili derslerini ve dönem projesini başarıyla tamamlayan öğrenciye tezsiz yüksek lisans diploması verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tezsiz yüksek lisans diploması üzerinde öğrencinin kayıtlı olduğu enstitü anabilim/anasanat dalındaki programın Yükseköğretim Kurulu tarafından onaylanmış adı bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tezsiz yüksek lisans programına devam edenler, başvurdukları yükseköğretim kurumunca tezli yüksek lisans programı için belirlenmiş olan asgari şartları yerine getirmek kaydıyla, tezli yüksek lisans programına geçiş yapabilirler. Bu durumda tezsiz yüksek lisans programında alınan dersler enstitü yönetim kurulu kararıyla tezli yüksek lisans programındaki derslerin yerine sayılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Genel esaslar",
+   "tam_metin": "(1) Doktora programı, öğrenciye bağımsız araştırma yapma, bilimsel problemleri, verileri geniş ve derin bir bakış açısı ile irdeleyerek yorum yapma, analiz etme ve yeni sentezlere ulaşmak için gerekli becerileri kazandırır.\n(2) Doktora programı, tezli yüksek lisans derecesi ile kabul edilmiş öğrenciler için toplam yirmi bir krediden ve bir eğitim-öğretim dönemi 60 AKTS’den az olmamak koşuluyla en az yedi ders, seminer, yeterlik sınavı, tez önerisi ve tez çalışması olmak üzere en az 240 AKTS kredisinden oluşur. Lisans derecesi ile kabul edilmiş öğrenciler için de en az kırk iki kredilik 14 ders, seminer, yeterlik sınavı, tez önerisi ve tez çalışması olmak üzere toplam en az 300 AKTS kredisinden oluşur.\n(3) Doktora programlarında enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile diğer yükseköğretim kurumlarında verilmekte olan derslerden yüksek lisans derecesi ile kabul edilmiş öğrenciler için en fazla iki, lisans derecesiyle kabul edilmiş öğrenciler için en fazla dört ders seçilebilir.\n(4) Lisans dersleri ders yüküne ve doktora kredisine sayılmaz.\n(5) Doktora programları ikinci öğretim olarak açılamaz.\n(6) Doktora çalışması sonunda hazırlanacak tezin, bilime yenilik getirme, yeni bir bilimsel yöntem geliştirme, bilinen bir yöntemi yeni bir alana uygulama niteliklerinden en az birini yerine getirmesi gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktora programı, öğrenciye bağımsız araştırma yapma, bilimsel problemleri, verileri geniş ve derin bir bakış açısı ile irdeleyerek yorum yapma, analiz etme ve yeni sentezlere ulaşmak için gerekli becerileri kazandırır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Doktora programı, tezli yüksek lisans derecesi ile kabul edilmiş öğrenciler için toplam yirmi bir krediden ve bir eğitim-öğretim dönemi 60 AKTS’den az olmamak koşuluyla en az yedi ders, seminer, yeterlik sınavı, tez önerisi ve tez çalışması olmak üzere en az 240 AKTS kredisinden oluşur. Lisans derecesi ile kabul edilmiş öğrenciler için de en az kırk iki kredilik 14 ders, seminer, yeterlik sınavı, tez önerisi ve tez çalışması olmak üzere toplam en az 300 AKTS kredisinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Doktora programlarında enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile diğer yükseköğretim kurumlarında verilmekte olan derslerden yüksek lisans derecesi ile kabul edilmiş öğrenciler için en fazla iki, lisans derecesiyle kabul edilmiş öğrenciler için en fazla dört ders seçilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Lisans dersleri ders yüküne ve doktora kredisine sayılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Doktora programları ikinci öğretim olarak açılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Doktora çalışması sonunda hazırlanacak tezin, bilime yenilik getirme, yeni bir bilimsel yöntem geliştirme, bilinen bir yöntemi yeni bir alana uygulama niteliklerinden en az birini yerine getirmesi gerekir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Başvuru ve kabul",
+   "tam_metin": "(1) Doktora programına başvurabilmek için adayların; a ) (Değişik:RG-14/4/2020-31099) Tezli yüksek lisans diplomasına sahip olmaları ve ALES’ten başvurduğu programın puan türünde 55 puandan az olmamak koşuluyla ilgili senato kararı ile belirlenecek ALES puanına sahip olmaları gerekir. Ancak; doktora/sanatta yeterlik/tıpta uzmanlık/diş hekimliğinde uzmanlık/veteriner hekimliğinde uzmanlık/eczacılıkta uzmanlık mezunlarının doktora programlarına başvurularında ALES şartı aranmaz ve bu adayların değerlendirme işlemleri için, 1) Üniversite senatoları tarafından mezun olduğu lisansüstü programa girişteki puan türü veya uzmanlık alanı dikkate alınmaksızın, 55’ten düşük 75’ten fazla olmamak üzere bir puan belirlenir ve ilgili programın şartlarında ilan edilir. 2) Bu adaylar daha önceden aldığı puan türü veya doktora/sanatta yeterlik/uzmanlık alanından, farklı bir alanda başvuru yapabilir. 3) İlan edilen puan, puan türüne bakılmaksızın ALES puanı olarak hesaplamalara dahil edilir.\nb) Tıp, diş hekimliği, veteriner, eczacılık fakülteleri ile hazırlık sınıfları en az on yarıyıl süreli lisans diplomasına veya Sağlık Bakanlığınca düzenlenen esaslara göre bir laboratuvar dalında kazanılan uzmanlık yetkisine sahip olmaları ve ALES’ten başvurduğu programın puan türünde 55 puandan az olmamak koşuluyla senato tarafından belirlenecek ALES puanına sahip olmaları gerekir.\nc) Lisans derecesiyle doktora programına başvuranların lisans mezuniyet not ortalamalarının 4 üzerinden en az 3 veya muadili bir puan olması ve ALES’ten başvurduğu programın puan türünde 80 puandan az olmamak koşuluyla senato tarafından belirlenecek ALES puanına sahip olmaları gerekir. Doktora programına başvuracak olanların programa kabulünde, ALES puanı yanı sıra yazılı olarak yapılacak bilimsel değerlendirme sınavı ve/veya mülakat sonucu ile yüksek lisans derecesiyle başvuranlar için yüksek lisans not ortalaması da değerlendirilebilir. Bu değerlendirmeye ilişkin hususlar ile başvuru koşulları ve öğrenci kabulüne dair diğer hususlar ilgili senato tarafından düzenlenen yönetmelikle belirlenir.\n(2) Hazırlık sınıfları hariç, on yarıyıl süreli lisans eğitimi alanlar yüksek lisans derecesine sahip sayılır.\n(3) ALES puanının % 50'den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı senato tarafından belirlenir. Yükseköğretim kurumu yalnız ALES puanı ile de öğrenci kabul edebilir. ALES'e eşdeğer kabul edilen ve Yükseköğretim Kurulunca ilan edilen eşdeğer puanlar, her bir üniversitenin senato kararları ile yükseltilebilir.\n(4) (Değişik cümle:RG-14/4/2020-31099) Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarına öğrenci kabulünde ALES puanı aranmaz. Ancak üniversite senatosunun kararı ile ALES puanı aranabilir. ALES puanı istenildiği takdirde taban puan senato tarafından belirlenir.\n(5) Doktora programına öğrenci kabulünde anadilleri dışında Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından en az 55 puan veya ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puan muadili bir puan alınması zorunlu olup, bu asgari puanların girilecek programların özelliklerine göre gerekirse yükseltilmesine üniversite senatoları tarafından karar verilir.\n(6) Temel tıp bilimlerinde doktora programlarına başvurabilmek için tıp fakültesi mezunlarının lisans diplomasına ve 50 puandan az olmamak koşuluyla ilgili senato kararı ile belirlenecek Tıpta Uzmanlık Eğitimi Giriş Sınavından alınmış temel tıp puanına veya ALES’in sayısal puan türünde 55 puandan az olmamak koşuluyla senato kararı ile belirlenecek ALES puanına sahip olmaları; tıp fakültesi mezunu olmayanların ise yüksek lisans diplomasına (diş hekimliği ve veteriner fakülteleri mezunlarının lisans derecesine) ve ALES’in sayısal puan türünde 55 puandan az olmamak koşuluyla senato kararı ile belirlenecek ALES puanına sahip olmaları gerekir. Temel tıp puanı, Tıpta Uzmanlık Eğitimi Giriş Sınavında temel tıp bilimleri Testi-1 bölümünden elde edilen standart puanın 0,7; klinik tıp bilimleri testinden elde edilen standart puanın 0,3 ile çarpılarak toplanması ile elde edilir. Doktora programlarına öğrenci kabulünde, temel tıp puanı veya ALES puanı yanı sıra gerekirse, lisans ve/veya yüksek lisans not ortalaması, bilimsel değerlendirme ve/veya mülakat sonucu da değerlendirilebilir. Bu değerlendirmeye ilişkin hususlar ile başvuru için adayların sağlaması gereken diğer belgeler (referans mektubu, neden doktora yapmak istediğini belirten kompozisyon, uluslararası standart sınavlar ve benzeri) ilgili senato tarafından düzenlenen yönetmelikle belirlenir. Ancak temel tıp bilimlerinde doktora programına öğrenci kabulünde, anadilleri dışında Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından en az 55 puan veya ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puan muadili bir puan alınması zorunlu olup, bu asgari puanların girilecek programların özelliklerine göre gerekirse yükseltilmesine üniversite senatoları tarafından karar verilir. Temel tıp puanının veya ALES puanının %50'den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı senato tarafından belirlenir. Yükseköğretim kurumu yalnız temel tıp puanı veya ALES puanı ile de öğrenci kabul edebilir.\n(7) (Ek:RG-6/3/2026-33188) Yükseköğretim Kurulu tarafından belirlenen yükseköğretim kurumlarının Yükseköğretim Kurulunca tespit edilen öncelikli alanlarındaki doktora programlarına Yükseköğretim Kurulu tarafından belirlenen sayı kadar doktora öğrencisi seçimi; Türk vatandaşları için 9/11/2018 tarihli ve 30590 sayılı Resmî Gazete’de yayımlanan Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümleri, yabancı uyruklular için Yükseköğretim Kurulunca belirlenen usul ve esaslar çerçevesinde yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktora programına başvurabilmek için adayların; a ) (Değişik:RG-14/4/2020-31099) Tezli yüksek lisans diplomasına sahip olmaları ve ALES’ten başvurduğu programın puan türünde 55 puandan az olmamak koşuluyla ilgili senato kararı ile belirlenecek ALES puanına sahip olmaları gerekir. Ancak; doktora/sanatta yeterlik/tıpta uzmanlık/diş hekimliğinde uzmanlık/veteriner hekimliğinde uzmanlık/eczacılıkta uzmanlık mezunlarının doktora programlarına başvurularında ALES şartı aranmaz ve bu adayların değerlendirme işlemleri için, 1) Üniversite senatoları tarafından mezun olduğu lisansüstü programa girişteki puan türü veya uzmanlık alanı dikkate alınmaksızın, 55’ten düşük 75’ten fazla olmamak üzere bir puan belirlenir ve ilgili programın şartlarında ilan edilir. 2) Bu adaylar daha önceden aldığı puan türü veya doktora/sanatta yeterlik/uzmanlık alanından, farklı bir alanda başvuru yapabilir. 3) İlan edilen puan, puan türüne bakılmaksızın ALES puanı olarak hesaplamalara dahil edilir.",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Tıp, diş hekimliği, veteriner, eczacılık fakülteleri ile hazırlık sınıfları en az on yarıyıl süreli lisans diplomasına veya Sağlık Bakanlığınca düzenlenen esaslara göre bir laboratuvar dalında kazanılan uzmanlık yetkisine sahip olmaları ve ALES’ten başvurduğu programın puan türünde 55 puandan az olmamak koşuluyla senato tarafından belirlenecek ALES puanına sahip olmaları gerekir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Lisans derecesiyle doktora programına başvuranların lisans mezuniyet not ortalamalarının 4 üzerinden en az 3 veya muadili bir puan olması ve ALES’ten başvurduğu programın puan türünde 80 puandan az olmamak koşuluyla senato tarafından belirlenecek ALES puanına sahip olmaları gerekir. Doktora programına başvuracak olanların programa kabulünde, ALES puanı yanı sıra yazılı olarak yapılacak bilimsel değerlendirme sınavı ve/veya mülakat sonucu ile yüksek lisans derecesiyle başvuranlar için yüksek lisans not ortalaması da değerlendirilebilir. Bu değerlendirmeye ilişkin hususlar ile başvuru koşulları ve öğrenci kabulüne dair diğer hususlar ilgili senato tarafından düzenlenen yönetmelikle belirlenir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Hazırlık sınıfları hariç, on yarıyıl süreli lisans eğitimi alanlar yüksek lisans derecesine sahip sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ALES puanının % 50'den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı senato tarafından belirlenir. Yükseköğretim kurumu yalnız ALES puanı ile de öğrenci kabul edebilir. ALES'e eşdeğer kabul edilen ve Yükseköğretim Kurulunca ilan edilen eşdeğer puanlar, her bir üniversitenin senato kararları ile yükseltilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Değişik cümle:RG-14/4/2020-31099) Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarına öğrenci kabulünde ALES puanı aranmaz. Ancak üniversite senatosunun kararı ile ALES puanı aranabilir. ALES puanı istenildiği takdirde taban puan senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Doktora programına öğrenci kabulünde anadilleri dışında Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından en az 55 puan veya ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puan muadili bir puan alınması zorunlu olup, bu asgari puanların girilecek programların özelliklerine göre gerekirse yükseltilmesine üniversite senatoları tarafından karar verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Temel tıp bilimlerinde doktora programlarına başvurabilmek için tıp fakültesi mezunlarının lisans diplomasına ve 50 puandan az olmamak koşuluyla ilgili senato kararı ile belirlenecek Tıpta Uzmanlık Eğitimi Giriş Sınavından alınmış temel tıp puanına veya ALES’in sayısal puan türünde 55 puandan az olmamak koşuluyla senato kararı ile belirlenecek ALES puanına sahip olmaları; tıp fakültesi mezunu olmayanların ise yüksek lisans diplomasına (diş hekimliği ve veteriner fakülteleri mezunlarının lisans derecesine) ve ALES’in sayısal puan türünde 55 puandan az olmamak koşuluyla senato kararı ile belirlenecek ALES puanına sahip olmaları gerekir. Temel tıp puanı, Tıpta Uzmanlık Eğitimi Giriş Sınavında temel tıp bilimleri Testi-1 bölümünden elde edilen standart puanın 0,7; klinik tıp bilimleri testinden elde edilen standart puanın 0,3 ile çarpılarak toplanması ile elde edilir. Doktora programlarına öğrenci kabulünde, temel tıp puanı veya ALES puanı yanı sıra gerekirse, lisans ve/veya yüksek lisans not ortalaması, bilimsel değerlendirme ve/veya mülakat sonucu da değerlendirilebilir. Bu değerlendirmeye ilişkin hususlar ile başvuru için adayların sağlaması gereken diğer belgeler (referans mektubu, neden doktora yapmak istediğini belirten kompozisyon, uluslararası standart sınavlar ve benzeri) ilgili senato tarafından düzenlenen yönetmelikle belirlenir. Ancak temel tıp bilimlerinde doktora programına öğrenci kabulünde, anadilleri dışında Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından en az 55 puan veya ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puan muadili bir puan alınması zorunlu olup, bu asgari puanların girilecek programların özelliklerine göre gerekirse yükseltilmesine üniversite senatoları tarafından karar verilir. Temel tıp puanının veya ALES puanının %50'den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı senato tarafından belirlenir. Yükseköğretim kurumu yalnız temel tıp puanı veya ALES puanı ile de öğrenci kabul edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "(Ek:RG-6/3/2026-33188) Yükseköğretim Kurulu tarafından belirlenen yükseköğretim kurumlarının Yükseköğretim Kurulunca tespit edilen öncelikli alanlarındaki doktora programlarına Yükseköğretim Kurulu tarafından belirlenen sayı kadar doktora öğrencisi seçimi; Türk vatandaşları için 9/11/2018 tarihli ve 30590 sayılı Resmî Gazete’de yayımlanan Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav ile Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmelik hükümleri, yabancı uyruklular için Yükseköğretim Kurulunca belirlenen usul ve esaslar çerçevesinde yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Süre",
+   "tam_metin": "(1) Doktora programı, bilimsel hazırlıkta geçen süre hariç tezli yüksek lisans derecesi ile kabul edilenler için kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın sekiz yarıyıl olup azami tamamlama süresi on iki yarıyıl; lisans derecesi ile kabul edilenler için on yarıyıl olup azami tamamlama süresi on dört yarıyıldır.\n(2) Doktora programı için gerekli kredili dersleri başarıyla tamamlamanın azami süresi tezli yüksek lisans derecesi ile kabul edilenler için dört yarıyıl, lisans derecesi ile kabul edilenler için altı yarıyıldır. Bu süre içinde kredili derslerini başarıyla tamamlayamayan veya yükseköğretim kurumunun öngördüğü en az genel not ortalamasını sağlayamayan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.\n(3) Kredili derslerini başarıyla bitiren, yeterlik sınavında başarılı bulunan ve tez önerisi kabul edilen, ancak tez çalışmasını birinci fıkrada belirtilen on iki veya on dört yarıyıl sonuna kadar tamamlayamayan öğrencinin ilişiği kesilir.\n(4) Lisans derecesi ile doktora programına başvurmuş öğrencilerden, kredili derslerini ve/veya azami süresi içinde tez çalışmasını tamamlayamayanlara, doktora tezinde başarılı olamayanlara tezsiz yüksek lisans için gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmaları kaydıyla talepleri halinde tezsiz yüksek lisans diploması verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktora programı, bilimsel hazırlıkta geçen süre hariç tezli yüksek lisans derecesi ile kabul edilenler için kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın sekiz yarıyıl olup azami tamamlama süresi on iki yarıyıl; lisans derecesi ile kabul edilenler için on yarıyıl olup azami tamamlama süresi on dört yarıyıldır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Doktora programı için gerekli kredili dersleri başarıyla tamamlamanın azami süresi tezli yüksek lisans derecesi ile kabul edilenler için dört yarıyıl, lisans derecesi ile kabul edilenler için altı yarıyıldır. Bu süre içinde kredili derslerini başarıyla tamamlayamayan veya yükseköğretim kurumunun öngördüğü en az genel not ortalamasını sağlayamayan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kredili derslerini başarıyla bitiren, yeterlik sınavında başarılı bulunan ve tez önerisi kabul edilen, ancak tez çalışmasını birinci fıkrada belirtilen on iki veya on dört yarıyıl sonuna kadar tamamlayamayan öğrencinin ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Lisans derecesi ile doktora programına başvurmuş öğrencilerden, kredili derslerini ve/veya azami süresi içinde tez çalışmasını tamamlayamayanlara, doktora tezinde başarılı olamayanlara tezsiz yüksek lisans için gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmaları kaydıyla talepleri halinde tezsiz yüksek lisans diploması verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m18",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Tez danışmanı atanması",
+   "tam_metin": "(1) Enstitü anabilim/anasanat dalı başkanlığı her öğrenci için kendi üniversite kadrosunda bulunan bir tez danışmanını ve danışmanla öğrencinin birlikte belirleyeceği tez konusu ile tez başlığını ilgili enstitüye önerir. Tez danışmanı ve tez önerisi enstitü yönetim kurulu kararıyla kesinleşir. Tez danışmanının öğrencinin programı içinde ne zaman atanacağı senato tarafından kabul edilen yönetmelikte belirtilir. Ancak tez danışmanının, en geç ikinci yarıyılın sonuna kadar atanması zorunludur.\n(2) Tez danışmanı, senatonun belirleyeceği niteliklere sahip öğretim üyeleri arasından seçilir. (Ek cümleler:RG-15/1/2023-32074) 2547 sayılı Kanunun ek 46 ncı maddesi kapsamında kısmi zamanlı olarak görevlendirilen en az doktora derecesine sahip araştırmacılar da tez danışmanı olarak seçilebilir. Ancak bu kişilerin danışman olarak görevlendirilebilmesi için öğrencinin talebi, ilgili araştırmacının yazılı muvafakati ve enstitü yönetim kurulunun kararı şarttır. Yükseköğretim kurumunda belirlenen niteliklere sahip öğretim üyesi bulunmaması halinde üniversite senatosunun belirlediği ilkeler çerçevesinde enstitü yönetim kurulu tarafından başka bir yükseköğretim kurumundan öğretim üyesi danışman olarak seçilebilir. (Değişik cümleler:RG-1/3/2017-29994) Diş hekimliği, eczacılık, tıp ve veteriner fakülteleri anabilim dalları hariç doktora programlarında öğretim üyelerinin tez yönetebilmesi için, başarıyla tamamlanmış en az bir yüksek lisans tezi yönetmiş olması gerekir. Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda atanacak ikinci tez danışmanı, üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Enstitü anabilim/anasanat dalı başkanlığı her öğrenci için kendi üniversite kadrosunda bulunan bir tez danışmanını ve danışmanla öğrencinin birlikte belirleyeceği tez konusu ile tez başlığını ilgili enstitüye önerir. Tez danışmanı ve tez önerisi enstitü yönetim kurulu kararıyla kesinleşir. Tez danışmanının öğrencinin programı içinde ne zaman atanacağı senato tarafından kabul edilen yönetmelikte belirtilir. Ancak tez danışmanının, en geç ikinci yarıyılın sonuna kadar atanması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tez danışmanı, senatonun belirleyeceği niteliklere sahip öğretim üyeleri arasından seçilir. (Ek cümleler:RG-15/1/2023-32074) 2547 sayılı Kanunun ek 46 ncı maddesi kapsamında kısmi zamanlı olarak görevlendirilen en az doktora derecesine sahip araştırmacılar da tez danışmanı olarak seçilebilir. Ancak bu kişilerin danışman olarak görevlendirilebilmesi için öğrencinin talebi, ilgili araştırmacının yazılı muvafakati ve enstitü yönetim kurulunun kararı şarttır. Yükseköğretim kurumunda belirlenen niteliklere sahip öğretim üyesi bulunmaması halinde üniversite senatosunun belirlediği ilkeler çerçevesinde enstitü yönetim kurulu tarafından başka bir yükseköğretim kurumundan öğretim üyesi danışman olarak seçilebilir. (Değişik cümleler:RG-1/3/2017-29994) Diş hekimliği, eczacılık, tıp ve veteriner fakülteleri anabilim dalları hariç doktora programlarında öğretim üyelerinin tez yönetebilmesi için, başarıyla tamamlanmış en az bir yüksek lisans tezi yönetmiş olması gerekir. Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda atanacak ikinci tez danışmanı, üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yeterlik sınavı",
+   "tam_metin": "(1) Yeterlik sınavı, derslerini ve seminerini tamamlayan öğrencinin alanındaki temel konular ve kavramlar ile doktora çalışmasıyla ilgili bilimsel araştırma derinliğine sahip olup olmadığının ölçülmesidir. Bir öğrenci bir yılda en fazla iki kez yeterlik sınavına girer.\n(2) Öğrencinin yeterlik sınavına ne zaman gireceği senato tarafından kabul edilen yönetmelikle belirlenir. Ancak yüksek lisans derecesi ile kabul edilen öğrenci en geç beşinci yarıyılın, lisans derecesi ile kabul edilmiş olan öğrenci en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır.\n(3) Yeterlik sınavları, enstitü anabilim/anasanat dalı başkanlığı tarafından önerilen ve enstitü yönetim kurulu tarafından onaylanan beş kişilik doktora yeterlik komitesi tarafından düzenlenir ve yürütülür. Komite, farklı alanlardaki sınavları hazırlamak, uygulamak ve değerlendirmek amacıyla sınav jürileri kurar. Sınav jürisi en az ikisi kendi yükseköğretim kurumu dışından olmak üzere, danışman dahil beş öğretim üyesinden oluşur. Danışmanın oy hakkı olup olmadığı hususunda ilgili yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı öğretim üyesinden oluşur. Yeterlik sınavı toplantıları öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır.\n(4) Yeterlik sınavı yazılı ve sözlü olarak iki bölüm halinde yapılır. Yazılı sınavda başarılı olan öğrenci sözlü sınava alınır. Sınavların ağırlıkları ile notlarının hesaplanmasında yükseköğretim kurumunun yönetmeliklerine göre işlem yapılır. Sınav jürileri öğrencinin yazılı ve sözlü sınavlardaki başarı durumunu değerlendirerek öğrencinin başarılı veya başarısız olduğuna salt çoğunlukla karar verir. Bu karar, enstitü anabilim/anasanat dalı başkanlığınca yeterlik sınavını izleyen üç gün içinde enstitüye tutanakla bildirilir.\n(5) Yeterlik sınavında başarısız olan öğrenci başarısız olduğu bölüm/bölümlerden bir sonraki yarıyılda tekrar sınava alınır. Bu sınavda da başarısız olan öğrencinin doktora programı ile ilişiği kesilir.\n(6) Yeterlik sınavı jürisi, yeterlik sınavını başaran bir öğrencinin, ders yükünü tamamlamış olsa bile, toplam kredi miktarının üçte birini geçmemek şartıyla fazladan ders/dersler almasını isteyebilir. Öğrenci, ilgili enstitü kararıyla belirlenecek dersleri başarmak zorundadır.\n(7) Lisans derecesi ile doktora programına kabul edilmiş ve en az yedi dersini başarı ile tamamlamış bir öğrenci yüksek lisans programına geçebilir. Yüksek lisans programına geçme şartları senato tarafından hazırlanacak yönetmelikle belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yeterlik sınavı, derslerini ve seminerini tamamlayan öğrencinin alanındaki temel konular ve kavramlar ile doktora çalışmasıyla ilgili bilimsel araştırma derinliğine sahip olup olmadığının ölçülmesidir. Bir öğrenci bir yılda en fazla iki kez yeterlik sınavına girer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencinin yeterlik sınavına ne zaman gireceği senato tarafından kabul edilen yönetmelikle belirlenir. Ancak yüksek lisans derecesi ile kabul edilen öğrenci en geç beşinci yarıyılın, lisans derecesi ile kabul edilmiş olan öğrenci en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yeterlik sınavları, enstitü anabilim/anasanat dalı başkanlığı tarafından önerilen ve enstitü yönetim kurulu tarafından onaylanan beş kişilik doktora yeterlik komitesi tarafından düzenlenir ve yürütülür. Komite, farklı alanlardaki sınavları hazırlamak, uygulamak ve değerlendirmek amacıyla sınav jürileri kurar. Sınav jürisi en az ikisi kendi yükseköğretim kurumu dışından olmak üzere, danışman dahil beş öğretim üyesinden oluşur. Danışmanın oy hakkı olup olmadığı hususunda ilgili yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı öğretim üyesinden oluşur. Yeterlik sınavı toplantıları öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yeterlik sınavı yazılı ve sözlü olarak iki bölüm halinde yapılır. Yazılı sınavda başarılı olan öğrenci sözlü sınava alınır. Sınavların ağırlıkları ile notlarının hesaplanmasında yükseköğretim kurumunun yönetmeliklerine göre işlem yapılır. Sınav jürileri öğrencinin yazılı ve sözlü sınavlardaki başarı durumunu değerlendirerek öğrencinin başarılı veya başarısız olduğuna salt çoğunlukla karar verir. Bu karar, enstitü anabilim/anasanat dalı başkanlığınca yeterlik sınavını izleyen üç gün içinde enstitüye tutanakla bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yeterlik sınavında başarısız olan öğrenci başarısız olduğu bölüm/bölümlerden bir sonraki yarıyılda tekrar sınava alınır. Bu sınavda da başarısız olan öğrencinin doktora programı ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yeterlik sınavı jürisi, yeterlik sınavını başaran bir öğrencinin, ders yükünü tamamlamış olsa bile, toplam kredi miktarının üçte birini geçmemek şartıyla fazladan ders/dersler almasını isteyebilir. Öğrenci, ilgili enstitü kararıyla belirlenecek dersleri başarmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Lisans derecesi ile doktora programına kabul edilmiş ve en az yedi dersini başarı ile tamamlamış bir öğrenci yüksek lisans programına geçebilir. Yüksek lisans programına geçme şartları senato tarafından hazırlanacak yönetmelikle belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Tez izleme komitesi",
+   "tam_metin": "(1) Yeterlik sınavında başarılı bulunan öğrenci için ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile bir ay içinde bir tez izleme komitesi oluşturulur.\n(2) Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır. İkinci tez danışmanının atanması durumunda ikinci tez danışmanı dilerse komite toplantılarına katılabilir.\n(3) Tez izleme komitesinin kurulmasından sonraki dönemlerde, enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile üyelerde değişiklik yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yeterlik sınavında başarılı bulunan öğrenci için ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile bir ay içinde bir tez izleme komitesi oluşturulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tez izleme komitesi üç öğretim üyesinden oluşur. Komitede tez danışmanından başka enstitü anabilim/anasanat dalı içinden ve dışından birer üye yer alır. İkinci tez danışmanının atanması durumunda ikinci tez danışmanı dilerse komite toplantılarına katılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tez izleme komitesinin kurulmasından sonraki dönemlerde, enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile üyelerde değişiklik yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m21",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Tez önerisi savunması",
+   "tam_metin": "(1) Doktora yeterlik sınavını başarı ile tamamlayan öğrenci, en geç altı ay içinde, yapacağı araştırmanın amacını, yöntemini ve çalışma planını kapsayan tez önerisini tez izleme komitesi önünde sözlü olarak savunur. Öğrenci, tez önerisi ile ilgili yazılı bir raporu sözlü savunmadan en az on beş gün önce komite üyelerine dağıtır.\n(2) Tez izleme komitesi, öğrencinin sunduğu tez önerisinin kabul, düzeltme veya reddedileceğine salt çoğunlukla karar verir. Düzeltme için bir ay süre verilir. Bu süre sonunda kabul veya red yönünde salt çoğunlukla verilen karar, enstitü anabilim/anasanat dalı başkanlığınca işlemin bitişini izleyen üç gün içinde enstitüye tutanakla bildirilir.\n(3) Tez önerisi reddedilen öğrenci, yeni bir danışman ve/veya tez konusu seçme hakkına sahiptir. Bu durumda yeni bir tez izleme komitesi atanabilir. Programa aynı danışmanla devam etmek isteyen öğrenci üç ay içinde, danışman ve tez konusunu değiştiren öğrenci ise altı ay içinde tekrar tez önerisi savunmasına alınır. Tez önerisi bu savunmada da reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.\n(4) Tez önerisi kabul edilen öğrenci için tez izleme komitesi, Ocak-Haziran ve Temmuz-Aralık ayları arasında birer defa olmak üzere yılda en az iki kez toplanır. Öğrenci, toplantı tarihinden en az bir ay önce komite üyelerine yazılı bir rapor sunar. Bu raporda o ana kadar yapılan çalışmaların özeti ve bir sonraki dönemde yapılacak çalışma planı belirtilir. Öğrencinin tez çalışması, komite tarafından başarılı veya başarısız olarak belirlenir. Komite tarafından üst üste iki kez veya aralıklı olarak üç kez başarısız bulunan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.\n(5) Tez önerisi savunmasına geçerli bir mazereti olmaksızın birinci fıkrada belirtilen sürede girmeyen öğrenci başarısız sayılarak tez önerisi reddedilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktora yeterlik sınavını başarı ile tamamlayan öğrenci, en geç altı ay içinde, yapacağı araştırmanın amacını, yöntemini ve çalışma planını kapsayan tez önerisini tez izleme komitesi önünde sözlü olarak savunur. Öğrenci, tez önerisi ile ilgili yazılı bir raporu sözlü savunmadan en az on beş gün önce komite üyelerine dağıtır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tez izleme komitesi, öğrencinin sunduğu tez önerisinin kabul, düzeltme veya reddedileceğine salt çoğunlukla karar verir. Düzeltme için bir ay süre verilir. Bu süre sonunda kabul veya red yönünde salt çoğunlukla verilen karar, enstitü anabilim/anasanat dalı başkanlığınca işlemin bitişini izleyen üç gün içinde enstitüye tutanakla bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tez önerisi reddedilen öğrenci, yeni bir danışman ve/veya tez konusu seçme hakkına sahiptir. Bu durumda yeni bir tez izleme komitesi atanabilir. Programa aynı danışmanla devam etmek isteyen öğrenci üç ay içinde, danışman ve tez konusunu değiştiren öğrenci ise altı ay içinde tekrar tez önerisi savunmasına alınır. Tez önerisi bu savunmada da reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tez önerisi kabul edilen öğrenci için tez izleme komitesi, Ocak-Haziran ve Temmuz-Aralık ayları arasında birer defa olmak üzere yılda en az iki kez toplanır. Öğrenci, toplantı tarihinden en az bir ay önce komite üyelerine yazılı bir rapor sunar. Bu raporda o ana kadar yapılan çalışmaların özeti ve bir sonraki dönemde yapılacak çalışma planı belirtilir. Öğrencinin tez çalışması, komite tarafından başarılı veya başarısız olarak belirlenir. Komite tarafından üst üste iki kez veya aralıklı olarak üç kez başarısız bulunan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Tez önerisi savunmasına geçerli bir mazereti olmaksızın birinci fıkrada belirtilen sürede girmeyen öğrenci başarısız sayılarak tez önerisi reddedilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m22",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Doktora tezinin sonuçlandırılması",
+   "tam_metin": "(1) Doktora programındaki bir öğrenci, elde ettiği sonuçları senato tarafından kabul edilen yazım kurallarına uygun biçimde yazar ve tezini jüri önünde sözlü olarak savunur.\n(2) Doktora tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar. Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder. Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak danışmana ve jüri üyelerine gönderir. Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir.\n(3) Öğrencinin tezinin sonuçlanabilmesi için en az üç tez izleme komitesi raporu sunulması gerekir.\n(4) Doktora tez jürisi, danışman ve enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile atanır. Jüri, üçü öğrencinin tez izleme komitesinde yer alan öğretim üyeleri ve en az ikisi kendi yükseköğretim kurumu dışından olmak üzere danışman dahil beş öğretim üyesinden oluşur. Danışmanın oy hakkı olup olmadığı hususunda ilgili yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı öğretim üyesinden oluşur. Ayrıca ikinci tez danışmanı oy hakkı olmaksızın jüride yer alabilir.\n(5) Jüri üyeleri, söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez savunmasına alır. Tez savunma sınavı, tez çalışmasının sunumu ve bunu izleyen soru-cevap bölümünden oluşur. Tez savunma toplantıları öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır.\n(6) Tez sınavının tamamlanmasından sonra jüri dinleyicilere kapalı olarak, tez hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir. Tezi kabul edilen öğrenciler başarılı olarak değerlendirir. Bu karar, enstitü anabilim/anasanat dalı başkanlığınca tez sınavını izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir. Tezi başarısız bulunarak reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir. Tezi hakkında düzeltme kararı verilen öğrenci en geç altı ay içinde gerekli düzeltmeleri yaparak tezini aynı jüri önünde yeniden savunur. Bu savunmada da başarısız bulunan öğrencinin yükseköğretim kurumu ile ilişiği kesilir. (Değişik cümle:RG-16/9/2017-30182) Tezde başarılı olamayan öğrencilere talepleri halinde 17 nci maddenin dördüncü fıkrasına göre tezsiz yüksek lisans diploması verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktora programındaki bir öğrenci, elde ettiği sonuçları senato tarafından kabul edilen yazım kurallarına uygun biçimde yazar ve tezini jüri önünde sözlü olarak savunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Doktora tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar. Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder. Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak danışmana ve jüri üyelerine gönderir. Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencinin tezinin sonuçlanabilmesi için en az üç tez izleme komitesi raporu sunulması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Doktora tez jürisi, danışman ve enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile atanır. Jüri, üçü öğrencinin tez izleme komitesinde yer alan öğretim üyeleri ve en az ikisi kendi yükseköğretim kurumu dışından olmak üzere danışman dahil beş öğretim üyesinden oluşur. Danışmanın oy hakkı olup olmadığı hususunda ilgili yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı öğretim üyesinden oluşur. Ayrıca ikinci tez danışmanı oy hakkı olmaksızın jüride yer alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Jüri üyeleri, söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez savunmasına alır. Tez savunma sınavı, tez çalışmasının sunumu ve bunu izleyen soru-cevap bölümünden oluşur. Tez savunma toplantıları öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Tez sınavının tamamlanmasından sonra jüri dinleyicilere kapalı olarak, tez hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir. Tezi kabul edilen öğrenciler başarılı olarak değerlendirir. Bu karar, enstitü anabilim/anasanat dalı başkanlığınca tez sınavını izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir. Tezi başarısız bulunarak reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir. Tezi hakkında düzeltme kararı verilen öğrenci en geç altı ay içinde gerekli düzeltmeleri yaparak tezini aynı jüri önünde yeniden savunur. Bu savunmada da başarısız bulunan öğrencinin yükseköğretim kurumu ile ilişiği kesilir. (Değişik cümle:RG-16/9/2017-30182) Tezde başarılı olamayan öğrencilere talepleri halinde 17 nci maddenin dördüncü fıkrasına göre tezsiz yüksek lisans diploması verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m23",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doktora Programı",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Doktora diploması",
+   "tam_metin": "(1) Tez çalışmasını tamamlayan öğrenci, tezin istenen sayıda nüshasını danışmanına teslim eder. Danışman, tezin yazım kurallarına uygunluğu yönünden yazılı olarak belirttiği görüşü ile tezin nüshalarını anabilim/bilim dalı başkanlığı aracılığıyla ilgili enstitüye gönderir.\n(2) Tez savunmasında başarılı olmak ve diğer koşulları da sağlamak kaydıyla doktora tezinin ciltlenmiş en az üç kopyasını tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim eden ve tezi şekil yönünden uygun bulunan öğrenci doktora diploması almaya hak kazanır. Enstitü yönetim kurulu başvuru üzerine teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde ilişiği kesilir.\n(3) Doktora diploması üzerinde enstitü anabilim/anasanat dalındaki programın Yükseköğretim Kurulu tarafından onaylanmış adı bulunur. (Değişik cümle:RG-1/3/2017-29994) Mezuniyet tarihi tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir.\n(4) İlgili enstitü tarafından tezin tesliminden itibaren üç ay içinde doktora tezinin bir kopyası elektronik ortamda, bilimsel araştırma ve faaliyetlerin hizmetine sunulmak üzere Yükseköğretim Kurulu Başkanlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tez çalışmasını tamamlayan öğrenci, tezin istenen sayıda nüshasını danışmanına teslim eder. Danışman, tezin yazım kurallarına uygunluğu yönünden yazılı olarak belirttiği görüşü ile tezin nüshalarını anabilim/bilim dalı başkanlığı aracılığıyla ilgili enstitüye gönderir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tez savunmasında başarılı olmak ve diğer koşulları da sağlamak kaydıyla doktora tezinin ciltlenmiş en az üç kopyasını tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim eden ve tezi şekil yönünden uygun bulunan öğrenci doktora diploması almaya hak kazanır. Enstitü yönetim kurulu başvuru üzerine teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Doktora diploması üzerinde enstitü anabilim/anasanat dalındaki programın Yükseköğretim Kurulu tarafından onaylanmış adı bulunur. (Değişik cümle:RG-1/3/2017-29994) Mezuniyet tarihi tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlgili enstitü tarafından tezin tesliminden itibaren üç ay içinde doktora tezinin bir kopyası elektronik ortamda, bilimsel araştırma ve faaliyetlerin hizmetine sunulmak üzere Yükseköğretim Kurulu Başkanlığına gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m24",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sanatta Yeterlik Programı",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Genel esaslar",
+   "tam_metin": "(1) Sanatta yeterlik çalışması, özgün bir sanat eserinin ortaya konulmasını, müzik ve sahne sanatlarında ise üstün bir uygulama ve yaratıcılığı amaçlayan doktora eşdeğeri bir yükseköğretim programıdır.\n(2) Sanatta yeterlik programı tezli yüksek lisans derecesi ile kabul edilmiş öğrenciler için toplam yirmi bir krediden ve bir eğitim-öğretim dönemi 60 AKTS’den az olmamak koşuluyla en az yedi ders, uygulamalar ile tez, sergi, proje, resital, konser, temsil gibi çalışmalar olmak üzere en az 240 AKTS kredisinden oluşur. Lisans derecesi ile kabul edilmiş öğrenciler için de en az kırk iki kredilik on dört ders, uygulamalar ile tez, sergi, proje, resital, konser, temsil gibi çalışmalar olmak üzere en az 300 AKTS kredisinden oluşur.\n(3) Lisansüstü dersler, ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile diğer yükseköğretim kurumlarında verilmekte olan derslerden yüksek lisans derecesi ile kabul edilmiş öğrenciler için en fazla iki, lisans derecesiyle kabul edilmiş öğrenciler için en fazla dört ders seçilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sanatta yeterlik çalışması, özgün bir sanat eserinin ortaya konulmasını, müzik ve sahne sanatlarında ise üstün bir uygulama ve yaratıcılığı amaçlayan doktora eşdeğeri bir yükseköğretim programıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sanatta yeterlik programı tezli yüksek lisans derecesi ile kabul edilmiş öğrenciler için toplam yirmi bir krediden ve bir eğitim-öğretim dönemi 60 AKTS’den az olmamak koşuluyla en az yedi ders, uygulamalar ile tez, sergi, proje, resital, konser, temsil gibi çalışmalar olmak üzere en az 240 AKTS kredisinden oluşur. Lisans derecesi ile kabul edilmiş öğrenciler için de en az kırk iki kredilik on dört ders, uygulamalar ile tez, sergi, proje, resital, konser, temsil gibi çalışmalar olmak üzere en az 300 AKTS kredisinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Lisansüstü dersler, ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile diğer yükseköğretim kurumlarında verilmekte olan derslerden yüksek lisans derecesi ile kabul edilmiş öğrenciler için en fazla iki, lisans derecesiyle kabul edilmiş öğrenciler için en fazla dört ders seçilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m25",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sanatta Yeterlik Programı",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Başvuru ve kabul",
+   "tam_metin": "(1) Sanatta yeterlik çalışmasına başvurabilmek için adayların lisans veya yüksek lisans diplomasına sahip olmaları ve güzel sanatlar fakülteleri ile konservatuvar mezunları ile diğer fakültelerin eşdeğer programlarından mezun olanların haricinde yüksek lisans derecesiyle başvuran adayların ALES sözel puan türünde en az 55 puandan, lisans derecesiyle başvuran adayların ise ALES sözel puan türünde en az 80 puandan az olmamak koşuluyla ilgili senato kararı ile belirlenecek ALES puanına sahip olmaları gerekir.\n(2) Lisans derecesiyle sanatta yeterlik programına başvuranların lisans mezuniyet not ortalamalarının 4 üzerinden en az 3 veya muadili bir puan olması gerekir. Sanatta yeterlik programına başvuracak olanların sanatta yeterlik programlarına kabulünde, ALES puanı, yüksek lisans not ortalaması ile mülakat/yetenek sınavı/portfolyö incelemesi sonucu da değerlendirilebilir. Bu değerlendirmeye ilişkin hususlar ile başvuru için adayların sağlaması gereken referans mektubu, neden sanatta yeterlik yapmak istediğini belirten kompozisyon, uluslararası standart sınavlar ve benzeri diğer belgeler senato tarafından belirlenir.\n(3) (Değişik:RG-18/5/2021-31485) Sanatta yeterlik programına öğrenci kabulünde, anadilleri dışında Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından en az 55 puan veya ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puan muadili bir puan alınması zorunlu olup, bu asgari puanların girilecek programların özelliklerine göre gerekirse yükseltilmesine üniversite senatoları tarafından karar verilir. Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarındaki öğretim dili Türkçe olan programlarına başvurularda Devlet hastanesi veya Devlet üniversitesi hastanesinden alınmış sağlık raporu ile belgelenmesi şartıyla,\na) Düzeltilmemiş engeli en az %70 veya düzeltilmiş engeli en az %40 ve üzeri olan işitme engelli adaylarda,\nb) Engel düzeyi %50 ve üzeri olmak üzere zihin yetersizliği bulunan engelli adaylarda,\nc) Engel düzeyi %40 ve üzeri “yaygın gelişimsel bozukluk” (Otizm spektrum bozukluğu/çocukluk otizmi/atipik otizm, Rett Sendromu, Asperger Sendromu) tanısı bulunan engelli adaylarda, başvuru yapabilmeleri için yabancı dil puanı aranmaz. Bu adaylar yabancı dil puanı olarak üniversite tarafından aranan yabancı dil taban puanı şartını sağlamış sayılır.\n(4) ALES puanının %50’den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı senato tarafından belirlenir. Yükseköğretim kurumu yalnız ALES puanı ile de öğrenci kabul edebilir. ALES’e eşdeğer kabul edilen ve Yükseköğretim Kurulunca ilan edilen eşdeğer puanlar, her bir üniversitenin senato kararları ile yükseltilebilir. Ancak enstitülerdeki, güzel sanatlar fakülteleri ile konservatuvarlara ilişkin anabilim/anasanat dallarına öğrenci kabulünde birinci fıkra hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sanatta yeterlik çalışmasına başvurabilmek için adayların lisans veya yüksek lisans diplomasına sahip olmaları ve güzel sanatlar fakülteleri ile konservatuvar mezunları ile diğer fakültelerin eşdeğer programlarından mezun olanların haricinde yüksek lisans derecesiyle başvuran adayların ALES sözel puan türünde en az 55 puandan, lisans derecesiyle başvuran adayların ise ALES sözel puan türünde en az 80 puandan az olmamak koşuluyla ilgili senato kararı ile belirlenecek ALES puanına sahip olmaları gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Lisans derecesiyle sanatta yeterlik programına başvuranların lisans mezuniyet not ortalamalarının 4 üzerinden en az 3 veya muadili bir puan olması gerekir. Sanatta yeterlik programına başvuracak olanların sanatta yeterlik programlarına kabulünde, ALES puanı, yüksek lisans not ortalaması ile mülakat/yetenek sınavı/portfolyö incelemesi sonucu da değerlendirilebilir. Bu değerlendirmeye ilişkin hususlar ile başvuru için adayların sağlaması gereken referans mektubu, neden sanatta yeterlik yapmak istediğini belirten kompozisyon, uluslararası standart sınavlar ve benzeri diğer belgeler senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik:RG-18/5/2021-31485) Sanatta yeterlik programına öğrenci kabulünde, anadilleri dışında Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından en az 55 puan veya ÖSYM tarafından eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından bu puan muadili bir puan alınması zorunlu olup, bu asgari puanların girilecek programların özelliklerine göre gerekirse yükseltilmesine üniversite senatoları tarafından karar verilir. Konservatuvar programları ile güzel sanatlar fakültelerinin sadece özel yetenek sınavı ile öğrenci kabul eden programlarının enstitülerdeki anasanat ve anabilim dallarındaki öğretim dili Türkçe olan programlarına başvurularda Devlet hastanesi veya Devlet üniversitesi hastanesinden alınmış sağlık raporu ile belgelenmesi şartıyla,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Düzeltilmemiş engeli en az %70 veya düzeltilmiş engeli en az %40 ve üzeri olan işitme engelli adaylarda,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Engel düzeyi %50 ve üzeri olmak üzere zihin yetersizliği bulunan engelli adaylarda,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Engel düzeyi %40 ve üzeri “yaygın gelişimsel bozukluk” (Otizm spektrum bozukluğu/çocukluk otizmi/atipik otizm, Rett Sendromu, Asperger Sendromu) tanısı bulunan engelli adaylarda, başvuru yapabilmeleri için yabancı dil puanı aranmaz. Bu adaylar yabancı dil puanı olarak üniversite tarafından aranan yabancı dil taban puanı şartını sağlamış sayılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "ALES puanının %50’den az olmamak koşuluyla ne kadar ağırlıkla değerlendirmeye alınacağı senato tarafından belirlenir. Yükseköğretim kurumu yalnız ALES puanı ile de öğrenci kabul edebilir. ALES’e eşdeğer kabul edilen ve Yükseköğretim Kurulunca ilan edilen eşdeğer puanlar, her bir üniversitenin senato kararları ile yükseltilebilir. Ancak enstitülerdeki, güzel sanatlar fakülteleri ile konservatuvarlara ilişkin anabilim/anasanat dallarına öğrenci kabulünde birinci fıkra hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m26",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sanatta Yeterlik Programı",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Süre",
+   "tam_metin": "(1) Sanatta yeterlik programını tamamlama süresi, bilimsel hazırlıkta geçen süre hariç yüksek lisans derecesi ile kabul edilenler için kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın sekiz yarıyıl olup azami tamamlama süresi on iki yarıyıl, lisans derecesi ile kabul edilenler için on yarıyıl olup azami tamamlama süresi on dört yarıyıldır.\n(2) Sanatta yeterlik programı için gerekli kredili dersleri başarıyla tamamlamanın azami süresi tezli yüksek lisans derecesi ile kabul edilenler için dört yarıyıl, lisans derecesi ile kabul edilenler için altı yarıyıldır. Bu süre içinde kredili derslerini başarıyla tamamlayamayan veya yükseköğretim kurumunun öngördüğü en az genel not ortalamasını sağlayamayan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.\n(3) Kredili derslerini ve uygulamalarını başarı ile bitiren, ancak tez, sergi, proje, resital, konser, temsil gibi çalışmalarını birinci fıkrada belirtilen azami on iki yarıyıl veya on dört yarıyıl sonuna kadar tamamlayamayan öğrencinin ilişiği kesilir.\n(4) Lisans derecesi ile sanatta yeterlik programına başvurmuş öğrencilerden gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmaları kaydıyla sanatta yeterlik tezinde başarılı olamayanlara talepleri halinde tezsiz yüksek lisans diploması verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sanatta yeterlik programını tamamlama süresi, bilimsel hazırlıkta geçen süre hariç yüksek lisans derecesi ile kabul edilenler için kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın sekiz yarıyıl olup azami tamamlama süresi on iki yarıyıl, lisans derecesi ile kabul edilenler için on yarıyıl olup azami tamamlama süresi on dört yarıyıldır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sanatta yeterlik programı için gerekli kredili dersleri başarıyla tamamlamanın azami süresi tezli yüksek lisans derecesi ile kabul edilenler için dört yarıyıl, lisans derecesi ile kabul edilenler için altı yarıyıldır. Bu süre içinde kredili derslerini başarıyla tamamlayamayan veya yükseköğretim kurumunun öngördüğü en az genel not ortalamasını sağlayamayan öğrencinin yükseköğretim kurumu ile ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kredili derslerini ve uygulamalarını başarı ile bitiren, ancak tez, sergi, proje, resital, konser, temsil gibi çalışmalarını birinci fıkrada belirtilen azami on iki yarıyıl veya on dört yarıyıl sonuna kadar tamamlayamayan öğrencinin ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Lisans derecesi ile sanatta yeterlik programına başvurmuş öğrencilerden gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmaları kaydıyla sanatta yeterlik tezinde başarılı olamayanlara talepleri halinde tezsiz yüksek lisans diploması verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m27",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sanatta Yeterlik Programı",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Danışman atanması",
+   "tam_metin": "(1) Enstitü anabilim/anasanat dalı başkanlığı, her öğrenci için danışmanlık yapacak kendi üniversite kadrosunda bulunan, ders ve uygulama seçimi ile tez, sergi, proje, resital, konser, temsil gibi çalışmaların yürütülmesi için bir danışman ile danışman ve öğrencinin birlikte belirleyeceği tez, sergi, proje, resital, konser, temsil gibi çalışmaların konusunu ve başlığını enstitüye önerir, bu öneri enstitü yönetim kurulu kararı ile kesinleşir. Danışmanın öğrencinin programı içinde ne zaman atanacağı ilgili senato tarafından kabul edilen yönetmelikle belirlenir. Ancak danışmanın, en geç ikinci yarıyılın sonuna kadar atanması zorunludur. Sanatta yeterlik çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda ikinci tez danışmanı atanabilir. Sanatta yeterlik programlarında tez, sergi, proje, resital, konser, temsil gibi çalışmalar yönetilebilmesi için, başarıyla tamamlanmış en az bir yüksek lisans tezi yönetmiş olmak gerekir. (Değişik cümle:RG-1/3/2017-29994) İkinci tez danışmanı üniversite kadrosu dışından da doktora/sanatta yeterlik derecesine sahip kişilerden olabilir.\n(2) Danışman, nitelikleri ilgili senato tarafından belirlenen öğretim üyeleri ile doktora/sanatta yeterlik derecesine sahip öğretim görevlileri arasından seçilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Enstitü anabilim/anasanat dalı başkanlığı, her öğrenci için danışmanlık yapacak kendi üniversite kadrosunda bulunan, ders ve uygulama seçimi ile tez, sergi, proje, resital, konser, temsil gibi çalışmaların yürütülmesi için bir danışman ile danışman ve öğrencinin birlikte belirleyeceği tez, sergi, proje, resital, konser, temsil gibi çalışmaların konusunu ve başlığını enstitüye önerir, bu öneri enstitü yönetim kurulu kararı ile kesinleşir. Danışmanın öğrencinin programı içinde ne zaman atanacağı ilgili senato tarafından kabul edilen yönetmelikle belirlenir. Ancak danışmanın, en geç ikinci yarıyılın sonuna kadar atanması zorunludur. Sanatta yeterlik çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda ikinci tez danışmanı atanabilir. Sanatta yeterlik programlarında tez, sergi, proje, resital, konser, temsil gibi çalışmalar yönetilebilmesi için, başarıyla tamamlanmış en az bir yüksek lisans tezi yönetmiş olmak gerekir. (Değişik cümle:RG-1/3/2017-29994) İkinci tez danışmanı üniversite kadrosu dışından da doktora/sanatta yeterlik derecesine sahip kişilerden olabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Danışman, nitelikleri ilgili senato tarafından belirlenen öğretim üyeleri ile doktora/sanatta yeterlik derecesine sahip öğretim görevlileri arasından seçilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m28",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sanatta Yeterlik Programı",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Sanatta yeterlik çalışmasının sonuçlanması",
+   "tam_metin": "(1) Tez hazırlayan öğrenci elde ettiği sonuçları, sergi, proje, resital, konser, temsil gibi çalışmasını açıklayan ve belgeleyen metni ilgili senato tarafından kabul edilen yazım kurallarına uygun biçimde yazarak, tez, sergi, proje, resital, konser, temsil gibi çalışmalarını jüri önünde sözlü olarak savunur.\n(2) Sanatta yeterlik çalışmasının savunmasından önce ve düzeltme verilen tez ve çalışmalarda ise düzeltme ile birlikte öğrenci tezini/çalışmasını tamamlayarak danışmanına sunar. Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder. Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak danışmana ve jüri üyelerine gönderir. Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir.\n(3) Sanatta yeterlik çalışmasını tamamlayan öğrenci, tezin istenen sayıda nüshasını danışmanına teslim eder. Danışman, tezin yazım kurallarına uygunluğu yönünden görüşünü yazılı olarak belirtir ve tezleri anabilim/anasanat dalı başkanlığı aracılığıyla ilgili enstitüye gönderir.\n(4) Sanatta yeterlik jürisi, danışman ve enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile atanır. Jüri, en az ikisi kendi yükseköğretim kurumu dışından öğretim üyesi olmak üzere danışman dahil beş kişiden oluşur. Danışmanın oy hakkı olup olmadığı hususunda ilgili yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı kişiden oluşur. Ayrıca ikinci tez danışmanı oy hakkı olmaksızın jüride yer alabilir.\n(5) Jüri üyeleri, söz konusu tezin veya metnin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi sınava alır. Sınav, sanatta yeterlik çalışmasının sunumu ve bunu izleyen soru-cevap bölümünden oluşur. Sınav öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır.\n(6) Sınavın tamamlanmasından sonra jüri, dinleyicilere kapalı olarak, öğrencinin tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışması hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir. Tezi ve sanatta yeterlik çalışması kabul edilen öğrenciler başarılı olarak değerlendirilir. Bu karar, enstitü anabilim/anasanat dalı başkanlığınca sınavı izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir. Tezi ve sanatta yeterlik çalışması başarısız bulunarak reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir. Sanatta yeterlik çalışması hakkında düzeltme kararı verilen öğrenci en geç altı ay içinde gerekli düzeltmeleri yaparak tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışmasını aynı jüri önünde yeniden savunur. Bu savunma sonunda da başarısız bulunarak sanatta yeterlik çalışması kabul edilmeyen öğrencinin yükseköğretim kurumu ile ilişiği kesilir. (Değişik cümle:RG-16/9/2017-30182) Tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışmasında başarılı olamayan öğrencilere talepleri halinde 26 ncı maddenin dördüncü fıkrasına göre tezsiz yüksek lisans diploması verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tez hazırlayan öğrenci elde ettiği sonuçları, sergi, proje, resital, konser, temsil gibi çalışmasını açıklayan ve belgeleyen metni ilgili senato tarafından kabul edilen yazım kurallarına uygun biçimde yazarak, tez, sergi, proje, resital, konser, temsil gibi çalışmalarını jüri önünde sözlü olarak savunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sanatta yeterlik çalışmasının savunmasından önce ve düzeltme verilen tez ve çalışmalarda ise düzeltme ile birlikte öğrenci tezini/çalışmasını tamamlayarak danışmanına sunar. Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder. Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak danışmana ve jüri üyelerine gönderir. Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sanatta yeterlik çalışmasını tamamlayan öğrenci, tezin istenen sayıda nüshasını danışmanına teslim eder. Danışman, tezin yazım kurallarına uygunluğu yönünden görüşünü yazılı olarak belirtir ve tezleri anabilim/anasanat dalı başkanlığı aracılığıyla ilgili enstitüye gönderir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Sanatta yeterlik jürisi, danışman ve enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile atanır. Jüri, en az ikisi kendi yükseköğretim kurumu dışından öğretim üyesi olmak üzere danışman dahil beş kişiden oluşur. Danışmanın oy hakkı olup olmadığı hususunda ilgili yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı kişiden oluşur. Ayrıca ikinci tez danışmanı oy hakkı olmaksızın jüride yer alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Jüri üyeleri, söz konusu tezin veya metnin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi sınava alır. Sınav, sanatta yeterlik çalışmasının sunumu ve bunu izleyen soru-cevap bölümünden oluşur. Sınav öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Sınavın tamamlanmasından sonra jüri, dinleyicilere kapalı olarak, öğrencinin tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışması hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir. Tezi ve sanatta yeterlik çalışması kabul edilen öğrenciler başarılı olarak değerlendirilir. Bu karar, enstitü anabilim/anasanat dalı başkanlığınca sınavı izleyen üç gün içinde ilgili enstitüye tutanakla bildirilir. Tezi ve sanatta yeterlik çalışması başarısız bulunarak reddedilen öğrencinin yükseköğretim kurumu ile ilişiği kesilir. Sanatta yeterlik çalışması hakkında düzeltme kararı verilen öğrenci en geç altı ay içinde gerekli düzeltmeleri yaparak tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışmasını aynı jüri önünde yeniden savunur. Bu savunma sonunda da başarısız bulunarak sanatta yeterlik çalışması kabul edilmeyen öğrencinin yükseköğretim kurumu ile ilişiği kesilir. (Değişik cümle:RG-16/9/2017-30182) Tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışmasında başarılı olamayan öğrencilere talepleri halinde 26 ncı maddenin dördüncü fıkrasına göre tezsiz yüksek lisans diploması verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m29",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sanatta Yeterlik Programı",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Sanatta yeterlik diploması",
+   "tam_metin": "(1) Sanatta yeterlik çalışmasında başarılı olan öğrenciye, diğer koşulları da sağlamak kaydıyla Yükseköğretim Kurulu tarafından onaylanan sanat dalının özelliğine göre alanı belirleyen bir diploma verilir. (Değişik cümle:RG-1/3/2017-29994) Mezuniyet tarihi tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir.\n(2) Tez savunmasında başarılı olmak ve diğer koşulları da sağlamak kaydıyla sanatta yeterlik tezinin ciltlenmiş en az üç kopyasını tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim eden ve tezi şekil yönünden uygun bulunan öğrenci (Değişik ibare:RG-14/4/2020-31099) sanatta yeterlik diploması almaya hak kazanır. Enstitü yönetim kurulu başvuru üzerine teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde ilişiği kesilir.\n(3) İlgili enstitü tarafından tezin tesliminden itibaren üç ay içinde sanatta yeterlik tezinin bir kopyası elektronik ortamda, bilimsel araştırma ve faaliyetlerin hizmetine sunulmak üzere Yükseköğretim Kurulu Başkanlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sanatta yeterlik çalışmasında başarılı olan öğrenciye, diğer koşulları da sağlamak kaydıyla Yükseköğretim Kurulu tarafından onaylanan sanat dalının özelliğine göre alanı belirleyen bir diploma verilir. (Değişik cümle:RG-1/3/2017-29994) Mezuniyet tarihi tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tez savunmasında başarılı olmak ve diğer koşulları da sağlamak kaydıyla sanatta yeterlik tezinin ciltlenmiş en az üç kopyasını tez sınavına giriş tarihinden itibaren bir ay içinde ilgili enstitüye teslim eden ve tezi şekil yönünden uygun bulunan öğrenci (Değişik ibare:RG-14/4/2020-31099) sanatta yeterlik diploması almaya hak kazanır. Enstitü yönetim kurulu başvuru üzerine teslim süresini en fazla bir ay daha uzatabilir. Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgili enstitü tarafından tezin tesliminden itibaren üç ay içinde sanatta yeterlik tezinin bir kopyası elektronik ortamda, bilimsel araştırma ve faaliyetlerin hizmetine sunulmak üzere Yükseköğretim Kurulu Başkanlığına gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m30",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Bilimsel hazırlık programına öğrenci kabulü",
+   "tam_metin": "(1) Yüksek lisans ve doktora programlarına kabul edilen öğrencilerden lisans veya yüksek lisans derecesini kabul edildikleri yüksek lisans veya doktora programından farklı alanlarda almış olanlar ile lisans veya yüksek lisans derecesini kabul edildikleri yükseköğretim kurumu dışındaki yükseköğretim kurumlarından almış olan yüksek lisans veya doktora programı adayları için eksikliklerini gidermek amacıyla bilimsel hazırlık programı uygulanabilir.\n(2) Bilimsel hazırlık programında alınması zorunlu dersler, ilgili lisansüstü programını tamamlamak için gerekli görülen derslerin yerine geçemez. Ancak bilimsel hazırlık programındaki bir öğrenci, bilimsel hazırlık derslerinin yanı sıra ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulunun onayı ile lisansüstü programa yönelik dersler de alabilir.\n(3) Bilimsel hazırlık programı ile ilgili devam, ders sınavları, ders notları, derslerden başarılı sayılma koşulları, ders tekrarı, kayıt silme ve diğer esaslar senato tarafından kabul edilen yönetmelikle belirlenir.\n(4) Bilimsel hazırlık programında geçirilecek süre en çok iki yarıyıldır. Yaz öğretimi bu süreye dahil edilmez. Bu süre dönem izinleri dışında uzatılamaz ve süre sonunda başarılı olamayan öğrencinin ilişiği kesilir. Bu programda geçirilen süre yüksek lisans veya doktora programı sürelerine dahil edilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yüksek lisans ve doktora programlarına kabul edilen öğrencilerden lisans veya yüksek lisans derecesini kabul edildikleri yüksek lisans veya doktora programından farklı alanlarda almış olanlar ile lisans veya yüksek lisans derecesini kabul edildikleri yükseköğretim kurumu dışındaki yükseköğretim kurumlarından almış olan yüksek lisans veya doktora programı adayları için eksikliklerini gidermek amacıyla bilimsel hazırlık programı uygulanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilimsel hazırlık programında alınması zorunlu dersler, ilgili lisansüstü programını tamamlamak için gerekli görülen derslerin yerine geçemez. Ancak bilimsel hazırlık programındaki bir öğrenci, bilimsel hazırlık derslerinin yanı sıra ilgili enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulunun onayı ile lisansüstü programa yönelik dersler de alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bilimsel hazırlık programı ile ilgili devam, ders sınavları, ders notları, derslerden başarılı sayılma koşulları, ders tekrarı, kayıt silme ve diğer esaslar senato tarafından kabul edilen yönetmelikle belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bilimsel hazırlık programında geçirilecek süre en çok iki yarıyıldır. Yaz öğretimi bu süreye dahil edilmez. Bu süre dönem izinleri dışında uzatılamaz ve süre sonunda başarılı olamayan öğrencinin ilişiği kesilir. Bu programda geçirilen süre yüksek lisans veya doktora programı sürelerine dahil edilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m31",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Özel öğrenci kabulü",
+   "tam_metin": "(1) (Değişik:RG-22/11/2019-30956) Bir yüksek lisans, doktora ya da sanatta yeterlik programına kayıtlı olan öğrenciler, diğer yükseköğretim kurumlarındaki lisansüstü derslere kayıtlı olduğu enstitü anabilim/anasanat dalı başkanlığının onayı ile özel öğrenci olarak kabul edilebilir. Lisansüstü derslere kabul edilen öğrencilerin özel öğrenci olarak aldığı ve başarılı olduğu derslerin muafiyet işlemleri kayıtlı olduğu enstitü anabilim/anasanat dalı başkanlığı tarafından yürütülür. Özel öğrenci kabul koşulları ve bu konudaki diğer hükümler yükseköğretim kurumlarının senatoları tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-22/11/2019-30956) Bir yüksek lisans, doktora ya da sanatta yeterlik programına kayıtlı olan öğrenciler, diğer yükseköğretim kurumlarındaki lisansüstü derslere kayıtlı olduğu enstitü anabilim/anasanat dalı başkanlığının onayı ile özel öğrenci olarak kabul edilebilir. Lisansüstü derslere kabul edilen öğrencilerin özel öğrenci olarak aldığı ve başarılı olduğu derslerin muafiyet işlemleri kayıtlı olduğu enstitü anabilim/anasanat dalı başkanlığı tarafından yürütülür. Özel öğrenci kabul koşulları ve bu konudaki diğer hükümler yükseköğretim kurumlarının senatoları tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m32",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Yatay geçiş yoluyla öğrenci kabulü",
+   "tam_metin": "(1) Yükseköğretim kurumu içindeki başka bir enstitü anabilim/anasanat dalında veya başka bir yükseköğretim kurumunun lisansüstü programında en az bir yarıyılı tamamlamış olan başarılı öğrenci, (Değişik ibare:RG-15/1/2026-33138) eşdeğer diploma programına yatay geçiş yoluyla kabul edilebilir. Yatay geçiş yoluyla kabul edilme koşulları ilgili senato tarafından kabul edilen yönetmelikle belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumu içindeki başka bir enstitü anabilim/anasanat dalında veya başka bir yükseköğretim kurumunun lisansüstü programında en az bir yarıyılı tamamlamış olan başarılı öğrenci, (Değişik ibare:RG-15/1/2026-33138) eşdeğer diploma programına yatay geçiş yoluyla kabul edilebilir. Yatay geçiş yoluyla kabul edilme koşulları ilgili senato tarafından kabul edilen yönetmelikle belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m33",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Lisansüstü programlara kayıt",
+   "tam_metin": "(1) Lisansüstü programlara kabul edilen öğrencilerin kayıtlarının kesinleşmesi için gerekli koşullar senato tarafından kabul edilen yönetmelikle belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü programlara kabul edilen öğrencilerin kayıtlarının kesinleşmesi için gerekli koşullar senato tarafından kabul edilen yönetmelikle belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m34",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 34",
+   "madde_basligi": "Programlar, sınavlar ve değerlendirme",
+   "tam_metin": "(1) Enstitü anabilim/anasanat dallarındaki lisansüstü öğretim planları, lisansüstü programdan mezun olunabilmesi için alınması gereken zorunlu/seçmeli dersler, tez, seminer ve benzeri çalışmaları ile kredi toplamlarıdır. Bu öğretim planları üniversite senatoları tarafından kararlaştırılan asgari muhtevaya uymak şartı ile ilgili enstitü kurulunda görüşülerek onaylanır.\n(2) Bir yarıyılda hangi lisansüstü derslerin açılacağı ve bu derslerin (Değişik ibare:RG-15/1/2023-32074) doktora veya eşdeğeri lisansüstü eğitim mezunu hangi öğretim elemanları ile 2547 sayılı Kanunun ek 46 ncı maddesi uyarınca görevlendirilen araştırmacılar tarafından verileceği, ilgili enstitü anabilim/anasanat dalları başkanlarının önerileri üzerine enstitü yönetim kurulu tarafından belirlenir.\n(3) Lisansüstü programların kredi veya Yükseköğretim Kurulu tarafından ilgili programın yer aldığı diploma düzeyi ve alan için Türkiye Yükseköğretim Yeterlilikler Çerçevesine göre belirlenen kredi aralığı ve öğrencilerin çalışma saati göz önünde tutularak yükseköğretim kurumlarının senatoları tarafından belirlenen AKTS kredisine göre oluşturulmasında aşağıdaki hususlar dikkate alınır:\na) Bir lisansüstü dersin yarıyıl kredi değeri, bir yarıyıl devam eden dersin haftalık teorik ders saatinin tamamı ile haftalık uygulama veya laboratuvar saatinin yarısının toplamıdır.\nb) İlgili diploma programını bitiren öğrencinin kazanacağı bilgi, beceri ve yetkinliklere o dersin katkısını ifade eden öğrenim kazanımları ile açıkça belirlenmiş teorik veya uygulamalı ders saatleri ve öğrenciler için öngörülen diğer faaliyetler için gerekli çalışma saatleri de göz önünde bulundurularak yükseköğretim kurumlarının senatoları tarafından belirlenen ilkeler çerçevesinde AKTS ders kredileri hesaplanır.\n(4) Lisansüstü programlarla ilgili devam, ders sınavları, ders notları, derslerden başarılı sayılma koşulları, ders tekrarı ve diğer esaslar senato tarafından kabul edilen yönetmelikle belirlenir.\n(5) Bilimsel araştırma teknikleri ile araştırma ve yayın etiği konularını içeren en az bir dersin lisansüstü eğitim sırasında verilmesi zorunludur.\n(6) Enstitü kurulu tarafından onaylanan dersler içinden hangilerinin öğrencilerin ders programlarında yer alacağına, öğrenci ile birlikte öğrencinin danışmanı karar verir. Danışmanlık görevi tez danışmanı atanıncaya kadar, enstitü anabilim/anasanat dalı başkanı veya program koordinatörü/başkanı tarafından yapılır.\n(7) Yükseköğretim kurumlarınca, öğrencinin herhangi bir yarıyıldan sonra programına devam edebilmesi için gerekli ek başarı koşulları belirlenebilir.\n(8) Yeterlik, seviye tespit veya ders başarılarını ölçen tüm sınavlar, kağıt ortamında ve tüm adaylara eş zamanlı olarak yapılabileceği gibi, alan ve zorluk düzeyine göre tasnif edilerek güvenli biçimde saklanan bir soru bankasından, her bir adaya farklı zamanlarda farklı soru sorulmasına izin verecek şekilde elektronik ortamda da yapılabilir. Sınavlarda sorulacak soruların hazırlanması, soru bankasının oluşturulması ve şifrelenmesi, sınav sorularının kağıt ortamında veya elektronik ortamda saklanması ile sınav güvenliğinin sağlanmasına ilişkin ilkeler Yükseköğretim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Enstitü anabilim/anasanat dallarındaki lisansüstü öğretim planları, lisansüstü programdan mezun olunabilmesi için alınması gereken zorunlu/seçmeli dersler, tez, seminer ve benzeri çalışmaları ile kredi toplamlarıdır. Bu öğretim planları üniversite senatoları tarafından kararlaştırılan asgari muhtevaya uymak şartı ile ilgili enstitü kurulunda görüşülerek onaylanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir yarıyılda hangi lisansüstü derslerin açılacağı ve bu derslerin (Değişik ibare:RG-15/1/2023-32074) doktora veya eşdeğeri lisansüstü eğitim mezunu hangi öğretim elemanları ile 2547 sayılı Kanunun ek 46 ncı maddesi uyarınca görevlendirilen araştırmacılar tarafından verileceği, ilgili enstitü anabilim/anasanat dalları başkanlarının önerileri üzerine enstitü yönetim kurulu tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Lisansüstü programların kredi veya Yükseköğretim Kurulu tarafından ilgili programın yer aldığı diploma düzeyi ve alan için Türkiye Yükseköğretim Yeterlilikler Çerçevesine göre belirlenen kredi aralığı ve öğrencilerin çalışma saati göz önünde tutularak yükseköğretim kurumlarının senatoları tarafından belirlenen AKTS kredisine göre oluşturulmasında aşağıdaki hususlar dikkate alınır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bir lisansüstü dersin yarıyıl kredi değeri, bir yarıyıl devam eden dersin haftalık teorik ders saatinin tamamı ile haftalık uygulama veya laboratuvar saatinin yarısının toplamıdır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili diploma programını bitiren öğrencinin kazanacağı bilgi, beceri ve yetkinliklere o dersin katkısını ifade eden öğrenim kazanımları ile açıkça belirlenmiş teorik veya uygulamalı ders saatleri ve öğrenciler için öngörülen diğer faaliyetler için gerekli çalışma saatleri de göz önünde bulundurularak yükseköğretim kurumlarının senatoları tarafından belirlenen ilkeler çerçevesinde AKTS ders kredileri hesaplanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Lisansüstü programlarla ilgili devam, ders sınavları, ders notları, derslerden başarılı sayılma koşulları, ders tekrarı ve diğer esaslar senato tarafından kabul edilen yönetmelikle belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bilimsel araştırma teknikleri ile araştırma ve yayın etiği konularını içeren en az bir dersin lisansüstü eğitim sırasında verilmesi zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Enstitü kurulu tarafından onaylanan dersler içinden hangilerinin öğrencilerin ders programlarında yer alacağına, öğrenci ile birlikte öğrencinin danışmanı karar verir. Danışmanlık görevi tez danışmanı atanıncaya kadar, enstitü anabilim/anasanat dalı başkanı veya program koordinatörü/başkanı tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Yükseköğretim kurumlarınca, öğrencinin herhangi bir yarıyıldan sonra programına devam edebilmesi için gerekli ek başarı koşulları belirlenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yeterlik, seviye tespit veya ders başarılarını ölçen tüm sınavlar, kağıt ortamında ve tüm adaylara eş zamanlı olarak yapılabileceği gibi, alan ve zorluk düzeyine göre tasnif edilerek güvenli biçimde saklanan bir soru bankasından, her bir adaya farklı zamanlarda farklı soru sorulmasına izin verecek şekilde elektronik ortamda da yapılabilir. Sınavlarda sorulacak soruların hazırlanması, soru bankasının oluşturulması ve şifrelenmesi, sınav sorularının kağıt ortamında veya elektronik ortamda saklanması ile sınav güvenliğinin sağlanmasına ilişkin ilkeler Yükseköğretim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m35",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 35",
+   "madde_basligi": "Diğer hükümler",
+   "tam_metin": "(1) Yüksek lisans ve doktora programları ile sanatta yeterlik çalışmasına, hangi lisans ve yüksek lisans programlarından mezun olanların başvurabileceği, yükseköğretim kurumlarının senatoları tarafından belirlenmekle birlikte gerek görülmesi durumunda Üniversitelerarası Kurulun görüşü alınarak Yükseköğretim Kurulu kararı ile belirlenebilir.\n(2) Yabancı uyruklu adaylarla lisans eğitiminin tamamını yurt dışında tamamlayan Türkiye Cumhuriyeti vatandaşı adayların lisansüstü programlara kabulüne ilişkin usul ve esaslar, yükseköğretim kurumlarının senatoları tarafından belirlenir.\n(3) (Değişik:RG-22/11/2019-30956) Lisansüstü program kontenjanları, Yükseköğretim Kurulu tarafından belirlenen lisansüstü programlarda görev alabilecek öğretim üyesi sayısı ve mevcut öğretim üyesi başına düşen öğrenci sayısı dikkate alınarak, tezli yüksek lisans ve doktora programları için öğretim üyesi başına düşen tez danışmanlığı en fazla 14, tezsiz yüksek lisans programları için ise tezli yüksek lisans ve doktora programları hariç en fazla 16 öğrenci düşecek şekilde belirlenir. Ancak, Yükseköğretim Kurulu ile yapılan protokol dahilinde ve üniversite sanayi işbirliği çerçevesinde yürütülen lisansüstü programlar için bu kontenjan %50’ye kadar artırılabilir.\n(4) Yükseköğretim kurumları, Yükseköğretim Kurulu tarafından açılmasına izin verilen lisansüstü programları rektörlüğünün bulunduğu il dışında sürdüremez.\n(5) Öğretmen yetiştirme alanlarındaki lisansüstü programlara kabul, değerlendirme ve verilecek diplomalara ilişkin usul ve esaslar ile bu programların asgari müşterek dersleri ve uygulamalarına ilişkin esaslar, gerekli hallerde Milli Eğitim Bakanlığının görüşü alınarak Yükseköğretim Kurulu tarafından belirlenir.\n(6) Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptırılamaz ve devam edilemez.\n(7) Tıpta ve diş hekimliğinde uzmanlık doktoraya eşdeğer düzeyde olup, bu uzmanlık eğitimleri 26/4/2014 tarihli ve 28983 sayılı Resmî Gazete’de yayımlanan Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliğine göre yürütülür.\n(8) (Ek:RG-10/6/2020-31151) Yükseköğretim kurumları tarafından, afet ve salgınlarda tez aşamasındaki lisansüstü eğitim öğrencilerine talepleri halinde bir dönem, afet veya salgının aşamasına göre tekrar başvurmaları durumunda bir dönem daha olmak üzere en fazla iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz.\n(9) (Ek:RG-6/3/2026-33188) Doğum yapan lisansüstü kadın öğrencilere talepleri halinde doğum sonrası iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yüksek lisans ve doktora programları ile sanatta yeterlik çalışmasına, hangi lisans ve yüksek lisans programlarından mezun olanların başvurabileceği, yükseköğretim kurumlarının senatoları tarafından belirlenmekle birlikte gerek görülmesi durumunda Üniversitelerarası Kurulun görüşü alınarak Yükseköğretim Kurulu kararı ile belirlenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yabancı uyruklu adaylarla lisans eğitiminin tamamını yurt dışında tamamlayan Türkiye Cumhuriyeti vatandaşı adayların lisansüstü programlara kabulüne ilişkin usul ve esaslar, yükseköğretim kurumlarının senatoları tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik:RG-22/11/2019-30956) Lisansüstü program kontenjanları, Yükseköğretim Kurulu tarafından belirlenen lisansüstü programlarda görev alabilecek öğretim üyesi sayısı ve mevcut öğretim üyesi başına düşen öğrenci sayısı dikkate alınarak, tezli yüksek lisans ve doktora programları için öğretim üyesi başına düşen tez danışmanlığı en fazla 14, tezsiz yüksek lisans programları için ise tezli yüksek lisans ve doktora programları hariç en fazla 16 öğrenci düşecek şekilde belirlenir. Ancak, Yükseköğretim Kurulu ile yapılan protokol dahilinde ve üniversite sanayi işbirliği çerçevesinde yürütülen lisansüstü programlar için bu kontenjan %50’ye kadar artırılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yükseköğretim kurumları, Yükseköğretim Kurulu tarafından açılmasına izin verilen lisansüstü programları rektörlüğünün bulunduğu il dışında sürdüremez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğretmen yetiştirme alanlarındaki lisansüstü programlara kabul, değerlendirme ve verilecek diplomalara ilişkin usul ve esaslar ile bu programların asgari müşterek dersleri ve uygulamalarına ilişkin esaslar, gerekli hallerde Milli Eğitim Bakanlığının görüşü alınarak Yükseköğretim Kurulu tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Tezsiz yüksek lisans programları hariç, aynı anda birden fazla lisansüstü programa kayıt yaptırılamaz ve devam edilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Tıpta ve diş hekimliğinde uzmanlık doktoraya eşdeğer düzeyde olup, bu uzmanlık eğitimleri 26/4/2014 tarihli ve 28983 sayılı Resmî Gazete’de yayımlanan Tıpta ve Diş Hekimliğinde Uzmanlık Eğitimi Yönetmeliğine göre yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "(Ek:RG-10/6/2020-31151) Yükseköğretim kurumları tarafından, afet ve salgınlarda tez aşamasındaki lisansüstü eğitim öğrencilerine talepleri halinde bir dönem, afet veya salgının aşamasına göre tekrar başvurmaları durumunda bir dönem daha olmak üzere en fazla iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "(Ek:RG-6/3/2026-33188) Doğum yapan lisansüstü kadın öğrencilere talepleri halinde doğum sonrası iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m36",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 36",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 1/7/1996 tarihli ve 22683 sayılı Resmî Gazete’de yayımlanan Lisansüstü Eğitim ve Öğretim Yönetmeliği yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1/7/1996 tarihli ve 22683 sayılı Resmî Gazete’de yayımlanan Lisansüstü Eğitim ve Öğretim Yönetmeliği yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_gm1",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Geçiş hükümleri",
+   "tam_metin": "(1) Bu Yönetmelikle getirilmiş hükümlerin uygulaması ve belirlenmiş süreler yönetmeliğin yürürlüğe girdiği tarihinden itibaren başlar.\n(2) Bu Yönetmeliğin yayımı tarihinden önce aynı anda birden fazla lisansüstü programa kayıtlı olan öğrenciler hakkında 35 inci maddenin altıncı fıkrası uygulanmaz.\n(3) 6/2/2013 tarihinden önce tezsiz yüksek lisans programlarına kayıtlı olan veya mezun olan öğrenciler doktora programlarına başvurabilir.\n(4) (Ek:RG-22/11/2019-30956) 2020-2021 eğitim-öğretim yılından önce lisansüstü programlara özel öğrenci olarak kabul edilen öğrencilere bu Yönetmeliğin değiştirilen 31 inci maddesinin birinci fıkrasının değişiklikten önceki hükmü uygulanır.\n(5) (Ek:RG-22/11/2019-30956) Yönetmeliğin 35 inci maddesinin üçüncü fıkrası 2020-2021 eğitim-öğretim yılından itibaren uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikle getirilmiş hükümlerin uygulaması ve belirlenmiş süreler yönetmeliğin yürürlüğe girdiği tarihinden itibaren başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmeliğin yayımı tarihinden önce aynı anda birden fazla lisansüstü programa kayıtlı olan öğrenciler hakkında 35 inci maddenin altıncı fıkrası uygulanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "6/2/2013 tarihinden önce tezsiz yüksek lisans programlarına kayıtlı olan veya mezun olan öğrenciler doktora programlarına başvurabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Ek:RG-22/11/2019-30956) 2020-2021 eğitim-öğretim yılından önce lisansüstü programlara özel öğrenci olarak kabul edilen öğrencilere bu Yönetmeliğin değiştirilen 31 inci maddesinin birinci fıkrasının değişiklikten önceki hükmü uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Ek:RG-22/11/2019-30956) Yönetmeliğin 35 inci maddesinin üçüncü fıkrası 2020-2021 eğitim-öğretim yılından itibaren uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_gm2",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "Olağanüstü durum",
+   "tam_metin": "(1) (Ek:RG-10/6/2020-31151) Küresel salgın nedeniyle 5 inci maddenin birinci fıkrasının (a) bendi ile 16 ncı maddenin dördüncü fıkrasında yer alan ALES puanına ilişkin şart 2/1/2021 tarihine kadar uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-10/6/2020-31151) Küresel salgın nedeniyle 5 inci maddenin birinci fıkrasının (a) bendi ile 16 ncı maddenin dördüncü fıkrasında yer alan ALES puanına ilişkin şart 2/1/2021 tarihine kadar uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m37",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 37",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_lisansustu_m38",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 38",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

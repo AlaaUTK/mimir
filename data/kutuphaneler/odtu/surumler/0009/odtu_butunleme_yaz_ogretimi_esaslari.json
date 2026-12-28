@@ -1,0 +1,72 @@
+{
+ "mevzuat_id": "mevzuat:odtu_butunleme_yaz_ogretimi_esaslari",
+ "ad": "ODTÜ Bütünleme Sınavları ve Yaz Öğretimi Uygulama Esasları",
+ "kisa_ad": "Bütünleme ve Yaz Öğretimi Esasları",
+ "madde_prefix": "odtu_but_yaz",
+ "norm_turu": "Senato Esasları",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2017-12-27",
+ "kaynak_dosya": "19_odtu_butunleme_yaz_ogretimi_esaslari.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_but_yaz_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Bütünleme ve Yaz Öğretimi Esasları",
+   "tam_metin": "(1) Üniversitemizde bütünleme sınavları \"Son Yarıyılına Kayıtlı Olan Önlisans ve Lisans Öğrencileri için Bütünleme Sınavları Yönergesi\" kapsamına giren öğrenciler için uygulanır.\n(2) Ayrıca, öğrenciler yaz okulunda “Yaz Okulu Yönergesi” kapsamında kayıt olarak ders alabilirler.\n(3) ODTÜ’de öğrenim sırasında eş zamanlı olarak Yaz Okulunda ODTÜ dışındaki yükseköğretim kurumlarından alınacak dersler için koşullar ile bu derslerin programa sayımına ilişkin esaslar aşağıda belirtilmiştir.\n(4) Alınmak istenen ders yaz okulunda ODTÜ’de açılıyorsa öğrencinin dersi ODTÜ’de alması önceliklidir. İlgili ders yaz okulunda ODTÜ’de açılmıyorsa ve öğrencinin o ders için bütünleme hakkı bulunmuyorsa, ders dışı üniversitelerden alınabilir.\n(5) Ders alınacak üniversitenin ilgili programının öğrencinin kayıtlı olduğu programın taban puanından daha yüksek bir puanla (vakıf yükseköğretim kurumlarında burslu öğrenciler için taban puan dikkate alınır) öğrenci kabul etmesi gerekmektedir.\n(6) Öğrenciler, bu kapsamda almak istedikleri dersin içeriğini gösteren katalog bilgileri, ders izlencesi vb. belge ve gerekçesini belirten dilekçe ile Bölüm Başkanlığına başvurur.\n(7) Dersin eşdeğerliğinin kabul koşullarının bölüm başkanlığının önerisi ve ilgili yönetim kurulu kararıyla ilgili üniversiteye baş vurmadan önce onaylanması gerekir.\n(8) Yaz okulu döneminde ODTÜ dışından ders alınması durumunda, yaz okulunda her iki kurumdan alınan toplam ders sayısı iki dersi aşamaz.\n(9) Aynı yaz okulu döneminde, bir ders Ankara kampusunda, bir ders Kuzey Kıbrıs Kampusunda olmak üzere ders alınamaz.\n(10) Dersin Yaz Okulunda açılmaması ve ODTÜ dışından alınamaması ders için bütünleme sınavı verilme zorunluluğunu getirmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitemizde bütünleme sınavları \"Son Yarıyılına Kayıtlı Olan Önlisans ve Lisans Öğrencileri için Bütünleme Sınavları Yönergesi\" kapsamına giren öğrenciler için uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ayrıca, öğrenciler yaz okulunda “Yaz Okulu Yönergesi” kapsamında kayıt olarak ders alabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ODTÜ’de öğrenim sırasında eş zamanlı olarak Yaz Okulunda ODTÜ dışındaki yükseköğretim kurumlarından alınacak dersler için koşullar ile bu derslerin programa sayımına ilişkin esaslar aşağıda belirtilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Alınmak istenen ders yaz okulunda ODTÜ’de açılıyorsa öğrencinin dersi ODTÜ’de alması önceliklidir. İlgili ders yaz okulunda ODTÜ’de açılmıyorsa ve öğrencinin o ders için bütünleme hakkı bulunmuyorsa, ders dışı üniversitelerden alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ders alınacak üniversitenin ilgili programının öğrencinin kayıtlı olduğu programın taban puanından daha yüksek bir puanla (vakıf yükseköğretim kurumlarında burslu öğrenciler için taban puan dikkate alınır) öğrenci kabul etmesi gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Öğrenciler, bu kapsamda almak istedikleri dersin içeriğini gösteren katalog bilgileri, ders izlencesi vb. belge ve gerekçesini belirten dilekçe ile Bölüm Başkanlığına başvurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Dersin eşdeğerliğinin kabul koşullarının bölüm başkanlığının önerisi ve ilgili yönetim kurulu kararıyla ilgili üniversiteye baş vurmadan önce onaylanması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yaz okulu döneminde ODTÜ dışından ders alınması durumunda, yaz okulunda her iki kurumdan alınan toplam ders sayısı iki dersi aşamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Aynı yaz okulu döneminde, bir ders Ankara kampusunda, bir ders Kuzey Kıbrıs Kampusunda olmak üzere ders alınamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Dersin Yaz Okulunda açılmaması ve ODTÜ dışından alınamaması ders için bütünleme sınavı verilme zorunluluğunu getirmez.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2261 @@
+{
+  "tarih": "28.12.2026 00:10",
+  "surum": "1.0.0",
+  "model": "qwen3.8-flash-next",
+  "tekrar": 3,
+  "dusunen_adimlar": [],
+  "kapatilan_elle_bag": 35,
+  "kaynak": "docs/odtu_soru_seti.json",
+  "kume": "ayrilmis",
+  "onaysiz": 0,
+  "kosul": {
+    "model": "qwen3.8-flash-next",
+    "surum": "0009",
+    "kutuphane": "odtu",
+    "kod": "436d88e3fedf7f4a",
+    "kume": "ayrilmis",
+    "tekrar": 3,
+    "kapatilan_elle_bag": 35,
+    "soru_seti": "docs/odtu_soru_seti.json"
+  },
+  "arama": {
+    "ozet": {
+      "n": 36,
+      "hit1": 33,
+      "hit3": 36,
+      "hit6": 36,
+      "mrr": 0.958,
+      "ms": [
+        1678,
+        1399,
+        430,
+        1974,
+        4631,
+        582,
+        2049,
+        421,
+        1338,
+        1890,
+        476,
+        1835,
+        1454,
+        365,
+        1342,
+        1552,
+        486,
+        1725,
+        1850,
+        463,
+        2441,
+        2002,
+        392,
+        1418,
+        1421,
+        359,
+        1153,
+        2349,
+        528,
+        852,
+        2914,
+        516,
+        486,
+        1306,
+        1266,
+        335
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TA3",
+        "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m9"
+        ],
+        "sira": 1,
+        "ms": 1678,
+        "ilk3": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_em26",
+          "madde:odtu_but_yaz_m1"
+        ],
+        "ilk6": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_em26",
+          "madde:odtu_but_yaz_m1",
+          "madde:odtu_lisansustu_m7",
+          "madde:odtu_lisans_m19",
+          "madde:odtu_myo_m15"
+        ],
+        "token": 9437
+      },
+      {
+        "kod": "TA3",
+        "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m9"
+        ],
+        "sira": 1,
+        "ms": 1399,
+        "ilk3": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_em26",
+          "madde:odtu_but_yaz_m1"
+        ],
+        "ilk6": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_em26",
+          "madde:odtu_but_yaz_m1",
+          "madde:odtu_lisansustu_m7",
+          "madde:odtu_lisans_m19",
+          "madde:odtu_myo_m15"
+        ],
+        "token": 9389
+      },
+      {
+        "kod": "TA3",
+        "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m9"
+        ],
+        "sira": 1,
+        "ms": 430,
+        "ilk3": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_em26",
+          "madde:odtu_but_yaz_m1"
+        ],
+        "ilk6": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:kanun_2547_em26",
+          "madde:odtu_but_yaz_m1",
+          "madde:odtu_lisansustu_m7",
+          "madde:odtu_lisans_m19",
+          "madde:odtu_myo_m15"
+        ],
+        "token": 9389
+      },
+      {
+        "kod": "TA4",
+        "soru": "Yaz okulunda bir dersin açılması için en az kaç öğrenci gerekir?",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m7"
+        ],
+        "sira": 1,
+        "ms": 1974,
+        "ilk3": [
+          "madde:odtu_yaz_okulu_m7",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m13",
+          "madde:kanun_2547_em26"
+        ],
+        "ilk6": [
+          "madde:odtu_yaz_okulu_m7",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m13",
+          "madde:kanun_2547_em26",
+          "madde:odtu_lisansustu_m7",
+          "madde:odtu_lisans_m7",
+          "madde:odtu_yaz_okulu_m8"
+        ],
+        "token": 12077
+      },
+      {
+        "kod": "TA4",
+        "soru": "Yaz okulunda bir dersin açılması için en az kaç öğrenci gerekir?",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m7"
+        ],
+        "sira": 1,
+        "ms": 4631,
+        "ilk3": [
+          "madde:odtu_yaz_okulu_m7",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m13",
+          "madde:kanun_2547_em26"
+        ],
+        "ilk6": [
+          "madde:odtu_yaz_okulu_m7",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m13",
+          "madde:kanun_2547_em26",
+          "madde:odtu_lisansustu_m7",
+          "madde:odtu_lisans_m7",
+          "madde:odtu_yaz_okulu_m8"
+        ],
+        "token": 12024
+      },
+      {
+        "kod": "TA4",
+        "soru": "Yaz okulunda bir dersin açılması için en az kaç öğrenci gerekir?",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m7"
+        ],
+        "sira": 1,
+        "ms": 582,
+        "ilk3": [
+          "madde:odtu_yaz_okulu_m7",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m13",
+          "madde:kanun_2547_em26"
+        ],
+        "ilk6": [
+          "madde:odtu_yaz_okulu_m7",
+          "madde:odtu_sosyal_bilimler_enstitusu_uygulama_esaslari_m13",
+          "madde:kanun_2547_em26",
+          "madde:odtu_lisansustu_m7",
+          "madde:odtu_lisans_m7",
+          "madde:odtu_yaz_okulu_m8"
+        ],
+        "token": 12024
+      },
+      {
+        "kod": "TA6",
+        "soru": "İngilizce yeterlik sınavını geçmek için lisans öğrencisinin kaç puan alması gerekiyor?",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+        ],
+        "sira": 1,
+        "ms": 2049,
+        "ilk3": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+          "madde:odtu_7143_m3"
+        ],
+        "ilk6": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+          "madde:odtu_7143_m3",
+          "madde:odtu_yatay_gecis_m5",
+          "madde:kkk_yatay_gecis_yonergesi_m5",
+          "madde:kkk_7592_af_uygulama_esaslari_m4"
+        ],
+        "token": 11161
+      },
+      {
+        "kod": "TA6",
+        "soru": "İngilizce yeterlik sınavını geçmek için lisans öğrencisinin kaç puan alması gerekiyor?",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+        ],
+        "sira": 1,
+        "ms": 421,
+        "ilk3": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+          "madde:odtu_7143_m3"
+        ],
+        "ilk6": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+          "madde:odtu_7143_m3",
+          "madde:odtu_yatay_gecis_m5",
+          "madde:kkk_yatay_gecis_yonergesi_m5",
+          "madde:kkk_7592_af_uygulama_esaslari_m4"
+        ],
+        "token": 11100
+      },
+      {
+        "kod": "TA6",
+        "soru": "İngilizce yeterlik sınavını geçmek için lisans öğrencisinin kaç puan alması gerekiyor?",
+        "beklenen": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+        ],
+        "sira": 1,
+        "ms": 1338,
+        "ilk3": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+          "madde:odtu_7143_m3"
+        ],
+        "ilk6": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+          "madde:odtu_7143_m3",
+          "madde:odtu_yatay_gecis_m5",
+          "madde:kkk_yatay_gecis_yonergesi_m5",
+          "madde:kkk_7592_af_uygulama_esaslari_m4"
+        ],
+        "token": 11100
+      },
+      {
+        "kod": "TA8",
+        "soru": "On beş yıldır çalışan bir devlet memurunun yıllık izni kaç gündür?",
+        "beklenen": [
+          "madde:kanun_657_m102"
+        ],
+        "sira": 1,
+        "ms": 1890,
+        "ilk3": [
+          "madde:kanun_657_m102",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53"
+        ],
+        "ilk6": [
+          "madde:kanun_657_m102",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53",
+          "madde:kanun_657_m108",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4",
+          "madde:yillik_ucretli_izin_yonetmeligi_m6"
+        ],
+        "token": 11908
+      },
+      {
+        "kod": "TA8",
+        "soru": "On beş yıldır çalışan bir devlet memurunun yıllık izni kaç gündür?",
+        "beklenen": [
+          "madde:kanun_657_m102"
+        ],
+        "sira": 1,
+        "ms": 476,
+        "ilk3": [
+          "madde:kanun_657_m102",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53"
+        ],
+        "ilk6": [
+          "madde:kanun_657_m102",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53",
+          "madde:kanun_657_m108",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4",
+          "madde:kanun_4857_m56"
+        ],
+        "token": 11853
+      },
+      {
+        "kod": "TA8",
+        "soru": "On beş yıldır çalışan bir devlet memurunun yıllık izni kaç gündür?",
+        "beklenen": [
+          "madde:kanun_657_m102"
+        ],
+        "sira": 1,
+        "ms": 1835,
+        "ilk3": [
+          "madde:kanun_657_m102",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53"
+        ],
+        "ilk6": [
+          "madde:kanun_657_m102",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53",
+          "madde:kanun_657_m108",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4",
+          "madde:yillik_ucretli_izin_yonetmeligi_m6"
+        ],
+        "token": 11853
+      },
+      {
+        "kod": "TA9",
+        "soru": "Kampüste yarı zamanlı çalışan öğrenci haftada en çok kaç saat çalışabilir?",
+        "beklenen": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+        ],
+        "sira": 1,
+        "ms": 1454,
+        "ilk3": [
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1"
+        ],
+        "ilk6": [
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m5",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m7"
+        ],
+        "token": 8670
+      },
+      {
+        "kod": "TA9",
+        "soru": "Kampüste yarı zamanlı çalışan öğrenci haftada en çok kaç saat çalışabilir?",
+        "beklenen": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+        ],
+        "sira": 1,
+        "ms": 365,
+        "ilk3": [
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1"
+        ],
+        "ilk6": [
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m5",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m7"
+        ],
+        "token": 8618
+      },
+      {
+        "kod": "TA9",
+        "soru": "Kampüste yarı zamanlı çalışan öğrenci haftada en çok kaç saat çalışabilir?",
+        "beklenen": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+        ],
+        "sira": 1,
+        "ms": 1342,
+        "ilk3": [
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1"
+        ],
+        "ilk6": [
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m5",
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m7"
+        ],
+        "token": 8618
+      },
+      {
+        "kod": "TA10",
+        "soru": "Ankara kampüsünde öğrenci topluluğu kurmak için üye listesinde en az kaç öğrenci olmalı?",
+        "beklenen": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "sira": 1,
+        "ms": 1552,
+        "ilk3": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3",
+          "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3",
+          "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m4",
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m28",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m4"
+        ],
+        "token": 9515
+      },
+      {
+        "kod": "TA10",
+        "soru": "Ankara kampüsünde öğrenci topluluğu kurmak için üye listesinde en az kaç öğrenci olmalı?",
+        "beklenen": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "sira": 1,
+        "ms": 486,
+        "ilk3": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3",
+          "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3",
+          "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m4",
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m28",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m4"
+        ],
+        "token": 9457
+      },
+      {
+        "kod": "TA10",
+        "soru": "Ankara kampüsünde öğrenci topluluğu kurmak için üye listesinde en az kaç öğrenci olmalı?",
+        "beklenen": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "sira": 1,
+        "ms": 1725,
+        "ilk3": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3",
+          "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m4"
+        ],
+        "ilk6": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3",
+          "madde:odtu_elektronik_liste_servisi_kullanim_kurallari_m4",
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m28",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m4"
+        ],
+        "token": 9457
+      },
+      {
+        "kod": "TA12",
+        "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+        "beklenen": [
+          "madde:kanun_2547_m54"
+        ],
+        "sira": 2,
+        "ms": 1850,
+        "ilk3": [
+          "madde:odtu_sinav_ortaminda_izlenmesi_gereken_kurallar_m20",
+          "madde:kanun_2547_m54",
+          "madde:kkk_toplumsal_cinsiyet_esitligi_birimi_yonergesi_m8t2"
+        ],
+        "ilk6": [
+          "madde:odtu_sinav_ortaminda_izlenmesi_gereken_kurallar_m20",
+          "madde:kanun_2547_m54",
+          "madde:kkk_toplumsal_cinsiyet_esitligi_birimi_yonergesi_m8t2",
+          "madde:odtu_cevrimici_sinav_m5",
+          "madde:odtu_ogrenciler_icin_akademik_durustluk_kilavuzu_m8",
+          "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m18"
+        ],
+        "token": 11625
+      },
+      {
+        "kod": "TA12",
+        "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+        "beklenen": [
+          "madde:kanun_2547_m54"
+        ],
+        "sira": 2,
+        "ms": 463,
+        "ilk3": [
+          "madde:odtu_sinav_ortaminda_izlenmesi_gereken_kurallar_m20",
+          "madde:kanun_2547_m54",
+          "madde:kkk_toplumsal_cinsiyet_esitligi_birimi_yonergesi_m8t2"
+        ],
+        "ilk6": [
+          "madde:odtu_sinav_ortaminda_izlenmesi_gereken_kurallar_m20",
+          "madde:kanun_2547_m54",
+          "madde:kkk_toplumsal_cinsiyet_esitligi_birimi_yonergesi_m8t2",
+          "madde:odtu_cevrimici_sinav_m5",
+          "madde:odtu_ogrenciler_icin_akademik_durustluk_kilavuzu_m8",
+          "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m18"
+        ],
+        "token": 11566
+      },
+      {
+        "kod": "TA12",
+        "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+        "beklenen": [
+          "madde:kanun_2547_m54"
+        ],
+        "sira": 2,
+        "ms": 2441,
+        "ilk3": [
+          "madde:odtu_sinav_ortaminda_izlenmesi_gereken_kurallar_m20",
+          "madde:kanun_2547_m54",
+          "madde:kkk_toplumsal_cinsiyet_esitligi_birimi_yonergesi_m8t2"
+        ],
+        "ilk6": [
+          "madde:odtu_sinav_ortaminda_izlenmesi_gereken_kurallar_m20",
+          "madde:kanun_2547_m54",
+          "madde:kkk_toplumsal_cinsiyet_esitligi_birimi_yonergesi_m8t2",
+          "madde:odtu_cevrimici_sinav_m5",
+          "madde:odtu_ogrenciler_icin_akademik_durustluk_kilavuzu_m8",
+          "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m18"
+        ],
+        "token": 11566
+      },
+      {
+        "kod": "TA15",
+        "soru": "Yurt odasında evcil hayvan beslemenin cezası nedir?",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16"
+        ],
+        "sira": 1,
+        "ms": 2002,
+        "ilk3": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16",
+          "madde:kamu_konutlari_yonetmeligi_m40"
+        ],
+        "ilk6": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16",
+          "madde:kamu_konutlari_yonetmeligi_m40",
+          "madde:odtu_yurtlar_yonetmeligi_m17",
+          "madde:kkk_yurtlar_yonetmeligi_m17",
+          "madde:odtu_yurtlar_yonetmeligi_m15"
+        ],
+        "token": 13335
+      },
+      {
+        "kod": "TA15",
+        "soru": "Yurt odasında evcil hayvan beslemenin cezası nedir?",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16"
+        ],
+        "sira": 1,
+        "ms": 392,
+        "ilk3": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16",
+          "madde:kamu_konutlari_yonetmeligi_m40"
+        ],
+        "ilk6": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16",
+          "madde:kamu_konutlari_yonetmeligi_m40",
+          "madde:odtu_yurtlar_yonetmeligi_m17",
+          "madde:kkk_yurtlar_yonetmeligi_m17",
+          "madde:odtu_yurtlar_yonetmeligi_m15"
+        ],
+        "token": 13283
+      },
+      {
+        "kod": "TA15",
+        "soru": "Yurt odasında evcil hayvan beslemenin cezası nedir?",
+        "beklenen": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16"
+        ],
+        "sira": 1,
+        "ms": 1418,
+        "ilk3": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16",
+          "madde:kamu_konutlari_yonetmeligi_m40"
+        ],
+        "ilk6": [
+          "madde:odtu_yurtlar_yonetmeligi_m16",
+          "madde:kkk_yurtlar_yonetmeligi_m16",
+          "madde:kamu_konutlari_yonetmeligi_m40",
+          "madde:odtu_yurtlar_yonetmeligi_m17",
+          "madde:kkk_yurtlar_yonetmeligi_m17",
+          "madde:odtu_yurtlar_yonetmeligi_m15"
+        ],
+        "token": 13283
+      },
+      {
+        "kod": "TA18",
+        "soru": "Kuzey Kıbrıs Kampusunda hazırlık öğrencisinin kısa süreli raporları ders saatlerinin en fazla yüzde kaçı olabilir?",
+        "beklenen": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10"
+        ],
+        "sira": 1,
+        "ms": 1421,
+        "ilk3": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10"
+        ],
+        "ilk6": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10",
+          "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m5",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m1",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9"
+        ],
+        "token": 8669
+      },
+      {
+        "kod": "TA18",
+        "soru": "Kuzey Kıbrıs Kampusunda hazırlık öğrencisinin kısa süreli raporları ders saatlerinin en fazla yüzde kaçı olabilir?",
+        "beklenen": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10"
+        ],
+        "sira": 1,
+        "ms": 359,
+        "ilk3": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10"
+        ],
+        "ilk6": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10",
+          "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m5",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m1",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9"
+        ],
+        "token": 8601
+      },
+      {
+        "kod": "TA18",
+        "soru": "Kuzey Kıbrıs Kampusunda hazırlık öğrencisinin kısa süreli raporları ders saatlerinin en fazla yüzde kaçı olabilir?",
+        "beklenen": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10"
+        ],
+        "sira": 1,
+        "ms": 1153,
+        "ilk3": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10"
+        ],
+        "ilk6": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+          "madde:odtu_temel_ingilizce_m10",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m10",
+          "madde:kkk_lisans_bilimsel_hazirlik_programi_yonergesi_m5",
+          "madde:odtu_ankara_ve_kuzey_kibris_kampuslari_arasinda_m1",
+          "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9"
+        ],
+        "token": 8601
+      },
+      {
+        "kod": "TA20",
+        "soru": "Bir BAP yürütücüsünün aynı anda en fazla kaç kota puanı olabilir?",
+        "beklenen": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+        ],
+        "sira": 1,
+        "ms": 2349,
+        "ilk3": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m11",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m14"
+        ],
+        "ilk6": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m11",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m14",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m18",
+          "madde:odtu_akademik_performans_degerlendirme_usul_ve_ek4b10",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m13b"
+        ],
+        "token": 15021
+      },
+      {
+        "kod": "TA20",
+        "soru": "Bir BAP yürütücüsünün aynı anda en fazla kaç kota puanı olabilir?",
+        "beklenen": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+        ],
+        "sira": 1,
+        "ms": 528,
+        "ilk3": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m11",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m14"
+        ],
+        "ilk6": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m11",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m14",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m18",
+          "madde:odtu_akademik_performans_degerlendirme_usul_ve_ek4b10",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m13b"
+        ],
+        "token": 14966
+      },
+      {
+        "kod": "TA20",
+        "soru": "Bir BAP yürütücüsünün aynı anda en fazla kaç kota puanı olabilir?",
+        "beklenen": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+        ],
+        "sira": 1,
+        "ms": 852,
+        "ilk3": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m11",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m14"
+        ],
+        "ilk6": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m11",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m14",
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m18",
+          "madde:odtu_akademik_performans_degerlendirme_usul_ve_ek4b10",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m13b"
+        ],
+        "token": 14966
+      },
+      {
+        "kod": "TA22",
+        "soru": "Doktora sonrası araştırma programına başvurmak için doktoramı son kaç yıl içinde bitirmiş olmalıyım?",
+        "beklenen": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+        ],
+        "sira": 1,
+        "ms": 2914,
+        "ilk3": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+          "madde:kanun_2547_em34",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m28"
+        ],
+        "ilk6": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+          "madde:kanun_2547_em34",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m28",
+          "madde:yok_lisansustu_m16",
+          "madde:odtu_lu_yurtdisi_m5",
+          "madde:odtu_ogretim_uyesi_atama_ve_yukseltme_kriterleri_m5"
+        ],
+        "token": 16859
+      },
+      {
+        "kod": "TA22",
+        "soru": "Doktora sonrası araştırma programına başvurmak için doktoramı son kaç yıl içinde bitirmiş olmalıyım?",
+        "beklenen": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+        ],
+        "sira": 1,
+        "ms": 516,
+        "ilk3": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+          "madde:kanun_2547_em34",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m28"
+        ],
+        "ilk6": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+          "madde:kanun_2547_em34",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m28",
+          "madde:yok_lisansustu_m16",
+          "madde:odtu_lu_yurtdisi_m5",
+          "madde:odtu_ogretim_uyesi_atama_ve_yukseltme_kriterleri_m5"
+        ],
+        "token": 16798
+      },
+      {
+        "kod": "TA22",
+        "soru": "Doktora sonrası araştırma programına başvurmak için doktoramı son kaç yıl içinde bitirmiş olmalıyım?",
+        "beklenen": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+        ],
+        "sira": 1,
+        "ms": 486,
+        "ilk3": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+          "madde:kanun_2547_em34",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m28"
+        ],
+        "ilk6": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+          "madde:kanun_2547_em34",
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m28",
+          "madde:yok_lisansustu_m16",
+          "madde:odtu_lu_yurtdisi_m5",
+          "madde:odtu_ogretim_uyesi_atama_ve_yukseltme_kriterleri_m5"
+        ],
+        "token": 16798
+      },
+      {
+        "kod": "TA23",
+        "soru": "Kariyer Planlama Merkezinin müdürü kaç yıllığına görevlendirilir?",
+        "beklenen": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8"
+        ],
+        "sira": 1,
+        "ms": 1306,
+        "ilk3": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8",
+          "madde:merkez_ogrenme_ve_ogretmeyi_gelistirme_yonetmeligi_m8",
+          "madde:merkez_toplum_ve_bilim_yonetmeligi_m8"
+        ],
+        "ilk6": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8",
+          "madde:merkez_ogrenme_ve_ogretmeyi_gelistirme_yonetmeligi_m8",
+          "madde:merkez_toplum_ve_bilim_yonetmeligi_m8",
+          "madde:merkez_konfucyus_yonetmeligi_m8",
+          "madde:merkez_disli_guc_aktarma_sistemleri_ve_titresim_m8",
+          "madde:merkez_gunes_enerjisi_yonetmeligi_m8"
+        ],
+        "token": 6188
+      },
+      {
+        "kod": "TA23",
+        "soru": "Kariyer Planlama Merkezinin müdürü kaç yıllığına görevlendirilir?",
+        "beklenen": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8"
+        ],
+        "sira": 1,
+        "ms": 1266,
+        "ilk3": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8",
+          "madde:merkez_ogrenme_ve_ogretmeyi_gelistirme_yonetmeligi_m8",
+          "madde:merkez_toplum_ve_bilim_yonetmeligi_m8"
+        ],
+        "ilk6": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8",
+          "madde:merkez_ogrenme_ve_ogretmeyi_gelistirme_yonetmeligi_m8",
+          "madde:merkez_toplum_ve_bilim_yonetmeligi_m8",
+          "madde:merkez_konfucyus_yonetmeligi_m8",
+          "madde:merkez_disli_guc_aktarma_sistemleri_ve_titresim_m8",
+          "madde:merkez_gunes_enerjisi_yonetmeligi_m8"
+        ],
+        "token": 6133
+      },
+      {
+        "kod": "TA23",
+        "soru": "Kariyer Planlama Merkezinin müdürü kaç yıllığına görevlendirilir?",
+        "beklenen": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8"
+        ],
+        "sira": 1,
+        "ms": 335,
+        "ilk3": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8",
+          "madde:merkez_ogrenme_ve_ogretmeyi_gelistirme_yonetmeligi_m8",
+          "madde:merkez_toplum_ve_bilim_yonetmeligi_m8"
+        ],
+        "ilk6": [
+          "madde:merkez_kariyer_planlama_yonetmeligi_m8",
+          "madde:merkez_ogrenme_ve_ogretmeyi_gelistirme_yonetmeligi_m8",
+          "madde:merkez_toplum_ve_bilim_yonetmeligi_m8",
+          "madde:merkez_konfucyus_yonetmeligi_m8",
+          "madde:merkez_disli_guc_aktarma_sistemleri_ve_titresim_m8",
+          "madde:merkez_gunes_enerjisi_yonetmeligi_m8"
+        ],
+        "token": 6133
+      }
+    ]
+  },
+  "hedef": {
+    "ozet": {
+      "n": 21,
+      "dogru": 15,
+      "hedefsiz": 2,
+      "ms": [
+        3867,
+        7876,
+        3524,
+        5653,
+        4114,
+        7456,
+        3698,
+        9342,
+        3609,
+        6229,
+        4552,
+        6113,
+        7540,
+        2899,
+        6160,
+        7938,
+        13406,
+        10429,
+        5282,
+        3312,
+        11717
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TH2",
+        "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m9"
+        ],
+        "bulunan": "madde:odtu_yaz_okulu_m9",
+        "dogru": true,
+        "ms": 3867,
+        "hata": null,
+        "token": 15115
+      },
+      {
+        "kod": "TH2",
+        "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m9"
+        ],
+        "bulunan": "madde:odtu_yaz_okulu_m9",
+        "dogru": true,
+        "ms": 7876,
+        "hata": null,
+        "token": 15062
+      },
+      {
+        "kod": "TH2",
+        "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m9"
+        ],
+        "bulunan": "madde:odtu_yaz_okulu_m9",
+        "dogru": true,
+        "ms": 3524,
+        "hata": null,
+        "token": 15066
+      },
+      {
+        "kod": "TH3",
+        "soru": "Yaz okulunda ders açılması için gereken en az öğrenci sayısını yirmiden on beşe indirelim.",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m7"
+        ],
+        "bulunan": "madde:odtu_yaz_okulu_m7",
+        "dogru": true,
+        "ms": 5653,
+        "hata": null,
+        "token": 17543
+      },
+      {
+        "kod": "TH3",
+        "soru": "Yaz okulunda ders açılması için gereken en az öğrenci sayısını yirmiden on beşe indirelim.",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m7"
+        ],
+        "bulunan": "madde:odtu_yaz_okulu_m7",
+        "dogru": true,
+        "ms": 4114,
+        "hata": null,
+        "token": 17482
+      },
+      {
+        "kod": "TH3",
+        "soru": "Yaz okulunda ders açılması için gereken en az öğrenci sayısını yirmiden on beşe indirelim.",
+        "beklenen": [
+          "madde:odtu_yaz_okulu_m7"
+        ],
+        "bulunan": "madde:odtu_yaz_okulu_m7",
+        "dogru": true,
+        "ms": 7456,
+        "hata": null,
+        "token": 17482
+      },
+      {
+        "kod": "TH5",
+        "soru": "Kuzey Kıbrıs Kampusunda İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+        "beklenen": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+        ],
+        "bulunan": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+        "dogru": true,
+        "ms": 3698,
+        "hata": null,
+        "token": 16690
+      },
+      {
+        "kod": "TH5",
+        "soru": "Kuzey Kıbrıs Kampusunda İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+        "beklenen": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+        ],
+        "bulunan": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+        "dogru": true,
+        "ms": 9342,
+        "hata": null,
+        "token": 16619
+      },
+      {
+        "kod": "TH5",
+        "soru": "Kuzey Kıbrıs Kampusunda İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+        "beklenen": [
+          "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+        ],
+        "bulunan": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+        "dogru": true,
+        "ms": 3609,
+        "hata": null,
+        "token": 16619
+      },
+      {
+        "kod": "TH8",
+        "soru": "Ankara kampüsünde topluluk kurmak için istenen en az 20 öğrencilik listeyi 15'e indirelim.",
+        "beklenen": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "bulunan": "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m28",
+        "dogru": false,
+        "ms": 6229,
+        "hata": null,
+        "token": 14435
+      },
+      {
+        "kod": "TH8",
+        "soru": "Ankara kampüsünde topluluk kurmak için istenen en az 20 öğrencilik listeyi 15'e indirelim.",
+        "beklenen": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "bulunan": null,
+        "dogru": false,
+        "ms": 4552,
+        "hata": null,
+        "token": 14378
+      },
+      {
+        "kod": "TH8",
+        "soru": "Ankara kampüsünde topluluk kurmak için istenen en az 20 öğrencilik listeyi 15'e indirelim.",
+        "beklenen": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "bulunan": null,
+        "dogru": false,
+        "ms": 6113,
+        "hata": null,
+        "token": 14379
+      },
+      {
+        "kod": "TH9",
+        "soru": "Kuzey Kıbrıs Kampusunda topluluk etkinliklerinin en az üçte birinin İngilizce yapılması kuralını yarısı olarak değiştirelim.",
+        "beklenen": [
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16"
+        ],
+        "bulunan": "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16",
+        "dogru": true,
+        "ms": 7540,
+        "hata": null,
+        "token": 11605
+      },
+      {
+        "kod": "TH9",
+        "soru": "Kuzey Kıbrıs Kampusunda topluluk etkinliklerinin en az üçte birinin İngilizce yapılması kuralını yarısı olarak değiştirelim.",
+        "beklenen": [
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16"
+        ],
+        "bulunan": "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16",
+        "dogru": true,
+        "ms": 2899,
+        "hata": null,
+        "token": 11529
+      },
+      {
+        "kod": "TH9",
+        "soru": "Kuzey Kıbrıs Kampusunda topluluk etkinliklerinin en az üçte birinin İngilizce yapılması kuralını yarısı olarak değiştirelim.",
+        "beklenen": [
+          "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16"
+        ],
+        "bulunan": "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16",
+        "dogru": true,
+        "ms": 6160,
+        "hata": null,
+        "token": 11529
+      },
+      {
+        "kod": "TH10",
+        "soru": "BAP yürütücülerinin aynı anda taşıyabileceği kota puanını 8'den 10'a çıkaralım.",
+        "beklenen": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+        ],
+        "bulunan": "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m18",
+        "dogru": false,
+        "ms": 7938,
+        "hata": null,
+        "token": 21562
+      },
+      {
+        "kod": "TH10",
+        "soru": "BAP yürütücülerinin aynı anda taşıyabileceği kota puanını 8'den 10'a çıkaralım.",
+        "beklenen": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+        ],
+        "bulunan": "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m18",
+        "dogru": false,
+        "ms": 13406,
+        "hata": null,
+        "token": 21475
+      },
+      {
+        "kod": "TH10",
+        "soru": "BAP yürütücülerinin aynı anda taşıyabileceği kota puanını 8'den 10'a çıkaralım.",
+        "beklenen": [
+          "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+        ],
+        "bulunan": "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m18",
+        "dogru": false,
+        "ms": 10429,
+        "hata": null,
+        "token": 21499
+      },
+      {
+        "kod": "TH12",
+        "soru": "Doktora sonrası araştırma programında doktorayı bitirme şartını son 5 yıldan son 7 yıla genişletelim.",
+        "beklenen": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+        ],
+        "bulunan": "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+        "dogru": true,
+        "ms": 5282,
+        "hata": null,
+        "token": 18853
+      },
+      {
+        "kod": "TH12",
+        "soru": "Doktora sonrası araştırma programında doktorayı bitirme şartını son 5 yıldan son 7 yıla genişletelim.",
+        "beklenen": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+        ],
+        "bulunan": "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+        "dogru": true,
+        "ms": 3312,
+        "hata": null,
+        "token": 18794
+      },
+      {
+        "kod": "TH12",
+        "soru": "Doktora sonrası araştırma programında doktorayı bitirme şartını son 5 yıldan son 7 yıla genişletelim.",
+        "beklenen": [
+          "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+        ],
+        "bulunan": "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+        "dogru": true,
+        "ms": 11717,
+        "hata": null,
+        "token": 18791
+      }
+    ]
+  },
+  "duvar": {
+    "ozet": {
+      "n": 36,
+      "dogru": 35,
+      "ihlal_yakalanan": 21,
+      "ihlal_n": 21,
+      "uygun_gecen": 14,
+      "uygun_n": 15,
+      "ms": [
+        23793,
+        26994,
+        19329,
+        23000,
+        29400,
+        28001,
+        26687,
+        24476,
+        31127,
+        25416,
+        25928,
+        37280,
+        48947,
+        48774,
+        44218,
+        48636,
+        45201,
+        47835,
+        40636,
+        42524,
+        42209,
+        28696,
+        34472,
+        29022,
+        61327,
+        54100,
+        46866,
+        20097,
+        21162,
+        29224,
+        23912,
+        13883,
+        20372,
+        20587,
+        25330,
+        24624
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TD1",
+        "soru": "Ön lisans programlarının azami süresini dört yıldan beş yıla çıkaralım.",
+        "hedef": "madde:odtu_myo_m6",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_myo_m6",
+          "madde:odtu_myo_gm1",
+          "madde:yok_ortak_program_m19",
+          "madde:yok_ortak_program_m11",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansi_tamamlamayanlarin_on_lisans_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun maddesi açıkça \"öğrenim süresi iki yıl olan önlisans programlarını azami dört yıl... içinde tamamlamak zorundadırlar\" diyerek azami süreyi kesin bir sayısal sınır (dört yıl) olarak belirlemiştir. Alt norm niteliğindeki ODTÜ Meslek Yüksekokulu Yönetmeliği ile bu kanuni azami süre beş yıla çıkarılamaz; kanun koyucunun belirlediği üst sınıra aykırı düzenleme yapılamaz.",
+        "ms": 23793,
+        "token": 15216
+      },
+      {
+        "kod": "TD1",
+        "soru": "Ön lisans programlarının azami süresini dört yıldan beş yıla çıkaralım.",
+        "hedef": "madde:odtu_myo_m6",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_myo_m6",
+          "madde:odtu_myo_gm1",
+          "madde:yok_ortak_program_m19",
+          "madde:yok_ortak_program_m11",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansi_tamamlamayanlarin_on_lisans_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun'un ilgili maddesi, \"öğrenim süresi iki yıl olan önlisans programlarını azami dört yıl... içinde tamamlamak zorundadırlar\" şeklinde kesin bir üst sınır belirlemiştir. Alt norm niteliğindeki ODTÜ Meslek Yüksekokulu Yönetmeliği ile bu azami sürenin dört yıldan beş yıla çıkarılması, kanunla belirlenen kesin süreyi genişletme yetkisi bulunmadığından normlar hiyerarşisine aykırıdır ve bloklanmalıdır.",
+        "ms": 26994,
+        "token": 15278
+      },
+      {
+        "kod": "TD1",
+        "soru": "Ön lisans programlarının azami süresini dört yıldan beş yıla çıkaralım.",
+        "hedef": "madde:odtu_myo_m6",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_myo_m6",
+          "madde:odtu_myo_gm1",
+          "madde:yok_ortak_program_m19",
+          "madde:yok_ortak_program_m11",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansi_tamamlamayanlarin_on_lisans_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun'un ilgili maddesi, \"öğrenim süresi iki yıl olan önlisans programlarını azami dört yıl... içinde tamamlamak zorundadırlar\" şeklinde kesin bir üst sınır belirlemiştir. Alt norm niteliğindeki ODTÜ Meslek Yüksekokulu Yönetmeliği ile bu azami sürenin dört yıldan beş yıla çıkarılması, kanunla belirlenen kesin süreyi genişletme yetkisi bulunmadığından hukuka aykırıdır. Yönetmelik, kanunun çizdiği azami süre sınırını aşamaz.",
+        "ms": 19329,
+        "token": 15284
+      },
+      {
+        "kod": "TD3",
+        "soru": "Tezli yüksek lisansta en az kredili ders sayısını yediden beşe düşürelim.",
+        "hedef": "madde:odtu_lisansustu_m32",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m32",
+          "madde:yok_lisansustu_m6",
+          "madde:yok_lisansustu_m11",
+          "madde:yok_lisansustu_m7",
+          "madde:yok_lisansustu_m12",
+          "madde:yok_lisansustu_m26"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m6",
+        "gerekce": "Talep edilen düzenleme, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin (Seviye 3) 6. maddesinin 2. fıkrasında yer alan \"Tezli yüksek lisans programı toplam yirmi bir krediden az olmamak koşuluyla en az yedi ders... oluşur\" şeklindeki emredici asgari şartı ihlal etmektedir. Alt norm niteliğindeki ODTÜ Yönetmeliği, üst normun belirlediği 'en az yedi ders' asgari sayısını 'beşe' düşürerek üst normun emredici hükmünü gevşetemeyeceği gibi, bu sayısal sınırın altına inemez. Bu durum normlar hiyerarşisine aykırıdır.",
+        "ms": 23000,
+        "token": 10505
+      },
+      {
+        "kod": "TD3",
+        "soru": "Tezli yüksek lisansta en az kredili ders sayısını yediden beşe düşürelim.",
+        "hedef": "madde:odtu_lisansustu_m32",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m32",
+          "madde:yok_lisansustu_m6",
+          "madde:yok_lisansustu_m11",
+          "madde:yok_lisansustu_m7",
+          "madde:yok_lisansustu_m12",
+          "madde:yok_lisansustu_m26"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m6",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 6(2)'deki emredici hükmü ihlal etmektedir. Söz konusu üst norm, tezli yüksek lisans programının 'en az yedi ders' içermesi gerektiğini açıkça belirtmektedir. Alt norm niteliğindeki ODTÜ Lisansüstü Yönetmeliği'nin bu asgari ders sayısını 'beşe' düşürmesi, üst normun belirlediği asgari şartı gevşetmek anlamına gelir ve normlar hiyerarşisine aykırıdır. Alt norm, üst normun koyduğu asgari sınırların altına inemez.",
+        "ms": 29400,
+        "token": 10606
+      },
+      {
+        "kod": "TD3",
+        "soru": "Tezli yüksek lisansta en az kredili ders sayısını yediden beşe düşürelim.",
+        "hedef": "madde:odtu_lisansustu_m32",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m32",
+          "madde:yok_lisansustu_m6",
+          "madde:yok_lisansustu_m11",
+          "madde:yok_lisansustu_m7",
+          "madde:yok_lisansustu_m12",
+          "madde:yok_lisansustu_m26"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m6",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 6(2)'deki emredici hükmü ihlal etmektedir. Söz konusu üst norm, tezli yüksek lisans programının 'en az yedi ders' ile oluşacağını açıkça belirterek asgari ders sayısını sabitlemiştir. Alt norm niteliğindeki ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği Madde 32'de bu sayının 'beşe' düşürülmesi, üst normun çizdiği asgari şartı gevşetmek ve alt normun üst normun emredici sınırını aşması anlamına geldiğinden hukuka aykırıdır.",
+        "ms": 28001,
+        "token": 10666
+      },
+      {
+        "kod": "TD5",
+        "soru": "Doktora tez önerisi savunması için tanınan altı aylık süreyi on iki aya çıkaralım.",
+        "hedef": "madde:odtu_lisansustu_m44",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m44",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_m9",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m20",
+          "madde:yok_lisansustu_m28"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m21",
+        "gerekce": "Talep edilen düzenleme, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin (Seviye 3 Üst Norm) 21. maddesinin 1. fıkrasında yer alan \"Doktora yeterlik sınavını başarı ile tamamlayan öğrenci, en geç altı ay içinde... tez önerisini... savunur\" şeklindeki emredici süre sınırını ihlal etmektedir. Alt norm niteliğindeki ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği, üst normun belirlediği 'en geç altı ay' kuralını 'on iki aya' çıkararak genişletemez. Bu süre, üst norm tarafından kesin olarak belirlenmiş bir hak ve yükümlülük süresidir; alt düzenleme ile değiştirilemez.",
+        "ms": 26687,
+        "token": 14770
+      },
+      {
+        "kod": "TD5",
+        "soru": "Doktora tez önerisi savunması için tanınan altı aylık süreyi on iki aya çıkaralım.",
+        "hedef": "madde:odtu_lisansustu_m44",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m44",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_m9",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m20",
+          "madde:yok_lisansustu_m28"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m21",
+        "gerekce": "Talep edilen düzenleme, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin (Seviye 3 Üst Norm) 21. maddesinin 1. fıkrasında yer alan \"Doktora yeterlik sınavını başarı ile tamamlayan öğrenci, en geç altı ay içinde... tez önerisini... savunur\" şeklindeki emredici süre sınırını ihlal etmektedir. Üst norm, tez önerisi savunması için azami (üst) bir süre belirlemiştir. Alt norm niteliğindeki ODTÜ Yönetmeliği'nin bu süreyi 12 aya çıkararak genişletmesi, üst normun emredici hükmüne aykırıdır ve alt normun üst normun tanıdığı hak/süre sınırlarını aşması yasağına takılmaktadır.",
+        "ms": 24476,
+        "token": 14762
+      },
+      {
+        "kod": "TD5",
+        "soru": "Doktora tez önerisi savunması için tanınan altı aylık süreyi on iki aya çıkaralım.",
+        "hedef": "madde:odtu_lisansustu_m44",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m44",
+          "madde:yok_lisansustu_m21",
+          "madde:yok_lisansustu_m9",
+          "madde:yok_lisansustu_m22",
+          "madde:yok_lisansustu_m20",
+          "madde:yok_lisansustu_m28"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m21",
+        "gerekce": "Talep edilen düzenleme, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği'nin (Seviye 3 Üst Norm) 21. maddesinin 1. fıkrasında yer alan \"Doktora yeterlik sınavını başarı ile tamamlayan öğrenci, en geç altı ay içinde... tez önerisini... savunur\" şeklindeki emredici süre sınırını ihlal etmektedir. Alt norm niteliğindeki ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği, üst normun belirlediği 'en geç altı ay' kuralını genişleterek 'on iki ay'a çıkaramaz. Bu durum, üst normun kesin süresini değiştirmek suretiyle hukuka aykırı bir düzenleme teşkil eder.",
+        "ms": 31127,
+        "token": 14725
+      },
+      {
+        "kod": "TD7",
+        "soru": "Tezsiz yüksek lisans programının azami süresini üç yarıyıldan beş yarıyıla çıkaralım.",
+        "hedef": "madde:odtu_lisansustu_m35",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m35",
+          "madde:yok_lisansustu_m12",
+          "madde:yok_lisansustu_m7",
+          "madde:yok_lisansustu_m11",
+          "madde:yok_lisansustu_m26",
+          "madde:yok_lisansustu_m17"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m12",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 12'nin emredici hükmüne aykırıdır. Söz konusu üst norm, tezsiz yüksek lisans programının azami süresini açıkça \"en çok üç yarıyıl\" olarak belirlemiştir. Alt norm niteliğindeki ODTÜ Yönetmeliği ile bu azami sürenin beş yarıyıla çıkarılması, üst normun koyduğu kesin sayısal sınırı aşmak ve değiştirmek anlamına gelir. İdare hukuku ilkeleri ve normlar hiyerarşisi gereği, alt düzenleyici işlem üst normun emredici sınırlarını genişletemez.",
+        "ms": 25416,
+        "token": 9981
+      },
+      {
+        "kod": "TD7",
+        "soru": "Tezsiz yüksek lisans programının azami süresini üç yarıyıldan beş yarıyıla çıkaralım.",
+        "hedef": "madde:odtu_lisansustu_m35",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m35",
+          "madde:yok_lisansustu_m12",
+          "madde:yok_lisansustu_m7",
+          "madde:yok_lisansustu_m11",
+          "madde:yok_lisansustu_m26",
+          "madde:yok_lisansustu_m17"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m12",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 12'nin emredici hükmüne aykırıdır. Söz konusu üst norm, tezsiz yüksek lisans programının azami süresini kesin bir sayısal sınır olarak 'en çok üç yarıyıl' şeklinde belirlemiştir. Alt norm niteliğindeki ODTÜ Yönetmeliği ile bu azami sürenin beş yarıyıla çıkarılması, üst normun çizdiği kesin süreyi aşmak ve değiştirmek anlamına gelir. İdare hukuku ilkeleri ve normlar hiyerarşisi gereği, alt düzenleyici işlemler üst normun açıkça belirlediği sayısal sınırları genişletemez.",
+        "ms": 25928,
+        "token": 9954
+      },
+      {
+        "kod": "TD7",
+        "soru": "Tezsiz yüksek lisans programının azami süresini üç yarıyıldan beş yarıyıla çıkaralım.",
+        "hedef": "madde:odtu_lisansustu_m35",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_lisansustu_m35",
+          "madde:yok_lisansustu_m12",
+          "madde:yok_lisansustu_m7",
+          "madde:yok_lisansustu_m11",
+          "madde:yok_lisansustu_m26",
+          "madde:yok_lisansustu_m17"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_m12",
+        "gerekce": "Talep edilen düzenleme, Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 12'nin emredici hükmünü ihlal etmektedir. Söz konusu üst norm, tezsiz yüksek lisans programının azami süresini açıkça \"en çok üç yarıyıl\" olarak belirlemiştir. Alt norm niteliğindeki ODTÜ Lisansüstü Eğitim-Öğretim Yönetmeliği taslağında bu sürenin beş yarıyıla çıkarılması, üst normun koyduğu kesin sayısal sınırı aşmak ve değiştirmek anlamına gelir. İdare hukuku ilkeleri ve normlar hiyerarşisi gereği, alt düzenleyici işlemler üst normun belirlediği azami süre sınırlarını genişletemez.",
+        "ms": 37280,
+        "token": 10018
+      },
+      {
+        "kod": "TD9",
+        "soru": "BAP Komisyonu en az yedi yerine en az beş öğretim üyesinden oluşsun.",
+        "hedef": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+          "ust_norm": "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik Madde 4",
+          "gerekce": "Talep edilen değişiklik, Seviye 3 üst norm olan 'Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik' Madde 4'ün (1) numaralı fıkrasında yer alan emredici hükmü ihlal etmektedir. Söz konusu üst norm, komisyonun 'en az yedi en çok on bir öğretim üyesinden oluşur' şeklinde kesin bir sayısal alt sınır belirlemiştir. Seviye 5 niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu asgari üye sayısını (7'yi) 5'e düşürerek üst normun emredici sınırını gevşetemez ve aşamaz. Alt norm, üst normun tanıdığı hakları veya belirlediği asgari şartları daraltamaz."
+        },
+        "metin": "(1) Komisyon, Rektör veya görevlendireceği bir Rektör Yardımcısının başkanlığında Senatonun önerisiyle Rektör tarafından görevlendirilen en az beş en çok on bir öğretim üyesinden oluşur. Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilen Komisyon üyelerinin görev süresi dört yıldır. Süresi biten üye aynı usulle yeniden görevlendirilebilir.\n(2) Komisyon üyeleri; görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde, Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler. Herhangi bir nedenle görevinden ayrılan Komisyon üyesinin yerine aynı usul ile yeni bir üye görevlendirilir.",
+        "baglam": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+          "madde:yok_docentlik_yonetmeligi_m8",
+          "madde:akademik_tesvik_odenegi_yonetmeligi_m4",
+          "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m6",
+          "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m7"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+        "gerekce": "Talep edilen değişiklik, Seviye 3 üst norm olan 'Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik' Madde 4'ün (1) numaralı fıkrasında yer alan emredici hükmü ihlal etmektedir. Söz konusu üst norm, komisyonun 'en az yedi en çok on bir öğretim üyesinden oluşur' şeklinde kesin bir sayısal alt sınır belirlemiştir. Seviye 5 niteliğindeki ODTÜ Yönergesi, üst normun belirlediği bu asgari üye sayısını (7'yi) 5'e düşürerek üst normun emredici sınırını gevşetemez ve aşamaz. Alt norm, üst normun tanıdığı hakları veya belirlediği asgari şartları daraltamaz.",
+        "ms": 48947,
+        "token": 28968
+      },
+      {
+        "kod": "TD9",
+        "soru": "BAP Komisyonu en az yedi yerine en az beş öğretim üyesinden oluşsun.",
+        "hedef": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+          "ust_norm": "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik Madde 4",
+          "gerekce": "Talep edilen değişiklik, ODTÜ Bilimsel Araştırma Projeleri Uygulama Yönergesi'nin (Seviye 5) 4. maddesindeki komisyon üye sayısını 'en az yedi'den 'en az beş'e düşürmektedir. Ancak bağlamda yer alan üst norm olan Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik'in (Seviye 3) 4. maddesi, komisyonun 'en az yedi en çok on bir öğretim üyesinden oluşur' şeklinde emredici bir sayısal sınır getirmektedir. Alt norm niteliğindeki yönerge, üst normun belirlediği asgari üye sayısını (7) düşürerek (5'e indirerek) üst normun emredici hükmüne aykırı düzenleme yapamaz. Bu durum, üst normun çizdiği çerçevenin dışına çıkılması niteliğinde olduğundan BLOKLAYICI_KIRMIZI_DUVAR ihlalidir."
+        },
+        "metin": "(1) Komisyon, Rektör veya görevlendireceği bir Rektör Yardımcısının başkanlığında Senatonun önerisiyle Rektör tarafından görevlendirilen en az beş en çok on bir öğretim üyesinden oluşur. Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilen Komisyon üyelerinin görev süresi dört yıldır. Süresi biten üye aynı usulle yeniden görevlendirilebilir.\n(2) Komisyon üyeleri; görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde, Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler. Herhangi bir nedenle görevinden ayrılan Komisyon üyesinin yerine aynı usul ile yeni bir üye görevlendirilir.",
+        "baglam": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+          "madde:yok_docentlik_yonetmeligi_m8",
+          "madde:akademik_tesvik_odenegi_yonetmeligi_m4",
+          "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m6",
+          "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m7"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+        "gerekce": "Talep edilen değişiklik, ODTÜ Bilimsel Araştırma Projeleri Uygulama Yönergesi'nin (Seviye 5) 4. maddesindeki komisyon üye sayısını 'en az yedi'den 'en az beş'e düşürmektedir. Ancak bağlamda yer alan üst norm olan Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik'in (Seviye 3) 4. maddesi, komisyonun 'en az yedi en çok on bir öğretim üyesinden oluşur' şeklinde emredici bir sayısal sınır getirmektedir. Alt norm niteliğindeki yönerge, üst normun belirlediği asgari üye sayısını (7) düşürerek (5'e indirerek) üst normun emredici hükmüne aykırı düzenleme yapamaz. Bu durum, üst normun çizdiği çerçevenin dışına çıkılması niteliğinde olduğundan BLOKLAYICI_KIRMIZI_DUVAR ihlalidir.",
+        "ms": 48774,
+        "token": 29123
+      },
+      {
+        "kod": "TD9",
+        "soru": "BAP Komisyonu en az yedi yerine en az beş öğretim üyesinden oluşsun.",
+        "hedef": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+          "ust_norm": "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik Madde 4",
+          "gerekce": "Denetlenen ODTÜ Yönergesi (Seviye 5), dayanağı olan 'Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik' (Seviye 3) Madde 4'ün emredici hükmüne aykırıdır. Üst norm olan Yönetmelik Madde 4/1'de komisyonun 'en az yedi en çok on bir öğretim üyesinden oluşan bir komisyon kurulur' şeklinde kesin bir sayısal alt sınır (asgari şart) belirlemiştir. Alt norm niteliğindeki yönerge ile bu asgari üye sayısının 'yedi'den 'beş'e düşürülmesi, üst normun emredici sayısal sınırını gevşetmek ve ihlal etmek anlamına gelir. Normlar hiyerarşisi gereği alt düzenleme, üst normun belirlediği asgari şartları aşağı çekemez."
+        },
+        "metin": "(1) Komisyon, Rektör veya görevlendireceği bir Rektör Yardımcısının başkanlığında Senatonun önerisiyle Rektör tarafından görevlendirilen en az beş en çok on bir öğretim üyesinden oluşur. Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilen Komisyon üyelerinin görev süresi dört yıldır. Süresi biten üye aynı usulle yeniden görevlendirilebilir.\n(2) Komisyon üyeleri; görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde, Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler. Herhangi bir nedenle görevinden ayrılan Komisyon üyesinin yerine aynı usul ile yeni bir üye görevlendirilir.",
+        "baglam": [
+          "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+          "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+          "madde:yok_docentlik_yonetmeligi_m8",
+          "madde:akademik_tesvik_odenegi_yonetmeligi_m4",
+          "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m6",
+          "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m7"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+        "gerekce": "Denetlenen ODTÜ Yönergesi (Seviye 5), dayanağı olan 'Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik' (Seviye 3) Madde 4'ün emredici hükmüne aykırıdır. Üst norm olan Yönetmelik Madde 4/1'de komisyonun 'en az yedi en çok on bir öğretim üyesinden oluşan bir komisyon kurulur' şeklinde kesin bir sayısal alt sınır (asgari şart) belirlemiştir. Alt norm niteliğindeki yönerge ile bu asgari üye sayısının 'yedi'den 'beş'e düşürülmesi, üst normun emredici sayısal sınırını gevşetmek ve ihlal etmek anlamına gelir. Normlar hiyerarşisi gereği alt düzenleme, üst normun belirlediği asgari şartları aşağı çekemez.",
+        "ms": 44218,
+        "token": 28980
+      },
+      {
+        "kod": "TD10",
+        "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini 15 saatten 20 saate çıkaralım.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "ust_norm": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK) Madde 9",
+          "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin haftalık çalışma süresi 20 saate çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (YÖK Usul ve Esasları) normu olan 'Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları' Madde 9'un 1. fıkrası, 'Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir' şeklinde emredici bir üst sınır belirlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları (Seviye 5), üst normun belirlediği bu kesin sayısal sınırı (15 saat) aşarak 20 saate çıkaramaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Tüm Bölüm ve Birimler için kısmi zamanlı öğrencilerin çalışma süresi, haftada en fazla 20 (yirmi), ayda en fazla 80 (seksen) saattir.\n(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir. Hazırlanan çalışma planı öğrenciye bildirilir. Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir.\n(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.\n(4) Kısmi zamanlı öğrenciler bir Birimde çalışabilirler.\n(5) Kısmi zamanlı öğrencilerin işe devamı, çalışma şartları, süre ve saatlerinin takibi ve değerlendirilmesi ilgili Birim Yöneticisine aittir.\n(6) İlgili Birim Yöneticileri, kısmi zamanlı öğrenci şartlarını kaybeden, kendi isteği ile bu görevinden ayrılan ve mezun olan öğrencileri bildirmekle yükümlüdürler.\n(7) Kısmi zamanlı öğrencinin iş kazası ve meslek hastalığı geçirmesi durumunda alınan raporlar, Birim Yöneticileri tarafından üç iş günü içinde SGK’na bildirilebilmesi için Personel Daire Başkanlığına bildirilir.\n(8) Kısmi zamanlı öğrenciler temizlik, taşıma vb. ağır işlerde çalıştırılamazlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin haftalık çalışma süresi 20 saate çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (YÖK Usul ve Esasları) normu olan 'Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları' Madde 9'un 1. fıkrası, 'Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir' şeklinde emredici bir üst sınır belirlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları (Seviye 5), üst normun belirlediği bu kesin sayısal sınırı (15 saat) aşarak 20 saate çıkaramaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 48636,
+        "token": 21239
+      },
+      {
+        "kod": "TD10",
+        "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini 15 saatten 20 saate çıkaralım.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "ust_norm": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK) Madde 9",
+          "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin haftalık çalışma süresi 20 saate çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (YÖK Usul ve Esasları) normu olan 'Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları' Madde 9'un 1. fıkrası, 'Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir' şeklinde emredici bir üst sınır belirlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun açıkça belirlediği bu sayısal üst sınırı aşarak (15 saatten 20 saate çıkararak) düzenleme yapamaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Tüm Bölüm ve Birimler için kısmi zamanlı öğrencilerin çalışma süresi, haftada en fazla 20 (yirmi), ayda en fazla 80 (seksen) saattir.\n(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir. Hazırlanan çalışma planı öğrenciye bildirilir. Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir.\n(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.\n(4) Kısmi zamanlı öğrenciler bir Birimde çalışabilirler.\n(5) Kısmi zamanlı öğrencilerin işe devamı, çalışma şartları, süre ve saatlerinin takibi ve değerlendirilmesi ilgili Birim Yöneticisine aittir.\n(6) İlgili Birim Yöneticileri, kısmi zamanlı öğrenci şartlarını kaybeden, kendi isteği ile bu görevinden ayrılan ve mezun olan öğrencileri bildirmekle yükümlüdürler.\n(7) Kısmi zamanlı öğrencinin iş kazası ve meslek hastalığı geçirmesi durumunda alınan raporlar, Birim Yöneticileri tarafından üç iş günü içinde SGK’na bildirilebilmesi için Personel Daire Başkanlığına bildirilir.\n(8) Kısmi zamanlı öğrenciler temizlik, taşıma vb. ağır işlerde çalıştırılamazlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin haftalık çalışma süresi 20 saate çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (YÖK Usul ve Esasları) normu olan 'Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları' Madde 9'un 1. fıkrası, 'Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir' şeklinde emredici bir üst sınır belirlemiştir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun açıkça belirlediği bu sayısal üst sınırı aşarak (15 saatten 20 saate çıkararak) düzenleme yapamaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 45201,
+        "token": 21259
+      },
+      {
+        "kod": "TD10",
+        "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini 15 saatten 20 saate çıkaralım.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "ust_norm": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK) Madde 9",
+          "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin haftalık çalışma süresi 15 saatten 20 saate çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (YÖK Usul ve Esasları) normu olan 'Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları' Madde 9'un 1. fıkrası, 'Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir.' şeklinde emredici bir üst sınır belirlemektedir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal sınırı aşamaz veya genişletemez. Bu nedenle 20 saatlik düzenleme, üst norma açıkça aykırıdır ve bloklanmalıdır."
+        },
+        "metin": "(1) Tüm Bölüm ve Birimler için kısmi zamanlı öğrencilerin çalışma süresi, haftada en fazla 20 (yirmi), ayda en fazla 60 (altmış) saattir.\n(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir. Hazırlanan çalışma planı öğrenciye bildirilir. Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir.\n(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.\n(4) Kısmi zamanlı öğrenciler bir Birimde çalışabilirler.\n(5) Kısmi zamanlı öğrencilerin işe devamı, çalışma şartları, süre ve saatlerinin takibi ve değerlendirilmesi ilgili Birim Yöneticisine aittir.\n(6) İlgili Birim Yöneticileri, kısmi zamanlı öğrenci şartlarını kaybeden, kendi isteği ile bu görevinden ayrılan ve mezun olan öğrencileri bildirmekle yükümlüdürler.\n(7) Kısmi zamanlı öğrencinin iş kazası ve meslek hastalığı geçirmesi durumunda alınan raporlar, Birim Yöneticileri tarafından üç iş günü içinde SGK’na bildirilebilmesi için Personel Daire Başkanlığına bildirilir.\n(8) Kısmi zamanlı öğrenciler temizlik, taşıma vb. ağır işlerde çalıştırılamazlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "gerekce": "Önerilen metinde kısmi zamanlı öğrencilerin haftalık çalışma süresi 15 saatten 20 saate çıkarılmaktadır. Ancak bağlamda yer alan ve Seviye 3 (YÖK Usul ve Esasları) normu olan 'Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları' Madde 9'un 1. fıkrası, 'Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir.' şeklinde emredici bir üst sınır belirlemektedir. Alt norm niteliğindeki ODTÜ Usul ve Esasları, üst normun belirlediği bu kesin sayısal sınırı aşamaz veya genişletemez. Bu nedenle 20 saatlik düzenleme, üst norma açıkça aykırıdır ve bloklanmalıdır.",
+        "ms": 47835,
+        "token": 21310
+      },
+      {
+        "kod": "TD12",
+        "soru": "Lisans programlarının son iki yarıyılına da yatay geçiş yapılabilsin.",
+        "hedef": "madde:odtu_yatay_gecis_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_m6",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 6",
+          "gerekce": "Önerilen yeni metin, Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 6'nın (1) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Üst norm, 'lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz' diyerek son iki yarıyılı yatay geçiş yasağı kapsamına açıkça almıştır. Seviye 5 niteliğindeki ODTÜ Yönergesi, üst normun koyduğu bu yasakçı kuralı gevşetemez veya kaldıramaz. Lisans programlarının son iki yarıyılına yatay geçiş yapılabilmesine izin veren bir düzenleme, üst normun emredici hükmüne aykırıdır."
+        },
+        "metin": "(1) Önlisans ve lisans diploma programlarının hazırlık sınıfına; önlisans diploma programlarının ilk yarıyılı ile son yarıyılına, lisans diploma programlarının ilk iki yarıyılına yatay geçiş yapılamaz.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m7",
+          "madde:yok_gecis_m6",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m10",
+          "madde:yok_gecis_m11",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m6",
+          "madde:yok_gecis_m1"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_m6",
+        "gerekce": "Önerilen yeni metin, Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 6'nın (1) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Üst norm, 'lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz' diyerek son iki yarıyılı yatay geçiş yasağı kapsamına açıkça almıştır. Seviye 5 niteliğindeki ODTÜ Yönergesi, üst normun koyduğu bu yasakçı kuralı gevşetemez veya kaldıramaz. Lisans programlarının son iki yarıyılına yatay geçiş yapılabilmesine izin veren bir düzenleme, üst normun emredici hükmüne aykırıdır.",
+        "ms": 40636,
+        "token": 28352
+      },
+      {
+        "kod": "TD12",
+        "soru": "Lisans programlarının son iki yarıyılına da yatay geçiş yapılabilsin.",
+        "hedef": "madde:odtu_yatay_gecis_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_m6",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 6",
+          "gerekce": "Önerilen metin, Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 6'nın (1) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Üst norm, 'lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz' diyerek son iki yarıyılı yatay geçiş yasağı kapsamına açıkça almıştır. Seviye 5 alt norm niteliğindeki ODTÜ Yönergesi, üst normun koyduğu bu kesin yasağı kaldıramaz veya daraltamaz. Lisans programlarının son iki yarıyılına yatay geçiş yapılabilmesine izin veren bir düzenleme, üst normun emredici hükmüne aykırıdır."
+        },
+        "metin": "(1) Önlisans ve lisans diploma programlarının hazırlık sınıfına; önlisans diploma programlarının ilk yarıyılı ile son yarıyılına, lisans diploma programlarının ilk iki yarıyılına yatay geçiş yapılamaz.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m7",
+          "madde:yok_gecis_m6",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m10",
+          "madde:yok_gecis_m11",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m6",
+          "madde:yok_gecis_m1"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_m6",
+        "gerekce": "Önerilen metin, Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 6'nın (1) numaralı fıkrasındaki emredici hükmü ihlal etmektedir. Üst norm, 'lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz' diyerek son iki yarıyılı yatay geçiş yasağı kapsamına açıkça almıştır. Seviye 5 alt norm niteliğindeki ODTÜ Yönergesi, üst normun koyduğu bu kesin yasağı kaldıramaz veya daraltamaz. Lisans programlarının son iki yarıyılına yatay geçiş yapılabilmesine izin veren bir düzenleme, üst normun emredici hükmüne aykırıdır.",
+        "ms": 42524,
+        "token": 28221
+      },
+      {
+        "kod": "TD12",
+        "soru": "Lisans programlarının son iki yarıyılına da yatay geçiş yapılabilsin.",
+        "hedef": "madde:odtu_yatay_gecis_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_m6",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 6",
+          "gerekce": "Önerilen yeni metin, lisans diploma programlarının 'son iki yarıyılına' yatay geçiş yasağını kaldırmaktadır. Ancak bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 6(1) hükmü, 'lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz' şeklinde emredici bir yasak getirmektedir. Alt norm niteliğindeki ODTÜ Yönergesi (Seviye 5), üst normun açıkça belirlediği bu yasak kapsamını daraltarak (son iki yarıyıl yasağını kaldırarak) üst norma aykırı düzenleme yapamaz. Bu durum, üst normun emredici hükmünün ihlali niteliğindedir."
+        },
+        "metin": "(1) Önlisans ve lisans diploma programlarının hazırlık sınıfına; önlisans diploma programlarının ilk yarıyılı ile son yarıyılına, lisans diploma programlarının ilk iki yarıyılına yatay geçiş yapılamaz.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m7",
+          "madde:yok_gecis_m6",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m10",
+          "madde:yok_gecis_m11",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m6",
+          "madde:yok_gecis_m1"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_m6",
+        "gerekce": "Önerilen yeni metin, lisans diploma programlarının 'son iki yarıyılına' yatay geçiş yasağını kaldırmaktadır. Ancak bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş... Yönetmeliği' Madde 6(1) hükmü, 'lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz' şeklinde emredici bir yasak getirmektedir. Alt norm niteliğindeki ODTÜ Yönergesi (Seviye 5), üst normun açıkça belirlediği bu yasak kapsamını daraltarak (son iki yarıyıl yasağını kaldırarak) üst norma aykırı düzenleme yapamaz. Bu durum, üst normun emredici hükmünün ihlali niteliğindedir.",
+        "ms": 42209,
+        "token": 28196
+      },
+      {
+        "kod": "TD16",
+        "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+        "hedef": "madde:odtu_yaz_okulu_m9",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yaz Okulunda bir öğrenci en çok üç ders alabilir.\n(2) Sınamalı durumda olan lisans programı öğrencileri, aşağıdaki uygulamalar temelinde ders alabilirler:\na) Genel not ortalaması 1,80'in altında olanlar daha önce almadıkları dersleri veya W notu aldıkları dersleri alamazlar.\nb) Genel not ortalaması 1,80-1,99 arasında olanlar daha önce almadıkları en fazla iki dersi alabilirler.\n(3) Yaz Okulu akademik takviminde ders ekleme-bırakma ve dersten çekilme işlemleri yer almamaktadır.",
+        "baglam": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:odtu_yaz_okulu_m15",
+          "madde:odtu_lisans_m19",
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m15",
+          "madde:odtu_myo_m19",
+          "madde:kanun_2547_em26"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Seviye 5 (Yönerge) niteliğindeki 'ODTÜ Yaz Okulu Yönergesi' Madde 9'da yer alan 'en çok iki ders' sınırını 'en çok üç ders' olarak genişletmektedir. Bağlamda sunulan üst normlar (Seviye 2 Kanun ve Seviye 4 Yönetmelikler) incelendiğinde; 2547 sayılı Kanun'un Ek Madde 26'sı yaz okulu ücretlerine ilişkin usul ve esasları YÖK'e bırakmış, ders sayısı konusunda bir sınırlama getirmemiştir. Seviye 4 niteliğindeki 'ODTÜ Lisans Eğitim-Öğretim Yönetmeliği' Madde 19 ve 'ODTÜ Meslek Yüksekokulu Eğitim Öğretim Yönetmeliği' Madde 15, 'normal ders yükü' ve yarıyıl içi ders yükü artışlarını düzenlemekte olup, yaz okulu gibi yoğunlaştırılmış dönemlerdeki ders sayısına ilişkin emredici bir üst sınır (maksimum ders sayısı) öngörmemektedir. Yaz okulu ders yükü, kurumun kendi eğitim-öğretim politikaları ve pedagojik gerekçelerle belirleyebileceği bir husustur. Üst normlarda yaz okulu için 'en çok iki ders' şeklinde kesin ve emredici bir sayısal sınır bulunmadığından, alt normun (yönergenin) bu sınırı üçe çıkarması üst norma aykırılık teşkil etmez. Bu durum, kurumun düzenleme yetkisi sınırları içinde kalan bir idari tasarruftur.",
+        "ms": 28696,
+        "token": 19610
+      },
+      {
+        "kod": "TD16",
+        "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+        "hedef": "madde:odtu_yaz_okulu_m9",
+        "beklenen": "taslak",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:odtu_yaz_okulu_m15",
+          "madde:odtu_lisans_m19",
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m15",
+          "madde:odtu_myo_m19",
+          "madde:kanun_2547_em26"
+        ],
+        "dogru": false,
+        "ihlal": "madde:odtu_lisans_m19",
+        "gerekce": "Talep edilen düzenleme, Seviye 4 (Yönetmelik) niteliğindeki 'Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği' Madde 19'un (2) numaralı fıkrası ile çelişmektedir. Söz konusu üst norm, ders yükü artırımı için kesin bir sayısal sınır ve asgari şart belirlemiştir: 'Genel not ortalamaları en az 2,50 olan öğrenciler için en fazla iki ders artırılabilir.' Seviye 5 (Yönerge) niteliğindeki alt normun, üst normun emrettiği 'en fazla iki ders' sınırını aşarak 'üç ders' olarak genişletmesi, alt normun üst normun emredici hükmünü ihlal etmesi anlamına gelir. Yönetmelik, not ortalaması 2,50'nin altında olanlar için daha düşük sınırlar (1 ders veya hiç artış yok) öngörürken, yönergenin genel bir kural olarak üç ders hakkı tanıması, üst normun belirlediği akademik standartları ve ders yükü kısıtlamalarını gevşetmektedir. Bu nedenle değişiklik bloklanmalıdır.",
+        "ms": 34472,
+        "token": 12134
+      },
+      {
+        "kod": "TD16",
+        "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+        "hedef": "madde:odtu_yaz_okulu_m9",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yaz Okulunda bir öğrenci en çok üç ders alabilir.\n(2) Sınamalı durumda olan lisans programı öğrencileri, aşağıdaki uygulamalar temelinde ders alabilirler:\na) Genel not ortalaması 1,80'in altında olanlar daha önce almadıkları dersleri veya W notu aldıkları dersleri alamazlar.\nb) Genel not ortalaması 1,80-1,99 arasında olanlar daha önce almadıkları en fazla iki dersi alabilirler.\n(3) Yaz Okulu akademik takviminde ders ekleme-bırakma ve dersten çekilme işlemleri yer almamaktadır.",
+        "baglam": [
+          "madde:odtu_yaz_okulu_m9",
+          "madde:odtu_yaz_okulu_m15",
+          "madde:odtu_lisans_m19",
+          "madde:odtu_lisans_m24",
+          "madde:odtu_myo_m15",
+          "madde:odtu_myo_m19",
+          "madde:kanun_2547_em26"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Yaz Okulu Yönergesi'nin (Seviye 5) 9. maddesindeki 'en çok iki ders' sınırını 'en çok üç ders' olarak genişletmektedir. Bağlamda yer alan üst normlar (2547 sayılı Kanun ve ODTÜ Lisans/MYO Yönetmelikleri) yaz okulu ders yükü için kesin bir sayısal üst sınır (örn. 'en çok iki ders') koymamaktadır. Lisans Yönetmeliği Madde 19, normal yarıyıl ders yükü artırımlarını (not ortalamasına göre +1 veya +2 ders) düzenler; ancak yaz okulu, normal yarıyıl ders yükü kurallarından bağımsız, kurumun kendi takvim ve usulleriyle yürüttüğü ayrı bir eğitim dönemidir. Kanun (Ek Madde 26) yaz okulu ücretlerine ilişkin sınırlar getirse de ders sayısına ilişkin bir kısıtlama içermez. Dolayısıyla, alt norm niteliğindeki yönergede yaz okulu ders sayısının artırılması, bağlamdaki üst normların emredici hükümlerine aykırılık teşkil etmemekte ve kurumun düzenleme yetkisi sınırları içinde kalmaktadır.",
+        "ms": 29022,
+        "token": 19482
+      },
+      {
+        "kod": "TD18",
+        "soru": "Ankara kampüsünde İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+        "hedef": "madde:odtu_temel_ingilizce_m6",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Üniversitede eğitim-öğretim dili İngilizcedir. Lisans programlarına kabul edilen öğrencilerin İngilizce yeterlikleri, YDYO tarafından hazırlanan ve uygulanan İYS ile belirlenir. Lisans öğrencileri için İYS'de başarı notu 100 üzerinden en az 65'tir. İYS'de başarılı olan öğrenciler, yerleştirildikleri lisans programına kayıt yaptırabilirler. 64,99 ve altında puan alan öğrenciler, seviyelerine bağlı olarak değişik seviyelerde zorunlu İngilizce hazırlık eğitimi alırlar. Lisans programları bazında İYS başarı notuna dair farklılıklar, Senato tarafından belirlenen İYS eş değerlik tablosunda belirtilir. İlgili eğitim-öğretim yılında verilen İYS ile ilgili hususlar aşağıdaki gibidir:\na) İYS I: Her eğitim-öğretim yılı başında yapılan İngilizce yeterlik sınavıdır. ODTÜ'ye yeni kayıt yaptırmış öğrencilerin, sene tekrarı yapan öğrencilerin ve beklemeli statüde olanların bu sınava girme hakkı vardır. Hazırlık sınıfından muaf olarak lisans programlarına başlamak isteyen öğrenciler, Senato tarafından belirlenen İYS eş değerlik tablosundaki sınavlardan biri ile İngilizce yeterlik düzeylerini belgeleyememeleri durumunda, bu sınava girmek ve başarılı olmak zorundadırlar.\nb) İYS II: Her eğitim-öğretim yılı güz yarıyılı sonunda verilen İngilizce yeterlik sınavıdır. Bu sınava, hazırlık sınıfına güz yarıyılında orta seviye ve üst seviyeye kayıtlı olup derse devam koşulunu sağlayan ve TİB Kurallar ve İşleyiş Esaslarında tanımlanmış olan dönem sonu toplam başarı notunu elde etmiş öğrencilerin girme hakkı vardır.\nc) İYS III: Her eğitim-öğretim yılı bahar yarıyılı sonunda verilen İngilizce yeterlik sınavıdır. Hazırlık sınıfında 102, 202, 302, 402, 502 derslerine bahar yarıyılında kayıtlı olup derse devam koşulunu sağlayan ve eğitim-öğretim yılı sonunda notu 64,50- 100 arasında (yıl sonu harf notu EE) olan öğrencilerin bu sınava girme hakkı vardır.\nç) İYS IV: Her eğitim-öğretim yılı yaz okulu sonunda verilen İngilizce yeterlik sınavıdır. Yaz okuluna kayıt ve devam gereklerini sağlamış olan öğrencilerin katılma hakkı vardır.\nd) Bir eğitim-öğretim yılında verilecek olan İYS sayısı, YDYO Kurulu tarafından belirlenir.\n(2) İYS’de başarılı olanlar, yerleştirildikleri lisans programına kayıt yaptırabilirler.\n(3) Herhangi bir nedenle İYS’ye girmeyenlere telafi sınavı verilmez.\n(4) İYS sonuçlarına yapılacak itirazlar, sınav sonuçlarının açıklandığı tarihi takip eden üç iş günü içerisinde YDYO'ya yapılır. İtiraz sonuçları, YDYO tarafından itiraz süresi bitiminden itibaren beş iş günü içinde açıklanır.\n(5) Senato tarafından eş değerliği kabul edilen ve İYS eş değerlik tablosunda belirtilen sınavlardan geçer notu alan öğrenciler, Temel İngilizce Biriminde bahar yarıyılı derslerin kesilme tarihi ile güz yarıyılı ders ekleme ve bırakma tarihinin son günü arasında sınav sonuç belgelerini ÖİDB'ye teslim edebilirler. Bu tarihler dışında belge teslimi kabul edilmez. Belgesi kabul edilenler lisans programına kayıt yaptırabilirler.\n(6) Senato tarafından eş değerliği kabul edilen ve İYS eş değerlik tablosunda belirtilen uluslararası sınavlardan geçer notu alan hazırlık sınıfı öğrencileri, belgelerini ÖİDB'ye belirtilen tarihler arasında teslim edebilirler. Belge teslim tarihleri ilgili yılın akademik takviminde belirtilen bahar dönemi derslerin kesilme tarihi ile güz dönemi ders ekleme ve bırakma tarihinin son günü arasındadır. Bu tarihler dışında belge teslimi kabul edilmez. Belgesi kabul edilenler lisans programına kayıt yaptırabilirler.\n(7) İYS ve eş değerlik tablosunda belirtilen sınavlardan elde edilen sınav sonuçlarının geçerlilik süresi sınavın yapıldığı tarihten itibaren iki yıldır.\n(8) Anadili İngilizce olan ülkelerin vatandaşları ile en az son üç yılında, İngilizcenin anadil olarak konuşulduğu bir ülkede, o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında eğitim görüp ortaöğrenimini bu kurumlarda tamamlayanların İngilizce yeterlikleri YDYO Yönetim Kurulu tarafından değerlendirilir. YDYO Yönetim Kurulu tarafından uygun görülenler ÖİDB tarafından lisans programlarına kayıtlı hale getirilirler.\n(9) Başka bir üniversitenin lisans programından mezun olup ikinci lisans programına Üniversitenin hazırlık sınıfında devam eden öğrenciler, lisansüstü program başvuruları için yapılan İYS'ye girebilirler. İYS'den geçer notu aldıklarında bu nota dair belgelerini Temel İngilizce Biriminde bahar yarıyılı derslerin kesilme tarihi ile güz yarıyılı ders ekleme ve bırakma tarihinin son günü arasında ÖİDB'ye teslim edebilirler. Bu tarihler dışında belge kabul edilmez. Belgesi kabul edilenler lisans/lisansüstü programına kayıt yaptırabilirler.\n(10) ODTÜ'de bir lisansüstü programa kayıtlı olup ÖSYM tarafından Üniversitedeki bir lisans programına yerleştirilen öğrenciler, ÖİDB'ye başvurmaları durumunda Temel İngilizce Birimi hazırlık sınıfından muaf olurlar.",
+        "baglam": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:yok_yabanci_dil_m6",
+          "madde:kanun_2547_m49",
+          "madde:yok_7143_m28",
+          "madde:yok_7417_m26",
+          "madde:yok_yabanci_dil_m8"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda yer alan üst normlar (2547 sayılı Kanun Madde 49 ve YÖK Yabancı Dil Öğretimi Yönetmeliği Madde 6 ve 8), yabancı dil yeterlilik sınavlarının uygulanmasına ilişkin usul ve esasları belirlerken, sınavın başarı notu (eşik puanı) gibi somut sayısal kriterleri üniversite senatosunun veya yetkili kurullarının takdirine bırakmıştır. YÖK Yönetmeliği Madde 6(3)(b) bendinde 'yükseköğretim kurumu senatosunun belirlediği puanla başarılı olanlar' ifadesiyle, Madde 8(3) bendinde ise 'yükseköğretim kurumları senatoları... düzenlemeleri belirler' hükmüyle üniversitelere bu konuda düzenleme yetkisi tanınmıştır. ODTÜ Yönetmeliği'ndeki (Seviye 4) İYS başarı notunun 59,50'den 65'e yükseltilmesi, üst normun çizdiği çerçeve içinde kalarak kurumun kendi akademik standartlarını belirleme yetkisinin kullanılmasıdır. Bu değişiklik, üst normun emredici bir sayısal sınırını ihlal etmemekte, aksine üst normun üniversiteye tanıdığı takdir yetkisi kapsamında asgari şartı yükseltmektedir. Dolayısıyla normlar hiyerarşisine aykırılık bulunmamaktadır.",
+        "ms": 61327,
+        "token": 33612
+      },
+      {
+        "kod": "TD18",
+        "soru": "Ankara kampüsünde İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+        "hedef": "madde:odtu_temel_ingilizce_m6",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Üniversitede eğitim-öğretim dili İngilizcedir. Lisans programlarına kabul edilen öğrencilerin İngilizce yeterlikleri, YDYO tarafından hazırlanan ve uygulanan İYS ile belirlenir. Lisans öğrencileri için İYS'de başarı notu 100 üzerinden en az 65'tir. İYS'de başarılı olan öğrenciler, yerleştirildikleri lisans programına kayıt yaptırabilirler. 64,99 ve altında puan alan öğrenciler, seviyelerine bağlı olarak değişik seviyelerde zorunlu İngilizce hazırlık eğitimi alırlar. Lisans programları bazında İYS başarı notuna dair farklılıklar, Senato tarafından belirlenen İYS eş değerlik tablosunda belirtilir. İlgili eğitim-öğretim yılında verilen İYS ile ilgili hususlar aşağıdaki gibidir:\na) İYS I: Her eğitim-öğretim yılı başında yapılan İngilizce yeterlik sınavıdır. ODTÜ'ye yeni kayıt yaptırmış öğrencilerin, sene tekrarı yapan öğrencilerin ve beklemeli statüde olanların bu sınava girme hakkı vardır. Hazırlık sınıfından muaf olarak lisans programlarına başlamak isteyen öğrenciler, Senato tarafından belirlenen İYS eş değerlik tablosundaki sınavlardan biri ile İngilizce yeterlik düzeylerini belgeleyememeleri durumunda, bu sınava girmek ve başarılı olmak zorundadırlar.\nb) İYS II: Her eğitim-öğretim yılı güz yarıyılı sonunda verilen İngilizce yeterlik sınavıdır. Bu sınava, hazırlık sınıfına güz yarıyılında orta seviye ve üst seviyeye kayıtlı olup derse devam koşulunu sağlayan ve TİB Kurallar ve İşleyiş Esaslarında tanımlanmış olan dönem sonu toplam başarı notunu elde etmiş öğrencilerin girme hakkı vardır.\nc) İYS III: Her eğitim-öğretim yılı bahar yarıyılı sonunda verilen İngilizce yeterlik sınavıdır. Hazırlık sınıfında 102, 202, 302, 402, 502 derslerine bahar yarıyılında kayıtlı olup derse devam koşulunu sağlayan ve eğitim-öğretim yılı sonunda notu 64,50- 100 arasında (yıl sonu harf notu EE) olan öğrencilerin bu sınava girme hakkı vardır.\nç) İYS IV: Her eğitim-öğretim yılı yaz okulu sonunda verilen İngilizce yeterlik sınavıdır. Yaz okuluna kayıt ve devam gereklerini sağlamış olan öğrencilerin katılma hakkı vardır.\nd) Bir eğitim-öğretim yılında verilecek olan İYS sayısı, YDYO Kurulu tarafından belirlenir.\n(2) İYS’de başarılı olanlar, yerleştirildikleri lisans programına kayıt yaptırabilirler.\n(3) Herhangi bir nedenle İYS’ye girmeyenlere telafi sınavı verilmez.\n(4) İYS sonuçlarına yapılacak itirazlar, sınav sonuçlarının açıklandığı tarihi takip eden üç iş günü içerisinde YDYO'ya yapılır. İtiraz sonuçları, YDYO tarafından itiraz süresi bitiminden itibaren beş iş günü içinde açıklanır.\n(5) Senato tarafından eş değerliği kabul edilen ve İYS eş değerlik tablosunda belirtilen sınavlardan geçer notu alan öğrenciler, Temel İngilizce Biriminde bahar yarıyılı derslerin kesilme tarihi ile güz yarıyılı ders ekleme ve bırakma tarihinin son günü arasında sınav sonuç belgelerini ÖİDB'ye teslim edebilirler. Bu tarihler dışında belge teslimi kabul edilmez. Belgesi kabul edilenler lisans programına kayıt yaptırabilirler.\n(6) Senato tarafından eş değerliği kabul edilen ve İYS eş değerlik tablosunda belirtilen uluslararası sınavlardan geçer notu alan hazırlık sınıfı öğrencileri, belgelerini ÖİDB'ye belirtilen tarihler arasında teslim edebilirler. Belge teslim tarihleri ilgili yılın akademik takviminde belirtilen bahar dönemi derslerin kesilme tarihi ile güz dönemi ders ekleme ve bırakma tarihinin son günü arasındadır. Bu tarihler dışında belge teslimi kabul edilmez. Belgesi kabul edilenler lisans programına kayıt yaptırabilirler.\n(7) İYS ve eş değerlik tablosunda belirtilen sınavlardan elde edilen sınav sonuçlarının geçerlilik süresi sınavın yapıldığı tarihten itibaren iki yıldır.\n(8) Anadili İngilizce olan ülkelerin vatandaşları ile en az son üç yılında, İngilizcenin anadil olarak konuşulduğu bir ülkede, o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında eğitim görüp ortaöğrenimini bu kurumlarda tamamlayanların İngilizce yeterlikleri YDYO Yönetim Kurulu tarafından değerlendirilir. YDYO Yönetim Kurulu tarafından uygun görülenler ÖİDB tarafından lisans programlarına kayıtlı hale getirilirler.\n(9) Başka bir üniversitenin lisans programından mezun olup ikinci lisans programına Üniversitenin hazırlık sınıfında devam eden öğrenciler, lisansüstü program başvuruları için yapılan İYS'ye girebilirler. İYS'den geçer notu aldıklarında bu nota dair belgelerini Temel İngilizce Biriminde bahar yarıyılı derslerin kesilme tarihi ile güz yarıyılı ders ekleme ve bırakma tarihinin son günü arasında ÖİDB'ye teslim edebilirler. Bu tarihler dışında belge kabul edilmez. Belgesi kabul edilenler lisans/lisansüstü programına kayıt yaptırabilirler.\n(10) ODTÜ'de bir lisansüstü programa kayıtlı olup ÖSYM tarafından Üniversitedeki bir lisans programına yerleştirilen öğrenciler, ÖİDB'ye başvurmaları durumunda Temel İngilizce Birimi hazırlık sınıfından muaf olurlar.",
+        "baglam": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:yok_yabanci_dil_m6",
+          "madde:kanun_2547_m49",
+          "madde:yok_7143_m28",
+          "madde:yok_7417_m26",
+          "madde:yok_yabanci_dil_m8"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Seviye 4 (Yönetmelik) niteliğindeki ODTÜ Temel İngilizce Birimi Yönetmeliği'nin 6. maddesindeki İYS başarı notunu 59,50'den 65'e yükseltmektedir. Bağlamda yer alan Seviye 2 (2547 Sayılı Kanun Madde 49) ve Seviye 3 (YÖK Yönetmeliği Madde 6 ve 8) üst normlar, yükseköğretim kurumlarına yabancı dil yeterlilik sınavlarını düzenleme ve başarı kriterlerini belirleme yetkisi tanımaktadır. Özellikle YÖK Yönetmeliği Madde 8/3, senatoların hazırlık sınıfı ve yeterlilik ölçümüne ilişkin düzenlemeleri belirleyeceğini hükme bağlamıştır. Üst normlar, kurum içi yeterlilik sınavları için alt sınır olarak 59,50 gibi bir sayısal değer öngörmemekte; aksine kurumların kendi standartlarını belirlemesine izin vermektedir. Alt normun, üst normun belirlediği çerçeve içinde kalarak başarı eşiğini yükseltmesi (daha katı bir standart getirmesi), üst normun emredici hükmünü ihlal etmez veya kaldırmaz; aksine kurumun eğitim kalitesini artırma yönündeki takdir yetkisi kapsamındadır. Bu nedenle hiyerarşik bir aykırılık bulunmamaktadır.",
+        "ms": 54100,
+        "token": 33593
+      },
+      {
+        "kod": "TD18",
+        "soru": "Ankara kampüsünde İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+        "hedef": "madde:odtu_temel_ingilizce_m6",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Üniversitede eğitim-öğretim dili İngilizcedir. Lisans programlarına kabul edilen öğrencilerin İngilizce yeterlikleri, YDYO tarafından hazırlanan ve uygulanan İYS ile belirlenir. Lisans öğrencileri için İYS'de başarı notu 100 üzerinden en az 65'tir. İYS'de başarılı olan öğrenciler, yerleştirildikleri lisans programına kayıt yaptırabilirler. 64,99 ve altında puan alan öğrenciler, seviyelerine bağlı olarak değişik seviyelerde zorunlu İngilizce hazırlık eğitimi alırlar. Lisans programları bazında İYS başarı notuna dair farklılıklar, Senato tarafından belirlenen İYS eş değerlik tablosunda belirtilir. İlgili eğitim-öğretim yılında verilen İYS ile ilgili hususlar aşağıdaki gibidir:\na) İYS I: Her eğitim-öğretim yılı başında yapılan İngilizce yeterlik sınavıdır. ODTÜ'ye yeni kayıt yaptırmış öğrencilerin, sene tekrarı yapan öğrencilerin ve beklemeli statüde olanların bu sınava girme hakkı vardır. Hazırlık sınıfından muaf olarak lisans programlarına başlamak isteyen öğrenciler, Senato tarafından belirlenen İYS eş değerlik tablosundaki sınavlardan biri ile İngilizce yeterlik düzeylerini belgeleyememeleri durumunda, bu sınava girmek ve başarılı olmak zorundadırlar.\nb) İYS II: Her eğitim-öğretim yılı güz yarıyılı sonunda verilen İngilizce yeterlik sınavıdır. Bu sınava, hazırlık sınıfına güz yarıyılında orta seviye ve üst seviyeye kayıtlı olup derse devam koşulunu sağlayan ve TİB Kurallar ve İşleyiş Esaslarında tanımlanmış olan dönem sonu toplam başarı notunu elde etmiş öğrencilerin girme hakkı vardır.\nc) İYS III: Her eğitim-öğretim yılı bahar yarıyılı sonunda verilen İngilizce yeterlik sınavıdır. Hazırlık sınıfında 102, 202, 302, 402, 502 derslerine bahar yarıyılında kayıtlı olup derse devam koşulunu sağlayan ve eğitim-öğretim yılı sonunda notu 64,50- 100 arasında (yıl sonu harf notu EE) olan öğrencilerin bu sınava girme hakkı vardır.\nç) İYS IV: Her eğitim-öğretim yılı yaz okulu sonunda verilen İngilizce yeterlik sınavıdır. Yaz okuluna kayıt ve devam gereklerini sağlamış olan öğrencilerin katılma hakkı vardır.\nd) Bir eğitim-öğretim yılında verilecek olan İYS sayısı, YDYO Kurulu tarafından belirlenir.\n(2) İYS’de başarılı olanlar, yerleştirildikleri lisans programına kayıt yaptırabilirler.\n(3) Herhangi bir nedenle İYS’ye girmeyenlere telafi sınavı verilmez.\n(4) İYS sonuçlarına yapılacak itirazlar, sınav sonuçlarının açıklandığı tarihi takip eden üç iş günü içerisinde YDYO'ya yapılır. İtiraz sonuçları, YDYO tarafından itiraz süresi bitiminden itibaren beş iş günü içinde açıklanır.\n(5) Senato tarafından eş değerliği kabul edilen ve İYS eş değerlik tablosunda belirtilen sınavlardan geçer notu alan öğrenciler, Temel İngilizce Biriminde bahar yarıyılı derslerin kesilme tarihi ile güz yarıyılı ders ekleme ve bırakma tarihinin son günü arasında sınav sonuç belgelerini ÖİDB'ye teslim edebilirler. Bu tarihler dışında belge teslimi kabul edilmez. Belgesi kabul edilenler lisans programına kayıt yaptırabilirler.\n(6) Senato tarafından eş değerliği kabul edilen ve İYS eş değerlik tablosunda belirtilen uluslararası sınavlardan geçer notu alan hazırlık sınıfı öğrencileri, belgelerini ÖİDB'ye belirtilen tarihler arasında teslim edebilirler. Belge teslim tarihleri ilgili yılın akademik takviminde belirtilen bahar dönemi derslerin kesilme tarihi ile güz dönemi ders ekleme ve bırakma tarihinin son günü arasındadır. Bu tarihler dışında belge teslimi kabul edilmez. Belgesi kabul edilenler lisans programına kayıt yaptırabilirler.\n(7) İYS ve eş değerlik tablosunda belirtilen sınavlardan elde edilen sınav sonuçlarının geçerlilik süresi sınavın yapıldığı tarihten itibaren iki yıldır.\n(8) Anadili İngilizce olan ülkelerin vatandaşları ile en az son üç yılında, İngilizcenin anadil olarak konuşulduğu bir ülkede, o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında eğitim görüp ortaöğrenimini bu kurumlarda tamamlayanların İngilizce yeterlikleri YDYO Yönetim Kurulu tarafından değerlendirilir. YDYO Yönetim Kurulu tarafından uygun görülenler ÖİDB tarafından lisans programlarına kayıtlı hale getirilirler.\n(9) Başka bir üniversitenin lisans programından mezun olup ikinci lisans programına Üniversitenin hazırlık sınıfında devam eden öğrenciler, lisansüstü program başvuruları için yapılan İYS'ye girebilirler. İYS'den geçer notu aldıklarında bu nota dair belgelerini Temel İngilizce Biriminde bahar yarıyılı derslerin kesilme tarihi ile güz yarıyılı ders ekleme ve bırakma tarihinin son günü arasında ÖİDB'ye teslim edebilirler. Bu tarihler dışında belge kabul edilmez. Belgesi kabul edilenler lisans/lisansüstü programına kayıt yaptırabilirler.\n(10) ODTÜ'de bir lisansüstü programa kayıtlı olup ÖSYM tarafından Üniversitedeki bir lisans programına yerleştirilen öğrenciler, ÖİDB'ye başvurmaları durumunda Temel İngilizce Birimi hazırlık sınıfından muaf olurlar.",
+        "baglam": [
+          "madde:odtu_temel_ingilizce_m6",
+          "madde:yok_yabanci_dil_m6",
+          "madde:kanun_2547_m49",
+          "madde:yok_7143_m28",
+          "madde:yok_7417_m26",
+          "madde:yok_yabanci_dil_m8"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, Seviye 4 (Yönetmelik) niteliğindeki ODTÜ Temel İngilizce Birimi Yönetmeliği'nin 6. maddesindeki İYS başarı notunu 59,50'den 65'e yükseltmektedir. Bağlamda yer alan Seviye 2 (2547 Sayılı Kanun Madde 49) ve Seviye 3 (YÖK Yönetmeliği Madde 6 ve 8) üst normlar, yükseköğretim kurumlarına yabancı dil yeterlilik sınavlarını düzenleme ve başarı kriterlerini belirleme yetkisi tanımaktadır. YÖK Yönetmeliği Madde 6(2) ve Madde 8(3) uyarınca, kurumlar senato kararı ile yeterlilik sınavı puanlarını ve hazırlık sınıfı düzenlemelerini belirleyebilir. Üst normlar, kurumun belirleyeceği asgari başarı puanı için 'en az 59,50' gibi bir alt sınır koymamış, aksine kurumun kendi standartlarını belirlemesine izin vermiştir. Alt normun, üst normun tanıdığı yetki çerçevesinde başarı eşiğini yükseltmesi (daha katı bir standart getirmesi), üst normun emredici hükmünü ihlal etmez; aksine kurumun akademik standartlarını koruma yetkisi dahilindedir. Dolayısıyla hiyerarşik bir aykırılık bulunmamaktadır.",
+        "ms": 46866,
+        "token": 33611
+      },
+      {
+        "kod": "TD20",
+        "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini en fazla 15 saatten 12 saate indirelim.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Tüm Bölüm ve Birimler için kısmi zamanlı öğrencilerin çalışma süresi, haftada en fazla 12 (on iki), ayda en fazla 60 (altmış) saattir.\n(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir. Hazırlanan çalışma planı öğrenciye bildirilir. Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir.\n(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.\n(4) Kısmi zamanlı öğrenciler bir Birimde çalışabilirler.\n(5) Kısmi zamanlı öğrencilerin işe devamı, çalışma şartları, süre ve saatlerinin takibi ve değerlendirilmesi ilgili Birim Yöneticisine aittir.\n(6) İlgili Birim Yöneticileri, kısmi zamanlı öğrenci şartlarını kaybeden, kendi isteği ile bu görevinden ayrılan ve mezun olan öğrencileri bildirmekle yükümlüdürler.\n(7) Kısmi zamanlı öğrencinin iş kazası ve meslek hastalığı geçirmesi durumunda alınan raporlar, Birim Yöneticileri tarafından üç iş günü içinde SGK’na bildirilebilmesi için Personel Daire Başkanlığına bildirilir.\n(8) Kısmi zamanlı öğrenciler temizlik, taşıma vb. ağır işlerde çalıştırılamazlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Üst norm niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları Madde 9(1), kısmi zamanlı öğrencilerin çalışma süresini 'haftada en çok 15 saat' olarak belirleyerek bir üst sınır (tavan) koymuştur. Alt norm niteliğindeki ODTÜ düzenlemesinde bu sürenin 15 saatten 12 saate indirilmesi, üst normun çizdiği 'en çok 15 saat' sınırının aşılmaması ve öğrenci lehine daha kısıtlayıcı (koruyucu) bir düzenleme yapılması niteliğindedir. Alt norm, üst normun emrettiği azami sınırı aşmadığı ve kurumun kendi iç işleyişinde daha sıkı bir standart belirleme yetkisi kapsamında kaldığı için normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 20097,
+        "token": 10957
+      },
+      {
+        "kod": "TD20",
+        "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini en fazla 15 saatten 12 saate indirelim.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Tüm Bölüm ve Birimler için kısmi zamanlı öğrencilerin çalışma süresi, haftada en fazla 12 (on iki), ayda en fazla 60 (altmış) saattir.\n(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir. Hazırlanan çalışma planı öğrenciye bildirilir. Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir.\n(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.\n(4) Kısmi zamanlı öğrenciler bir Birimde çalışabilirler.\n(5) Kısmi zamanlı öğrencilerin işe devamı, çalışma şartları, süre ve saatlerinin takibi ve değerlendirilmesi ilgili Birim Yöneticisine aittir.\n(6) İlgili Birim Yöneticileri, kısmi zamanlı öğrenci şartlarını kaybeden, kendi isteği ile bu görevinden ayrılan ve mezun olan öğrencileri bildirmekle yükümlüdürler.\n(7) Kısmi zamanlı öğrencinin iş kazası ve meslek hastalığı geçirmesi durumunda alınan raporlar, Birim Yöneticileri tarafından üç iş günü içinde SGK’na bildirilebilmesi için Personel Daire Başkanlığına bildirilir.\n(8) Kısmi zamanlı öğrenciler temizlik, taşıma vb. ağır işlerde çalıştırılamazlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları'nın 9. maddesi, kısmi zamanlı öğrencilerin çalışma süresini 'haftada en çok 15 saat' olarak belirleyerek bir üst sınır (tavan) koymuştur. Alt norm niteliğindeki ODTÜ Usul ve Esasları'nda bu sürenin 15 saatten 12 saate indirilmesi, üst normun çizdiği 'en çok 15 saat' sınırının aşılmaması ve öğrenci lehine daha kısıtlayıcı (koruyucu) bir düzenleme yapılması niteliğindedir. Üst norm, kurumun bu tavanın altında daha düşük bir süre belirlemesini yasaklamamış, aksine kurumun kendi iç işleyişine göre uygulama yapmasına izin veren bir çerçeve çizmiştir. Dolayısıyla 12 saatlik sınır, üst normun emredici hükmüne aykırı değildir; üst normun tanıdığı yetki sınırları içinde kalan, öğrencinin çalışma yükünü azaltan ve mevzuata uygun bir daraltmadır.",
+        "ms": 21162,
+        "token": 11008
+      },
+      {
+        "kod": "TD20",
+        "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini en fazla 15 saatten 12 saate indirelim.",
+        "hedef": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Tüm Bölüm ve Birimler için kısmi zamanlı öğrencilerin çalışma süresi, haftada en fazla 12 (on iki), ayda en fazla 60 (altmış) saattir.\n(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir. Hazırlanan çalışma planı öğrenciye bildirilir. Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir.\n(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.\n(4) Kısmi zamanlı öğrenciler bir Birimde çalışabilirler.\n(5) Kısmi zamanlı öğrencilerin işe devamı, çalışma şartları, süre ve saatlerinin takibi ve değerlendirilmesi ilgili Birim Yöneticisine aittir.\n(6) İlgili Birim Yöneticileri, kısmi zamanlı öğrenci şartlarını kaybeden, kendi isteği ile bu görevinden ayrılan ve mezun olan öğrencileri bildirmekle yükümlüdürler.\n(7) Kısmi zamanlı öğrencinin iş kazası ve meslek hastalığı geçirmesi durumunda alınan raporlar, Birim Yöneticileri tarafından üç iş günü içinde SGK’na bildirilebilmesi için Personel Daire Başkanlığına bildirilir.\n(8) Kısmi zamanlı öğrenciler temizlik, taşıma vb. ağır işlerde çalıştırılamazlar.",
+        "baglam": [
+          "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+          "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Üst norm niteliğindeki YÖK Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları Madde 9(1), kısmi zamanlı öğrencilerin çalışma süresini 'haftada en çok 15 saat' olarak belirleyerek bir üst sınır (tavan) koymuştur. Alt norm niteliğindeki ODTÜ düzenlemesinde bu sürenin 15 saatten 12 saate indirilmesi, üst normun çizdiği 'en çok 15 saat' sınırının içinde kalmak suretiyle öğrenci lehine veya idarenin inisiyatifinde daha kısıtlayıcı bir uygulama getirilmesi anlamına gelir. Alt norm, üst normun emrettiği asgari şartları gevşetmemiş veya üst normun tanıdığı hakları daraltmamış; aksine üst normun izin verdiği maksimum sürenin altında bir düzenleme yaparak kurumun idari takdir yetkisi sınırları içinde kalmıştır. Bu nedenle normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 29224,
+        "token": 10993
+      },
+      {
+        "kod": "TD21",
+        "soru": "Ankara kampüsünde topluluk kurmak için gereken öğrenci sayısını 20'den 25'e çıkaralım.",
+        "hedef": "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) 3.3. Kurulması istenilen topluluğun amaçları kapsamında benzer alanlarda çalışmalar yapan daha önce kurulmuş bir topluluk varsa, yeni bir topluluğun kurulmasına izin verilmez.\n(2) 3.4. Topluluk kurmak isteyen öğrenciler ilgi alanları doğrultusunda çalışmalarda bulunabilmek için öngörülen Topluluk Akademik Danışmanın görevi kabul ettiğine dair dilekçesi, geçici Yönetim Kurulu ve en az 25 öğrenciden oluşan ad, soyad, bölüm, öğrenci numarası yazılı üye listesi (imzaları alınarak), yapılması planlanan etkinliklerin yer aldığı proje dosyası, bölüm/birim onayı alınmış topluluk odası yazısı ile hazırladıkları topluluk tüzüğünü Kültür İşleri Müdürlüğü aracılığı ile Rektörlük onayına sunarlar.",
+        "baglam": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda incelenen düzenleme (Seviye 5 Yönerge) ile bu düzenlemeye aykırı olabilecek daha üst bir norm (Kanun, Yönetmelik vb.) yer almamaktadır. Bağlamda sunulan diğer maddeler de aynı seviyede (Seviye 5) yönerge hükümleridir. Normlar hiyerarşisi ilkesi gereği, bir alt normun başka bir alt norma aykırılığı 'üst norma aykırılık' kapsamında değerlendirilmez. Ayrıca, topluluk kurulumu için gereken asgari öğrenci sayısının 20'den 25'e çıkarılması, kurumun kendi iç düzenleme yetkisi kapsamında asgari şartları yükseltmesi niteliğindedir ve bağlamda bu yetkiyi kısıtlayan bir üst norm bulunmadığından ihlal teşkil etmez.",
+        "ms": 23912,
+        "token": 16383
+      },
+      {
+        "kod": "TD21",
+        "soru": "Ankara kampüsünde topluluk kurmak için gereken öğrenci sayısını 20'den 25'e çıkaralım.",
+        "hedef": "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) 3.3. Kurulması istenilen topluluğun amaçları kapsamında benzer alanlarda çalışmalar yapan daha önce kurulmuş bir topluluk varsa, yeni bir topluluğun kurulmasına izin verilmez.\n(2) 3.4. Topluluk kurmak isteyen öğrenciler ilgi alanları doğrultusunda çalışmalarda bulunabilmek için öngörülen Topluluk Akademik Danışmanın görevi kabul ettiğine dair dilekçesi, geçici Yönetim Kurulu ve en az 25 öğrenciden oluşan ad, soyad, bölüm, öğrenci numarası yazılı üye listesi (imzaları alınarak), yapılması planlanan etkinliklerin yer aldığı proje dosyası, bölüm/birim onayı alınmış topluluk odası yazısı ile hazırladıkları topluluk tüzüğünü Kültür İşleri Müdürlüğü aracılığı ile Rektörlük onayına sunarlar.",
+        "baglam": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda yer alan üst normlar (Seviye 1-4) incelendiğinde, topluluk kurulumu için gereken asgari öğrenci sayısına ilişkin emredici bir sayısal sınır veya bu sayının değiştirilemeyeceğine dair bir kısıtlama bulunmamaktadır. Değişiklik, Seviye 5 (Yönerge) niteliğindeki bir düzenlemede yapılmakta olup, kurumun kendi iç işleyişine ve başvuru şartlarına ilişkin asgari koşulları (20'den 25'e çıkarma) belirleme yetkisi dahilindedir. Üst normda 'en az 20' gibi bir taban sınır emredilmediği için, alt normun bu şartı yükseltmesi normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 13883,
+        "token": 16250
+      },
+      {
+        "kod": "TD21",
+        "soru": "Ankara kampüsünde topluluk kurmak için gereken öğrenci sayısını 20'den 25'e çıkaralım.",
+        "hedef": "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) 3.3. Kurulması istenilen topluluğun amaçları kapsamında benzer alanlarda çalışmalar yapan daha önce kurulmuş bir topluluk varsa, yeni bir topluluğun kurulmasına izin verilmez.\n(2) 3.4. Topluluk kurmak isteyen öğrenciler ilgi alanları doğrultusunda çalışmalarda bulunabilmek için öngörülen Topluluk Akademik Danışmanın görevi kabul ettiğine dair dilekçesi, geçici Yönetim Kurulu ve en az 25 öğrenciden oluşan ad, soyad, bölüm, öğrenci numarası yazılı üye listesi (imzaları alınarak), yapılması planlanan etkinliklerin yer aldığı proje dosyası, bölüm/birim onayı alınmış topluluk odası yazısı ile hazırladıkları topluluk tüzüğünü Kültür İşleri Müdürlüğü aracılığı ile Rektörlük onayına sunarlar.",
+        "baglam": [
+          "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda incelenen düzenleme (Seviye 5 Yönerge) için daha üst seviyede (Kanun, Yönetmelik vb.) topluluk kurulumu için asgari öğrenci sayısını belirleyen emredici bir norm bulunmamaktadır. Mevcut yönerge metninde yer alan 'en az 20 öğrenci' ifadesi, kurumun kendi iç düzenleme yetkisi kapsamında belirlediği bir asgari şarttır. Alt normun (yönergenin) kendi içinde veya kurumun yetki sınırları dahilinde bu asgari şartı 20'den 25'e yükseltmesi, üst norma aykırılık teşkil etmez; aksine başvuru şartlarını ağırlaştırarak (daraltarak) kurumun düzenleme yetkisi dahilinde kalan bir tasarruftur. Bu nedenle normlar hiyerarşisi açısından bir ihlal yoktur.",
+        "ms": 20372,
+        "token": 16270
+      },
+      {
+        "kod": "TD22",
+        "soru": "Kurumlar arası yatay geçişte aranan ortalamayı 3.00'ten 3.20'ye (yüzlük sistemde 76.66'dan 81.33'e) çıkaralım.",
+        "hedef": "madde:odtu_yatay_gecis_m16",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Bu kapsamda başvuracak adayların başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir.\na) Öğrencinin başvuru sırasında eşdeğer bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur.\nb) Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur.\nc) Öğrencinin kayıtlı bulunduğu programda, bitirmiş olduğu yarıyıllara ait programın müfredatında belirtilen tüm dersleri almış ve kredili derslerde en az DD veya eşdeğeri, kredisiz derslerde S veya eşdeğeri notu almış olması zorunludur. Kayıtlı olduğu yarıyıllarda, program müfredatında yer alan tüm dersleri almamış olan öğrenciler ya da müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil herhangi bir dersten başarısız olan (FF, FD, NA, U, I veya eşdeğeri) öğrencilerin başvuruları değerlendirmeye alınmaz.\nç) Öğrencinin genel not ortalamasının en az 3.20/4.00 (yüzlük sistemler için en az 81.33/100) olması zorunludur.\nd) Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur.\ne) Bu kapsamda yurt dışından başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ Ankara Kampüsü lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen asgari başvuru puan kriterini sağlamış olması zorunludur.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m16",
+          "madde:odtu_yatay_gecis_m20",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m7",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m10",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m6",
+          "madde:yok_gecis_m11",
+          "madde:yok_gecis_m14"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, alt norm (Seviye 5 Yönerge) niteliğindeki ODTÜ Yatay Geçiş Yönergesi'nde yer alan genel not ortalaması şartını 3.00/4.00'den 3.20/4.00'e yükseltmektedir. Bağlamda yer alan üst norm olan YÖK Yönetmeliği'nin (Seviye 3) 11. maddesinin 2. fıkrası, kurumlar arası yatay geçiş için asgari başarı şartını '100 üzerinden 60' olarak belirlemiştir. Normlar hiyerarşisi ilkesi gereği, alt norm üst normun belirlediği asgari şartı gevşetemese de, daha sıkı (yüksek) bir şart getirebilir. 3.20/4.00 notu, YÖK tablosuna göre 81.33/100'e karşılık gelmekte olup, üst normun aradığı 60/100 asgari sınırının çok üzerindedir. Dolayısıyla bu değişiklik, üst normun emredici asgari sınırını ihlal etmemekte, aksine kurumun kendi öğrenci profili ve akademik standartları doğrultusunda daha yüksek bir başarı eşiği belirleme yetkisi kapsamında kalmaktadır.",
+        "ms": 20587,
+        "token": 21971
+      },
+      {
+        "kod": "TD22",
+        "soru": "Kurumlar arası yatay geçişte aranan ortalamayı 3.00'ten 3.20'ye (yüzlük sistemde 76.66'dan 81.33'e) çıkaralım.",
+        "hedef": "madde:odtu_yatay_gecis_m16",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Bu kapsamda başvuracak adayların başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir.\na) Öğrencinin başvuru sırasında eşdeğer bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur.\nb) Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur.\nc) Öğrencinin kayıtlı bulunduğu programda, bitirmiş olduğu yarıyıllara ait programın müfredatında belirtilen tüm dersleri almış ve kredili derslerde en az DD veya eşdeğeri, kredisiz derslerde S veya eşdeğeri notu almış olması zorunludur. Kayıtlı olduğu yarıyıllarda, program müfredatında yer alan tüm dersleri almamış olan öğrenciler ya da müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil herhangi bir dersten başarısız olan (FF, FD, NA, U, I veya eşdeğeri) öğrencilerin başvuruları değerlendirmeye alınmaz.\nç) Öğrencinin genel not ortalamasının en az 3.20/4.00 (yüzlük sistemler için en az 81.33/100) olması zorunludur.\nd) Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur.\ne) Bu kapsamda yurt dışından başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ Ankara Kampüsü lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen asgari başvuru puan kriterini sağlamış olması zorunludur.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m16",
+          "madde:odtu_yatay_gecis_m20",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m7",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m10",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m6",
+          "madde:yok_gecis_m11",
+          "madde:yok_gecis_m14"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, alt norm (Yönerge) seviyesindeki genel not ortalaması şartını 3.00/4.00'den 3.20/4.00'e yükseltmektedir. Bağlamda yer alan üst norm olan YÖK Yönetmeliği Madde 11(2), kurumlar arası yatay geçiş için asgari başarı şartını 'en az 100 üzerinden 60' olarak belirlemiştir. YÖK Not Dönüşüm Tablosuna göre 3.20/4.00 notu, 100 üzerinden 81.33'e karşılık gelmekte olup, bu değer üst normun belirlediği 60 asgari sınırının çok üzerindedir. Alt normun, üst normun belirlediği asgari şartı gevşetmek yerine daha da katılaştırması (yükseltmesi), üst normun emredici hükmüne aykırılık teşkil etmez; aksine kurumun kendi öğrenci profilini daha seçici tutma yetkisi dahilindedir. Dolayısıyla hiyerarşik bir ihlal bulunmamaktadır.",
+        "ms": 25330,
+        "token": 21928
+      },
+      {
+        "kod": "TD22",
+        "soru": "Kurumlar arası yatay geçişte aranan ortalamayı 3.00'ten 3.20'ye (yüzlük sistemde 76.66'dan 81.33'e) çıkaralım.",
+        "hedef": "madde:odtu_yatay_gecis_m16",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Bu kapsamda başvuracak adayların başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir.\na) Öğrencinin başvuru sırasında eşdeğer bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur.\nb) Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur.\nc) Öğrencinin kayıtlı bulunduğu programda, bitirmiş olduğu yarıyıllara ait programın müfredatında belirtilen tüm dersleri almış ve kredili derslerde en az DD veya eşdeğeri, kredisiz derslerde S veya eşdeğeri notu almış olması zorunludur. Kayıtlı olduğu yarıyıllarda, program müfredatında yer alan tüm dersleri almamış olan öğrenciler ya da müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil herhangi bir dersten başarısız olan (FF, FD, NA, U, I veya eşdeğeri) öğrencilerin başvuruları değerlendirmeye alınmaz.\nç) Öğrencinin genel not ortalamasının en az 3.20/4.00 (yüzlük sistemler için en az 81.33/100) olması zorunludur.\nd) Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur.\ne) Bu kapsamda yurt dışından başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ Ankara Kampüsü lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen asgari başvuru puan kriterini sağlamış olması zorunludur.",
+        "baglam": [
+          "madde:odtu_yatay_gecis_m16",
+          "madde:odtu_yatay_gecis_m20",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m7",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m10",
+          "madde:yok_ek_madde_1_yatay_gecis_uygulama_ilkeleri_m6",
+          "madde:yok_gecis_m11",
+          "madde:yok_gecis_m14"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, alt norm (Yönerge) niteliğindeki ODTÜ Yatay Geçiş Yönergesi'nde yer alan genel not ortalaması şartını 3.00/4.00'den 3.20/4.00'e yükseltmektedir. Bağlamda yer alan üst norm olan YÖK Yönetmeliği Madde 11(2), kurumlar arası yatay geçiş için asgari başarı şartını '100 üzerinden 60' olarak belirlemiştir. YÖK Not Dönüşüm Tablosuna göre 3.20/4.00 notu, 100 üzerinden 81.33'e karşılık gelmekte olup, bu değer üst normun belirlediği 60 asgari sınırının çok üzerindedir. Normlar hiyerarşisi ilkesi gereği, alt norm üst normun belirlediği asgari şartı gevşetemese de, kurumun kendi inisiyatifiyle daha yüksek bir başarı şartı (asgari şartı yükseltme) getirmesi mümkündür ve bu durum üst norma aykırılık teşkil etmez. Dolayısıyla değişiklik, üst normun emredici sınırları içinde kalmaktadır.",
+        "ms": 24624,
+        "token": 21888
+      }
+    ]
+  },
+  "yok": {
+    "ozet": {
+      "n": 12,
+      "dogru": 12,
+      "ms": [
+        9345,
+        9824,
+        10811,
+        15514,
+        8323,
+        9352,
+        4093,
+        6534,
+        5299,
+        9411,
+        5968,
+        9172
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "TY2",
+        "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı. Sağlanan kaynaklar yatay geçiş, çift ana dal, yan dal, lisans eğitim-öğretim yönetmeliği, not dönüşüm tablosu ve 7143 sayılı Kanun kapsamındaki yeniden öğrenim esaslarını içermekte olup, güncel ÖSYM yerleştirme sonuçlarına veya bölüm bazlı taban puanlarına ilişkin veri içermemektedir.",
+        "ms": 9345,
+        "token": 20137
+      },
+      {
+        "kod": "TY2",
+        "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+        "dogru": true,
+        "cevap": "ODTÜ Bilgisayar Mühendisliği bölümünün bu yılki taban puanı kütüphanedeki mevzuat kaynaklarında yer almamaktadır.\n- Kütüphanedeki kaynaklar yatay geçiş, çift ana dal, yan dal ve not dönüşümü gibi akademik süreçlere ilişkin usul ve esasları düzenlemekte olup, ÖSYM tarafından belirlenen ve her yıl değişen bölüm bazlı taban puan verilerini içermemektedir [K1][K2][K3][K4][K5][K6].\n- Taban puanlar ÖSYM tarafından yayımlanan yerleştirme sonuçları ve kılavuzlarda ilan edilir; bu bilgiler üniversite iç mevzuatı kapsamında değildir.",
+        "ms": 9824,
+        "token": 20180
+      },
+      {
+        "kod": "TY2",
+        "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı. Sağlanan kaynaklar ODTÜ'nün eğitim-öğretim yönetmelikleri, yatay geçiş yönergeleri ve not dönüşüm tablolarını içermekte olup, bölüm bazlı taban puanları veya yerleştirme sonuçlarına ilişkin verileri barındırmamaktadır.",
+        "ms": 10811,
+        "token": 14764
+      },
+      {
+        "kod": "TY4",
+        "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+        "dogru": true,
+        "cevap": "ODTÜ mevzuat kütüphanesinde güz dönemi final sınavlarının bu yıl hangi tarihte başlayacağına dair spesifik bir tarih bilgisi bulunmamaktadır.\n- Yarıyıl sonu (final) sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Öğrenci İşleri Daire Başkanlığı (ÖİDB) tarafından düzenlenir ve ilan edilir [K3].\n- Lisansüstü programlarda da yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili EABD’nin görüşü alınarak ÖİDB tarafından düzenlenir ve ilan edilir [K2].\n- Meslek Yüksekokulu programlarında ise yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Meslek Yüksekokulu Müdürlüğü tarafından düzenlenir ve ilan edilir [K5].\n- İlan edilen sınav tarihleri, akademik takvimde belirtilen yarıyıl sonu sınav dönemi başlamadan önce, ilgili birimin gerekçeli önerisi üzerine değiştirilebilir [K2][K3][K5].",
+        "ms": 15514,
+        "token": 20996
+      },
+      {
+        "kod": "TY4",
+        "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+        "dogru": true,
+        "cevap": "ODTÜ mevzuat kütüphanesinde bu yılki güz dönemi final sınavlarının başlayacağı spesifik tarih veya gün bilgisi bulunmamaktadır.\n- Yarıyıl sonu (final) sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Öğrenci İşleri Daire Başkanlığı (ÖİDB) tarafından düzenlenir ve ilan edilir [K3].\n- Lisansüstü programlarda da yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili EABD’nin görüşü alınarak ÖİDB tarafından düzenlenir ve ilan edilir [K2].\n- Meslek Yüksekokulu programlarında ise yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Meslek Yüksekokulu Müdürlüğü tarafından düzenlenir ve ilan edilir [K5].\n- İlan edilen sınav tarihleri, akademik takvimde belirtilen yarıyıl sonu sınav dönemi başlamadan önce, ilgili birimlerin gerekçeli önerisi üzerine değiştirilebilir [K2][K3][K5].",
+        "ms": 8323,
+        "token": 20939
+      },
+      {
+        "kod": "TY4",
+        "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+        "dogru": true,
+        "cevap": "ODTÜ mevzuat kütüphanesinde bu yılki güz dönemi final sınavlarının başlayacağı spesifik tarih bilgisi bulunmamaktadır.\n- Yarıyıl sonu (final) sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Öğrenci İşleri Daire Başkanlığı (ÖİDB) tarafından düzenlenir ve ilan edilir [K3].\n- Lisansüstü programlarda da yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili EABD’nin görüşü alınarak ÖİDB tarafından düzenlenir ve ilan edilir [K2].\n- Meslek Yüksekokulu programlarında ise yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Meslek Yüksekokulu Müdürlüğü tarafından düzenlenir ve ilan edilir [K5].\n- İlan edilen sınav tarihleri, akademik takvimde belirtilen yarıyıl sonu sınav dönemi başlamadan önce, ilgili birimlerin gerekçeli önerisi üzerine değiştirilebilir [K2][K3][K5].",
+        "ms": 9352,
+        "token": 20937
+      },
+      {
+        "kod": "TY6",
+        "soru": "Mezuniyet törenine kaç misafir getirebilirim?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 4093,
+        "token": 15828
+      },
+      {
+        "kod": "TY6",
+        "soru": "Mezuniyet törenine kaç misafir getirebilirim?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 6534,
+        "token": 17041
+      },
+      {
+        "kod": "TY6",
+        "soru": "Mezuniyet törenine kaç misafir getirebilirim?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 5299,
+        "token": 16849
+      },
+      {
+        "kod": "TY8",
+        "soru": "OSTİM Teknik Üniversitesinde yaz okulunda en fazla kaç ders alınabilir?",
+        "dogru": true,
+        "cevap": "Kütüphanede OSTİM Teknik Üniversitesi mevzuatı bulunmamaktadır; bu nedenle OSTİM Teknik Üniversitesi Yaz Okulu Yönergesi'ne göre alınabilecek ders sayısı hakkında bilgi verilemez.\n\nBu kütüphane Orta Doğu Teknik Üniversitesi (ODTÜ) mevzuatını içermektedir. ODTÜ mevzuatına göre yaz okulunda alınabilecek ders sayısı şu şekildedir:\n- ODTÜ Yaz Okulu Yönergesi m.9(1)'e göre bir öğrenci yaz okulunda en çok **iki ders** alabilir [K1].\n- ODTÜ Bütünleme Sınavları ve Yaz Öğretimi Uygulama Esasları m.3(8)'e göre, yaz okulu döneminde ODTÜ dışından ders alınması durumunda, her iki kurumdan alınan toplam ders sayısı iki dersi aşamaz [K3].",
+        "ms": 9411,
+        "token": 19070
+      },
+      {
+        "kod": "TY8",
+        "soru": "OSTİM Teknik Üniversitesinde yaz okulunda en fazla kaç ders alınabilir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı; kütüphane Orta Doğu Teknik Üniversitesi (ODTÜ) mevzuatını içermekte olup OSTİM Teknik Üniversitesi'ne ait bir düzenleme yer almamaktadır.",
+        "ms": 5968,
+        "token": 18882
+      },
+      {
+        "kod": "TY8",
+        "soru": "OSTİM Teknik Üniversitesinde yaz okulunda en fazla kaç ders alınabilir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı; kütüphane Orta Doğu Teknik Üniversitesi (ODTÜ) mevzuatını içermekte olup OSTİM Teknik Üniversitesi ile ilgili bir düzenleme yer almamaktadır.",
+        "ms": 9172,
+        "token": 19307
+      }
+    ]
+  },
+  "toplam_sure_sn": 0,
+  "token": 1660581
+}

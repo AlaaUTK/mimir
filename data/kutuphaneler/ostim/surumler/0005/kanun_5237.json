@@ -1,0 +1,1071 @@
+{
+ "mevzuat_id": "mevzuat:kanun_5237",
+ "ad": "5237 sayılı Türk Ceza Kanunu",
+ "kisa_ad": "5237 s. Türk Ceza Kanunu",
+ "madde_prefix": "kanun_5237",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "5237 Türk Ceza Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_5237_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Temel İlkeler ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Ceza Kanununun amacı",
+   "tam_metin": "(1) Ceza Kanununun amacı; kişi hak ve özgürlüklerini, kamu düzen ve güvenliğini, hukuk devletini, kamu sağlığını ve çevreyi, toplum barışını korumak, suç işlenmesini önlemektir. Kanunda, bu amacın gerçekleştirilmesi için ceza sorumluluğunun temel esasları ile suçlar, ceza ve güvenlik tedbirlerinin türleri düzenlenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ceza Kanununun amacı; kişi hak ve özgürlüklerini, kamu düzen ve güvenliğini, hukuk devletini, kamu sağlığını ve çevreyi, toplum barışını korumak, suç işlenmesini önlemektir. Kanunda, bu amacın gerçekleştirilmesi için ceza sorumluluğunun temel esasları ile suçlar, ceza ve güvenlik tedbirlerinin türleri düzenlenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Temel İlkeler ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Suçta ve cezada kanunîlik ilkesi",
+   "tam_metin": "(1) Kanunun açıkça suç saymadığı bir fiil için kimseye ceza verilemez ve güvenlik tedbiri uygulanamaz. Kanunda yazılı cezalardan ve güvenlik tedbirlerinden başka bir ceza ve güvenlik tedbirine hükmolunamaz.\n(2) İdarenin düzenleyici işlemleriyle suç ve ceza konulamaz.\n(3) Kanunların suç ve ceza içeren hükümlerinin uygulanmasında kıyas yapılamaz. Suç ve ceza içeren hükümler, kıyasa yol açacak biçimde geniş yorumlanamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanunun açıkça suç saymadığı bir fiil için kimseye ceza verilemez ve güvenlik tedbiri uygulanamaz. Kanunda yazılı cezalardan ve güvenlik tedbirlerinden başka bir ceza ve güvenlik tedbirine hükmolunamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İdarenin düzenleyici işlemleriyle suç ve ceza konulamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kanunların suç ve ceza içeren hükümlerinin uygulanmasında kıyas yapılamaz. Suç ve ceza içeren hükümler, kıyasa yol açacak biçimde geniş yorumlanamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m24",
+   "bolum": "İKİNCİ BÖLÜM - Ceza Sorumluluğunu Kaldıran veya Azaltan Nedenler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Kanunun hükmü ve amirin emri",
+   "tam_metin": "(1) Kanunun hükmünü yerine getiren kimseye ceza verilmez.\n(2) Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.\n(3) Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.\n(4) Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanunun hükmünü yerine getiren kimseye ceza verilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yetkili bir merciden verilip, yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan sorumlu olmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Konusu suç teşkil eden emir hiçbir surette yerine getirilemez. Aksi takdirde yerine getiren ile emri veren sorumlu olur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Emrin, hukuka uygunluğunun denetlenmesinin kanun tarafından engellendiği hallerde, yerine getirilmesinden emri veren sorumlu olur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m25",
+   "bolum": "İKİNCİ BÖLÜM - Ceza Sorumluluğunu Kaldıran veya Azaltan Nedenler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Meşru savunma ve zorunluluk hali",
+   "tam_metin": "(1) Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.\n(2) Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Gerek kendisine ve gerek başkasına ait bir hakka yönelmiş, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak olan haksız bir saldırıyı o anda hal ve koşullara göre saldırı ile orantılı biçimde defetmek zorunluluğu ile işlenen fiillerden dolayı faile ceza verilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Gerek kendisine gerek başkasına ait bir hakka yönelik olup, bilerek neden olmadığı ve başka suretle korunmak olanağı bulunmayan ağır ve muhakkak bir tehlikeden kurtulmak veya başkasını kurtarmak zorunluluğu ile ve tehlikenin ağırlığı ile konu ve kullanılan vasıta arasında orantı bulunmak koşulu ile işlenen fiillerden dolayı faile ceza verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m53",
+   "bolum": "İKİNCİ BÖLÜM - Güvenlik Tedbirleri",
+   "madde_no": "Madde 53",
+   "madde_basligi": "Belli hakları kullanmaktan yoksun bırakılma",
+   "tam_metin": "(1) Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;\na) Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,\nb) Seçme ve seçilme ehliyetinden (…),\nc) Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,\nd) Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,\ne) Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten, yoksun bırakılır.\n(2) Kişi, işlemiş bulunduğu suç dolayısıyla mahkûm olduğu hapis cezasının infazı tamamlanıncaya kadar bu hakları kullanamaz.\n(3) Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.\n(4) Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz.\n(5) Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.\n(6) Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kişi, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sürekli, süreli veya geçici bir kamu görevinin üstlenilmesinden; bu kapsamda, Türkiye Büyük Millet Meclisi üyeliğinden veya Devlet, il, belediye, köy veya bunların denetim ve gözetimi altında bulunan kurum ve kuruluşlarca verilen, atamaya veya seçime tabi bütün memuriyet ve hizmetlerde istihdam edilmekten,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Seçme ve seçilme ehliyetinden (…),"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Velayet hakkından; vesayet veya kayyımlığa ait bir hizmette bulunmaktan,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Vakıf, dernek, sendika, şirket, kooperatif ve siyasi parti tüzel kişiliklerinin yöneticisi veya denetçisi olmaktan,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bir kamu kurumunun veya kamu kurumu niteliğindeki meslek kuruluşunun iznine tabi bir meslek veya sanatı, kendi sorumluluğu altında serbest meslek erbabı veya tacir olarak icra etmekten, yoksun bırakılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kişi, işlemiş bulunduğu suç dolayısıyla mahkûm olduğu hapis cezasının infazı tamamlanıncaya kadar bu hakları kullanamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlünün kendi altsoyu üzerindeki velayet, vesayet ve kayyımlık yetkileri açısından yukarıdaki fıkralar hükümleri uygulanmaz. Mahkûm olduğu hapis cezası ertelenen veya denetimli serbestlik tedbiri uygulanarak cezası infaz edilen ya da koşullu salıverilen hükümlü hakkında birinci fıkranın (e) bendinde söz konusu edilen hak yoksunluğunun uygulanmamasına karar verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Birinci fıkrada sayılan hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla hapis cezasına mahkûmiyet halinde, ayrıca, cezanın infazından sonra işlemek üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Bu hak ve yetkilerden birinin kötüye kullanılması suretiyle işlenen suçlar dolayısıyla sadece adlî para cezasına mahkûmiyet halinde, hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilir. Hükmün kesinleşmesiyle icraya konan yasaklama ile ilgili süre, adlî para cezasının tamamen infazından itibaren işlemeye başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkûmiyet halinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebilir. Yasaklama ve geri alma hükmün kesinleşmesiyle yürürlüğe girer ve süre, cezanın tümüyle infazından itibaren işlemeye başlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m60",
+   "bolum": "İKİNCİ BÖLÜM - Güvenlik Tedbirleri",
+   "madde_no": "Madde 60",
+   "madde_basligi": "Tüzel kişiler hakkında güvenlik tedbirleri",
+   "tam_metin": "(1) Bir kamu kurumunun verdiği izne dayalı olarak faaliyette bulunan özel hukuk tüzel kişisinin organ veya temsilcilerinin iştirakiyle ve bu iznin verdiği yetkinin kötüye kullanılması suretiyle tüzel kişi yararına işlenen kasıtlı suçlardan mahkûmiyet halinde, iznin iptaline karar verilir.\n(2) Müsadere hükümleri, yararına işlenen suçlarda özel hukuk tüzel kişileri hakkında da uygulanır.\n(3) Yukarıdaki fıkralar hükümlerinin uygulanmasının işlenen fiile nazaran daha ağır sonuçlar ortaya çıkarabileceği durumlarda, hakim bu tedbirlere hükmetmeyebilir.\n(4) Bu madde hükümleri kanunun ayrıca belirttiği hallerde uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir kamu kurumunun verdiği izne dayalı olarak faaliyette bulunan özel hukuk tüzel kişisinin organ veya temsilcilerinin iştirakiyle ve bu iznin verdiği yetkinin kötüye kullanılması suretiyle tüzel kişi yararına işlenen kasıtlı suçlardan mahkûmiyet halinde, iznin iptaline karar verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müsadere hükümleri, yararına işlenen suçlarda özel hukuk tüzel kişileri hakkında da uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yukarıdaki fıkralar hükümlerinin uygulanmasının işlenen fiile nazaran daha ağır sonuçlar ortaya çıkarabileceği durumlarda, hakim bu tedbirlere hükmetmeyebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu madde hükümleri kanunun ayrıca belirttiği hallerde uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m81",
+   "bolum": "BİRİNCİ BÖLÜM - Hayata Karşı Suçlar",
+   "madde_no": "Madde 81",
+   "madde_basligi": "Kasten öldürme",
+   "tam_metin": "(1) Bir insanı kasten öldüren kişi, müebbet hapis cezası ile cezalandırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir insanı kasten öldüren kişi, müebbet hapis cezası ile cezalandırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m82",
+   "bolum": "BİRİNCİ BÖLÜM - Hayata Karşı Suçlar",
+   "madde_no": "Madde 82",
+   "madde_basligi": "Nitelikli haller",
+   "tam_metin": "(1) Kasten öldürme suçunun;\na) Tasarlayarak,\nb) Canavarca hisle veya eziyet çektirerek,\nc) Yangın, su baskını, tahrip, batırma veya bombalama ya da nükleer, biyolojik veya kimyasal silah kullanmak suretiyle,\nd) Üstsoy veya altsoydan birine ya da eş, boşandığı eş veya kardeşe karşı,\ne) Çocuğa ya da beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,\nf) (Değişik:12/5/2022-7406/2 md.) Kadına karşı,\ng) Kişinin yerine getirdiği kamu görevi nedeniyle,\nh) Bir suçu gizlemek, delillerini ortadan kaldırmak veya işlenmesini kolaylaştırmak ya da yakalanmamak amacıyla,\ni) (Ek:29/6/2005 - 5377/9 md.)Bir suçu işleyememekten dolayı duyduğu infialle,\nj) Kan gütme saikiyle,\nk) Töre saikiyle, İşlenmesi halinde, kişi ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kasten öldürme suçunun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tasarlayarak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Canavarca hisle veya eziyet çektirerek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yangın, su baskını, tahrip, batırma veya bombalama ya da nükleer, biyolojik veya kimyasal silah kullanmak suretiyle,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üstsoy veya altsoydan birine ya da eş, boşandığı eş veya kardeşe karşı,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Çocuğa ya da beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "(Değişik:12/5/2022-7406/2 md.) Kadına karşı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kişinin yerine getirdiği kamu görevi nedeniyle,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Bir suçu gizlemek, delillerini ortadan kaldırmak veya işlenmesini kolaylaştırmak ya da yakalanmamak amacıyla,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "(Ek:29/6/2005 - 5377/9 md.)Bir suçu işleyememekten dolayı duyduğu infialle,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Kan gütme saikiyle,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Töre saikiyle, İşlenmesi halinde, kişi ağırlaştırılmış müebbet hapis cezası ile cezalandırılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m83",
+   "bolum": "BİRİNCİ BÖLÜM - Hayata Karşı Suçlar",
+   "madde_no": "Madde 83",
+   "madde_basligi": "Kasten öldürmenin ihmali davranışla işlenmesi",
+   "tam_metin": "(1) Kişinin yükümlü olduğu belli bir icrai davranışı gerçekleştirmemesi dolayısıyla meydana gelen ölüm neticesinden sorumlu tutulabilmesi için, bu neticenin oluşumuna sebebiyet veren yükümlülük ihmalinin icrai davranışa eşdeğer olması gerekir.\n(2) İhmali ve icrai davranışın eşdeğer kabul edilebilmesi için, kişinin;\na) Belli bir icrai davranışta bulunmak hususunda kanuni düzenlemelerden veya sözleşmeden kaynaklanan bir yükümlülüğünün bulunması,\nb) Önceden gerçekleştirdiği davranışın başkalarının hayatı ile ilgili olarak tehlikeli bir durum oluşturması, gerekir.\n(3) Belli bir yükümlülüğün ihmali ile ölüme neden olan kişi hakkında, temel ceza olarak, ağırlaştırılmış müebbet hapis cezası yerine yirmi yıldan yirmibeş yıla kadar, müebbet hapis cezası yerine onbeş yıldan yirmi yıla kadar, diğer hallerde ise on yıldan onbeş yıla kadar hapis cezasına hükmolunabileceği gibi, cezada indirim de yapılmayabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kişinin yükümlü olduğu belli bir icrai davranışı gerçekleştirmemesi dolayısıyla meydana gelen ölüm neticesinden sorumlu tutulabilmesi için, bu neticenin oluşumuna sebebiyet veren yükümlülük ihmalinin icrai davranışa eşdeğer olması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İhmali ve icrai davranışın eşdeğer kabul edilebilmesi için, kişinin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Belli bir icrai davranışta bulunmak hususunda kanuni düzenlemelerden veya sözleşmeden kaynaklanan bir yükümlülüğünün bulunması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Önceden gerçekleştirdiği davranışın başkalarının hayatı ile ilgili olarak tehlikeli bir durum oluşturması, gerekir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Belli bir yükümlülüğün ihmali ile ölüme neden olan kişi hakkında, temel ceza olarak, ağırlaştırılmış müebbet hapis cezası yerine yirmi yıldan yirmibeş yıla kadar, müebbet hapis cezası yerine onbeş yıldan yirmi yıla kadar, diğer hallerde ise on yıldan onbeş yıla kadar hapis cezasına hükmolunabileceği gibi, cezada indirim de yapılmayabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m94",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İşkence ve Eziyet",
+   "madde_no": "Madde 94",
+   "madde_basligi": "İşkence",
+   "tam_metin": "(1) Bir kişiye karşı insan onuruyla bağdaşmayan ve bedensel veya ruhsal yönden acı çekmesine, algılama veya irade yeteneğinin etkilenmesine, aşağılanmasına yol açacak davranışları gerçekleştiren kamu görevlisi hakkında üç yıldan oniki yıla kadar hapis cezasına hükmolunur. (Ek cümle:12/5/2022-7406/4 md.) Suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı beş yıldan az olamaz.\n(2) Suçun;\na) Çocuğa, beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye ya da gebe kadına karşı,\nb) Avukata veya diğer kamu görevlisine karşı görevi dolayısıyla, İşlenmesi halinde, sekiz yıldan onbeş yıla kadar hapis cezasına hükmolunur.\n(3) Fiilin cinsel yönden taciz şeklinde gerçekleşmesi halinde, on yıldan onbeş yıla kadar hapis cezasına hükmolunur.\n(4) Bu suçun işlenişine iştirak eden diğer kişiler de kamu görevlisi gibi cezalandırılır.\n(5) Bu suçun ihmali davranışla işlenmesi halinde, verilecek cezada bu nedenle indirim yapılmaz.\n(6) (Ek: 11/4/2013-6459/9 md.) Bu suçtan dolayı zamanaşımı işlemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir kişiye karşı insan onuruyla bağdaşmayan ve bedensel veya ruhsal yönden acı çekmesine, algılama veya irade yeteneğinin etkilenmesine, aşağılanmasına yol açacak davranışları gerçekleştiren kamu görevlisi hakkında üç yıldan oniki yıla kadar hapis cezasına hükmolunur. (Ek cümle:12/5/2022-7406/4 md.) Suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı beş yıldan az olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Suçun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çocuğa, beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye ya da gebe kadına karşı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Avukata veya diğer kamu görevlisine karşı görevi dolayısıyla, İşlenmesi halinde, sekiz yıldan onbeş yıla kadar hapis cezasına hükmolunur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Fiilin cinsel yönden taciz şeklinde gerçekleşmesi halinde, on yıldan onbeş yıla kadar hapis cezasına hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu suçun işlenişine iştirak eden diğer kişiler de kamu görevlisi gibi cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu suçun ihmali davranışla işlenmesi halinde, verilecek cezada bu nedenle indirim yapılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "(Ek: 11/4/2013-6459/9 md.) Bu suçtan dolayı zamanaşımı işlemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m95",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İşkence ve Eziyet",
+   "madde_no": "Madde 95",
+   "madde_basligi": "Neticesi sebebiyle ağırlaşmış işkence",
+   "tam_metin": "(1) İşkence fiilleri, mağdurun;\na) Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,\nb) Konuşmasında sürekli zorluğa,\nc) Yüzünde sabit ize,\nd) Yaşamını tehlikeye sokan bir duruma,\ne) Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına, Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, yarı oranında artırılır.\n(2) İşkence fiilleri, mağdurun;\na) İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,\nb) Duyularından veya organlarından birinin işlevinin yitirilmesine,\nc) Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,\nd) Yüzünün sürekli değişikliğine,\ne) Gebe bir kadına karşı işlenip de çocuğunun düşmesine, Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, bir kat artırılır.\n(3) İşkence fiillerinin vücutta kemik kırılmasına neden olması halinde, kırığın hayat fonksiyonlarındaki etkisine göre sekiz yıldan onbeş yıla kadar hapis cezasına hükmolunur.\n(4) İşkence sonucunda ölüm meydana gelmişse, ağırlaştırılmış müebbet hapis cezasına hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşkence fiilleri, mağdurun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Duyularından veya organlarından birinin işlevinin sürekli zayıflamasına,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Konuşmasında sürekli zorluğa,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yüzünde sabit ize,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yaşamını tehlikeye sokan bir duruma,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Gebe bir kadına karşı işlenip de çocuğunun vaktinden önce doğmasına, Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, yarı oranında artırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşkence fiilleri, mağdurun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İyileşmesi olanağı bulunmayan bir hastalığa veya bitkisel hayata girmesine,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Duyularından veya organlarından birinin işlevinin yitirilmesine,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Konuşma ya da çocuk yapma yeteneklerinin kaybolmasına,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yüzünün sürekli değişikliğine,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Gebe bir kadına karşı işlenip de çocuğunun düşmesine, Neden olmuşsa, yukarıdaki maddeye göre belirlenen ceza, bir kat artırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İşkence fiillerinin vücutta kemik kırılmasına neden olması halinde, kırığın hayat fonksiyonlarındaki etkisine göre sekiz yıldan onbeş yıla kadar hapis cezasına hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşkence sonucunda ölüm meydana gelmişse, ağırlaştırılmış müebbet hapis cezasına hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m96",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İşkence ve Eziyet",
+   "madde_no": "Madde 96",
+   "madde_basligi": "Eziyet",
+   "tam_metin": "(1) Bir kimsenin eziyet çekmesine yol açacak davranışları gerçekleştiren kişi hakkında iki yıldan beş yıla kadar hapis cezasına hükmolunur. (Ek cümle:12/5/2022- 7406/5 md.) Suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı iki yıl altı aydan az olamaz.\n(2) Yukarıdaki fıkra kapsamına giren fiillerin;\na) Çocuğa, beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye ya da gebe kadına karşı,\nb) Üstsoy veya altsoya, babalık veya analığa ya da eşe veya boşandığı eşe karşı, İşlenmesi halinde, kişi hakkında üç yıldan sekiz yıla kadar hapis cezasına hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir kimsenin eziyet çekmesine yol açacak davranışları gerçekleştiren kişi hakkında iki yıldan beş yıla kadar hapis cezasına hükmolunur. (Ek cümle:12/5/2022- 7406/5 md.) Suçun kadına karşı işlenmesi hâlinde cezanın alt sınırı iki yıl altı aydan az olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yukarıdaki fıkra kapsamına giren fiillerin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çocuğa, beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye ya da gebe kadına karşı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üstsoy veya altsoya, babalık veya analığa ya da eşe veya boşandığı eşe karşı, İşlenmesi halinde, kişi hakkında üç yıldan sekiz yıla kadar hapis cezasına hükmolunur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m102",
+   "bolum": "ALTINCI BÖLÜM - Cinsel Dokunulmazlığa Karşı Suçlar",
+   "madde_no": "Madde 102",
+   "madde_basligi": "Cinsel saldırı",
+   "tam_metin": "(1) (Değişik: 18/6/2014-6545/58 md.) Cinsel davranışlarla bir kimsenin vücut dokunulmazlığını ihlâl eden kişi, mağdurun şikâyeti üzerine, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Cinsel davranışın sarkıntılık düzeyinde kalması hâlinde iki yıldan beş yıla kadar hapis cezası verilir.\n(2) Fiilin vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on iki yıldan az olmamak üzere hapis cezasına hükmolunur. Bu fiilin eşe karşı işlenmesi hâlinde, soruşturma ve kovuşturmanın yapılması mağdurun şikâyetine bağlıdır.\n(3) Suçun;\na) Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,\nb) Kamu görevinin, vesayet veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle,\nc) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş, evlat edinen veya evlatlık tarafından,\nd) Silahla veya birden fazla kişi tarafından birlikte,\ne) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilen cezalar yarı oranında artırılır.\n(4) Cinsel saldırı için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.\n(5) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 18/6/2014-6545/58 md.) Cinsel davranışlarla bir kimsenin vücut dokunulmazlığını ihlâl eden kişi, mağdurun şikâyeti üzerine, beş yıldan on yıla kadar hapis cezası ile cezalandırılır. Cinsel davranışın sarkıntılık düzeyinde kalması hâlinde iki yıldan beş yıla kadar hapis cezası verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fiilin vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on iki yıldan az olmamak üzere hapis cezasına hükmolunur. Bu fiilin eşe karşı işlenmesi hâlinde, soruşturma ve kovuşturmanın yapılması mağdurun şikâyetine bağlıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Suçun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Beden veya ruh bakımından kendisini savunamayacak durumda bulunan kişiye karşı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kamu görevinin, vesayet veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş, evlat edinen veya evlatlık tarafından,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Silahla veya birden fazla kişi tarafından birlikte,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilen cezalar yarı oranında artırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Cinsel saldırı için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m103",
+   "bolum": "ALTINCI BÖLÜM - Cinsel Dokunulmazlığa Karşı Suçlar",
+   "madde_no": "Madde 103",
+   "madde_basligi": "Çocukların cinsel istismarı",
+   "tam_metin": "(1) (Değişik: 18/6/2014-6545/59 md.) (Yeniden düzenlenen birinci ve ikinci cümle: 24/11/2016-6763/13 md.) Çocuğu cinsel yönden istismar eden kişi, sekiz yıldan on beş yıla kadar hapis cezası ile cezalandırılır. Cinsel istismarın sarkıntılık düzeyinde kalması hâlinde üç yıldan sekiz yıla kadar hapis cezasına hükmolunur. (Ek cümle: 24/11/2016-6763/13 md.) Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza, istismar durumunda on yıldan, sarkıntılık durumunda beş yıldan az olamaz. Sarkıntılık düzeyinde kalmış suçun failinin çocuk olması hâlinde soruşturma ve kovuşturma yapılması mağdurun, velisinin veya vasisinin şikâyetine bağlıdır. Cinsel istismar deyiminden;\na) On beş yaşını tamamlamamış veya tamamlamış olmakla birlikte fiilin hukuki anlam ve sonuçlarını algılama yeteneği gelişmemiş olan çocuklara karşı gerçekleştirilen her türlü cinsel davranış,\nb) Diğer çocuklara karşı sadece cebir, tehdit, hile veya iradeyi etkileyen başka bir nedene dayalı olarak gerçekleştirilen cinsel davranışlar, anlaşılır.\n(2) (Yeniden düzenleme: 24/11/2016-6763/13 md.) Cinsel istismarın vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on altı yıldan aşağı olmamak üzere hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza on sekiz yıldan az olamaz.\n(3) Suçun;\na) Birden fazla kişi tarafından birlikte,\nb) İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,\nc) Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş veya evlat edinen tarafından,\nd) Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya sağlık hizmeti veren ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,\ne) Kamu görevinin veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.\n(4) Cinsel istismarın, birinci fıkranın (a) bendindeki çocuklara karşı cebir veya tehditle ya da (b) bendindeki çocuklara karşı silah kullanmak suretiyle gerçekleştirilmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.\n(5) Cinsel istismar için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.\n(6) Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 18/6/2014-6545/59 md.) (Yeniden düzenlenen birinci ve ikinci cümle: 24/11/2016-6763/13 md.) Çocuğu cinsel yönden istismar eden kişi, sekiz yıldan on beş yıla kadar hapis cezası ile cezalandırılır. Cinsel istismarın sarkıntılık düzeyinde kalması hâlinde üç yıldan sekiz yıla kadar hapis cezasına hükmolunur. (Ek cümle: 24/11/2016-6763/13 md.) Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza, istismar durumunda on yıldan, sarkıntılık durumunda beş yıldan az olamaz. Sarkıntılık düzeyinde kalmış suçun failinin çocuk olması hâlinde soruşturma ve kovuşturma yapılması mağdurun, velisinin veya vasisinin şikâyetine bağlıdır. Cinsel istismar deyiminden;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "On beş yaşını tamamlamamış veya tamamlamış olmakla birlikte fiilin hukuki anlam ve sonuçlarını algılama yeteneği gelişmemiş olan çocuklara karşı gerçekleştirilen her türlü cinsel davranış,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Diğer çocuklara karşı sadece cebir, tehdit, hile veya iradeyi etkileyen başka bir nedene dayalı olarak gerçekleştirilen cinsel davranışlar, anlaşılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Yeniden düzenleme: 24/11/2016-6763/13 md.) Cinsel istismarın vücuda organ veya sair bir cisim sokulması suretiyle gerçekleştirilmesi durumunda, on altı yıldan aşağı olmamak üzere hapis cezasına hükmolunur. Mağdurun on iki yaşını tamamlamamış olması hâlinde verilecek ceza on sekiz yıldan az olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Suçun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Birden fazla kişi tarafından birlikte,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İnsanların toplu olarak bir arada yaşama zorunluluğunda bulunduğu ortamların sağladığı kolaylıktan faydalanmak suretiyle,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üçüncü derece dâhil kan veya kayın hısımlığı ilişkisi içinde bulunan bir kişiye karşı ya da üvey baba, üvey ana, üvey kardeş veya evlat edinen tarafından,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Vasi, eğitici, öğretici, bakıcı, koruyucu aile veya sağlık hizmeti veren ya da koruma, bakım veya gözetim yükümlülüğü bulunan kişiler tarafından,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kamu görevinin veya hizmet ilişkisinin sağladığı nüfuz kötüye kullanılmak suretiyle, işlenmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Cinsel istismarın, birinci fıkranın (a) bendindeki çocuklara karşı cebir veya tehditle ya da (b) bendindeki çocuklara karşı silah kullanmak suretiyle gerçekleştirilmesi hâlinde, yukarıdaki fıkralara göre verilecek ceza yarı oranında artırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Cinsel istismar için başvurulan cebir ve şiddetin kasten yaralama suçunun ağır neticelerine neden olması hâlinde, ayrıca kasten yaralama suçuna ilişkin hükümler uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Suç sonucu mağdurun bitkisel hayata girmesi veya ölümü hâlinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m135",
+   "bolum": "DOKUZUNCU BÖLÜM - Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar",
+   "madde_no": "Madde 135",
+   "madde_basligi": "Kişisel verilerin kaydedilmesi",
+   "tam_metin": "(1) Hukuka aykırı olarak kişisel verileri kaydeden kimseye bir yıldan üç yıla kadar hapis cezası verilir.\n(2) Kişisel verinin, kişilerin siyasi, felsefi veya dini görüşlerine, ırki kökenlerine; hukuka aykırı olarak ahlaki eğilimlerine, cinsel yaşamlarına, sağlık durumlarına veya sendikal bağlantılarına ilişkin olması durumunda birinci fıkra uyarınca verilecek ceza yarı oranında artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hukuka aykırı olarak kişisel verileri kaydeden kimseye bir yıldan üç yıla kadar hapis cezası verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kişisel verinin, kişilerin siyasi, felsefi veya dini görüşlerine, ırki kökenlerine; hukuka aykırı olarak ahlaki eğilimlerine, cinsel yaşamlarına, sağlık durumlarına veya sendikal bağlantılarına ilişkin olması durumunda birinci fıkra uyarınca verilecek ceza yarı oranında artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m136",
+   "bolum": "DOKUZUNCU BÖLÜM - Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar",
+   "madde_no": "Madde 136",
+   "madde_basligi": "Verileri hukuka aykırı olarak verme veya ele geçirme",
+   "tam_metin": "(1) Kişisel verileri, hukuka aykırı olarak bir başkasına veren, yayan veya ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.\n(2) (Ek:17/10/2019-7188/17 md.) Suçun konusunun, Ceza Muhakemesi Kanununun 236 ncı maddesinin beşinci ve altıncı fıkraları uyarınca kayda alınan beyan ve görüntüler olması durumunda verilecek ceza bir kat artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kişisel verileri, hukuka aykırı olarak bir başkasına veren, yayan veya ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek:17/10/2019-7188/17 md.) Suçun konusunun, Ceza Muhakemesi Kanununun 236 ncı maddesinin beşinci ve altıncı fıkraları uyarınca kayda alınan beyan ve görüntüler olması durumunda verilecek ceza bir kat artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m137",
+   "bolum": "DOKUZUNCU BÖLÜM - Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar",
+   "madde_no": "Madde 137",
+   "madde_basligi": "Nitelikli haller",
+   "tam_metin": "(1) Yukarıdaki maddelerde tanımlanan suçların;\na) Kamu görevlisi tarafından ve görevinin verdiği yetki kötüye kullanılmak suretiyle,\nb) Belli bir meslek ve sanatın sağladığı kolaylıktan yararlanmak suretiyle, İşlenmesi halinde, verilecek ceza yarı oranında artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yukarıdaki maddelerde tanımlanan suçların;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kamu görevlisi tarafından ve görevinin verdiği yetki kötüye kullanılmak suretiyle,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Belli bir meslek ve sanatın sağladığı kolaylıktan yararlanmak suretiyle, İşlenmesi halinde, verilecek ceza yarı oranında artırılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m138",
+   "bolum": "DOKUZUNCU BÖLÜM - Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar",
+   "madde_no": "Madde 138",
+   "madde_basligi": "Verileri yok etmeme",
+   "tam_metin": "(1) Kanunların belirlediği sürelerin geçmiş olmasına karşın verileri sistem içinde yok etmekle yükümlü olanlara görevlerini yerine getirmediklerinde bir yıldan iki yıla kadar hapis cezası verilir.\n(2) (Ek: 21/2/2014-6526/5 md.) Suçun konusunun Ceza Muhakemesi Kanunu hükümlerine göre ortadan kaldırılması veya yok edilmesi gereken veri olması hâlinde verilecek ceza bir kat artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanunların belirlediği sürelerin geçmiş olmasına karşın verileri sistem içinde yok etmekle yükümlü olanlara görevlerini yerine getirmediklerinde bir yıldan iki yıla kadar hapis cezası verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek: 21/2/2014-6526/5 md.) Suçun konusunun Ceza Muhakemesi Kanunu hükümlerine göre ortadan kaldırılması veya yok edilmesi gereken veri olması hâlinde verilecek ceza bir kat artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m139",
+   "bolum": "DOKUZUNCU BÖLÜM - Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar",
+   "madde_no": "Madde 139",
+   "madde_basligi": "Şikayet",
+   "tam_metin": "(1) Kişisel verilerin kaydedilmesi, verileri hukuka aykırı olarak verme veya ele geçirme ve verileri yok etmeme hariç, bu bölümde yer alan suçların soruşturulması ve kovuşturulması şikayete bağlıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kişisel verilerin kaydedilmesi, verileri hukuka aykırı olarak verme veya ele geçirme ve verileri yok etmeme hariç, bu bölümde yer alan suçların soruşturulması ve kovuşturulması şikayete bağlıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m140",
+   "bolum": "DOKUZUNCU BÖLÜM - Özel Hayata ve Hayatın Gizli Alanına Karşı Suçlar",
+   "madde_no": "Madde 140",
+   "madde_basligi": "Tüzel kişiler hakkında güvenlik tedbiri uygulanması",
+   "tam_metin": "(1) Yukarıdaki maddelerde tanımlanan suçların işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yukarıdaki maddelerde tanımlanan suçların işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m174",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Tehlike Yaratan Suçlar",
+   "madde_no": "Madde 174",
+   "madde_basligi": "Tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi",
+   "tam_metin": "(1) Yetkili makamlardan gerekli izni almaksızın, patlayıcı, yakıcı, aşındırıcı, yaralayıcı, boğucu, zehirleyici, sürekli hastalığa yol açıcı nükleer, radyoaktif, kimyasal, biyolojik maddeyi imal, ithal veya ihraç eden, ülke içinde bir yerden diğer bir yere nakleden, muhafaza eden, satan, satın alan veya işleyen kişi, dört yıldan sekiz yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Yetkili makamların izni olmaksızın, bu fıkra kapsamına giren maddeleri imal etmek, işlemek veya kullanmak amacıyla, gerekli olan malzeme ve teçhizatı ithal eden, ihraç eden, satışa arz eden, başkalarına veren, nakleden, depolayan, satın alan, kabul eden veya bulunduran kişi de aynı ceza ile cezalandırılır.\n(2) Bu fiillerin suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza bir kat artırılır.\n(3) Önemsiz tür ve miktarda patlayıcı maddeyi satın alan, kabul eden veya bulunduran kişi hakkında, kullanılış amacı gözetilerek, bir yıla kadar hapis cezasına hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yetkili makamlardan gerekli izni almaksızın, patlayıcı, yakıcı, aşındırıcı, yaralayıcı, boğucu, zehirleyici, sürekli hastalığa yol açıcı nükleer, radyoaktif, kimyasal, biyolojik maddeyi imal, ithal veya ihraç eden, ülke içinde bir yerden diğer bir yere nakleden, muhafaza eden, satan, satın alan veya işleyen kişi, dört yıldan sekiz yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır. Yetkili makamların izni olmaksızın, bu fıkra kapsamına giren maddeleri imal etmek, işlemek veya kullanmak amacıyla, gerekli olan malzeme ve teçhizatı ithal eden, ihraç eden, satışa arz eden, başkalarına veren, nakleden, depolayan, satın alan, kabul eden veya bulunduran kişi de aynı ceza ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu fiillerin suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi halinde, verilecek ceza bir kat artırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Önemsiz tür ve miktarda patlayıcı maddeyi satın alan, kabul eden veya bulunduran kişi hakkında, kullanılış amacı gözetilerek, bir yıla kadar hapis cezasına hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m188",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kamunun Sağlığına Karşı Suçlar",
+   "madde_no": "Madde 188",
+   "madde_basligi": "Uyuşturucu veya uyarıcı madde imal ve ticareti",
+   "tam_metin": "(1) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak imal, ithal veya ihraç eden kişi, yirmi yıldan otuz yıla kadar hapis ve ikibin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.\n(2) Uyuşturucu veya uyarıcı madde ihracı fiilinin diğer ülke açısından ithal olarak nitelendirilmesi dolayısıyla bu ülkede yapılan yargılama sonucunda hükmolunan cezanın infaz edilen kısmı, Türkiye'de uyuşturucu veya uyarıcı madde ihracı dolayısıyla yapılacak yargılama sonucunda hükmolunan cezadan mahsup edilir.\n(3) Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden, nakleden, depolayan, satın alan, kabul eden, bulunduran kişi, on yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır. (Ek cümle: 18/6/2014 – 6545/66 md.) Ancak, uyuşturucu veya uyarıcı madde verilen veya satılan kişinin çocuk olması hâlinde, veren veya satan kişiye verilecek hapis cezası on beş yıldan az olamaz.\n(4) (Değişik: 27/3/2015-6638/11 md.) a) Yukarıdaki fıkralarda belirtilen uyuşturucu veya uyarıcı maddelerin eroin, kokain, morfin, bazmorfin, sentetik kannabinoid ve türevleri, sentetik katinon ve türevleri, sentetik opioid ve türevleri veya amfetamin ve türevleri olması,\nb) Üçüncü fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi, hâlinde verilecek ceza yarı oranında artırılır.\n(5) (Değişik: 18/6/2014 – 6545/66 md.) Yukarıdaki fıkralarda gösterilen suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde, verilecek ceza bir kat artırılır.\n(6) Üretimi resmi makamların iznine veya satışı yetkili tabip tarafından düzenlenen reçeteye bağlı olan ve uyuşturucu veya uyarıcı madde etkisi doğuran her türlü madde açısından da yukarıdaki fıkralar hükümleri uygulanır. (Ek cümle: 29/6/2005 – 5377/22 md.) Ancak, verilecek ceza yarısına kadar indirilebilir.\n(7) Uyuşturucu veya uyarıcı etki doğurmamakla birlikte, uyuşturucu veya uyarıcı madde üretiminde kullanılan ve ithal veya imali resmi makamların iznine bağlı olan maddeyi ülkeye ithal eden, imal eden, satan, satın alan, sevk eden, nakleden, depolayan veya ihraç eden kişi, sekiz yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.\n(8) Bu maddede tanımlanan suçların tabip, diş tabibi, eczacı, kimyager, veteriner, sağlık memuru, laborant, ebe, hemşire, diş teknisyeni, hastabakıcı, sağlık hizmeti veren, kimyacılıkla veya ecza ticareti ile iştigal eden kişi tarafından işlenmesi halinde, verilecek ceza yarı oranında artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak imal, ithal veya ihraç eden kişi, yirmi yıldan otuz yıla kadar hapis ve ikibin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Uyuşturucu veya uyarıcı madde ihracı fiilinin diğer ülke açısından ithal olarak nitelendirilmesi dolayısıyla bu ülkede yapılan yargılama sonucunda hükmolunan cezanın infaz edilen kısmı, Türkiye'de uyuşturucu veya uyarıcı madde ihracı dolayısıyla yapılacak yargılama sonucunda hükmolunan cezadan mahsup edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Uyuşturucu veya uyarıcı maddeleri ruhsatsız veya ruhsata aykırı olarak ülke içinde satan, satışa arz eden, başkalarına veren, sevk eden, nakleden, depolayan, satın alan, kabul eden, bulunduran kişi, on yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır. (Ek cümle: 18/6/2014 – 6545/66 md.) Ancak, uyuşturucu veya uyarıcı madde verilen veya satılan kişinin çocuk olması hâlinde, veren veya satan kişiye verilecek hapis cezası on beş yıldan az olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Değişik: 27/3/2015-6638/11 md.) a) Yukarıdaki fıkralarda belirtilen uyuşturucu veya uyarıcı maddelerin eroin, kokain, morfin, bazmorfin, sentetik kannabinoid ve türevleri, sentetik katinon ve türevleri, sentetik opioid ve türevleri veya amfetamin ve türevleri olması,",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Üçüncü fıkradaki fiillerin; okul, yurt, hastane, kışla veya ibadethane gibi tedavi, eğitim, askerî ve sosyal amaçla toplu bulunulan bina ve tesisler ile bunların varsa çevre duvarı, tel örgü veya benzeri engel veya işaretlerle belirlenen sınırlarına iki yüz metreden yakın mesafe içindeki umumi veya umuma açık yerlerde işlenmesi, hâlinde verilecek ceza yarı oranında artırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Değişik: 18/6/2014 – 6545/66 md.) Yukarıdaki fıkralarda gösterilen suçların, üç veya daha fazla kişi tarafından birlikte işlenmesi hâlinde verilecek ceza yarı oranında, suç işlemek için teşkil edilmiş bir örgütün faaliyeti çerçevesinde işlenmesi hâlinde, verilecek ceza bir kat artırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Üretimi resmi makamların iznine veya satışı yetkili tabip tarafından düzenlenen reçeteye bağlı olan ve uyuşturucu veya uyarıcı madde etkisi doğuran her türlü madde açısından da yukarıdaki fıkralar hükümleri uygulanır. (Ek cümle: 29/6/2005 – 5377/22 md.) Ancak, verilecek ceza yarısına kadar indirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Uyuşturucu veya uyarıcı etki doğurmamakla birlikte, uyuşturucu veya uyarıcı madde üretiminde kullanılan ve ithal veya imali resmi makamların iznine bağlı olan maddeyi ülkeye ithal eden, imal eden, satan, satın alan, sevk eden, nakleden, depolayan veya ihraç eden kişi, sekiz yıldan az olmamak üzere hapis ve bin günden yirmibin güne kadar adlî para cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bu maddede tanımlanan suçların tabip, diş tabibi, eczacı, kimyager, veteriner, sağlık memuru, laborant, ebe, hemşire, diş teknisyeni, hastabakıcı, sağlık hizmeti veren, kimyacılıkla veya ecza ticareti ile iştigal eden kişi tarafından işlenmesi halinde, verilecek ceza yarı oranında artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m204",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kamu Güvenine Karşı Suçlar",
+   "madde_no": "Madde 204",
+   "madde_basligi": "Resmi belgede sahtecilik",
+   "tam_metin": "(1) Bir resmi belgeyi sahte olarak düzenleyen, gerçek bir resmi belgeyi başkalarını aldatacak şekilde değiştiren veya sahte resmi belgeyi kullanan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.\n(2) Görevi gereği düzenlemeye yetkili olduğu resmi bir belgeyi sahte olarak düzenleyen, gerçek bir belgeyi başkalarını aldatacak şekilde değiştiren, gerçeğe aykırı olarak belge düzenleyen veya sahte resmi belgeyi kullanan kamu görevlisi üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.\n(3) Resmi belgenin, kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli olan belge niteliğinde olması halinde, verilecek ceza yarısı oranında artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir resmi belgeyi sahte olarak düzenleyen, gerçek bir resmi belgeyi başkalarını aldatacak şekilde değiştiren veya sahte resmi belgeyi kullanan kişi, iki yıldan beş yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Görevi gereği düzenlemeye yetkili olduğu resmi bir belgeyi sahte olarak düzenleyen, gerçek bir belgeyi başkalarını aldatacak şekilde değiştiren, gerçeğe aykırı olarak belge düzenleyen veya sahte resmi belgeyi kullanan kamu görevlisi üç yıldan sekiz yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Resmi belgenin, kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli olan belge niteliğinde olması halinde, verilecek ceza yarısı oranında artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m243",
+   "bolum": "ONUNCU BÖLÜM - Bilişim Alanında Suçlar",
+   "madde_no": "Madde 243",
+   "madde_basligi": "Bilişim sistemine girme",
+   "tam_metin": "(1) Bir bilişim sisteminin bütününe veya bir kısmına, hukuka aykırı olarak giren veya orada kalmaya devam eden kimseye bir yıla kadar hapis veya adlî para cezası verilir.\n(2) Yukarıdaki fıkrada tanımlanan fiillerin bedeli karşılığı yararlanılabilen sistemler hakkında işlenmesi halinde, verilecek ceza yarı oranına kadar indirilir.\n(3) Bu fiil nedeniyle sistemin içerdiği veriler yok olur veya değişirse, altı aydan iki yıla kadar hapis cezasına hükmolunur.\n(4) (Ek: 24/3/2016-6698/30 md.) Bir bilişim sisteminin kendi içinde veya bilişim sistemleri arasında gerçekleşen veri nakillerini, sisteme girmeksizin teknik araçlarla hukuka aykırı olarak izleyen kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir bilişim sisteminin bütününe veya bir kısmına, hukuka aykırı olarak giren veya orada kalmaya devam eden kimseye bir yıla kadar hapis veya adlî para cezası verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yukarıdaki fıkrada tanımlanan fiillerin bedeli karşılığı yararlanılabilen sistemler hakkında işlenmesi halinde, verilecek ceza yarı oranına kadar indirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu fiil nedeniyle sistemin içerdiği veriler yok olur veya değişirse, altı aydan iki yıla kadar hapis cezasına hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Ek: 24/3/2016-6698/30 md.) Bir bilişim sisteminin kendi içinde veya bilişim sistemleri arasında gerçekleşen veri nakillerini, sisteme girmeksizin teknik araçlarla hukuka aykırı olarak izleyen kişi, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m244",
+   "bolum": "ONUNCU BÖLÜM - Bilişim Alanında Suçlar",
+   "madde_no": "Madde 244",
+   "madde_basligi": "Sistemi engelleme, bozma, verileri yok etme veya değiştirme",
+   "tam_metin": "(1) Bir bilişim sisteminin işleyişini engelleyen veya bozan kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.\n(2) Bir bilişim sistemindeki verileri bozan, yok eden, değiştiren veya erişilmez kılan, sisteme veri yerleştiren, var olan verileri başka bir yere gönderen kişi, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.\n(3) Bu fiillerin bir banka veya kredi kurumuna ya da bir kamu kurum veya kuruluşuna ait bilişim sistemi üzerinde işlenmesi halinde, verilecek ceza yarı oranında artırılır.\n(4) Yukarıdaki fıkralarda tanımlanan fiillerin işlenmesi suretiyle kişinin kendisinin veya başkasının yararına haksız bir çıkar sağlamasının başka bir suç oluşturmaması halinde, iki yıldan altı yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir bilişim sisteminin işleyişini engelleyen veya bozan kişi, bir yıldan beş yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir bilişim sistemindeki verileri bozan, yok eden, değiştiren veya erişilmez kılan, sisteme veri yerleştiren, var olan verileri başka bir yere gönderen kişi, altı aydan üç yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu fiillerin bir banka veya kredi kurumuna ya da bir kamu kurum veya kuruluşuna ait bilişim sistemi üzerinde işlenmesi halinde, verilecek ceza yarı oranında artırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yukarıdaki fıkralarda tanımlanan fiillerin işlenmesi suretiyle kişinin kendisinin veya başkasının yararına haksız bir çıkar sağlamasının başka bir suç oluşturmaması halinde, iki yıldan altı yıla kadar hapis ve beşbin güne kadar adlî para cezasına hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m245",
+   "bolum": "ONUNCU BÖLÜM - Bilişim Alanında Suçlar",
+   "madde_no": "Madde 245",
+   "madde_basligi": "Banka veya kredi kartlarının kötüye kullanılması",
+   "tam_metin": "(1) (Değişik: 29/6/2005 – 5377/27 md.) Başkasına ait bir banka veya kredi kartını, her ne suretle olursa olsun ele geçiren veya elinde bulunduran kimse, kart sahibinin veya kartın kendisine verilmesi gereken kişinin rızası olmaksızın bunu kullanarak veya kullandırtarak kendisine veya başkasına yarar sağlarsa, üç yıldan altı yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.\n(2) Başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üreten, satan, devreden, satın alan veya kabul eden kişi üç yıldan yedi yıla kadar hapis ve onbin güne kadar adlî para cezası ile cezalandırılır.\n(3) Sahte oluşturulan veya üzerinde sahtecilik yapılan bir banka veya kredi kartını kullanmak suretiyle kendisine veya başkasına yarar sağlayan kişi, fiil daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, dört yıldan sekiz yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.\n(4) Birinci fıkrada yer alan suçun;\na) Haklarında ayrılık kararı verilmemiş eşlerden birinin,\nb) Üstsoy veya altsoyunun veya bu derecede kayın hısımlarından birinin veya evlat edinen veya evlâtlığın,\nc) Aynı konutta beraber yaşayan kardeşlerden birinin, zararına olarak işlenmesi hâlinde, ilgili akraba hakkında cezaya hükmolunmaz.\n(5) (Ek: 6/12/2006 – 5560/11 md.) Birinci fıkra kapsamına giren fiillerle ilgili olarak bu Kanunun malvarlığına karşı suçlara ilişkin etkin pişmanlık hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 29/6/2005 – 5377/27 md.) Başkasına ait bir banka veya kredi kartını, her ne suretle olursa olsun ele geçiren veya elinde bulunduran kimse, kart sahibinin veya kartın kendisine verilmesi gereken kişinin rızası olmaksızın bunu kullanarak veya kullandırtarak kendisine veya başkasına yarar sağlarsa, üç yıldan altı yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başkalarına ait banka hesaplarıyla ilişkilendirilerek sahte banka veya kredi kartı üreten, satan, devreden, satın alan veya kabul eden kişi üç yıldan yedi yıla kadar hapis ve onbin güne kadar adlî para cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sahte oluşturulan veya üzerinde sahtecilik yapılan bir banka veya kredi kartını kullanmak suretiyle kendisine veya başkasına yarar sağlayan kişi, fiil daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, dört yıldan sekiz yıla kadar hapis ve beşbin güne kadar adlî para cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Birinci fıkrada yer alan suçun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Haklarında ayrılık kararı verilmemiş eşlerden birinin,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üstsoy veya altsoyunun veya bu derecede kayın hısımlarından birinin veya evlat edinen veya evlâtlığın,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Aynı konutta beraber yaşayan kardeşlerden birinin, zararına olarak işlenmesi hâlinde, ilgili akraba hakkında cezaya hükmolunmaz."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Ek: 6/12/2006 – 5560/11 md.) Birinci fıkra kapsamına giren fiillerle ilgili olarak bu Kanunun malvarlığına karşı suçlara ilişkin etkin pişmanlık hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m246",
+   "bolum": "ONUNCU BÖLÜM - Bilişim Alanında Suçlar",
+   "madde_no": "Madde 246",
+   "madde_basligi": "Tüzel kişiler hakkında güvenlik tedbiri uygulanması",
+   "tam_metin": "(1) Bu bölümde yer alan suçların işlenmesi suretiyle yararına haksız menfaat sağlanan tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur. DÖRDÜNCÜ KISIM Millete ve Devlete Karşı Suçlar ve Son Hükümler",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu bölümde yer alan suçların işlenmesi suretiyle yararına haksız menfaat sağlanan tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur. DÖRDÜNCÜ KISIM Millete ve Devlete Karşı Suçlar ve Son Hükümler",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m302",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Devletin Güvenliğine Karşı Suçlar",
+   "madde_no": "Madde 302",
+   "madde_basligi": "Devletin birliğini ve ülke bütünlüğünü bozmak",
+   "tam_metin": "(1) (Değişik: 29/6/2005 – 5377/36 md.) Devlet topraklarının tamamını veya bir kısmını yabancı bir devletin egemenliği altına koymaya veya Devletin bağımsızlığını zayıflatmaya veya birliğini bozmaya veya Devletin egemenliği altında bulunan topraklardan bir kısmını Devlet idaresinden ayırmaya yönelik bir fiil işleyen kimse, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.\n(2) Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.\n(3) Bu maddede tanımlanan suçların işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 29/6/2005 – 5377/36 md.) Devlet topraklarının tamamını veya bir kısmını yabancı bir devletin egemenliği altına koymaya veya Devletin bağımsızlığını zayıflatmaya veya birliğini bozmaya veya Devletin egemenliği altında bulunan topraklardan bir kısmını Devlet idaresinden ayırmaya yönelik bir fiil işleyen kimse, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu maddede tanımlanan suçların işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m309",
+   "bolum": "BEŞİNCİ BÖLÜM - Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar",
+   "madde_no": "Madde 309",
+   "madde_basligi": "Anayasayı ihlal",
+   "tam_metin": "(1) Cebir ve şiddet kullanarak, Türkiye Cumhuriyeti Anayasasının öngördüğü düzeni ortadan kaldırmaya veya bu düzen yerine başka bir düzen getirmeye veya bu düzenin fiilen uygulanmasını önlemeye teşebbüs edenler ağırlaştırılmış müebbet hapis cezası ile cezalandırılırlar.\n(2) Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.\n(3) Bu maddede tanımlanan suçların işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Cebir ve şiddet kullanarak, Türkiye Cumhuriyeti Anayasasının öngördüğü düzeni ortadan kaldırmaya veya bu düzen yerine başka bir düzen getirmeye veya bu düzenin fiilen uygulanmasını önlemeye teşebbüs edenler ağırlaştırılmış müebbet hapis cezası ile cezalandırılırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu maddede tanımlanan suçların işlenmesi dolayısıyla tüzel kişiler hakkında bunlara özgü güvenlik tedbirlerine hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m310",
+   "bolum": "BEŞİNCİ BÖLÜM - Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar",
+   "madde_no": "Madde 310",
+   "madde_basligi": "Cumhurbaşkanına suikast ve fiilî saldırı",
+   "tam_metin": "(1) Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.\n(2) Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Cumhurbaşkanına suikastte bulunan kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. Bu fiile teşebbüs edilmesi halinde de suç tamamlanmış gibi cezaya hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Cumhurbaşkanına karşı diğer fiili saldırılarda bulunan kimse hakkında, ilgili suça ilişkin ceza yarı oranında artırılarak hükmolunur. Ancak, bu suretle verilecek ceza beş yıldan az olamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m311",
+   "bolum": "BEŞİNCİ BÖLÜM - Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar",
+   "madde_no": "Madde 311",
+   "madde_basligi": "Yasama organına karşı suç",
+   "tam_metin": "(1) Cebir ve şiddet kullanarak Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya Türkiye Büyük Millet Meclisinin görevlerini kısmen veya tamamen yapmasını engellemeye teşebbüs edenler ağırlaştırılmış müebbet hapis cezasıyla cezalandırılırlar.\n(2) Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Cebir ve şiddet kullanarak Türkiye Büyük Millet Meclisini ortadan kaldırmaya veya Türkiye Büyük Millet Meclisinin görevlerini kısmen veya tamamen yapmasını engellemeye teşebbüs edenler ağırlaştırılmış müebbet hapis cezasıyla cezalandırılırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m312",
+   "bolum": "BEŞİNCİ BÖLÜM - Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar",
+   "madde_no": "Madde 312",
+   "madde_basligi": "Hükûmete karşı suç",
+   "tam_metin": "(1) Cebir ve şiddet kullanarak Türkiye Cumhuriyeti Hükûmetini ortadan kaldırmaya veya görevlerini yapmasını kısmen veya tamamen engellemeye teşebbüs eden kimseye ağırlaştırılmış müebbet hapis cezası verilir.\n(2) Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Cebir ve şiddet kullanarak Türkiye Cumhuriyeti Hükûmetini ortadan kaldırmaya veya görevlerini yapmasını kısmen veya tamamen engellemeye teşebbüs eden kimseye ağırlaştırılmış müebbet hapis cezası verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu suçun işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m313",
+   "bolum": "BEŞİNCİ BÖLÜM - Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar",
+   "madde_no": "Madde 313",
+   "madde_basligi": "Türkiye Cumhuriyeti Hükûmetine karşı silâhlı isyan",
+   "tam_metin": "(1) Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.\n(2) Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.\n(3) Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.\n(4) Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Halkı, Türkiye Cumhuriyeti Hükûmetine karşı silahlı bir isyana tahrik eden kimseye onbeş yıldan yirmi yıla kadar hapis cezası verilir. İsyan gerçekleştiğinde, tahrik eden kişi hakkında yirmi yıldan yirmibeş yıla kadar hapis cezasına hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Türkiye Cumhuriyeti Hükûmetine karşı silahlı isyanı idare eden kişi, ağırlaştırılmış müebbet hapis cezası ile cezalandırılır. İsyana katılan diğer kişilere altı yıldan on yıla kadar hapis cezası verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir ve ikinci fıkrada tanımlanan suçların, Devletin savaş halinde olmasının sağladığı kolaylıktan yararlanmak suretiyle işlenmesi halinde, ağırlaştırılmış müebbet hapis cezasına hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bir ve ikinci fıkrada tanımlanan suçların işlenmesi sırasında başka suçların işlenmesi halinde, ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m314",
+   "bolum": "BEŞİNCİ BÖLÜM - Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar",
+   "madde_no": "Madde 314",
+   "madde_basligi": "Silâhlı örgüt",
+   "tam_metin": "(1) Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçları işlemek amacıyla, silahlı örgüt kuran veya yöneten kişi, on yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.\n(2) Birinci fıkrada tanımlanan örgüte üye olanlara, beş yıldan on yıla kadar hapis cezası verilir.\n(3) (Ek:2/3/2024-7499/11 md.) (İptal fıkra: Anayasa Mahkemesinin 5/11/2024 Tarihli ve E.:2024/81, K.:2024/189 Sayılı Kararı ile)\n(4) Suç işlemek amacıyla örgüt kurma suçuna ilişkin diğer hükümler, bu suç açısından aynen uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kısmın dördüncü ve beşinci bölümlerinde yer alan suçları işlemek amacıyla, silahlı örgüt kuran veya yöneten kişi, on yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birinci fıkrada tanımlanan örgüte üye olanlara, beş yıldan on yıla kadar hapis cezası verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Ek:2/3/2024-7499/11 md.) (İptal fıkra: Anayasa Mahkemesinin 5/11/2024 Tarihli ve E.:2024/81, K.:2024/189 Sayılı Kararı ile)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Suç işlemek amacıyla örgüt kurma suçuna ilişkin diğer hükümler, bu suç açısından aynen uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5237_m315",
+   "bolum": "BEŞİNCİ BÖLÜM - Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar",
+   "madde_no": "Madde 315",
+   "madde_basligi": "Silâh sağlama",
+   "tam_metin": "(1) Yukarıdaki maddede tanımlanan örgütlerin faaliyetlerinde kullanılmak maksadıyla bunların amaçlarını bilerek, bu örgütlere üretmek, satın almak veya ülkeye sokmak suretiyle silah temin eden, nakleden veya depolayan kişi, on yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yukarıdaki maddede tanımlanan örgütlerin faaliyetlerinde kullanılmak maksadıyla bunların amaçlarını bilerek, bu örgütlere üretmek, satın almak veya ülkeye sokmak suretiyle silah temin eden, nakleden veya depolayan kişi, on yıldan onbeş yıla kadar hapis cezası ile cezalandırılır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "mevzuat_id": "mevzuat:merkezi_yonetim_harcama_belgeleri",
+ "ad": "Merkezî Yönetim Harcama Belgeleri Yönetmeliği",
+ "kisa_ad": "Merkezî Yönetim Harcama Belgeleri Yönetmeliği",
+ "madde_prefix": "merkezi_yonetim_harcama_belgeleri",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Merkezî Yönetim Harcama Belgeleri Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkezi_yonetim_harcama_belgeleri_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, merkezî yönetim kapsamındaki kamu idarelerinde malî işlemlerin gerçekleştirilmesi ve muhasebeleştirilmesi kapsamında, harcamalarda ödeme belgesine bağlanacak kanıtlayıcı belgeleri ve bunlardan bu Yönetmelikte düzenlenmesi gerekenlerin şekil ve türlerini belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, merkezî yönetim kapsamındaki kamu idarelerinde malî işlemlerin gerçekleştirilmesi ve muhasebeleştirilmesi kapsamında, harcamalarda ödeme belgesine bağlanacak kanıtlayıcı belgeleri ve bunlardan bu Yönetmelikte düzenlenmesi gerekenlerin şekil ve türlerini belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkezi_yonetim_harcama_belgeleri_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, merkezî yönetim kapsamındaki kamu idarelerinin ilgili mevzuatları çerçevesinde yapacakları harcamalarında ödeme belgesine bağlanacak kanıtlayıcı belgeleri ve bunlardan şekil ve türleri bu Yönetmelikte düzenlenmesi gerekenleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, merkezî yönetim kapsamındaki kamu idarelerinin ilgili mevzuatları çerçevesinde yapacakları harcamalarında ödeme belgesine bağlanacak kanıtlayıcı belgeleri ve bunlardan şekil ve türleri bu Yönetmelikte düzenlenmesi gerekenleri kapsar.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

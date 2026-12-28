@@ -1,0 +1,576 @@
+{
+ "mevzuat_id": "mevzuat:yillik_ucretli_izin_yonetmeligi",
+ "ad": "Yıllık Ücretli İzin Yönetmeliği",
+ "kisa_ad": "Yıllık Ücretli İzin Yönetmeliği",
+ "madde_prefix": "yillik_ucretli_izin_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Yıllık Ücretli İzin Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Dayanak",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, 4857 sayılı İş Kanununun 53 üncü maddesi uyarınca, işverenlerce işçilere verilecek yıllık ücretli izinlerin usul ve esaslarını belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, 4857 sayılı İş Kanununun 53 üncü maddesi uyarınca, işverenlerce işçilere verilecek yıllık ücretli izinlerin usul ve esaslarını belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Dayanak",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) 4857 sayılı İş Kanununa dayanılarak işverenler tarafından işçilere kullandırılacak yıllık ücretli izinler, aynı Kanunun 1 inci maddesi kapsamına giren işyerlerinde bu Yönetmelikte belirtilen usul ve esaslara göre yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4857 sayılı İş Kanununa dayanılarak işverenler tarafından işçilere kullandırılacak yıllık ücretli izinler, aynı Kanunun 1 inci maddesi kapsamına giren işyerlerinde bu Yönetmelikte belirtilen usul ve esaslara göre yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Dayanak",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 22/5/2003 tarihli ve 4857 sayılı İş Kanununun 60 ıncı maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 22/5/2003 tarihli ve 4857 sayılı İş Kanununun 60 ıncı maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m4",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Yıllık Ücretli İzine Hak Kazanma",
+   "tam_metin": "(1) İş Kanununun 53 üncü maddesinin birinci fıkrası ile 54 üncü maddesindeki esaslar ve 55 inci maddesindeki durumlar göz önünde tutularak her işçinin yıllık ücretli izne hak kazandığı tarih bu Yönetmeliğin 20 nci maddesinde sözü geçen yıllık ücretli izin kayıt belgesine yazılır.\n(2) Yıllık izin süresinin ve izne hak kazanmak için gerekli sürenin hesabında işçinin aynı işverene ait işyerlerinde çalıştığı süreler birleştirilir. Şu kadar ki, bir işverenin bu Kanun kapsamına giren işyerinde çalışmakta olan işçilerin aynı işverenin işyerlerinde bu Kanun kapsamına girmeksizin geçirmiş bulundukları süreler de hesaba katılır.\n(3) Aynı bakanlığa bağlı işyerleri ile aynı bakanlığa bağlı tüzel kişilerin işyerlerinde geçen süreler ve kamu iktisadi teşebbüsleri yahut özel kanun veya özel kanunla verilmiş yetkiye dayanılarak kurulan banka ve kuruluşlar veya bunlara bağlı işyerlerinde geçen süreler de, işçinin yıllık ücretli izin hakkının hesaplanmasında birleştirilerek göz önünde bulundurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İş Kanununun 53 üncü maddesinin birinci fıkrası ile 54 üncü maddesindeki esaslar ve 55 inci maddesindeki durumlar göz önünde tutularak her işçinin yıllık ücretli izne hak kazandığı tarih bu Yönetmeliğin 20 nci maddesinde sözü geçen yıllık ücretli izin kayıt belgesine yazılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yıllık izin süresinin ve izne hak kazanmak için gerekli sürenin hesabında işçinin aynı işverene ait işyerlerinde çalıştığı süreler birleştirilir. Şu kadar ki, bir işverenin bu Kanun kapsamına giren işyerinde çalışmakta olan işçilerin aynı işverenin işyerlerinde bu Kanun kapsamına girmeksizin geçirmiş bulundukları süreler de hesaba katılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aynı bakanlığa bağlı işyerleri ile aynı bakanlığa bağlı tüzel kişilerin işyerlerinde geçen süreler ve kamu iktisadi teşebbüsleri yahut özel kanun veya özel kanunla verilmiş yetkiye dayanılarak kurulan banka ve kuruluşlar veya bunlara bağlı işyerlerinde geçen süreler de, işçinin yıllık ücretli izin hakkının hesaplanmasında birleştirilerek göz önünde bulundurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İzin Kullanma Dönemleri",
+   "tam_metin": "(1) İşveren veya işveren vekilleri, bu Yönetmeliğin 15 inci maddesinde belirtilen izin kurulu veya 18 inci maddeye dayanılarak bunun yerine geçenlere danışmak suretiyle işyerinde yürütülen işlerin nitelik ve özelliklerine göre, yıllık ücretli izinlerin, her yılın belli bir döneminde veya dönemlerinde verileceğini tayin edebilir. Bunu işyerinde ilan eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren veya işveren vekilleri, bu Yönetmeliğin 15 inci maddesinde belirtilen izin kurulu veya 18 inci maddeye dayanılarak bunun yerine geçenlere danışmak suretiyle işyerinde yürütülen işlerin nitelik ve özelliklerine göre, yıllık ücretli izinlerin, her yılın belli bir döneminde veya dönemlerinde verileceğini tayin edebilir. Bunu işyerinde ilan eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yıllık Ücretli İznin Uygulanması",
+   "tam_metin": "(1) Yıllık ücretli izin işveren tarafından bölünemez.\n(2) Bu iznin 53 üncü maddede gösterilen süreler içinde işveren tarafından sürekli bir şekilde verilmesi zorunludur.\n(3) Ancak, 53 üncü maddede öngörülen izin süreleri, tarafların anlaşması ile bir bölümü on günden aşağı olmamak üzere (Değişik ibare:RG-18/8/2017- 30158) bölümler halinde kullanılabilir.\n(4) İşveren tarafından yıl içinde verilmiş bulunan diğer ücretli ve ücretsiz izinler veya dinlenme ve hastalık izinleri yıllık izne mahsup edilemez.\n(5) Yıllık ücretli izin günlerinin hesabında izin süresine rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz.\n(6) Yıllık ücretli izinleri işyerinin kurulu bulunduğu yerden başka bir yerde geçirecek olanlara istemde bulunmaları ve bu hususu belgelemeleri koşulu ile gidiş ve dönüşlerinde yolda geçecek süreleri karşılamak üzere işveren toplam dört güne kadar ücretsiz yol izni vermek zorundadır.\n(7) İşveren tarafından iş sözleşmesinin feshedilmesi halinde İş Kanununun 17 nci maddesinde belirtilen bildirim süresi ile 27 nci maddesi gereğince işçiye verilmesi zorunlu yeni iş arama izinleri, yıllık ücretli izin süreleri ile iç içe giremez.\n(8) İşveren, işyerinde çalışan işçilerin yıllık ücretli izinlerini gösterir izin kayıt belgesi tutmak zorundadır.\n(9) (Ek fıkra:RG-18/8/2017- 30158) Alt işveren işçilerinden, alt işvereni değiştiği hâlde aynı işyerinde çalışmaya devam edenlerin yıllık ücretli izin süresi, aynı işyerinde çalıştıkları süreler dikkate alınarak hesaplanır. Asıl işveren, alt işveren tarafından çalıştırılan işçilerin hak kazandıkları yıllık ücretli izin sürelerinin kullanılıp kullanılmadığını kontrol etmek ve ilgili yıl içinde kullanılmasını sağlamakla, alt işveren ise tutmak zorunda olduğu izin kayıt belgesinin bir örneğini asıl işverene vermekle yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yıllık ücretli izin işveren tarafından bölünemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu iznin 53 üncü maddede gösterilen süreler içinde işveren tarafından sürekli bir şekilde verilmesi zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ancak, 53 üncü maddede öngörülen izin süreleri, tarafların anlaşması ile bir bölümü on günden aşağı olmamak üzere (Değişik ibare:RG-18/8/2017- 30158) bölümler halinde kullanılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşveren tarafından yıl içinde verilmiş bulunan diğer ücretli ve ücretsiz izinler veya dinlenme ve hastalık izinleri yıllık izne mahsup edilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yıllık ücretli izin günlerinin hesabında izin süresine rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yıllık ücretli izinleri işyerinin kurulu bulunduğu yerden başka bir yerde geçirecek olanlara istemde bulunmaları ve bu hususu belgelemeleri koşulu ile gidiş ve dönüşlerinde yolda geçecek süreleri karşılamak üzere işveren toplam dört güne kadar ücretsiz yol izni vermek zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "İşveren tarafından iş sözleşmesinin feshedilmesi halinde İş Kanununun 17 nci maddesinde belirtilen bildirim süresi ile 27 nci maddesi gereğince işçiye verilmesi zorunlu yeni iş arama izinleri, yıllık ücretli izin süreleri ile iç içe giremez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "İşveren, işyerinde çalışan işçilerin yıllık ücretli izinlerini gösterir izin kayıt belgesi tutmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "(Ek fıkra:RG-18/8/2017- 30158) Alt işveren işçilerinden, alt işvereni değiştiği hâlde aynı işyerinde çalışmaya devam edenlerin yıllık ücretli izin süresi, aynı işyerinde çalıştıkları süreler dikkate alınarak hesaplanır. Asıl işveren, alt işveren tarafından çalıştırılan işçilerin hak kazandıkları yıllık ücretli izin sürelerinin kullanılıp kullanılmadığını kontrol etmek ve ilgili yıl içinde kullanılmasını sağlamakla, alt işveren ise tutmak zorunda olduğu izin kayıt belgesinin bir örneğini asıl işverene vermekle yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m7",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 7",
+   "madde_basligi": "İzin İsteğinin Zamanı",
+   "tam_metin": "(1) İşçi yukarıdaki maddelere göre hak ettiği yıllık ücretli iznini, kullanmak istediği zamandan en az bir ay önce işverene yazılı olarak bildirir.\n(2) İşveren veya işveren vekilleri, bu istekleri Yönetmeliğin 15 inci maddesinde sözü geçen izin kuruluna veya 18 inci maddesinde belirtilen kişilere bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşçi yukarıdaki maddelere göre hak ettiği yıllık ücretli iznini, kullanmak istediği zamandan en az bir ay önce işverene yazılı olarak bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşveren veya işveren vekilleri, bu istekleri Yönetmeliğin 15 inci maddesinde sözü geçen izin kuruluna veya 18 inci maddesinde belirtilen kişilere bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m8",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 8",
+   "madde_basligi": "İzin İsteği ve Verilmesi",
+   "tam_metin": "(1) İşçi yıllık izin isteminde, adını soyadını, varsa sicil numarasını, iznini hangi tarihler arasında kullanmak istediğini ve ücretsiz yol izni isteyip istemediğini yazar.\n(2) İzin kurulu veya işveren, işçinin istediği izin kullanma tarihi ile bağlı değildir. Ancak, izin sıra ve nöbetleşmesini göstermek üzere söz konusu kurulca düzenlenecek çizelgeler işçinin talebi ve iş durumu dikkate alınarak hazırlanır.\n(3) Aynı tarihe rastlayan izin isteklerinde; işyerindeki kıdem ve bir önceki yıl iznini kullandığı tarih dikkate alınarak öncelikler belirlenir.\n(4) Yol izni alanlar bu süreyi kullanmadan işe dönerlerse, işveren bunları anılan sürenin bitiminden önce işe başlatmayabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşçi yıllık izin isteminde, adını soyadını, varsa sicil numarasını, iznini hangi tarihler arasında kullanmak istediğini ve ücretsiz yol izni isteyip istemediğini yazar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İzin kurulu veya işveren, işçinin istediği izin kullanma tarihi ile bağlı değildir. Ancak, izin sıra ve nöbetleşmesini göstermek üzere söz konusu kurulca düzenlenecek çizelgeler işçinin talebi ve iş durumu dikkate alınarak hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aynı tarihe rastlayan izin isteklerinde; işyerindeki kıdem ve bir önceki yıl iznini kullandığı tarih dikkate alınarak öncelikler belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yol izni alanlar bu süreyi kullanmadan işe dönerlerse, işveren bunları anılan sürenin bitiminden önce işe başlatmayabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m9",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İzin Süresinin Tespiti",
+   "tam_metin": "(1) İşçinin izin süresi, iznini hak ettiği tarihteki hizmet süresine ve 4857 sayılı Kanunun 55 inci maddesine göre belirlenir.\n(2) İşyerinde işe başladığı günden itibaren deneme süresi de içinde olmak üzere en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir. Yıllık ücretli izin hakkından vazgeçilemez.\n(3) İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi;\na) Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden,\nb) Beş yıldan fazla onbeş yıldan az olanlara yirmi günden,\nc) Onbeş yıl (dahil) ve daha fazla olanlara yirmialtı günden, az olamaz. (Ek cümle:RG-18/8/2017- 30158) Yer altı işlerinde çalışan işçilerin yıllık ücretli izin süreleri dörder gün arttırılarak uygulanır.\n(4) Ancak, onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşçinin izin süresi, iznini hak ettiği tarihteki hizmet süresine ve 4857 sayılı Kanunun 55 inci maddesine göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşyerinde işe başladığı günden itibaren deneme süresi de içinde olmak üzere en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir. Yıllık ücretli izin hakkından vazgeçilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İşçilere verilecek yıllık ücretli izin süresi, hizmet süresi;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Beş yıldan fazla onbeş yıldan az olanlara yirmi günden,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Onbeş yıl (dahil) ve daha fazla olanlara yirmialtı günden, az olamaz. (Ek cümle:RG-18/8/2017- 30158) Yer altı işlerinde çalışan işçilerin yıllık ücretli izin süreleri dörder gün arttırılarak uygulanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ancak, onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m10",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Toplu İzin",
+   "tam_metin": "(1) İşveren veya işveren vekili Nisan ayı başı ile Ekim ayı sonu arasındaki süre içinde, işçilerin tümünü veya bir kısmını kapsayan toplu izin uygulayabilir.\n(2) Bu uygulamaya gidildiğinde, izin kurulu izin çizelgelerini, toplu izne çıkacak işçiler aynı zamanda izne başlayacak ve Kanunun 53 üncü maddesindeki izin sürelerine ve yol izni isteklerine göre her işçinin izin süresinin bitimini gösterecek biçimde düzenler ve ilan eder.\n(3) Toplu izin dönemleri, bu dönemlerde henüz yıllık ücretli izin hakkını kazanmayan işçileri de kapsayacak şekilde belirlenebilir. Şu kadar ki, ertesi yıl veya yıllarda bu toplu izin yönteminin uygulanmaması halinde, bu durumda olanların gelecek yıllık ücretli izne hak kazanacakları tarih, genel esaslara göre belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren veya işveren vekili Nisan ayı başı ile Ekim ayı sonu arasındaki süre içinde, işçilerin tümünü veya bir kısmını kapsayan toplu izin uygulayabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu uygulamaya gidildiğinde, izin kurulu izin çizelgelerini, toplu izne çıkacak işçiler aynı zamanda izne başlayacak ve Kanunun 53 üncü maddesindeki izin sürelerine ve yol izni isteklerine göre her işçinin izin süresinin bitimini gösterecek biçimde düzenler ve ilan eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Toplu izin dönemleri, bu dönemlerde henüz yıllık ücretli izin hakkını kazanmayan işçileri de kapsayacak şekilde belirlenebilir. Şu kadar ki, ertesi yıl veya yıllarda bu toplu izin yönteminin uygulanmaması halinde, bu durumda olanların gelecek yıllık ücretli izne hak kazanacakları tarih, genel esaslara göre belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m11",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Toplu İzin Uygulaması Dışında Tutulacak İşçiler",
+   "tam_metin": "(1) Toplu izin uygulanması halinde işveren veya işveren vekili, işyerinin korunması, işyerindeki araç, gereç, donatım veya makinelerin bakımı, hazırlanması, temizlenmesi veya güvenliğinin sağlanması gibi zorunlu durumlar için yeter sayıda işçiyi toplu izin dışında tutabilir.\n(2) Bu durumda olanların yıllık izinleri toplu izin döneminden önce veya sonra diledikleri tarihte verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Toplu izin uygulanması halinde işveren veya işveren vekili, işyerinin korunması, işyerindeki araç, gereç, donatım veya makinelerin bakımı, hazırlanması, temizlenmesi veya güvenliğinin sağlanması gibi zorunlu durumlar için yeter sayıda işçiyi toplu izin dışında tutabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu durumda olanların yıllık izinleri toplu izin döneminden önce veya sonra diledikleri tarihte verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m12",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Mevsimlik veya Kampanya İşlerinde Yıllık Ücretli İzin",
+   "tam_metin": "(1) İş Kanununun 53 üncü maddesinin üçüncü fıkrasında sözü geçen ve nitelikleri yönünden bir yıldan az süren mevsim veya kampanya işlerinin yürütüldüğü işyerlerinde devamlı olarak çalışan işçilerin yıllık ücretli izinleri hakkında bu Yönetmelik hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İş Kanununun 53 üncü maddesinin üçüncü fıkrasında sözü geçen ve nitelikleri yönünden bir yıldan az süren mevsim veya kampanya işlerinin yürütüldüğü işyerlerinde devamlı olarak çalışan işçilerin yıllık ücretli izinleri hakkında bu Yönetmelik hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m13",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Kısmi Süreli ve Çağrı Üzerine Çalışmalarda Yıllık Ücretli İzin",
+   "tam_metin": "(1) Kısmi süreli ya da çağrı üzerine iş sözleşmesi ile çalışanlar yıllık ücretli izin hakkından tam süreli çalışanlar gibi yararlanır ve farklı işleme tabi tutulamaz.\n(2) Kısmi süreli ya da çağrı üzerine iş sözleşmesi ile çalışanlar iş sözleşmeleri devam ettiği sürece her yıl için hak ettikleri izinleri, bir sonraki yıl izin süresi içine isabet eden kısmi süreli iş günlerinde çalışmayarak kullanır.\n(3) Yukarıdaki esaslara göre izine hak kazanan kısmi süreli ya da çağrı üzerine çalışan işçilerle tam süreli çalışan işçiler arasında yıllık izin süreleri ve izin ücretleri konularında bir ayrım yapılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kısmi süreli ya da çağrı üzerine iş sözleşmesi ile çalışanlar yıllık ücretli izin hakkından tam süreli çalışanlar gibi yararlanır ve farklı işleme tabi tutulamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kısmi süreli ya da çağrı üzerine iş sözleşmesi ile çalışanlar iş sözleşmeleri devam ettiği sürece her yıl için hak ettikleri izinleri, bir sonraki yıl izin süresi içine isabet eden kısmi süreli iş günlerinde çalışmayarak kullanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yukarıdaki esaslara göre izine hak kazanan kısmi süreli ya da çağrı üzerine çalışan işçilerle tam süreli çalışan işçiler arasında yıllık izin süreleri ve izin ücretleri konularında bir ayrım yapılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m14",
+   "bolum": "İKİNCİ BÖLÜM - İzin Hakkının Belirlenmesi ve Kullanımı",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Geçici İş İlişkisiyle Çalışan İşçilerin Yıllık Ücretli İzinleri",
+   "tam_metin": "(1) Geçici iş ilişkisi ile çalışan işçilerin yıllık ücretli izinleri hakkında, geçici iş sözleşmesinde aksi belirtilmediği takdirde, bu Yönetmelik hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Geçici iş ilişkisi ile çalışan işçilerin yıllık ücretli izinleri hakkında, geçici iş sözleşmesinde aksi belirtilmediği takdirde, bu Yönetmelik hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İzin Kurullarının Oluşumu, Toplantı Usulü, Görev ve Yetkileri",
+   "madde_no": "Madde 15",
+   "madde_basligi": "İzin Kurulunun Oluşumu",
+   "tam_metin": "(1) İşçi sayısı yüzden fazla olan işyerlerinde işveren veya işveren vekilini temsilen bir, işçileri temsilen iki kişi olmak üzere toplam üç kişiden oluşan izin kurulu kurulur.\n(2) Kurula işveren temsilcisi başkanlık eder. Kurulun başkanı dışında kalan işçi üyeleri ve yedekleri işyerinde varsa, işyeri sendika temsilcileri tarafından seçilir.\n(3) Sendika temsilcileri seçilmemiş işyerinde izin kurulunun işçi üyeleri ve yedekleri, o işyerindeki işçilerin yarıdan bir fazlasının katılacağı bir toplantıda açık oyla seçilir. İzin kurulu başkanı ile üye ve yedekleri işyerinde işveren tarafından ilan edilir. Asil üyelerin yokluğunda yedeklerin biri başkanın çağrısı üzerine toplantıya katılır.\n(4) Herhangi bir nedenle eksilen üye ve yedekler aynı şekilde tamamlanır. İzin kurulu üyelerinin seçimi iki yılda bir yapılır. Yeni izin kurulu üyeleri seçilinceye kadar eski kurul üyeleri görevine devam eder.\n(5) Bu Yönetmeliğin yürürlüğe girmesinden sonra yeni açılacak işyerlerinde seçim, işyerlerinin faaliyete geçtiği tarihi takip eden bir yıl içerisinde yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşçi sayısı yüzden fazla olan işyerlerinde işveren veya işveren vekilini temsilen bir, işçileri temsilen iki kişi olmak üzere toplam üç kişiden oluşan izin kurulu kurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurula işveren temsilcisi başkanlık eder. Kurulun başkanı dışında kalan işçi üyeleri ve yedekleri işyerinde varsa, işyeri sendika temsilcileri tarafından seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sendika temsilcileri seçilmemiş işyerinde izin kurulunun işçi üyeleri ve yedekleri, o işyerindeki işçilerin yarıdan bir fazlasının katılacağı bir toplantıda açık oyla seçilir. İzin kurulu başkanı ile üye ve yedekleri işyerinde işveren tarafından ilan edilir. Asil üyelerin yokluğunda yedeklerin biri başkanın çağrısı üzerine toplantıya katılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Herhangi bir nedenle eksilen üye ve yedekler aynı şekilde tamamlanır. İzin kurulu üyelerinin seçimi iki yılda bir yapılır. Yeni izin kurulu üyeleri seçilinceye kadar eski kurul üyeleri görevine devam eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu Yönetmeliğin yürürlüğe girmesinden sonra yeni açılacak işyerlerinde seçim, işyerlerinin faaliyete geçtiği tarihi takip eden bir yıl içerisinde yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İzin Kurullarının Oluşumu, Toplantı Usulü, Görev ve Yetkileri",
+   "madde_no": "Madde 16",
+   "madde_basligi": "İzin Kurulunun Görev ve Yetkileri",
+   "tam_metin": "(1) İzin kurulunun görev ve yetkileri şunlardır:\na) İşçiler tarafından verilip işveren veya işveren vekili tarafından izin kuruluna iletilen izin isteklerine göre hazırlayacağı izin çizelgelerini işverenin onayına sunmak,\nb) İzin çizelgelerini; işçilerin kıdemlerini, izni belirli bir dönemde kullanmak bakımından içinde bulundukları zorunluluk veya engellerini, işin aksamadan yürütülmesini ve işçi sayısını göz önünde bulundurarak hazırlamak,\nc) İşçilerin yıllık izin hakları ile ilgili dilek ve şikayetlerini inceleyerek sonucunu işverene ve ilgili işçiye bildirmek,\nd) Her yıl ücretli izinlerin daha yararlı geçirilebilmesi için kamplar ve geziler düzenlemek, bu konuda alınması mümkün olan tedbirleri araştırmak ve işverene tekliflerde bulunmak.\n(2) İzin kurulunun çalışmaları için gerekli yer, eleman, araç ve gereçler işveren tarafından sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İzin kurulunun görev ve yetkileri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İşçiler tarafından verilip işveren veya işveren vekili tarafından izin kuruluna iletilen izin isteklerine göre hazırlayacağı izin çizelgelerini işverenin onayına sunmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İzin çizelgelerini; işçilerin kıdemlerini, izni belirli bir dönemde kullanmak bakımından içinde bulundukları zorunluluk veya engellerini, işin aksamadan yürütülmesini ve işçi sayısını göz önünde bulundurarak hazırlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşçilerin yıllık izin hakları ile ilgili dilek ve şikayetlerini inceleyerek sonucunu işverene ve ilgili işçiye bildirmek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Her yıl ücretli izinlerin daha yararlı geçirilebilmesi için kamplar ve geziler düzenlemek, bu konuda alınması mümkün olan tedbirleri araştırmak ve işverene tekliflerde bulunmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İzin kurulunun çalışmaları için gerekli yer, eleman, araç ve gereçler işveren tarafından sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İzin Kurullarının Oluşumu, Toplantı Usulü, Görev ve Yetkileri",
+   "madde_no": "Madde 17",
+   "madde_basligi": "İzin Kurulunun Toplantıları",
+   "tam_metin": "(1) İzin kurulu kendisine yüklenen görevleri yerine getirmek üzere yıllık izin çizelgelerinin hazırlanması sırasında ve gerektikçe başkanın çağrısı ile iş saatleri içerisinde toplanır. Toplantılarda alınan kararlar ve yapılan işler izin kurulu karar defterine yazılarak imzalanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İzin kurulu kendisine yüklenen görevleri yerine getirmek üzere yıllık izin çizelgelerinin hazırlanması sırasında ve gerektikçe başkanın çağrısı ile iş saatleri içerisinde toplanır. Toplantılarda alınan kararlar ve yapılan işler izin kurulu karar defterine yazılarak imzalanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m18",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İzin Kurullarının Oluşumu, Toplantı Usulü, Görev ve Yetkileri",
+   "madde_no": "Madde 18",
+   "madde_basligi": "İzin Kurulu Bulunması Zorunlu Olmayan İşyerleri",
+   "tam_metin": "(1) İşçi sayısı yüzden az olan işyerlerinde; izin kurulunun görevleri, işveren veya işveren vekili veya bunların görevlendireceği bir kişi ile işçilerin kendi aralarında seçecekleri bir temsilci tarafından yerine getirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşçi sayısı yüzden az olan işyerlerinde; izin kurulunun görevleri, işveren veya işveren vekili veya bunların görevlendireceği bir kişi ile işçilerin kendi aralarında seçecekleri bir temsilci tarafından yerine getirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İzin Kurullarının Oluşumu, Toplantı Usulü, Görev ve Yetkileri",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yıllık İzin Çizelgelerinin Hazırlanması ve İlanı",
+   "tam_metin": "(1) İzin kurulunca hazırlanıp ilan edilecek çizelgede işçinin;\na) Adı soyadı,\nb) Sicil numarası,\nc) İşe giriş tarihi,\nd) Yıllık izne hak kazandığı tarih,\ne) İşyerindeki çalışma süresi,\nf) İzin günleri sayısı,\ng) Yol izni günleri sayısı,\nh) İznin başlama tarihi,\nı) İznin sona ereceği tarih, belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İzin kurulunca hazırlanıp ilan edilecek çizelgede işçinin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Adı soyadı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sicil numarası,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşe giriş tarihi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yıllık izne hak kazandığı tarih,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İşyerindeki çalışma süresi,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İzin günleri sayısı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yol izni günleri sayısı,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İznin başlama tarihi,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "İznin sona ereceği tarih, belirtilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Yıllık Ücretli İzinlere İlişkin İşverenin Yükümlülükleri",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yıllık İzin Kaydı",
+   "tam_metin": "(1) İşveren; çalıştırdığı işçilerin izin durumlarını gösteren, örneği bu Yönetmeliğe ekli yıllık izin kayıt belgesini tutmak zorundadır.\n(2) İşveren, her işçinin yıllık izin durumunu aynı esaslara göre düzenleyeceği izin defteri veya kartoteks sistemiyle de takip edebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren; çalıştırdığı işçilerin izin durumlarını gösteren, örneği bu Yönetmeliğe ekli yıllık izin kayıt belgesini tutmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşveren, her işçinin yıllık izin durumunu aynı esaslara göre düzenleyeceği izin defteri veya kartoteks sistemiyle de takip edebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Yıllık Ücretli İzinlere İlişkin İşverenin Yükümlülükleri",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Ücretin Ödenmesi",
+   "tam_metin": "(1) İzin ücretinin belirlenmesinde; fazla çalışma karşılığı alınacak ücretler, primler, sosyal yardımlar ve işyerinin devamlı işçisi olup, normal saatler dışında hazırlama, tamamlama, temizleme işlerinde çalışan işçilerin bu işler için aldıkları ücretler hesaba katılmaz.\n(2) İşveren veya işveren vekili, yıllık ücretli iznini kullanan her işçiye izin dönemine ilişkin ücreti ile ödenmesi bu döneme rastlayan diğer ücret ve ücret niteliğindeki haklarını izine başlamadan önce peşin olarak vermek veya avans olarak ödemek zorundadır.\n(3) Yüzde usulünün uygulandığı yerlerde izin ücreti yüzdelerden toplanan para dışında işveren tarafından ödenir.\n(4) Yıllık ücretli izin süresine rastlayan hafta tatili, ulusal bayram ve genel tatil ücretleri ayrıca ödenir.\n(5) Kısmi süreli ve çağrı üzerine çalışanlara; izin dönemine rastlayan çalışması gereken sürelere ilişkin ücretleri, yıllık izin ücreti olarak ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İzin ücretinin belirlenmesinde; fazla çalışma karşılığı alınacak ücretler, primler, sosyal yardımlar ve işyerinin devamlı işçisi olup, normal saatler dışında hazırlama, tamamlama, temizleme işlerinde çalışan işçilerin bu işler için aldıkları ücretler hesaba katılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşveren veya işveren vekili, yıllık ücretli iznini kullanan her işçiye izin dönemine ilişkin ücreti ile ödenmesi bu döneme rastlayan diğer ücret ve ücret niteliğindeki haklarını izine başlamadan önce peşin olarak vermek veya avans olarak ödemek zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yüzde usulünün uygulandığı yerlerde izin ücreti yüzdelerden toplanan para dışında işveren tarafından ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yıllık ücretli izin süresine rastlayan hafta tatili, ulusal bayram ve genel tatil ücretleri ayrıca ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kısmi süreli ve çağrı üzerine çalışanlara; izin dönemine rastlayan çalışması gereken sürelere ilişkin ücretleri, yıllık izin ücreti olarak ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m22",
+   "bolum": "BEŞİNCİ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Son Hükümler",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_m23",
+   "bolum": "BEŞİNCİ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı…",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yillik_ucretli_izin_yonetmeligi_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "YILLIK ÜCRETLİ İZİN KAYDI",
+   "tam_metin": "YILLIK ÜCRETLİ İZİN KAYDI\nİşçinin Soyadı: Adı: Sicil No:\nİşe Giriş Tarihi:\nBir Yıllık Çalışma Süresi İçinde\nÇalışılmayan Gün Sayısı\nve Nedenleri\nYılı Bir İşçinin\nYıl İmzası\nİzne\nÖnceki İzne\nZorunluluk Hizmete Diğer Hak İşyerindeki İzin Yol İzinden\nİzin Hastalık Askerlik Devamsızlık Başlangıç\nHali Ara Verme Nedenler Kazandığı Kıdemi Süresi İzni Dönüş Tarihi\nHakkını Tarihi\nTarih\nKazandığı\nTarih\nNOT: İlk defa yıllık ücretli izin hakkından faydalandırılanlar için (Bir yıl önceki izin hakkını kazandığı tarih) sütunu boş bırakılacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "YILLIK ÜCRETLİ İZİN KAYDI\nİşçinin Soyadı: Adı: Sicil No:\nİşe Giriş Tarihi:\nBir Yıllık Çalışma Süresi İçinde\nÇalışılmayan Gün Sayısı\nve Nedenleri\nYılı Bir İşçinin\nYıl İmzası\nİzne\nÖnceki İzne\nZorunluluk Hizmete Diğer Hak İşyerindeki İzin Yol İzinden\nİzin Hastalık Askerlik Devamsızlık Başlangıç\nHali Ara Verme Nedenler Kazandığı Kıdemi Süresi İzni Dönüş Tarihi\nHakkını Tarihi\nTarih\nKazandığı\nTarih\nNOT: İlk defa yıllık ücretli izin hakkından faydalandırılanlar için (Bir yıl önceki izin hakkını kazandığı tarih) sütunu boş bırakılacaktır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

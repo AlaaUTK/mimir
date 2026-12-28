@@ -1,0 +1,334 @@
+{
+ "mevzuat_id": "mevzuat:yok_kismi_zamanli_ogrenci_calistirma_usul_ve",
+ "ad": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK)",
+ "kisa_ad": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK)",
+ "madde_prefix": "yok_kismi_zamanli_ogrenci_calistirma_usul_ve",
+ "norm_turu": "YÖK Usul ve Esasları",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Usul ve Esaslar, yükseköğretim kurumlarında 2547 sayılı Yükseköğretim Kanununun 46.maddesine göre kısmi zamanlı olarak geçici işlerde çalıştırılabilecek öğrencilerin sayılarının belirlenmesi, öğrencilerin seçimi, işe başlatılması, haftalık çalışma süreleri ile diğer hususları belirlemek amacıyla düzenlemiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, yükseköğretim kurumlarında 2547 sayılı Yükseköğretim Kanununun 46.maddesine göre kısmi zamanlı olarak geçici işlerde çalıştırılabilecek öğrencilerin sayılarının belirlenmesi, öğrencilerin seçimi, işe başlatılması, haftalık çalışma süreleri ile diğer hususları belirlemek amacıyla düzenlemiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Usul ve Esaslar, 2547 sayılı Kanunun 46 ncı maddesinin 5917 sayılı Kanunun 20 nci maddesiyle değişik son fıkrası hükmüne dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, 2547 sayılı Kanunun 46 ncı maddesinin 5917 sayılı Kanunun 20 nci maddesiyle değişik son fıkrası hükmüne dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda geçen;\na) Daire Başkanlığı: Yükseköğretim kurumlarının Sağlık, Kültür ve Spor Daire Başkanlığını\nb) Birim: Kısmi zamanlı öğrencilerin çalıştığı birimleri,\nc) Birim Yöneticisi: Kısmi zamanlı öğrencilerin çalıştığı birimlerin yöneticilerini.\nç) Kısmi Zamanlı Öğrenci: Yükseköğretim kurumlarında kısmi zamanlı olarak geçici işlerde çalıştırılan ve işçi sayılmayan öğrenciyi,\nd) Yükseköğretim Kurumu: Üniversiteler ve Yüksek Teknoloji Enstitülerini ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Daire Başkanlığı: Yükseköğretim kurumlarının Sağlık, Kültür ve Spor Daire Başkanlığını"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Birim: Kısmi zamanlı öğrencilerin çalıştığı birimleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Birim Yöneticisi: Kısmi zamanlı öğrencilerin çalıştığı birimlerin yöneticilerini."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kısmi Zamanlı Öğrenci: Yükseköğretim kurumlarında kısmi zamanlı olarak geçici işlerde çalıştırılan ve işçi sayılmayan öğrenciyi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yükseköğretim Kurumu: Üniversiteler ve Yüksek Teknoloji Enstitülerini ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Kısmi zamanlı olarak çalıştırılacak öğrencilerin sayılarının belirlenmesi",
+   "tam_metin": "(1) Birimler, kısmi zamanlı olarak geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçlarını çalıştırma gerekçeleri ile birlikte Eylül ayı sonuna kadar SKS Daire Başkanlığına bildirirler.\n(2) Birimlerin kısmi zamanlı çalıştıracakları öğrenci sayıları; birimlerin yerine getirmek zorunda oldukları görevler, birimlerin özelliği, insan kaynakları ihtiyacı ile kısmi zamanlı öğrenci çalıştırma maliyeti ve bütçe imkanları dikkate alınarak Daire Başkanlığınca birimler itibariyle belirlenerek Rektörün onayına sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Birimler, kısmi zamanlı olarak geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçlarını çalıştırma gerekçeleri ile birlikte Eylül ayı sonuna kadar SKS Daire Başkanlığına bildirirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birimlerin kısmi zamanlı çalıştıracakları öğrenci sayıları; birimlerin yerine getirmek zorunda oldukları görevler, birimlerin özelliği, insan kaynakları ihtiyacı ile kısmi zamanlı öğrenci çalıştırma maliyeti ve bütçe imkanları dikkate alınarak Daire Başkanlığınca birimler itibariyle belirlenerek Rektörün onayına sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m5",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Duyuru",
+   "tam_metin": "(1) Yükseköğretim kurumlarının kısmi zamanlı öğrenci ihtiyacı, alınacak öğrencinin ve işin niteliğine göre, Ekim ayı başında veya bu Usul ve Esasların 4 üncü maddesinin ikinci fıkrası hükmüne uyularak ihtiyaç duyulan dönemlerde Daire Başkanlığınca her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında yayınlanır.\n(2) Duyuruda, hangi birimlerde ve ne tür işlerde kaç kısmi zamanlı öğrenci çalıştırılacağı, çalıştırılacak işin niteliği, çalıştırılacak öğrencilerde aranan şartlar, haftalık çalışma süreleri ve bir saatlik çalışma karşılığı ödenecek ücret, başvuru için gerekli belgeler, başvuru yeri ve tarihi açıkça belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumlarının kısmi zamanlı öğrenci ihtiyacı, alınacak öğrencinin ve işin niteliğine göre, Ekim ayı başında veya bu Usul ve Esasların 4 üncü maddesinin ikinci fıkrası hükmüne uyularak ihtiyaç duyulan dönemlerde Daire Başkanlığınca her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında yayınlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Duyuruda, hangi birimlerde ve ne tür işlerde kaç kısmi zamanlı öğrenci çalıştırılacağı, çalıştırılacak işin niteliği, çalıştırılacak öğrencilerde aranan şartlar, haftalık çalışma süreleri ve bir saatlik çalışma karşılığı ödenecek ücret, başvuru için gerekli belgeler, başvuru yeri ve tarihi açıkça belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m6",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kısmi zamanlı olarak çalıştırılacak öğrencilerde aranacak şartlar",
+   "tam_metin": "(1) Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından kendilerine burs verilmekte olan veya burs alma şartlarına haiz öğrencilere öncelik verilmek suretiyle aşağıda belirtilen şartları taşıyan öğrenciler, yükseköğretim kurumlarında kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir:\na) Tezsiz yüksek lisans öğrencisi ve özel öğrenci hariç olmak üzere, çalıştırılacağı yükseköğretim kurumunun kayıtlı öğrencisi olmak,\nb) Disiplin cezası almamış olmak,\nc) Yetim maaşı ve nafaka dışında, asgari ücret düzeyinde gelire sahip olmamak,\nç) Kısmi zamanlı çalıştırılan öğrenci ile yükseköğretim kurumu arasında yapılan sözleşmeye aykırılık nedeniyle sözleşmesi feshedilmemiş olmak,\nd) Çalıştırılacak iş için yeterli bilgi, beceri ve yeteneğe sahip olmak,\ne) Kayıt donduran öğrenci ve yabancı uyruklu öğrenci olmamak,\nf) Normal eğitim-öğretim süresi içerisinde öğrenim görüyor olmak.\n(2) Deprem, sel gibi doğal afetlerden zarar gördüğünü, şehit ve gazi çocuğu olduğunu belgeleyen öğrenciler ile engelli öğrencilerden normal eğitim-öğretim süresi içinde okuyor olmak, yabancı uyruklu öğrenci olmamak ve disiplin cezası almamış olmak dışında yukarıdaki şartlar aranmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından kendilerine burs verilmekte olan veya burs alma şartlarına haiz öğrencilere öncelik verilmek suretiyle aşağıda belirtilen şartları taşıyan öğrenciler, yükseköğretim kurumlarında kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tezsiz yüksek lisans öğrencisi ve özel öğrenci hariç olmak üzere, çalıştırılacağı yükseköğretim kurumunun kayıtlı öğrencisi olmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Disiplin cezası almamış olmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yetim maaşı ve nafaka dışında, asgari ücret düzeyinde gelire sahip olmamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kısmi zamanlı çalıştırılan öğrenci ile yükseköğretim kurumu arasında yapılan sözleşmeye aykırılık nedeniyle sözleşmesi feshedilmemiş olmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Çalıştırılacak iş için yeterli bilgi, beceri ve yeteneğe sahip olmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kayıt donduran öğrenci ve yabancı uyruklu öğrenci olmamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Normal eğitim-öğretim süresi içerisinde öğrenim görüyor olmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Deprem, sel gibi doğal afetlerden zarar gördüğünü, şehit ve gazi çocuğu olduğunu belgeleyen öğrenciler ile engelli öğrencilerden normal eğitim-öğretim süresi içinde okuyor olmak, yabancı uyruklu öğrenci olmamak ve disiplin cezası almamış olmak dışında yukarıdaki şartlar aranmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m7",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Öğrencilerin seçimi ve onaya sunulması",
+   "tam_metin": "(1) Yükseköğretim kurumlarında çalıştırılacak kısmi zamanlı öğrenciler; bu Usul ve Esasların 6 ncı maddesindeki şartları taşıyıp taşımadıkları, maddi durumları, çalıştırılacakları işe beceri ve yetenekleri açısından uygunlukları, haftalık ders programının çalışacakları işe uygunluğu gibi hususlar yönünden çalıştırılacağı birimde oluşturulan komisyon tarafından değerlendirilerek belirlenir ve Daire Başkanlığına bildirilir. Anılan Başkanlıkça kısmi zamanlı olarak çalıştırılacakların listesi Rektörün onayına sunulur. Rektör tarafından onaylanan liste, her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında duyurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumlarında çalıştırılacak kısmi zamanlı öğrenciler; bu Usul ve Esasların 6 ncı maddesindeki şartları taşıyıp taşımadıkları, maddi durumları, çalıştırılacakları işe beceri ve yetenekleri açısından uygunlukları, haftalık ders programının çalışacakları işe uygunluğu gibi hususlar yönünden çalıştırılacağı birimde oluşturulan komisyon tarafından değerlendirilerek belirlenir ve Daire Başkanlığına bildirilir. Anılan Başkanlıkça kısmi zamanlı olarak çalıştırılacakların listesi Rektörün onayına sunulur. Rektör tarafından onaylanan liste, her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında duyurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m8",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Sözleşme yapılması",
+   "tam_metin": "(1) Kısmi zamanlı çalıştırılmasına karar verilen öğrenci ile Rektörlük arasında \"Kısmi Zamanlı Öğrenci Çalıştırma Sözleşmesi\" imzalanır.\n(2) Öğrenci ile yapılan sözleşme, öğrencinin talep etmesi ve yükseköğretim kurumunun uygun görmesi halinde yenilenebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kısmi zamanlı çalıştırılmasına karar verilen öğrenci ile Rektörlük arasında \"Kısmi Zamanlı Öğrenci Çalıştırma Sözleşmesi\" imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenci ile yapılan sözleşme, öğrencinin talep etmesi ve yükseköğretim kurumunun uygun görmesi halinde yenilenebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Günlük, haftalık iş süresi, idari ve mali hükümler",
+   "tam_metin": "(1) Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir.\n(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir.\n(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.\n(4) Kısmi zamanlı olarak çalıştırılan öğrenciler, bu çalışmalarından dolayı işçi olarak kabul edilemez.\n(5) Kısmi zamanlı öğrenciler, sosyal güvenlik yönünden 5510 sayılı Sosyal sigortalar ve Genel Sağlık sigortası Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası hükümleri uygulanır. Kısmi zamanlı öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri Daire Başkanlığı tarafından yapılır.\n(6) Kısmi zamanlı olarak çalıştırılan öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere, üniversite yönetim kurulu tarafından belirlenir.\n(7) Kısmi zamanlı öğrencilere ödemeler, aylık olarak Daire başkanlığı bütçesinden yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kısmi zamanlı olarak çalıştırılan öğrenciler, bu çalışmalarından dolayı işçi olarak kabul edilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kısmi zamanlı öğrenciler, sosyal güvenlik yönünden 5510 sayılı Sosyal sigortalar ve Genel Sağlık sigortası Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası hükümleri uygulanır. Kısmi zamanlı öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri Daire Başkanlığı tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kısmi zamanlı olarak çalıştırılan öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere, üniversite yönetim kurulu tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Kısmi zamanlı öğrencilere ödemeler, aylık olarak Daire başkanlığı bütçesinden yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İş tanımı ve iş değişikliği",
+   "tam_metin": "(1) Kısmi zamanlı öğrencinin yapacağı iş ve işlemler, çalıştığı birim tarafından önceden tanımlanarak belirlenir ve hazırlanan çalışma planı öğrenciye bildirilir.\n(2) Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir. Ancak kısmi zamanlı öğrenciler birimlerde temizlik, taşıma vb. gibi ağır işlerde çalıştırılamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kısmi zamanlı öğrencinin yapacağı iş ve işlemler, çalıştığı birim tarafından önceden tanımlanarak belirlenir ve hazırlanan çalışma planı öğrenciye bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir. Ancak kısmi zamanlı öğrenciler birimlerde temizlik, taşıma vb. gibi ağır işlerde çalıştırılamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m11",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "İşe devam zorunluluğu",
+   "tam_metin": "(1) Kısmi zamanlı öğrenciler, belirlenen iş saatlerinde işinin başında olmakla yükümlüdür ve iş saatleri bitmeden izinsiz olarak işyerinden ayrılamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kısmi zamanlı öğrenciler, belirlenen iş saatlerinde işinin başında olmakla yükümlüdür ve iş saatleri bitmeden izinsiz olarak işyerinden ayrılamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m12",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Kısmi zamanlı öğrencilerin davranış, görev ve sorumlulukları",
+   "tam_metin": "(1) Kısmi zamanlı öğrenciler, çalıştığı birimin itibarını ve saygınlığını veya görev haysiyetini zedeleyici fiil ve davranışlarda bulunamaz.\n(2) Kısmi zamanlı öğrenciler, amirleriyle ve çalışma arkadaşlarıyla olan ilişkilerde saygılı olmak, işlerini tarafsızlıkla, tam ve zamanında yapmakla yükümlüdür.\n(3) Kısmi zamanlı öğrenciler, kendilerine verilen görevleri ilgili mevzuat esasları ve amirleri tarafından verilen talimatlar doğrultusunda yerine getirmekle yükümlü ve sorumludur.\n(4) Kısmi zamanlı öğrenciler, işyerinde belirlenmiş bulunan çalışma şartlarına, iş disiplinine, iş sağlığı ve güvenliği kurallarına, yönetmelik, genelge, talimat gibi düzenlemelere uymak zorundadır.\n(5) Kısmi zamanlı öğrenciler işlerini dikkat ve itina ile yerine getirmek ve kendilerine teslim edilen Devlet malını korumak ve her an hizmete hazır halde bulundurmak zorundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kısmi zamanlı öğrenciler, çalıştığı birimin itibarını ve saygınlığını veya görev haysiyetini zedeleyici fiil ve davranışlarda bulunamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kısmi zamanlı öğrenciler, amirleriyle ve çalışma arkadaşlarıyla olan ilişkilerde saygılı olmak, işlerini tarafsızlıkla, tam ve zamanında yapmakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kısmi zamanlı öğrenciler, kendilerine verilen görevleri ilgili mevzuat esasları ve amirleri tarafından verilen talimatlar doğrultusunda yerine getirmekle yükümlü ve sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kısmi zamanlı öğrenciler, işyerinde belirlenmiş bulunan çalışma şartlarına, iş disiplinine, iş sağlığı ve güvenliği kurallarına, yönetmelik, genelge, talimat gibi düzenlemelere uymak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kısmi zamanlı öğrenciler işlerini dikkat ve itina ile yerine getirmek ve kendilerine teslim edilen Devlet malını korumak ve her an hizmete hazır halde bulundurmak zorundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m13",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar, 01.09.2009 tarihinden geçerli olmak üzere imzalandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, 01.09.2009 tarihinden geçerli olmak üzere imzalandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m14",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, kapsam, dayanak ve tanımlar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esasları, Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasları, Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

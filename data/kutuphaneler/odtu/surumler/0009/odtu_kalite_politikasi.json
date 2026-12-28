@@ -1,0 +1,87 @@
+{
+ "mevzuat_id": "mevzuat:odtu_kalite_politikasi",
+ "ad": "ODTÜ Kalite Politikası",
+ "kisa_ad": "Kalite Politikası",
+ "madde_prefix": "odtu_kalite_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "107 Kalite Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_kalite_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Kalite Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ KALİTE POLİTİKASI…",
+   "tam_metin": "(1) Kalite Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ KALİTE POLİTİKASI ODTÜ, kalite güvence sistemini sürdürülebilir şekilde yerine getirirken aşağıdaki kalite ilkelerini benimser:\n(2) • Üniversite etkinliklerinin; üniversitenin misyonu, vizyonu ve amaçları ile uyumlu olmasını sağlamak,\n(3) • Sürekli ve sistematik değerlendirme ile öğrenen bir kurum olmak,\n(4) • Akademik ve bunu destekleyen idari faaliyetlerini telafi edici yaklaşımdan ziyade önleyici yaklaşım ile iyileştirmek,\n(5) • Akreditasyon, kurum içi ve dışı değerlendirme gibi mekanizmalarla akademik ve idari faaliyetleri periyodik olarak gözden geçirmek ve iyileştirmek,\n(6) • Kaynak kullanımına ilişkin kararlarını veri ve bilgiye dayalı vererek, kaynaklarını etkin, verimli ve etkili kullanmak,\n(7) • Üniversitenin tüm paydaşlarının planlama, uygulama, değerlendirme ve önlem alma süreçlerine katılımını sağlamak, onlarla etkili iletişim ve iş birliği içinde olmak,\n(8) • Tüm çalışanları ve öğrencilerini dâhil ederek; birlikte çalışma, çatışma yönetimi ve uzlaşma kültürünü beslemek,\n(9) • İnsan kaynaklarının yetkinliğini ve motivasyonunu güvenli ve sağlıklı bir çalışma ortamı sunarak korumak ve artırmak,\n(10) • Kurumsal yönetişim uygulamalarını benimsemek ve sürekliliğini sağlamak,\n(11) • Bütünleşik bilgi sistemleri uygulamalarını hayata geçirmek ve sürekliliğini sağlamak,\n(12) • Kalite yönetimi ve uzmanlık alanlarında uluslararası kabul görmüş standartlardan yararlanmak,\n(13) • Kalite politikası alanında yasal düzenlemelere uymak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kalite Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ KALİTE POLİTİKASI ODTÜ, kalite güvence sistemini sürdürülebilir şekilde yerine getirirken aşağıdaki kalite ilkelerini benimser:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Üniversite etkinliklerinin; üniversitenin misyonu, vizyonu ve amaçları ile uyumlu olmasını sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Sürekli ve sistematik değerlendirme ile öğrenen bir kurum olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Akademik ve bunu destekleyen idari faaliyetlerini telafi edici yaklaşımdan ziyade önleyici yaklaşım ile iyileştirmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Akreditasyon, kurum içi ve dışı değerlendirme gibi mekanizmalarla akademik ve idari faaliyetleri periyodik olarak gözden geçirmek ve iyileştirmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Kaynak kullanımına ilişkin kararlarını veri ve bilgiye dayalı vererek, kaynaklarını etkin, verimli ve etkili kullanmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Üniversitenin tüm paydaşlarının planlama, uygulama, değerlendirme ve önlem alma süreçlerine katılımını sağlamak, onlarla etkili iletişim ve iş birliği içinde olmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Tüm çalışanları ve öğrencilerini dâhil ederek; birlikte çalışma, çatışma yönetimi ve uzlaşma kültürünü beslemek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• İnsan kaynaklarının yetkinliğini ve motivasyonunu güvenli ve sağlıklı bir çalışma ortamı sunarak korumak ve artırmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Kurumsal yönetişim uygulamalarını benimsemek ve sürekliliğini sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Bütünleşik bilgi sistemleri uygulamalarını hayata geçirmek ve sürekliliğini sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Kalite yönetimi ve uzmanlık alanlarında uluslararası kabul görmüş standartlardan yararlanmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "• Kalite politikası alanında yasal düzenlemelere uymak.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

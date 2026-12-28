@@ -1,0 +1,490 @@
+{
+ "mevzuat_id": "mevzuat:akademik_tesvik_odenegi_yonetmeligi",
+ "ad": "Akademik Teşvik Ödeneği Yönetmeliği",
+ "kisa_ad": "Akademik Teşvik Ödeneği Yönetmeliği",
+ "madde_prefix": "akademik_tesvik_odenegi_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Akademik Teşvik Ödeneği Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; Devlet yükseköğretim kurumları kadrolarında bulunan öğretim elemanlarına yapılacak olan akademik teşvik ödeneğinin uygulanmasına yönelik olarak, bilim alanlarının özellikleri ve öğretim elemanlarının unvanlarına göre aka- demik teşvik puanlarının hesaplanmasında esas alınacak faaliyetlerin ayrıntılı özellikleri ve bu faaliyetlerin puan karşılıkları, akademik teşvik toplam puanının %30’unu geçmemek üzere her bir akademik faaliyet türünün toplam puanın hesaplanmasındaki ağırlıkları, akademik teşvik puanının hesaplanmasına ilişkin usul ve esaslar ve bu hesaplamaları yapacak komisyo- nun oluşumu ile diğer hususları belirlemektir.\n(2) Bu Yönetmelik hükümleri, Milli Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi ve Polis Akademisi kadrolarında bulunan öğretim elemanları hakkında da uygula- nır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; Devlet yükseköğretim kurumları kadrolarında bulunan öğretim elemanlarına yapılacak olan akademik teşvik ödeneğinin uygulanmasına yönelik olarak, bilim alanlarının özellikleri ve öğretim elemanlarının unvanlarına göre aka- demik teşvik puanlarının hesaplanmasında esas alınacak faaliyetlerin ayrıntılı özellikleri ve bu faaliyetlerin puan karşılıkları, akademik teşvik toplam puanının %30’unu geçmemek üzere her bir akademik faaliyet türünün toplam puanın hesaplanmasındaki ağırlıkları, akademik teşvik puanının hesaplanmasına ilişkin usul ve esaslar ve bu hesaplamaları yapacak komisyo- nun oluşumu ile diğer hususları belirlemektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmelik hükümleri, Milli Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi ve Polis Akademisi kadrolarında bulunan öğretim elemanları hakkında da uygula- nır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 11/10/1983 tarihli ve 2914 sayılı Yükseköğretim Per- sonel Kanununun ek 4 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 11/10/1983 tarihli ve 2914 sayılı Yükseköğretim Per- sonel Kanununun ek 4 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar ve kısaltmalar",
+   "tam_metin": "(1) Bu Yönetmeliğin uygulanmasında;\na) AHCI: Sanat ve Beşeri Bilimler Endeksi (Art and Humanities Index)’ni,\nb) Alan endeksleri: Üniversitelerarası Kurul Başkanlığı tarafından hazırlanıp Yükseköğ- retim Kurulunca onaylanan doçentlik başvurusu için kabul edilen endeksleri,\nc) Atıf: Bir esere başka bir eserde alıntı yapılmasını,\nç) En yüksek Devlet memuru brüt aylığı: (9.500) [aylık gösterge rakamı (1.500) + ek gösterge rakamı (8.000)] gösterge rakamının, memur aylık katsayısı ile çarpımı sonucu bulu- nan tutarı,\nd) Faaliyet: Her bir takvim yılı için bir önceki yıl, bilim, teknoloji ve sanata katkı sağla- yıcı nitelikte yurtiçinde veya yurtdışında sonuçlandırılan proje, araştırma, yayın, tasarım, ser- gi, patent ile çalışmalarına yapılan atıfları, bilim kurulu bulunan uluslararası düzeydeki top- lantılarda sunulan tebliğleri ve alınan akademik ödülleri,\ne) Komisyon: Akademik teşvik düzenleme, denetleme ve itiraz komisyonunu,\nf) Ödül: Başvuru sahibinin, kendi alanı ile ilgili yapmış olduğu mesleki, bilimsel veya sanatsal faaliyetler dolayısıyla almış olduğu ödülleri,\ng) Proje: Amacı, kapsamı, genel ve teknik tanımı, süresi, bütçesi, özel şartları, diğer ku- rum, kuruluşlar ile gerçek ve tüzel kişilerce sağlanacak ayni ve/veya nakdi destek tutarları, sonuçta doğacak fikri mülkiyet haklarının paylaşım esasları tespit edilmiş ve Ar-Ge faaliyetle- rinin her safhasını belirleyecek mahiyette ve bilimsel esaslar çerçevesinde gerçekleştirilen faaliyetler bütününü,\nğ) SCI: Bilim Atıf Endeksi (Science Citation Index)’ni,\nh) SCI-Expanded: Genişletilmiş-Bilim Atıf Endeksi (Science Citation Index- Expanded)’ni,\nı) Sergi: Sanatsal niteliği haiz sergi, bienal, trienal, gösteri, dinleti, festival veya göste- rim etkinliklerini,\ni) SSCI: Sosyal Bilimler Atıf Endeksi (Social Sciences Citation Index)’ni,\nj) Takvim yılı: 1 Ocak ile 31 Aralık tarihleri arasındaki zamanı,\nk) (Danıştay Sekizinci Dairesinin 3/4/2024 tarihli ve E.:2021/6094; K.:2024/2115 sayılı kararı ile iptal tanım; Danıştay İDDK’nın 8/9/2025 tarihli E.:2024/2221, K.:2025/1570 sayılı Onama kararı ile mezkûr karar kesinleşmiştir.)\nl) Tanınmış uluslararası yayınevi: En az beş yıldır uluslararası düzeyde düzenli faaliyet yürüten, Türkçe dışındaki dillerde aynı alanda farklı yazarlara ait en az yirmi kitap yayımla- mış ve (Danıştay Sekizinci Dairesinin 14/6/2022 tarihli ve E.:2018/4831; K.:2022/4095 sayılı kararı ile iptal ibare; Danıştay İDDK’nın 5/4/2023 tarihli E.:2022/3741, K.:2023/650 sayılı Onama kararı ile mezkûr karar kesinleşmiştir.) yayınevini,\nm) (Değişik:RG-17/1/2020-31011-CK-2043/1 md.) Tasarım: Bir yapı, ürün veya nes- nenin özgün ilk çizimi veya özgün tasarımını,\nn) Tebliğ: Hakemli uluslararası bilimsel konferans, sempozyum veya kongrede sözlü olarak sunulan ve yayımlanan bildiriyi,\no) Ulusal patent: Ulusal mevzuat kapsamında başvurusu yapılan ve inceleme raporu so- nucunda Türk Patent ve Marka Kurumu tarafından verilen patenti,\nö) Uluslararası patent: Patent İşbirliği Antlaşması kapsamında yapılan ve uluslararası araştırma raporunun yazılı görüş kısmında veya uluslararası ön inceleme raporunda en az bir istemin patentlenebilirlik kriterlerini (yenilik, buluş basamağı, sanayiye uygulanabilirlik) sağ- ladığı ifade edilen uluslararası patent başvurusunu veya Avrupa Patent Sözleşmesi kapsamın- da başvurusu yapılan ve Avrupa Patent Ofisi tarafından verilen patenti,\np) ULAKBİM: TÜBİTAK Ulusal Akademik Ağ ve Bilgi Merkezini,\nr) Yayın: Dergilerde yayımlanmış derleme, makale veya kısa makale (editöre mektup, yorum, vaka takdimi, teknik not, araştırma notu, özet ve kitap kritiği), kitap veya kitap bölü- mü, editörlük ve editör kurulu üyeliği ve ses ve/veya görüntü kaydını,\ns) YÖKSİS: Yükseköğretim Kurulu Başkanlığı Ortak Veri Tabanını,\nş) (Ek:RG-17/1/2020-31011-CK-2043/1 md.) Araştırma: Proje maddesi kapsamında olmamak koşuluyla; bilim, teknoloji ve sanata katkı sağlayıcı nitelikte, kurum dışında görev- lendirme ile yurt içinde veya yurt dışında en az dört ay süreyle yeni bilgiler üretilmesi, tekno- lojik problemlerin çözümlenmesi/analiz edilmesi, yenilikçi ürün, süreç, eser veya tasarımlar geliştirilmesi amacıyla bilimsel esaslara uygun olarak yürütülmüş ve sonuç raporu ilgili ku- rumların yetkili mercilerince başarılı bulunarak sonuçlandırılmış sistematik çalışmaları, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin uygulanmasında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "AHCI: Sanat ve Beşeri Bilimler Endeksi (Art and Humanities Index)’ni,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Alan endeksleri: Üniversitelerarası Kurul Başkanlığı tarafından hazırlanıp Yükseköğ- retim Kurulunca onaylanan doçentlik başvurusu için kabul edilen endeksleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Atıf: Bir esere başka bir eserde alıntı yapılmasını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "En yüksek Devlet memuru brüt aylığı: (9.500) [aylık gösterge rakamı (1.500) + ek gösterge rakamı (8.000)] gösterge rakamının, memur aylık katsayısı ile çarpımı sonucu bulu- nan tutarı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Faaliyet: Her bir takvim yılı için bir önceki yıl, bilim, teknoloji ve sanata katkı sağla- yıcı nitelikte yurtiçinde veya yurtdışında sonuçlandırılan proje, araştırma, yayın, tasarım, ser- gi, patent ile çalışmalarına yapılan atıfları, bilim kurulu bulunan uluslararası düzeydeki top- lantılarda sunulan tebliğleri ve alınan akademik ödülleri,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Komisyon: Akademik teşvik düzenleme, denetleme ve itiraz komisyonunu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Ödül: Başvuru sahibinin, kendi alanı ile ilgili yapmış olduğu mesleki, bilimsel veya sanatsal faaliyetler dolayısıyla almış olduğu ödülleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Proje: Amacı, kapsamı, genel ve teknik tanımı, süresi, bütçesi, özel şartları, diğer ku- rum, kuruluşlar ile gerçek ve tüzel kişilerce sağlanacak ayni ve/veya nakdi destek tutarları, sonuçta doğacak fikri mülkiyet haklarının paylaşım esasları tespit edilmiş ve Ar-Ge faaliyetle- rinin her safhasını belirleyecek mahiyette ve bilimsel esaslar çerçevesinde gerçekleştirilen faaliyetler bütününü,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "SCI: Bilim Atıf Endeksi (Science Citation Index)’ni,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "SCI-Expanded: Genişletilmiş-Bilim Atıf Endeksi (Science Citation Index- Expanded)’ni,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Sergi: Sanatsal niteliği haiz sergi, bienal, trienal, gösteri, dinleti, festival veya göste- rim etkinliklerini,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "SSCI: Sosyal Bilimler Atıf Endeksi (Social Sciences Citation Index)’ni,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Takvim yılı: 1 Ocak ile 31 Aralık tarihleri arasındaki zamanı,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "(Danıştay Sekizinci Dairesinin 3/4/2024 tarihli ve E.:2021/6094; K.:2024/2115 sayılı kararı ile iptal tanım; Danıştay İDDK’nın 8/9/2025 tarihli E.:2024/2221, K.:2025/1570 sayılı Onama kararı ile mezkûr karar kesinleşmiştir.)"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Tanınmış uluslararası yayınevi: En az beş yıldır uluslararası düzeyde düzenli faaliyet yürüten, Türkçe dışındaki dillerde aynı alanda farklı yazarlara ait en az yirmi kitap yayımla- mış ve (Danıştay Sekizinci Dairesinin 14/6/2022 tarihli ve E.:2018/4831; K.:2022/4095 sayılı kararı ile iptal ibare; Danıştay İDDK’nın 5/4/2023 tarihli E.:2022/3741, K.:2023/650 sayılı Onama kararı ile mezkûr karar kesinleşmiştir.) yayınevini,"
+      },
+      {
+       "bent_no": "m",
+       "metin": "(Değişik:RG-17/1/2020-31011-CK-2043/1 md.) Tasarım: Bir yapı, ürün veya nes- nenin özgün ilk çizimi veya özgün tasarımını,"
+      },
+      {
+       "bent_no": "n",
+       "metin": "Tebliğ: Hakemli uluslararası bilimsel konferans, sempozyum veya kongrede sözlü olarak sunulan ve yayımlanan bildiriyi,"
+      },
+      {
+       "bent_no": "o",
+       "metin": "Ulusal patent: Ulusal mevzuat kapsamında başvurusu yapılan ve inceleme raporu so- nucunda Türk Patent ve Marka Kurumu tarafından verilen patenti,"
+      },
+      {
+       "bent_no": "ö",
+       "metin": "Uluslararası patent: Patent İşbirliği Antlaşması kapsamında yapılan ve uluslararası araştırma raporunun yazılı görüş kısmında veya uluslararası ön inceleme raporunda en az bir istemin patentlenebilirlik kriterlerini (yenilik, buluş basamağı, sanayiye uygulanabilirlik) sağ- ladığı ifade edilen uluslararası patent başvurusunu veya Avrupa Patent Sözleşmesi kapsamın- da başvurusu yapılan ve Avrupa Patent Ofisi tarafından verilen patenti,"
+      },
+      {
+       "bent_no": "p",
+       "metin": "ULAKBİM: TÜBİTAK Ulusal Akademik Ağ ve Bilgi Merkezini,"
+      },
+      {
+       "bent_no": "r",
+       "metin": "Yayın: Dergilerde yayımlanmış derleme, makale veya kısa makale (editöre mektup, yorum, vaka takdimi, teknik not, araştırma notu, özet ve kitap kritiği), kitap veya kitap bölü- mü, editörlük ve editör kurulu üyeliği ve ses ve/veya görüntü kaydını,"
+      },
+      {
+       "bent_no": "s",
+       "metin": "YÖKSİS: Yükseköğretim Kurulu Başkanlığı Ortak Veri Tabanını,"
+      },
+      {
+       "bent_no": "ş",
+       "metin": "(Ek:RG-17/1/2020-31011-CK-2043/1 md.) Araştırma: Proje maddesi kapsamında olmamak koşuluyla; bilim, teknoloji ve sanata katkı sağlayıcı nitelikte, kurum dışında görev- lendirme ile yurt içinde veya yurt dışında en az dört ay süreyle yeni bilgiler üretilmesi, tekno- lojik problemlerin çözümlenmesi/analiz edilmesi, yenilikçi ürün, süreç, eser veya tasarımlar geliştirilmesi amacıyla bilimsel esaslara uygun olarak yürütülmüş ve sonuç raporu ilgili ku- rumların yetkili mercilerince başarılı bulunarak sonuçlandırılmış sistematik çalışmaları, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Akademik teşvik düzenleme, denetleme ve itiraz komisyonu",
+   "tam_metin": "(1) Bu Yönetmelikte kendisine verilen görevleri yerine getirmek üzere yükseköğretim kurumları bünyesinde yüksek akademik teşvik puanına sahip öğretim üyele- rinden her bir doçentlik temel alanından en az bir kişi olmak üzere rektörün her bir üyelik için önereceği üç aday arasından senato tarafından seçilen üyelerden oluşan akademik teşvik dü- zenleme, denetleme ve itiraz komisyonu kurulur. Komisyonun başkanlığını rektör tarafından görevlendirilen rektör yardımcısı yürütür. Komisyon, başkan hariç en az dört üyeden oluşmak koşuluyla iki yıl süreyle seçilir. Süresi biten üye yeniden seçilebilir. Üyeliğin herhangi bir sebeple boşalması halinde kalan süreyi tamamlamak üzere aynı usulle yeni üye seçilir.\n(2) Komisyon, başkan dahil üye tamsayısının salt çoğunluğu ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar alır. Oyların eşit olması halinde komisyon başkanının oyu yönünde karar alınmış sayılır. Üyeler çekimser oy kullanamaz.\n(3) Komisyon, başvurular başlamadan önce uygulama usul ve ilkelerinin belirlenerek duyurulmasından, akademik teşvik başvuru takviminin hazırlanmasından, yürütülmesinden ve ödeme yapılacak yılın 15 Şubat tarihine kadar sürecin tamamlanmasından sorumludur.\n(4) Komisyon, faaliyetlerin belgelendirilmesinde ve faaliyet türleri içerisinde sınıflandı- rılmasında oluşan tereddütlerin giderilmesinde nihai karar merciidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte kendisine verilen görevleri yerine getirmek üzere yükseköğretim kurumları bünyesinde yüksek akademik teşvik puanına sahip öğretim üyele- rinden her bir doçentlik temel alanından en az bir kişi olmak üzere rektörün her bir üyelik için önereceği üç aday arasından senato tarafından seçilen üyelerden oluşan akademik teşvik dü- zenleme, denetleme ve itiraz komisyonu kurulur. Komisyonun başkanlığını rektör tarafından görevlendirilen rektör yardımcısı yürütür. Komisyon, başkan hariç en az dört üyeden oluşmak koşuluyla iki yıl süreyle seçilir. Süresi biten üye yeniden seçilebilir. Üyeliğin herhangi bir sebeple boşalması halinde kalan süreyi tamamlamak üzere aynı usulle yeni üye seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Komisyon, başkan dahil üye tamsayısının salt çoğunluğu ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar alır. Oyların eşit olması halinde komisyon başkanının oyu yönünde karar alınmış sayılır. Üyeler çekimser oy kullanamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Komisyon, başvurular başlamadan önce uygulama usul ve ilkelerinin belirlenerek duyurulmasından, akademik teşvik başvuru takviminin hazırlanmasından, yürütülmesinden ve ödeme yapılacak yılın 15 Şubat tarihine kadar sürecin tamamlanmasından sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Komisyon, faaliyetlerin belgelendirilmesinde ve faaliyet türleri içerisinde sınıflandı- rılmasında oluşan tereddütlerin giderilmesinde nihai karar merciidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Birim akademik teşvik başvuru ve inceleme komisyonu",
+   "tam_metin": "(1) Bu Yönetmelikte kendisine verilen görevleri yerine getirmek üzere yükseköğretim kurumlarının her bölüm, anabilim dalı veya anasanat dalı başkanlıkları bünye- sinde en az üçer üyeden oluşan birim akademik teşvik başvuru ve inceleme komisyonu kuru- lur. Birim akademik teşvik başvuru ve inceleme komisyonu başkanlığı, ilgili bölüm, anabilim dalı veya anasanat dalı başkanı tarafından yürütülür. Birim akademik teşvik başvuru ve ince- leme komisyonu üyeleri ise ilgili birimin Yönetim Kurulu tarafından, yüksek akademik teşvik puanına sahip olan öğretim elemanları arasından seçilerek oluşturulur. Bölüm, anabilim dalı veya anasanat dalı başkanlıkları bünyesinde yeterli öğretim elemanı bulunmaması halinde, üyeler yakın alanlardaki öğretim elemanları ile tamamlanır. Birim akademik teşvik başvuru ve inceleme komisyonu üyeleri iki yıl için seçilir. Süresi biten üye yeniden seçilebilir. Üyeliğin herhangi bir sebeple boşalması halinde kalan süreyi tamamlamak üzere aynı usulle yeni üye seçilir.\n(2) Birim akademik teşvik başvuru ve inceleme komisyonu, başkan dahil üye tamsayısı- nın salt çoğunluğu ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar alır. Oyların eşit olması halinde komisyon başkanının oyu yönünde karar alınmış sayılır. Üyeler çekimser oy kullanamaz.\n(3) Birim akademik teşvik başvuru ve inceleme komisyonu, faaliyetlerin bu Yönetmelik hükümlerine uygun olarak değerlendirilmesinden sorumludur ve faaliyetlerin belgelendirilme- sinde ve faaliyet türleri içerisinde sınıflandırılmasında oluşan tereddütleri gidermeye yetkili- dir.\n(4) (Ek:RG-17/1/2020-31011-CK-2043/2 md.) Yeterli öğretim elemanı bulunması du- rumunda, birim akademik teşvik başvuru ve inceleme komisyonu üyeleri aynı zamanda aka- demik teşvik düzenleme, denetleme ve itiraz komisyonu üyesi olarak görevlendirilmezler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte kendisine verilen görevleri yerine getirmek üzere yükseköğretim kurumlarının her bölüm, anabilim dalı veya anasanat dalı başkanlıkları bünye- sinde en az üçer üyeden oluşan birim akademik teşvik başvuru ve inceleme komisyonu kuru- lur. Birim akademik teşvik başvuru ve inceleme komisyonu başkanlığı, ilgili bölüm, anabilim dalı veya anasanat dalı başkanı tarafından yürütülür. Birim akademik teşvik başvuru ve ince- leme komisyonu üyeleri ise ilgili birimin Yönetim Kurulu tarafından, yüksek akademik teşvik puanına sahip olan öğretim elemanları arasından seçilerek oluşturulur. Bölüm, anabilim dalı veya anasanat dalı başkanlıkları bünyesinde yeterli öğretim elemanı bulunmaması halinde, üyeler yakın alanlardaki öğretim elemanları ile tamamlanır. Birim akademik teşvik başvuru ve inceleme komisyonu üyeleri iki yıl için seçilir. Süresi biten üye yeniden seçilebilir. Üyeliğin herhangi bir sebeple boşalması halinde kalan süreyi tamamlamak üzere aynı usulle yeni üye seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birim akademik teşvik başvuru ve inceleme komisyonu, başkan dahil üye tamsayısı- nın salt çoğunluğu ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar alır. Oyların eşit olması halinde komisyon başkanının oyu yönünde karar alınmış sayılır. Üyeler çekimser oy kullanamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Birim akademik teşvik başvuru ve inceleme komisyonu, faaliyetlerin bu Yönetmelik hükümlerine uygun olarak değerlendirilmesinden sorumludur ve faaliyetlerin belgelendirilme- sinde ve faaliyet türleri içerisinde sınıflandırılmasında oluşan tereddütleri gidermeye yetkili- dir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Ek:RG-17/1/2020-31011-CK-2043/2 md.) Yeterli öğretim elemanı bulunması du- rumunda, birim akademik teşvik başvuru ve inceleme komisyonu üyeleri aynı zamanda aka- demik teşvik düzenleme, denetleme ve itiraz komisyonu üyesi olarak görevlendirilmezler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Akademik teşvik başvuru ve değerlendirme süreci",
+   "tam_metin": "(1) Öğretim elemanları, akademik teşvik başvurularını yayımlanan başvuru takvimi kapsamında kadrolarının bulunduğu yükseköğretim kurumunun ilgili birim akademik teşvik başvuru ve inceleme komisyonuna YÖKSİS’ten alınan çıktı ile birlikte akademik faali- yetlere ilişkin örnek, kanıt ve belgeleri ilan edilen usule uygun olarak sunar. Birim akademik teşvik başvuru ve inceleme komisyonu, değerlendirmelerin tüm aşamalarında gerekli gördüğü hallerde başvuru sahiplerinden akademik faaliyetlerine ilişkin ek açıklama, bilgi ve belgeler talep edebilir. Başvuru sahipleri, söz konusu talepleri yerine getirmekle yükümlüdür. Öğretim elemanlarınca yapılan başvurular birim akademik teşvik başvuru ve inceleme komisyonu tara- fından incelenir.\n(2) Yükseköğretim kurumu değişikliği durumunda YÖKSİS çıktısında her bir faaliyetin hangi kurumda gerçekleştirildiği gösterilir ve farklı kurumlarda gerçekleşen akademik faali- yetlerin değerlendirilmesi öğretim elemanının kadrosunun bulunduğu yükseköğretim kuru- munda yapılır.\n(3) Başvuru sahipleri, alanları ile ilgili yapmış oldukları faaliyetlerine uygun birim aka- demik teşvik başvuru ve inceleme komisyonuna başvuru yapmakla yükümlüdür. Birim aka- demik teşvik başvuru ve inceleme komisyonu öncelikle başvuru sahibinin faaliyetlerinin ince- lenmeye uygun olup olmadığına karar verir. Uygun görülmeyen başvurular gerekçeli olarak, değerlendirilmek üzere komisyona iletilir.\n(4) Birim akademik teşvik başvuru ve inceleme komisyonu başvuruları inceleyerek ha- zırladığı karar tutanağını, başvurularla ilgili değerlendirme raporunu ve ekinde puan tablosunu imzalı olarak rektörlüğe bağlı bölümlerde bölüm başkanı, fakültelerde dekan, diğer birimlerde ise müdür tarafından onaylanmış olarak komisyona ilan edilen takvime uygun olarak gönde- rir. Birim akademik teşvik başvuru ve inceleme komisyonu tarafından hazırlanan değerlen- dirme raporunda reddedilen veya puan değerinde değişiklik yapılan akademik faaliyetlerle ilgili olarak açıklamada bulunulması zorunludur.\n(5) Komisyon, birim akademik teşvik başvuru ve inceleme komisyonu tarafından gön- derilen başvuruları ve değerlendirme kararlarını inceler. Gerekli gördüğü hallerde başvuru sahiplerinden ek belge ve bilgi talep edebilir ve/veya birimlerden gelen kararlar üzerinde de- ğişiklik yapabilir. Komisyon, hazırladığı karar tutanağını, başvurularla ilgili değerlendirme raporunu ve ekinde puan tablosunu imza altına alır ve nihai kararlarını ilgili araştırmacılara yazılı olarak veya elektronik ortamda duyurur. Komisyon tarafından hazırlanan değerlendirme raporunda reddedilen veya puan değerinde değişiklik yapılan akademik faaliyetlerle ilgili ola- rak açıklamada bulunulması zorunludur.\n(6) Komisyon kararlarına karşı duyuru tarihinden itibaren beş işgünü içinde yazılı ola- rak itiraz edilebilir. Komisyon itirazları, itiraz süresinin bittiği tarihten itibaren en geç beş işgünü içerisinde karara bağlar. Komisyonun vereceği kararlar kesindir.\n(7) Devlet yükseköğretim kurumlarından vakıf yükseköğretim kurumlarında görevlendi- rilen öğretim elemanlarının görevlendirme süresince vakıf yükseköğretim kurumlarında ger- çekleştirdikleri faaliyetler akademik teşvik puanlarının hesaplanmasında dikkate alınmaz. Vakıf yükseköğretim kurumlarından veya başka bir kurumdan Devlet yükseköğretim kurum- ları kadrolarına geçen öğretim elemanlarının akademik teşvik puanlarının hesaplanmasında sadece Devlet yükseköğretim kurumlarında gerçekleştirdikleri faaliyetler esas alınır.\n(8) Görevlendirme nedeniyle kurum dışında bulunan öğretim elemanları, kadrolarının bulunduğu kurumlarda uzmanlıklarına uygun birimlere başvuruda bulunur.\n(9) Yabancı uyruklu öğretim elemanları akademik teşvik ödeneğinden yararlanamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim elemanları, akademik teşvik başvurularını yayımlanan başvuru takvimi kapsamında kadrolarının bulunduğu yükseköğretim kurumunun ilgili birim akademik teşvik başvuru ve inceleme komisyonuna YÖKSİS’ten alınan çıktı ile birlikte akademik faali- yetlere ilişkin örnek, kanıt ve belgeleri ilan edilen usule uygun olarak sunar. Birim akademik teşvik başvuru ve inceleme komisyonu, değerlendirmelerin tüm aşamalarında gerekli gördüğü hallerde başvuru sahiplerinden akademik faaliyetlerine ilişkin ek açıklama, bilgi ve belgeler talep edebilir. Başvuru sahipleri, söz konusu talepleri yerine getirmekle yükümlüdür. Öğretim elemanlarınca yapılan başvurular birim akademik teşvik başvuru ve inceleme komisyonu tara- fından incelenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yükseköğretim kurumu değişikliği durumunda YÖKSİS çıktısında her bir faaliyetin hangi kurumda gerçekleştirildiği gösterilir ve farklı kurumlarda gerçekleşen akademik faali- yetlerin değerlendirilmesi öğretim elemanının kadrosunun bulunduğu yükseköğretim kuru- munda yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başvuru sahipleri, alanları ile ilgili yapmış oldukları faaliyetlerine uygun birim aka- demik teşvik başvuru ve inceleme komisyonuna başvuru yapmakla yükümlüdür. Birim aka- demik teşvik başvuru ve inceleme komisyonu öncelikle başvuru sahibinin faaliyetlerinin ince- lenmeye uygun olup olmadığına karar verir. Uygun görülmeyen başvurular gerekçeli olarak, değerlendirilmek üzere komisyona iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Birim akademik teşvik başvuru ve inceleme komisyonu başvuruları inceleyerek ha- zırladığı karar tutanağını, başvurularla ilgili değerlendirme raporunu ve ekinde puan tablosunu imzalı olarak rektörlüğe bağlı bölümlerde bölüm başkanı, fakültelerde dekan, diğer birimlerde ise müdür tarafından onaylanmış olarak komisyona ilan edilen takvime uygun olarak gönde- rir. Birim akademik teşvik başvuru ve inceleme komisyonu tarafından hazırlanan değerlen- dirme raporunda reddedilen veya puan değerinde değişiklik yapılan akademik faaliyetlerle ilgili olarak açıklamada bulunulması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Komisyon, birim akademik teşvik başvuru ve inceleme komisyonu tarafından gön- derilen başvuruları ve değerlendirme kararlarını inceler. Gerekli gördüğü hallerde başvuru sahiplerinden ek belge ve bilgi talep edebilir ve/veya birimlerden gelen kararlar üzerinde de- ğişiklik yapabilir. Komisyon, hazırladığı karar tutanağını, başvurularla ilgili değerlendirme raporunu ve ekinde puan tablosunu imza altına alır ve nihai kararlarını ilgili araştırmacılara yazılı olarak veya elektronik ortamda duyurur. Komisyon tarafından hazırlanan değerlendirme raporunda reddedilen veya puan değerinde değişiklik yapılan akademik faaliyetlerle ilgili ola- rak açıklamada bulunulması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Komisyon kararlarına karşı duyuru tarihinden itibaren beş işgünü içinde yazılı ola- rak itiraz edilebilir. Komisyon itirazları, itiraz süresinin bittiği tarihten itibaren en geç beş işgünü içerisinde karara bağlar. Komisyonun vereceği kararlar kesindir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Devlet yükseköğretim kurumlarından vakıf yükseköğretim kurumlarında görevlendi- rilen öğretim elemanlarının görevlendirme süresince vakıf yükseköğretim kurumlarında ger- çekleştirdikleri faaliyetler akademik teşvik puanlarının hesaplanmasında dikkate alınmaz. Vakıf yükseköğretim kurumlarından veya başka bir kurumdan Devlet yükseköğretim kurum- ları kadrolarına geçen öğretim elemanlarının akademik teşvik puanlarının hesaplanmasında sadece Devlet yükseköğretim kurumlarında gerçekleştirdikleri faaliyetler esas alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Görevlendirme nedeniyle kurum dışında bulunan öğretim elemanları, kadrolarının bulunduğu kurumlarda uzmanlıklarına uygun birimlere başvuruda bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Yabancı uyruklu öğretim elemanları akademik teşvik ödeneğinden yararlanamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Akademik teşvik faaliyet alanlarının değerlendirilmesi",
+   "tam_metin": "(1) Başvuru sahiplerinin sadece kendi alanı ile ilgili yapmış olduğu faali- yetler akademik teşvik kapsamında değerlendirilir.\n(2) Proje faaliyetinin değerlendirilmesinde sadece bilim, teknoloji ve sanata katkı sağla- yıcı nitelikte yurtiçinde veya yurtdışında başarı ile sonuçlandırılmış ve sonuç raporu onay- lanmış projeler değerlendirmeye alınır. Döner sermaye üzerinden yapılan dış kaynaklı (yurtiçi veya yurtdışı) projelerin bu kapsamda değerlendirilebilmesi için projenin Ar-Ge niteliğinin olması ve toplam proje süresinin dokuz aydan az olmaması koşulu aranır. Türkiye Bilimsel ve Teknolojik Araştırma Kurumunun sadece akademik destekleri bu kapsamda değerlendirmeye alınır, ancak sanayi, kamu, girişimcilik, bilimsel etkinlik ve bilim ve toplum destekleri değer- lendirmeye alınmaz. Araştırma altyapısı oluşturulması, girişimcilik, araştırmacıların ve öğren- cilerin araştırma kültürünün desteklenmesine yönelik projeler, yükseköğretim kurumları tara- fından desteklenen bilimsel araştırma projeleri, yerel kalkınma, topluma hizmet, mesleki eği- tim, sosyal sorumluluk ve benzeri amaçlar için fon sağlayan Türkiye İş Kurumu, Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı, kalkınma ajansları ve benzeri kurumların destekleri, döner sermaye üzerinden yapılan bilirkişilikler ve danışmanlık- lar, Avrupa Birliği Katılım Öncesi Mali Yardım projeleri değerlendirmeye alınmaz. Yürütül- müş bir proje için farklı kurum veya kuruluşlarca tamamlayıcı veya destekleyici mahiyette bütçe desteği sağlanmasına yönelik olup temelde aynı projenin parçası veya uzantısı olan ça- lışmalar için mükerrer puanlama yapılmaz.\n(3) Araştırma faaliyetinin değerlendirilmesinde sadece bilim, teknoloji ve sanata katkı sağlayıcı nitelikte, yükseköğretim kurumu yönetim kurulunun izni ile kurum dışında görev- lendirme ile yurtiçinde veya yurtdışında başarı ile yürütülmüş ve sonuç raporu ilgili kurumla- rın yetkili mercilerince başarılı bulunarak sonuçlandırılmış araştırmalar değerlendirmeye alı- nır. Yükseköğretim kurumu yönetim kurulunun izninin başvuruya eklenmesi gerekir. Araş- tırmalar ay üzerinden değerlendirilir. Eylem planı, fizibilite raporu ve envanter çalışması ile iki aydan az süren araştırmalar değerlendirmeye alınmaz.\n(4) (Değişik:RG-17/1/2020-31011-CK-2043/3 md.) Kitapların ISBN, dergilerin ise ISSN numaralarının olması esastır. Kitap yazarlığı, kitap içinde bölüm yazarlığı ve kitap edi- törlüğü yayıneviyle yapılan sözleşme, yayınevinden ya da editörden gelen davet mektubu gibi evraklarla belgelenmelidir. Kongre, sempozyum, konferans veya benzeri bilimsel etkinlik kitapçıkları ve içeriğinde yayımlanmış bildiriler, yayın kategorisinde değerlendirmeye alın- maz. Sergiler kapsamında hazırlanan küratörlük kitapları, bir kongrede sunulan bildirilerden oluşan kitaplar ve sınavlar için hazırlanmış soru kitapları değerlendirme dışıdır. Kitaplar ile ilgili değerlendirmelerde kitabın yayımlanma yılı esastır. Bu kapsamda daha önce değerlendi- rilen bir kitap veya kitap bölümünün yeni baskısı değerlendirmeye alınmaz. Dergilerde ya- yımlanan makalelerin değerlendirilmesinde ilgili derginin basılmış olması veya elektronik ortamda yayımlanması (Cilt, sayfa ve yıl bilgileri ile künyesi açık bir şekilde sunulmalıdır.) esastır. Diğer uluslararası hakemli dergilerin değerlendirme kapsamında olabilmesi için en az beş yıldır yılda en az bir sayı ile yayımlanıyor olması, derginin editör veya yayın kurulunun uluslararası olması, bilimsel değerlendirme süreci ve bu sürecin nasıl işlediğinin derginin in- ternet sayfasında yer alması ve derginin internet sayfası üzerinden yayımlanmış makalelerin künyelerine ulaşılabilmesi gerekir. Dergilerde editörlüğün değerlendirilmesinde, farklı dergi- lerde de olsa sadece bir editörlük dikkate alınır. Çok editörlü dergilerde sadece baş editör teş- vik kapsamında değerlendirilir. Ulusal ve uluslararası boyutta performansa dayalı ses ve/veya görüntü kayıtlarının değerlendirilmesinde yayımlanmış olma koşulu aranır.\n(5) Tasarım faaliyetinin değerlendirilmesinde sadece bilim, teknoloji ve sanata katkı sağlayıcı nitelikte, başvuru sahibinin kendi alanı ile ilgili olan ve kamu kurumları veya özel hukuk tüzel kişileriyle yapılan sözleşme uyarınca uygulanmış veya ticarileştirilmiş tasarımlar dikkate alınır.\n(6) Sergi faaliyetinin değerlendirilmesinde sanata katkı sağlayıcı nitelikte olanlar dikka- te alınır. Serginin uluslararası olarak değerlendirilmesi için serginin uluslararası olduğunun bölüm, anabilim dalı veya anasanat dalı kurullarınca onaylanmış olması gerekir. Tekrarlayan faaliyetler için en çok iki etkinlik dikkate alınır ve ikinci tekrar etkinliğe öncekinin puanının yarısı verilir. Sergi kapsamındaki etkinliklerin değerlendirilmesinde, eğitim-öğretim faaliyet- leri ve öğrenci kulüp faaliyetleri kapsamındaki sergiler dikkate alınmaz.\n(7) Ulusal incelemesiz patentler değerlendirme kapsamı dışındadır.\n(8) Atıfların değerlendirilmesinde, sadece bu Yönetmelik kapsamında değerlendirilen yayınlarda veya eserlerde ve bu Yönetmelik kapsamında değerlendirilen yayınlara veya eser- lere yapılan atıflar dikkate alınır, diğerleri kapsam dışıdır. Başvuru sahibinin kendi yayınları- na veya eserlerine yaptığı atıflar kapsam dışıdır. Başvuru sahibinin, sadece Devlet yükseköğ- retim kurumlarında üretilen yayınlarına veya eserlerine yapılan atıflar geçerlidir, diğerleri kapsam dışıdır. Atıfların değerlendirilmesinde kişi sayısı dikkate alınmaz, her bir başvuru sahibi için ayrı puanlama yapılır. Aynı yayın veya esere bir kitabın ya da makalenin farklı bölümlerinde veya kısımlarında yapılan atıflar yalnızca bir atıf olarak değerlendirilir. Ancak bölüm yazarları farklı olan kitaplarda farklı bölümlerde yapılan her bir atıf için ayrı puan de- ğerlendirmesi yapılır.\n(9) (Değişik:RG-17/1/2020-31011-CK-2043/3 md.) Tebliğlerin sunulduğu yurt içinde veya yurt dışındaki etkinliğin uluslararası olarak nitelendirilebilmesi için Türkiye dışında en az beş farklı ülkeden sözlü tebliğ sunan konuşmacının katılım sağlaması ve tebliğlerin yarıdan fazlasının Türkiye dışından katılımcılar tarafından sunulması esastır. Ayrıca etkinliğin ulusla- rarası niteliği haiz olup olmadığı hususunda, ödemeye esas teşkil etmek üzere üniversite yöne- tim kurulu kararının olması gerekir. Tebliğlerin değerlendirilmesinde tebliğin ilgili etkinlikte sunulmuş ve bunun belgelendirilmiş olması (etkinlik programı ve etkinliğe tebliğde ismi yer alan en az bir araştırmacının katılım sağladığını gösterir belge) esastır. Ayrıca değerlendirme için tebliğin elektronik veya basılı olarak etkinlik tebliğ kitapçığında yer alması ve yayımlan- mış tam metninin sunulması gerekir.\n(10) Ödüllerin değerlendirilmesinde, ödülün başvuru sahibinin alanı ile ilgili yapmış ol- duğu çalışmalar için verilmiş olması esastır. Tebliğler için verilen ödüller, dergi hakemlikleri için yayınevleri veya dergiler tarafından verilen ödüller ve başvuru sahibinin üniversitesinden aldığı ödüller değerlendirmeye alınmaz.\n(11) Ödüllerin değerlendirilmesinde ödülün alındığı; projelerin ve araştırmaların değer- lendirilmesinde projelerin ve araştırmaların sonuçlandığı; tasarımların değerlendirilmesinde tasarımın sonuçlandığı; patentlerin değerlendirilmesinde patentin tescil edildiği ve sergilerin değerlendirilmesinde serginin açıldığı tarih esas alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuru sahiplerinin sadece kendi alanı ile ilgili yapmış olduğu faali- yetler akademik teşvik kapsamında değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Proje faaliyetinin değerlendirilmesinde sadece bilim, teknoloji ve sanata katkı sağla- yıcı nitelikte yurtiçinde veya yurtdışında başarı ile sonuçlandırılmış ve sonuç raporu onay- lanmış projeler değerlendirmeye alınır. Döner sermaye üzerinden yapılan dış kaynaklı (yurtiçi veya yurtdışı) projelerin bu kapsamda değerlendirilebilmesi için projenin Ar-Ge niteliğinin olması ve toplam proje süresinin dokuz aydan az olmaması koşulu aranır. Türkiye Bilimsel ve Teknolojik Araştırma Kurumunun sadece akademik destekleri bu kapsamda değerlendirmeye alınır, ancak sanayi, kamu, girişimcilik, bilimsel etkinlik ve bilim ve toplum destekleri değer- lendirmeye alınmaz. Araştırma altyapısı oluşturulması, girişimcilik, araştırmacıların ve öğren- cilerin araştırma kültürünün desteklenmesine yönelik projeler, yükseköğretim kurumları tara- fından desteklenen bilimsel araştırma projeleri, yerel kalkınma, topluma hizmet, mesleki eği- tim, sosyal sorumluluk ve benzeri amaçlar için fon sağlayan Türkiye İş Kurumu, Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı, kalkınma ajansları ve benzeri kurumların destekleri, döner sermaye üzerinden yapılan bilirkişilikler ve danışmanlık- lar, Avrupa Birliği Katılım Öncesi Mali Yardım projeleri değerlendirmeye alınmaz. Yürütül- müş bir proje için farklı kurum veya kuruluşlarca tamamlayıcı veya destekleyici mahiyette bütçe desteği sağlanmasına yönelik olup temelde aynı projenin parçası veya uzantısı olan ça- lışmalar için mükerrer puanlama yapılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Araştırma faaliyetinin değerlendirilmesinde sadece bilim, teknoloji ve sanata katkı sağlayıcı nitelikte, yükseköğretim kurumu yönetim kurulunun izni ile kurum dışında görev- lendirme ile yurtiçinde veya yurtdışında başarı ile yürütülmüş ve sonuç raporu ilgili kurumla- rın yetkili mercilerince başarılı bulunarak sonuçlandırılmış araştırmalar değerlendirmeye alı- nır. Yükseköğretim kurumu yönetim kurulunun izninin başvuruya eklenmesi gerekir. Araş- tırmalar ay üzerinden değerlendirilir. Eylem planı, fizibilite raporu ve envanter çalışması ile iki aydan az süren araştırmalar değerlendirmeye alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Değişik:RG-17/1/2020-31011-CK-2043/3 md.) Kitapların ISBN, dergilerin ise ISSN numaralarının olması esastır. Kitap yazarlığı, kitap içinde bölüm yazarlığı ve kitap edi- törlüğü yayıneviyle yapılan sözleşme, yayınevinden ya da editörden gelen davet mektubu gibi evraklarla belgelenmelidir. Kongre, sempozyum, konferans veya benzeri bilimsel etkinlik kitapçıkları ve içeriğinde yayımlanmış bildiriler, yayın kategorisinde değerlendirmeye alın- maz. Sergiler kapsamında hazırlanan küratörlük kitapları, bir kongrede sunulan bildirilerden oluşan kitaplar ve sınavlar için hazırlanmış soru kitapları değerlendirme dışıdır. Kitaplar ile ilgili değerlendirmelerde kitabın yayımlanma yılı esastır. Bu kapsamda daha önce değerlendi- rilen bir kitap veya kitap bölümünün yeni baskısı değerlendirmeye alınmaz. Dergilerde ya- yımlanan makalelerin değerlendirilmesinde ilgili derginin basılmış olması veya elektronik ortamda yayımlanması (Cilt, sayfa ve yıl bilgileri ile künyesi açık bir şekilde sunulmalıdır.) esastır. Diğer uluslararası hakemli dergilerin değerlendirme kapsamında olabilmesi için en az beş yıldır yılda en az bir sayı ile yayımlanıyor olması, derginin editör veya yayın kurulunun uluslararası olması, bilimsel değerlendirme süreci ve bu sürecin nasıl işlediğinin derginin in- ternet sayfasında yer alması ve derginin internet sayfası üzerinden yayımlanmış makalelerin künyelerine ulaşılabilmesi gerekir. Dergilerde editörlüğün değerlendirilmesinde, farklı dergi- lerde de olsa sadece bir editörlük dikkate alınır. Çok editörlü dergilerde sadece baş editör teş- vik kapsamında değerlendirilir. Ulusal ve uluslararası boyutta performansa dayalı ses ve/veya görüntü kayıtlarının değerlendirilmesinde yayımlanmış olma koşulu aranır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Tasarım faaliyetinin değerlendirilmesinde sadece bilim, teknoloji ve sanata katkı sağlayıcı nitelikte, başvuru sahibinin kendi alanı ile ilgili olan ve kamu kurumları veya özel hukuk tüzel kişileriyle yapılan sözleşme uyarınca uygulanmış veya ticarileştirilmiş tasarımlar dikkate alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Sergi faaliyetinin değerlendirilmesinde sanata katkı sağlayıcı nitelikte olanlar dikka- te alınır. Serginin uluslararası olarak değerlendirilmesi için serginin uluslararası olduğunun bölüm, anabilim dalı veya anasanat dalı kurullarınca onaylanmış olması gerekir. Tekrarlayan faaliyetler için en çok iki etkinlik dikkate alınır ve ikinci tekrar etkinliğe öncekinin puanının yarısı verilir. Sergi kapsamındaki etkinliklerin değerlendirilmesinde, eğitim-öğretim faaliyet- leri ve öğrenci kulüp faaliyetleri kapsamındaki sergiler dikkate alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Ulusal incelemesiz patentler değerlendirme kapsamı dışındadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Atıfların değerlendirilmesinde, sadece bu Yönetmelik kapsamında değerlendirilen yayınlarda veya eserlerde ve bu Yönetmelik kapsamında değerlendirilen yayınlara veya eser- lere yapılan atıflar dikkate alınır, diğerleri kapsam dışıdır. Başvuru sahibinin kendi yayınları- na veya eserlerine yaptığı atıflar kapsam dışıdır. Başvuru sahibinin, sadece Devlet yükseköğ- retim kurumlarında üretilen yayınlarına veya eserlerine yapılan atıflar geçerlidir, diğerleri kapsam dışıdır. Atıfların değerlendirilmesinde kişi sayısı dikkate alınmaz, her bir başvuru sahibi için ayrı puanlama yapılır. Aynı yayın veya esere bir kitabın ya da makalenin farklı bölümlerinde veya kısımlarında yapılan atıflar yalnızca bir atıf olarak değerlendirilir. Ancak bölüm yazarları farklı olan kitaplarda farklı bölümlerde yapılan her bir atıf için ayrı puan de- ğerlendirmesi yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "(Değişik:RG-17/1/2020-31011-CK-2043/3 md.) Tebliğlerin sunulduğu yurt içinde veya yurt dışındaki etkinliğin uluslararası olarak nitelendirilebilmesi için Türkiye dışında en az beş farklı ülkeden sözlü tebliğ sunan konuşmacının katılım sağlaması ve tebliğlerin yarıdan fazlasının Türkiye dışından katılımcılar tarafından sunulması esastır. Ayrıca etkinliğin ulusla- rarası niteliği haiz olup olmadığı hususunda, ödemeye esas teşkil etmek üzere üniversite yöne- tim kurulu kararının olması gerekir. Tebliğlerin değerlendirilmesinde tebliğin ilgili etkinlikte sunulmuş ve bunun belgelendirilmiş olması (etkinlik programı ve etkinliğe tebliğde ismi yer alan en az bir araştırmacının katılım sağladığını gösterir belge) esastır. Ayrıca değerlendirme için tebliğin elektronik veya basılı olarak etkinlik tebliğ kitapçığında yer alması ve yayımlan- mış tam metninin sunulması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Ödüllerin değerlendirilmesinde, ödülün başvuru sahibinin alanı ile ilgili yapmış ol- duğu çalışmalar için verilmiş olması esastır. Tebliğler için verilen ödüller, dergi hakemlikleri için yayınevleri veya dergiler tarafından verilen ödüller ve başvuru sahibinin üniversitesinden aldığı ödüller değerlendirmeye alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Ödüllerin değerlendirilmesinde ödülün alındığı; projelerin ve araştırmaların değer- lendirilmesinde projelerin ve araştırmaların sonuçlandığı; tasarımların değerlendirilmesinde tasarımın sonuçlandığı; patentlerin değerlendirilmesinde patentin tescil edildiği ve sergilerin değerlendirilmesinde serginin açıldığı tarih esas alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Akademik teşvik ödeneğinin hesaplanması",
+   "tam_metin": "(1) Akademik teşvik ödemesi, en yüksek Devlet memuru brüt aylık tutarı- nın; profesör kadrosunda bulunanlar için %100’üne, doçent kadrosunda bulunanlar için %90’ına, doktor öğretim üyesi kadrosunda bulunanlar için %80’ine, araştırma görevlisi ve öğretim görevlisi kadrolarında bulunanlar için %70’ine, akademik teşvik puanının yüze bö- lünmesiyle bulunacak oranın uygulanması suretiyle hesaplanır [Akademik teşvik ödemesi tutarı = en yüksek Devlet memuru brüt aylığı x akademik kadro unvanlarına göre belirlenmiş olan oran x (akademik teşvik puanı/100)].\n(2) Akademik teşvik puanı, bu Yönetmeliğin ekinde yer alan Faaliyet Hesaplama Tablo- su esas alınarak aşağıdaki şekilde hesaplanır (Tablo 4).\na) Öncelikle her bir akademik faaliyet türünün puanı hesaplanır. Bu hesaplama, öğretim elemanının her bir faaliyet türü için tanımlanan faaliyetlerden dolayı almış olduğu oranların toplamı ile her bir akademik faaliyet türü için belirlenmiş olan puanın çarpılması sonucu elde edilir [Akademik faaliyet türü puanı = faaliyet oranları toplamı x akademik faaliyet türü için belirlenmiş olan puan].\nb) Her bir akademik faaliyet türünden elde edilen puanların toplanmasıyla akademik teşvik ödemesine esas akademik teşvik puanı hesaplanır.\n(3) Öğretim elemanının her bir faaliyet türünden topladığı faaliyet puanı akademik faa- liyet türü için belirlenmiş olan puanı, akademik teşvik puanı (toplam faaliyet puanı) ise yüz puanı geçemez.\n(4) Çok isimli yayın (makale, derleme, kitap veya kitap bölümü), tebliğ ve patent için oranlar belirlenirken faaliyetteki kişi sayısına göre farklı değerler alan aşağıdaki tablodaki (k) katsayısı esas alınır (Tablo 1). Tablo 1: (k) Katsayısı Değeri Kişi sayısı k 1 1 2 0,8 3 0,6 4 0,45 5 6 7 veya daha fazla 1/kişi sayısı\n(5) Akademik teşvik kapsamında değerlendirilebilecek projeler için başvuru sahibinin projedeki rolü aşağıdaki tabloda yer alan (r) katsayısı esas alınarak belirlenir (Tablo 2). Tablo 2: (r) Katsayısı Değeri Projedeki rol r Yürütücü 1 Araştırmacı, Bursiyer 0,5\n(6) (Değişik:RG-17/1/2020-31011-CK-2043/4 md.) SCI, SCI-Expanded, SSCI ve AHCI kapsamındaki dergilerde yayımlanmış araştırma makalesi, derleme makale (müstakil yayımlanmış olma şartıyla editöre mektup, yorum, vaka takdimi, teknik not, araştırma notu ve kitap eleştirisi) için akademik teşvik puanının hesaplanmasında makalenin yayımlandığı yıl için derginin ISI Web of Science tarafından en son yayımlanan Çeyreklik (Quartile) sınıfla- masını esas alan ve aşağıdaki tabloda yer alan (p) katsayısı kullanılır. Ancak en son çeyreklik listesinden sonra kapsama alınan dergilerin ilgili Q değeri kabul edilir, Q değeri belirlenme- miş dergiler için en alt katsayı değeri uygulanır. AHCI kapsamındaki dergiler için katsayı değeri 0,5 olarak uygulanır. (Tablo 3). (Değişik tablo:RG-17/1/2020-31011-CK-2043/4 md.) Tablo 3: (p) Katsayısı Değeri Dergi ISI Web of Science Çeyreklik Grubu P Q1 1 Q2 0,8 Q3 0,5 Q4 0,25\n(7) Özel bir paylaşım oranı olmayan veya isim sıralaması veya derecelendirmesi bu- lunmayan faaliyetler için “oran/kişi sayısı” oranı dikkate alınır. Ancak, sergi faaliyet türünde- ki karma etkinlikler ve uluslararası boyutta performansa dayalı yayımlanmış karma ses ve/veya görüntü kaydı kişi sayısına bakılmaksızın tam puanla değerlendirilir.\n(8) Puanların ve ödemelerin hesaplanmasında öğretim elemanının teşvik başvurusu yap- tığı tarihteki kadro unvanı esas alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik teşvik ödemesi, en yüksek Devlet memuru brüt aylık tutarı- nın; profesör kadrosunda bulunanlar için %100’üne, doçent kadrosunda bulunanlar için %90’ına, doktor öğretim üyesi kadrosunda bulunanlar için %80’ine, araştırma görevlisi ve öğretim görevlisi kadrolarında bulunanlar için %70’ine, akademik teşvik puanının yüze bö- lünmesiyle bulunacak oranın uygulanması suretiyle hesaplanır [Akademik teşvik ödemesi tutarı = en yüksek Devlet memuru brüt aylığı x akademik kadro unvanlarına göre belirlenmiş olan oran x (akademik teşvik puanı/100)].",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademik teşvik puanı, bu Yönetmeliğin ekinde yer alan Faaliyet Hesaplama Tablo- su esas alınarak aşağıdaki şekilde hesaplanır (Tablo 4).",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öncelikle her bir akademik faaliyet türünün puanı hesaplanır. Bu hesaplama, öğretim elemanının her bir faaliyet türü için tanımlanan faaliyetlerden dolayı almış olduğu oranların toplamı ile her bir akademik faaliyet türü için belirlenmiş olan puanın çarpılması sonucu elde edilir [Akademik faaliyet türü puanı = faaliyet oranları toplamı x akademik faaliyet türü için belirlenmiş olan puan]."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Her bir akademik faaliyet türünden elde edilen puanların toplanmasıyla akademik teşvik ödemesine esas akademik teşvik puanı hesaplanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğretim elemanının her bir faaliyet türünden topladığı faaliyet puanı akademik faa- liyet türü için belirlenmiş olan puanı, akademik teşvik puanı (toplam faaliyet puanı) ise yüz puanı geçemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Çok isimli yayın (makale, derleme, kitap veya kitap bölümü), tebliğ ve patent için oranlar belirlenirken faaliyetteki kişi sayısına göre farklı değerler alan aşağıdaki tablodaki (k) katsayısı esas alınır (Tablo 1). Tablo 1: (k) Katsayısı Değeri Kişi sayısı k 1 1 2 0,8 3 0,6 4 0,45 5 6 7 veya daha fazla 1/kişi sayısı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Akademik teşvik kapsamında değerlendirilebilecek projeler için başvuru sahibinin projedeki rolü aşağıdaki tabloda yer alan (r) katsayısı esas alınarak belirlenir (Tablo 2). Tablo 2: (r) Katsayısı Değeri Projedeki rol r Yürütücü 1 Araştırmacı, Bursiyer 0,5",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "(Değişik:RG-17/1/2020-31011-CK-2043/4 md.) SCI, SCI-Expanded, SSCI ve AHCI kapsamındaki dergilerde yayımlanmış araştırma makalesi, derleme makale (müstakil yayımlanmış olma şartıyla editöre mektup, yorum, vaka takdimi, teknik not, araştırma notu ve kitap eleştirisi) için akademik teşvik puanının hesaplanmasında makalenin yayımlandığı yıl için derginin ISI Web of Science tarafından en son yayımlanan Çeyreklik (Quartile) sınıfla- masını esas alan ve aşağıdaki tabloda yer alan (p) katsayısı kullanılır. Ancak en son çeyreklik listesinden sonra kapsama alınan dergilerin ilgili Q değeri kabul edilir, Q değeri belirlenme- miş dergiler için en alt katsayı değeri uygulanır. AHCI kapsamındaki dergiler için katsayı değeri 0,5 olarak uygulanır. (Tablo 3). (Değişik tablo:RG-17/1/2020-31011-CK-2043/4 md.) Tablo 3: (p) Katsayısı Değeri Dergi ISI Web of Science Çeyreklik Grubu P Q1 1 Q2 0,8 Q3 0,5 Q4 0,25",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Özel bir paylaşım oranı olmayan veya isim sıralaması veya derecelendirmesi bu- lunmayan faaliyetler için “oran/kişi sayısı” oranı dikkate alınır. Ancak, sergi faaliyet türünde- ki karma etkinlikler ve uluslararası boyutta performansa dayalı yayımlanmış karma ses ve/veya görüntü kaydı kişi sayısına bakılmaksızın tam puanla değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Puanların ve ödemelerin hesaplanmasında öğretim elemanının teşvik başvurusu yap- tığı tarihteki kadro unvanı esas alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Milli Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi ve Polis Aka- demisi",
+   "tam_metin": "(1) Milli Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi ve Polis Akademisi kadrolarında görev yapan öğretim elemanları için 4 üncü, 5 inci ve 6 ncı maddelerde yer alan hususlar, ilgisine göre rektör veya akademi başkanları tarafından belirle- nir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Milli Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi ve Polis Akademisi kadrolarında görev yapan öğretim elemanları için 4 üncü, 5 inci ve 6 ncı maddelerde yer alan hususlar, ilgisine göre rektör veya akademi başkanları tarafından belirle- nir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Diğer hükümler",
+   "tam_metin": "(1) Bu Yönetmelikte belirlenen faaliyet alanları dışında başvuru yapıla- maz.\n(2) Akademik teşvik ödeneği;\na) Öğretim elemanlarına 2914 sayılı Kanun ve 27/7/1967 tarihli ve 926 sayılı Türk Si- lahlı Kuvvetleri Personel Kanunu uyarınca aylık ödendiği sürece yapılır.\nb) Her bir takvim yılı için bir önceki yılda gerçekleştirilen faaliyetler esas alınmak sure- tiyle hesaplanan akademik teşvik puanı üzerinden Şubat ayının onbeşinden itibaren oniki ay süreyle her ayın onbeşinde ödenir.\nc) Damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve ilgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz.\n(3) Akademik teşvik ödeneğinin ödenebilmesi için akademik teşvik puanının en az otuz olması gerekir.\n(4) Akademik teşvik ödemeleri sürerken kurum değiştirenlerin ödemeleri yeni yükse- köğretim kurumlarınca yapılır.\n(5) Ödeme yapıldıktan sonra gerçeğe aykırı veya bu Yönetmelik kapsamına girmediği anlaşılan faaliyetler için başvuruda bulunduğu tespit edilenlere yapılan ödemeler kanuni fai- ziyle birlikte geri alınır. Gerçeğe aykırı, yanlış veya yanıltıcı bildirimde bulunanlar hakkında komisyonun tespit ve bildirimi ile inceleme başlatılır. İnceleme sonucuna göre cezai müeyyi- delerin uygulanmasının gerekmesi halinde genel hükümler uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte belirlenen faaliyet alanları dışında başvuru yapıla- maz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademik teşvik ödeneği;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğretim elemanlarına 2914 sayılı Kanun ve 27/7/1967 tarihli ve 926 sayılı Türk Si- lahlı Kuvvetleri Personel Kanunu uyarınca aylık ödendiği sürece yapılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Her bir takvim yılı için bir önceki yılda gerçekleştirilen faaliyetler esas alınmak sure- tiyle hesaplanan akademik teşvik puanı üzerinden Şubat ayının onbeşinden itibaren oniki ay süreyle her ayın onbeşinde ödenir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve ilgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Akademik teşvik ödeneğinin ödenebilmesi için akademik teşvik puanının en az otuz olması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Akademik teşvik ödemeleri sürerken kurum değiştirenlerin ödemeleri yeni yükse- köğretim kurumlarınca yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ödeme yapıldıktan sonra gerçeğe aykırı veya bu Yönetmelik kapsamına girmediği anlaşılan faaliyetler için başvuruda bulunduğu tespit edilenlere yapılan ödemeler kanuni fai- ziyle birlikte geri alınır. Gerçeğe aykırı, yanlış veya yanıltıcı bildirimde bulunanlar hakkında komisyonun tespit ve bildirimi ile inceleme başlatılır. İnceleme sonucuna göre cezai müeyyi- delerin uygulanmasının gerekmesi halinde genel hükümler uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlükten kaldırılan mevzuat",
+   "tam_metin": "(1) 27/12/2016 tarihli ve 2016/9714 sayılı Bakanlar Kurulu Kararı ile yü- rürlüğe konulan Akademik Teşvik Ödeneği Yönetmeliği yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "27/12/2016 tarihli ve 2016/9714 sayılı Bakanlar Kurulu Kararı ile yü- rürlüğe konulan Akademik Teşvik Ödeneği Yönetmeliği yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Sayıştayın görüşü alınarak hazırlanan bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sayıştayın görüşü alınarak hazırlanan bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_tesvik_odenegi_yonetmeligi_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

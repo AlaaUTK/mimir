@@ -1,0 +1,348 @@
+{
+ "mevzuat_id": "mevzuat:odtu_insan_arastirmalari_etik_kurulu_calisma",
+ "ad": "ODTÜ İnsan Araştırmaları Etik Kurulu Çalışma Yönergesi",
+ "kisa_ad": "İnsan Araştırmaları Etik Kurulu Çalışma Yönergesi",
+ "madde_prefix": "odtu_insan_arastirmalari_etik_kurulu_calisma",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "075 İnsan Araştırmaları Etik Kurulu Çalışma Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı; Orta Teknik Üniversitesi bünyesinde ve/veya dışında yapılan ve insan katılımcılardan veri elde etmeyi gerektiren araştırmaların (anket çalışmaları, laboratuvar deneyleri, alan deneyleri, mülakat, inceleme vb.) öngörülebilecek etik bir probleme izin vermeyecek şekilde tasarlanıp tasarlanmadığını değerlendirmek üzere oluşturulmuş olan Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulunun (İAEK) çalışma esaslarını ve yöntemini belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı; Orta Teknik Üniversitesi bünyesinde ve/veya dışında yapılan ve insan katılımcılardan veri elde etmeyi gerektiren araştırmaların (anket çalışmaları, laboratuvar deneyleri, alan deneyleri, mülakat, inceleme vb.) öngörülebilecek etik bir probleme izin vermeyecek şekilde tasarlanıp tasarlanmadığını değerlendirmek üzere oluşturulmuş olan Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulunun (İAEK) çalışma esaslarını ve yöntemini belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge; Orta Doğu Teknik Üniversitesi mensuplarının veya Üniversite dışından araştırmacıların, her türlü bilimsel araştırmaya konu olan insanlarla veya insanlar üzerinde yapacakları deney, inceleme, alan çalışmalarının; temel sağlık, güvenlik, insan hakları, hukuk ilkeleri ve evrensel etik ilkeler açısından değerlendirilmesine ilişkin süreç ve ilkeleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge; Orta Doğu Teknik Üniversitesi mensuplarının veya Üniversite dışından araştırmacıların, her türlü bilimsel araştırmaya konu olan insanlarla veya insanlar üzerinde yapacakları deney, inceleme, alan çalışmalarının; temel sağlık, güvenlik, insan hakları, hukuk ilkeleri ve evrensel etik ilkeler açısından değerlendirilmesine ilişkin süreç ve ilkeleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Yükseköğretim Kurulu Genel Kurulu’nun 29.08.2012 tarihli toplantısında alınan 2012.18.946 sayılı kararı ile yürürlüğe giren Yükseköğretim Kurulu Bilimsel Araştırma ve Yayın Etiği Yönergesi ve 2547 sayılı Yükseköğretim Öğretim Kanunu’nun 14. ve 42. maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim Kurulu Genel Kurulu’nun 29.08.2012 tarihli toplantısında alınan 2012.18.946 sayılı kararı ile yürürlüğe giren Yükseköğretim Kurulu Bilimsel Araştırma ve Yayın Etiği Yönergesi ve 2547 sayılı Yükseköğretim Öğretim Kanunu’nun 14. ve 42. maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "TANIMLAR",
+   "tam_metin": "(1) Bu yönergede,\na) Üniversite; Orta Doğu Teknik Üniversitesini,\nb) Uygulamalı Etik Araştırma Merkezi (UEAM); Orta Doğu Teknik Üniversitesi Uygulamalı Etik Araştırma Merkezini,\nc) Rektör; Orta Doğu Teknik Üniversitesi Rektörünü,\nd) İnsan Araştırmaları Etik Kurulu (İAEK); ODTÜ İnsan Araştırmaları Etik Kurulunu,\ne) İnsan Araştırmaları; İnsanlardan farklı teknik, yol ve yöntemlerle veri toplamayı gerektiren çalışmaları,\nf) Hakem; İnsan Araştırmaları Etik Kurulu tarafından seçilmiş olan, kendisine gönderilen insan araştırmasını etik açıdan değerlendirmekle yükümlü öğretim üyesini,\ng) Sorumlu Araştırmacı; Başvurusu yapılan araştırmanın etik, bilimsel, teknik, idari mali ve hukuki her türlü sorumluluğunu taşıyan araştırmacıyı,\nh) Danışman; Bir araştırmanın bilimsel sorumluluğunda payı olan ve araştırmanın yürütülmesinde görev alan öğretim elemanını,\ni) Başkan; Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulu Başkanını,\nj) Üye; Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulu Üyesini,\nk) Sekretarya; Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulu Sekretaryasını ifade eder. BÖLÜM 2",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite; Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Uygulamalı Etik Araştırma Merkezi (UEAM); Orta Doğu Teknik Üniversitesi Uygulamalı Etik Araştırma Merkezini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör; Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İnsan Araştırmaları Etik Kurulu (İAEK); ODTÜ İnsan Araştırmaları Etik Kurulunu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İnsan Araştırmaları; İnsanlardan farklı teknik, yol ve yöntemlerle veri toplamayı gerektiren çalışmaları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Hakem; İnsan Araştırmaları Etik Kurulu tarafından seçilmiş olan, kendisine gönderilen insan araştırmasını etik açıdan değerlendirmekle yükümlü öğretim üyesini,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Sorumlu Araştırmacı; Başvurusu yapılan araştırmanın etik, bilimsel, teknik, idari mali ve hukuki her türlü sorumluluğunu taşıyan araştırmacıyı,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Danışman; Bir araştırmanın bilimsel sorumluluğunda payı olan ve araştırmanın yürütülmesinde görev alan öğretim elemanını,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Başkan; Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulu Başkanını,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Üye; Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulu Üyesini,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Sekretarya; Orta Doğu Teknik Üniversitesi İnsan Araştırmaları Etik Kurulu Sekretaryasını ifade eder. BÖLÜM 2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İNSAN ARAŞTIRMALARI ETİK KURULUNUN OLUŞTURULMASI, YAPISI ve ÇALIŞMA ŞEKLİ",
+   "tam_metin": "(1) Yedi asıl ve iki yedek üyeden oluşan İAEK üyeleri Rektör tarafından görevlendirilir ve görevlendirme üyelere resmi yazı ile bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yedi asıl ve iki yedek üyeden oluşan İAEK üyeleri Rektör tarafından görevlendirilir ve görevlendirme üyelere resmi yazı ile bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Tamamı öğretim üyelerinden oluşan İAEK üyelerinin seçiminde, Üniversite…",
+   "tam_metin": "(1) Tamamı öğretim üyelerinden oluşan İAEK üyelerinin seçiminde, Üniversite içi temsiliyet ve ağırlıklı olarak insan araştırmaları yapan disiplinlerin/bölümlerin temsiliyeti gözetilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tamamı öğretim üyelerinden oluşan İAEK üyelerinin seçiminde, Üniversite içi temsiliyet ve ağırlıklı olarak insan araştırmaları yapan disiplinlerin/bölümlerin temsiliyeti gözetilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "İAEK üyelerinin görev süresi 3 yıldır. Görev süresi…",
+   "tam_metin": "(1) İAEK üyelerinin görev süresi 3 yıldır. Görev süresi dolan üye, bir dönem daha görevlendirilebilir. Görev süresi dolmadan boşalan üyelik görevini, yerine geçtiği kişinin süresini tamamlamak üzere, yedek üye, yedek üye bulunmadığı zaman görevlendirilecek yeni üye üstlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İAEK üyelerinin görev süresi 3 yıldır. Görev süresi dolan üye, bir dönem daha görevlendirilebilir. Görev süresi dolmadan boşalan üyelik görevini, yerine geçtiği kişinin süresini tamamlamak üzere, yedek üye, yedek üye bulunmadığı zaman görevlendirilecek yeni üye üstlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "İAE Üyeliği yalnızca aşağıdaki durumlarda sona erer, bunların…",
+   "tam_metin": "(1) İAE Üyeliği yalnızca aşağıdaki durumlarda sona erer, bunların dışında herhangi bir nedenle İAEK üyelerinin görevlerine son verilemez:\na. Görev süresinin tamamlanması,\nb. Yurt dışı görev, sağlık sorunu gibi gerekçelerle kesintisiz bir şekilde altı ayı aşan bir süreyle İnsan Araştırmaları Etik Kurul toplantılarına katılamayacağının anlaşılması,\nc. Bir takvim yılı içinde mazeretsiz olarak toplam üç toplantıya katılamaması,\nd. Etik ihlalinde bulunduğuna dair adli veya idari karar veya tespit bulunması. Üyeler, bir ay önceden yazılı olarak bildirmek koşuluyla istifa edebilirler. Geçerli mazeret bulunması halinde süre koşulu aranmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İAE Üyeliği yalnızca aşağıdaki durumlarda sona erer, bunların dışında herhangi bir nedenle İAEK üyelerinin görevlerine son verilemez:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Görev süresinin tamamlanması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurt dışı görev, sağlık sorunu gibi gerekçelerle kesintisiz bir şekilde altı ayı aşan bir süreyle İnsan Araştırmaları Etik Kurul toplantılarına katılamayacağının anlaşılması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir takvim yılı içinde mazeretsiz olarak toplam üç toplantıya katılamaması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Etik ihlalinde bulunduğuna dair adli veya idari karar veya tespit bulunması. Üyeler, bir ay önceden yazılı olarak bildirmek koşuluyla istifa edebilirler. Geçerli mazeret bulunması halinde süre koşulu aranmaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İAEK, Başkanın gündemli çağırısı üzerine ayda bir kez…",
+   "tam_metin": "(1) İAEK, Başkanın gündemli çağırısı üzerine ayda bir kez toplanır. Toplantı günü saati ve gündemi toplantıdan önce üyelere yazılı olarak bildirilir. Gerekli durumlarda toplantı başlangıcında gündeme ek madde eklenebilir. İAEK gerektiğinde Başkanının çağrısı ile olağanüstü toplanabilir. Toplantı kararlarında salt çoğunluk aranır. BÖLÜM 3",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İAEK, Başkanın gündemli çağırısı üzerine ayda bir kez toplanır. Toplantı günü saati ve gündemi toplantıdan önce üyelere yazılı olarak bildirilir. Gerekli durumlarda toplantı başlangıcında gündeme ek madde eklenebilir. İAEK gerektiğinde Başkanının çağrısı ile olağanüstü toplanabilir. Toplantı kararlarında salt çoğunluk aranır. BÖLÜM 3",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İNSAN ARAŞTIRMALARI ETİK KURULUNUN GÖREVİ",
+   "tam_metin": "(1) İAEK’nin temel görevleri;\na. Üniversite içinden veya dışından araştırmacılar tarafından değerlendirilmek üzere gönderilen araştırmaların (anket çalışmaları, laboratuvar deneyleri, alan deneyleri, mülakat, inceleme vb.) etik açıdan öngörülebilecek bir probleme izin vermeyecek bir şekilde tasarlanıp tasarlanmadığını değerlendirmek, değerlendirilmesini sağlamak,\nb. İnsan araştırmalarının etik açıdan değerlendirilmesi sürecinde hakem olarak görev yapacak öğretim elemanlarını seçmek, hakemlere oryantasyon vermek/bilgilendirme yapmak,\nc. Durum değerlendirmesi ve bilgi paylaşım amacı ile hakemlerle periyodik toplantılar yapmak,\nd. İnsan araştırmaları etik değerlendirme sürecine yönelik Üniversite içinde farkındalık yaratmak, İAEK değerlendirme sürecine yönelik yapılan düzenleme ve değişiklikler konusunda Üniversite içinde duyuru ve bilgilendirmeler yapmak,\ne. Üniversiteye yeni katılan potansiyel araştırmacılara, İAEK sürecine yönelik bilgilendirmeler yapmak, var olan oryantasyon programlarına (ör. AGEP, İGEP gibi) bu konuda destek sağlamaktır. BÖLÜM 4",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İAEK’nin temel görevleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite içinden veya dışından araştırmacılar tarafından değerlendirilmek üzere gönderilen araştırmaların (anket çalışmaları, laboratuvar deneyleri, alan deneyleri, mülakat, inceleme vb.) etik açıdan öngörülebilecek bir probleme izin vermeyecek bir şekilde tasarlanıp tasarlanmadığını değerlendirmek, değerlendirilmesini sağlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İnsan araştırmalarının etik açıdan değerlendirilmesi sürecinde hakem olarak görev yapacak öğretim elemanlarını seçmek, hakemlere oryantasyon vermek/bilgilendirme yapmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Durum değerlendirmesi ve bilgi paylaşım amacı ile hakemlerle periyodik toplantılar yapmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İnsan araştırmaları etik değerlendirme sürecine yönelik Üniversite içinde farkındalık yaratmak, İAEK değerlendirme sürecine yönelik yapılan düzenleme ve değişiklikler konusunda Üniversite içinde duyuru ve bilgilendirmeler yapmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversiteye yeni katılan potansiyel araştırmacılara, İAEK sürecine yönelik bilgilendirmeler yapmak, var olan oryantasyon programlarına (ör. AGEP, İGEP gibi) bu konuda destek sağlamaktır. BÖLÜM 4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "İNSAN ARAŞTIRMALARI ETİK KURULU BAŞVURULARI ve DEĞERLENDİRME SÜRECİ",
+   "tam_metin": "(1) Üniversite mensuplarınca yapılacak olan ve insandan veri toplamayı gerektiren tüm çalışmalar/araştırmalar için İAEK değerlendirme sürecinden geçmek üzere başvuru yapılması gerekir. Üniversite dışından araştırmacılar tarafından yapılan başvurular, başvuru yapan araştırmacının bağlı olduğu kurumda İAEK muadili bir yapının ve/veya değerlendirme sürecinin olmaması durumunda kabul edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite mensuplarınca yapılacak olan ve insandan veri toplamayı gerektiren tüm çalışmalar/araştırmalar için İAEK değerlendirme sürecinden geçmek üzere başvuru yapılması gerekir. Üniversite dışından araştırmacılar tarafından yapılan başvurular, başvuru yapan araştırmacının bağlı olduğu kurumda İAEK muadili bir yapının ve/veya değerlendirme sürecinin olmaması durumunda kabul edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Araştırma başvuruları İAEK’ye internet üzerinden (“online” olarak), posta…",
+   "tam_metin": "(1) Araştırma başvuruları İAEK’ye internet üzerinden (“online” olarak), posta yoluyla ya da elden yapılabilir. İnternet üzerinden yapılan başvurularda, diğer formlarla birlikte, sorumlu araştırmacının ve varsa danışmanın elektronik imzalarının olduğu başvuru formunun (ya da başvuru formunun imzalanmış ve taranmış kopyasının) Sekretaryaya iletilmesi gerekmektedir. Başvuru dosyasında bulunması gereken dokümanlara (Başvuru Formu, Gönüllü Katılım Formu, Veli Onay Formu –varsa-, Katılım Sonrası Bilgi Formu, kullanılacak yazılı veri toplama araçlarının birer örneği ve Başvuru Kontrol listesi) UEAM ve/veya IAEK web sayfalarından (ueam@metu.edu.tr) erişilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma başvuruları İAEK’ye internet üzerinden (“online” olarak), posta yoluyla ya da elden yapılabilir. İnternet üzerinden yapılan başvurularda, diğer formlarla birlikte, sorumlu araştırmacının ve varsa danışmanın elektronik imzalarının olduğu başvuru formunun (ya da başvuru formunun imzalanmış ve taranmış kopyasının) Sekretaryaya iletilmesi gerekmektedir. Başvuru dosyasında bulunması gereken dokümanlara (Başvuru Formu, Gönüllü Katılım Formu, Veli Onay Formu –varsa-, Katılım Sonrası Bilgi Formu, kullanılacak yazılı veri toplama araçlarının birer örneği ve Başvuru Kontrol listesi) UEAM ve/veya IAEK web sayfalarından (ueam@metu.edu.tr) erişilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "İAEK yapılan başvuruları ön değerlendirmeye tabi tutar, ön…",
+   "tam_metin": "(1) İAEK yapılan başvuruları ön değerlendirmeye tabi tutar, ön değerlendirmeyi geçen başvurular en az bir hakeme elektronik ortamda gönderilir. Eksik başvurular hakkında sorumlu araştırmacıya sekretarya tarafından bilgi verilir. Eksiklikler tamamlanmadan başvuru dosyası değerlendirme sürecine alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İAEK yapılan başvuruları ön değerlendirmeye tabi tutar, ön değerlendirmeyi geçen başvurular en az bir hakeme elektronik ortamda gönderilir. Eksik başvurular hakkında sorumlu araştırmacıya sekretarya tarafından bilgi verilir. Eksiklikler tamamlanmadan başvuru dosyası değerlendirme sürecine alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Hakem değerlendirmelerinin tamamlanmasından sonra İAEK onayına sunulan başvuruların…",
+   "tam_metin": "(1) Hakem değerlendirmelerinin tamamlanmasından sonra İAEK onayına sunulan başvuruların sonucu Sekretarya aracılığı ile başvuru sahibi araştırmacıya iletilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hakem değerlendirmelerinin tamamlanmasından sonra İAEK onayına sunulan başvuruların sonucu Sekretarya aracılığı ile başvuru sahibi araştırmacıya iletilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "İAEK’ye yapılan başvurular 6 hafta içinde sonuçlandırılır. BÖLÜM…",
+   "tam_metin": "(1) İAEK’ye yapılan başvurular 6 hafta içinde sonuçlandırılır. BÖLÜM 5",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İAEK’ye yapılan başvurular 6 hafta içinde sonuçlandırılır. BÖLÜM 5",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "İZLEME ve ARŞİV",
+   "tam_metin": "(1) İnsan Araştırmaları Etik Kurulu başvuruları ve onayları en az 5 yıl süre ile arşivde saklanır. Ayrıca İAEK’nin onaylanmış Çalışma Yönergesi, üyelerinin görevlendirme yazılarının birer örneği, İnsan Araştırmaları Kurul Üyelerinin özgeçmişleri ve diğer tüm yazışmalar İnsan Araştırmaları Sekretaryası tarafından dosyalanır. BÖLÜM 5",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İnsan Araştırmaları Etik Kurulu başvuruları ve onayları en az 5 yıl süre ile arşivde saklanır. Ayrıca İAEK’nin onaylanmış Çalışma Yönergesi, üyelerinin görevlendirme yazılarının birer örneği, İnsan Araştırmaları Kurul Üyelerinin özgeçmişleri ve diğer tüm yazışmalar İnsan Araştırmaları Sekretaryası tarafından dosyalanır. BÖLÜM 5",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m17",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 17",
+   "madde_basligi": "YÜRÜRLÜK ve YÜRÜTME",
+   "tam_metin": "(1) Bu yönerge Orta Doğu Teknik Üniversitesi Senatosunun kararıyla yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Orta Doğu Teknik Üniversitesi Senatosunun kararıyla yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m18",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Bu esaslar Orta Doğu Teknik Üniversitesi Rektörü tarafından…",
+   "tam_metin": "(1) Bu esaslar Orta Doğu Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu esaslar Orta Doğu Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

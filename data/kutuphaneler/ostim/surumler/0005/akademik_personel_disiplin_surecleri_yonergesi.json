@@ -1,0 +1,682 @@
+{
+ "mevzuat_id": "mevzuat:akademik_personel_disiplin_surecleri_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Akademik Personel Disiplin Süreçleri Yönergesi",
+ "kisa_ad": "Akademik Personel Disiplin Süreçleri Yönergesi",
+ "madde_prefix": "akademik_personel_disiplin_surecleri_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "016 AKADEMİK PERSONEL DİSİPLİN SÜREÇLERİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak, Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi’nde tam zamanlı veya yarı zamanlı görev yapan akademik personelin disiplin işlemlerinin usul ve esaslarını kapsamaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi’nde tam zamanlı veya yarı zamanlı görev yapan akademik personelin disiplin işlemlerinin usul ve esaslarını kapsamaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak, Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge 2547 sayılı Yükseköğretim Kanunu’nun 53 ve devamı maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge 2547 sayılı Yükseköğretim Kanunu’nun 53 ve devamı maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak, Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Akademisyen: 2547 sayılı Kanun ve ilgili mevzuat gereğince Üniversite’de kadrolu veya yarı zamanlı olarak görev yapan öğretim elemanını,\nb) Disiplin Amiri: Akademisyenin görev yapmakta olduğu bölümün bağlı olduğu idari birimin (fakülte, yüksekokul, enstitü) amirini,\nc) Disiplin Kurulu: İdari birimlerin yönetim kurullarını,\nç) İnsan Kaynakları Daire Başkanlığı: Üniversite ve bağlı birimlerin insan kaynaklarından sorumlu bölümü,\nd) Kanun: 2547 sayılı Yükseköğretim Kanununu,\ne) Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanı’nı,\nf) Rapor: Soruşturma neticesinde hazırlanan soruşturma raporunu,\ng) Raportör: Soruşturmacı tarafından gerekli görülmesi halinde soruşturma raporunu hazırlamak üzere atanacak personeli,\nğ) Rektör: OSTİM Teknik Üniversitesi’nin Rektörünü\nh) Soruşturmacı: Disiplin amiri tarafından soruşturmayı yapmak üzere birim içerisinden atanacak veya Rektörün izin vermesi halinde diğer birimlerden atanacak kişi veya veya komisyonu,\nı) Üniversite: OSTİM Teknik Üniversitesi’ni,\ni) Üniversite Disiplin Kurulu: Üniversite Yönetim Kurulu’nu,\nj) Yüksek Disiplin Kurulu: Yükseköğretim Kurulu Başkanlığı Genel Kurulu’nu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Akademisyen: 2547 sayılı Kanun ve ilgili mevzuat gereğince Üniversite’de kadrolu veya yarı zamanlı olarak görev yapan öğretim elemanını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Disiplin Amiri: Akademisyenin görev yapmakta olduğu bölümün bağlı olduğu idari birimin (fakülte, yüksekokul, enstitü) amirini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Disiplin Kurulu: İdari birimlerin yönetim kurullarını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İnsan Kaynakları Daire Başkanlığı: Üniversite ve bağlı birimlerin insan kaynaklarından sorumlu bölümü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kanun: 2547 sayılı Yükseköğretim Kanununu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanı’nı,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Rapor: Soruşturma neticesinde hazırlanan soruşturma raporunu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Raportör: Soruşturmacı tarafından gerekli görülmesi halinde soruşturma raporunu hazırlamak üzere atanacak personeli,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi’nin Rektörünü"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Soruşturmacı: Disiplin amiri tarafından soruşturmayı yapmak üzere birim içerisinden atanacak veya Rektörün izin vermesi halinde diğer birimlerden atanacak kişi veya veya komisyonu,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesi’ni,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Üniversite Disiplin Kurulu: Üniversite Yönetim Kurulu’nu,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Yüksek Disiplin Kurulu: Yükseköğretim Kurulu Başkanlığı Genel Kurulu’nu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m4",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları, Zamanaşımı Süreleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Disiplin Suçları ve Cezaları",
+   "tam_metin": "(1) Disiplin suçları ve cezaları 2547 sayılı Kanunun 53’üncü maddesinde düzenlenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin suçları ve cezaları 2547 sayılı Kanunun 53’üncü maddesinde düzenlenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Disiplin Suçları ve Cezaları, Zamanaşımı Süreleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Soruşturma Açma ve Ceza Verme Zamanaşımı Süreleri",
+   "tam_metin": "(1) Disiplin suçu niteliğindeki fiil ve halleri işleyenler hakkında, bu fiil ve hallerin işlendiğinin soruşturmaya yetkili amirlerce öğrenildiği tarihten itibaren;\na) Uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması ve birden fazla ücretten kesme cezalarında bir ay içinde disiplin soruşturmasına,\nb) Üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezasında altı ay içinde disiplin soruşturmasına, başlanmadığı takdirde disiplin soruşturması açılamaz.\n(2) Ön inceleme neticesinde disiplin suçu oluşturan bir eylemin işlendiğinin öğrenilmesi durumunda, zamanaşımı süresi ön inceleme raporunun makama sunulduğu tarihten itibaren başlar.\n(3) Disiplin cezası verilmesini gerektiren fiillerin işlendiği tarihten itibaren iki yıl, üniversite öğretim mesleğinden çıkarma cezasını gerektiren fiil açısından altı yıl geçmiş ise disiplin cezası verilemez.\n(4) Bilimsel bir eserin akademik atama ve terfilerde kullanılması ya da kısmen veya tamamen yeniden yayımlanması hâlinde birinci fıkrada belirtilen zamanaşımı süreleri yeniden işlemeye başlar.\n(5) Disiplin cezasının yargı kararıyla iptal edilmesi hâlinde, kararın idareye ulaştığı tarihten itibaren kalan disiplin ceza zamanaşımı süresi içerisinde, zamanaşımı süresinin dolması veya üç aydan daha az süre kalması hâlinde en geç üç ay içerisinde karar gerekçesi dikkate alınarak yeniden disiplin cezası tesis edilebilir.\n(6) Soruşturmacıların soruşturma onayının kendilerine tebliğ edildiği tarihten itibaren makul bir süre içerisinde soruşturmayı tamamlamaları gerekmekte olup, soruşturmanın zamanaşımı süresi içerisinde tamamlanmaması halinde soruşturmacıların hukuki ve cezai sorumlulukları doğar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin suçu niteliğindeki fiil ve halleri işleyenler hakkında, bu fiil ve hallerin işlendiğinin soruşturmaya yetkili amirlerce öğrenildiği tarihten itibaren;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması ve birden fazla ücretten kesme cezalarında bir ay içinde disiplin soruşturmasına,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezasında altı ay içinde disiplin soruşturmasına, başlanmadığı takdirde disiplin soruşturması açılamaz."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ön inceleme neticesinde disiplin suçu oluşturan bir eylemin işlendiğinin öğrenilmesi durumunda, zamanaşımı süresi ön inceleme raporunun makama sunulduğu tarihten itibaren başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Disiplin cezası verilmesini gerektiren fiillerin işlendiği tarihten itibaren iki yıl, üniversite öğretim mesleğinden çıkarma cezasını gerektiren fiil açısından altı yıl geçmiş ise disiplin cezası verilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bilimsel bir eserin akademik atama ve terfilerde kullanılması ya da kısmen veya tamamen yeniden yayımlanması hâlinde birinci fıkrada belirtilen zamanaşımı süreleri yeniden işlemeye başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Disiplin cezasının yargı kararıyla iptal edilmesi hâlinde, kararın idareye ulaştığı tarihten itibaren kalan disiplin ceza zamanaşımı süresi içerisinde, zamanaşımı süresinin dolması veya üç aydan daha az süre kalması hâlinde en geç üç ay içerisinde karar gerekçesi dikkate alınarak yeniden disiplin cezası tesis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Soruşturmacıların soruşturma onayının kendilerine tebliğ edildiği tarihten itibaren makul bir süre içerisinde soruşturmayı tamamlamaları gerekmekte olup, soruşturmanın zamanaşımı süresi içerisinde tamamlanmaması halinde soruşturmacıların hukuki ve cezai sorumlulukları doğar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m6",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Soruşturmanın Açılması",
+   "tam_metin": "(1) Disiplin soruşturması soruşturma açmaya yetkili Disiplin Amiri tarafından başlatılabilecektir.\n(2) Disiplin Amirlerinin yardımcıları ancak disiplin amirinin görevinin başında bulunmadığı zamanlarda, vekaleten görevlendirilmişlerse soruşturma açabilir.\n(3) Disiplin amirleri, disiplin suçu işlediği şüphesi bulunan personel hakkında resen disiplin soruşturması açabilir veya açtırabilir. Bölüm Başkanı, anabilim, ana sanat, bilim veya sanat dalları başkanları, merkez müdürleri görev alanları ile ilgili disiplin soruşturma taleplerini en yakın disiplin amirine yaparlar.\n(4) Disiplin amiri sadece personelin savunmasını almak suretiyle, soruşturma yapılmaksızın disiplin cezası veremez.\n(5) Soyut iddialar içeren şikayetler ve basit şüpheye dayanan olaylarda soruşturma açılmadan önce “ön inceleme” yapılabilir.\n(6) Bir disiplin eylemi ile ilgili olarak birden çok disiplin soruşturması yürütülemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin soruşturması soruşturma açmaya yetkili Disiplin Amiri tarafından başlatılabilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Disiplin Amirlerinin yardımcıları ancak disiplin amirinin görevinin başında bulunmadığı zamanlarda, vekaleten görevlendirilmişlerse soruşturma açabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Disiplin amirleri, disiplin suçu işlediği şüphesi bulunan personel hakkında resen disiplin soruşturması açabilir veya açtırabilir. Bölüm Başkanı, anabilim, ana sanat, bilim veya sanat dalları başkanları, merkez müdürleri görev alanları ile ilgili disiplin soruşturma taleplerini en yakın disiplin amirine yaparlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Disiplin amiri sadece personelin savunmasını almak suretiyle, soruşturma yapılmaksızın disiplin cezası veremez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Soyut iddialar içeren şikayetler ve basit şüpheye dayanan olaylarda soruşturma açılmadan önce “ön inceleme” yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bir disiplin eylemi ile ilgili olarak birden çok disiplin soruşturması yürütülemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Soruşturma Açmaya Yetkili Amirler",
+   "tam_metin": "(1) Disiplin soruşturması açma yetkisi, 2547 sayılı Yükseköğretim Kanunun 53. maddesinde disiplin amiri olarak sayılmış sıralı amirlere aittir.\n(2) Üst disiplin amiri disiplin soruşturması açmışsa, alt disiplin amiri aynı konuda soruşturma açamaz. Alt disiplin amirinin açtığı soruşturma ise daha sonra açılsa dahi üst amirin aynı konuda açacağı soruşturma ile birleştirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin soruşturması açma yetkisi, 2547 sayılı Yükseköğretim Kanunun 53. maddesinde disiplin amiri olarak sayılmış sıralı amirlere aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üst disiplin amiri disiplin soruşturması açmışsa, alt disiplin amiri aynı konuda soruşturma açamaz. Alt disiplin amirinin açtığı soruşturma ise daha sonra açılsa dahi üst amirin aynı konuda açacağı soruşturma ile birleştirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Soruşturmacı Tayini",
+   "tam_metin": "(1) Disiplin amiri soruşturmayı kendisi yapabileceği gibi soruşturmayı yapmak üzere birim içerisinden soruşturmacı veya komisyon görevlendirebilir. Ancak soruşturmayı yapmak üzere uygun öğretim elemanının olmaması vb. zorunlu hallerde rektörlük aracılığıyla diğer birimlerden soruşturmacı talep edilebilir.\n(2) Soruşturmacının görev ve unvanı, soruşturulanın görev ve unvanının üstünde veya onunla aynı düzeyde olacak şekilde belirlenir.\n(3) Fiilin ast ile üst tarafından birlikte işlenmesi hâlinde soruşturma usulü ve disiplin cezası verme yetkisi üste göre belirlenir.\n(4) Soruşturulanın disiplin cezası verilmesini gerektiren fiili işlediği ve disiplin soruşturmasının başlatıldığı tarihteki görev veya unvanının farklı olması hâlinde disiplin soruşturması, üst görev veya unvanı esas alınarak yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin amiri soruşturmayı kendisi yapabileceği gibi soruşturmayı yapmak üzere birim içerisinden soruşturmacı veya komisyon görevlendirebilir. Ancak soruşturmayı yapmak üzere uygun öğretim elemanının olmaması vb. zorunlu hallerde rektörlük aracılığıyla diğer birimlerden soruşturmacı talep edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Soruşturmacının görev ve unvanı, soruşturulanın görev ve unvanının üstünde veya onunla aynı düzeyde olacak şekilde belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Fiilin ast ile üst tarafından birlikte işlenmesi hâlinde soruşturma usulü ve disiplin cezası verme yetkisi üste göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Soruşturulanın disiplin cezası verilmesini gerektiren fiili işlediği ve disiplin soruşturmasının başlatıldığı tarihteki görev veya unvanının farklı olması hâlinde disiplin soruşturması, üst görev veya unvanı esas alınarak yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Soruşturma Onayı",
+   "tam_metin": "(1) Disiplin soruşturması, disiplin suçu işlendiğinin şikayetle, ihbarla ya da bizzat öğrenilmesi durumunda Disiplin Amirinin onay vermesi ile soruşturma açılır.\n(2) Fiili işleyenin emeklilik veya başka nedenlerle görevinin sona ermesi, hakkında soruşturma açılmasına ve soruşturmanın devamına engel olmaz. Bu durumda soruşturma sonunda verilen disiplin cezası, özlük dosyasında saklanır. Aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezaları ilgilinin kamu görevine dönmesi ya da başka bir vakıf yükseköğretim kurumunda göreve başlaması halinde uygulanmak üzere bildirilir.\n(3) Soruşturmanın kimin hakkında açıldığı açık, anlaşılır ve karışıklığa mahal vermeyecek şekilde ifade edilmelidir. Fail bilinmiyorsa Soruşturmacıdan failin belirlenmesi istenmeli ve soruşturma konusu fiilin nelerden ibaret olduğu açıkça belirtilir.\n(4) Disiplin amirinin yazacağı soruşturma onay yazısında isnat edilen suçun, 2547 sayılı Kanunun hangi maddesi kapsamında değerlendirileceğinin ifade edilmez.\n(5) Soruşturma onayının bir sureti bilgi için Personel Daire Başkanlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin soruşturması, disiplin suçu işlendiğinin şikayetle, ihbarla ya da bizzat öğrenilmesi durumunda Disiplin Amirinin onay vermesi ile soruşturma açılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fiili işleyenin emeklilik veya başka nedenlerle görevinin sona ermesi, hakkında soruşturma açılmasına ve soruşturmanın devamına engel olmaz. Bu durumda soruşturma sonunda verilen disiplin cezası, özlük dosyasında saklanır. Aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezaları ilgilinin kamu görevine dönmesi ya da başka bir vakıf yükseköğretim kurumunda göreve başlaması halinde uygulanmak üzere bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Soruşturmanın kimin hakkında açıldığı açık, anlaşılır ve karışıklığa mahal vermeyecek şekilde ifade edilmelidir. Fail bilinmiyorsa Soruşturmacıdan failin belirlenmesi istenmeli ve soruşturma konusu fiilin nelerden ibaret olduğu açıkça belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Disiplin amirinin yazacağı soruşturma onay yazısında isnat edilen suçun, 2547 sayılı Kanunun hangi maddesi kapsamında değerlendirileceğinin ifade edilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Soruşturma onayının bir sureti bilgi için Personel Daire Başkanlığına gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Soruşturmanın Yapılması",
+   "tam_metin": "(1) Soruşturma onayı gecikilmeksizin soruşturmacıya bildirilir.\n(2) Soruşturma, görevlendirme yazısının soruşturmacıya tebliğ tarihinden itibaren iki ay içinde tamamlanır. Soruşturma bu süre içinde tamamlanamaz ise soruşturmacı gerekçeli olarak ek süre talep edebilir, disiplin amiri gerekçeyi değerlendirerek ve zamanaşımı sürelerini dikkate alarak karar verir. Ek süre 2 aylık soruşturma süresinin ya da ek sürenin bitiminden itibaren başlar.\n(3) Soruşturmacı soruşturma konusuyla ilgili tanık dinleyebilir, bilirkişi incelemesi, keşif yapabilir ve her türlü delili toplar.\n(4) Her soruşturma işlemi bir tutanakla tespit edilir. Tutanak, işlemin nerede ve ne zaman yapıldığı, işlemin mahiyeti, kimlerin katıldığı, ifade alınmış ise soruları ve cevapları belirtecek şekilde düzenlenir. Tutanak Soruşturmacı, Raportör, ifade sahibi veya belge sorumluları ile keşif yapılmışsa hazır bulunanlar tarafından imzalanır.\n(5) Soruşturmacının talep ettiği bilgi ve belgeler ilgili birimler ve kişiler tarafından gecikmeksizin kendisine verilir.\n(6) Soruşturulana, iddialar hakkında savunma imkânı tanınmadan disiplin cezası verilemez. Soruşturmacı, bir savunmaya davet yazısını soruşturulana tebliğ eder. Disiplin soruşturması açılan ve savunma istenen fiilin neden ibaret bulunduğu ile belirtilen tarihte savunmasını yapmadığı takdirde savunmadan vazgeçmiş sayılacağı ve savunmasını güçlendirecek delilleri beraberinde getirmesi ihtarı savunmaya davet yazısında açıkça belirtilmelidir. Savunmaya davet yazısının soruşturulana tebliğ edildiği tarih ile savunmasının alınacağı tarih arasındaki süre yedi (7) günden az olmamalıdır. Sürelerin hesabında davet yazısının tebliğ edildiği gün hesaba katılmaz.\n(7) Soruşturma gizli olup ifade sırasında, soruşturmacı ya da soruşturma komisyonu üyeleri, Raportör, ifade sahibi ve varsa vekili dışında kimse bulunamaz. Soruşturulan, vekaletnamesi olmak şartıyla ifade sırasında yanında avukat bulundurabilir. Bu taktirde ifade tutanağının avukat tarafından da imzalanması gerekmektedir.\n(8) Bir fiilden dolayı soruşturulan hakkında adli makamlarca ceza soruşturması veya kovuşturması yapılıyor olması, aynı fiilden dolayı disiplin soruşturması yapılmasına, ceza verilmesine ve bu cezanın yerine getirilmesine engel değildir. Gerektiğinde ceza kovuşturması bekletici mesele yapılır. Bu durumda disiplin soruşturmasına ilişkin zamanaşımı süreleri durur. Yine bir fiilin diğer kanunlar uyarınca idari yaptırıma bağlanmış olması, aynı fiile disiplin cezası verilmesine engel teşkil etmez.\n(9) Soruşturma devam etmekte iken soruşturma konusu fiilde belirtilen kişilerden başka sorumlu ya da fiillerin varlığının tespiti halinde, bu kişi ya da fiillerin de soruşturmaya dahil edilmesi soruşturmayı açan makamdan istenir. Bu durumda soruşturmayı açan makam, konuyu değerlendirerek bu fiil ya da kişilerin de soruşturmaya dahil edildiğine ilişkin ek bir onay alarak soruşturmacıya bildirir ya da gerek görürse bu fiil ve kişiler hakkında yeni bir soruşturma açar. Soruşturmayı açan makam, soruşturmacı tarafından bildirilen kişi hakkında soruşturma açmaya yetkili olmadığı takdirde durumu ivedilikle Rektörlük Makamına bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Soruşturma onayı gecikilmeksizin soruşturmacıya bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Soruşturma, görevlendirme yazısının soruşturmacıya tebliğ tarihinden itibaren iki ay içinde tamamlanır. Soruşturma bu süre içinde tamamlanamaz ise soruşturmacı gerekçeli olarak ek süre talep edebilir, disiplin amiri gerekçeyi değerlendirerek ve zamanaşımı sürelerini dikkate alarak karar verir. Ek süre 2 aylık soruşturma süresinin ya da ek sürenin bitiminden itibaren başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Soruşturmacı soruşturma konusuyla ilgili tanık dinleyebilir, bilirkişi incelemesi, keşif yapabilir ve her türlü delili toplar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Her soruşturma işlemi bir tutanakla tespit edilir. Tutanak, işlemin nerede ve ne zaman yapıldığı, işlemin mahiyeti, kimlerin katıldığı, ifade alınmış ise soruları ve cevapları belirtecek şekilde düzenlenir. Tutanak Soruşturmacı, Raportör, ifade sahibi veya belge sorumluları ile keşif yapılmışsa hazır bulunanlar tarafından imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Soruşturmacının talep ettiği bilgi ve belgeler ilgili birimler ve kişiler tarafından gecikmeksizin kendisine verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Soruşturulana, iddialar hakkında savunma imkânı tanınmadan disiplin cezası verilemez. Soruşturmacı, bir savunmaya davet yazısını soruşturulana tebliğ eder. Disiplin soruşturması açılan ve savunma istenen fiilin neden ibaret bulunduğu ile belirtilen tarihte savunmasını yapmadığı takdirde savunmadan vazgeçmiş sayılacağı ve savunmasını güçlendirecek delilleri beraberinde getirmesi ihtarı savunmaya davet yazısında açıkça belirtilmelidir. Savunmaya davet yazısının soruşturulana tebliğ edildiği tarih ile savunmasının alınacağı tarih arasındaki süre yedi (7) günden az olmamalıdır. Sürelerin hesabında davet yazısının tebliğ edildiği gün hesaba katılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Soruşturma gizli olup ifade sırasında, soruşturmacı ya da soruşturma komisyonu üyeleri, Raportör, ifade sahibi ve varsa vekili dışında kimse bulunamaz. Soruşturulan, vekaletnamesi olmak şartıyla ifade sırasında yanında avukat bulundurabilir. Bu taktirde ifade tutanağının avukat tarafından da imzalanması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bir fiilden dolayı soruşturulan hakkında adli makamlarca ceza soruşturması veya kovuşturması yapılıyor olması, aynı fiilden dolayı disiplin soruşturması yapılmasına, ceza verilmesine ve bu cezanın yerine getirilmesine engel değildir. Gerektiğinde ceza kovuşturması bekletici mesele yapılır. Bu durumda disiplin soruşturmasına ilişkin zamanaşımı süreleri durur. Yine bir fiilin diğer kanunlar uyarınca idari yaptırıma bağlanmış olması, aynı fiile disiplin cezası verilmesine engel teşkil etmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Soruşturma devam etmekte iken soruşturma konusu fiilde belirtilen kişilerden başka sorumlu ya da fiillerin varlığının tespiti halinde, bu kişi ya da fiillerin de soruşturmaya dahil edilmesi soruşturmayı açan makamdan istenir. Bu durumda soruşturmayı açan makam, konuyu değerlendirerek bu fiil ya da kişilerin de soruşturmaya dahil edildiğine ilişkin ek bir onay alarak soruşturmacıya bildirir ya da gerek görürse bu fiil ve kişiler hakkında yeni bir soruşturma açar. Soruşturmayı açan makam, soruşturmacı tarafından bildirilen kişi hakkında soruşturma açmaya yetkili olmadığı takdirde durumu ivedilikle Rektörlük Makamına bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Soruşturma Raporunun Düzenlenmesi ve Teslimi",
+   "tam_metin": "(1) Soruşturma sona erdiğinde bir soruşturma raporu düzenlenir. Raporda soruşturma onayı, soruşturmaya başlama tarihi, soruşturulanın kimliği, resmi sıfatı, suç konuları, soruşturmanın safhaları, deliller ve alınan savunma özetlenir.\n(2) Her suç maddesi ayrı ayrı tahlil edilerek, delillere göre suçun sabit olup olmadığı tartışılır, suç sabitse uygulanacak ceza teklif edilir.\n(3) Dosya kapsamındaki tüm belge asılları veya aslı yoksa suretleri bir dizi pusulasına bağlanarak rapora eklenir ve gecikmeden, soruşturma raporu 2 nüsha, ekler tek nüsha olarak soruşturmayı açan makama teslim edilir.\n(4) Soruşturma raporunun sonuç kısmında; gerekçeleriyle birlikte şüphelinin üzerine atılı fiili işleyip işlemediği, suçlu ise fiilin akademik personel yönünden 2547 sayılı Yükseköğretim Kanunun 53. maddesinin hangi bentleri kapsamında suç sayıldığı açıkça belirtilmeli ve ceza önerilmelidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Soruşturma sona erdiğinde bir soruşturma raporu düzenlenir. Raporda soruşturma onayı, soruşturmaya başlama tarihi, soruşturulanın kimliği, resmi sıfatı, suç konuları, soruşturmanın safhaları, deliller ve alınan savunma özetlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Her suç maddesi ayrı ayrı tahlil edilerek, delillere göre suçun sabit olup olmadığı tartışılır, suç sabitse uygulanacak ceza teklif edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Dosya kapsamındaki tüm belge asılları veya aslı yoksa suretleri bir dizi pusulasına bağlanarak rapora eklenir ve gecikmeden, soruşturma raporu 2 nüsha, ekler tek nüsha olarak soruşturmayı açan makama teslim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Soruşturma raporunun sonuç kısmında; gerekçeleriyle birlikte şüphelinin üzerine atılı fiili işleyip işlemediği, suçlu ise fiilin akademik personel yönünden 2547 sayılı Yükseköğretim Kanunun 53. maddesinin hangi bentleri kapsamında suç sayıldığı açıkça belirtilmeli ve ceza önerilmelidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Şüphelinin Son Savunmasının Alınması",
+   "tam_metin": "(1) Soruşturmacının dosyayı teslim etmesinden sonra, disiplin cezası vermeye yetkili makamlar gerek görürse, isnat edilen fiil ve soruşturma raporunda önerilen disiplin cezasını da belirtmek suretiyle tekrar savunma isteyebilir.\n(2) Savunmaya davet yazısında şüpheliye, hakkında disiplin cezası açılan fiilin neden ibaret bulunduğu, teklif edilen disiplin cezası ve savunmasını verilen sürede yapmaması halinde savunma hakkından vazgeçmiş sayılacağı bildirilir.\n(3) Hakkında üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezası istenenler soruşturma evrakını inceleme, tanık dinletme, disiplin kurulunda sözlü veya yazılı olarak kendisi veya vekili vasıtasıyla savunma yapma hakkına sahiptir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Soruşturmacının dosyayı teslim etmesinden sonra, disiplin cezası vermeye yetkili makamlar gerek görürse, isnat edilen fiil ve soruşturma raporunda önerilen disiplin cezasını da belirtmek suretiyle tekrar savunma isteyebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Savunmaya davet yazısında şüpheliye, hakkında disiplin cezası açılan fiilin neden ibaret bulunduğu, teklif edilen disiplin cezası ve savunmasını verilen sürede yapmaması halinde savunma hakkından vazgeçmiş sayılacağı bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Hakkında üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezası istenenler soruşturma evrakını inceleme, tanık dinletme, disiplin kurulunda sözlü veya yazılı olarak kendisi veya vekili vasıtasıyla savunma yapma hakkına sahiptir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Disiplin Soruşturması",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Disiplin Kurulları",
+   "tam_metin": "(1) Üniversite disiplin kurulu üniversite yönetim kuruludur.\n(2) Rektörlüğe bağlı birimlerdeki disiplin kurulu; akademik personel ve daire başkanı kadrosunun dengi ve üstü kadrolarda bulunanlar için rektör yardımcısı başkanlığında üniversite yönetim kurulunca her takvim yılı başında belirlenen profesör unvanlı dört öğretim üyesinden oluşur.\n(3) Disiplin kurullarında profesörlerle ilgili hususların görüşülmesinde doçent ve doktor öğretim üyesi, doçentlerle ilgili hususların görüşülmesinde doktor öğretim üyesi ve kendileri ile ilgili hususların görüşülmesinde ilgili üyeler görüşmelere katılamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite disiplin kurulu üniversite yönetim kuruludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Rektörlüğe bağlı birimlerdeki disiplin kurulu; akademik personel ve daire başkanı kadrosunun dengi ve üstü kadrolarda bulunanlar için rektör yardımcısı başkanlığında üniversite yönetim kurulunca her takvim yılı başında belirlenen profesör unvanlı dört öğretim üyesinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Disiplin kurullarında profesörlerle ilgili hususların görüşülmesinde doçent ve doktor öğretim üyesi, doçentlerle ilgili hususların görüşülmesinde doktor öğretim üyesi ve kendileri ile ilgili hususların görüşülmesinde ilgili üyeler görüşmelere katılamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin Cezası Verilirken Dikkat Edilecek Hususlar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Disiplin Cezasını Vermeye Yetkili Birimler",
+   "tam_metin": "(1) Disiplin suçunun ve şüphelinin niteliğine göre disiplin cezası verme yetkisi farklı amir ve kurullara aittir. Disiplin cezası verme yetkisi devredilemez.\n(2) Uyarma ve kınama cezaları Disiplin Amiri tarafından verilir.\n(3) Aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezaları Disiplin Kurulunun kararı ile verilir.\n(4) Üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezaları atamaya yetkili amirin teklifi üzerine Yüksek Disiplin Kurulu kararıyla verilir.\n(5) Rektörler ve dekanlar hakkında aylıktan veya ücretten kesme, kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme, üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezaları Yüksek Disiplin Kurulu kararıyla verilir.\n(6) Görevden uzaklaştırma cezası vermeye Rektör yetkilidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin suçunun ve şüphelinin niteliğine göre disiplin cezası verme yetkisi farklı amir ve kurullara aittir. Disiplin cezası verme yetkisi devredilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Uyarma ve kınama cezaları Disiplin Amiri tarafından verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezaları Disiplin Kurulunun kararı ile verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezaları atamaya yetkili amirin teklifi üzerine Yüksek Disiplin Kurulu kararıyla verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Rektörler ve dekanlar hakkında aylıktan veya ücretten kesme, kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme, üniversite öğretim mesleğinden çıkarma ve kamu görevinden çıkarma cezaları Yüksek Disiplin Kurulu kararıyla verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Görevden uzaklaştırma cezası vermeye Rektör yetkilidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin Cezası Verilirken Dikkat Edilecek Hususlar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Disiplin Cezası Verilirken Dikkat Edilecek Hususlar",
+   "tam_metin": "(1) Aynı fiile birden fazla disiplin cezası verilemez. Ancak şüphelinin eylemi birden çok disiplin suçu teşkil etmesi halinde, birden çok disiplin cezası değil, en ağır olan ceza ile cezalandırılması gerekir. Ancak farklı fiiller nedeniyle tek bir soruşturma açılmışsa her fiil ayrı ayrı değerlendirilir.\n(2) Disiplin cezası verilmesine sebep olmuş bir fiilin, cezaların özlük dosyasından çıkarılmasına ilişkin süre içinde tekerrüründe bir derece ağır ceza uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aynı fiile birden fazla disiplin cezası verilemez. Ancak şüphelinin eylemi birden çok disiplin suçu teşkil etmesi halinde, birden çok disiplin cezası değil, en ağır olan ceza ile cezalandırılması gerekir. Ancak farklı fiiller nedeniyle tek bir soruşturma açılmışsa her fiil ayrı ayrı değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Disiplin cezası verilmesine sebep olmuş bir fiilin, cezaların özlük dosyasından çıkarılmasına ilişkin süre içinde tekerrüründe bir derece ağır ceza uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Disiplin Cezası Verilirken Dikkat Edilecek Hususlar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Disiplin Cezalarında Takdir Yetkisi",
+   "tam_metin": "(1) Soruşturulanın geçmişi ve sicil durumu ceza kararına etki eder. Geçmiş hizmetleri sırasındaki çalışmaları olumlu olan ve ödül veya başarı belgesi alanlar için verilecek cezalarda bir derece hafif olanı uygulanabilir. Bir alt cezanın uygulanması ya da uygulanmayacak ise gerekçesinin kararda açıklanması zorunludur.\n(2) Disiplin cezası verilmesine sebep olmuş bir fiilin, cezaların özlük dosyasından çıkarılmasına ilişkin süre içinde tekerrüründe bir derece ağır ceza uygulanır. Tekerrüre esas alınacak cezanın, süresi içerisinde itiraz edilmemesi veya itirazın reddedilmesi suretiyle kesinleşmiş olması gerekir. Aynı derecede cezayı gerektiren fakat ayrı fiiller nedeniyle verilen disiplin cezalarının üçüncü uygulamasında bir derece ağır ceza verilir. Kanunla affedilmiş disiplin cezaları ile tekerrür nedeniyle verilen bir derece ağır cezalar tekerrüre esas alınmaz.\n(3) Bir alt veya bir üst ceza uygulama yetkisi asıl disiplin cezasını vermeye yetkili amir veya kurula aittir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Soruşturulanın geçmişi ve sicil durumu ceza kararına etki eder. Geçmiş hizmetleri sırasındaki çalışmaları olumlu olan ve ödül veya başarı belgesi alanlar için verilecek cezalarda bir derece hafif olanı uygulanabilir. Bir alt cezanın uygulanması ya da uygulanmayacak ise gerekçesinin kararda açıklanması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Disiplin cezası verilmesine sebep olmuş bir fiilin, cezaların özlük dosyasından çıkarılmasına ilişkin süre içinde tekerrüründe bir derece ağır ceza uygulanır. Tekerrüre esas alınacak cezanın, süresi içerisinde itiraz edilmemesi veya itirazın reddedilmesi suretiyle kesinleşmiş olması gerekir. Aynı derecede cezayı gerektiren fakat ayrı fiiller nedeniyle verilen disiplin cezalarının üçüncü uygulamasında bir derece ağır ceza verilir. Kanunla affedilmiş disiplin cezaları ile tekerrür nedeniyle verilen bir derece ağır cezalar tekerrüre esas alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir alt veya bir üst ceza uygulama yetkisi asıl disiplin cezasını vermeye yetkili amir veya kurula aittir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m17",
+   "bolum": "BEŞİNCİ BÖLÜM - Kararların İlgiliye Tebliği, Uygulama ve İtiraz",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Kararın Tebliği",
+   "tam_metin": "(1) Soruşturma kapsamında tüm yazışmalar iadeli taahhütlü olarak yapılır. Evrakın elden verilmesi halinde alınacak imzalı belge dosyada muhafaza edilir.\n(2) Elden tebligat ceza vermeye yetkili makam tarafından bizzat yapılmaması durumunda, kapalı zarf içinde ve gizliliğe riayet edilerek, imza karşılığı tebliğ edilir.\n(3) Disiplin cezasının tebliğine ilişkin yazıda itiraz usul ve süresi açıkça belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Soruşturma kapsamında tüm yazışmalar iadeli taahhütlü olarak yapılır. Evrakın elden verilmesi halinde alınacak imzalı belge dosyada muhafaza edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Elden tebligat ceza vermeye yetkili makam tarafından bizzat yapılmaması durumunda, kapalı zarf içinde ve gizliliğe riayet edilerek, imza karşılığı tebliğ edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Disiplin cezasının tebliğine ilişkin yazıda itiraz usul ve süresi açıkça belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m18",
+   "bolum": "BEŞİNCİ BÖLÜM - Kararların İlgiliye Tebliği, Uygulama ve İtiraz",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Disiplin Cezalarının Uygulanması",
+   "tam_metin": "(1) Disiplin cezaları verildiği tarihten itibaren hüküm ifade eder ve derhal uygulanır. Aylıktan veya ücretten kesme cezası ile kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezası ise cezanın verildiği tarihi izleyen aybaşında uygulanır. Ceza vermeye yetkili makam tarafından hangi oranda aylıktan kesme uygulanacağı kararda belirtilmelidir.\n(2) Kademe ilerlemesinin durdurulması cezasını alan öğretim elemanı ve yöneticinin bulunduğu derece ve kademedeki ilerlemesi ceza süresi kadar durdurulur. Personelin bulunduğu maaş derece ve kademesi itibariyle hakkında kademe ilerlemesinin durdurulması cezasının uygulanmasının mümkün olmadığı hallerde, fiilin ağırlık derecesine göre brüt aylıklarının ¼’ü -1/2’si kesilir ve tekerrürü halinde ise ilgili disiplin kurulu tarafından kamu görevinden çıkarma cezası verilir. Ceza vermeye yetkili kurul tarafından kaç yıl süreyle kademe ilerlemesinin durdurulacağı ya da hangi oranda aylıktan kesme uygulanacağı kararda belirtilmelidir.\n(3) Verilen disiplin cezaları İnsan Kaynakları Daire Başkanlığına, üst disiplin amirine, üniversite öğretim mesleğinden çıkarma cezası tüm yükseköğretim kurumlarına bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin cezaları verildiği tarihten itibaren hüküm ifade eder ve derhal uygulanır. Aylıktan veya ücretten kesme cezası ile kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezası ise cezanın verildiği tarihi izleyen aybaşında uygulanır. Ceza vermeye yetkili makam tarafından hangi oranda aylıktan kesme uygulanacağı kararda belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kademe ilerlemesinin durdurulması cezasını alan öğretim elemanı ve yöneticinin bulunduğu derece ve kademedeki ilerlemesi ceza süresi kadar durdurulur. Personelin bulunduğu maaş derece ve kademesi itibariyle hakkında kademe ilerlemesinin durdurulması cezasının uygulanmasının mümkün olmadığı hallerde, fiilin ağırlık derecesine göre brüt aylıklarının ¼’ü -1/2’si kesilir ve tekerrürü halinde ise ilgili disiplin kurulu tarafından kamu görevinden çıkarma cezası verilir. Ceza vermeye yetkili kurul tarafından kaç yıl süreyle kademe ilerlemesinin durdurulacağı ya da hangi oranda aylıktan kesme uygulanacağı kararda belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Verilen disiplin cezaları İnsan Kaynakları Daire Başkanlığına, üst disiplin amirine, üniversite öğretim mesleğinden çıkarma cezası tüm yükseköğretim kurumlarına bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m19",
+   "bolum": "BEŞİNCİ BÖLÜM - Kararların İlgiliye Tebliği, Uygulama ve İtiraz",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Disiplin Cezalarına Karşı itiraz",
+   "tam_metin": "(1) Disiplin amirleri tarafından verilen uyarma ve kınama cezalarına karşı itiraz ilgilinin görevli olduğu birimin disiplin kuruluna, rektör tarafından verilen uyarma ve kınama cezalarına karşı üniversite disiplin kuruluna, rektörler ve bağımsız vakıf meslek yüksekokulu müdürleri için Yüksek Disiplin Kuruluna yapılabilir.\n(2) Cezayı veren disiplin amiri, itirazın değerlendirileceği disiplin kurullarına katılamaz. Bu halde ilgili disiplin kuruluna, üyelerden en yüksek unvanlı öğretim üyesi, en yüksek unvanlı öğretim üyesinin birden fazla olması halinde en kıdemli üye, öğretim üyesi bulunmaması halinde en kıdemli öğretim görevlisi başkanlık eder. Kişinin itirazının görüşüleceği toplantıya soruşturmacı, şüpheli ve şikayetçi de katılamaz.\n(3) Aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezasına karşı itiraz ilgilinin görevli olduğu üniversite disiplin kuruluna yapılabilir.\n(4) Disiplin cezalarına karşı itiraz süresi, kararın ilgiliye tebliği tarihinden itibaren 7 gündür. Süresi içinde itiraz edilmeyen disiplin cezaları kesinleşir.\n(5) İtiraz mercileri, itiraz tarihinden itibaren altmış gün içinde karar verir. İtiraz mercileri itirazı kabul ya da reddedebilir. İtirazın kabul edilmesi halinde ceza tüm sonuçlarıyla ortadan kalkar, ancak ilgili disiplin amiri veya disiplin kurulu tarafından kabul gerekçesine uygun olarak en geç üç ay içerisinde yeni bir işlem tesis edilebilir.\n(6) Kaldırılan cezalar özlük dosyasından çıkarılır.\n(7) Disiplin cezalarının tümüne karşı yargı yolu açıktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin amirleri tarafından verilen uyarma ve kınama cezalarına karşı itiraz ilgilinin görevli olduğu birimin disiplin kuruluna, rektör tarafından verilen uyarma ve kınama cezalarına karşı üniversite disiplin kuruluna, rektörler ve bağımsız vakıf meslek yüksekokulu müdürleri için Yüksek Disiplin Kuruluna yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Cezayı veren disiplin amiri, itirazın değerlendirileceği disiplin kurullarına katılamaz. Bu halde ilgili disiplin kuruluna, üyelerden en yüksek unvanlı öğretim üyesi, en yüksek unvanlı öğretim üyesinin birden fazla olması halinde en kıdemli üye, öğretim üyesi bulunmaması halinde en kıdemli öğretim görevlisi başkanlık eder. Kişinin itirazının görüşüleceği toplantıya soruşturmacı, şüpheli ve şikayetçi de katılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezasına karşı itiraz ilgilinin görevli olduğu üniversite disiplin kuruluna yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Disiplin cezalarına karşı itiraz süresi, kararın ilgiliye tebliği tarihinden itibaren 7 gündür. Süresi içinde itiraz edilmeyen disiplin cezaları kesinleşir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İtiraz mercileri, itiraz tarihinden itibaren altmış gün içinde karar verir. İtiraz mercileri itirazı kabul ya da reddedebilir. İtirazın kabul edilmesi halinde ceza tüm sonuçlarıyla ortadan kalkar, ancak ilgili disiplin amiri veya disiplin kurulu tarafından kabul gerekçesine uygun olarak en geç üç ay içerisinde yeni bir işlem tesis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kaldırılan cezalar özlük dosyasından çıkarılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Disiplin cezalarının tümüne karşı yargı yolu açıktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m20",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Soruşturma Kaydının Tutulması ve Yazışmalar",
+   "tam_metin": "(1) Genel sekreter, rektörlük tarafından, fakülte, yüksekokul, enstitü ve konservatuar sekreterleri ise dekanlık-müdürlük ve sekreterlik tarafından açılan soruşturmaların kaydedildiği bir defter tutulmasından sorumludur.\n(2) Bu deftere soruşturmanın bütün safahatı işlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel sekreter, rektörlük tarafından, fakülte, yüksekokul, enstitü ve konservatuar sekreterleri ise dekanlık-müdürlük ve sekreterlik tarafından açılan soruşturmaların kaydedildiği bir defter tutulmasından sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu deftere soruşturmanın bütün safahatı işlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m21",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Toplantı ve Karar Yeter Sayısı",
+   "tam_metin": "(1) Disiplin kurulları, üye tam sayısının yarıdan fazlası ile toplanır, kararlar toplantıya katılanların salt çoğunluğu ile alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin kurulları, üye tam sayısının yarıdan fazlası ile toplanır, kararlar toplantıya katılanların salt çoğunluğu ile alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m21t2",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21 (2. kez)",
+   "madde_basligi": "Disiplin Cezalarının Özlük Dosyasında Muhafazası ve Silinmesi",
+   "tam_metin": "(1) Disiplin cezaları ilgililerin özlük dosyalarında saklanır.\n(2) Uyarma ve kınama cezalarının uygulanmasından itibaren beş yıl, aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezalarının uygulanmasından itibaren on yıl sonra atamaya yetkili amire başvurularak verilmiş olan cezaların özlük dosyasından silinmesi talep edilebilir.\n(3) İlgilinin, bu süreler içerisindeki davranışları, isteğini haklı kılacak nitelikte görülürse, talep yerine getirilir. Disiplin Kurulunun Sorumluluğu MDDE 19- (1) Disiplin Amirinin ve Disiplin Kurulunun, iş bu yönerge ve ilgili mevzuata uygun verdiği cezalar sebebiyle Üniversite aleyhine açılacak davalardan veya ödenecek tazminat ve para cezalarından herhangi bir sorumluluğu bulunmamaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Disiplin cezaları ilgililerin özlük dosyalarında saklanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Uyarma ve kınama cezalarının uygulanmasından itibaren beş yıl, aylıktan veya ücretten kesme ve kademe ilerlemesinin durdurulması veya birden fazla ücretten kesme cezalarının uygulanmasından itibaren on yıl sonra atamaya yetkili amire başvurularak verilmiş olan cezaların özlük dosyasından silinmesi talep edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgilinin, bu süreler içerisindeki davranışları, isteğini haklı kılacak nitelikte görülürse, talep yerine getirilir. Disiplin Kurulunun Sorumluluğu MDDE 19- (1) Disiplin Amirinin ve Disiplin Kurulunun, iş bu yönerge ve ilgili mevzuata uygun verdiği cezalar sebebiyle Üniversite aleyhine açılacak davalardan veya ödenecek tazminat ve para cezalarından herhangi bir sorumluluğu bulunmamaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m20t2",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20 (2. kez)",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge OSTİM Teknik Üniversitesi Senatosunun kabulü, Mütevelli heyetin onayını ardından yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge OSTİM Teknik Üniversitesi Senatosunun kabulü, Mütevelli heyetin onayını ardından yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_personel_disiplin_surecleri_yonergesi_m21t3",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21 (3. kez)",
+   "madde_basligi": "Bu yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "tam_metin": "(1) Bu yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 20/07/2020 28/6 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 27/08/2020 52/4"
+}

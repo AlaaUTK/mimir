@@ -1,0 +1,244 @@
+{
+ "mevzuat_id": "mevzuat:merkez_surekli_egitim_merkezi_yonetmeligi",
+ "ad": "ODTÜ Sürekli Eğitim Merkezi Yönetmeliği",
+ "kisa_ad": "Sürekli Eğitim Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_surekli_egitim_merkezi_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "1991-03-29",
+ "kaynak_dosya": "029 SÜREKLİ EĞİTİM MERKEZİ YÖNETMELİĞİ (RG 29.03.1991).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelikle 2547 sayılı Kanun’un 2880 sayılı Kanunla değişik 7/d-2 maddesine dayalı Orta Doğu Teknik Üniversitesinde Rektörlüğe bağlı olarak Sürekli Eğitim Merkezi (SEM) kurulmuştur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikle 2547 sayılı Kanun’un 2880 sayılı Kanunla değişik 7/d-2 maddesine dayalı Orta Doğu Teknik Üniversitesinde Rektörlüğe bağlı olarak Sürekli Eğitim Merkezi (SEM) kurulmuştur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) (Değişik:RG-24/5/2001-24411) SEM’in amacı genellikle Üniversitenin eğitim verdiği ve araştırma yaptığı tüm alanlarda akademik programlar dışında sürekli olarak verilecek eğitim programlarını düzenleyerek bu programlar aracılığıyla Üniversitenin Kamu, Özel Sektör ve Uluslararası Kuruluşlarla işbirliğinin gelişmesine katkıda bulunmaktadır. SEM topluma hizmet amacıyla farklı eğitim düzeyindeki katılımcılara yönelik eğitim programları düzenler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-24/5/2001-24411) SEM’in amacı genellikle Üniversitenin eğitim verdiği ve araştırma yaptığı tüm alanlarda akademik programlar dışında sürekli olarak verilecek eğitim programlarını düzenleyerek bu programlar aracılığıyla Üniversitenin Kamu, Özel Sektör ve Uluslararası Kuruluşlarla işbirliğinin gelişmesine katkıda bulunmaktadır. SEM topluma hizmet amacıyla farklı eğitim düzeyindeki katılımcılara yönelik eğitim programları düzenler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Çalışma Alanı",
+   "tam_metin": "(1) SEM amaçları doğrultusunda, kamu, özel sektör ve uluslararası kuruluş ve kişilere ihtiyaç duydukları alanlarda eğitim programları planlar, ulusal ve uluslar arası düzeyde kurslar, seminerler, konferanslar düzenler ve eşgüdümler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SEM amaçları doğrultusunda, kamu, özel sektör ve uluslararası kuruluş ve kişilere ihtiyaç duydukları alanlarda eğitim programları planlar, ulusal ve uluslar arası düzeyde kurslar, seminerler, konferanslar düzenler ve eşgüdümler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Kuruluş ve Yönetim",
+   "tam_metin": "(1) SEM aşağıdaki organlardan oluşur.\na) Yönetim Kurulu\nb) SEM Başkanı",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SEM aşağıdaki organlardan oluşur.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulu"
+      },
+      {
+       "bent_no": "b",
+       "metin": "SEM Başkanı"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "SEM Yönetim Kurulu Oluşumu",
+   "tam_metin": "(1) (Değişik:RG-26/6/2023-32233) Yönetim Kurulu; SEM Başkanı ve tüm Fakülte Dekanları, Enstitü Müdürleri ve Yabancı Diller Yüksekokulu Müdürü tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.\n(2) Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-26/6/2023-32233) Yönetim Kurulu; SEM Başkanı ve tüm Fakülte Dekanları, Enstitü Müdürleri ve Yabancı Diller Yüksekokulu Müdürü tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yönetim Kurulu, Yönetim Kurulu Başkanının daveti üzerine her…",
+   "tam_metin": "(1) Yönetim Kurulu, Yönetim Kurulu Başkanının daveti üzerine her ay, işin gerekli kıldığı durumlarda daha sık toplanır ve merkezin faaliyetlerini gözden geçirerek ilgili konularla karar alır. Yönetim Kurulu üyelerin salt çoğunluğu ile toplanır ve üyelerin salt çoğunluğu ile karar alır.\n(2) Yönetim Kurulu SEM Başkanının her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tesbit eder, sunulan raporu değerlendirir, bir sonraki döneme ait çalışma programını düzenler.\n(3) Eğitim programları sonunda başarı belgesi, sertifika ve benzeri belgelerin verilme koşullarını Üniversite Senatosuna önerir.\n(4) SEM Başkanı ile birlikte SEM Bütçesini hazırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Yönetim Kurulu Başkanının daveti üzerine her ay, işin gerekli kıldığı durumlarda daha sık toplanır ve merkezin faaliyetlerini gözden geçirerek ilgili konularla karar alır. Yönetim Kurulu üyelerin salt çoğunluğu ile toplanır ve üyelerin salt çoğunluğu ile karar alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu SEM Başkanının her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tesbit eder, sunulan raporu değerlendirir, bir sonraki döneme ait çalışma programını düzenler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Eğitim programları sonunda başarı belgesi, sertifika ve benzeri belgelerin verilme koşullarını Üniversite Senatosuna önerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "SEM Başkanı ile birlikte SEM Bütçesini hazırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "SEM Başkanı",
+   "tam_metin": "(1) SEM Başkanı Rektör tarafından Üniversite öğretim elemanları arasından üç yıl için atanır. Süresi sona eren Başkan tekrar görevlendirilebilir. Başkanın 4 aydan daha fazla bir süreyle görevi başında bulunmaması durumunda görevi sona erer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SEM Başkanı Rektör tarafından Üniversite öğretim elemanları arasından üç yıl için atanır. Süresi sona eren Başkan tekrar görevlendirilebilir. Başkanın 4 aydan daha fazla bir süreyle görevi başında bulunmaması durumunda görevi sona erer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Başkanın Yetki ve Sorumlulukları",
+   "tam_metin": "(1) SEM Başkanı yönetim kurulunun aldığı kararları ve hazırladığı çalışma programını uygular.\n(2) Yönetimi altındaki birimleri SEM amaçları doğrultusunda yönetir.\n(3) Her faaliyet dönemi sonunda, SEM faaliyetlerini içeren raporu düzenler ve yönetim kuruluna sunar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SEM Başkanı yönetim kurulunun aldığı kararları ve hazırladığı çalışma programını uygular.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetimi altındaki birimleri SEM amaçları doğrultusunda yönetir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Her faaliyet dönemi sonunda, SEM faaliyetlerini içeren raporu düzenler ve yönetim kuruluna sunar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Başkan Yardımcısı",
+   "tam_metin": "(1) Rektör, SEM Başkanına yardımcı olmak amacıyla en fazla iki kişiyi Başkanın önerisi ile başkan yardımcılığına atayabilir.\n(2) Başkanın katılmadığı toplantılara, görevlendireceği Başkan yardımcısı katılır ve Başkana 4 aya kadar vekalet edebilir.\n(3) Başkan yardımcıları Başkanın daveti üzerine Yönetim Kurulu toplantılarına katılabilir. Başkan yardımcısının Başkana vekaleten katıldığı toplantılarda oy hakkı vardır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektör, SEM Başkanına yardımcı olmak amacıyla en fazla iki kişiyi Başkanın önerisi ile başkan yardımcılığına atayabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başkanın katılmadığı toplantılara, görevlendireceği Başkan yardımcısı katılır ve Başkana 4 aya kadar vekalet edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başkan yardımcıları Başkanın daveti üzerine Yönetim Kurulu toplantılarına katılabilir. Başkan yardımcısının Başkana vekaleten katıldığı toplantılarda oy hakkı vardır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Mali Konular",
+   "tam_metin": "(1) (Mülga:RG-19/12/1992-21440)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Mülga:RG-19/12/1992-21440)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "İta Amirliği",
+   "tam_metin": "(1) SEM’in ita amiri Rektördür. Rektör bu yetkisini Rektör Yardımcılarından birine devredebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "SEM’in ita amiri Rektördür. Rektör bu yetkisini Rektör Yardımcılarından birine devredebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) (Değişik:RG-27/05/1994-21942) Sayıştay görüşü alınan Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-27/05/1994-21942) Sayıştay görüşü alınan Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_surekli_egitim_merkezi_yonetmeligi_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

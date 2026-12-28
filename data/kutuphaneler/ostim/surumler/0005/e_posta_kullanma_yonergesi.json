@@ -1,0 +1,250 @@
+{
+ "mevzuat_id": "mevzuat:e_posta_kullanma_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi E-Posta Kullanma Yönergesi",
+ "kisa_ad": "E-Posta Kullanma Yönergesi",
+ "madde_prefix": "e_posta_kullanma_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "037 E-POSTA KULLANMA YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; OSTİM Teknik Üniversitesi Bilgi Yönetimi Daire Başkanlığı (BYDB) aracılığıyla akademik ve idari birimlerin personeline sağlanan elektronik posta (e- posta) hizmetinin kullanımına ilişkin kuralları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; OSTİM Teknik Üniversitesi Bilgi Yönetimi Daire Başkanlığı (BYDB) aracılığıyla akademik ve idari birimlerin personeline sağlanan elektronik posta (e- posta) hizmetinin kullanımına ilişkin kuralları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi tarafından akademik ve idari birimlerin personeline sağlanan elektronik posta (e-posta) hizmetinin çerçevesini ve bunların güvenli bir şekilde kullanılması için uyulması gereken kuralları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi tarafından akademik ve idari birimlerin personeline sağlanan elektronik posta (e-posta) hizmetinin çerçevesini ve bunların güvenli bir şekilde kullanılması için uyulması gereken kuralları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 2547 sayılı Kanunun 12 inci maddesinin (h) bendine dayanarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 2547 sayılı Kanunun 12 inci maddesinin (h) bendine dayanarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Gizlilik İlkesi",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi e-Posta Sunucusu üzerinden e-posta adresi alan kişi/birim BYDB'nın belirleyeceği bir \"kullanıcı adı\" ve kendisinin/birim yetkilisinin belirleyeceği bir \"şifreye\" sahip olur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi e-Posta Sunucusu üzerinden e-posta adresi alan kişi/birim BYDB'nın belirleyeceği bir \"kullanıcı adı\" ve kendisinin/birim yetkilisinin belirleyeceği bir \"şifreye\" sahip olur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "\"Kullanıcı adı\" kişiye/birime özeldir ve aynı \"kullanıcı adı\"…",
+   "tam_metin": "(1) \"Kullanıcı adı\" kişiye/birime özeldir ve aynı \"kullanıcı adı\" bir başka kişiye/birime verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "\"Kullanıcı adı\" kişiye/birime özeldir ve aynı \"kullanıcı adı\" bir başka kişiye/birime verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "“Şifre\" sadece kullanıcı kişi/birim yetkilisi tarafından bilinir. Kullanıcı…",
+   "tam_metin": "(1) “Şifre\" sadece kullanıcı kişi/birim yetkilisi tarafından bilinir. Kullanıcı kişi/birim yetkilisi dilediği zaman şifresini değiştirebilir. Şifrenin seçimi ve korunması tamamıyla kullanıcı kişinin/birim yetkilisinin sorumluluğundadır. BYDB, şifre kullanımından doğacak problemlerden sorumlu değildir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "“Şifre\" sadece kullanıcı kişi/birim yetkilisi tarafından bilinir. Kullanıcı kişi/birim yetkilisi dilediği zaman şifresini değiştirebilir. Şifrenin seçimi ve korunması tamamıyla kullanıcı kişinin/birim yetkilisinin sorumluluğundadır. BYDB, şifre kullanımından doğacak problemlerden sorumlu değildir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "E-posta şifresini unutan kullanıcı kişi/birim yetkilisi, BYDB’na bizzat…",
+   "tam_metin": "(1) E-posta şifresini unutan kullanıcı kişi/birim yetkilisi, BYDB’na bizzat müracaat etmek zorundadır. Eposta adres şifresi güvenlik nedeniyle kesinlikle telefon ile verilmez. Yükümlülükler",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "E-posta şifresini unutan kullanıcı kişi/birim yetkilisi, BYDB’na bizzat müracaat etmek zorundadır. Eposta adres şifresi güvenlik nedeniyle kesinlikle telefon ile verilmez. Yükümlülükler",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Kişi ya da Birim Yükümlülükleri",
+   "tam_metin": "(1) Üniversite e-posta servisinden yararlanmak için yaptığı başvuruda, talep formunda yer alan bilgilerin doğru olduğunu ve bu bilgilerin gerekli olduğu (şifre unutma gibi) durumlarda, bilginin hatalı veya eksik olmasından doğacak zararlardan sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite e-posta servisinden yararlanmak için yaptığı başvuruda, talep formunda yer alan bilgilerin doğru olduğunu ve bu bilgilerin gerekli olduğu (şifre unutma gibi) durumlarda, bilginin hatalı veya eksik olmasından doğacak zararlardan sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Üniversite e-posta servisini kullandığında ileri sürdüğü şahsi fikir…",
+   "tam_metin": "(1) Üniversite e-posta servisini kullandığında ileri sürdüğü şahsi fikir, düşünce ve ifadelerin, Üniversite bilgi işlem ortamına eklediği dosyaların sorumluluğu kendisine aittir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite e-posta servisini kullandığında ileri sürdüğü şahsi fikir, düşünce ve ifadelerin, Üniversite bilgi işlem ortamına eklediği dosyaların sorumluluğu kendisine aittir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Üniversite e-posta hizmetlerinde, site geneline zarar verecek veya…",
+   "tam_metin": "(1) Üniversite e-posta hizmetlerinde, site geneline zarar verecek veya Üniversite'yi başka kişi ya da kuruluşlarla mahkemelik duruma getirecek herhangi bir yazılım veya materyal bulunduramayacağını, paylaşamayacağını ve cezai bir durum doğarsa tüm cezai sorumlulukları üstüne alacağını,\n(2) E-posta servisinin kullanımı sırasında kullanıcının hatası sonucu kaybolacak ve/veya eksik alınacak, yanlış adrese iletilecek bilgi, mesaj ve dosyalardan BYDB'nın sorumlu olmayacağını,\n(3) E-posta adresi verilerinin BYDB'nın ihmali görülmeden yetkisiz kişilerce okunmasından (kişinin bilgilerini başka kişiler ile paylaşması, siteden ayrılırken çıkış yapmaması, vb. durumlardan) dolayı gelebilecek zararlardan ötürü BYDB'nın sorumlu olmayacağını,\n(4) Tehdit edici, ahlakdışı, ırkçı, ayrımcı, Türkiye Cumhuriyeti Yasalarına, vatandaşı olduğu diğer ülkelerin yasalarına ve uluslararası anlaşmalara aykırı mesajlar göndermeyeceğini,\n(5) Ortama eklenecek yazışmaların, konu başlıklarının, genel ahlak, görgü ve hukuk kurallarına uygun olacağını,\n(6) Diğer kullanıcıları taciz ve tehdit etmemeyi, diğer kullanıcıların servisi kullanmasını etkileyecek şekilde davranmamayı ve kullanıcıların bilgisayarındaki bilgilere ya da yazılıma zarar verecek bilgi veya programlar göndermeyeceğini,\n(7) Üniversite e-posta servisini kullanarak elde edilen herhangi bir kayıt veya elde edilmiş malzemelerin tamamıyla kullanıcının rızası dâhilinde olduğunu, kullanıcı bilgisayarında yaratacağı arızalar, bilgi kaybı ve diğer kayıpların sorumluluğunun tamamıyla kendisine ait olduğunu, servisin kullanımından oluşacak olan zararlardan dolayı Üniversite'den tazminat talep etmeyeceğini,\n(8) Kanunlara göre postalanması yasak olan bilgileri postalamayacağını ve zincir posta(chainposta), yazılım virüsü (vb.) gibi gönderilme yetkisi olmayan postaları dağıtmayacağını,\n(9) E-posta hesabını tek taraflı olarak iptal ettirse bile, bu iptal işleminden önce, e-posta hesabı ile gerçekleştirdiği icraatlardan kendisinin sorumlu olacağını,\n(10) E-posta \"kullanıcı adıyla\" yapacağı her türlü işlemden bizzat kendisinin sorumlu olduğunu,\n(11) Kurumla ilişiği kesilen akademik ve idari personelin mail hesapları 1 yıl sonra, Üniversitemiz ile ilişiği kesilen öğrencilerin mail hesapları üç ay sonra silinir. Mezun olan öğrencilerin mail hesapları mezun olanlar mailine yönlendirilir.\n(12) Tüm bu maddeleri daha sonra hiçbir itiraza mahal vermeyecek şekilde okuduğunu, kabul ve taahhüt etmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite e-posta hizmetlerinde, site geneline zarar verecek veya Üniversite'yi başka kişi ya da kuruluşlarla mahkemelik duruma getirecek herhangi bir yazılım veya materyal bulunduramayacağını, paylaşamayacağını ve cezai bir durum doğarsa tüm cezai sorumlulukları üstüne alacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "E-posta servisinin kullanımı sırasında kullanıcının hatası sonucu kaybolacak ve/veya eksik alınacak, yanlış adrese iletilecek bilgi, mesaj ve dosyalardan BYDB'nın sorumlu olmayacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "E-posta adresi verilerinin BYDB'nın ihmali görülmeden yetkisiz kişilerce okunmasından (kişinin bilgilerini başka kişiler ile paylaşması, siteden ayrılırken çıkış yapmaması, vb. durumlardan) dolayı gelebilecek zararlardan ötürü BYDB'nın sorumlu olmayacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tehdit edici, ahlakdışı, ırkçı, ayrımcı, Türkiye Cumhuriyeti Yasalarına, vatandaşı olduğu diğer ülkelerin yasalarına ve uluslararası anlaşmalara aykırı mesajlar göndermeyeceğini,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ortama eklenecek yazışmaların, konu başlıklarının, genel ahlak, görgü ve hukuk kurallarına uygun olacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Diğer kullanıcıları taciz ve tehdit etmemeyi, diğer kullanıcıların servisi kullanmasını etkileyecek şekilde davranmamayı ve kullanıcıların bilgisayarındaki bilgilere ya da yazılıma zarar verecek bilgi veya programlar göndermeyeceğini,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Üniversite e-posta servisini kullanarak elde edilen herhangi bir kayıt veya elde edilmiş malzemelerin tamamıyla kullanıcının rızası dâhilinde olduğunu, kullanıcı bilgisayarında yaratacağı arızalar, bilgi kaybı ve diğer kayıpların sorumluluğunun tamamıyla kendisine ait olduğunu, servisin kullanımından oluşacak olan zararlardan dolayı Üniversite'den tazminat talep etmeyeceğini,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Kanunlara göre postalanması yasak olan bilgileri postalamayacağını ve zincir posta(chainposta), yazılım virüsü (vb.) gibi gönderilme yetkisi olmayan postaları dağıtmayacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "E-posta hesabını tek taraflı olarak iptal ettirse bile, bu iptal işleminden önce, e-posta hesabı ile gerçekleştirdiği icraatlardan kendisinin sorumlu olacağını,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "E-posta \"kullanıcı adıyla\" yapacağı her türlü işlemden bizzat kendisinin sorumlu olduğunu,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Kurumla ilişiği kesilen akademik ve idari personelin mail hesapları 1 yıl sonra, Üniversitemiz ile ilişiği kesilen öğrencilerin mail hesapları üç ay sonra silinir. Mezun olan öğrencilerin mail hesapları mezun olanlar mailine yönlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Tüm bu maddeleri daha sonra hiçbir itiraza mahal vermeyecek şekilde okuduğunu, kabul ve taahhüt etmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Çeşitli Hükümler",
+   "tam_metin": "(1) Kurallara aykırı davranıldığı takdirde bu yönerge doğrultusunda Rektörlük kanalıyla BYDB, gerekli müdahalelerde bulunma, kişiyi hizmet dışına çıkarma ve/veya üyeliğine son verme hakkına sahiptir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurallara aykırı davranıldığı takdirde bu yönerge doğrultusunda Rektörlük kanalıyla BYDB, gerekli müdahalelerde bulunma, kişiyi hizmet dışına çıkarma ve/veya üyeliğine son verme hakkına sahiptir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Kullanıcı adına düzenlenmiş talep formu doldurulup kullanıcı imzasını attıktan sonra kullanım politikası süresiz olarak yürürlüğe girer. Bu Yönerge, Üniversite Senatosunda görüşüldükten sonra Mütevelli Heyet Kararının yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kullanıcı adına düzenlenmiş talep formu doldurulup kullanıcı imzasını attıktan sonra kullanım politikası süresiz olarak yürürlüğe girer. Bu Yönerge, Üniversite Senatosunda görüşüldükten sonra Mütevelli Heyet Kararının yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:e_posta_kullanma_yonergesi_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür. Yönergenin Senato Kararının Tarihi Sayısı 15/05/2023 103 Yönergenin Mütevelli Heyet Kararının Tarihi Sayısı 25/5/2023 71",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür. Yönergenin Senato Kararının Tarihi Sayısı 15/05/2023 103 Yönergenin Mütevelli Heyet Kararının Tarihi Sayısı 25/5/2023 71",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,847 @@
+{
+ "mevzuat_id": "mevzuat:kamu_zararlarinin_tahsili_yonetmeligi",
+ "ad": "Kamu Zararlarının Tahsili Yönetmeliği",
+ "kisa_ad": "Kamu Zararlarının Tahsili Yönetmeliği",
+ "madde_prefix": "kamu_zararlarinin_tahsili_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Kamu Zararlarının Tahsili Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, kontrol, denetim, inceleme, kesin hükme bağlama veya yargılama sonucunda tespit edilen kamu zararlarının tahsiline ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, kontrol, denetim, inceleme, kesin hükme bağlama veya yargılama sonucunda tespit edilen kamu zararlarının tahsiline ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, düzenleyici ve denetleyici kurumlar hariç olmak üzere, genel yönetim kapsamındaki kamu idarelerinde tespit edilen kamu zararlarından doğan alacakları kapsar.\n(2) 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanununun 1 inci maddesinin birinci fıkrası kapsamında bulunan kamu idarelerinde görevli memurların, kullanımlarındaki taşınır ve taşınmazların korunması ve her an hizmete hazır halde bulundurulması için gerekli tedbirleri almamaları nedeniyle Devlete verdikleri zararlar ile kamu hukukuna tabi görevlerle ilgili olarak kişilere verdikleri zararlar hakkında, 657 sayılı Kanunun 13 üncü maddesi uyarınca 27/6/1983 tarihli ve 83/6510 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Devlete ve Kişilere Memurlarca Verilen Zararların Nevi ve Miktarlarının Tespiti, Takibi, Amirlerinin Sorumlulukları, Yapılacak Diğer İşlemler Hakkında Yönetmelik hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, düzenleyici ve denetleyici kurumlar hariç olmak üzere, genel yönetim kapsamındaki kamu idarelerinde tespit edilen kamu zararlarından doğan alacakları kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanununun 1 inci maddesinin birinci fıkrası kapsamında bulunan kamu idarelerinde görevli memurların, kullanımlarındaki taşınır ve taşınmazların korunması ve her an hizmete hazır halde bulundurulması için gerekli tedbirleri almamaları nedeniyle Devlete verdikleri zararlar ile kamu hukukuna tabi görevlerle ilgili olarak kişilere verdikleri zararlar hakkında, 657 sayılı Kanunun 13 üncü maddesi uyarınca 27/6/1983 tarihli ve 83/6510 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Devlete ve Kişilere Memurlarca Verilen Zararların Nevi ve Miktarlarının Tespiti, Takibi, Amirlerinin Sorumlulukları, Yapılacak Diğer İşlemler Hakkında Yönetmelik hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 71 inci maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 71 inci maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) (Değişik:RG-15/6/2019-30802-C.K.-1147/1 md.) Bu Yönetmeliğin uygulanmasında;\na) Hukuk birimi: Kamu idarelerinde hukuk hizmetlerini yürüten birimi,\nb) İlgili: Kendisine yersiz veya fazla ödeme yapılan gerçek ve/veya tüzel kişi ya da kişileri, 5018\nc) Kamu kaynağı: Borçlanma suretiyle elde edilen imkanlar dahil kamuya ait gelirler, taşınır ve taşınmazlar, hesaplarda bulunan para, alacak ve haklar ile her türlü değerleri,\nç) Kamu zararı: Kamu görevlilerinin kasıt, kusur veya ihmallerinden kaynaklanan mevzuata aykırı karar, işlem veya eylemleri sonucunda kamu kaynağında artışa engel veya eksilmeye neden olunmasından doğan zararı,\nd) Kanun: 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununu,\ne) Malvarlığı: Bir kişinin hukuki bütünlük teşkil etmek üzere sahip ve yükümlü olabileceği para ile ölçülebilen mal, hak ve borçlarının tamamını,\nf) Muhasebe birimi: Gelir ve alacakların tahsili, giderlerin ve borçların hak sahiplerine ödenmesi, para ve parayla ifade edilebilen değerler ile emanetlerin alınması, saklanması, ilgililere verilmesi, gönderilmesi ve diğer tüm malî işlemlerin kayıtlarının yapılması ve raporlanmasına ilişkin muhasebe hizmetlerinin yapıldığı birimi,\ng) Muhasebe yetkilisi: Muhasebe hizmetlerinin yürütülmesinden ve muhasebe biriminin yönetiminden sorumlu, usulüne göre atanmış sertifikalı yöneticiyi,\nğ) Rayiç bedel: Bir mal, iş veya hizmetin temin edildiği yer ve tarihteki normal alım ve satım bedelini,\nh) Sorumlu: Kamu zararının oluşmasına sebep olan kamu görevlisini,\nı) Takibe yetkili birim: Merkezde strateji geliştirme birimlerini, taşrada ise strateji geliştirme biriminin bağlı olduğu üst yöneticinin, alacağın takibi konusunda yetki verdiği birimleri,\ni) Üst yönetici: Bakanlıklarda kendilerine doğrudan bağlı hizmet birimleri bakımından bakanı, kendilerine bağlı hizmet birimleri bakımından bakan yardımcılarını, diğer kamu idarelerinde en üst yöneticiyi, il özel idarelerinde valiyi, belediyelerde belediye başkanını, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/1 md.) Bu Yönetmeliğin uygulanmasında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hukuk birimi: Kamu idarelerinde hukuk hizmetlerini yürüten birimi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili: Kendisine yersiz veya fazla ödeme yapılan gerçek ve/veya tüzel kişi ya da kişileri, 5018"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kamu kaynağı: Borçlanma suretiyle elde edilen imkanlar dahil kamuya ait gelirler, taşınır ve taşınmazlar, hesaplarda bulunan para, alacak ve haklar ile her türlü değerleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kamu zararı: Kamu görevlilerinin kasıt, kusur veya ihmallerinden kaynaklanan mevzuata aykırı karar, işlem veya eylemleri sonucunda kamu kaynağında artışa engel veya eksilmeye neden olunmasından doğan zararı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kanun: 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Malvarlığı: Bir kişinin hukuki bütünlük teşkil etmek üzere sahip ve yükümlü olabileceği para ile ölçülebilen mal, hak ve borçlarının tamamını,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Muhasebe birimi: Gelir ve alacakların tahsili, giderlerin ve borçların hak sahiplerine ödenmesi, para ve parayla ifade edilebilen değerler ile emanetlerin alınması, saklanması, ilgililere verilmesi, gönderilmesi ve diğer tüm malî işlemlerin kayıtlarının yapılması ve raporlanmasına ilişkin muhasebe hizmetlerinin yapıldığı birimi,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Muhasebe yetkilisi: Muhasebe hizmetlerinin yürütülmesinden ve muhasebe biriminin yönetiminden sorumlu, usulüne göre atanmış sertifikalı yöneticiyi,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Rayiç bedel: Bir mal, iş veya hizmetin temin edildiği yer ve tarihteki normal alım ve satım bedelini,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Sorumlu: Kamu zararının oluşmasına sebep olan kamu görevlisini,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Takibe yetkili birim: Merkezde strateji geliştirme birimlerini, taşrada ise strateji geliştirme biriminin bağlı olduğu üst yöneticinin, alacağın takibi konusunda yetki verdiği birimleri,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Üst yönetici: Bakanlıklarda kendilerine doğrudan bağlı hizmet birimleri bakımından bakanı, kendilerine bağlı hizmet birimleri bakımından bakan yardımcılarını, diğer kamu idarelerinde en üst yöneticiyi, il özel idarelerinde valiyi, belediyelerde belediye başkanını, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Sorumluluk",
+   "tam_metin": "(1) Kanunun ilgili maddeleri gereğince, kamu görevlileri; kamu kaynaklarının etkili, ekonomik, verimli ve hukuka uygun olarak elde edilmesinden, yönetilmesinden, kullanılmasından, korunmasından, kötüye kullanılmaması ve her an hizmete hazır bulundurulması için gerekli önlemlerin alınmasından sorumludurlar.\n(2) Kontrol, denetim, inceleme, kesin hükme bağlama veya yargılama sonucunda tespit edilen kamu zararının geri ödenmesi sürecine, kamu görevlileri ile birlikte ilgililer de dahil edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanunun ilgili maddeleri gereğince, kamu görevlileri; kamu kaynaklarının etkili, ekonomik, verimli ve hukuka uygun olarak elde edilmesinden, yönetilmesinden, kullanılmasından, korunmasından, kötüye kullanılmaması ve her an hizmete hazır bulundurulması için gerekli önlemlerin alınmasından sorumludurlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kontrol, denetim, inceleme, kesin hükme bağlama veya yargılama sonucunda tespit edilen kamu zararının geri ödenmesi sürecine, kamu görevlileri ile birlikte ilgililer de dahil edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kamu zararının belirlenmesi",
+   "tam_metin": "(1) Kamu zararının belirlenmesinde;\na) Yapılan iş, alınan mal veya hizmet karşılığı olarak ilgili mevzuatında belirtilen ya da mevzuatında öngörülen karar, onay, sözleşme ve benzeri belgelerde belirlenen tutardan fazla ödeme yapılması,\nb) İlgili mevzuatında öngörülen haller dışında, iş yaptırılmadan, mal veya hizmet alınmadan önce ödeme yapılması,\nc) Transfer niteliğindeki giderlerde, fazla veya yersiz ödemede bulunulması, 5019\nç) İlgili mevzuatı gereğince görevlendirilen komisyon veya kişilerce rayiç bedelinden daha yüksek fiyatla iş yaptırılması, mal veya hizmet alınması,\nd) Kamu idarelerine ait malların kiraya verilmesi, tahsisi, yönetimi, kullanımı ve elden çıkarılması işlemlerinin mevzuata uygun bir şekilde yapılmaması,\ne) Görevlilere teslim edilen taşınırların zarara uğraması,\nf) İdare gelirlerinin tarh, tahakkuk veya tahsil işlemlerinin mevzuata uygun bir şekilde yapılmaması,\ng) Kamu idaresinin yükümlülüklerinin mevzuatına uygun bir şekilde yerine getirilmemesi nedeniyle kamu idaresine faiz, tazminat, gecikme zammı, para cezası gibi ek malî külfet getirilmesi,\nğ) Mevzuatında öngörülmediği halde ödeme yapılması, esas alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararının belirlenmesinde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yapılan iş, alınan mal veya hizmet karşılığı olarak ilgili mevzuatında belirtilen ya da mevzuatında öngörülen karar, onay, sözleşme ve benzeri belgelerde belirlenen tutardan fazla ödeme yapılması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili mevzuatında öngörülen haller dışında, iş yaptırılmadan, mal veya hizmet alınmadan önce ödeme yapılması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Transfer niteliğindeki giderlerde, fazla veya yersiz ödemede bulunulması, 5019"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlgili mevzuatı gereğince görevlendirilen komisyon veya kişilerce rayiç bedelinden daha yüksek fiyatla iş yaptırılması, mal veya hizmet alınması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kamu idarelerine ait malların kiraya verilmesi, tahsisi, yönetimi, kullanımı ve elden çıkarılması işlemlerinin mevzuata uygun bir şekilde yapılmaması,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Görevlilere teslim edilen taşınırların zarara uğraması,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İdare gelirlerinin tarh, tahakkuk veya tahsil işlemlerinin mevzuata uygun bir şekilde yapılmaması,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kamu idaresinin yükümlülüklerinin mevzuatına uygun bir şekilde yerine getirilmemesi nedeniyle kamu idaresine faiz, tazminat, gecikme zammı, para cezası gibi ek malî külfet getirilmesi,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Mevzuatında öngörülmediği halde ödeme yapılması, esas alınır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kamu zararının tespiti ve bildirilmesi",
+   "tam_metin": "(1) (Değişik:RG-15/6/2019-30802-C.K.-1147/2 md.) Kamu zararı 6 ncı maddede belirtilen hususlar göz önünde bulundurulmak suretiyle;\na) Kontrol, denetim veya inceleme,\nb) Sayıştayca kesin hükme bağlama,\nc) Yargılama, sonucunda tespit edilir.\n(2) Tespit edilen kamu zararına ilişkin yazı, tutanak, rapor, ilâm ve benzeri belgeler ilgili kamu idaresine gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/2 md.) Kamu zararı 6 ncı maddede belirtilen hususlar göz önünde bulundurulmak suretiyle;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kontrol, denetim veya inceleme,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sayıştayca kesin hükme bağlama,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yargılama, sonucunda tespit edilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tespit edilen kamu zararına ilişkin yazı, tutanak, rapor, ilâm ve benzeri belgeler ilgili kamu idaresine gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m7a",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 7/A",
+   "madde_basligi": "Kontrol, denetim veya inceleme sonucunda tespit edilen zararın değerlendirilmesi",
+   "tam_metin": "(1) (Ek:RG-15/6/2019-30802-C.K.-1147/3 md.) Kontrol, denetim veya inceleme sonucunda tespit edilen zarara ilişkin hususlar, ilgili harcama yetkilisinin görüşünü de içeren ve harcama birimi tarafından düzenlenen Ek-1’deki Değerlendirme Formu ile birlikte merkezde üst yöneticinin, taşrada ise idarenin taşrada bulunan en üst yöneticisinin değerlendirmesine sunulur. Merkezde üst yönetici, taşrada ise taşrada bulunan idarenin en üst yöneticisi gerek görmesi halinde hukuk biriminin görüşüne, sorumluların ve/veya ilgililerin bilgisine başvurabilir. Değerlendirme altmış gün içerisinde sonuçlandırılır.\n(2) Taşrada bulunan idarenin en üst yöneticisi ile harcama yetkilisi görevinin aynı kişide birleşmesi halinde değerlendirme, taşra biriminin bağlı olduğu merkezdeki ilgili harcama biriminin üst yöneticisi tarafından yapılır. Bununla birlikte, taşrada en üst yönetici ile harcama yetkilisi görevinin aynı kişide birleştiği ancak tespit edilen zararın harcama yetkilisinin karar veya onayı ile meydana gelmediği durumda değerlendirme, taşrada bulunan en üst yönetici tarafından yapılır.\n(3) Kamu zararına ilişkin tespitlerin değerlendirilmesinde aşağıda yer alan hususlar birlikte dikkate alınır:\na) Kamu görevlilerinin mevzuata aykırı karar, işlem veya eyleminin varlığı.\nb) Mevzuata aykırı karar, işlem veya eylemden bir kamu zararı oluşması.\nc) Sorumlu ve ilgililerin belirlenmesi.\nç) Kamu zararının; sorumlunun kasıt, kusur veya ihmalinden kaynaklandığına ilişkin illiyet bağının kurulması.\n(4) Üst yönetici veya idarenin taşrada bulunan en üst yöneticisi tarafından yapılan değerlendirmede, kamu zararının oluştuğuna karar verilmesi halinde Değerlendirme Formu ile zararın tespitine ilişkin belgeler takibe yetkili birime gönderilir.\n(5) Tespit edilen zararın, sorumlular ve/veya ilgililerce defaten ödenmesi veya ödeneceğinin yazılı olarak taahhüt edilmesi halinde söz konusu alacak, yukarıdaki fıkralarda belirtilen işlemlere gerek kalmaksızın borç tahakkuk kaydı yaptırılarak tahsil edilir.\n(6) Kontrol, denetim veya inceleme sonucunda tespit edilen zararın, yapılan değerlendirme sonucunda kamu zararı niteliği taşımamakla birlikte, tahsili gereken bir alacak olduğuna karar verilmesi halinde bu alacak genel hükümlere göre takip ve tahsil edilir. 5019-1",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/6/2019-30802-C.K.-1147/3 md.) Kontrol, denetim veya inceleme sonucunda tespit edilen zarara ilişkin hususlar, ilgili harcama yetkilisinin görüşünü de içeren ve harcama birimi tarafından düzenlenen Ek-1’deki Değerlendirme Formu ile birlikte merkezde üst yöneticinin, taşrada ise idarenin taşrada bulunan en üst yöneticisinin değerlendirmesine sunulur. Merkezde üst yönetici, taşrada ise taşrada bulunan idarenin en üst yöneticisi gerek görmesi halinde hukuk biriminin görüşüne, sorumluların ve/veya ilgililerin bilgisine başvurabilir. Değerlendirme altmış gün içerisinde sonuçlandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Taşrada bulunan idarenin en üst yöneticisi ile harcama yetkilisi görevinin aynı kişide birleşmesi halinde değerlendirme, taşra biriminin bağlı olduğu merkezdeki ilgili harcama biriminin üst yöneticisi tarafından yapılır. Bununla birlikte, taşrada en üst yönetici ile harcama yetkilisi görevinin aynı kişide birleştiği ancak tespit edilen zararın harcama yetkilisinin karar veya onayı ile meydana gelmediği durumda değerlendirme, taşrada bulunan en üst yönetici tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kamu zararına ilişkin tespitlerin değerlendirilmesinde aşağıda yer alan hususlar birlikte dikkate alınır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kamu görevlilerinin mevzuata aykırı karar, işlem veya eyleminin varlığı."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mevzuata aykırı karar, işlem veya eylemden bir kamu zararı oluşması."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sorumlu ve ilgililerin belirlenmesi."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kamu zararının; sorumlunun kasıt, kusur veya ihmalinden kaynaklandığına ilişkin illiyet bağının kurulması."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üst yönetici veya idarenin taşrada bulunan en üst yöneticisi tarafından yapılan değerlendirmede, kamu zararının oluştuğuna karar verilmesi halinde Değerlendirme Formu ile zararın tespitine ilişkin belgeler takibe yetkili birime gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Tespit edilen zararın, sorumlular ve/veya ilgililerce defaten ödenmesi veya ödeneceğinin yazılı olarak taahhüt edilmesi halinde söz konusu alacak, yukarıdaki fıkralarda belirtilen işlemlere gerek kalmaksızın borç tahakkuk kaydı yaptırılarak tahsil edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kontrol, denetim veya inceleme sonucunda tespit edilen zararın, yapılan değerlendirme sonucunda kamu zararı niteliği taşımamakla birlikte, tahsili gereken bir alacak olduğuna karar verilmesi halinde bu alacak genel hükümlere göre takip ve tahsil edilir. 5019-1",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m7b",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 7/B",
+   "madde_basligi": "Kamu zararının Sayıştay tarafından tespiti",
+   "tam_metin": "(1) (Ek:RG-15/6/2019-30802-C.K.-1147/3 md.) Sayıştay denetçileri tarafından yapılan denetim sonucunda, kamu zararına ilişkin hususları içeren ve bilgi amaçlı olarak üst yöneticiye gönderilen sorgulardan taşrayı ilgilendirenler mahalline gönderilir. İlgisine göre üst yönetici veya idarenin taşrada bulunan en üst yöneticisi, gerek görmesi halinde söz konusu sorguları ihbar kabul ederek kontrol, denetim ve inceleme başlatır ve Yönetmeliğin 7/A maddesi hükümlerine göre değerlendirmeye tabi tutar. Değerlendirme sonucuna göre kamu zararı veya kamu zararı niteliği taşımamakla birlikte tahsil edilmesi gereken bir alacak olduğuna karar verilmesi durumunda sorumlular ve/veya ilgililer hakkında takip ve tahsil işlemleri başlatılır. Ayrıca, sorumlularla ilgili süreç, 3/12/2010 tarihli ve 6085 sayılı Sayıştay Kanununa göre devam eder.\n(2) Kamu zararına ilişkin sorguların, Sayıştay ilâmı ile kesin hükme bağlanması halinde alacağın takibi, takibe yetkili birimce yapılır. Rızaen ödenmemesi halinde ilgili alacak takip dosyası takibe yetkili birimce hukuk birimine intikal ettirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/6/2019-30802-C.K.-1147/3 md.) Sayıştay denetçileri tarafından yapılan denetim sonucunda, kamu zararına ilişkin hususları içeren ve bilgi amaçlı olarak üst yöneticiye gönderilen sorgulardan taşrayı ilgilendirenler mahalline gönderilir. İlgisine göre üst yönetici veya idarenin taşrada bulunan en üst yöneticisi, gerek görmesi halinde söz konusu sorguları ihbar kabul ederek kontrol, denetim ve inceleme başlatır ve Yönetmeliğin 7/A maddesi hükümlerine göre değerlendirmeye tabi tutar. Değerlendirme sonucuna göre kamu zararı veya kamu zararı niteliği taşımamakla birlikte tahsil edilmesi gereken bir alacak olduğuna karar verilmesi durumunda sorumlular ve/veya ilgililer hakkında takip ve tahsil işlemleri başlatılır. Ayrıca, sorumlularla ilgili süreç, 3/12/2010 tarihli ve 6085 sayılı Sayıştay Kanununa göre devam eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kamu zararına ilişkin sorguların, Sayıştay ilâmı ile kesin hükme bağlanması halinde alacağın takibi, takibe yetkili birimce yapılır. Rızaen ödenmemesi halinde ilgili alacak takip dosyası takibe yetkili birimce hukuk birimine intikal ettirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m7c",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 7/C",
+   "madde_basligi": "Kamu zararının yargılama suretiyle tespiti",
+   "tam_metin": "(1) (Ek:RG-15/6/2019-30802-C.K.-1147/3 md.) Mahkemeler tarafından Kanunun 71 inci maddesi kapsamına girdiği tespit edilerek kamu zararı olduğuna hükmedilen kararların idareye tebliğini müteakiben alacak, idareyi temsile yetkili hukuk birimi tarafından takip ve tahsil edilir. İdareyi temsile yetkili hukuk birimi tarafından mahkeme kararına ve yapılan tahsilata ilişkin olarak takibe yetkili birime bilgi verilir ve işlemlere ilişkin muhasebe kayıtlarının yaptırılması sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/6/2019-30802-C.K.-1147/3 md.) Mahkemeler tarafından Kanunun 71 inci maddesi kapsamına girdiği tespit edilerek kamu zararı olduğuna hükmedilen kararların idareye tebliğini müteakiben alacak, idareyi temsile yetkili hukuk birimi tarafından takip ve tahsil edilir. İdareyi temsile yetkili hukuk birimi tarafından mahkeme kararına ve yapılan tahsilata ilişkin olarak takibe yetkili birime bilgi verilir ve işlemlere ilişkin muhasebe kayıtlarının yaptırılması sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Alacak takip dosyası",
+   "tam_metin": "(1) Tespit edilerek kamu idarelerine bildirilen kamu zararından doğan alacakların her biri için takibe yetkili birimce alacak takip dosyası açılır.(1)\n(2) Sayıştayca düzenlenen sorgular ihbar kabul edilerek yaptırılan kontrol, denetim veya incelemenin değerlendirilmesi sonucunda kamu zararının oluştuğuna karar verilmesi durumunda da yukarıdaki fıkra hükmüne göre alacak takip dosyası açılır.\n(3) Alacağın tespit, takip ve tahsiline ilişkin bütün belgeler alacak takip dosyasında muhafaza edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tespit edilerek kamu idarelerine bildirilen kamu zararından doğan alacakların her biri için takibe yetkili birimce alacak takip dosyası açılır.(1)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sayıştayca düzenlenen sorgular ihbar kabul edilerek yaptırılan kontrol, denetim veya incelemenin değerlendirilmesi sonucunda kamu zararının oluştuğuna karar verilmesi durumunda da yukarıdaki fıkra hükmüne göre alacak takip dosyası açılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alacağın tespit, takip ve tahsiline ilişkin bütün belgeler alacak takip dosyasında muhafaza edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Kamu zararından doğan alacakların muhasebe kayıtlarına alınması",
+   "tam_metin": "(1) (Değişik:RG-15/6/2019-30802-C.K.-1147/5 md.) Sayıştay veya mahkeme ilâmları ile bildirilen kamu zararından doğan alacaklar, ilâmların idarelerine ulaştığı; kontrol, denetim veya inceleme sonucunda tespit edilen kamu zararından doğan alacaklar ise 7/A maddesine göre yapılacak değerlendirme sonucuna ilişkin değerlendirme formunun takibe yetkili birime ulaştığı tarihten itibaren beş iş günü içerisinde, takibe yetkili birimce, sorumlular ve ilgililer adına muhasebe kayıtlarına aldırılır. Muhasebe birimine yazılan yazıda faiz başlangıç tarihi de belirtilir. Taksitlendirilen kamu zararından doğan alacaklara ilişkin kararın bir örneği de karar tarihinden itibaren beş iş günü içerisinde muhasebe birimine gönderilir. Sayıştay sorguları üzerine yapılan değerlendirme sonucunda kamu zararının oluştuğuna karar verilmesi halinde de aynı şekilde işlem yapılır.\n(2) Muhasebe birimi, Sayıştay ilâmına istinaden bildirilenleri ilâmda belirtilenler adına; mahkeme kararlarına istinaden bildirilenleri kararda tazminle yükümlü olduğu belirtilenler adına; bunların dışındakileri ise sorumlular ve ilgililer adına hesaplara kaydeder.(1)\n(3) Muhasebe kayıtlarına alınan her bir alacak için bir tahsilat izleme dosyası açılır.\n(4) Kamu zararından doğan alacakların muhasebe kayıtlarına alınması ve izlenmesine ilişkin diğer hususlarda, kamu idarelerinin tabi oldukları muhasebe yönetmeliklerinde belirlenen usul ve esaslar uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/5 md.) Sayıştay veya mahkeme ilâmları ile bildirilen kamu zararından doğan alacaklar, ilâmların idarelerine ulaştığı; kontrol, denetim veya inceleme sonucunda tespit edilen kamu zararından doğan alacaklar ise 7/A maddesine göre yapılacak değerlendirme sonucuna ilişkin değerlendirme formunun takibe yetkili birime ulaştığı tarihten itibaren beş iş günü içerisinde, takibe yetkili birimce, sorumlular ve ilgililer adına muhasebe kayıtlarına aldırılır. Muhasebe birimine yazılan yazıda faiz başlangıç tarihi de belirtilir. Taksitlendirilen kamu zararından doğan alacaklara ilişkin kararın bir örneği de karar tarihinden itibaren beş iş günü içerisinde muhasebe birimine gönderilir. Sayıştay sorguları üzerine yapılan değerlendirme sonucunda kamu zararının oluştuğuna karar verilmesi halinde de aynı şekilde işlem yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Muhasebe birimi, Sayıştay ilâmına istinaden bildirilenleri ilâmda belirtilenler adına; mahkeme kararlarına istinaden bildirilenleri kararda tazminle yükümlü olduğu belirtilenler adına; bunların dışındakileri ise sorumlular ve ilgililer adına hesaplara kaydeder.(1)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Muhasebe kayıtlarına alınan her bir alacak için bir tahsilat izleme dosyası açılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kamu zararından doğan alacakların muhasebe kayıtlarına alınması ve izlenmesine ilişkin diğer hususlarda, kamu idarelerinin tabi oldukları muhasebe yönetmeliklerinde belirlenen usul ve esaslar uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Kamu Zararında Sorumluluk, Tespit, Tebliğ ve Takip",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Kamu zararından doğan alacağın tebliği ve takibi",
+   "tam_metin": "(1) (Değişik:RG-15/6/2019-30802-C.K.-1147/6 md.) Kamu zararından doğan alacaklar, takibe yetkili birimce sorumlular ve ilgililerin bilinen adreslerine imzaları alınmak suretiyle veya 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre tebliğ edilir.\n(2) Kontrol, denetim veya inceleme sonucunda tespit edilen kamu zararından doğan alacakların sorumlulara ve ilgililere tebliğ işlemlerine, 7/A maddesi gereğince yapılacak değerlendirme işlemlerinin tamamlanarak değerlendirme formunun takibe yetkili birime ulaştırıldığı tarihten itibaren beş iş günü içerisinde başlanır. Tebliğde; borcun miktarı, sebebi, doğuş tarihi, faiz başlangıç tarihi, ödeme yeri belirtilir ve sorumlulara ve/veya ilgililere ödeme, itiraz veya sulh teklifinde bulunmak üzere otuz gün süre verilir.\na) Sorumluların ve/veya ilgililerin varsa itirazları 15 gün içinde sonuçlandırılır. Bu süre içinde sonuçlandırılmayan başvurular reddedilmiş sayılır. İtiraz, merkezde üst yönetici, taşrada ise idarenin taşrada bulunan en üst yöneticisi tarafından, gerek görülmesi halinde harcama birimi ve/veya hukuk biriminin de görüşüne başvurularak sonuçlandırılır.\n(3) Sayıştay sorguları üzerine yapılan değerlendirme sonucuna göre tahsil edilmesi gerektiği bildirilen kamu zararı alacaklarının sorumlulara ve ilgililere tebliğinde de aynı şekilde işlem yapılır.\n(4) Kamu zararı alacaklarının yapılan tebligata rağmen sorumlular ve/veya ilgililerce süresinde rızaen ödenmemesi, sulh teklifinde ya da itirazda bulunulmaması halinde sürenin bitiminden itibaren beş iş günü içerisinde, sulh teklifinin ya da itirazın idare tarafından reddedilmesi halinde ise bu ret tarihinden itibaren beş iş günü içerisinde ve her hâlükârda 30 günlük ödeme süresinden sonra ilgili alacak takip dosyası, alacağın tahsili için takibe yetkili birimce kamu idaresini temsile yetkili hukuk birimine gönderilir.\n(5) Kesinleşen Sayıştay ilâmlarının tebliğinde 6085 sayılı Sayıştay Kanunu hükümleri uygulanır.\n(6) Mahkemelerce hükme bağlanan ve taraflara tebliğ edilen, kamu zararından doğan alacaklara ilişkin kararın kesinleşmesi beklenmeksizin takip işlemlerine başlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/6 md.) Kamu zararından doğan alacaklar, takibe yetkili birimce sorumlular ve ilgililerin bilinen adreslerine imzaları alınmak suretiyle veya 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre tebliğ edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kontrol, denetim veya inceleme sonucunda tespit edilen kamu zararından doğan alacakların sorumlulara ve ilgililere tebliğ işlemlerine, 7/A maddesi gereğince yapılacak değerlendirme işlemlerinin tamamlanarak değerlendirme formunun takibe yetkili birime ulaştırıldığı tarihten itibaren beş iş günü içerisinde başlanır. Tebliğde; borcun miktarı, sebebi, doğuş tarihi, faiz başlangıç tarihi, ödeme yeri belirtilir ve sorumlulara ve/veya ilgililere ödeme, itiraz veya sulh teklifinde bulunmak üzere otuz gün süre verilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sorumluların ve/veya ilgililerin varsa itirazları 15 gün içinde sonuçlandırılır. Bu süre içinde sonuçlandırılmayan başvurular reddedilmiş sayılır. İtiraz, merkezde üst yönetici, taşrada ise idarenin taşrada bulunan en üst yöneticisi tarafından, gerek görülmesi halinde harcama birimi ve/veya hukuk biriminin de görüşüne başvurularak sonuçlandırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sayıştay sorguları üzerine yapılan değerlendirme sonucuna göre tahsil edilmesi gerektiği bildirilen kamu zararı alacaklarının sorumlulara ve ilgililere tebliğinde de aynı şekilde işlem yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kamu zararı alacaklarının yapılan tebligata rağmen sorumlular ve/veya ilgililerce süresinde rızaen ödenmemesi, sulh teklifinde ya da itirazda bulunulmaması halinde sürenin bitiminden itibaren beş iş günü içerisinde, sulh teklifinin ya da itirazın idare tarafından reddedilmesi halinde ise bu ret tarihinden itibaren beş iş günü içerisinde ve her hâlükârda 30 günlük ödeme süresinden sonra ilgili alacak takip dosyası, alacağın tahsili için takibe yetkili birimce kamu idaresini temsile yetkili hukuk birimine gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kesinleşen Sayıştay ilâmlarının tebliğinde 6085 sayılı Sayıştay Kanunu hükümleri uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Mahkemelerce hükme bağlanan ve taraflara tebliğ edilen, kamu zararından doğan alacaklara ilişkin kararın kesinleşmesi beklenmeksizin takip işlemlerine başlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kamu Zararından Doğan Alacakların Tahsili",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Kamu zararından doğan alacağın güvence altına alınması",
+   "tam_metin": "(1) 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununda ihtiyatî haciz için öngörülen şartların varlığı ve kamu idaresi üst yöneticisinin de gerekli görmesi halinde, mahkeme kararı veya Sayıştay ilâmı tebliğ edilinceye kadar, alacaklı kamu idaresince kamu alacağını güvence altına almak amacıyla yetkili mahkemeden karar alınarak, sorumluların ve ilgililerin mal, hak ve alacakları üzerine ihtiyatî haciz konulur.\n(2) İhtiyatî haciz kararının verildiği tarihten itibaren on gün içinde icra dairesinden kararın uygulanması talep edilir. Aksi halde ihtiyatî haciz kararı kendiliğinden kalkar. İhtiyatî haciz kararının uygulanmasında icra dairesinin gecikmesi halinde, alacaklı kamu idaresini temsile yetkili hukuk birimince kararı uygulayacak olan icra dairesinin bağlı olduğu icra mahkemesine başvurularak kararın infazının sağlanması talep edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununda ihtiyatî haciz için öngörülen şartların varlığı ve kamu idaresi üst yöneticisinin de gerekli görmesi halinde, mahkeme kararı veya Sayıştay ilâmı tebliğ edilinceye kadar, alacaklı kamu idaresince kamu alacağını güvence altına almak amacıyla yetkili mahkemeden karar alınarak, sorumluların ve ilgililerin mal, hak ve alacakları üzerine ihtiyatî haciz konulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İhtiyatî haciz kararının verildiği tarihten itibaren on gün içinde icra dairesinden kararın uygulanması talep edilir. Aksi halde ihtiyatî haciz kararı kendiliğinden kalkar. İhtiyatî haciz kararının uygulanmasında icra dairesinin gecikmesi halinde, alacaklı kamu idaresini temsile yetkili hukuk birimince kararı uygulayacak olan icra dairesinin bağlı olduğu icra mahkemesine başvurularak kararın infazının sağlanması talep edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kamu Zararından Doğan Alacakların Tahsili",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Kamu zararından doğan alacakların tahsil şekilleri",
+   "tam_metin": "(1) Kamu zararından doğan alacaklar, sorumlulardan ve/veya ilgililerden, zararın oluştuğu tarihten itibaren ilgili mevzuatına göre hesaplanacak faiziyle birlikte tahsil edilir.\n(2) Tespit edilen kamu zararları;\na) Rızaen ve sulh yolu ile ödenmek,\nb) (Değişik:RG-15/6/2019-30802-C.K.-1147/7 md.) 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu hükümlerine göre takas yapılmak,\nc) 2004 sayılı Kanun hükümleri uygulanmak, suretiyle tahsil edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararından doğan alacaklar, sorumlulardan ve/veya ilgililerden, zararın oluştuğu tarihten itibaren ilgili mevzuatına göre hesaplanacak faiziyle birlikte tahsil edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tespit edilen kamu zararları;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Rızaen ve sulh yolu ile ödenmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/7 md.) 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu hükümlerine göre takas yapılmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "2004 sayılı Kanun hükümleri uygulanmak, suretiyle tahsil edilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kamu Zararından Doğan Alacakların Tahsili",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Rızaen ve sulh yolu ile tahsilat",
+   "tam_metin": "(1) Kamu zararından doğan alacaklar, sorumluları ve/veya ilgilileri tarafından rızaen veya ilgili mevzuat hükümleri çerçevesinde sulh yoluyla ödenebilir.\n(2) (Mülga:RG-15/6/2019-30802-C.K.-1147/8 md.) 5022\n(3) (Değişik:RG-15/6/2019-30802-C.K.-1147/8 md.) Kamu zararından doğan alacağın ödenmesinin ilgili mevzuat çerçevesinde sulh yolu ile sağlanması halinde, sulh işleminin kesinleştiği tarihi izleyen ay başından itibaren sorumlunun ve/veya ilgilinin yazılı muvafakati ile aylığından kesilerek tahsil edilebilir. Rızaen ve defaten ödemede, sorumlunun ve/veya ilgilinin yazılı isteğiyle aylığından kesilerek tahsil edilebilir.\n(4) Aylıklardan yapılacak kesinti tutarı, sorumlulara ve/veya ilgililere yapılan her türlü aylık, ödenek, zam, tazminat dahil bir aylık net ödemelerinin dörtte birinden az, üçte birinden çok olamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararından doğan alacaklar, sorumluları ve/veya ilgilileri tarafından rızaen veya ilgili mevzuat hükümleri çerçevesinde sulh yoluyla ödenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Mülga:RG-15/6/2019-30802-C.K.-1147/8 md.) 5022",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/8 md.) Kamu zararından doğan alacağın ödenmesinin ilgili mevzuat çerçevesinde sulh yolu ile sağlanması halinde, sulh işleminin kesinleştiği tarihi izleyen ay başından itibaren sorumlunun ve/veya ilgilinin yazılı muvafakati ile aylığından kesilerek tahsil edilebilir. Rızaen ve defaten ödemede, sorumlunun ve/veya ilgilinin yazılı isteğiyle aylığından kesilerek tahsil edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Aylıklardan yapılacak kesinti tutarı, sorumlulara ve/veya ilgililere yapılan her türlü aylık, ödenek, zam, tazminat dahil bir aylık net ödemelerinin dörtte birinden az, üçte birinden çok olamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kamu Zararından Doğan Alacakların Tahsili",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Takas suretiyle tahsilat",
+   "tam_metin": "(1) (Değişik:RG-15/6/2019-30802-C.K.-1147/9 md.) Kamu zararından doğan alacaklar, sorumluların ve ilgililerin genel hükümler çerçevesinde kamu idaresinden tahsili gereken alacaklarından 6098 sayılı Kanun hükümlerine göre takas suretiyle tahsil edilebilir.\n(2) Takas suretiyle tahsil için;\na) Alacaklı kamu idaresi ile sorumlu ve/veya ilgilinin karşılıklı olarak alacaklı ve borçlu durumunda olmaları,\nb) Takas edilecek borç ve alacağın nakit olması,\nc) Takas edilecek borç ve alacağın her ikisinin de vadesinin gelmiş olması,\nç) Takas yapılmadan önce sorumluya ve/veya ilgiliye alacağının borcuna takas suretiyle mahsup edileceğinin bir yazı ile bildirilmesi veya alacağını talep ettiği zaman borcu ile takas edileceğinin beyan edilmesi, gerekir.\n(3) (Mülga:RG-15/6/2019-30802-C.K.-1147/9 md.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/9 md.) Kamu zararından doğan alacaklar, sorumluların ve ilgililerin genel hükümler çerçevesinde kamu idaresinden tahsili gereken alacaklarından 6098 sayılı Kanun hükümlerine göre takas suretiyle tahsil edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Takas suretiyle tahsil için;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Alacaklı kamu idaresi ile sorumlu ve/veya ilgilinin karşılıklı olarak alacaklı ve borçlu durumunda olmaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Takas edilecek borç ve alacağın nakit olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Takas edilecek borç ve alacağın her ikisinin de vadesinin gelmiş olması,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Takas yapılmadan önce sorumluya ve/veya ilgiliye alacağının borcuna takas suretiyle mahsup edileceğinin bir yazı ile bildirilmesi veya alacağını talep ettiği zaman borcu ile takas edileceğinin beyan edilmesi, gerekir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Mülga:RG-15/6/2019-30802-C.K.-1147/9 md.)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kamu Zararından Doğan Alacakların Tahsili",
+   "madde_no": "Madde 15",
+   "madde_basligi": "İcra yoluyla tahsilat",
+   "tam_metin": "(1) Sayıştay ve mahkeme ilâmları ile hüküm altına alındığı halde sorumluları ve/veya ilgilileri tarafından rızaen ödenmeyen kamu zararından doğan alacaklar, 2004 sayılı Kanun hükümlerine göre tahsil edilir.\n(2) (Değişik:RG-15/6/2019-30802-C.K.-1147/10 md.) Sayıştay ilâmları için takibe yetkili birim tarafından, mahkeme ilâmları için ise kamu idaresini temsile yetkili hukuk birimi tarafından; tapu, vergi dairesi, trafik şubesi gibi tescile tabi varlıkların kayıtlarını tutan dairelerden, sosyal güvenlik kurumları, banka ve diğer ilgili yerlerden, sorumluların ve ilgililerin gelir ve malvarlığı araştırması yapılır. Takibe yetkili birimler tarafından yapılan araştırmada, hacze kabil malvarlığının söz konusu olması halinde alacak takip dosyası tamamlanır ve icra takibatı yapılmak üzere kamu idaresini temsile yetkili hukuk birimine gönderilir. Takibe yetkili birimlerce malvarlığı araştırmasının yapılamadığı hallerde veya hukuk birimlerince gerekli görülmesi halinde kamu zararlarının takip ve tahsili için her zaman malvarlığı araştırması yapılabilir. Hukuk birimlerince, takip edilen davalar sonrası kamu zararının tahsiline ilişkin alınan kararların icrası aşamasında da ihtiyaç duyulması halinde malvarlığı araştırması yapılabilir.\n(3) (Değişik:RG-15/6/2019-30802-C.K.-1147/10 md.) Araştırma sonucunda sorumlu ve/veya ilgililere ait malvarlığı tespit edilememesi halinde 21 inci madde hükümlerine göre işlem yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sayıştay ve mahkeme ilâmları ile hüküm altına alındığı halde sorumluları ve/veya ilgilileri tarafından rızaen ödenmeyen kamu zararından doğan alacaklar, 2004 sayılı Kanun hükümlerine göre tahsil edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/10 md.) Sayıştay ilâmları için takibe yetkili birim tarafından, mahkeme ilâmları için ise kamu idaresini temsile yetkili hukuk birimi tarafından; tapu, vergi dairesi, trafik şubesi gibi tescile tabi varlıkların kayıtlarını tutan dairelerden, sosyal güvenlik kurumları, banka ve diğer ilgili yerlerden, sorumluların ve ilgililerin gelir ve malvarlığı araştırması yapılır. Takibe yetkili birimler tarafından yapılan araştırmada, hacze kabil malvarlığının söz konusu olması halinde alacak takip dosyası tamamlanır ve icra takibatı yapılmak üzere kamu idaresini temsile yetkili hukuk birimine gönderilir. Takibe yetkili birimlerce malvarlığı araştırmasının yapılamadığı hallerde veya hukuk birimlerince gerekli görülmesi halinde kamu zararlarının takip ve tahsili için her zaman malvarlığı araştırması yapılabilir. Hukuk birimlerince, takip edilen davalar sonrası kamu zararının tahsiline ilişkin alınan kararların icrası aşamasında da ihtiyaç duyulması halinde malvarlığı araştırması yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/10 md.) Araştırma sonucunda sorumlu ve/veya ilgililere ait malvarlığı tespit edilememesi halinde 21 inci madde hükümlerine göre işlem yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Taksitlendirme",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Kamu zararından doğan alacaklarda taksitlendirme",
+   "tam_metin": "(1) (Değişik:RG-15/6/2019-30802-C.K.-1147/11 md.) Kamu zararından doğan alacaklar, sorumluların ve/veya ilgililerin talebi üzerine kamu idaresince taksitlendirilebilir.\n(2) Taksitlendirme süresi azami beş yıl olup bu süre içerisinde asıl alacağın faiziyle birlikte tahsil edilmesi gerekir. 5023\n(3) Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idarelerde taksitlendirme işlemleri, 659 sayılı Kanun Hükmünde Kararname hükümlerine, kapsamdaki diğer kamu idarelerinde ise ilgili mevzuat hükümlerine göre gerçekleştirilir.\n(4) Sorumluların ve/veya ilgililerin yazılı taksitlendirme talebi üzerine, sorumlu ve/veya ilgili ile takibe yetkili birim arasında, taksitlendirmenin süresini, taksit sayısı ve tutarları ile ödeme zamanlarını belirleyen bir ödeme planı yapılır. Sorumlulardan ve/veya ilgililerden taksitlerini ödeme planına uygun ve vadesinde düzenli olarak ödeyeceklerine dair “borç senedi ve kefaletname” alınır.\n(5) Sorumlular ve/veya ilgililer, taksitlendirme taleplerine ilişkin yetkili makamın onayı alınıncaya kadar dilekçede belirtilen ilk taksit miktarını hemen, takip eden taksitleri de düzenli olarak, faiziyle birlikte muhasebe birimine ödeyebilir. Yetkili makamdan alınan taksitlendirme onayında kararlaştırılan taksit miktarı ödenen taksit miktarından fazla olduğu takdirde, onayda belirtilen ilk taksit tarihinden itibaren geçen taksit sürelerine ait toplam fark peşin olarak tahsil edilir.\n(6) Taksitlerden birinin, ödeme planına ve “borç senedi ve kefaletname”ye uygun olarak vadesinde ve faiziyle birlikte tamamen ödenmemesi halinde alacağın tamamı muaccel olur. Söz konusu alacak, muaccel olduğu tarihten itibaren 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci maddesine göre belirlenen gecikme zammı oranında hesaplanan faizi ile birlikte genel hükümlere göre takip ve tahsil edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/11 md.) Kamu zararından doğan alacaklar, sorumluların ve/veya ilgililerin talebi üzerine kamu idaresince taksitlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Taksitlendirme süresi azami beş yıl olup bu süre içerisinde asıl alacağın faiziyle birlikte tahsil edilmesi gerekir. 5023",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idarelerde taksitlendirme işlemleri, 659 sayılı Kanun Hükmünde Kararname hükümlerine, kapsamdaki diğer kamu idarelerinde ise ilgili mevzuat hükümlerine göre gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Sorumluların ve/veya ilgililerin yazılı taksitlendirme talebi üzerine, sorumlu ve/veya ilgili ile takibe yetkili birim arasında, taksitlendirmenin süresini, taksit sayısı ve tutarları ile ödeme zamanlarını belirleyen bir ödeme planı yapılır. Sorumlulardan ve/veya ilgililerden taksitlerini ödeme planına uygun ve vadesinde düzenli olarak ödeyeceklerine dair “borç senedi ve kefaletname” alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Sorumlular ve/veya ilgililer, taksitlendirme taleplerine ilişkin yetkili makamın onayı alınıncaya kadar dilekçede belirtilen ilk taksit miktarını hemen, takip eden taksitleri de düzenli olarak, faiziyle birlikte muhasebe birimine ödeyebilir. Yetkili makamdan alınan taksitlendirme onayında kararlaştırılan taksit miktarı ödenen taksit miktarından fazla olduğu takdirde, onayda belirtilen ilk taksit tarihinden itibaren geçen taksit sürelerine ait toplam fark peşin olarak tahsil edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Taksitlerden birinin, ödeme planına ve “borç senedi ve kefaletname”ye uygun olarak vadesinde ve faiziyle birlikte tamamen ödenmemesi halinde alacağın tamamı muaccel olur. Söz konusu alacak, muaccel olduğu tarihten itibaren 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 inci maddesine göre belirlenen gecikme zammı oranında hesaplanan faizi ile birlikte genel hükümlere göre takip ve tahsil edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m17",
+   "bolum": "BEŞİNCİ BÖLÜM - Kamu Zararının Oluştuğu Tarih ve Faiz Başlangıcı",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Kamu zararının oluştuğu tarih",
+   "tam_metin": "(1) Kamu zararı;\na) Vezne ve ambar açıkları ile diğer muhasebe yetkilisi mutemetlerinin açıklarında, açığın meydana geldiği tarihte, bu tarihin bilinmediği durumlarda olayın tespit edildiği tarihte,\nb) İş, mal veya hizmet karşılığı olarak ilgili mevzuatında belirlenen veya mevzuatında öngörülen karar, onay ya da sözleşmesinde belirlenen tutardan fazla yapılan ödemeler ile transfer niteliğindeki giderlerde yapılan yersiz ve fazla ödemelerde, ödemenin yapıldığı tarihte,\nc) Kayıtlı olsun veya olmasın, kamu idaresinin yönetim ve kullanımında olan ya da kullanıcılarına teslim edilen taşınırların kaybedilmesi, çalınması veya zarar görmesi hallerinde olayın meydana geldiği tarihte; bu tarihin bilinmediği durumlarda olayın tespit edildiği tarihte,\nç) İş yaptırılmadan, mal veya hizmet alınmadan ya da mevzuatında öngörülmediği halde yapılan yersiz ödemelerde, ödemenin yapıldığı tarihte, 5024\nd) İdare gelirlerinin tarh, tahakkuk ve tahsil işlemlerinin mevzuata uygun bir şekilde yapılmaması hallerinde, söz konusu işlemin zaman aşımına uğradığı tarihte,\ne) Hakedişlerden kesinti suretiyle yapılan gelir tahsilatının eksik yapılması hallerinde, tahsilat tutarının gelir kaydedilmesi gerektiği tarihte, oluşmuş kabul edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararı;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Vezne ve ambar açıkları ile diğer muhasebe yetkilisi mutemetlerinin açıklarında, açığın meydana geldiği tarihte, bu tarihin bilinmediği durumlarda olayın tespit edildiği tarihte,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İş, mal veya hizmet karşılığı olarak ilgili mevzuatında belirlenen veya mevzuatında öngörülen karar, onay ya da sözleşmesinde belirlenen tutardan fazla yapılan ödemeler ile transfer niteliğindeki giderlerde yapılan yersiz ve fazla ödemelerde, ödemenin yapıldığı tarihte,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kayıtlı olsun veya olmasın, kamu idaresinin yönetim ve kullanımında olan ya da kullanıcılarına teslim edilen taşınırların kaybedilmesi, çalınması veya zarar görmesi hallerinde olayın meydana geldiği tarihte; bu tarihin bilinmediği durumlarda olayın tespit edildiği tarihte,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İş yaptırılmadan, mal veya hizmet alınmadan ya da mevzuatında öngörülmediği halde yapılan yersiz ödemelerde, ödemenin yapıldığı tarihte, 5024"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İdare gelirlerinin tarh, tahakkuk ve tahsil işlemlerinin mevzuata uygun bir şekilde yapılmaması hallerinde, söz konusu işlemin zaman aşımına uğradığı tarihte,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Hakedişlerden kesinti suretiyle yapılan gelir tahsilatının eksik yapılması hallerinde, tahsilat tutarının gelir kaydedilmesi gerektiği tarihte, oluşmuş kabul edilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m18",
+   "bolum": "BEŞİNCİ BÖLÜM - Kamu Zararının Oluştuğu Tarih ve Faiz Başlangıcı",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Kamu zararından doğan alacaklarda faiz",
+   "tam_metin": "(1) Kamu zararından doğan alacaklarda ilgili mevzuatına göre hesaplanacak faizin başlangıç tarihi, kural olarak zararın oluştuğu tarihtir.\n(2) Sayıştay, ve mahkeme ilâmları ile tespit olunan kamu zararından doğan alacaklarda faiz başlangıç tarihi, ilâmda faizin başlangıcı hakkında hüküm varsa belirtilen tarih, aksi takdirde karar tarihidir.(1)\n(3) Sorumlular ve/veya ilgililerce yapılan ödeme tutarının, alacak aslı ile faiz tutarının tamamını karşılamaması halinde ödenen tutar vadesi gelmiş alacak aslına ve faizine orantılı olarak mahsup edilir.\n(4) Borç aslına faiz dahil edilerek, tekrar faiz yürütülemez.\n(5) (Ek:RG-15/6/2019-30802-C.K.-1147/12 md.) Taksitlendirilen alacaklara, anlaşma tarihindeki faiz oranı uygulanır. Kamu zararının oluştuğu tarihten anlaşma tarihine kadar olan faiz ayrıca hesaplanır. Ödeme planında anapara ile hesaplanan faiz ayrı ayrı gösterilir. Taksitlerin ödenmesinde sadece anaparaya anlaşma tarihinden ödeme tarihine kadar geçen süre için faiz hesaplanır.\n(6) (Ek:RG-15/6/2019-30802-C.K.-1147/12 md.) Kamu zararından doğan alacaklara uygulanacak faiz konusunda aksine bir hüküm bulunmayan hallerde 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararından doğan alacaklarda ilgili mevzuatına göre hesaplanacak faizin başlangıç tarihi, kural olarak zararın oluştuğu tarihtir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sayıştay, ve mahkeme ilâmları ile tespit olunan kamu zararından doğan alacaklarda faiz başlangıç tarihi, ilâmda faizin başlangıcı hakkında hüküm varsa belirtilen tarih, aksi takdirde karar tarihidir.(1)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sorumlular ve/veya ilgililerce yapılan ödeme tutarının, alacak aslı ile faiz tutarının tamamını karşılamaması halinde ödenen tutar vadesi gelmiş alacak aslına ve faizine orantılı olarak mahsup edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Borç aslına faiz dahil edilerek, tekrar faiz yürütülemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Ek:RG-15/6/2019-30802-C.K.-1147/12 md.) Taksitlendirilen alacaklara, anlaşma tarihindeki faiz oranı uygulanır. Kamu zararının oluştuğu tarihten anlaşma tarihine kadar olan faiz ayrıca hesaplanır. Ödeme planında anapara ile hesaplanan faiz ayrı ayrı gösterilir. Taksitlerin ödenmesinde sadece anaparaya anlaşma tarihinden ödeme tarihine kadar geçen süre için faiz hesaplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "(Ek:RG-15/6/2019-30802-C.K.-1147/12 md.) Kamu zararından doğan alacaklara uygulanacak faiz konusunda aksine bir hüküm bulunmayan hallerde 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m19",
+   "bolum": "ALTINCI BÖLÜM - Zamanaşımı ve Kamu Zararından Doğan Alacakların Silinmesi",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Kamu zararının tespiti ve tahsilinde zamanaşımı",
+   "tam_metin": "(1) Kamu zararından doğan alacaklarda zamanaşımı süresi, zamanaşımını kesen ve durduran genel hükümler saklı kalmak kaydıyla, on yıldır.\n(2) Zamanaşımı süresi, 17 nci maddede kamu zararının oluştuğu kabul edilen tarihi takip eden malî yılın başında işlemeye başlar ve onuncu yılın sonunda biter.\n(3) Borç aslı zamanaşımına uğramış olan kamu zararından doğan alacakların faizleri de zaman aşımına uğrar.\n(4) Zamanaşımına uğramış olsa dahi sorumlular ve/veya ilgililer tarafından rızaen yapılan ödemeler kabul edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararından doğan alacaklarda zamanaşımı süresi, zamanaşımını kesen ve durduran genel hükümler saklı kalmak kaydıyla, on yıldır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Zamanaşımı süresi, 17 nci maddede kamu zararının oluştuğu kabul edilen tarihi takip eden malî yılın başında işlemeye başlar ve onuncu yılın sonunda biter.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Borç aslı zamanaşımına uğramış olan kamu zararından doğan alacakların faizleri de zaman aşımına uğrar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Zamanaşımına uğramış olsa dahi sorumlular ve/veya ilgililer tarafından rızaen yapılan ödemeler kabul edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m20",
+   "bolum": "ALTINCI BÖLÜM - Zamanaşımı ve Kamu Zararından Doğan Alacakların Silinmesi",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Zamanaşımını kesen ve durduran haller",
+   "tam_metin": "(1) Kamu zararından doğan alacaklarda zamanaşımı 6098 sayılı Kanunda belirtilen hallerde kesilir. Zamanaşımının kesildiği durumlarda, kesilme tarihinden itibaren yeni zaman aşımı süresi işlemeye başlar. Sorumlunun ve/veya ilgilinin borcunu bir senetle kabullenmesi veya borcun mahkeme kararı ile belirlenmesi halinde de yeni zamanaşımı süresi on yıldır.(2)\n(2) 6098 sayılı Kanunda belirtilen hallerde zamanaşımı durur. Bu durum ortadan kalktığında zamanaşımı, kaldığı yerden işlemeye devam eder.(2)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararından doğan alacaklarda zamanaşımı 6098 sayılı Kanunda belirtilen hallerde kesilir. Zamanaşımının kesildiği durumlarda, kesilme tarihinden itibaren yeni zaman aşımı süresi işlemeye başlar. Sorumlunun ve/veya ilgilinin borcunu bir senetle kabullenmesi veya borcun mahkeme kararı ile belirlenmesi halinde de yeni zamanaşımı süresi on yıldır.(2)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "6098 sayılı Kanunda belirtilen hallerde zamanaşımı durur. Bu durum ortadan kalktığında zamanaşımı, kaldığı yerden işlemeye devam eder.(2)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m21",
+   "bolum": "ALTINCI BÖLÜM - Zamanaşımı ve Kamu Zararından Doğan Alacakların Silinmesi",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Kamu zararından doğan alacakların silinmesi",
+   "tam_metin": "(1) (Değişik:RG-15/6/2019-30802-C.K.-1147/14 md.) Zorunlu veya mücbir sebeplerle takip ve tahsil imkânı kalmayan, dava ve icra takibine konu olmayan kamu zararından doğan alacaklardan merkezî yönetim bütçe kanununda gösterilen tutara kadar olanların kayıtlardan çıkarılmasına üst yöneticiler yetkilidir.\n(2) Tahsili için yapılacak takibat giderlerinin asıl alacak tutarından fazla olacağının anlaşılması nedeniyle, dava ve icra takibine konu olmayan kamu zararına ilişkin alacaklardan merkezî yönetim bütçe kanununda gösterilen tutara kadar olanların kayıtlardan çıkarılmasına üst yöneticiler yetkilidir.\n(3) Genel bütçe kapsamındaki kamu idareleri ve özel bütçeli idarelerin birinci ve ikinci fıkralarda belirtilenler dışında kalan alacaklarının takip ve tahsilinden vazgeçilmesi, 659 sayılı Kanun Hükmünde Kararname hükümlerine göre, diğer idarelerde ise özel mevzuatlarındaki hükümlere göre gerçekleştirilir.\n(4) Takibe yetkili birimce, alacağın takibinden vazgeçildiğine dair onay muhasebe birimine gönderilerek alacağın muhasebe kayıtlarından çıkarılması sağlanır.\n(5) Alacağın tahsili için açılan davada kamu idaresi aleyhine karar verildiği ve Yargıtay tarafından da onanmak suretiyle hüküm kesinleştiği veya kamu idaresi için bir yarar görülmediğinden temyizden yetkili merciin onayı alınarak vazgeçildiği hallerde, Yargıtay ilâmı veya temyizden vazgeçme onayı ile buna ilişkin aleyhteki mahkeme kararı, hukuk birimince takibe yetkili birime gönderilir. Bu birimlerce de söz konusu belgelerin onaylı birer örnekleri ilgili muhasebe birimine intikal ettirilerek alacağın kayıtlardan çıkarılması sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/14 md.) Zorunlu veya mücbir sebeplerle takip ve tahsil imkânı kalmayan, dava ve icra takibine konu olmayan kamu zararından doğan alacaklardan merkezî yönetim bütçe kanununda gösterilen tutara kadar olanların kayıtlardan çıkarılmasına üst yöneticiler yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tahsili için yapılacak takibat giderlerinin asıl alacak tutarından fazla olacağının anlaşılması nedeniyle, dava ve icra takibine konu olmayan kamu zararına ilişkin alacaklardan merkezî yönetim bütçe kanununda gösterilen tutara kadar olanların kayıtlardan çıkarılmasına üst yöneticiler yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Genel bütçe kapsamındaki kamu idareleri ve özel bütçeli idarelerin birinci ve ikinci fıkralarda belirtilenler dışında kalan alacaklarının takip ve tahsilinden vazgeçilmesi, 659 sayılı Kanun Hükmünde Kararname hükümlerine göre, diğer idarelerde ise özel mevzuatlarındaki hükümlere göre gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Takibe yetkili birimce, alacağın takibinden vazgeçildiğine dair onay muhasebe birimine gönderilerek alacağın muhasebe kayıtlarından çıkarılması sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Alacağın tahsili için açılan davada kamu idaresi aleyhine karar verildiği ve Yargıtay tarafından da onanmak suretiyle hüküm kesinleştiği veya kamu idaresi için bir yarar görülmediğinden temyizden yetkili merciin onayı alınarak vazgeçildiği hallerde, Yargıtay ilâmı veya temyizden vazgeçme onayı ile buna ilişkin aleyhteki mahkeme kararı, hukuk birimince takibe yetkili birime gönderilir. Bu birimlerce de söz konusu belgelerin onaylı birer örnekleri ilgili muhasebe birimine intikal ettirilerek alacağın kayıtlardan çıkarılması sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m22",
+   "bolum": "YEDİNCİ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Diğer hükümler",
+   "tam_metin": "(1) Kamu zararından doğan alacakların takip ve tahsilinde aşağıda belirtilen hükümlere uyulur.\na) (Mülga:RG-15/6/2019-30802-C.K.-1147/15 md.)\nb) Alacağın takibinden sorumlu birim yöneticileri, mahkemeye veya icraya intikal ettirilen alacakların takibinin hangi aşamada olduğunu ilgili hukuk birimleri nezdinde izlemek, icra dairelerince tahsil edildiği bildirilen paraların muhasebe biriminin veznesine veya banka hesabına yatırılmasını ve sorumluların ve/veya ilgililerin borçlarına mahsubunu sağlamak zorundadırlar. 5026\nc) (Değişik:RG-15/6/2019-30802-C.K.-1147/15 md.) Kamu idaresinin yönetim ve kullanımında bulunan taşınırların kaybolması, çalınması, eksilmesi veya zarar görmesine sebep olunması hallerinde 28/12/2006 tarihli ve 2006/11545 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Taşınır Mal Yönetmeliği ile 21/6/2010 tarihli ve 2010/616 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Türk Silahlı Kuvvetleri, Millî İstihbarat Teşkilatı ve Emniyet Genel Müdürlüğü Taşınır Mal Yönetmeliği hükümlerine göre tespit edilen kamu zararlarından 2 nci maddenin ikinci fıkrası kapsamına girmeyenler bu Yönetmelik hükümlerine göre tahsil edilir.\nç) (Ek:RG-15/6/2019-30802-C.K.-1147/15 md.) Üst yöneticiler, bu Yönetmelik ile belirlenen yetkilerini sınırlarını açıkça belirlemek ve yazılı olmak suretiyle devredebilir.\nd) (Ek:RG-15/6/2019-30802-C.K.-1147/15 md.) Muhasebe birimince tahsil edilen tutarlar ilgili ayın sonuna kadar takibe yetkili birime bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu zararından doğan alacakların takip ve tahsilinde aşağıda belirtilen hükümlere uyulur.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "(Mülga:RG-15/6/2019-30802-C.K.-1147/15 md.)"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Alacağın takibinden sorumlu birim yöneticileri, mahkemeye veya icraya intikal ettirilen alacakların takibinin hangi aşamada olduğunu ilgili hukuk birimleri nezdinde izlemek, icra dairelerince tahsil edildiği bildirilen paraların muhasebe biriminin veznesine veya banka hesabına yatırılmasını ve sorumluların ve/veya ilgililerin borçlarına mahsubunu sağlamak zorundadırlar. 5026"
+      },
+      {
+       "bent_no": "c",
+       "metin": "(Değişik:RG-15/6/2019-30802-C.K.-1147/15 md.) Kamu idaresinin yönetim ve kullanımında bulunan taşınırların kaybolması, çalınması, eksilmesi veya zarar görmesine sebep olunması hallerinde 28/12/2006 tarihli ve 2006/11545 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Taşınır Mal Yönetmeliği ile 21/6/2010 tarihli ve 2010/616 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Türk Silahlı Kuvvetleri, Millî İstihbarat Teşkilatı ve Emniyet Genel Müdürlüğü Taşınır Mal Yönetmeliği hükümlerine göre tespit edilen kamu zararlarından 2 nci maddenin ikinci fıkrası kapsamına girmeyenler bu Yönetmelik hükümlerine göre tahsil edilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "(Ek:RG-15/6/2019-30802-C.K.-1147/15 md.) Üst yöneticiler, bu Yönetmelik ile belirlenen yetkilerini sınırlarını açıkça belirlemek ve yazılı olmak suretiyle devredebilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "(Ek:RG-15/6/2019-30802-C.K.-1147/15 md.) Muhasebe birimince tahsil edilen tutarlar ilgili ayın sonuna kadar takibe yetkili birime bildirilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_gm1",
+   "bolum": "YEDİNCİ BÖLÜM - Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Yönetmeliğin yürürlüğe girdiği tarihte mülga 1050 sayılı Muhasebei…",
+   "tam_metin": "(1) Yönetmeliğin yürürlüğe girdiği tarihte mülga 1050 sayılı Muhasebei Umumiye Kanununun 20 nci maddesi ve diğer ilgili mevzuat hükümlerine göre takibi saymanlıklarca yapılmakta olan kişilerden alacaklar hesabında kayıtlı tutarlara ilişkin takip dosyaları bu Yönetmeliğin yayımlandığı tarihten itibaren iki ay içinde, merkezde strateji geliştirme birimi, taşrada ise takibe yetkili ilgili taşra birimi yöneticilerine imza karşılığında teslim edilir.\n(2) Teslim edilecek her takip dosyası için, teslim tarihine kadar yapılan takibat işlem ve yazışmaların tarih ve sayıları ile tahsilat tutarlarını ve alındıların tarih ve numarasını gösterir bir özet hazırlanarak dosyaya konulur.\n(3) Aynı idareye teslim edilecek takip dosyası birden fazla ise, takip dosyalarının bir listesi yapılarak liste ekinde ilgili birime teslim edilir.\n(4) Takip edilmemesi nedeniyle zamanaşımına uğramış olan takip dosyaları ilgili birimlere devredilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetmeliğin yürürlüğe girdiği tarihte mülga 1050 sayılı Muhasebei Umumiye Kanununun 20 nci maddesi ve diğer ilgili mevzuat hükümlerine göre takibi saymanlıklarca yapılmakta olan kişilerden alacaklar hesabında kayıtlı tutarlara ilişkin takip dosyaları bu Yönetmeliğin yayımlandığı tarihten itibaren iki ay içinde, merkezde strateji geliştirme birimi, taşrada ise takibe yetkili ilgili taşra birimi yöneticilerine imza karşılığında teslim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Teslim edilecek her takip dosyası için, teslim tarihine kadar yapılan takibat işlem ve yazışmaların tarih ve sayıları ile tahsilat tutarlarını ve alındıların tarih ve numarasını gösterir bir özet hazırlanarak dosyaya konulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aynı idareye teslim edilecek takip dosyası birden fazla ise, takip dosyalarının bir listesi yapılarak liste ekinde ilgili birime teslim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Takip edilmemesi nedeniyle zamanaşımına uğramış olan takip dosyaları ilgili birimlere devredilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m24",
+   "bolum": "YEDİNCİ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Sayıştayın görüşü alınarak hazırlanan bu Yönetmelik 1/1/2006 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sayıştayın görüşü alınarak hazırlanan bu Yönetmelik 1/1/2006 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kamu_zararlarinin_tahsili_yonetmeligi_m25",
+   "bolum": "YEDİNCİ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.(1)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.(1)",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

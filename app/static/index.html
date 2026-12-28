@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mimir</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/css/app.css?v=1.0.0">
+</head>
+<body>
+
+<!-- ===================== GİRİŞ EKRANI ===================== -->
+<section id="login" class="hidden">
+  <div class="login-brand">
+    <div class="brand-mark"><div class="seal">M</div><div>MİMİR</div></div>
+    <div>
+      <div class="eyebrow" style="color:#f5cbd1">MEVZUAT DEĞİŞİKLİĞİ ÇALIŞMA ALANI</div>
+      <h1>Mevzuatı anlayın.<br>Değişimi yönetin.</h1>
+      <p>Bir maddede yapmak istediğiniz değişikliği yazın; sistem taslağı hazırlasın, üst normlara uygunluğunu denetlesin ve bağlı maddeleri sizin için listelesin.</p>
+      <div class="brand-points">
+        <div><b>1</b><span>Değiştirmek istediğiniz mevzuatı ve maddeyi seçin.</span></div>
+        <div><b>2</b><span>Değişikliği günlük dille yazın; resmi taslak hazırlansın.</span></div>
+        <div><b>3</b><span>Üst mevzuata aykırılık otomatik denetlensin.</span></div>
+        <div><b>4</b><span>Bağlı maddeleri uyumlaştırıp Word / PDF çıktısı alın.</span></div>
+      </div>
+    </div>
+    <div class="brand-foot">Mimir v1.0.0</div>
+  </div>
+  <div class="login-panel">
+    <div class="login-box">
+      <div class="eyebrow">KURUMSAL PORTAL</div>
+      <h2 id="authTitle">Hoş geldiniz</h2>
+      <p id="authSubtitle">Devam etmek için hesabınızla giriş yapın.</p>
+      <div class="auth-tabs" id="authTabs">
+        <button type="button" class="active" data-mode="login">Giriş yap</button>
+        <button type="button" data-mode="register">Hesap oluştur</button>
+      </div>
+      <form id="authForm" autocomplete="on" novalidate>
+        <div class="field hidden" id="nameField">
+          <label for="authName">Ad soyad</label>
+          <input id="authName" type="text" autocomplete="name" placeholder="Örn. Ayşe Yılmaz">
+        </div>
+        <div class="field">
+          <label for="authEmail">E-posta</label>
+          <input id="authEmail" type="text" autocomplete="username" placeholder="ornek@gmail.com" required>
+        </div>
+        <div class="field">
+          <label for="authPass">Şifre</label>
+          <input id="authPass" type="password" autocomplete="current-password" required>
+        </div>
+        <div class="field hidden" id="pass2Field">
+          <label for="authPass2">Şifre (tekrar)</label>
+          <input id="authPass2" type="password" autocomplete="new-password">
+          <small class="field-hint">En az 8 karakter; en az bir harf ve bir rakam içermeli.</small>
+        </div>
+        <button class="btn btn-primary full" type="submit" id="authSubmit">Giriş yap →</button>
+        <div id="authError" class="form-error hidden"></div>
+      </form>
+      <div class="hint" id="authHint">Hesabınız yoksa sistem yöneticisinden hesap açmasını isteyin.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== UYGULAMA ===================== -->
+<div id="app" class="hidden">
+  <aside class="sidebar">
+    <div class="side-brand"><div class="seal">M</div><div><strong>Mimir</strong><small>Değişiklik ve etki analizi</small></div></div>
+    <nav id="nav">
+      <a class="nav-item" data-page="chat"><span class="nav-icon">✳</span>Sohbet Asistanı</a>
+      <a class="nav-item" data-page="projects"><span class="nav-icon">✎</span>Projeler<span class="nav-badge hidden" id="navEditorBadge"></span></a>
+      <a class="nav-item" data-page="library"><span class="nav-icon">▤</span>Mevzuat Kütüphanesi</a>
+      <div class="nav-sep hidden" id="navAdminSep"></div>
+      <a class="nav-item hidden" data-page="admin" id="navAdmin"><span class="nav-icon">⚙</span>Yönetici Paneli</a>
+      <a class="nav-item hidden" data-page="llm" id="navLlm"><span class="nav-icon">◈</span>Model Ayarları</a>
+    </nav>
+    <div class="side-bottom">
+      <div class="user-chip">
+        <div class="avatar" id="userAvatar">?</div>
+        <div style="min-width:0"><strong id="userName">Kullanıcı</strong><small id="userRole"></small></div>
+        <button class="btn btn-ghost btn-sm" style="margin-left:auto" id="logoutBtn" title="Çıkış yap">↪</button>
+      </div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">Mimir / <b id="crumb">Sohbet Asistanı</b></div>
+      <div class="top-actions"><label class="lib-picker" title="Sohbet, projeler ve arama bu kütüphaneyle çalışır">Kütüphane <select id="libPicker" aria-label="Çalışılan kütüphane"></select></label><span class="status-text"><i class="status-dot"></i><span id="topStatus">Bağlı</span></span></div>
+    </header>
+    <div class="content" id="view"></div>
+  </main>
+</div>
+
+<div id="modalRoot"></div>
+<datalist id="docTypes"><option>Anayasa<option>Kanun<option>Kanun Hükmünde Kararname<option>Yönetmelik<option>Yönerge<option>Usul ve Esaslar<option>Karar<option>Politika<option>Rehber<option>Tablo<option>Diğer</datalist>
+<div id="toastRoot" role="status" aria-live="polite"></div>
+<div id="loadingRoot" role="status" aria-live="polite"></div>
+
+<script src="/static/js/core.js?v=1.0.0"></script>
+<script src="/static/js/auth.js?v=1.0.0"></script>
+<script src="/static/js/router.js?v=1.0.0"></script>
+<script src="/static/js/viewer.js?v=1.0.0"></script>
+<script src="/static/js/projects.js?v=1.0.0"></script>
+<script src="/static/js/chat.js?v=1.0.0"></script>
+<script src="/static/js/editor.js?v=1.0.0"></script>
+<script src="/static/js/graph.js?v=1.0.0"></script>
+<script src="/static/js/review.js?v=1.0.0"></script>
+<script src="/static/js/admin.js?v=1.0.0"></script>
+<script src="/static/js/library.js?v=1.0.0"></script>
+<script src="/static/js/libraries.js?v=1.0.0"></script>
+<script src="/static/js/actions.js?v=1.0.0"></script>
+<script src="/static/js/main.js?v=1.0.0"></script>
+</body>
+</html>

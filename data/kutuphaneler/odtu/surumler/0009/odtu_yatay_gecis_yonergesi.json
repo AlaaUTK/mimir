@@ -1,0 +1,970 @@
+{
+ "mevzuat_id": "mevzuat:odtu_yatay_gecis_yonergesi",
+ "ad": "Orta Doğu Teknik Üniversitesi Lisans Programları Yatay Geçiş Yönergesi",
+ "kisa_ad": "Yatay Geçiş Yön.",
+ "madde_prefix": "odtu_yatay_gecis",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2010-05-01",
+ "kaynak_dosya": "08_odtu_yatay_gecis_yonergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, Orta Doğu Teknik Üniversitesi (ODTÜ) önlisans ve lisans programlarına yapılacak kurum içi ve kurum dışı yatay geçiş başvuru ve değerlendirme süreçlerinde uygulanacak usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, Orta Doğu Teknik Üniversitesi (ODTÜ) önlisans ve lisans programlarına yapılacak kurum içi ve kurum dışı yatay geçiş başvuru ve değerlendirme süreçlerinde uygulanacak usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, ODTÜ ile Yükseköğretim Kurulu tarafından denkliği tanınan yükseköğretim kurumlarının önlisans ve lisans düzeyindeki diploma programları arasındaki yatay geçiş esaslarına ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, ODTÜ ile Yükseköğretim Kurulu tarafından denkliği tanınan yükseköğretim kurumlarının önlisans ve lisans düzeyindeki diploma programları arasındaki yatay geçiş esaslarına ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 24/4/2010 tarihli ve 27561 sayılı Resmi Gazete’de yayımlanan Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğe dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 24/4/2010 tarihli ve 27561 sayılı Resmi Gazete’de yayımlanan Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğe dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Diploma programı: Fakülte, yüksekokul, konservatuvar, meslek yüksekokulu veya bölümlerin belirlenen yeterlilikleri sağlayan öğrencilere önlisans veya lisans diploması düzenlenen yükseköğretim programlarını,\nb) Düzey: Önlisans veya lisans diploma programlarından her birini,\nc) Eşdeğer diploma programı: İsimleri aynı olan veya ilgili yönetim kurulları tarafından söz konusu programdan mezun olabilmek için alınması gereken zorunlu derslerin tamamı üzerinde yapılan karşılaştırma neticesinde içeriklerinin en az yüzde sekseni aynı olduğu tespit edilen diploma programlarını,\nç) Genel not ortalaması: Öğrencinin hazırlık sınıfı hariç, geçiş yapmak istediği döneme kadar almış olduğu tüm derslerin kredilerine göre ağırlıklandırılmış not ortalamasını,\nd) İlgili yönetim kurulu: Orta Doğu Teknik Üniversitesi fakülte yönetim kurullarını,\ne) İntibak: Diploma programları arasında geçiş yapılması halinde, geçiş yapılan diploma programının müfredatına uyum sağlamak amacıyla ilave ders ve uygulamaların bütününü,\nf) İYS: ODTÜ Yabancı Diller Yüksekokulu İngilizce Yeterlik Sınavını,\ng) Kontenjan: Önceden belirlenip ilan edilen öğrenci sayısını,\nğ) Kurum içi yatay geçiş: Bir öğrencinin kayıtlı olduğu yükseköğretim kurumu içindeki aynı düzeydeki diğer diploma programlarına geçişini,\nh) Kurumlar arası yatay geçiş: Bir yükseköğretim kurumundan aynı düzeyde başka bir yükseköğretim kurumuna yapılan geçişi,\nı) ODTÜ: Orta Doğu Teknik Üniversitesini,\ni) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nj) Senato: Orta Doğu Teknik Üniversitesi Senatosunu,\nk) Taban puan: Bir yükseköğretim kurumunun diploma programına Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından merkezi sınavla yerleştirilen en düşük puanlı öğrencinin giriş puanını,\nl) Yatay geçiş: Bir yükseköğretim kurumunda kayıtlı olan öğrencinin bu Yönergedeki esaslar çerçevesinde, aynı düzeydeki diğer diploma programlarında öğrenime devam etme hakkı kazanmasını,\nm) Yönetmelik: Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin YÖK Yönetmeliğini,\nn) Yükseköğretim öğrenci veritabanı (YÖKSİS): Yükseköğretim Kurulu bünyesinde tüm yükseköğretim kurumlarında önlisans, lisans ve lisansüstü düzeylerde öğrenim gören öğrencilerin bilgilerinin tutulduğu merkezi veri tabanını, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Diploma programı: Fakülte, yüksekokul, konservatuvar, meslek yüksekokulu veya bölümlerin belirlenen yeterlilikleri sağlayan öğrencilere önlisans veya lisans diploması düzenlenen yükseköğretim programlarını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Düzey: Önlisans veya lisans diploma programlarından her birini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Eşdeğer diploma programı: İsimleri aynı olan veya ilgili yönetim kurulları tarafından söz konusu programdan mezun olabilmek için alınması gereken zorunlu derslerin tamamı üzerinde yapılan karşılaştırma neticesinde içeriklerinin en az yüzde sekseni aynı olduğu tespit edilen diploma programlarını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Genel not ortalaması: Öğrencinin hazırlık sınıfı hariç, geçiş yapmak istediği döneme kadar almış olduğu tüm derslerin kredilerine göre ağırlıklandırılmış not ortalamasını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İlgili yönetim kurulu: Orta Doğu Teknik Üniversitesi fakülte yönetim kurullarını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İntibak: Diploma programları arasında geçiş yapılması halinde, geçiş yapılan diploma programının müfredatına uyum sağlamak amacıyla ilave ders ve uygulamaların bütününü,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İYS: ODTÜ Yabancı Diller Yüksekokulu İngilizce Yeterlik Sınavını,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kontenjan: Önceden belirlenip ilan edilen öğrenci sayısını,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Kurum içi yatay geçiş: Bir öğrencinin kayıtlı olduğu yükseköğretim kurumu içindeki aynı düzeydeki diğer diploma programlarına geçişini,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Kurumlar arası yatay geçiş: Bir yükseköğretim kurumundan aynı düzeyde başka bir yükseköğretim kurumuna yapılan geçişi,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "ODTÜ: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Senato: Orta Doğu Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Taban puan: Bir yükseköğretim kurumunun diploma programına Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından merkezi sınavla yerleştirilen en düşük puanlı öğrencinin giriş puanını,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Yatay geçiş: Bir yükseköğretim kurumunda kayıtlı olan öğrencinin bu Yönergedeki esaslar çerçevesinde, aynı düzeydeki diğer diploma programlarında öğrenime devam etme hakkı kazanmasını,"
+      },
+      {
+       "bent_no": "m",
+       "metin": "Yönetmelik: Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin YÖK Yönetmeliğini,"
+      },
+      {
+       "bent_no": "n",
+       "metin": "Yükseköğretim öğrenci veritabanı (YÖKSİS): Yükseköğretim Kurulu bünyesinde tüm yükseköğretim kurumlarında önlisans, lisans ve lisansüstü düzeylerde öğrenim gören öğrencilerin bilgilerinin tutulduğu merkezi veri tabanını, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m5",
+   "bolum": "İKİNCİ BÖLÜM - Genel İlkeler",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İngilizce yeterlik",
+   "tam_metin": "(1) ODTÜ dışından başvuran öğrencilerin İngilizce yeterliklerini başvuru sırasında belgelemesi zorunludur.\n(2) Adaylar, ODTÜ Yabancı Diller Yüksekokulu (YDYO) tarafından yapılan İYS veya YDYO tarafından önerilen ve Senato tarafından eşdeğerliği kabul edilen uluslararası sınavlardan elde ettikleri geçerli sınav sonucunu sunabilirler.\n(3) Merkezi Yerleştirme Puanı ile Yatay Geçiş kontenjanından başvuran adaylardan Öğretim dili Türkçe/kısmen yabancı dille (% 30 İngilizce) ya da öğretim dili tamamen İngilizce ve/veya diğer dillerle (Fransızca, Almanca vb.) eğitim yapan yükseköğretim kurumlarından geçişte;\na) Türkçe ya da kısmen yabancı dilde (%30 İngilizce) eğitim yapan yükseköğretim kurumu öğrencilerinden aynı bölüme başvuru yapan hazırlık veya birinci sınıfta olup İngilizce yeterliğini belgeleyemeyen adaylardan, kayıtlı olduğu üniversitede hazırlık eğitimi almamış olanlara iki yıl, bir yıl hazırlık eğitimi almış olanlara bir yıl hazırlık okuma hakkı verilir. Kayıtlı olduğu üniversitede sınıfı iki ve üzeri olan adaylara hazırlık okuma hakkı verilmez. Bu adayların ODTÜ Senatosu tarafından eşdeğerliği kabul edilen dil belgelerinden birini sunması zorunludur.\nb) Türkçe ya da kısmen yabancı dilde (%30 İngilizce) eğitim yapan yükseköğretim kurumu öğrencilerinden farklı bölüme başvuru yapan ve İngilizce yeterliğini belgeleyemeyen adaylardan, kayıtlı oldukları sınıfa bakılmaksızın; hazırlık eğitimi almamış olanlara iki yıl, bir yıl hazırlık eğitimi almış olanlara bir yıl hazırlık okuma hakkı verilir.\nc) Eğitim dili tamamen İngilizce olan ve/veya diğer dillerde eğitim yapan yükseköğretim kurumlarından geçişte; hazırlık veya birinci sınıfta olup İngilizce yeterliğini belgeleyemeyen adaylardan, kayıtlı olduğu üniversitede hazırlık eğitimi almamış olanlara iki yıl, bir yıl hazırlık eğitimi almış ve hazırlık azami süresini doldurmamış olanlara bir yıl hazırlık okuma hakkı verilir. Kayıtlı olduğu üniversitede sınıfı iki ve üzeri olan adaylara hazırlık okuma hakkı verilmez. Bu adayların ODTÜ Senatosu tarafından eşdeğerliği kabul edilen dil belgelerinden birini sunması zorunludur.\n(4) Ana dili İngilizce olan ülkelerin vatandaşları ile en az son üç yılında, İngilizcenin ana dil olarak konuşulduğu bir ülkede, o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında eğitim görüp ortaöğrenimini bu kurumlarda tamamlayanların İngilizce yeterlikleri YDYO Yönetim Kurulu tarafından değerlendirilir. YDYO Yönetim Kurulu tarafından uygun görülenler, ÖİDB tarafından lisans programlarına kayıtlı hale getirilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ dışından başvuran öğrencilerin İngilizce yeterliklerini başvuru sırasında belgelemesi zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Adaylar, ODTÜ Yabancı Diller Yüksekokulu (YDYO) tarafından yapılan İYS veya YDYO tarafından önerilen ve Senato tarafından eşdeğerliği kabul edilen uluslararası sınavlardan elde ettikleri geçerli sınav sonucunu sunabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkezi Yerleştirme Puanı ile Yatay Geçiş kontenjanından başvuran adaylardan Öğretim dili Türkçe/kısmen yabancı dille (% 30 İngilizce) ya da öğretim dili tamamen İngilizce ve/veya diğer dillerle (Fransızca, Almanca vb.) eğitim yapan yükseköğretim kurumlarından geçişte;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Türkçe ya da kısmen yabancı dilde (%30 İngilizce) eğitim yapan yükseköğretim kurumu öğrencilerinden aynı bölüme başvuru yapan hazırlık veya birinci sınıfta olup İngilizce yeterliğini belgeleyemeyen adaylardan, kayıtlı olduğu üniversitede hazırlık eğitimi almamış olanlara iki yıl, bir yıl hazırlık eğitimi almış olanlara bir yıl hazırlık okuma hakkı verilir. Kayıtlı olduğu üniversitede sınıfı iki ve üzeri olan adaylara hazırlık okuma hakkı verilmez. Bu adayların ODTÜ Senatosu tarafından eşdeğerliği kabul edilen dil belgelerinden birini sunması zorunludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Türkçe ya da kısmen yabancı dilde (%30 İngilizce) eğitim yapan yükseköğretim kurumu öğrencilerinden farklı bölüme başvuru yapan ve İngilizce yeterliğini belgeleyemeyen adaylardan, kayıtlı oldukları sınıfa bakılmaksızın; hazırlık eğitimi almamış olanlara iki yıl, bir yıl hazırlık eğitimi almış olanlara bir yıl hazırlık okuma hakkı verilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Eğitim dili tamamen İngilizce olan ve/veya diğer dillerde eğitim yapan yükseköğretim kurumlarından geçişte; hazırlık veya birinci sınıfta olup İngilizce yeterliğini belgeleyemeyen adaylardan, kayıtlı olduğu üniversitede hazırlık eğitimi almamış olanlara iki yıl, bir yıl hazırlık eğitimi almış ve hazırlık azami süresini doldurmamış olanlara bir yıl hazırlık okuma hakkı verilir. Kayıtlı olduğu üniversitede sınıfı iki ve üzeri olan adaylara hazırlık okuma hakkı verilmez. Bu adayların ODTÜ Senatosu tarafından eşdeğerliği kabul edilen dil belgelerinden birini sunması zorunludur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ana dili İngilizce olan ülkelerin vatandaşları ile en az son üç yılında, İngilizcenin ana dil olarak konuşulduğu bir ülkede, o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında eğitim görüp ortaöğrenimini bu kurumlarda tamamlayanların İngilizce yeterlikleri YDYO Yönetim Kurulu tarafından değerlendirilir. YDYO Yönetim Kurulu tarafından uygun görülenler, ÖİDB tarafından lisans programlarına kayıtlı hale getirilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m6",
+   "bolum": "İKİNCİ BÖLÜM - Genel İlkeler",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kontenjan",
+   "tam_metin": "(1) Yatay geçiş kontenjanları YÖK’ün ilgili yönetmeliği çerçevesinde belirlenir ve ilan edilir.\n(2) Bahar yarıyılı için lisans programlarına kurumlar arası yatay geçiş kontenjanı açılmaz.\n(3) Güz ve Bahar yarıyılı için kurum içi yatay geçiş kontenjanı açılıp/açılmaması ilgili fakültelerin yönetim kurullarının takdirindedir.\n(4) Fakülteler tarafından kontenjanların ilan edilmesinden sonra değişiklik veya kontenjanlar arasında aktarma yapılamaz.\n(5) Yeterli sayıda başvuru olmasına rağmen, kontenjanların akademik gerekçelerle doldurulmaması ilgili Bölüm Başkanlıklarının önerisi ile fakültenin yönetim kurullarının takdirindedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yatay geçiş kontenjanları YÖK’ün ilgili yönetmeliği çerçevesinde belirlenir ve ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bahar yarıyılı için lisans programlarına kurumlar arası yatay geçiş kontenjanı açılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Güz ve Bahar yarıyılı için kurum içi yatay geçiş kontenjanı açılıp/açılmaması ilgili fakültelerin yönetim kurullarının takdirindedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Fakülteler tarafından kontenjanların ilan edilmesinden sonra değişiklik veya kontenjanlar arasında aktarma yapılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yeterli sayıda başvuru olmasına rağmen, kontenjanların akademik gerekçelerle doldurulmaması ilgili Bölüm Başkanlıklarının önerisi ile fakültenin yönetim kurullarının takdirindedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m7",
+   "bolum": "İKİNCİ BÖLÜM - Genel İlkeler",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Geçişler",
+   "tam_metin": "(1) Önlisans ve lisans diploma programlarının hazırlık sınıfına; önlisans diploma programlarının ilk yarıyılı ile son yarıyılına, lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Önlisans ve lisans diploma programlarının hazırlık sınıfına; önlisans diploma programlarının ilk yarıyılı ile son yarıyılına, lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m8",
+   "bolum": "İKİNCİ BÖLÜM - Genel İlkeler",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Başvuru ve değerlendirme",
+   "tam_metin": "(1) Diploma programları arasında yatay geçiş başvuruları, Akademik Takvimde belirtilen süre içinde ilgili fakültelere yapılır.\n(2) Bu Yönergedeki şartlara ilave olarak yatay geçiş başvurularının değerlendirilmesinde Üniversite Senatosu tarafından ek (özel) kriterler belirlenebilir.\n(3) Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.\n(4) İlgili komisyonlar tarafından başvurular, adayların genel not ortalaması ile programın puan türünde yükseköğretime kayıt olduğu yıldaki ÖSYS/YKS puanının en az %40'ı hesaplamaya dahil edilerek Senato tarafından belirlenmiş olan kriterlere göre değerlendirilir ve ayrılan kontenjana göre geçiş sağlanır.\n(5) Diploma programına yatay geçiş yerleştirme işlemleri ilgili fakültelerin yönetim kurulu kararı üzerine yapılır.\n(6) Kayıt dondurmuş olmak, yatay geçiş başvuru hakkından yararlanmak için engel teşkil etmez.\n(7) Öğrenciler bulundukları sınıftan daha alt sınıfa yatay geçiş başvurusu yapamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diploma programları arasında yatay geçiş başvuruları, Akademik Takvimde belirtilen süre içinde ilgili fakültelere yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönergedeki şartlara ilave olarak yatay geçiş başvurularının değerlendirilmesinde Üniversite Senatosu tarafından ek (özel) kriterler belirlenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlgili komisyonlar tarafından başvurular, adayların genel not ortalaması ile programın puan türünde yükseköğretime kayıt olduğu yıldaki ÖSYS/YKS puanının en az %40'ı hesaplamaya dahil edilerek Senato tarafından belirlenmiş olan kriterlere göre değerlendirilir ve ayrılan kontenjana göre geçiş sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Diploma programına yatay geçiş yerleştirme işlemleri ilgili fakültelerin yönetim kurulu kararı üzerine yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kayıt dondurmuş olmak, yatay geçiş başvuru hakkından yararlanmak için engel teşkil etmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrenciler bulundukları sınıftan daha alt sınıfa yatay geçiş başvurusu yapamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m9",
+   "bolum": "İKİNCİ BÖLÜM - Genel İlkeler",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Sonuçların ilanı ve intibak",
+   "tam_metin": "(1) Öğrencilerin kabulü ve intibak işlemleri, Bölüm Başkanlığının önerisi üzerine ilgili Fakülte Yönetim Kurulu tarafından karara bağlanır ve başvuru sonuçları ilgili fakülte tarafından ilan edilir.\n(2) İlgili kurullar, öğrencinin daha önceki dönemlerde aldığı dersler ile yatay geçiş yaptığı programın derslerini dikkate alarak Senatonun belirlediği esaslara göre öğrencinin hangi sınıfa ve yarıyıla intibak ettirileceğini tespit eder, öğrencinin alması gereken ilave dersler ve muaf tutulması gereken dersleri belirler.\n(3) Bu Yönerge kapsamında yatay geçiş başvurusu kabul edilen öğrencilerin ilgili Bölüm ve Fakülte Yönetim Kurulu tarafından intibakları yapıldıktan sonra Öğrenci İşleri Daire Başkanlığı tarafından kayıt işlemleri tamamlanır ve yükseköğretim öğrenci veri tabanına (YÖKSİS) bilgileri işlenir.\n(4) Kabul edildiği döneme ait kayıt tarihleri başlamadan önce yatay geçiş hakkından vazgeçen öğrencilerin yatay geçiş işlemleri iptal edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilerin kabulü ve intibak işlemleri, Bölüm Başkanlığının önerisi üzerine ilgili Fakülte Yönetim Kurulu tarafından karara bağlanır ve başvuru sonuçları ilgili fakülte tarafından ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İlgili kurullar, öğrencinin daha önceki dönemlerde aldığı dersler ile yatay geçiş yaptığı programın derslerini dikkate alarak Senatonun belirlediği esaslara göre öğrencinin hangi sınıfa ve yarıyıla intibak ettirileceğini tespit eder, öğrencinin alması gereken ilave dersler ve muaf tutulması gereken dersleri belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu Yönerge kapsamında yatay geçiş başvurusu kabul edilen öğrencilerin ilgili Bölüm ve Fakülte Yönetim Kurulu tarafından intibakları yapıldıktan sonra Öğrenci İşleri Daire Başkanlığı tarafından kayıt işlemleri tamamlanır ve yükseköğretim öğrenci veri tabanına (YÖKSİS) bilgileri işlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kabul edildiği döneme ait kayıt tarihleri başlamadan önce yatay geçiş hakkından vazgeçen öğrencilerin yatay geçiş işlemleri iptal edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurum İçi Programlar Arası Yatay Geçiş",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Kurum içi yatay geçiş kontenjanları ve taban puan şartı",
+   "tam_metin": "(1) ODTÜ Ankara / Kuzey Kıbrıs Kampüslerinden eşdeğer düzeydeki diploma programlarına ilgili yönetim kurulu tarafından belirlenen kurum içi kontenjanlar dahilinde yatay geçiş yapılabilir.\n(2) Kurum içi kontenjan, yurtiçi kurumlar arası kontenjandan az olmamak kaydıyla, ÖSYM kılavuzunda her yıl ilan edilen öğrenci genel kontenjanının yüzde on beşini geçmeyecek şekilde hesaplanır. İlgili yönetim kurulları tarafından karara bağlanır. 3) Kurum içi kontenjan, ODTÜ Ankara ve Kuzey Kıbrıs Kampüsünden başvuru yapan lisans öğrencilerinden, başarılı ve izlemiş olduğu program ile başvurduğu programı eşdeğer düzeyde olan öğrenciler için ilgili yönetim kurulu tarafından belirlenen kontenjandır.\n(4) Kurum içi kontenjan; lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılı ile son iki yarıyılına açılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ Ankara / Kuzey Kıbrıs Kampüslerinden eşdeğer düzeydeki diploma programlarına ilgili yönetim kurulu tarafından belirlenen kurum içi kontenjanlar dahilinde yatay geçiş yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurum içi kontenjan, yurtiçi kurumlar arası kontenjandan az olmamak kaydıyla, ÖSYM kılavuzunda her yıl ilan edilen öğrenci genel kontenjanının yüzde on beşini geçmeyecek şekilde hesaplanır. İlgili yönetim kurulları tarafından karara bağlanır. 3) Kurum içi kontenjan, ODTÜ Ankara ve Kuzey Kıbrıs Kampüsünden başvuru yapan lisans öğrencilerinden, başarılı ve izlemiş olduğu program ile başvurduğu programı eşdeğer düzeyde olan öğrenciler için ilgili yönetim kurulu tarafından belirlenen kontenjandır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kurum içi kontenjan; lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılı ile son iki yarıyılına açılmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurum İçi Programlar Arası Yatay Geçiş",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Kurum içi kontenjan için başvuru koşulları",
+   "tam_metin": "(1) Bu kapsamda başvuracak adayların başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir.\na) Öğrencinin başvuru sırasında eşdeğer düzeyde bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur.\nb) Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur.\nc) Yatay geçiş için başvuru yapacak öğrencilerin kayıtlı oldukları programda, tamamlamış oldukları yarıyıllara ait programın müfredatında belirtilen tüm dersleri almış ve kredili derslerde en az DD veya eşdeğeri, kredisiz derslerde S veya eşdeğeri notu almış olmaları zorunludur. Öğrencilerin, programın müfredatında bulunan tüm dersleri almamış olmaları ya da müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil herhangi bir dersten başarısız (FF, FD, NA, U, I veya eşdeğeri) not almış olmaları durumunda başvuruları değerlendirmeye alınmaz.\nç) Yabancı dil hazırlık eğitimini güz yarıyılı sonunda başarıyla tamamlayıp bahar döneminde lisans programına kayıt yaptıran düzensiz (irregular) öğrenciler, başvuru koşullarını sağlamaları durumunda Kurum İçi Yatay Geçiş başvurusunda bulunabilirler. Bu öğrencilerin; lisans programında en az iki yarıyılı tamamlamış olmaları ve lisans programında aldıkları tüm derslerden başarılı olmaları zorunludur. Öğrencilerin kayıtlı olduğu dönemlerde (müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil) herhangi bir dersten başarısız (FF, FD, NA, U, I veya eşdeğeri) olmaları durumunda başvuruları değerlendirmeye alınmaz. 1) İkinci sınıf kontenjanına başvuran öğrencilerin değerlendirilmelerinde, lisans programlarında geçirdikleri ilk iki dönemde aldıkları dersler ve not ortalamaları dikkate alınır. Bu öğrencilerin, programlarının birinci sınıf müfredatında yer alan kredili derslerin en az %80’inden, en az DD ya da eşdeğeri, kredisiz derslerin tamamından S ya da eşdeğeri not almaları zorunludur. %80 hesabında kredili ders sayısı kullanılır ve kesirli sayılar en yakın tam sayıya yuvarlanır. Üçüncü sınıf kontenjanına başvuran öğrencilerin değerlendirilmelerinde, lisans programlarında geçirdikleri ilk dört dönemde aldıkları dersler ve not ortalamaları dikkate alınır. Bu öğrencilerin, programlarının birinci ve ikinci sınıf müfredatlarında yer alan tüm kredili derslerin en az %80’inden, en az DD ya da eşdeğeri, kredisiz derslerin tamamından S ya da eşdeğeri not almaları zorunludur. %80 hesabında kredili ders sayısı kullanılır ve kesirli sayılar en yakın tam sayıya yuvarlanır.\nd) Öğrencinin genel not ortalamasının en az 3.00/4.00 olması zorunludur.\ne) Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur.\nf) Bu kapsamda başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen puan kriterini sağlamış olması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kapsamda başvuracak adayların başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencinin başvuru sırasında eşdeğer düzeyde bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yatay geçiş için başvuru yapacak öğrencilerin kayıtlı oldukları programda, tamamlamış oldukları yarıyıllara ait programın müfredatında belirtilen tüm dersleri almış ve kredili derslerde en az DD veya eşdeğeri, kredisiz derslerde S veya eşdeğeri notu almış olmaları zorunludur. Öğrencilerin, programın müfredatında bulunan tüm dersleri almamış olmaları ya da müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil herhangi bir dersten başarısız (FF, FD, NA, U, I veya eşdeğeri) not almış olmaları durumunda başvuruları değerlendirmeye alınmaz."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yabancı dil hazırlık eğitimini güz yarıyılı sonunda başarıyla tamamlayıp bahar döneminde lisans programına kayıt yaptıran düzensiz (irregular) öğrenciler, başvuru koşullarını sağlamaları durumunda Kurum İçi Yatay Geçiş başvurusunda bulunabilirler. Bu öğrencilerin; lisans programında en az iki yarıyılı tamamlamış olmaları ve lisans programında aldıkları tüm derslerden başarılı olmaları zorunludur. Öğrencilerin kayıtlı olduğu dönemlerde (müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil) herhangi bir dersten başarısız (FF, FD, NA, U, I veya eşdeğeri) olmaları durumunda başvuruları değerlendirmeye alınmaz. 1) İkinci sınıf kontenjanına başvuran öğrencilerin değerlendirilmelerinde, lisans programlarında geçirdikleri ilk iki dönemde aldıkları dersler ve not ortalamaları dikkate alınır. Bu öğrencilerin, programlarının birinci sınıf müfredatında yer alan kredili derslerin en az %80’inden, en az DD ya da eşdeğeri, kredisiz derslerin tamamından S ya da eşdeğeri not almaları zorunludur. %80 hesabında kredili ders sayısı kullanılır ve kesirli sayılar en yakın tam sayıya yuvarlanır. Üçüncü sınıf kontenjanına başvuran öğrencilerin değerlendirilmelerinde, lisans programlarında geçirdikleri ilk dört dönemde aldıkları dersler ve not ortalamaları dikkate alınır. Bu öğrencilerin, programlarının birinci ve ikinci sınıf müfredatlarında yer alan tüm kredili derslerin en az %80’inden, en az DD ya da eşdeğeri, kredisiz derslerin tamamından S ya da eşdeğeri not almaları zorunludur. %80 hesabında kredili ders sayısı kullanılır ve kesirli sayılar en yakın tam sayıya yuvarlanır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencinin genel not ortalamasının en az 3.00/4.00 olması zorunludur."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bu kapsamda başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen puan kriterini sağlamış olması zorunludur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurum İçi Programlar Arası Yatay Geçiş",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Kurum içi yatay geçiş değerlendirme",
+   "tam_metin": "(1) Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.\n(2) Başvurular, adayların genel not ortalaması ve eğer varsa geçmek istediği programın ortak derslerindeki başarısı dikkate alınarak, Üniversite Senatosu tarafından belirlenmiş olan kriterlere göre değerlendirilir ve ayrılan kontenjana göre geçiş sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurular, adayların genel not ortalaması ve eğer varsa geçmek istediği programın ortak derslerindeki başarısı dikkate alınarak, Üniversite Senatosu tarafından belirlenmiş olan kriterlere göre değerlendirilir ve ayrılan kontenjana göre geçiş sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurum İçi Programlar Arası Yatay Geçiş",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Kurum içi yatay geçiş intibak işlemi",
+   "tam_metin": "(1) Yatay geçişle gelen öğrencilerin önceki diploma programından aldığı ve başarılı olduğu derslerin intibakının yapılarak, bu derslere ilişkin daha önce alınan notlar transkripte işlenir ve not ortalamasına eklenir.\n(2) Yatay geçiş başvurusu ODTÜ içinden (Kurum içi) kabul edilen öğrencilerin, daha önce kayıtlı oldukları programda alıp başarılı oldukları derslerden hangilerinin sayılabileceği ilgili Bölüm Başkanlığının önerisi ve Fakülte Yönetim Kurulu kararı doğrultusunda, yeni programlarının güncel müfredatına göre sayılabilir. Bu derslerin öğrencilerin yarıyıl ve genel not ortalaması hesaplarına katılması ile ilgili esaslar Senato tarafından belirlenir.\n(3) Kabul edilen adayların, intibak işlemlerinde hangi sınıfa ve döneme intibak ettirilecekleri ilgili programın toplam ders sayısı ve bir yarıyıldaki ders yüküne göre hesaplanarak Fakülte Yönetim Kurulu kararı ile belirlenir.\n(4) Yapılan intibakta, öğrencinin programa sayılan derslerinin toplamı, ilgili programın bir yarıyıllık normal ders yüküne bölünerek derslerini tamamladığı yarıyıl belirlenir. Öğrenci bölme sonucu elde edilen tam sayı kadar yarıyılı tamamlamış olur. İntibak işlemi için, artan derslerin bir yarıyıl için asgari ders yüküne (kredili üç ders) ulaşması hâlinde, tam sayıya bir yarıyıl daha eklenir. Bu suretle hesaplanan yarıyıl sayısı, öğrencinin azami süresinden harcanmış kabul edilerek azami süreden düşülür.\n(5) Öğrenciler, yatay geçiş işleminin gerçekleştirildiği yarıyılı izleyen ilk kayıt döneminin sonuna kadar intibaklarına ilişkin değişiklik talebinde bulunabilirler. Belirtilen sürenin sona ermesinden sonra intibak işlemlerinde herhangi bir değişiklik yapılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yatay geçişle gelen öğrencilerin önceki diploma programından aldığı ve başarılı olduğu derslerin intibakının yapılarak, bu derslere ilişkin daha önce alınan notlar transkripte işlenir ve not ortalamasına eklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yatay geçiş başvurusu ODTÜ içinden (Kurum içi) kabul edilen öğrencilerin, daha önce kayıtlı oldukları programda alıp başarılı oldukları derslerden hangilerinin sayılabileceği ilgili Bölüm Başkanlığının önerisi ve Fakülte Yönetim Kurulu kararı doğrultusunda, yeni programlarının güncel müfredatına göre sayılabilir. Bu derslerin öğrencilerin yarıyıl ve genel not ortalaması hesaplarına katılması ile ilgili esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kabul edilen adayların, intibak işlemlerinde hangi sınıfa ve döneme intibak ettirilecekleri ilgili programın toplam ders sayısı ve bir yarıyıldaki ders yüküne göre hesaplanarak Fakülte Yönetim Kurulu kararı ile belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yapılan intibakta, öğrencinin programa sayılan derslerinin toplamı, ilgili programın bir yarıyıllık normal ders yüküne bölünerek derslerini tamamladığı yarıyıl belirlenir. Öğrenci bölme sonucu elde edilen tam sayı kadar yarıyılı tamamlamış olur. İntibak işlemi için, artan derslerin bir yarıyıl için asgari ders yüküne (kredili üç ders) ulaşması hâlinde, tam sayıya bir yarıyıl daha eklenir. Bu suretle hesaplanan yarıyıl sayısı, öğrencinin azami süresinden harcanmış kabul edilerek azami süreden düşülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenciler, yatay geçiş işleminin gerçekleştirildiği yarıyılı izleyen ilk kayıt döneminin sonuna kadar intibaklarına ilişkin değişiklik talebinde bulunabilirler. Belirtilen sürenin sona ermesinden sonra intibak işlemlerinde herhangi bir değişiklik yapılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurumlar Arası Yatay Geçiş",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Kurumlar arası yatay geçiş",
+   "tam_metin": "(1) Kurumlar arası yatay geçiş yükseköğretim kurumlarının aynı düzeydeki eşdeğer diploma programları arasında ve Yükseköğretim Kurulu tarafından yayınlanan kontenjanlar çerçevesinde yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumlar arası yatay geçiş yükseköğretim kurumlarının aynı düzeydeki eşdeğer diploma programları arasında ve Yükseköğretim Kurulu tarafından yayınlanan kontenjanlar çerçevesinde yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurumlar Arası Yatay Geçiş",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Kurumlar arası yatay geçiş kontenjanı",
+   "tam_metin": "(1) Kurumlar arası kontenjan, yükseköğretim kurumlarının aynı düzeydeki eşdeğer diploma programları arasında ve Yükseköğretim Kurulu Başkanlığı tarafından belirlenen kontenjandır.\n(2) Programların diploma eşdeğerliğine ilgili Bölüm Başkanlıklarının önerisi üzerine ilgili yönetim kurulları tarafından karar verilir.\n(3) Gerekli başvuru koşullarını sağlamak kaydı ile aşağıda belirtilen öğrenciler kurumlar arası kontenjan kapsamına dâhil edilerek değerlendirilir.\na) Yurt içindeki yükseköğretim kurumlarından başvuran T.C. ve KKTC uyruklu öğrenciler,\nb) Türkiye’de bir yükseköğretim kurumunda öğrenim gören uluslararası öğrenciler,\n(4) Kurumlar arası kontenjanı; lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılı ile son iki yarıyılına açılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumlar arası kontenjan, yükseköğretim kurumlarının aynı düzeydeki eşdeğer diploma programları arasında ve Yükseköğretim Kurulu Başkanlığı tarafından belirlenen kontenjandır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Programların diploma eşdeğerliğine ilgili Bölüm Başkanlıklarının önerisi üzerine ilgili yönetim kurulları tarafından karar verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Gerekli başvuru koşullarını sağlamak kaydı ile aşağıda belirtilen öğrenciler kurumlar arası kontenjan kapsamına dâhil edilerek değerlendirilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt içindeki yükseköğretim kurumlarından başvuran T.C. ve KKTC uyruklu öğrenciler,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Türkiye’de bir yükseköğretim kurumunda öğrenim gören uluslararası öğrenciler,"
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kurumlar arası kontenjanı; lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılı ile son iki yarıyılına açılmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurumlar Arası Yatay Geçiş",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Kurumlar arası yatay geçiş kontenjanı için başvuru koşulları",
+   "tam_metin": "(1) Bu kapsamda başvuracak adayların başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir.\na) Öğrencinin başvuru sırasında eşdeğer bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur.\nb) Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur.\nc) Öğrencinin kayıtlı bulunduğu programda, bitirmiş olduğu yarıyıllara ait programın müfredatında belirtilen tüm dersleri almış ve kredili derslerde en az DD veya eşdeğeri, kredisiz derslerde S veya eşdeğeri notu almış olması zorunludur. Kayıtlı olduğu yarıyıllarda, program müfredatında yer alan tüm dersleri almamış olan öğrenciler ya da müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil herhangi bir dersten başarısız olan (FF, FD, NA, U, I veya eşdeğeri) öğrencilerin başvuruları değerlendirmeye alınmaz.\nç) Öğrencinin genel not ortalamasının en az 3.00/4.00 (yüzlük sistemler için en az 76.66/100) olması zorunludur.\nd) Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur.\ne) Bu kapsamda yurt dışından başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ Ankara Kampüsü lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen asgari başvuru puan kriterini sağlamış olması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kapsamda başvuracak adayların başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencinin başvuru sırasında eşdeğer bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencinin kayıtlı bulunduğu programda, bitirmiş olduğu yarıyıllara ait programın müfredatında belirtilen tüm dersleri almış ve kredili derslerde en az DD veya eşdeğeri, kredisiz derslerde S veya eşdeğeri notu almış olması zorunludur. Kayıtlı olduğu yarıyıllarda, program müfredatında yer alan tüm dersleri almamış olan öğrenciler ya da müfredat fazlası olarak üst sınıflardan alınan dersler de dâhil herhangi bir dersten başarısız olan (FF, FD, NA, U, I veya eşdeğeri) öğrencilerin başvuruları değerlendirmeye alınmaz."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrencinin genel not ortalamasının en az 3.00/4.00 (yüzlük sistemler için en az 76.66/100) olması zorunludur."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bu kapsamda yurt dışından başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ Ankara Kampüsü lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen asgari başvuru puan kriterini sağlamış olması zorunludur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurumlar Arası Yatay Geçiş",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yurt dışı yükseköğretim kurumlarından yatay geçiş",
+   "tam_metin": "(1) Yurt dışı yükseköğretim kurumlarından yatay geçiş kontenjanı kurumlar arası yatay geçiş kontenjanının yarısını aşmayacak şekilde Üniversite Senatosu tarafından belirlenebilir.\n(2) Yurt dışı yükseköğretim kurumlarından yatay geçiş yapmak isteyen yabancı uyruklu adaylar için başvuru koşulları;\na) Öğrencinin başvuru sırasında eşdeğer bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur.\nb) Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur.\nc) Öğrencinin kayıtlı bulunduğu programda, almış olduğu tüm derslerden başarılı olması zorunludur.\nç) Öğrencinin genel not ortalamasının en az 3.00/4.00 (yüzlük sistemler için en az 76.66/100) olması zorunludur.\nd) Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur.\ne) Bu kapsamda yurt dışından başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ Ankara Kampüsü lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen asgari başvuru puan kriterini sağlamış olması zorunludur.\n(3) Yurt dışı Yükseköğretim kurumlarından yatay geçiş yapmak isteyen T.C. uyruklu adaylar için başvuru koşulları;\na) Yurt dışındaki bir yükseköğretim kurumundan YÖK tarafından belirlenen ve ilgili yılın ÖSYS kılavuzunda yayınlanan başarı sıralaması şartı aranan bir programa yatay geçiş yapılabilmesi için; Öğrencinin yükseköğrenime başladığı yıl, kayıtlı olduğu üniversitenin Yükseköğretim Kurulunca esas alınan sıralama kuruluşlarının en az üçünde dünya sıralamalarında ilk dört yüzlük dilim içerisinde yer alması ve YÖK Yatay Geçiş Yönetmeliğinin dönem/sınıf ve başarı şartlarını taşıması,\nb) İlk dört yüzlük dilim dışında kalan bir üniversitede kayıtlı olunması halinde, ortaöğretimini Türkiye’de tamamlayanların, her halükârda merkezi yerleştirme sınavına girmiş ve kayıt yılı itibarıyla başarı sıralaması şartı aranan programın ilgili puan türünde başarı sıralaması şartını sağlamış olması zorunludur.\nc) Öğrencinin başvuru sırasında eşdeğer bir yükseköğrenim kurumunda kayıtlı (öğrenci statüsünde) olması zorunludur.\nç) Öğrencinin lisans programında en az iki yarıyılı tamamlamış olması zorunludur.\nd) Öğrencinin kayıtlı bulunduğu programda, almış olduğu tüm derslerden başarılı olması zorunludur.\ne) Öğrencinin genel not ortalamasının en az 3.00/4.00 (yüzlük sistemler için en az 76.66/100) olması zorunludur.\nf) Öğrencinin geçiş yapmak istediği programın varsa diğer geçiş koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur.\ng) Yurt dışındaki bir yükseköğretim kurumundan başvuru yapacak adaylardan ortaöğretimini Türkiye’de tamamlayan T.C. uyruklu öğrencilerin ilgili fakülteler tarafından belirlenen şartları sağlaması gerekir.\n(4) Yurt dışındaki yükseköğretim kurumlarından yatay geçişte öğrencinin yatay geçiş yapmak istediği yükseköğretim kurumundaki diploma programının ilgili sınıfına öğrenci kabulündeki taban puana sahip öğrenciler, yurt dışında yükseköğrenim gördüğü tüm derslerden başarı şartı aranmaksızın yatay geçiş başvurusu yapabilirler. Bu yolla başvuran öğrencilerin yatay geçiş başvurusu Üniversite Senatosu tarafından belirlenen esaslar çerçevesinde yurt dışı yatay geçiş kontenjanı kapsamı dışında değerlendirilir.\n(5) Yurt dışı üniversitelerden yapılan başvurularda öğrencinin yurt dışında öğrenim gördüğü yükseköğretim kurumunun ve eğitimin yapıldığı programın ön lisans veya lisans diploması vermeye yetkili bir kurum olarak Yükseköğretim Kurulu tarafından tanınması ve kayıtlı olduğu diploma programının, yatay geçiş için başvurduğu önlisans veya lisans diploma programına eşdeğerliğinin ODTÜ tarafından kabul edilmesi şartı aranır.\n(6) Yurt dışındaki yükseköğretim kurumlarından yatay geçişte, yurt dışındaki aynı yükseköğretim kurumundan bir programın her bir sınıfına geçiş yapabilecek öğrenci sayısı o programın ilgili sınıfının yurt dışı kontenjanının yüzde 15’ini geçemez. Yüzde 15’in hesaplanmasında 1’in altındaki sayılar 1’e tamamlanır. Virgülden sonraki kısım 5’ten küçükse alttaki tam sayıya, 5 ve yukarısında ise bir üst tam sayıya tamamlanır.\n(7) Yurt dışında açık ve uzaktan eğitim gibi devam zorunluluğu bulunmayan öğretim programlarında okuyan öğrenciler yurt içindeki örgün öğretim programlarına yatay geçiş müracaatında bulunamaz.\n(8) Yurt dışı yükseköğretim kurumlarından yurt içindeki yükseköğretim kurumlarına yatay geçiş müracaatında bulunan öğrencilerin öğrenim süresince ilgili ülkede kaldığını pasaport, emniyet müdürlükleri, e-Devlet ve benzeri yerlerden alınan resmî belge ile belgelemeleri gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt dışı yükseköğretim kurumlarından yatay geçiş kontenjanı kurumlar arası yatay geçiş kontenjanının yarısını aşmayacak şekilde Üniversite Senatosu tarafından belirlenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yurt dışı yükseköğretim kurumlarından yatay geçiş yapmak isteyen yabancı uyruklu adaylar için başvuru koşulları;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencinin başvuru sırasında eşdeğer bir programda kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin programında (İngilizce hazırlık sınıfı hariç) en az iki yarıyılı tamamlamış olması zorunludur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencinin kayıtlı bulunduğu programda, almış olduğu tüm derslerden başarılı olması zorunludur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrencinin genel not ortalamasının en az 3.00/4.00 (yüzlük sistemler için en az 76.66/100) olması zorunludur."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencinin geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bu kapsamda yurt dışından başvuru yapacak uluslararası öğrencilerin, kayıtlı olduğu programa girmiş olduğu yıla ait ODTÜ Ankara Kampüsü lisans programlarına yurt dışından öğrenci kabul kriterlerinde yer alan sınavlardan (SAT, GCE vb.) başvurulan bölüm için istenilen asgari başvuru puan kriterini sağlamış olması zorunludur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yurt dışı Yükseköğretim kurumlarından yatay geçiş yapmak isteyen T.C. uyruklu adaylar için başvuru koşulları;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt dışındaki bir yükseköğretim kurumundan YÖK tarafından belirlenen ve ilgili yılın ÖSYS kılavuzunda yayınlanan başarı sıralaması şartı aranan bir programa yatay geçiş yapılabilmesi için; Öğrencinin yükseköğrenime başladığı yıl, kayıtlı olduğu üniversitenin Yükseköğretim Kurulunca esas alınan sıralama kuruluşlarının en az üçünde dünya sıralamalarında ilk dört yüzlük dilim içerisinde yer alması ve YÖK Yatay Geçiş Yönetmeliğinin dönem/sınıf ve başarı şartlarını taşıması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlk dört yüzlük dilim dışında kalan bir üniversitede kayıtlı olunması halinde, ortaöğretimini Türkiye’de tamamlayanların, her halükârda merkezi yerleştirme sınavına girmiş ve kayıt yılı itibarıyla başarı sıralaması şartı aranan programın ilgili puan türünde başarı sıralaması şartını sağlamış olması zorunludur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencinin başvuru sırasında eşdeğer bir yükseköğrenim kurumunda kayıtlı (öğrenci statüsünde) olması zorunludur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrencinin lisans programında en az iki yarıyılı tamamlamış olması zorunludur."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencinin kayıtlı bulunduğu programda, almış olduğu tüm derslerden başarılı olması zorunludur."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrencinin genel not ortalamasının en az 3.00/4.00 (yüzlük sistemler için en az 76.66/100) olması zorunludur."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Öğrencinin geçiş yapmak istediği programın varsa diğer geçiş koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurt dışındaki bir yükseköğretim kurumundan başvuru yapacak adaylardan ortaöğretimini Türkiye’de tamamlayan T.C. uyruklu öğrencilerin ilgili fakülteler tarafından belirlenen şartları sağlaması gerekir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yurt dışındaki yükseköğretim kurumlarından yatay geçişte öğrencinin yatay geçiş yapmak istediği yükseköğretim kurumundaki diploma programının ilgili sınıfına öğrenci kabulündeki taban puana sahip öğrenciler, yurt dışında yükseköğrenim gördüğü tüm derslerden başarı şartı aranmaksızın yatay geçiş başvurusu yapabilirler. Bu yolla başvuran öğrencilerin yatay geçiş başvurusu Üniversite Senatosu tarafından belirlenen esaslar çerçevesinde yurt dışı yatay geçiş kontenjanı kapsamı dışında değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yurt dışı üniversitelerden yapılan başvurularda öğrencinin yurt dışında öğrenim gördüğü yükseköğretim kurumunun ve eğitimin yapıldığı programın ön lisans veya lisans diploması vermeye yetkili bir kurum olarak Yükseköğretim Kurulu tarafından tanınması ve kayıtlı olduğu diploma programının, yatay geçiş için başvurduğu önlisans veya lisans diploma programına eşdeğerliğinin ODTÜ tarafından kabul edilmesi şartı aranır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yurt dışındaki yükseköğretim kurumlarından yatay geçişte, yurt dışındaki aynı yükseköğretim kurumundan bir programın her bir sınıfına geçiş yapabilecek öğrenci sayısı o programın ilgili sınıfının yurt dışı kontenjanının yüzde 15’ini geçemez. Yüzde 15’in hesaplanmasında 1’in altındaki sayılar 1’e tamamlanır. Virgülden sonraki kısım 5’ten küçükse alttaki tam sayıya, 5 ve yukarısında ise bir üst tam sayıya tamamlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Yurt dışında açık ve uzaktan eğitim gibi devam zorunluluğu bulunmayan öğretim programlarında okuyan öğrenciler yurt içindeki örgün öğretim programlarına yatay geçiş müracaatında bulunamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yurt dışı yükseköğretim kurumlarından yurt içindeki yükseköğretim kurumlarına yatay geçiş müracaatında bulunan öğrencilerin öğrenim süresince ilgili ülkede kaldığını pasaport, emniyet müdürlükleri, e-Devlet ve benzeri yerlerden alınan resmî belge ile belgelemeleri gerekir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurumlar Arası Yatay Geçiş",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Kurumlar arası yatay geçiş ve yurt dışı yükseköğretim kurumlarından yatay geçiş değerlendirme",
+   "tam_metin": "(1) Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.\n(2) Başvurular, adayların genel not ortalaması ve eğer varsa geçmek istediği programın ortak derslerindeki başarısı dikkate alınarak, Üniversite Senatosu tarafından belirlenmiş olan kriterlere göre değerlendirilir ve ayrılan kontenjana göre geçiş sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurular, adayların genel not ortalaması ve eğer varsa geçmek istediği programın ortak derslerindeki başarısı dikkate alınarak, Üniversite Senatosu tarafından belirlenmiş olan kriterlere göre değerlendirilir ve ayrılan kontenjana göre geçiş sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurumlar Arası Yatay Geçiş",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Kurumlar arası yatay geçiş ve yurt dışı yükseköğretim kurumlarından yatay geçiş intibak işlemleri",
+   "tam_metin": "(1) Yatay geçişle gelen öğrencilerin önceki diploma programından aldığı ve başarılı olduğu derslerin intibakının yapılarak, bu derslere ilişkin daha önce alınan notlar transkripte işlenir ve not ortalamasına eklenir.\n(2) Yatay geçiş başvurusu ODTÜ dışından (kurum dışı) kabul edilen öğrencilerin, daha önce kayıtlı oldukları yükseköğretim kurumlarından almış oldukları CC ve üzeri, S veya bunların eşdeğeri not alınmış derslerden hangilerinin sayılacağı ilgili Bölüm Başkanlığının önerisi ve Fakülte Yönetim Kurulu kararı doğrultusunda, yeni programlarının güncel müfredatına göre sayılabilir. Bu derslerin öğrencilerin yarıyıl ve genel not ortalaması hesaplarına katılması ile ilgili esaslar Senato tarafından belirlenir.\n(3) ODTÜ dışından başvurusu kabul edilen adayların intibak işlemlerinde, kabul edildiği program müfredatının toplam kredi sayısının en fazla yarısı kadar kredi sayımı yapılarak ders muafiyet işlemi yapılır.\n(4) Kabul edilen adayların, intibak işlemlerinde hangi sınıfa ve döneme intibak ettirileceği ilgili programın toplam ders sayısı ve bir yarıyıldaki ders yüküne göre ilgili Bölüm Başkanlığınca hesaplanarak Fakülte Yönetim Kurulu kararı ile belirlenir.\n(5) Yapılan intibakta, öğrencinin programa sayılan derslerinin toplamı, ilgili programın bir yarıyıllık normal ders yüküne bölünerek derslerini tamamladığı yarıyıl belirlenir. Öğrenci bölme sonucu elde edilen tam sayı kadar yarıyılı tamamlamış olur. İntibak işlemi için, artan derslerin bir yarıyıl için asgari ders yüküne (kredili üç ders) ulaşması hâlinde, tam sayıya bir yarıyıl daha eklenir. Bu suretle hesaplanan yarıyıl sayısı, öğrencinin azami süresinden harcanmış kabul edilerek azami süreden düşülür.\n(6) Öğrenciler, yatay geçiş işleminin gerçekleştirildiği yarıyılı izleyen ilk kayıt döneminin sonuna kadar intibaklarına ilişkin değişiklik talebinde bulunabilirler. Belirtilen sürenin sona ermesinden sonra intibak işlemlerinde herhangi bir değişiklik yapılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yatay geçişle gelen öğrencilerin önceki diploma programından aldığı ve başarılı olduğu derslerin intibakının yapılarak, bu derslere ilişkin daha önce alınan notlar transkripte işlenir ve not ortalamasına eklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yatay geçiş başvurusu ODTÜ dışından (kurum dışı) kabul edilen öğrencilerin, daha önce kayıtlı oldukları yükseköğretim kurumlarından almış oldukları CC ve üzeri, S veya bunların eşdeğeri not alınmış derslerden hangilerinin sayılacağı ilgili Bölüm Başkanlığının önerisi ve Fakülte Yönetim Kurulu kararı doğrultusunda, yeni programlarının güncel müfredatına göre sayılabilir. Bu derslerin öğrencilerin yarıyıl ve genel not ortalaması hesaplarına katılması ile ilgili esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ODTÜ dışından başvurusu kabul edilen adayların intibak işlemlerinde, kabul edildiği program müfredatının toplam kredi sayısının en fazla yarısı kadar kredi sayımı yapılarak ders muafiyet işlemi yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kabul edilen adayların, intibak işlemlerinde hangi sınıfa ve döneme intibak ettirileceği ilgili programın toplam ders sayısı ve bir yarıyıldaki ders yüküne göre ilgili Bölüm Başkanlığınca hesaplanarak Fakülte Yönetim Kurulu kararı ile belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yapılan intibakta, öğrencinin programa sayılan derslerinin toplamı, ilgili programın bir yarıyıllık normal ders yüküne bölünerek derslerini tamamladığı yarıyıl belirlenir. Öğrenci bölme sonucu elde edilen tam sayı kadar yarıyılı tamamlamış olur. İntibak işlemi için, artan derslerin bir yarıyıl için asgari ders yüküne (kredili üç ders) ulaşması hâlinde, tam sayıya bir yarıyıl daha eklenir. Bu suretle hesaplanan yarıyıl sayısı, öğrencinin azami süresinden harcanmış kabul edilerek azami süreden düşülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Öğrenciler, yatay geçiş işleminin gerçekleştirildiği yarıyılı izleyen ilk kayıt döneminin sonuna kadar intibaklarına ilişkin değişiklik talebinde bulunabilirler. Belirtilen sürenin sona ermesinden sonra intibak işlemlerinde herhangi bir değişiklik yapılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurumlar Arası Yatay Geçiş",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Özel durumlar",
+   "tam_metin": "(1) Kamu kurum ve kuruluşlarında asli ve sürekli kamu hizmetlerinde görevlendirilenlerin, sürekli olarak bir başka yere atanmaları halinde, kendileri ile bakmakla yükümlü oldukları çocukları ve eşleri, eşdeğer diploma programının, son sınıf veya son iki yarıyılı dışında her sınıf veya yarıyılına eğitim-öğretim yılının başlamasından itibaren en geç bir ay içinde kayıtlı oldukları diploma programına girişteki merkezi yerleştirme puanları, gidecekleri yükseköğretim kurumundaki diploma programının yerleştikleri yıl itibariyle taban puanından daha yüksek olmak şartı ile kontenjan aranmaksızın nakledilebilirler.\n(2) Yurt dışındaki yükseköğretim kurumlarından yatay geçişte öğrencinin anne-babasının veya eşinin, Devlet hizmetinde görevli ise görevinin sona ermesi sebebiyle Türkiye’ye dönmesi, işçi ise kesin dönüş yapması halinde, yabancı dil sınıfı hariç en az bir yıl okumuş ve yılsonu sınavlarının tamamını başarı ile vermiş olan öğrencilerin yatay geçiş müracaatları, 16 ıncı maddenin birinci fıkrasında belirlenen başarı şartları ile kontenjan dışında değerlendirilir. Ancak bu öğrencilerin 17 inci madde hükümlerini sağlaması gerekir.\n(3) Türkiye’de hizmet görmekte olan yabancı diplomatların çocuklarının yükseköğretim kurumlarına başvuruları, kontenjan şartı aranmaksızın başvurduğu yükseköğretim kurumunun yönetim kurulu tarafından değerlendirilir. Başvurunun kabul edilmesi halinde her bir öğrenci için gerekli intibak hazırlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu kurum ve kuruluşlarında asli ve sürekli kamu hizmetlerinde görevlendirilenlerin, sürekli olarak bir başka yere atanmaları halinde, kendileri ile bakmakla yükümlü oldukları çocukları ve eşleri, eşdeğer diploma programının, son sınıf veya son iki yarıyılı dışında her sınıf veya yarıyılına eğitim-öğretim yılının başlamasından itibaren en geç bir ay içinde kayıtlı oldukları diploma programına girişteki merkezi yerleştirme puanları, gidecekleri yükseköğretim kurumundaki diploma programının yerleştikleri yıl itibariyle taban puanından daha yüksek olmak şartı ile kontenjan aranmaksızın nakledilebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yurt dışındaki yükseköğretim kurumlarından yatay geçişte öğrencinin anne-babasının veya eşinin, Devlet hizmetinde görevli ise görevinin sona ermesi sebebiyle Türkiye’ye dönmesi, işçi ise kesin dönüş yapması halinde, yabancı dil sınıfı hariç en az bir yıl okumuş ve yılsonu sınavlarının tamamını başarı ile vermiş olan öğrencilerin yatay geçiş müracaatları, 16 ıncı maddenin birinci fıkrasında belirlenen başarı şartları ile kontenjan dışında değerlendirilir. Ancak bu öğrencilerin 17 inci madde hükümlerini sağlaması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Türkiye’de hizmet görmekte olan yabancı diplomatların çocuklarının yükseköğretim kurumlarına başvuruları, kontenjan şartı aranmaksızın başvurduğu yükseköğretim kurumunun yönetim kurulu tarafından değerlendirilir. Başvurunun kabul edilmesi halinde her bir öğrenci için gerekli intibak hazırlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m21",
+   "bolum": "BEŞİNCİ BÖLÜM - Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1 Kapsamında Yatay Geçiş)",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Merkezi yerleştirme puanıyla yatay geçiş",
+   "tam_metin": "(1) Programa yatay geçişe ilişkin başvuru takvimi, öğrenci kontenjanına ilişkin esaslar ile yatay geçişlere ilişkin usul ve esaslar Yükseköğretim Yürütme Kurulu tarafından belirlenir.\n(2) Belirlenen usul ve esaslar uyarınca öğrencilerin başvuruları ilgili kurullar tarafından değerlendirilerek yatay geçişleri kabul edilir.\n(3) Başvurunun kontenjandan fazla olduğu durumlarda ÖSYS puanı en yüksek adaydan başlayıp sıralanarak kontenjan kadar adayın yatay geçişi kabul edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Programa yatay geçişe ilişkin başvuru takvimi, öğrenci kontenjanına ilişkin esaslar ile yatay geçişlere ilişkin usul ve esaslar Yükseköğretim Yürütme Kurulu tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Belirlenen usul ve esaslar uyarınca öğrencilerin başvuruları ilgili kurullar tarafından değerlendirilerek yatay geçişleri kabul edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başvurunun kontenjandan fazla olduğu durumlarda ÖSYS puanı en yüksek adaydan başlayıp sıralanarak kontenjan kadar adayın yatay geçişi kabul edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m22",
+   "bolum": "BEŞİNCİ BÖLÜM - Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1 Kapsamında Yatay Geçiş)",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Merkezi yerleştirme puanıyla yatay geçiş için başvuru koşulları",
+   "tam_metin": "(1) Bu kapsamda başvuru yapacak adayların aşağıda belirtilen koşulları sağlaması gerekir;\na) Yükseköğretim Yürütme Kurulu tarafından belirlenen usul ve esaslar uyarınca öğrencilerin başvuruları fakültelerin ilgili kurulları tarafından değerlendirilerek kabul edilir.\nb) Öğrencinin başvuru sırasında kayıtlı, kayıt yenilememiş (öğrencilik hakkı bulunan pasif öğrenci), beklemeli veya izinli (öğrenci statüsünde) olması zorunludur.\nc) Öğrencinin, yükseköğrenim kurumuna kayıt olduğu yıldaki merkezi yerleştirme puanının, yatay geçiş yapmak istediği programın aynı yıla ait genel kontenjan taban puanına eşit veya yüksek olması gerekir.\nç) Dikey Geçiş Sınavı (DGS) puanı ile yerleşen öğrenciler sadece DGS Kılavuzlarında tercih edebilecekleri yükseköğretim lisans programlarına yatay geçiş başvurusu yapabilirler.\nd) Adayların bir program için tercih hakkı bulunmaktadır.\ne) Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1) kapsamında başka bir Yükseköğretim kurumuna kayıt olup YÖK Ek Madde 1 Uygulama Esasları gereği geri dönme hakkını kullanacak adaylardan iki yıl süreyi geçirmiş adayların İngilizce yeterliklerini belgelemeleri zorunludur.\nf) ODTÜ’de hazırlık sınıfı öğrencisi olup Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1) kapsamında başka bir yükseköğretim kurumuna yatay geçiş ile giden ve Ek Madde 1 kapsamında geri dönme hakkını kullanmak isteyen öğrenciler hazırlık sınıfına kabul edilmez, İngilizce yeterliğini belgelemesi durumunda lisans programına kayıt hakkı verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kapsamda başvuru yapacak adayların aşağıda belirtilen koşulları sağlaması gerekir;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yükseköğretim Yürütme Kurulu tarafından belirlenen usul ve esaslar uyarınca öğrencilerin başvuruları fakültelerin ilgili kurulları tarafından değerlendirilerek kabul edilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin başvuru sırasında kayıtlı, kayıt yenilememiş (öğrencilik hakkı bulunan pasif öğrenci), beklemeli veya izinli (öğrenci statüsünde) olması zorunludur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencinin, yükseköğrenim kurumuna kayıt olduğu yıldaki merkezi yerleştirme puanının, yatay geçiş yapmak istediği programın aynı yıla ait genel kontenjan taban puanına eşit veya yüksek olması gerekir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dikey Geçiş Sınavı (DGS) puanı ile yerleşen öğrenciler sadece DGS Kılavuzlarında tercih edebilecekleri yükseköğretim lisans programlarına yatay geçiş başvurusu yapabilirler."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Adayların bir program için tercih hakkı bulunmaktadır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1) kapsamında başka bir Yükseköğretim kurumuna kayıt olup YÖK Ek Madde 1 Uygulama Esasları gereği geri dönme hakkını kullanacak adaylardan iki yıl süreyi geçirmiş adayların İngilizce yeterliklerini belgelemeleri zorunludur."
+      },
+      {
+       "bent_no": "f",
+       "metin": "ODTÜ’de hazırlık sınıfı öğrencisi olup Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1) kapsamında başka bir yükseköğretim kurumuna yatay geçiş ile giden ve Ek Madde 1 kapsamında geri dönme hakkını kullanmak isteyen öğrenciler hazırlık sınıfına kabul edilmez, İngilizce yeterliğini belgelemesi durumunda lisans programına kayıt hakkı verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m23",
+   "bolum": "BEŞİNCİ BÖLÜM - Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1 Kapsamında Yatay Geçiş)",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Merkezi yerleştirme puanıyla kurum içi yatay geçiş",
+   "tam_metin": "(1) Öğrencinin kayıt olduğu yıldaki merkezi yerleştirme puanı, geçmek istediği diploma programının taban puanına eşit veya yüksek olması durumunda öğrenci yatay geçiş için başvuru yapabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencinin kayıt olduğu yıldaki merkezi yerleştirme puanı, geçmek istediği diploma programının taban puanına eşit veya yüksek olması durumunda öğrenci yatay geçiş için başvuru yapabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m24",
+   "bolum": "BEŞİNCİ BÖLÜM - Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1 Kapsamında Yatay Geçiş)",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Merkezi yerleştirme puanıyla kurumlar arası yatay geçiş",
+   "tam_metin": "(1) Öğrencinin kayıt olduğu yıldaki merkezi yerleştirme puanı, geçmek istediği diploma programının taban puanına eşit veya yüksek olması durumunda, öğrenci, hazırlık sınıfı da dâhil olmak üzere yatay geçiş için başvuru yapabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencinin kayıt olduğu yıldaki merkezi yerleştirme puanı, geçmek istediği diploma programının taban puanına eşit veya yüksek olması durumunda, öğrenci, hazırlık sınıfı da dâhil olmak üzere yatay geçiş için başvuru yapabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m25",
+   "bolum": "BEŞİNCİ BÖLÜM - Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1 Kapsamında Yatay Geçiş)",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Merkezi yerleştirme puanıyla yatay geçiş değerlendirme",
+   "tam_metin": "(1) Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurularla ilgili ön değerlendirmeyi, Üniversite Senatosunun belirlemiş olduğu ilkeler çerçevesinde, ilgili yönetim kurulları tarafından oluşturulan komisyonlar yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m26",
+   "bolum": "BEŞİNCİ BÖLÜM - Merkezi Yerleştirme Puanıyla Yatay Geçiş (Ek Madde 1 Kapsamında Yatay Geçiş)",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Merkezi yerleştirme puanıyla yatay geçiş intibak işlemleri",
+   "tam_metin": "(1) Merkezi yerleştirme puanıyla kurum içi yatay geçiş intibak işlemi kurum içi yatay geçiş intibak işlemleri ile aynıdır.\n(2) Merkezi yerleştirme puanıyla kurumlar arası yatay geçiş intibak işlemi kurumlar arası yatay geçiş intibak işlemleri ile aynıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezi yerleştirme puanıyla kurum içi yatay geçiş intibak işlemi kurum içi yatay geçiş intibak işlemleri ile aynıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezi yerleştirme puanıyla kurumlar arası yatay geçiş intibak işlemi kurumlar arası yatay geçiş intibak işlemleri ile aynıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m27",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Başvuru için gerekli belgeler",
+   "tam_metin": "(1) Başvurunun değerlendirmeye alınması için yatay geçiş duyurusunda belirtilen belgelerin son başvuru tarihine kadar teslim edilmesi gerekir.\n(2) Eksik belgeli başvurular değerlendirmeye alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurunun değerlendirmeye alınması için yatay geçiş duyurusunda belirtilen belgelerin son başvuru tarihine kadar teslim edilmesi gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eksik belgeli başvurular değerlendirmeye alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m28",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Başvuru tarihleri",
+   "tam_metin": "(1) Başvuru tarihleri, ilgili yönetmelik kapsamında Yükseköğretim Kurulu Başkanlığı ve/veya üniversite tarafından ilgili internet adreslerinde ilan edilir.\n(2) Başvurular, bütün belgeler tamamlanmış olarak ilgili internet adresinde belirtilen şekilde yapılır.\n(3) Koşulları sağlamadığı için veya eksik belge nedeni ile başvurusu değerlendirmeye alınmayan adaylara başvuru ücreti ve evrakı iadesi yapılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuru tarihleri, ilgili yönetmelik kapsamında Yükseköğretim Kurulu Başkanlığı ve/veya üniversite tarafından ilgili internet adreslerinde ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurular, bütün belgeler tamamlanmış olarak ilgili internet adresinde belirtilen şekilde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Koşulları sağlamadığı için veya eksik belge nedeni ile başvurusu değerlendirmeye alınmayan adaylara başvuru ücreti ve evrakı iadesi yapılmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m29",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Yaz okulu",
+   "tam_metin": "(1) Yaz okulunda alınan dersler ve notları, bunu izleyen Güz yarıyılı başvurularında değerlendirmeye alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yaz okulunda alınan dersler ve notları, bunu izleyen Güz yarıyılı başvurularında değerlendirmeye alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m30",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Katkı payı ödemeleri",
+   "tam_metin": "(1) Yatay geçiş ile kurum/ bölüm değiştiren öğrenciler katkı paylarını önceki kurum/bölümlerinde geçirdikleri öğrenim süreleri de göz önüne alınarak öderler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yatay geçiş ile kurum/ bölüm değiştiren öğrenciler katkı paylarını önceki kurum/bölümlerinde geçirdikleri öğrenim süreleri de göz önüne alınarak öderler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m31",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Azami süre",
+   "tam_metin": "(1) Yatay geçiş ile kurum/bölüm değiştiren öğrencilerin önceki kurumlarında/programlarında harcamış oldukları süreler öğrenim süresine dâhil edilir. İlgili fakülte tarafından yapılan intibak işlemindeki sayılan ders sayısı dikkate alınır. Ancak öğrencilerin azami sürelerinin belirlenmesinde toplam süre, kanunla belirtilen süreleri aşamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yatay geçiş ile kurum/bölüm değiştiren öğrencilerin önceki kurumlarında/programlarında harcamış oldukları süreler öğrenim süresine dâhil edilir. İlgili fakülte tarafından yapılan intibak işlemindeki sayılan ders sayısı dikkate alınır. Ancak öğrencilerin azami sürelerinin belirlenmesinde toplam süre, kanunla belirtilen süreleri aşamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m32",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Kuzey Kıbrıs Kampüsü",
+   "tam_metin": "(1) Bu Yönergenin Kuzey Kıbrıs Kampüsünde yürütülen lisans programlarına uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin Kuzey Kıbrıs Kampüsünde yürütülen lisans programlarına uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m33",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Yürürlükten kaldırılan yönerge",
+   "tam_metin": "(1) 26/10/2023 tarihli Üniversite Senatosu kararı ile kabul edilen Ortadoğu Teknik Üniversite Lisans Programları Yatay Geçiş Yönergesi yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "26/10/2023 tarihli Üniversite Senatosu kararı ile kabul edilen Ortadoğu Teknik Üniversite Lisans Programları Yatay Geçiş Yönergesi yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m34",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 34",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge 2026-2027 Akademik yılından itibaren yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge 2026-2027 Akademik yılından itibaren yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yatay_gecis_m35",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 35",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

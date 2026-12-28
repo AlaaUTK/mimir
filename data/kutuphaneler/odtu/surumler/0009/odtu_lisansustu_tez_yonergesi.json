@@ -1,0 +1,265 @@
+{
+ "mevzuat_id": "mevzuat:odtu_lisansustu_tez_yonergesi",
+ "ad": "ODTÜ Lisansüstü Tez Yönergesi",
+ "kisa_ad": "Lisansüstü Tez Yönergesi",
+ "madde_prefix": "odtu_lisansustu_tez_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2025-04-15",
+ "kaynak_dosya": "073 Lisansüstü Tez Yönergesi (Senato, 15.04.2025).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) Orta Doğu Teknik Üniversitesi, bilimsel araştırma sonuçlarının geniş kullanıcı kitleleri ile paylaşılması ilkesi çerçevesinde, Üniversite bünyesinde üretilen lisansüstü tezlerin Açık Erişim ve Kurumsal Arşiv sisteminde depolanarak erişim sürekliliğinin sağlanmasını hedefler. Bu yönerge, yüksek lisans ve doktora tezlerinin elektronik ortamda teslim alınması, güvenli olarak saklanması, kataloglanması ve elektronik ortamda erişime sunulmasına ilişkin usul ve esasları düzenler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Orta Doğu Teknik Üniversitesi, bilimsel araştırma sonuçlarının geniş kullanıcı kitleleri ile paylaşılması ilkesi çerçevesinde, Üniversite bünyesinde üretilen lisansüstü tezlerin Açık Erişim ve Kurumsal Arşiv sisteminde depolanarak erişim sürekliliğinin sağlanmasını hedefler. Bu yönerge, yüksek lisans ve doktora tezlerinin elektronik ortamda teslim alınması, güvenli olarak saklanması, kataloglanması ve elektronik ortamda erişime sunulmasına ilişkin usul ve esasları düzenler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, 4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununun ek 40’ıncı maddesi, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği ile 30.05.2018 tarihli YÖK Ulusal Tez Merkezi, “Lisansüstü Tezlerin Elektronik Ortamda Toplanması, Düzenlenmesi ve Erişime Açılmasına İlişkin Yönerge” sine dayanmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, 4/11/1981 tarih ve 2547 sayılı Yükseköğretim Kanununun ek 40’ıncı maddesi, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği ile 30.05.2018 tarihli YÖK Ulusal Tez Merkezi, “Lisansüstü Tezlerin Elektronik Ortamda Toplanması, Düzenlenmesi ve Erişime Açılmasına İlişkin Yönerge” sine dayanmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Yönergede Geçen Kısaltmalar ve Tanımlar 3.1. Kısaltmalar …",
+   "tam_metin": "(1) Yönergede Geçen Kısaltmalar ve Tanımlar 3.1. Kısaltmalar : Orta Doğu Teknik Üniversitesi Üniversite : Orta Doğu Teknik Üniversitesi Kütüphane : Kütüphane ve Dokümantasyon Daire Başkanlığı OpenMETU : ODTÜ Açık Erişim ve Kurumsal Arşiv Sistemi KDDB : Kütüphane ve Dokümantasyon Daire Başkanlığı BİDB : Bilgi İşlem Daire Başkanlığı YÖK : Yükseköğretim Kurulu EBYS : Elektronik Belge Yönetim Sistemi KVKK : 6698 Sayılı Kişisel Verilerin Korunması Kanunu PDF : Taşınabilir Belge Formatı (Portable Document Format) 3.2. Tanımlar Kurumsal Arşiv (Institutional Repository): ODTÜ’de üretilen bilimsel ve entelektüel çalışmaların arşivlenerek açık erişime sunulduğu sistemi tanımlar. Açık Erişim: ODTÜ mensup ve öğrencileri tarafından gerçekleştirilmiş bilimsel çalışmaya ücret ödemeden, herhangi bir engelle karşılaşmadan, elektronik ortamda erişebilmeyi ifade eder. Ambargo: OpenMETU’de yer alan lisansüstü tezlerin; makale yayınlama, patent başvurusu kurumsal ve ulusal çıkarlar vb. sebeplerle belirli bir süre için erişime kapalı kalmasını ifade eder. Depolama: Bilimsel ve entelektüel çalışmaları OpenMETU’ye depolama sürecini ifade eder. Enstitü: Lisansüstü tezlerin hazırlandığı enstitüyü ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönergede Geçen Kısaltmalar ve Tanımlar 3.1. Kısaltmalar : Orta Doğu Teknik Üniversitesi Üniversite : Orta Doğu Teknik Üniversitesi Kütüphane : Kütüphane ve Dokümantasyon Daire Başkanlığı OpenMETU : ODTÜ Açık Erişim ve Kurumsal Arşiv Sistemi KDDB : Kütüphane ve Dokümantasyon Daire Başkanlığı BİDB : Bilgi İşlem Daire Başkanlığı YÖK : Yükseköğretim Kurulu EBYS : Elektronik Belge Yönetim Sistemi KVKK : 6698 Sayılı Kişisel Verilerin Korunması Kanunu PDF : Taşınabilir Belge Formatı (Portable Document Format) 3.2. Tanımlar Kurumsal Arşiv (Institutional Repository): ODTÜ’de üretilen bilimsel ve entelektüel çalışmaların arşivlenerek açık erişime sunulduğu sistemi tanımlar. Açık Erişim: ODTÜ mensup ve öğrencileri tarafından gerçekleştirilmiş bilimsel çalışmaya ücret ödemeden, herhangi bir engelle karşılaşmadan, elektronik ortamda erişebilmeyi ifade eder. Ambargo: OpenMETU’de yer alan lisansüstü tezlerin; makale yayınlama, patent başvurusu kurumsal ve ulusal çıkarlar vb. sebeplerle belirli bir süre için erişime kapalı kalmasını ifade eder. Depolama: Bilimsel ve entelektüel çalışmaları OpenMETU’ye depolama sürecini ifade eder. Enstitü: Lisansüstü tezlerin hazırlandığı enstitüyü ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Bu yönerge, lisansüstü tezlerin açık erişimi konusunda öncelikler…",
+   "tam_metin": "(1) Bu yönerge, lisansüstü tezlerin açık erişimi konusunda öncelikler ODTÜ lisansüstü öğrencileri, tez danışmanları; Enstitüler, KDDB ve BİDB birimlerini ilgilendiren düzenlemeleri içermektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, lisansüstü tezlerin açık erişimi konusunda öncelikler ODTÜ lisansüstü öğrencileri, tez danışmanları; Enstitüler, KDDB ve BİDB birimlerini ilgilendiren düzenlemeleri içermektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Lisansüstü Tezlerin Teslim Edilmesi, Düzenlenmesi ve Erişime Açılması",
+   "tam_metin": "(1) Lisansüstü Tezlerin Teslim Edilmesi, Düzenlenmesi ve Erişime Açılması\na) Öğrenci, format kontrolü onaylandıktan sonra imzaladığı basılı ve ciltlenmiş tez kopyalarını, en az 2 kopya olmak üzere jüri üyelerine ve varsa eş danışmanına imzalatır ve Enstitüye teslim eder. Öğrenci, Yayımlama, Fikri Mülkiyet Hakları ve Doğruluk Beyanını imzalar ve Enstitü sekreterliğine imza için bırakmış olduğu basılı ve ciltlenmiş tez bilgileri ile birebir uyumlu olan tez pdf’ini ve üst verilerini OpenMETU’ye yükler.\n(2) Yüklenen tezin basılı ve elektronik kopyaları sayfa numaraları, biçim, içerik vb. açılardan birebir aynı olmak zorundadır. 6698 Sayılı KVKK gereği pdf içeriğinde kişisel bilgi (kimlik, telefon, adres, medeni durum, e-posta, vb.) bulunmamalıdır.\nb) Enstitü tarafından basılı ve ciltlenmiş tez ile elektronik tez kopyalarının karşılaştırılması sonucunda, gerekli görülen düzeltmeler öğrenci tarafından yapılır. Enstitü, tez kontrol sürecinin bir parçası olarak tezin erişim koşullarını OpenMETU onayı öncesinde kontrol eder.\n(3) Erişim düzenlemelerinin tamamlanmasının ardından tez, Anabilim Dalı Başkanı ve Enstitü Müdürü tarafından imzalanır. Tez teslimi, tüm imzaların tamamlanması suretiyle resmiyet kazanır.\n(4) Tezi onaylanan öğrenci, Yükseköğretim Kurulu (YÖK) Veri Giriş Formu’nu ilgili Enstitüye teslim ederek tez teslim sürecini resmen tamamlamış olur.\nc) Enstitü, öğrencinin mezuniyetini onayladıktan sonra, basılı ve ciltlenmiş tezin imzalı onay sayfası (approval page) ile öğrenci tarafından imzalanan “Yayımlama, Fikri Mülkiyet Hakları ve Doğruluk Beyanı”nı tarayarak tek bir pdf dosyası halinde EBYS aracılığıyla KDDB’ye iletir. KDDB, ilgili imzalı pdf dosyasını tez kaydına ikinci dosya olarak yükler.\n(5) Islak imzalı bu sayfalar, süresiz olarak erişime kapalı tutulur.\nd) Tez erişime kapalı ise Enstitü, ilgili yönetim kurulu kararını ivedilikle KDDB’ye iletir.\n(6) KDDB, OpenMETU’ye yüklenen tezi kataloglama kurallarına göre düzenler, bibliyografik bilgilerini oluşturur, konu başlıklarını belirler ve erişim kısıtlılığı olmayan tezleri tam metin olarak erişime açar, erişim kısıtlılığı olan tezler için ise kapalılık kontrollerini gerçekleştirir.\n(7) Öğrencinin, OpenMETU sistemine eklenen ve onaylanmış tezine ilişkin üst veri bilgileri ve/veya PDF dosyasında sonradan değişiklik talep etmesi halinde, talep edilen değişiklikler, değişikliğin yer aldığı OpenMETU alan bilgisi ve/veya pdf sayfa numaraları ile değişiklik gerekçesi açıkça belirtilerek, ilgili enstitüye resmi bir dilekçe ile başvurulmalıdır.\n(8) Söz konusu talepler yalnızca olağanüstü durumlarda enstitüler tarafından değerlendirmeye alınır.\n(9) Enstitü tarafından değişikliğin uygun bulunarak onaylanması durumunda, ilgili onay, EBYS aracılığıyla üst yazı ile KDDB’ye iletilir.\n(10) KDDB, üst yazı doğrultusunda OpenMETU’de gerekli değişiklikleri gerçekleştirir ve yapılan işlemler hakkında EBYS aracılığıyla ilgili enstitüye resmi bildirimde bulunur.\ne) Elektronik tez koleksiyonunun erişime açılmasına yönelik olarak diğer üniversite ve kurumlarla yapılacak anlaşmalar ve iş birlikleri ile uluslararası harmanlama sistemlerine üyelik işlemleri Rektörlük onayına sunulmak üzere KDDB tarafından yürütülür.\nf) OpenMETU’de tezleri barındıran sunucu kurulumunu, gerekli durumlarda ilgili yazılımın güncellemelerini, belirlenen aralıklarla yedekleme, yazılımlarında ihtiyaç duyulan özelleştirmeleri ve veri girişini kolaylaştırmak amacıyla farklı sistemlerin bütünleştirilmesini BİDB, KDDB ile iletişim halinde sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü Tezlerin Teslim Edilmesi, Düzenlenmesi ve Erişime Açılması",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci, format kontrolü onaylandıktan sonra imzaladığı basılı ve ciltlenmiş tez kopyalarını, en az 2 kopya olmak üzere jüri üyelerine ve varsa eş danışmanına imzalatır ve Enstitüye teslim eder. Öğrenci, Yayımlama, Fikri Mülkiyet Hakları ve Doğruluk Beyanını imzalar ve Enstitü sekreterliğine imza için bırakmış olduğu basılı ve ciltlenmiş tez bilgileri ile birebir uyumlu olan tez pdf’ini ve üst verilerini OpenMETU’ye yükler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yüklenen tezin basılı ve elektronik kopyaları sayfa numaraları, biçim, içerik vb. açılardan birebir aynı olmak zorundadır. 6698 Sayılı KVKK gereği pdf içeriğinde kişisel bilgi (kimlik, telefon, adres, medeni durum, e-posta, vb.) bulunmamalıdır.",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Enstitü tarafından basılı ve ciltlenmiş tez ile elektronik tez kopyalarının karşılaştırılması sonucunda, gerekli görülen düzeltmeler öğrenci tarafından yapılır. Enstitü, tez kontrol sürecinin bir parçası olarak tezin erişim koşullarını OpenMETU onayı öncesinde kontrol eder."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Erişim düzenlemelerinin tamamlanmasının ardından tez, Anabilim Dalı Başkanı ve Enstitü Müdürü tarafından imzalanır. Tez teslimi, tüm imzaların tamamlanması suretiyle resmiyet kazanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tezi onaylanan öğrenci, Yükseköğretim Kurulu (YÖK) Veri Giriş Formu’nu ilgili Enstitüye teslim ederek tez teslim sürecini resmen tamamlamış olur.",
+     "bentler": [
+      {
+       "bent_no": "c",
+       "metin": "Enstitü, öğrencinin mezuniyetini onayladıktan sonra, basılı ve ciltlenmiş tezin imzalı onay sayfası (approval page) ile öğrenci tarafından imzalanan “Yayımlama, Fikri Mülkiyet Hakları ve Doğruluk Beyanı”nı tarayarak tek bir pdf dosyası halinde EBYS aracılığıyla KDDB’ye iletir. KDDB, ilgili imzalı pdf dosyasını tez kaydına ikinci dosya olarak yükler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Islak imzalı bu sayfalar, süresiz olarak erişime kapalı tutulur.",
+     "bentler": [
+      {
+       "bent_no": "d",
+       "metin": "Tez erişime kapalı ise Enstitü, ilgili yönetim kurulu kararını ivedilikle KDDB’ye iletir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "KDDB, OpenMETU’ye yüklenen tezi kataloglama kurallarına göre düzenler, bibliyografik bilgilerini oluşturur, konu başlıklarını belirler ve erişim kısıtlılığı olmayan tezleri tam metin olarak erişime açar, erişim kısıtlılığı olan tezler için ise kapalılık kontrollerini gerçekleştirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrencinin, OpenMETU sistemine eklenen ve onaylanmış tezine ilişkin üst veri bilgileri ve/veya PDF dosyasında sonradan değişiklik talep etmesi halinde, talep edilen değişiklikler, değişikliğin yer aldığı OpenMETU alan bilgisi ve/veya pdf sayfa numaraları ile değişiklik gerekçesi açıkça belirtilerek, ilgili enstitüye resmi bir dilekçe ile başvurulmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Söz konusu talepler yalnızca olağanüstü durumlarda enstitüler tarafından değerlendirmeye alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Enstitü tarafından değişikliğin uygun bulunarak onaylanması durumunda, ilgili onay, EBYS aracılığıyla üst yazı ile KDDB’ye iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "KDDB, üst yazı doğrultusunda OpenMETU’de gerekli değişiklikleri gerçekleştirir ve yapılan işlemler hakkında EBYS aracılığıyla ilgili enstitüye resmi bildirimde bulunur.",
+     "bentler": [
+      {
+       "bent_no": "e",
+       "metin": "Elektronik tez koleksiyonunun erişime açılmasına yönelik olarak diğer üniversite ve kurumlarla yapılacak anlaşmalar ve iş birlikleri ile uluslararası harmanlama sistemlerine üyelik işlemleri Rektörlük onayına sunulmak üzere KDDB tarafından yürütülür."
+      },
+      {
+       "bent_no": "f",
+       "metin": "OpenMETU’de tezleri barındıran sunucu kurulumunu, gerekli durumlarda ilgili yazılımın güncellemelerini, belirlenen aralıklarla yedekleme, yazılımlarında ihtiyaç duyulan özelleştirmeleri ve veri girişini kolaylaştırmak amacıyla farklı sistemlerin bütünleştirilmesini BİDB, KDDB ile iletişim halinde sağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Lisansüstü Tezlerin Erişime Açılmasının Ertelenmesi a ) Tezin…",
+   "tam_metin": "(1) Lisansüstü Tezlerin Erişime Açılmasının Ertelenmesi a ) Tezin erişime açılmasına ilişkin herhangi bir kısıtlama söz konusu ise Yükseköğretim Kurulu’nun Lisansüstü Tezlerin Elektronik Ortamda Toplanması, Düzenlenmesi ve Erişime Açılmasına İlişkin Yönergesinin üçüncü bölümünde yer alan, lisansüstü tezlerin erişime açılmasının ertelenmesi ile ilgili madde 6’daki hükümler uygulanır. Buna göre; 1. Lisansüstü tezle ilgili patent başvurusu yapılması veya patent alma sürecinin devam etmesi durumunda, tez danışmanının önerisi ve enstitü anabilim dalının uygun görüşü üzerine enstitü veya fakülte yönetim kurulu iki yıl süre ile tezin erişime açılmasının ertelenmesine karar verebilir. 2. Yeni teknik, materyal ve metotların kullanıldığı, henüz makaleye dönüşmemiş veya patent gibi yöntemlerle korunmamış ve internetten paylaşılması durumunda 3. şahıslara veya kurumlara haksız kazanç imkânı oluşturabilecek bilgi ve bulguları içeren tezler hakkında tez danışmanının önerisi ve enstitü anabilim dalının uygun görüşü üzerine enstitü veya fakülte yönetim kurulunun gerekçeli kararı ile altı ayı aşmamak üzere tezin erişime açılması engellenebilir.\nb) Telif hakları/ambargo gereğince yayımlanamayan tezlerin yalnızca bibliyografik bilgileri OpenMETU’ye aktarılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü Tezlerin Erişime Açılmasının Ertelenmesi a ) Tezin erişime açılmasına ilişkin herhangi bir kısıtlama söz konusu ise Yükseköğretim Kurulu’nun Lisansüstü Tezlerin Elektronik Ortamda Toplanması, Düzenlenmesi ve Erişime Açılmasına İlişkin Yönergesinin üçüncü bölümünde yer alan, lisansüstü tezlerin erişime açılmasının ertelenmesi ile ilgili madde 6’daki hükümler uygulanır. Buna göre; 1. Lisansüstü tezle ilgili patent başvurusu yapılması veya patent alma sürecinin devam etmesi durumunda, tez danışmanının önerisi ve enstitü anabilim dalının uygun görüşü üzerine enstitü veya fakülte yönetim kurulu iki yıl süre ile tezin erişime açılmasının ertelenmesine karar verebilir. 2. Yeni teknik, materyal ve metotların kullanıldığı, henüz makaleye dönüşmemiş veya patent gibi yöntemlerle korunmamış ve internetten paylaşılması durumunda 3. şahıslara veya kurumlara haksız kazanç imkânı oluşturabilecek bilgi ve bulguları içeren tezler hakkında tez danışmanının önerisi ve enstitü anabilim dalının uygun görüşü üzerine enstitü veya fakülte yönetim kurulunun gerekçeli kararı ile altı ayı aşmamak üzere tezin erişime açılması engellenebilir.",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Telif hakları/ambargo gereğince yayımlanamayan tezlerin yalnızca bibliyografik bilgileri OpenMETU’ye aktarılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Gizlilik Dereceli Tezler",
+   "tam_metin": "(1) Gizlilik Dereceli Tezler\na) Tezin erişime açılmasına ilişkin herhangi bir kısıtlama söz konusu ise Yükseköğretim Kurulu’nun Lisansüstü Tezlerin Elektronik Ortamda Toplanması, Düzenlenmesi ve Erişime Açılmasına İlişkin Yönergesinin üçüncü bölümünde yer alan gizlilik dereceli tezler ile ilgili madde 7’deki hükümler uygulanır. Buna göre; 1. Ulusal çıkarları veya güvenliği ilgilendiren, emniyet, istihbarat, savunma ve güvenlik, sağlık vb. konulara ilişkin lisansüstü tezlerle ilgili gizlilik kararı, Üniversite Yönetim Kurulu tarafından verilir. Kurum ve kuruluşlarla yapılan işbirliği protokolü çerçevesinde hazırlanan lisansüstü tezlere ilişkin gizlilik kararı ise, ilgili kurum ve kuruluşun önerisi ile enstitü veya fakültenin uygun görüşü üzerine Üniversite Yönetim Kurulu tarafından verilir. Gizlilik kararı verilen tezler Yükseköğretim Kuruluna bildirilir. 2. Gizlilik kararı verilen tezler gizlilik süresince ilgili enstitü tarafından gizlilik kuralları çerçevesinde muhafaza edilir, gizlilik kararının kaldırılması halinde OpenMETU sisteminden erişime açık hale getirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Gizlilik Dereceli Tezler",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tezin erişime açılmasına ilişkin herhangi bir kısıtlama söz konusu ise Yükseköğretim Kurulu’nun Lisansüstü Tezlerin Elektronik Ortamda Toplanması, Düzenlenmesi ve Erişime Açılmasına İlişkin Yönergesinin üçüncü bölümünde yer alan gizlilik dereceli tezler ile ilgili madde 7’deki hükümler uygulanır. Buna göre; 1. Ulusal çıkarları veya güvenliği ilgilendiren, emniyet, istihbarat, savunma ve güvenlik, sağlık vb. konulara ilişkin lisansüstü tezlerle ilgili gizlilik kararı, Üniversite Yönetim Kurulu tarafından verilir. Kurum ve kuruluşlarla yapılan işbirliği protokolü çerçevesinde hazırlanan lisansüstü tezlere ilişkin gizlilik kararı ise, ilgili kurum ve kuruluşun önerisi ile enstitü veya fakültenin uygun görüşü üzerine Üniversite Yönetim Kurulu tarafından verilir. Gizlilik kararı verilen tezler Yükseköğretim Kuruluna bildirilir. 2. Gizlilik kararı verilen tezler gizlilik süresince ilgili enstitü tarafından gizlilik kuralları çerçevesinde muhafaza edilir, gizlilik kararının kaldırılması halinde OpenMETU sisteminden erişime açık hale getirilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yararlanma Hakkı",
+   "tam_metin": "(1) OpenMETU’de yer alan bilimsel çalışmalardan yararlanma hakkı aşağıda belirtilen koşullarda gerçekleştirilir. 1. İsteyen herkes sistemde kayıtlı olup erişime açık olan tezlere serbestçe erişebilir. 2. Sistemde yer alan bilgi kaynakları kullanıldığında, kullanan kişi tarafından kaynak gösterilmesi bilimsel etik açısından gerekli ve zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OpenMETU’de yer alan bilimsel çalışmalardan yararlanma hakkı aşağıda belirtilen koşullarda gerçekleştirilir. 1. İsteyen herkes sistemde kayıtlı olup erişime açık olan tezlere serbestçe erişebilir. 2. Sistemde yer alan bilgi kaynakları kullanıldığında, kullanan kişi tarafından kaynak gösterilmesi bilimsel etik açısından gerekli ve zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Tereddütlerin Giderilmesi",
+   "tam_metin": "(1) Bu yönergenin uygulanmasında ortaya çıkacak tereddütleri gidermeye ilgili yasal mevzuat kapsamında Enstitülerin önerileri de alınarak ODTÜ Rektörü yetkilidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin uygulanmasında ortaya çıkacak tereddütleri gidermeye ilgili yasal mevzuat kapsamında Enstitülerin önerileri de alınarak ODTÜ Rektörü yetkilidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürürlükten Kaldırma",
+   "tam_metin": "(1) Orta Doğu Teknik Üniversitesi Senatosu’nun 12.02.2019 tarihli ve 2019/2-2 sayılı kararı ile kabul edilen “Orta Doğu Teknik Üniversitesi Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge” yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Orta Doğu Teknik Üniversitesi Senatosu’nun 12.02.2019 tarihli ve 2019/2-2 sayılı kararı ile kabul edilen “Orta Doğu Teknik Üniversitesi Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması Hakkında Yönerge” yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge, Orta Doğu Teknik Üniversitesi Senato’sunun 15 Nisan 2025 tarihli ve 2025/4-3 sayılı kararının yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Orta Doğu Teknik Üniversitesi Senato’sunun 15 Nisan 2025 tarihli ve 2025/4-3 sayılı kararının yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisansustu_tez_yonergesi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge Orta Doğu Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge Orta Doğu Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

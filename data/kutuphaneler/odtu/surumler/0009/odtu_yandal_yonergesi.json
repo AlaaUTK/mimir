@@ -1,0 +1,605 @@
+{
+ "mevzuat_id": "mevzuat:odtu_yandal_yonergesi",
+ "ad": "Orta Doğu Teknik Üniversitesi Yan Dal Programı Yönergesi",
+ "kisa_ad": "Yan Dal Yön.",
+ "madde_prefix": "odtu_yandal",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2010-05-01",
+ "kaynak_dosya": "10_odtu_yandal_yonergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_yandal_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Yan dal programının amacı, anadal lisans programlarını başarıyla yürüten öğrencilerin ilgi duydukları başka bir lisans programı kapsamında belirli bir konuya yönelik olarak bilgilenmelerini sağlamaktır.\n(2) Bu yönergenin amacı, Orta Doğu Teknik Üniversitesi’nde yürütülen yan dal programlarına ilişkin esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yan dal programının amacı, anadal lisans programlarını başarıyla yürüten öğrencilerin ilgi duydukları başka bir lisans programı kapsamında belirli bir konuya yönelik olarak bilgilenmelerini sağlamaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu yönergenin amacı, Orta Doğu Teknik Üniversitesi’nde yürütülen yan dal programlarına ilişkin esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, Orta Doğu Teknik Üniversitesi’nde yürütülen yan dal programlarına öğrenci kabul ve kayıt işlemleri ile yan dal programı uygulamalarına ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Orta Doğu Teknik Üniversitesi’nde yürütülen yan dal programlarına öğrenci kabul ve kayıt işlemleri ile yan dal programı uygulamalarına ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 24/4/2010 tarihli ve 27561 sayılı Resmi Gazete’de yayımlanan Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana dal, Yan dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğe dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 24/4/2010 tarihli ve 27561 sayılı Resmi Gazete’de yayımlanan Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana dal, Yan dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğe dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen;\na) Anadal: Öğrencilerin Öğrenci Seçme ve Yerleştirme Sınavları (ÖSYS) veya eşdeğeri bir sınavla yerleştirilerek veya yatay geçiş yolu ile kabul edilerek ODTÜ’de kayıtlı oldukları lisans programını,\nb) Yan dal: Kayıtlı oldukları lisans programını başarıyla sürdüren öğrencilerin, bu lisans programına ek olarak ODTÜ’de kayıtlı oldukları yan dal programını,\nc) İlgili fakülte kurulu: Orta Doğu Teknik Üniversitesi Fakülte Kurullarını,\nç) İlgili yönetim kurulu: Orta Doğu Teknik Üniversitesi Fakülte Yönetim Kurullarını,\nd) ÖİDB: Orta Doğu Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,\ne) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nf) Senato: Orta Doğu Teknik Üniversitesi Senatosunu,\ng) Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini,\nğ) Yönetmelik: Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliğini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Anadal: Öğrencilerin Öğrenci Seçme ve Yerleştirme Sınavları (ÖSYS) veya eşdeğeri bir sınavla yerleştirilerek veya yatay geçiş yolu ile kabul edilerek ODTÜ’de kayıtlı oldukları lisans programını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yan dal: Kayıtlı oldukları lisans programını başarıyla sürdüren öğrencilerin, bu lisans programına ek olarak ODTÜ’de kayıtlı oldukları yan dal programını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlgili fakülte kurulu: Orta Doğu Teknik Üniversitesi Fakülte Kurullarını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlgili yönetim kurulu: Orta Doğu Teknik Üniversitesi Fakülte Yönetim Kurullarını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "ÖİDB: Orta Doğu Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Senato: Orta Doğu Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yönetmelik: Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliğini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m5",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yan dal programı",
+   "tam_metin": "(1) Yan dal programı öğrencinin kayıtlı olduğu anadal programından bağımsız bir programdır.\n(2) Bir yan dal programı, ilgili bölüm tarafından hazırlanır, ilgili fakülte kurulunun önerisi ve Senatonun kararı ile açılır.\n(3) Yan dal programı on sekiz krediden az olmamak kaydı ile en az altı dersten oluşur.\n(4) Yan dal programı ile öğrencinin kayıtlı olduğu anadal programı arasında ortak veya eşdeğer dersler olabilir.\n(5) Yan dal programında, anadal programı ile ortak veya eşdeğer olan dersler hariç olmak üzere toplam on iki krediden az olmamak kaydı ile en az dört ders alınması zorunludur.\n(6) Yan dal programının uygulanması, müfredat değişiklikleri ve intibak konularında anadal programlarında kullanılan esaslar geçerlidir.\n(7) Anadal programına ek olarak sadece bir çift ana dal ve eş zamanlı olarak çift ana dal programından farklı bir yan dal programı izlenebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yan dal programı öğrencinin kayıtlı olduğu anadal programından bağımsız bir programdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir yan dal programı, ilgili bölüm tarafından hazırlanır, ilgili fakülte kurulunun önerisi ve Senatonun kararı ile açılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yan dal programı on sekiz krediden az olmamak kaydı ile en az altı dersten oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yan dal programı ile öğrencinin kayıtlı olduğu anadal programı arasında ortak veya eşdeğer dersler olabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yan dal programında, anadal programı ile ortak veya eşdeğer olan dersler hariç olmak üzere toplam on iki krediden az olmamak kaydı ile en az dört ders alınması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yan dal programının uygulanması, müfredat değişiklikleri ve intibak konularında anadal programlarında kullanılan esaslar geçerlidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Anadal programına ek olarak sadece bir çift ana dal ve eş zamanlı olarak çift ana dal programından farklı bir yan dal programı izlenebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m6",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kontenjanlar",
+   "tam_metin": "(1) Kontenjanlar, ilgili bölümün önerisi ile ilgili yönetim kurulu tarafından belirlenir ve ÖİDB tarafından ilan edilir.\n(2) Kontenjanlar akademik yıl bazında belirlenir. Başvurulara göre yarıyıllar arasında dağılımı düzenlenebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kontenjanlar, ilgili bölümün önerisi ile ilgili yönetim kurulu tarafından belirlenir ve ÖİDB tarafından ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kontenjanlar akademik yıl bazında belirlenir. Başvurulara göre yarıyıllar arasında dağılımı düzenlenebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m7",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Programa başvuru ve koşullar",
+   "tam_metin": "(1) Yan dal programına başvuru koşulları ve başvuru için gerekli belgeler ÖİDB tarafından ilan edilir.\n(2) Başvurular, akademik takvimde belirtilen son başvuru tarihine kadar ÖİDB’ye yapılır.\n(3) Bir öğrenci aynı anda birden fazla çift ana dal ve/veya yan dal programına tercih sıralaması yaparak başvurabilir.\n(4) Öğrencinin yan dal programına başvurusunun geçerli olabilmesi için aşağıda belirtilen koşulları sağlaması gerekir:\na) Başvurduğu yarıyıla kadar anadal lisans programında aldığı tüm kredili derslerden DD veya üzeri ve kredisiz derslerden S notu almış olması ve genel not ortalamasının en az 2.50 olması,\nb) Öğrencinin anadal lisans programına kayıt yaptırdığı ilk yarıyılından itibaren en erken üçüncü, en geç altıncı yarıyılının başında olması,\nc) İlgili bölümün önerisi ve yönetim kurulu kararıyla bu yönergede belirtilen başvuru koşullarına ek koşullar belirlenebilir ve ilanda yer alır.\n(5) Başvurularda çekilme işlemi yapılmış (W notu alınmış) dersler, alınmamış ders kapsamında değerlendirilir.\n(6) Yaz Okulunda alınan dersler ve notları Yaz Okulunu izleyen Güz yarıyılı başvurularında değerlendirmeye alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yan dal programına başvuru koşulları ve başvuru için gerekli belgeler ÖİDB tarafından ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurular, akademik takvimde belirtilen son başvuru tarihine kadar ÖİDB’ye yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir öğrenci aynı anda birden fazla çift ana dal ve/veya yan dal programına tercih sıralaması yaparak başvurabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrencinin yan dal programına başvurusunun geçerli olabilmesi için aşağıda belirtilen koşulları sağlaması gerekir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başvurduğu yarıyıla kadar anadal lisans programında aldığı tüm kredili derslerden DD veya üzeri ve kredisiz derslerden S notu almış olması ve genel not ortalamasının en az 2.50 olması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin anadal lisans programına kayıt yaptırdığı ilk yarıyılından itibaren en erken üçüncü, en geç altıncı yarıyılının başında olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlgili bölümün önerisi ve yönetim kurulu kararıyla bu yönergede belirtilen başvuru koşullarına ek koşullar belirlenebilir ve ilanda yer alır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Başvurularda çekilme işlemi yapılmış (W notu alınmış) dersler, alınmamış ders kapsamında değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yaz Okulunda alınan dersler ve notları Yaz Okulunu izleyen Güz yarıyılı başvurularında değerlendirmeye alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m8",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Ön değerlendirme",
+   "tam_metin": "(1) Başvurular bu yönergedeki koşullar çerçevesinde ÖİDB tarafından ön değerlendirmeye tabi tutulur. Koşulları sağlamayan adayların başvuruları değerlendirmeye alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurular bu yönergedeki koşullar çerçevesinde ÖİDB tarafından ön değerlendirmeye tabi tutulur. Koşulları sağlamayan adayların başvuruları değerlendirmeye alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m9",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Değerlendirme, programa kabul ve ders sayımı",
+   "tam_metin": "(1) Başvuru koşullarını sağlayan öğrencilerin başvuruları ÖİDB tarafından ilgili fakülteye iletilir.\n(2) Aynı yarıyılda yatay geçiş, çift ana dal ve/veya yan dal başvurusunda bulunan adaylardan, yatay geçiş başvurusu kabul edilenlerin çift ana dal ve/veya yan dal programlarına yapmış oldukları başvuruları değerlendirmeye alınmaz.\n(3) Başvurular, başvurulan yan dal programını veren bölümün önerisi ve ilgili yönetim kurulu kararı ile değerlendirme aşamasında “kabul” ya da “ret” şeklinde sonuçlandırılır.\n(4) Yan dal programını veren bölümün önerisi ve ilgili yönetim kurulu kararı ile öğrencinin anadal ve/veya çift ana dal programında almış olduğu dersler yan dal programına sayılabilir. Ders sayım işleminde;\na) İntibak formu düzenlenir,\nb) İntibak formunda öğrencinin anadal ve/veya çift ana dal programında almış olduğu veya muaf olduğu derslerden yan dal programına sayılacak olanlar belirtilir,\nc) Programa sayılan dersler öğrencinin yan dal programı not ortalaması hesaplamalarına katılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuru koşullarını sağlayan öğrencilerin başvuruları ÖİDB tarafından ilgili fakülteye iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Aynı yarıyılda yatay geçiş, çift ana dal ve/veya yan dal başvurusunda bulunan adaylardan, yatay geçiş başvurusu kabul edilenlerin çift ana dal ve/veya yan dal programlarına yapmış oldukları başvuruları değerlendirmeye alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başvurular, başvurulan yan dal programını veren bölümün önerisi ve ilgili yönetim kurulu kararı ile değerlendirme aşamasında “kabul” ya da “ret” şeklinde sonuçlandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yan dal programını veren bölümün önerisi ve ilgili yönetim kurulu kararı ile öğrencinin anadal ve/veya çift ana dal programında almış olduğu dersler yan dal programına sayılabilir. Ders sayım işleminde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İntibak formu düzenlenir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İntibak formunda öğrencinin anadal ve/veya çift ana dal programında almış olduğu veya muaf olduğu derslerden yan dal programına sayılacak olanlar belirtilir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Programa sayılan dersler öğrencinin yan dal programı not ortalaması hesaplamalarına katılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m10",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Başvuru sonuçlarının açıklanması",
+   "tam_metin": "(1) Başvurulara ait ön değerlendirme ve değerlendirme sonuçları ÖİDB tarafından ilan edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurulara ait ön değerlendirme ve değerlendirme sonuçları ÖİDB tarafından ilan edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m11",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Kayıt",
+   "tam_metin": "(1) Öğrenciler kabul edildiği çift ana dal ya da yan dal programlarından başvuru sırasında belirttiği tercih sırasına göre sadece birine kayıt yaptırabilir.\n(2) Öğrenciler yan dal programına kabul edildikleri ilk yarıyıldan itibaren kayıt yaptırmak zorundadırlar. Kayıt yaptırmadıkları takdirde programdan ÖİDB tarafından ilişikleri kesilir.\n(3) Öğrencilerin anadal ve yan dal programlarına kayıt ve danışman onay işlemlerini ayrı ayrı yapmaları gerekir.\n(4) Her iki program için alınan ortak derslere kayıt ve ders saydırma işlemleri hem anadal hem de yan dal programları için ayrı ayrı yapılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler kabul edildiği çift ana dal ya da yan dal programlarından başvuru sırasında belirttiği tercih sırasına göre sadece birine kayıt yaptırabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenciler yan dal programına kabul edildikleri ilk yarıyıldan itibaren kayıt yaptırmak zorundadırlar. Kayıt yaptırmadıkları takdirde programdan ÖİDB tarafından ilişikleri kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencilerin anadal ve yan dal programlarına kayıt ve danışman onay işlemlerini ayrı ayrı yapmaları gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Her iki program için alınan ortak derslere kayıt ve ders saydırma işlemleri hem anadal hem de yan dal programları için ayrı ayrı yapılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m12",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Önkoşul Dersleri",
+   "tam_metin": "(1) Yan dal programını izleyen öğrenciler programda yer alan derslerin gerekli önkoşullarını sağlamak zorundadır.\n(2) Önkoşul dersleri daha önce anadal programında alınmadı ise yan dal programında NI statüsünde alınır ve bu dersler yan dal not çizelgesinde yer alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yan dal programını izleyen öğrenciler programda yer alan derslerin gerekli önkoşullarını sağlamak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Önkoşul dersleri daha önce anadal programında alınmadı ise yan dal programında NI statüsünde alınır ve bu dersler yan dal not çizelgesinde yer alır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m13",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Ders yükü",
+   "tam_metin": "(1) Yan dal programına kayıtlı öğrencilerin anadal ve yan dal programındaki azami ders yükü ve ders yükü artırma koşulları Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliği’nin ilgili maddesine göre belirlenir.\n(2) Öğrencilerin bir yarıyılda anadal ve yan dal programında kayıt yaptırabilecekleri toplam kredili ders sayısı aşağıdaki şekilde belirlenir:\na) Anadal genel not ortalaması 2,50 ve üzeri olan öğrenciler için anadal programının azami ders yükünün dört fazlasıdır.\nb) Anadal genel not ortalaması 2,00 – 2,49 arasında olan öğrenciler için anadal programının azami ders yükünün üç fazlasıdır.\nc) Anadal ve yan dal programının ortak dersleri, ders yükü hesaplamasında tek ders olarak işlem görür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yan dal programına kayıtlı öğrencilerin anadal ve yan dal programındaki azami ders yükü ve ders yükü artırma koşulları Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliği’nin ilgili maddesine göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencilerin bir yarıyılda anadal ve yan dal programında kayıt yaptırabilecekleri toplam kredili ders sayısı aşağıdaki şekilde belirlenir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Anadal genel not ortalaması 2,50 ve üzeri olan öğrenciler için anadal programının azami ders yükünün dört fazlasıdır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Anadal genel not ortalaması 2,00 – 2,49 arasında olan öğrenciler için anadal programının azami ders yükünün üç fazlasıdır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Anadal ve yan dal programının ortak dersleri, ders yükü hesaplamasında tek ders olarak işlem görür."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m14",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Dersten çekilme",
+   "tam_metin": "(1) Öğrenciler kayıtlı oldukları derslerden aşağıda belirtilen kurallara göre çekilebilirler.\na) Aynı yarıyıl içinde yan dal ve anadal programlarından en çok birer dersten çekilme işlemi yapılabilir.\nb) Yan dal ve anadal programının ortak bir dersinden çekilme işlemi her iki program için uygulanır. Ortak dersler tek bir ders olarak değerlendirilir.\nc) Yan dal ve anadal programlarında kayıtlı olunan kredili toplam ders sayısı üç dersin altına düşmesi durumunda dersten çekilme izni verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler kayıtlı oldukları derslerden aşağıda belirtilen kurallara göre çekilebilirler.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Aynı yarıyıl içinde yan dal ve anadal programlarından en çok birer dersten çekilme işlemi yapılabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yan dal ve anadal programının ortak bir dersinden çekilme işlemi her iki program için uygulanır. Ortak dersler tek bir ders olarak değerlendirilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yan dal ve anadal programlarında kayıtlı olunan kredili toplam ders sayısı üç dersin altına düşmesi durumunda dersten çekilme izni verilmez."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m15",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Başarı ve mezuniyet koşulları",
+   "tam_metin": "(1) Yan dal programındaki başarı ve mezuniyet koşulları, Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliği’nin ilgili maddelerine göre belirlenir.\n(2) Yan dal programına devam edebilmesi için öğrencinin anadal programındaki not ortalamasının en az 4,00 üzerinden 1,00 olması şarttır. Bu şartı sağlayamayan öğrencinin yan dal programından kaydı silinir.\n(3) Yan dal programı öğrencileri sadece anadal programında başarı sıralamasına alınır.\n(4) Yan dal programını izleyen öğrencilere anadal programlarından mezun oldukları yarıyıl sonunda anadal programlarına ait lisans diplomaları verilir.\n(5) Yan dal programını tamamlayan öğrenciye, anadal programından mezuniyet hakkını elde etmeden yan dal programının sertifikası verilmez.\n(6) Anadal programından mezuniyet hakkını elde eden ve henüz yan dal programını bitiremeyen öğrencilere ilgili yönetim kurulu kararı ile en fazla iki yarıyıl ek süre tanınır. Bu süre sonunda yan dal programının derslerini başarı ile tamamlayamayan öğrencilerin programla ilişiği kesilir.\n(7) Öğrenciler ek süre boyunca yan dal yaptıkları bölüme ait öğrenci katkı payını, anadal programına kayıt yaptırdıkları tarih göz önüne alınarak ödemeye devam ederler. Yüksek Lisans programına kayıt oldukları takdirde, ayrıca yüksek lisans öğrenci katkı payını öderler. Bu öğrenciler hakkında karar almaya, öğrencinin izlediği yan dal programını veren fakülte yönetim kurulu yetkilidir.\n(8) Yan dal programı nedeniyle, öğrencinin anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez.\n(9) Yan dal programı için ayrı karne ve ayrı not çizelgesi düzenlenir. Yan dal not çizelgesinde yan dal programının tüm dersleri yer alır.\n(10) İki programa birden saydırılan dersler öğrencinin her iki programındaki not çizelgelerinde gösterilir.\n(11) Yan dal programını tamamlayan öğrenci, yan dal alanında lisans ve ön lisans diplomasıyla verilen hak ve yetkilerden yararlanamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yan dal programındaki başarı ve mezuniyet koşulları, Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliği’nin ilgili maddelerine göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yan dal programına devam edebilmesi için öğrencinin anadal programındaki not ortalamasının en az 4,00 üzerinden 1,00 olması şarttır. Bu şartı sağlayamayan öğrencinin yan dal programından kaydı silinir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yan dal programı öğrencileri sadece anadal programında başarı sıralamasına alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yan dal programını izleyen öğrencilere anadal programlarından mezun oldukları yarıyıl sonunda anadal programlarına ait lisans diplomaları verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yan dal programını tamamlayan öğrenciye, anadal programından mezuniyet hakkını elde etmeden yan dal programının sertifikası verilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Anadal programından mezuniyet hakkını elde eden ve henüz yan dal programını bitiremeyen öğrencilere ilgili yönetim kurulu kararı ile en fazla iki yarıyıl ek süre tanınır. Bu süre sonunda yan dal programının derslerini başarı ile tamamlayamayan öğrencilerin programla ilişiği kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrenciler ek süre boyunca yan dal yaptıkları bölüme ait öğrenci katkı payını, anadal programına kayıt yaptırdıkları tarih göz önüne alınarak ödemeye devam ederler. Yüksek Lisans programına kayıt oldukları takdirde, ayrıca yüksek lisans öğrenci katkı payını öderler. Bu öğrenciler hakkında karar almaya, öğrencinin izlediği yan dal programını veren fakülte yönetim kurulu yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yan dal programı nedeniyle, öğrencinin anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Yan dal programı için ayrı karne ve ayrı not çizelgesi düzenlenir. Yan dal not çizelgesinde yan dal programının tüm dersleri yer alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "İki programa birden saydırılan dersler öğrencinin her iki programındaki not çizelgelerinde gösterilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Yan dal programını tamamlayan öğrenci, yan dal alanında lisans ve ön lisans diplomasıyla verilen hak ve yetkilerden yararlanamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m16",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Programdan geçici veya sürekli ayrılma",
+   "tam_metin": "(1) Öğrenci yan dal programını kendi isteği ile bırakabilir.\n(2) Çift ana dal veya yan dal programına kayıtlı öğrenciler de başvuru koşullarını sağlamak koşulu ile başka çift ana dal veya yan dal programlarına başvurabilirler ve önceki programı bırakmak kaydı ile yeni bir programa geçebilirler.\n(3) Yan dal programındaki öğrenci, anadal programında \"Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana dal, Yan dal İle Kurumlararası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik\" ve Orta Doğu Teknik Üniversitesi “Önlisans ve Lisans Programları Yatay Geçiş Yönergesi” hükümlerine uygun koşulları sağlamadan yan dal programı izlediği bölümün anadal programına yatay geçiş yapamaz.\n(4) Anadal programında izinli sayılan öğrenci, otomatik olarak yan dal programında da izinli sayılır. Ancak anadal programından mezun olan ve yan dal programına devam eden öğrencilerden, lisansüstü programa kayıtlı olanların izin işlemlerinde her iki program birbirinden bağımsız değerlendirilir.\n(5) Yan dal programında dersin açılmaması veya ders çakışması gibi nedenlerle ders alamayacak olan öğrencilere yan dal programı veren bölümün önerisi ve yan dal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile yarıyıl izni verilebilir.\n(6) Yan dal programında, izin almadan üst üste iki yarıyıl kayıt yaptırmayan öğrenci, yan dal programına devam hakkını kaybeder ve programdan ilişiği kesilir. Bu durumdaki öğrenciler başvuru koşullarını sağladıkları takdirde yeniden yan dal programlarına başvurabilir.\n(7) Anadal programında genel not ortalaması 2.00'ın altına düşen öğrenci, anadal genel not ortalamasını 2.00’ın üzerine çıkarana kadar yan dal programından izinli sayılır.\n(8) Öğrenci yan dal programından ayrıldığında, başarısız olduğu yan dal programı derslerini tekrarlamak zorunda değildir.\n(9) Anadal programında azami süre nedeni ile intibaka uğrayan öğrencinin yan dal programı da intibak çerçevesinde değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci yan dal programını kendi isteği ile bırakabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çift ana dal veya yan dal programına kayıtlı öğrenciler de başvuru koşullarını sağlamak koşulu ile başka çift ana dal veya yan dal programlarına başvurabilirler ve önceki programı bırakmak kaydı ile yeni bir programa geçebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yan dal programındaki öğrenci, anadal programında \"Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana dal, Yan dal İle Kurumlararası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik\" ve Orta Doğu Teknik Üniversitesi “Önlisans ve Lisans Programları Yatay Geçiş Yönergesi” hükümlerine uygun koşulları sağlamadan yan dal programı izlediği bölümün anadal programına yatay geçiş yapamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Anadal programında izinli sayılan öğrenci, otomatik olarak yan dal programında da izinli sayılır. Ancak anadal programından mezun olan ve yan dal programına devam eden öğrencilerden, lisansüstü programa kayıtlı olanların izin işlemlerinde her iki program birbirinden bağımsız değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yan dal programında dersin açılmaması veya ders çakışması gibi nedenlerle ders alamayacak olan öğrencilere yan dal programı veren bölümün önerisi ve yan dal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile yarıyıl izni verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yan dal programında, izin almadan üst üste iki yarıyıl kayıt yaptırmayan öğrenci, yan dal programına devam hakkını kaybeder ve programdan ilişiği kesilir. Bu durumdaki öğrenciler başvuru koşullarını sağladıkları takdirde yeniden yan dal programlarına başvurabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Anadal programında genel not ortalaması 2.00'ın altına düşen öğrenci, anadal genel not ortalamasını 2.00’ın üzerine çıkarana kadar yan dal programından izinli sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Öğrenci yan dal programından ayrıldığında, başarısız olduğu yan dal programı derslerini tekrarlamak zorunda değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Anadal programında azami süre nedeni ile intibaka uğrayan öğrencinin yan dal programı da intibak çerçevesinde değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Koordinatörlük",
+   "tam_metin": "(1) Yan dal programı olan bölüm başkanlıkları, öğretim elemanları arasından bir yan dal programı koordinatörü atar.\n(2) Koordinatörün işlevleri aşağıda belirtilmiştir:\na) Yan dal programına kayıtlı olan öğrencilere akademik danışmanlık yapmak,\nb) Yan dal programının amacına uygun biçimde yürütülmesini sağlamak üzere öğrencilerin anadal lisans programı akademik danışmanları ile iletişim ve işbirliğinde bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yan dal programı olan bölüm başkanlıkları, öğretim elemanları arasından bir yan dal programı koordinatörü atar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Koordinatörün işlevleri aşağıda belirtilmiştir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yan dal programına kayıtlı olan öğrencilere akademik danışmanlık yapmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yan dal programının amacına uygun biçimde yürütülmesini sağlamak üzere öğrencilerin anadal lisans programı akademik danışmanları ile iletişim ve işbirliğinde bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m18",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Kuzey Kıbrıs Kampusu",
+   "tam_metin": "(1) Bu Yönergenin Kuzey Kıbrıs Kampusunda yürütülen yan dal programlarına uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin Kuzey Kıbrıs Kampusunda yürütülen yan dal programlarına uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_gm1",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Bu yönergenin 7. maddesinin 4-b bendinde belirtilen programa…",
+   "tam_metin": "(1) Bu yönergenin 7. maddesinin 4-b bendinde belirtilen programa başvuru için belirtilen azami süre sınırı, 2014-2015 Eğitim Öğretim Yılı II. döneminden itibaren yan dal başvurusu yapan öğrencilere uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin 7. maddesinin 4-b bendinde belirtilen programa başvuru için belirtilen azami süre sınırı, 2014-2015 Eğitim Öğretim Yılı II. döneminden itibaren yan dal başvurusu yapan öğrencilere uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosu tarafından 26/10/2023 tarihinde kabul edilmiştir ve 2023 - 2024 eğitim-öğretim yılı güz dönemi başından geçerli olmak üzere yayım tarihinden itibaren yürürlüğe girmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosu tarafından 26/10/2023 tarihinde kabul edilmiştir ve 2023 - 2024 eğitim-öğretim yılı güz dönemi başından geçerli olmak üzere yayım tarihinden itibaren yürürlüğe girmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yandal_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür. Açıklama: 1) Yönergenin 15. maddesinin 2. fıkrası Üniversite Senatosunun 26/10/2023 tarihli kararı ile değiştirilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür. Açıklama: 1) Yönergenin 15. maddesinin 2. fıkrası Üniversite Senatosunun 26/10/2023 tarihli kararı ile değiştirilmiştir.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

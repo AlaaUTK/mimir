@@ -1,0 +1,329 @@
+{
+ "mevzuat_id": "mevzuat:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal",
+ "ad": "OSTİM Teknik Üniversitesi Bağış Kabulü ile Öğrencilere Mali ve Sosyal Yardım Desteği Usul ve Esasları",
+ "kisa_ad": "Bağış Kabulü ile Öğrencilere Mali ve Sosyal Yardım Desteği Usul ve…",
+ "madde_prefix": "bagis_kabulu_ile_ogrencilere_mali_ve_sosyal",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "085 BAĞIŞ KABULÜ İLE ÖĞRENCİLERE MALİ VE SOSYAL YARDIM DESTEĞİ USUL VE ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Usul ve Esaslar, Ostim Teknik Üniversitesine gerçek ve tüzel kişiler tarafından yapılacak bağış ve yardımlar ile Üniversitemizde öğrenim görmekte olan öğrencilerden, gelir düzeyi düşüklüğü nedeni ile eğitimini sürdüremeyecek olanlara verilecek mali ve sosyal yardım desteğine ilişkin hususları belirlemek üzere hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, Ostim Teknik Üniversitesine gerçek ve tüzel kişiler tarafından yapılacak bağış ve yardımlar ile Üniversitemizde öğrenim görmekte olan öğrencilerden, gelir düzeyi düşüklüğü nedeni ile eğitimini sürdüremeyecek olanlara verilecek mali ve sosyal yardım desteğine ilişkin hususları belirlemek üzere hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Usul ve Esaslar, 2547 sayılı Yükseköğretim Kanunu, Ostim Teknik Üniversitesi Ana Yönetmeliği, Ostim Teknik Üniversitesi Burs ve İndirim Yönergesinin 7. ve 8. maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, 2547 sayılı Yükseköğretim Kanunu, Ostim Teknik Üniversitesi Ana Yönetmeliği, Ostim Teknik Üniversitesi Burs ve İndirim Yönergesinin 7. ve 8. maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda geçen;\na) Mali ve Sosyal Yardım Desteği Komisyonu: Rektör Yardımcısı, dekanlar, Meslek Yüksekokulu Müdürü, Genel Sekreter, ilgili Genel Sekreter Yardımcıları, Mali Hizmetler Daire Başkanı, Öğrenci İşleri Daire Başkanı, Hukuk Müşaviri ve Vakıf Temsilcisinden (Lüzumu halinde Psikolog, Rehberlik ve Psikolojik Danışman, akademik birimlerden temsilci davet edilir.) oluşan komisyonu,\nb) Eğitim Gönüllüsü: Üniversitemize aynî veya nakdî bağış yapan gerçek veya tüzel kişileri,\nc) Mütevelli Heyet: Ostim Teknik Üniversitesi Mütevelli Heyetini,\nç) Öğrenci: Ostim Teknik Üniversitesi ön lisans, lisans, lisansüstü programlarda öğrenim görmekte olan öğrencileri,\nd) Üniversite: Ostim Teknik Üniversitesini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Mali ve Sosyal Yardım Desteği Komisyonu: Rektör Yardımcısı, dekanlar, Meslek Yüksekokulu Müdürü, Genel Sekreter, ilgili Genel Sekreter Yardımcıları, Mali Hizmetler Daire Başkanı, Öğrenci İşleri Daire Başkanı, Hukuk Müşaviri ve Vakıf Temsilcisinden (Lüzumu halinde Psikolog, Rehberlik ve Psikolojik Danışman, akademik birimlerden temsilci davet edilir.) oluşan komisyonu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitim Gönüllüsü: Üniversitemize aynî veya nakdî bağış yapan gerçek veya tüzel kişileri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mütevelli Heyet: Ostim Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci: Ostim Teknik Üniversitesi ön lisans, lisans, lisansüstü programlarda öğrenim görmekte olan öğrencileri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: Ostim Teknik Üniversitesini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Gerçek ve tüzel kişiler tarafından yapılan bağış ve yardımlar",
+   "tam_metin": "(1) Gerçek ve tüzel kişiler tarafından Üniversitemize yapılan aynî veya nakdî bağış ve yardımlar; 2547 sayılı Yükseköğretim Kanunun 56. maddesi ile ek 6. ve 7. maddeleri ve 1 Seri Nolu Kurumlar Vergisi Genel Tebliğinin 10.3.2.6. maddesi uyarınca yıllık beyanname ile bildirilecek gelirden ve kurum kazancından indirim konusu yapılabilecektir.\n(2) Eğitim gönüllüleri tarafından bağışlar koşullu (öğrenim ücreti, eğitim, yurt, sosyal yardım desteği vb.) olarak da yapılabilecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Gerçek ve tüzel kişiler tarafından Üniversitemize yapılan aynî veya nakdî bağış ve yardımlar; 2547 sayılı Yükseköğretim Kanunun 56. maddesi ile ek 6. ve 7. maddeleri ve 1 Seri Nolu Kurumlar Vergisi Genel Tebliğinin 10.3.2.6. maddesi uyarınca yıllık beyanname ile bildirilecek gelirden ve kurum kazancından indirim konusu yapılabilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim gönüllüleri tarafından bağışlar koşullu (öğrenim ücreti, eğitim, yurt, sosyal yardım desteği vb.) olarak da yapılabilecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bağışların kullanım amaçları",
+   "tam_metin": "(1) Eğitim gönülleri tarafından yapılan bağışlar; şehit yakını, gazi ve gazi yakını, engelli, gelir düzeyinin düşüklüğü nedeniyle öğrenim ücretini ödeyemeyecek durumda olan veya ödese bile öğrenimini sürdüremeyecek durumda olan ihtiyaç sahibi öğrencilere sosyal yardımlar yapılması için eğitim-öğretim faaliyetlerimizde kullanılacaktır.\n(2) Öğrencilerimize yapılan mali ve sosyal yardımlar karşılıksızdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Eğitim gönülleri tarafından yapılan bağışlar; şehit yakını, gazi ve gazi yakını, engelli, gelir düzeyinin düşüklüğü nedeniyle öğrenim ücretini ödeyemeyecek durumda olan veya ödese bile öğrenimini sürdüremeyecek durumda olan ihtiyaç sahibi öğrencilere sosyal yardımlar yapılması için eğitim-öğretim faaliyetlerimizde kullanılacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencilerimize yapılan mali ve sosyal yardımlar karşılıksızdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Mali ve sosyal yardım desteği başvuru koşulları",
+   "tam_metin": "(1) Üniversitemiz öğrencilerinden;\na) Programın normal öğrenim süresini tamamlamamış olmak.\nb) Disiplin cezası almamış olmak.\nc) Başka bir yerden burs almamak.\nç) Gelir düzeyinin düşüklüğü nedeniyle öğrenim ücretini ödeyemeyecek veya ödese bile öğrenimini sürdüremeyecek durumda olduğunu beyan etmek. (Ek 1-Başvuru ve beyan formu)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitemiz öğrencilerinden;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Programın normal öğrenim süresini tamamlamamış olmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Disiplin cezası almamış olmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Başka bir yerden burs almamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Gelir düzeyinin düşüklüğü nedeniyle öğrenim ücretini ödeyemeyecek veya ödese bile öğrenimini sürdüremeyecek durumda olduğunu beyan etmek. (Ek 1-Başvuru ve beyan formu)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Mali ve sosyal yardım desteği türleri",
+   "tam_metin": "(1) Burs, indirim ve mali yardım türleri;\na) Burs: Öğrenim ücretinin tamamı karşılanır.\nb) İndirim: Öğrenim ücretinden belirli tutarda indirim yapılır.\nc) Mali Yardım: Nakdi yapılan yardımdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Burs, indirim ve mali yardım türleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Burs: Öğrenim ücretinin tamamı karşılanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İndirim: Öğrenim ücretinden belirli tutarda indirim yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mali Yardım: Nakdi yapılan yardımdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Burs, indirim, mali ve sosyal yardım desteği kapsamı ve süresi",
+   "tam_metin": "(1) Mali destekler dönem/akademik yıl veya programın normal öğrenim süresince verilebilir.\n(2) Mali ve sosyal yardımı sadece ön lisans ve lisans öğrencilerine verilir.\n(3) Öğrencilerin bu usul ve esas kapsamında aldıkları mali ve sosyal yardımlar;\na) Kayıtlı oldukları programın normal öğrenim süresini ve zorunlu yabancı dil hazırlık sınıfını kapsar.\nb) Zorunlu olmayan yaz okulunda ders almak isteyenleri kapsamaz.\nc) Disiplin cezası alanlar için sonlandırılır.\nç) Diğer yükseköğretim kurumlarına yatay geçiş yapanlar için sonlandırılır.\nd) Kayıtlı olduğu herhangi bir dersten devamsızlık yaparak dersten kalanların sonlandırılır.\n(4) Burs ve indirimler; haklı mazerete dayanan kayıt dondurma işlemlerinde (Mücbir sebeplerle veya sağlık, doğum izni, askerlik gibi zorunlu hallerin belgelendirilmesi şartıyla) kayıt dondurulan süreyi kapsar. Bu süre zarfında mali destek ödemesi yapılmaz.\n(5) Ostim Teknik Üniversitesi Burs ve İndirim Yönergesi uyarınca kazanılmış olan haklar saklıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mali destekler dönem/akademik yıl veya programın normal öğrenim süresince verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mali ve sosyal yardımı sadece ön lisans ve lisans öğrencilerine verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencilerin bu usul ve esas kapsamında aldıkları mali ve sosyal yardımlar;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kayıtlı oldukları programın normal öğrenim süresini ve zorunlu yabancı dil hazırlık sınıfını kapsar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Zorunlu olmayan yaz okulunda ders almak isteyenleri kapsamaz."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Disiplin cezası alanlar için sonlandırılır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Diğer yükseköğretim kurumlarına yatay geçiş yapanlar için sonlandırılır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kayıtlı olduğu herhangi bir dersten devamsızlık yaparak dersten kalanların sonlandırılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Burs ve indirimler; haklı mazerete dayanan kayıt dondurma işlemlerinde (Mücbir sebeplerle veya sağlık, doğum izni, askerlik gibi zorunlu hallerin belgelendirilmesi şartıyla) kayıt dondurulan süreyi kapsar. Bu süre zarfında mali destek ödemesi yapılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ostim Teknik Üniversitesi Burs ve İndirim Yönergesi uyarınca kazanılmış olan haklar saklıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Mali ve sosyal yardım desteği uygulaması",
+   "tam_metin": "(1) Burs, indirim, mali ve sosyal yardım desteği için başvurular ilgili eğitim-öğretim döneminde akademik takvimde belirtilen kayıt tarihlerinin veya ders ekleme- bırakma haftasının son gününe kadar yapılır. Bu sürelerden sonra yapılan başvurular koşulların sağlanması halinde takip eden eğitim-öğretim dönemi başında uygulanabilir. Başvuru şekli ve esasları Öğrenci İşleri Daire Başkanlığınca duyurulur.\n(2) Komisyon, yardımdan faydalanacak öğrencileri ve mali ve sosyal yardım miktarını belirler.\n(3) Yardımlar akademik yılı kapsar. Ödemeler belirlenen tarihten itibaren yapılır. Geriye dönük ödeme yapılmaz. Yardım alan öğrenciler bir sonraki yıl yeniden başvurabilir.\n(4) Başvurular OSTİM Teknik Üniversitesi resmi İnternet sitesi üzerinde belirlenen tarih aralığında yapılır. Bu tarihten sonra yapılan başvurular değerlendirmeye alınmaz.\n(5) Başvurular sistem tarafından yazılımla ön değerlendirme yapılır. Ön değerlendirme sonucunda elenen öğrenciler komisyon tarafından değerlendirmeye alınmaz.\n(6) Ön değerlendirmeyi geçen öğrencilerin başvuruları bağlı olduğu dekanlık/müdürlük tarafından değerlendirilir. Değerlendirmeler, puan cetveli, belgeler senetle Öğrenci İşleri Daire Başkanlığına teslim edilir.\n(7) Değerlendirmeler belge üzerinden yapılır. Eksik ve yanlış belgeler değerlendirmeye alınmaz, kıstas olarak değerlendirilmez.\n(8) Komisyon değerlendirmelerini yaparak her bir öğrenci için mali ve sosyal yardım miktarını belirleyerek tutanak altına alır, ilgili birimlere gönderir.\n(9) Komisyon gerek gördüğünde öğrenciden belge isteyebilir, ilgili yerlerle yazışabilir.\n(10) Eksik ve yanlış beyanda bulunduğu anlaşılanları yardımları kesilir ya da kıstaslardan düşürülerek yeniden puanlanır.\n(11) Komisyonun sekreterya vazifesi Öğrenci İşleri Daire Başkanlığınca yürütülür.\n(12) Mali ve sosyal yardıma müracaat eden uluslararası öğrencilerin durumu, komisyonca eğitime devam etmesi yönünde olumlu görüş olması durumunda Mütevelli Heyet’e arz edilir.\n(13) Yardımdan yararlanacak öğrenciler; Mali ve Sosyal Yardım Desteği Komisyonun teklifi, Üniversite Yönetim Kurulunun olumlu görüşü üzerine, Mütevelli Heyet Başkanının onayı ile belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Burs, indirim, mali ve sosyal yardım desteği için başvurular ilgili eğitim-öğretim döneminde akademik takvimde belirtilen kayıt tarihlerinin veya ders ekleme- bırakma haftasının son gününe kadar yapılır. Bu sürelerden sonra yapılan başvurular koşulların sağlanması halinde takip eden eğitim-öğretim dönemi başında uygulanabilir. Başvuru şekli ve esasları Öğrenci İşleri Daire Başkanlığınca duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Komisyon, yardımdan faydalanacak öğrencileri ve mali ve sosyal yardım miktarını belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yardımlar akademik yılı kapsar. Ödemeler belirlenen tarihten itibaren yapılır. Geriye dönük ödeme yapılmaz. Yardım alan öğrenciler bir sonraki yıl yeniden başvurabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Başvurular OSTİM Teknik Üniversitesi resmi İnternet sitesi üzerinde belirlenen tarih aralığında yapılır. Bu tarihten sonra yapılan başvurular değerlendirmeye alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Başvurular sistem tarafından yazılımla ön değerlendirme yapılır. Ön değerlendirme sonucunda elenen öğrenciler komisyon tarafından değerlendirmeye alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Ön değerlendirmeyi geçen öğrencilerin başvuruları bağlı olduğu dekanlık/müdürlük tarafından değerlendirilir. Değerlendirmeler, puan cetveli, belgeler senetle Öğrenci İşleri Daire Başkanlığına teslim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Değerlendirmeler belge üzerinden yapılır. Eksik ve yanlış belgeler değerlendirmeye alınmaz, kıstas olarak değerlendirilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Komisyon değerlendirmelerini yaparak her bir öğrenci için mali ve sosyal yardım miktarını belirleyerek tutanak altına alır, ilgili birimlere gönderir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Komisyon gerek gördüğünde öğrenciden belge isteyebilir, ilgili yerlerle yazışabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Eksik ve yanlış beyanda bulunduğu anlaşılanları yardımları kesilir ya da kıstaslardan düşürülerek yeniden puanlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Komisyonun sekreterya vazifesi Öğrenci İşleri Daire Başkanlığınca yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Mali ve sosyal yardıma müracaat eden uluslararası öğrencilerin durumu, komisyonca eğitime devam etmesi yönünde olumlu görüş olması durumunda Mütevelli Heyet’e arz edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Yardımdan yararlanacak öğrenciler; Mali ve Sosyal Yardım Desteği Komisyonun teklifi, Üniversite Yönetim Kurulunun olumlu görüşü üzerine, Mütevelli Heyet Başkanının onayı ile belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar Mütevelli Heyetin onayından sonra 01 Nisan 2025 tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar Mütevelli Heyetin onayından sonra 01 Nisan 2025 tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "Başvuruda istenen bilgiler",
+   "tam_metin": "ÖĞRENCİ VE YAKINLARINA AİT BİLGİLER\n1. Öğrencinin Okul Bilgileri (Fakülte/Enstitü/Yüksekokulu, Bölüm / Program Adı, Öğrenci No,\nPrograma Kayıt Türü: YKS-DGS-YATAY GEÇİŞ (Burslu, İndirimli, Ücretli) -YURTDIŞINDAN\nÖĞRENCİ KABUL KONT.), Programa kayıt tarihi, Zorunlu hazırlık öğrenimi görüp görmediği (Evet\nveya Hayır), Genel not ortalaması, Yıllık öğrenim ücreti (YKS, DGS, YU vd. indirim oranları\nuygulandıktan sonraki ödemesi gereken öğrenim ücreti), Disiplin cezası alıp almadığı, v.d.)\n2. Öğrencinin Nüfus Bilgileri (Adı Soyadı, T.C. Kimlik No / YU No, Nüfus Cüzdanı / Kimlik\nKartı Seri No, Baba Adı, Anne Adı, Doğum Yeri, Doğum Tarihi, Cinsiyeti, Medeni Durumu, GSM, E-\nposta, İkametgah Adresi, v.d.)\n3. Ebeveyn öğrenim durumu (Okur / Yazar değil, İlköğretim, Lise, Ön lisans, Lisans,\nLisansüstü)\n4. Ebeveyn Durumu (Sağ, Ölü, Öz, Üvey, Boşanmış / Ayrı, Ebeveyn boşanmış/ayrı ise\nöğrenci kiminle yaşıyor v.d.)\nGELİRLER\n5. Emekli Aile Bireyleri (T.C. Kimlik Nu/ YU No, Adı Soyadı, Mesleği/İşi, Emekli\nKurum/Birim, Aylık geliri v.d.)\n6. Çalışan Aile Bireyleri ((T.C. Kimlik Nu/ YU No, Adı Soyadı, Mesleği/İşi, Emekli\nKurum/Birim, Aylık geliri v.d.)\n7. Öğrencinin Çalışma Durumu (İşi, Çalıştığı Yer, Aylık geliri v.d.)\n8. Ailenin Sahip Olduğu Taşınmaz Mal Durumu (Taşınmaz, Adresi, Rayiç Bedeli, Kiraya\nverilmiş ise aylık kira getirisi v.d.)\n9. Ailenin Sahip Olduğu Taşınır Mal Durumu (Türü, Markası, Modeli, Rayiç Bedeli,\nKiraya verilmiş ise aylık kira getirisi v.d.)\n10.  Öğrencinin ve Kardeşlerinin Burs Bilgileri (T.C. Kimlik Nu/ YU No, Adı Soyadı, Burs\naldığı yer, Bursun türü/adı, Aylık ödenen miktar v.d.)\nGİDERLER\n11.  Öğrenci Dışında Okuyan Kardeş(ler) (Kardeş sayısı, okuyan kardeş ve okul bilgileri,\n(T.C. Kimlik Nu/YU No, Adı Soyadı, Okulu/Üniversitesi, Özel okulda okuyanlar için Okul\nücreti, Aylık gideri v.d.)\n12.  Öğrenci İkametgah Durumu (Aile /Kendi evi, Akraba yanında, Kirada, Özel Yurtta,\nDevlet Yurdunda, Diğer) ve Aylık ücret/Kira bedeli verilen mülkün bilgileri (İkamet Adresi\nİkamet Ettiği Mülkün Sahibi, Aylık Ücret/Kira bedeli v.d.)\n13.  Ailenin İkamet Durumu (Kendi evi, Lojman, Kira, Diğer) ve Aylık ücret/Kira bedeli\nverilen mülkün bilgileri (İkamet Adresi İkamet Ettiği Mülkün Sahibi, Aylık Ücret/Kira bedeli\nv.d.)\nKomisyon tarafından istenen bilgi ve belgeler belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "ÖĞRENCİ VE YAKINLARINA AİT BİLGİLER\n1. Öğrencinin Okul Bilgileri (Fakülte/Enstitü/Yüksekokulu, Bölüm / Program Adı, Öğrenci No,\nPrograma Kayıt Türü: YKS-DGS-YATAY GEÇİŞ (Burslu, İndirimli, Ücretli) -YURTDIŞINDAN\nÖĞRENCİ KABUL KONT.), Programa kayıt tarihi, Zorunlu hazırlık öğrenimi görüp görmediği (Evet\nveya Hayır), Genel not ortalaması, Yıllık öğrenim ücreti (YKS, DGS, YU vd. indirim oranları\nuygulandıktan sonraki ödemesi gereken öğrenim ücreti), Disiplin cezası alıp almadığı, v.d.)\n2. Öğrencinin Nüfus Bilgileri (Adı Soyadı, T.C. Kimlik No / YU No, Nüfus Cüzdanı / Kimlik\nKartı Seri No, Baba Adı, Anne Adı, Doğum Yeri, Doğum Tarihi, Cinsiyeti, Medeni Durumu, GSM, E-\nposta, İkametgah Adresi, v.d.)\n3. Ebeveyn öğrenim durumu (Okur / Yazar değil, İlköğretim, Lise, Ön lisans, Lisans,\nLisansüstü)\n4. Ebeveyn Durumu (Sağ, Ölü, Öz, Üvey, Boşanmış / Ayrı, Ebeveyn boşanmış/ayrı ise\nöğrenci kiminle yaşıyor v.d.)\nGELİRLER\n5. Emekli Aile Bireyleri (T.C. Kimlik Nu/ YU No, Adı Soyadı, Mesleği/İşi, Emekli\nKurum/Birim, Aylık geliri v.d.)\n6. Çalışan Aile Bireyleri ((T.C. Kimlik Nu/ YU No, Adı Soyadı, Mesleği/İşi, Emekli\nKurum/Birim, Aylık geliri v.d.)\n7. Öğrencinin Çalışma Durumu (İşi, Çalıştığı Yer, Aylık geliri v.d.)\n8. Ailenin Sahip Olduğu Taşınmaz Mal Durumu (Taşınmaz, Adresi, Rayiç Bedeli, Kiraya\nverilmiş ise aylık kira getirisi v.d.)\n9. Ailenin Sahip Olduğu Taşınır Mal Durumu (Türü, Markası, Modeli, Rayiç Bedeli,\nKiraya verilmiş ise aylık kira getirisi v.d.)\n10.  Öğrencinin ve Kardeşlerinin Burs Bilgileri (T.C. Kimlik Nu/ YU No, Adı Soyadı, Burs\naldığı yer, Bursun türü/adı, Aylık ödenen miktar v.d.)\nGİDERLER\n11.  Öğrenci Dışında Okuyan Kardeş(ler) (Kardeş sayısı, okuyan kardeş ve okul bilgileri,\n(T.C. Kimlik Nu/YU No, Adı Soyadı, Okulu/Üniversitesi, Özel okulda okuyanlar için Okul\nücreti, Aylık gideri v.d.)\n12.  Öğrenci İkametgah Durumu (Aile /Kendi evi, Akraba yanında, Kirada, Özel Yurtta,\nDevlet Yurdunda, Diğer) ve Aylık ücret/Kira bedeli verilen mülkün bilgileri (İkamet Adresi\nİkamet Ettiği Mülkün Sahibi, Aylık Ücret/Kira bedeli v.d.)\n13.  Ailenin İkamet Durumu (Kendi evi, Lojman, Kira, Diğer) ve Aylık ücret/Kira bedeli\nverilen mülkün bilgileri (İkamet Adresi İkamet Ettiği Mülkün Sahibi, Aylık Ücret/Kira bedeli\nv.d.)\nKomisyon tarafından istenen bilgi ve belgeler belirlenir.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

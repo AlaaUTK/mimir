@@ -1,0 +1,55 @@
+{
+ "mevzuat_id": "mevzuat:kanun_2918",
+ "ad": "2918 sayılı Karayolları Trafik Kanunu",
+ "kisa_ad": "2918 s. Karayolları Trafik Kanunu",
+ "madde_prefix": "kanun_2918",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "2918 Karayolları Trafik Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_2918_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı, karayollarında, can ve mal güvenliği yönünden trafik düzenini sağlamak ve trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı, karayollarında, can ve mal güvenliği yönünden trafik düzenini sağlamak ve trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2918_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun, trafikle ilgili kuralları, şartları, hak ve yükümlülükleri, bunların uygulanmasını ve denetlenmesini, ilgili kuruluşları ve bunların görev, yetki ve sorumluluk, çalışma usulleri ile diğer hükümleri kapsar.\n(2) Bu Kanun, karayollarında uygulanır. Ancak aksine bir hüküm yoksa;\na) Karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile,\nb) Erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, Bu Kanun hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun, trafikle ilgili kuralları, şartları, hak ve yükümlülükleri, bunların uygulanmasını ve denetlenmesini, ilgili kuruluşları ve bunların görev, yetki ve sorumluluk, çalışma usulleri ile diğer hükümleri kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Kanun, karayollarında uygulanır. Ancak aksine bir hüküm yoksa;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, Bu Kanun hükümleri uygulanır."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "mevzuat_id": "mevzuat:merkez_girisimcilik_yonetmeligi",
+ "ad": "ODTÜ Girişimcilik Araştırma ve Uygulama Merkezi (GİMER) Yönetmeliği",
+ "kisa_ad": "Girişimcilik Araştırma ve Uygulama Merkezi (GİMER) Yönetmeliği",
+ "madde_prefix": "merkez_girisimcilik_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2003-08-19",
+ "kaynak_dosya": "016 GİRİŞİMCİLİK ARAŞTIRMA VE UYGULAMA MERKEZİ (GİMER) YÖNETMELİĞİ (RG 19.08.2003).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Kuruluş ve Tanım",
+   "tam_metin": "(1) Bu Yönetmelikle 2547 sayılı Kanunun 7/d-2 maddesine dayanılarak \"Orta Doğu Teknik Üniversitesi Girişimcilik Araştırma ve Uygulama Merkezi\" (GİMER) kurulmuştur. Bu Yönetmelikte, Orta Doğu Teknik Üniversitesi \"Üniversite\", Girişimcilik Araştırma ve Uygulama Merkezi \"Merkez\" olarak anılacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikle 2547 sayılı Kanunun 7/d-2 maddesine dayanılarak \"Orta Doğu Teknik Üniversitesi Girişimcilik Araştırma ve Uygulama Merkezi\" (GİMER) kurulmuştur. Bu Yönetmelikte, Orta Doğu Teknik Üniversitesi \"Üniversite\", Girişimcilik Araştırma ve Uygulama Merkezi \"Merkez\" olarak anılacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Merkezin amacı, üniversite öğrencisinin yaratıcı, yenilikçi ve projelerini hayata geçirebilen girişimci niteliğe ve beceriye sahip olarak yetişmesini ve mezun olmasını, kendi işini kuran mezunlarımızın istihdam yaratan, üretim yapan bireyler olarak Türk ekonomisine ciddi katkılarda bulunmalarını, kendi işini kurmayı düşünmeyen öğrencilerin de girişimciliği bir yaşam tarzı olarak benimsemelerini sağlamaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amacı, üniversite öğrencisinin yaratıcı, yenilikçi ve projelerini hayata geçirebilen girişimci niteliğe ve beceriye sahip olarak yetişmesini ve mezun olmasını, kendi işini kuran mezunlarımızın istihdam yaratan, üretim yapan bireyler olarak Türk ekonomisine ciddi katkılarda bulunmalarını, kendi işini kurmayı düşünmeyen öğrencilerin de girişimciliği bir yaşam tarzı olarak benimsemelerini sağlamaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Çalışma Alanı",
+   "tam_metin": "(1) Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yürütür:\na) Merkez tarafından açılacak kurs, sertifika programları, proje yarışması gibi etkinliklerle öğrencileri kendi işini kurmaya özendirmek ve bunun yollarını öğretmek,\nb) Amaçlar doğrultusunda Üniversiteye uygun bir eğitim ve uygulama programı tasarlamak veya mevcut programlarda çağdaş değişimlere yönelik gerekli yenilikleri Rektörlüğe önermek,\nc) Başta Tekmer ve Teknokent'te yeralan kuruluşlar olmak üzere, girişimci şirketlerin deneyimlerini öğrencilere aktaracak konferans, seminer ve örnek olay gibi etkinlikler düzenlemek,\nd) Girişimcilik konularında üniversitemizin çeşitli fakültelerinde ilgili kurum ve kuruluşlar ile ortak araştırmalar yapılmasını sağlamak, teşvik etmek ve koordine etmek,\ne) Ulusal ve uluslararası kuruluşlar ile iletişim kurarak girişimciliği geliştirmek, yabancı uzman davet etmek ve öğretim üyesi yetiştirmek amacıyla kaynak bulmak,\nf) Ulusal ve uluslararası kuruluşlarla işbirliği yapılarak öğrenci, mensup ve mezunlarımızı proje sağlama, geliştirme ve gerçekleştirme aşamalarında destek sağlamak,\ng) Kamu ve özel kuruluşlara danışmanlık hizmeti vermek,\nh) Girişimcilik ile ilgili ulusal ve uluslararası araştırma projelerinde yer almak ve bilimsel yayın yapmak,\ni) Faaliyet alanlarını ilgilendiren konularda toplumu bilgilendirecek etkinlikler gerçekleştirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yürütür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez tarafından açılacak kurs, sertifika programları, proje yarışması gibi etkinliklerle öğrencileri kendi işini kurmaya özendirmek ve bunun yollarını öğretmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Amaçlar doğrultusunda Üniversiteye uygun bir eğitim ve uygulama programı tasarlamak veya mevcut programlarda çağdaş değişimlere yönelik gerekli yenilikleri Rektörlüğe önermek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Başta Tekmer ve Teknokent'te yeralan kuruluşlar olmak üzere, girişimci şirketlerin deneyimlerini öğrencilere aktaracak konferans, seminer ve örnek olay gibi etkinlikler düzenlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Girişimcilik konularında üniversitemizin çeşitli fakültelerinde ilgili kurum ve kuruluşlar ile ortak araştırmalar yapılmasını sağlamak, teşvik etmek ve koordine etmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ulusal ve uluslararası kuruluşlar ile iletişim kurarak girişimciliği geliştirmek, yabancı uzman davet etmek ve öğretim üyesi yetiştirmek amacıyla kaynak bulmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Ulusal ve uluslararası kuruluşlarla işbirliği yapılarak öğrenci, mensup ve mezunlarımızı proje sağlama, geliştirme ve gerçekleştirme aşamalarında destek sağlamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kamu ve özel kuruluşlara danışmanlık hizmeti vermek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Girişimcilik ile ilgili ulusal ve uluslararası araştırma projelerinde yer almak ve bilimsel yayın yapmak,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Faaliyet alanlarını ilgilendiren konularda toplumu bilgilendirecek etkinlikler gerçekleştirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Örgütleme ve Yönetim",
+   "tam_metin": "(1) Merkezin Organları şunlardır:\na) Müdür\nb) Yönetim Kurulu\nc) Danışma Kurulu",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin Organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Merkezin amaçları konusunda araştırma, uygulama ve eğitim deneyimi bulunan Üniversite öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir. Süresi biten Müdür yeniden görevlendirilebilir.\n(2) Müdür öğretim üyeleri arasından bir kişiyi Müdür Yardımcısı olarak seçer. Müdür görevi başında olmadığı zaman yardımcısını vekil bırakır. Göreve vekalet dört aydan fazla sürerse, yerine kalan süreyi tamamlamak üzere yeni bir müdür görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Merkezin amaçları konusunda araştırma, uygulama ve eğitim deneyimi bulunan Üniversite öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir. Süresi biten Müdür yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdür öğretim üyeleri arasından bir kişiyi Müdür Yardımcısı olarak seçer. Müdür görevi başında olmadığı zaman yardımcısını vekil bırakır. Göreve vekalet dört aydan fazla sürerse, yerine kalan süreyi tamamlamak üzere yeni bir müdür görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Müdürün Görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Yönetim ve Danışma Kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek,\nb) Merkezin, Merkeze bağlı birimlerin ve idari personelin düzenli ve etkin çalışmasını sağlamak,\nc) Her faaliyet dönemi sonunda, Merkezin yıllık çalışma raporunu, bir sonraki çalışma programı taslağını hazırlamak ve Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim ve Danışma Kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkezin, Merkeze bağlı birimlerin ve idari personelin düzenli ve etkin çalışmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Her faaliyet dönemi sonunda, Merkezin yıllık çalışma raporunu, bir sonraki çalışma programı taslağını hazırlamak ve Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu, Müdür ve dört üyeden oluşur. Yönetim Kurulu üyelerini, Rektör ilgili birimlerin görüşlerini alarak Merkez amaçları konusunda araştırma, uygulama ve eğitim deneyimi bulunan öğretim üyeleri arasından atar.\n(2) Yönetim Kurulunun görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine yeni bir üye atanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Müdür ve dört üyeden oluşur. Yönetim Kurulu üyelerini, Rektör ilgili birimlerin görüşlerini alarak Merkez amaçları konusunda araştırma, uygulama ve eğitim deneyimi bulunan öğretim üyeleri arasından atar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulunun görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine yeni bir üye atanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yönetim Kurulunun Görevleri",
+   "tam_metin": "(1) Yönetim Kurulu, Müdürün çağrısı üzerine en az üç ayda bir defa (üyelerin salt çoğunluğu ile) toplanarak aşağıdaki görevleri yürütmekle yükümlüdür:\na) Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,\nb) Müdürün hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kurulu'na sunmak,\nc) Müdürün ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,\nd) Yurt içi ve yurt dışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Müdürün çağrısı üzerine en az üç ayda bir defa (üyelerin salt çoğunluğu ile) toplanarak aşağıdaki görevleri yürütmekle yükümlüdür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdürün hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kurulu'na sunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müdürün ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurt içi ve yurt dışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Danışma Kurulu ve Görevleri",
+   "tam_metin": "(1) Danışma Kurulu, gerek görüldüğü takdirde Yönetim Kurulunca önerilen ve Rektör tarafından onaylanan, Merkez amacı doğrultusunda çalışma yapan kişi ve kurum temsilcilerinden oluşur.\n(2) Danışma Kurulu üyelerinin süresi iki yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir. Merkez Müdürü, Danışma kurulunun başkanı olarak gerekli gördüğü zamanlarda kurulu toplantıya çağırır, toplantılarda çoğunluk aranmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, gerek görüldüğü takdirde Yönetim Kurulunca önerilen ve Rektör tarafından onaylanan, Merkez amacı doğrultusunda çalışma yapan kişi ve kurum temsilcilerinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Danışma Kurulu üyelerinin süresi iki yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir. Merkez Müdürü, Danışma kurulunun başkanı olarak gerekli gördüğü zamanlarda kurulu toplantıya çağırır, toplantılarda çoğunluk aranmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_girisimcilik_yonetmeligi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "mevzuat_id": "mevzuat:kanun_4734",
+ "ad": "4734 sayılı Kamu İhale Kanunu",
+ "kisa_ad": "4734 s. Kamu İhale Kanunu",
+ "madde_prefix": "kanun_4734",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "4734 Kamu İhale Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_4734_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Uygulama İlkeleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı, kamu hukukuna tâbi olan veya kamunun denetimi altında bulunan veyahut kamu kaynağı kullanan kamu kurum ve kuruluşlarının yapacakları ihalelerde uygulanacak esas ve usulleri belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı, kamu hukukuna tâbi olan veya kamunun denetimi altında bulunan veyahut kamu kaynağı kullanan kamu kurum ve kuruluşlarının yapacakları ihalelerde uygulanacak esas ve usulleri belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4734_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Uygulama İlkeleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Aşağıda belirtilen idarelerin kullanımında bulunan her türlü kaynaktan karşılanan mal veya hizmet alımları ile yapım işlerinin ihaleleri bu Kanun hükümlerine göre yürütülür:\na) (Değişik: 1/6/2007-5680/1 md.) Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idareler, il özel idareleri ve belediyeler ile bunlara bağlı; döner sermayeli kuruluşlar, birlikler (meslekî kuruluş şeklinde faaliyet gösterenler ile bunların üst kuruluşları hariç), tüzel kişiler.\nb) (Değişik: 30/7/2003-4964/1 md.) Kamu iktisadi kuruluşları ile iktisadi devlet teşekküllerinden oluşan kamu iktisadi teşebbüsleri.\nc) (Değişik: 30/7/2003-4964/1 md.) Sosyal güvenlik kuruluşları, fonlar, özel kanunlarla veya Cumhurbaşkanlığı Kararnameleriyle kurulmuş ve kendilerine kamu görevi verilmiş tüzel kişiliğe sahip kuruluşlar (meslekî kuruluşlar ve vakıf yüksek öğretim kurumları hariç) ile bağımsız bütçeli kuruluşlar.\nd) (Değişik: 12/6/2002-4761/10 md.) (a), (b) ve (c) bentlerinde belirtilenlerin doğrudan veya dolaylı olarak birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip bulundukları her çeşit kuruluş, müessese, birlik, işletme ve şirketler.\ne) (Değişik: 13/2/2011-6111/176 md.) 4603 sayılı Kanun kapsamındaki bankalar ile bu bankaların doğrudan veya dolaylı olarak birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip bulundukları şirketlerin yapım ihaleleri.\n(2) (Değişik ikinci fıkra: 13/2/2011-6111/176 md.) Ancak, Tasarruf Mevduatı Sigorta Fonu ve bu Fonun hisselerine kısmen ya da tamamen sahip olduğu bankalar, 4603 sayılı Kanun kapsamındaki bankalar ve bu bankaların doğrudan veya dolaylı olarak birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip bulundukları şirketler ( (e) bendinde belirtilen yapım ihaleleri hariç) 4603 sayılı Kanun kapsamındaki bankaların 2499 sayılı Sermaye Piyasası Kanununa tabi gayrimenkul yatırım ortaklıkları ile enerji, su, ulaştırma ve telekomünikasyon sektörlerinde faaliyet gösteren teşebbüs, işletme ve şirketler bu Kanun kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıda belirtilen idarelerin kullanımında bulunan her türlü kaynaktan karşılanan mal veya hizmet alımları ile yapım işlerinin ihaleleri bu Kanun hükümlerine göre yürütülür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "(Değişik: 1/6/2007-5680/1 md.) Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idareler, il özel idareleri ve belediyeler ile bunlara bağlı; döner sermayeli kuruluşlar, birlikler (meslekî kuruluş şeklinde faaliyet gösterenler ile bunların üst kuruluşları hariç), tüzel kişiler."
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik: 30/7/2003-4964/1 md.) Kamu iktisadi kuruluşları ile iktisadi devlet teşekküllerinden oluşan kamu iktisadi teşebbüsleri."
+      },
+      {
+       "bent_no": "c",
+       "metin": "(Değişik: 30/7/2003-4964/1 md.) Sosyal güvenlik kuruluşları, fonlar, özel kanunlarla veya Cumhurbaşkanlığı Kararnameleriyle kurulmuş ve kendilerine kamu görevi verilmiş tüzel kişiliğe sahip kuruluşlar (meslekî kuruluşlar ve vakıf yüksek öğretim kurumları hariç) ile bağımsız bütçeli kuruluşlar."
+      },
+      {
+       "bent_no": "d",
+       "metin": "(Değişik: 12/6/2002-4761/10 md.) (a), (b) ve (c) bentlerinde belirtilenlerin doğrudan veya dolaylı olarak birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip bulundukları her çeşit kuruluş, müessese, birlik, işletme ve şirketler."
+      },
+      {
+       "bent_no": "e",
+       "metin": "(Değişik: 13/2/2011-6111/176 md.) 4603 sayılı Kanun kapsamındaki bankalar ile bu bankaların doğrudan veya dolaylı olarak birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip bulundukları şirketlerin yapım ihaleleri."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik ikinci fıkra: 13/2/2011-6111/176 md.) Ancak, Tasarruf Mevduatı Sigorta Fonu ve bu Fonun hisselerine kısmen ya da tamamen sahip olduğu bankalar, 4603 sayılı Kanun kapsamındaki bankalar ve bu bankaların doğrudan veya dolaylı olarak birlikte ya da ayrı ayrı sermayesinin yarısından fazlasına sahip bulundukları şirketler ( (e) bendinde belirtilen yapım ihaleleri hariç) 4603 sayılı Kanun kapsamındaki bankaların 2499 sayılı Sermaye Piyasası Kanununa tabi gayrimenkul yatırım ortaklıkları ile enerji, su, ulaştırma ve telekomünikasyon sektörlerinde faaliyet gösteren teşebbüs, işletme ve şirketler bu Kanun kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4734_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Uygulama İlkeleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "İstisnalar",
+   "tam_metin": "(1) (Değişik: 30/7/2003-4964/2 md.)\na) Kanun kapsamına giren kuruluşlarca, kuruluş amacı veya mevzuatı gereği işlemek, değerlendirmek, iyileştirmek veya satmak üzere doğrudan üreticilerden veya ortaklarından yapılan tarım veya hayvancılıkla ilgili ürün alımları ile 6831 sayılı Orman Kanunu gereğince orman köyleri kalkındırma kooperatiflerinden ve köylülerden yapılacak hizmet alımları,\nb) (Değişik: 20/11/2008-5812/1 md.) Savunma, güvenlik veya istihbarat alanları ile ilişkili olduğuna veya gizlilik içinde yürütülmesi gerektiğine Cumhurbaşkanı veya ilgili bakanlık tarafından karar verilen veya mevzuatı uyarınca sözleşmenin yürütülmesi sırasında özel güvenlik tedbirleri alınması gereken veya devlet güvenliğine ilişkin temel menfaatlerin korunmasını gerektiren hallerle ilgili olan mal ve hizmet alımları ile yapım işleri,\nc) Uluslararası anlaşmalar gereğince sağlanan dış finansman ile yaptırılacak olan ve finansman anlaşmasında farklı ihale usul ve esaslarının uygulanacağı belirtilen mal veya hizmet alımları ile yapım işleri; uluslararası sermaye piyasalarından yapılacak borçlanmalara ilişkin her türlü danışmanlık ve kredi derecelendirme hizmetleri; Türkiye Cumhuriyet Merkez Bankasının teknolojiye, güvenliğe, banknot ve kıymetli evrak üretimi ve basımına ilişkin mal ve hizmet alımları, Türkiye Cumhuriyet Merkez Bankasının dış kaynak temini ve danışmanlık hizmeti alımları; (Ek İbareler: 27/4/2004-5148/2 md.) özelleştirme uygulamaları için 24.11.1994 tarihli ve 4046 sayılı Kanun çerçevesinde yapılacak her türlü danışmanlık hizmet alımları; hava taşımacılığı yapan teşebbüs, işletme ve şirketlerin ticari faaliyetlerine ilişkin mal ve hizmet alımları,\nd) İdarelerin yabancı ülkelerdeki kuruluşlarının mal veya hizmet alımları ile yapım işleri; yurt dışında bulunan nakil vasıtalarının o yerden sağlanması zorunlu mal veya hizmet alımları,\ne) Bu Kanun kapsamına giren kuruluşların; Adalet Bakanlığına bağlı ceza infaz kurumları, tutukevleri işyurtları kurumları, Sosyal Hizmetler ve Çocuk Esirgeme Kurumuna bağlı huzurevleri ve yetiştirme yurtları, Millî Eğitim Bakanlığına bağlı üretim yapan okullar ve merkezler, Tarım ve Köyişleri Bakanlığına bağlı enstitü ve üretme istasyonları ile Başbakanlık Basımevi İşletmesi tarafından bizzat üretilen mal ve hizmetler için anılan kuruluşlardan, Devlet Malzeme Ofisi Ana Statüsünde yer alan mal ve hizmetler için Devlet Malzeme Ofisi Genel Müdürlüğünden, yük, yolcu veya liman hizmetleri için Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğünden, akaryakıt ve taşıt için Tasfiye İşleri Döner Sermaye İşletmeleri Genel Müdürlüğünden, sağlık alanında faaliyette bulunan idarelerin Türkiye Sağlık Enstitüleri Başkanlığı ile sermayesinin yarısından fazlası bu Başkanlığa ait şirketler tarafından sağlık alanında bizzat üretilen mal, hizmet ve danışmanlık hizmetleri için bu kuruluşlardan yapacakları alımlar ile araştırma-geliştirme faaliyetleri kapsamında Türkiye Bilimsel ve Teknolojik Araştırma Kurumundan yapacakları mal, hizmet ve danışmanlık hizmet alımları, et ve et ürünleri için Et ve Balık Kurumu Genel Müdürlüğünden, çay ve çay ürünleri için Çay İşletmeleri Genel Müdürlüğünden, faaliyet alanındaki mal ve hizmetler için Uluslararası Sağlık Hizmetleri Anonim Şirketinden, ray üstünde çeken ve çekilen araçlarda kullanılan monoblok tekerlek ve tekerlek takımları için Makine ve Kimya Endüstrisi Kurumu Genel Müdürlüğünden yapacakları alımlar,\nf) (Değişik: 20/11/2008-5812/1 md.) Ulusal araştırma-geliştirme kurumlarının yürüttüğü ve desteklediği araştırma-geliştirme projeleri için gerekli olan mal ve hizmet alımları ile finansmanının tamamı Kanun kapsamındaki bir idare tarafından karşılanarak elde edilen sonuçların bu idare tarafından sadece kendi faaliyetlerinin yürütülmesinde faydalanıldığı haller hariç, her türlü araştırma ve geliştirme hizmeti alımları,\ng) İdarelerin bütçe içi işletmeleri hariç 2 nci maddenin birinci fıkrasının (b) ve (d) bentlerinde sayılan kuruluşların, ticarî ve sınaî faaliyetleri çerçevesinde; doğrudan mal ve hizmet üretimine veya ana faaliyetlerine yönelik ihtiyaçlarının temini için yapacakları, Hazine garantisi veya doğrudan bütçenin transfer tertibinden aktarma yapmak suretiyle finanse edilenler dışındaki yaklaşık maliyeti ve sözleşme bedeli ikitrilyon üçyüzmilyar Türk Lirasını aşmayan mal veya hizmet alımları,\nh) Bu Kanun kapsamındaki idarelerin kendi özel mevzuatı uyarınca hak sahiplerine sağlayacakları teşhis ve tedaviye yönelik hizmet alımları ve 2/3/1927 tarihli ve 984 sayılı Ecza Ticarethaneleriyle Sanat ve Ziraat İşlerinde Kullanılan Zehirli ve Müessir Kimyevi Maddelerin Satıldığı Dükkanlara Mahsus Kanun ile 14/5/1928 tarihli ve 1262 sayılı İspençiyari ve Tıbbi Müstahzarlar Kanunu kapsamında Sosyal Güvenlik Kurumu tarafından yurt dışından gerçekleştirilecek beşeri tıbbi ürün alımları ve bunlara ilişkin hizmet alımları ile tedavisi kurumlarınca üstlenilen kişilerin ayakta tedavisi sırasında reçeteye bağlanan ilaç ve tıbbî malzemelerin kişilerce alımları, sağlık hizmeti sunan bu Kanun kapsamındaki idarelerin teşhis ve tedaviye yönelik olarak birbirlerinden yapacakları mal ve hizmet alımları,\ni) (Ek: 14/7/2004-5226/21 md.) 21.7.1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu kapsamındaki taşınır ve taşınmaz kültür varlıklarının rölöve, restorasyon, restitüsyon ve konservasyon projeleri, sokak sağlıklaştırma, çevre düzenleme projeleri ve bunların uygulamaları ile değerlendirme, muhafaza, nakil işleri ve kazı çalışmalarına ilişkin mal ve hizmet alımları,\nj) (Ek: 3/3/2005-5312/25 md.) Deniz Çevresinin Petrol ve Diğer Zararlı Maddelerle Kirlenmesinde Acil Durumlarda Müdahale ve Zararların Tazmini Esaslarına Dair Kanun hükümleri kapsamında, acil müdahale plânlarının hazırlanması ve bir olay meydana geldikten sonra kirliliğe müdahale ve acil müdahale plânlarının icrası için acil olarak ihtiyaç duyulabilecek hizmet alımı ile araç, gereç ve malzeme alımı, (İptal ibare: Anayasa Mahkemesi’nin 16/2/2023 tarihli ve E: 2021/27, K: 2023/26 sayılı Kararı ile.) (…)\nk) (Ek: 20/2/2008-5737/79 md.) Vakıf kültür varlıklarının onarımları ve restorasyonları ile çevre düzenlemesine ilişkin mal veya hizmet alımları,\nl) (Ek: 27/12/2007-5726/24 md.) Tanıkların korunmasına ilişkin mevzuat hükümlerine göre alınacak koruma tedbirlerinin uygulanması için gerekli olan mal ve hizmet alımları,\nm) (Ek: 9/7/2008-5784/28 md.) (Değişik:18/7/2024-7521/6 md.) Boru Hatları ile Petrol Taşıma Anonim Şirketi (BOTAŞ) tarafından yapılacak her türlü doğal gaz alımları,\nn) (Ek: 20/11/2008-5812/1 md.; Değişik: 13/7/2013-6496/38 md.) Erbaş ve erler ile askerî malzemelerin hava yoluyla taşıtılması için Türk Hava Yolları Anonim Ortaklığından yapılacak hizmet alımları, Türkiye Radyo-Televizyon Kurumu Genel Müdürlüğünün her türlü program, haber, yapım ve yayınlarla ilgili olarak Anadolu Ajansı Türk Anonim Şirketinden yapacağı mal ve hizmet alımları ile uluslararası mükellefiyetlerden doğan veya ulusal amaçlı; savunma, güvenlik, insani yardım gibi durumlarda ortaya çıkabilecek acil ihtiyaçların, süratli ve etkin bir biçimde temini amacıyla, önceden güvenceler alınmasına olanak sağlayan anlaşmalar veya sözleşmeler yapmak suretiyle mal ve hizmet alımları,\no) (Ek: 25/6/2009-5917/31 md.; Değişik: 4/6/2016-6719/11 md.) Enerji ve Tabii Kaynaklar Bakanlığının bağlı, ilgili veya ilişkili kurum veya kuruluşlarının, faaliyetleri ile ilgili olarak birbirlerinden veya diğer kamu kurum ve kuruluşlarından karşılanan enerji, yakıt, mal, hizmet, danışmanlık alımları ve büyük onarım işleri, TETAŞ tarafından tedarik amaçlı yapılacak elektrik enerjisi alımları,\np) (Ek: 22/2/2007-5583/9 md.; Değişik: 3/6/2011-KHK-638/31 md.) Gençlik ve Spor Bakanlığının uluslararası gençlik faaliyetleri ile Spor Genel Müdürlüğü ve bağımsız spor federasyonlarının ulusal ve uluslararası sportif faaliyetlerine ilişkin mal ve hizmet alımları,\nr) (Ek: 13/2/2011-6111/177 md.) Fakir ailelere kömür yardımı yapılmasına ilişkin Cumhurbaşkanı kararları kapsamında; işleticisi kim olursa olsun, Türkiye Kömür İşletmeleri Kurumu Genel Müdürlüğünün kendisine veya bağlı ortaklık veya iştiraklerine ait olan kömür sahalarından yapacağı mal ve hizmet alımları,\ns) (Ek: 31/3/2012-6288/5 md.; Değişik: 24/4/2013-6461/10 md.) Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü ile Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketinin, Türkiye Demiryolu Makinaları Sanayii Anonim Şirketi, Türkiye Lokomotif ve Motor Sanayii Anonim Şirketi ve Türkiye Vagon Sanayii Anonim Şirketinden yapacağı mal veya hizmet alımları,\nt) (Ek: 4/7/2012-6353/27 md.) Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığının kurduğu veya iştirak ettiği şirketten (ÖSYM’nin yapacağı mal ve hizmet alımlarında Yükseköğretim Kurulunun uygun görüşü alınmak kaydıyla) sınav faaliyetlerinin yürütülmesine yönelik olarak yapılacak mal ve hizmet alımları,\nu) (Ek: 6/2/2014-6518/45 md.; Değişik: 18/6/2017-7033/73 md.) Yenilik, yerlileşme ve teknoloji transferini sağlamaya yönelik sanayi iş birliği uygulamalarını içeren mal ve hizmet alımları ile yapım işleri,\nv) (Ek: 1/11/2017-7060/13 md.) Helal Akreditasyon Kurumunun akreditasyon hizmetlerine ilişkin olarak yapacağı hizmet alımları,\ny) (Ek: 2/7/2018-KHK-703/171 md.) Cumhurbaşkanlığı Kararnamesiyle Cumhurbaşkanına bağlı olarak kurulan ofisler ve başkanlıkların; Türkiye’nin tanıtımı, ülkedeki yatırımların yahut finans kaynaklarının artırılması veya dijital dönüşüm ve teknolojik gelişimin sağlanması amacıyla yapacakları mal ve hizmet alımları,\nz) (Ek:17/1/2019-7161/29 md.) Türkiye Cumhuriyeti tarafından tertiplenecek uluslararası organizasyonlar ve toplantılardan Cumhurbaşkanı tarafından belirlenenler için bu organizasyonların ve toplantıların yürütülmesine yönelik olarak sorumlu idare tarafından yapılacak mal ve hizmet alımları, aa) (Ek:5/12/2019-7194/44 md.) (İptal bent: Anayasa Mahkemesinin 18/5/2023 Tarihli ve E: 2020/11, K: 2023/98 Sayılı Kararı ile.) bb) (Ek:5/3/2022-7381/27 md.) Nükleer Düzenleme Kurumunun düzenleme ve denetlemeye ilişkin mal, hizmet ve danışmanlık hizmeti alımları, nükleer santral projeleri kapsamında saha ve fizibilite çalışmaları ile ilgili etüt, hizmet ve danışmanlık hizmeti alımları, Türkiye Enerji, Nükleer ve Maden Araştırma Kurumunun yürüttüğü ve desteklediği araştırma ve geliştirme projeleri için gerekli olan mal ve hizmet alımları ile bu projelerle doğrudan bağlantılı olan ve projenin yürütülmesi için zorunluluk arz eden yapım işleri ile Hesaplar Yönetim Kurulunun radyoaktif atık yönetimi özel hesabı ve işletmeden çıkarma özel hesabı ile ilgili danışmanlık hizmet alımları, (Ek bent: 2/7/2018-KHK-702/10 md.) (Mülga bent:5/3/2022-7381/27 md.)\n(2) Ceza ve ihalelerden yasaklama hükümleri hariç bu Kanuna tâbi değildir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 30/7/2003-4964/2 md.)",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kanun kapsamına giren kuruluşlarca, kuruluş amacı veya mevzuatı gereği işlemek, değerlendirmek, iyileştirmek veya satmak üzere doğrudan üreticilerden veya ortaklarından yapılan tarım veya hayvancılıkla ilgili ürün alımları ile 6831 sayılı Orman Kanunu gereğince orman köyleri kalkındırma kooperatiflerinden ve köylülerden yapılacak hizmet alımları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik: 20/11/2008-5812/1 md.) Savunma, güvenlik veya istihbarat alanları ile ilişkili olduğuna veya gizlilik içinde yürütülmesi gerektiğine Cumhurbaşkanı veya ilgili bakanlık tarafından karar verilen veya mevzuatı uyarınca sözleşmenin yürütülmesi sırasında özel güvenlik tedbirleri alınması gereken veya devlet güvenliğine ilişkin temel menfaatlerin korunmasını gerektiren hallerle ilgili olan mal ve hizmet alımları ile yapım işleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Uluslararası anlaşmalar gereğince sağlanan dış finansman ile yaptırılacak olan ve finansman anlaşmasında farklı ihale usul ve esaslarının uygulanacağı belirtilen mal veya hizmet alımları ile yapım işleri; uluslararası sermaye piyasalarından yapılacak borçlanmalara ilişkin her türlü danışmanlık ve kredi derecelendirme hizmetleri; Türkiye Cumhuriyet Merkez Bankasının teknolojiye, güvenliğe, banknot ve kıymetli evrak üretimi ve basımına ilişkin mal ve hizmet alımları, Türkiye Cumhuriyet Merkez Bankasının dış kaynak temini ve danışmanlık hizmeti alımları; (Ek İbareler: 27/4/2004-5148/2 md.) özelleştirme uygulamaları için 24.11.1994 tarihli ve 4046 sayılı Kanun çerçevesinde yapılacak her türlü danışmanlık hizmet alımları; hava taşımacılığı yapan teşebbüs, işletme ve şirketlerin ticari faaliyetlerine ilişkin mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İdarelerin yabancı ülkelerdeki kuruluşlarının mal veya hizmet alımları ile yapım işleri; yurt dışında bulunan nakil vasıtalarının o yerden sağlanması zorunlu mal veya hizmet alımları,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bu Kanun kapsamına giren kuruluşların; Adalet Bakanlığına bağlı ceza infaz kurumları, tutukevleri işyurtları kurumları, Sosyal Hizmetler ve Çocuk Esirgeme Kurumuna bağlı huzurevleri ve yetiştirme yurtları, Millî Eğitim Bakanlığına bağlı üretim yapan okullar ve merkezler, Tarım ve Köyişleri Bakanlığına bağlı enstitü ve üretme istasyonları ile Başbakanlık Basımevi İşletmesi tarafından bizzat üretilen mal ve hizmetler için anılan kuruluşlardan, Devlet Malzeme Ofisi Ana Statüsünde yer alan mal ve hizmetler için Devlet Malzeme Ofisi Genel Müdürlüğünden, yük, yolcu veya liman hizmetleri için Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğünden, akaryakıt ve taşıt için Tasfiye İşleri Döner Sermaye İşletmeleri Genel Müdürlüğünden, sağlık alanında faaliyette bulunan idarelerin Türkiye Sağlık Enstitüleri Başkanlığı ile sermayesinin yarısından fazlası bu Başkanlığa ait şirketler tarafından sağlık alanında bizzat üretilen mal, hizmet ve danışmanlık hizmetleri için bu kuruluşlardan yapacakları alımlar ile araştırma-geliştirme faaliyetleri kapsamında Türkiye Bilimsel ve Teknolojik Araştırma Kurumundan yapacakları mal, hizmet ve danışmanlık hizmet alımları, et ve et ürünleri için Et ve Balık Kurumu Genel Müdürlüğünden, çay ve çay ürünleri için Çay İşletmeleri Genel Müdürlüğünden, faaliyet alanındaki mal ve hizmetler için Uluslararası Sağlık Hizmetleri Anonim Şirketinden, ray üstünde çeken ve çekilen araçlarda kullanılan monoblok tekerlek ve tekerlek takımları için Makine ve Kimya Endüstrisi Kurumu Genel Müdürlüğünden yapacakları alımlar,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "(Değişik: 20/11/2008-5812/1 md.) Ulusal araştırma-geliştirme kurumlarının yürüttüğü ve desteklediği araştırma-geliştirme projeleri için gerekli olan mal ve hizmet alımları ile finansmanının tamamı Kanun kapsamındaki bir idare tarafından karşılanarak elde edilen sonuçların bu idare tarafından sadece kendi faaliyetlerinin yürütülmesinde faydalanıldığı haller hariç, her türlü araştırma ve geliştirme hizmeti alımları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İdarelerin bütçe içi işletmeleri hariç 2 nci maddenin birinci fıkrasının (b) ve (d) bentlerinde sayılan kuruluşların, ticarî ve sınaî faaliyetleri çerçevesinde; doğrudan mal ve hizmet üretimine veya ana faaliyetlerine yönelik ihtiyaçlarının temini için yapacakları, Hazine garantisi veya doğrudan bütçenin transfer tertibinden aktarma yapmak suretiyle finanse edilenler dışındaki yaklaşık maliyeti ve sözleşme bedeli ikitrilyon üçyüzmilyar Türk Lirasını aşmayan mal veya hizmet alımları,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Bu Kanun kapsamındaki idarelerin kendi özel mevzuatı uyarınca hak sahiplerine sağlayacakları teşhis ve tedaviye yönelik hizmet alımları ve 2/3/1927 tarihli ve 984 sayılı Ecza Ticarethaneleriyle Sanat ve Ziraat İşlerinde Kullanılan Zehirli ve Müessir Kimyevi Maddelerin Satıldığı Dükkanlara Mahsus Kanun ile 14/5/1928 tarihli ve 1262 sayılı İspençiyari ve Tıbbi Müstahzarlar Kanunu kapsamında Sosyal Güvenlik Kurumu tarafından yurt dışından gerçekleştirilecek beşeri tıbbi ürün alımları ve bunlara ilişkin hizmet alımları ile tedavisi kurumlarınca üstlenilen kişilerin ayakta tedavisi sırasında reçeteye bağlanan ilaç ve tıbbî malzemelerin kişilerce alımları, sağlık hizmeti sunan bu Kanun kapsamındaki idarelerin teşhis ve tedaviye yönelik olarak birbirlerinden yapacakları mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "(Ek: 14/7/2004-5226/21 md.) 21.7.1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu kapsamındaki taşınır ve taşınmaz kültür varlıklarının rölöve, restorasyon, restitüsyon ve konservasyon projeleri, sokak sağlıklaştırma, çevre düzenleme projeleri ve bunların uygulamaları ile değerlendirme, muhafaza, nakil işleri ve kazı çalışmalarına ilişkin mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "(Ek: 3/3/2005-5312/25 md.) Deniz Çevresinin Petrol ve Diğer Zararlı Maddelerle Kirlenmesinde Acil Durumlarda Müdahale ve Zararların Tazmini Esaslarına Dair Kanun hükümleri kapsamında, acil müdahale plânlarının hazırlanması ve bir olay meydana geldikten sonra kirliliğe müdahale ve acil müdahale plânlarının icrası için acil olarak ihtiyaç duyulabilecek hizmet alımı ile araç, gereç ve malzeme alımı, (İptal ibare: Anayasa Mahkemesi’nin 16/2/2023 tarihli ve E: 2021/27, K: 2023/26 sayılı Kararı ile.) (…)"
+      },
+      {
+       "bent_no": "k",
+       "metin": "(Ek: 20/2/2008-5737/79 md.) Vakıf kültür varlıklarının onarımları ve restorasyonları ile çevre düzenlemesine ilişkin mal veya hizmet alımları,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "(Ek: 27/12/2007-5726/24 md.) Tanıkların korunmasına ilişkin mevzuat hükümlerine göre alınacak koruma tedbirlerinin uygulanması için gerekli olan mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "m",
+       "metin": "(Ek: 9/7/2008-5784/28 md.) (Değişik:18/7/2024-7521/6 md.) Boru Hatları ile Petrol Taşıma Anonim Şirketi (BOTAŞ) tarafından yapılacak her türlü doğal gaz alımları,"
+      },
+      {
+       "bent_no": "n",
+       "metin": "(Ek: 20/11/2008-5812/1 md.; Değişik: 13/7/2013-6496/38 md.) Erbaş ve erler ile askerî malzemelerin hava yoluyla taşıtılması için Türk Hava Yolları Anonim Ortaklığından yapılacak hizmet alımları, Türkiye Radyo-Televizyon Kurumu Genel Müdürlüğünün her türlü program, haber, yapım ve yayınlarla ilgili olarak Anadolu Ajansı Türk Anonim Şirketinden yapacağı mal ve hizmet alımları ile uluslararası mükellefiyetlerden doğan veya ulusal amaçlı; savunma, güvenlik, insani yardım gibi durumlarda ortaya çıkabilecek acil ihtiyaçların, süratli ve etkin bir biçimde temini amacıyla, önceden güvenceler alınmasına olanak sağlayan anlaşmalar veya sözleşmeler yapmak suretiyle mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "o",
+       "metin": "(Ek: 25/6/2009-5917/31 md.; Değişik: 4/6/2016-6719/11 md.) Enerji ve Tabii Kaynaklar Bakanlığının bağlı, ilgili veya ilişkili kurum veya kuruluşlarının, faaliyetleri ile ilgili olarak birbirlerinden veya diğer kamu kurum ve kuruluşlarından karşılanan enerji, yakıt, mal, hizmet, danışmanlık alımları ve büyük onarım işleri, TETAŞ tarafından tedarik amaçlı yapılacak elektrik enerjisi alımları,"
+      },
+      {
+       "bent_no": "p",
+       "metin": "(Ek: 22/2/2007-5583/9 md.; Değişik: 3/6/2011-KHK-638/31 md.) Gençlik ve Spor Bakanlığının uluslararası gençlik faaliyetleri ile Spor Genel Müdürlüğü ve bağımsız spor federasyonlarının ulusal ve uluslararası sportif faaliyetlerine ilişkin mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "r",
+       "metin": "(Ek: 13/2/2011-6111/177 md.) Fakir ailelere kömür yardımı yapılmasına ilişkin Cumhurbaşkanı kararları kapsamında; işleticisi kim olursa olsun, Türkiye Kömür İşletmeleri Kurumu Genel Müdürlüğünün kendisine veya bağlı ortaklık veya iştiraklerine ait olan kömür sahalarından yapacağı mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "s",
+       "metin": "(Ek: 31/3/2012-6288/5 md.; Değişik: 24/4/2013-6461/10 md.) Türkiye Cumhuriyeti Devlet Demiryolları İşletmesi Genel Müdürlüğü ile Türkiye Cumhuriyeti Devlet Demiryolları Taşımacılık Anonim Şirketinin, Türkiye Demiryolu Makinaları Sanayii Anonim Şirketi, Türkiye Lokomotif ve Motor Sanayii Anonim Şirketi ve Türkiye Vagon Sanayii Anonim Şirketinden yapacağı mal veya hizmet alımları,"
+      },
+      {
+       "bent_no": "t",
+       "metin": "(Ek: 4/7/2012-6353/27 md.) Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığının kurduğu veya iştirak ettiği şirketten (ÖSYM’nin yapacağı mal ve hizmet alımlarında Yükseköğretim Kurulunun uygun görüşü alınmak kaydıyla) sınav faaliyetlerinin yürütülmesine yönelik olarak yapılacak mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "u",
+       "metin": "(Ek: 6/2/2014-6518/45 md.; Değişik: 18/6/2017-7033/73 md.) Yenilik, yerlileşme ve teknoloji transferini sağlamaya yönelik sanayi iş birliği uygulamalarını içeren mal ve hizmet alımları ile yapım işleri,"
+      },
+      {
+       "bent_no": "v",
+       "metin": "(Ek: 1/11/2017-7060/13 md.) Helal Akreditasyon Kurumunun akreditasyon hizmetlerine ilişkin olarak yapacağı hizmet alımları,"
+      },
+      {
+       "bent_no": "y",
+       "metin": "(Ek: 2/7/2018-KHK-703/171 md.) Cumhurbaşkanlığı Kararnamesiyle Cumhurbaşkanına bağlı olarak kurulan ofisler ve başkanlıkların; Türkiye’nin tanıtımı, ülkedeki yatırımların yahut finans kaynaklarının artırılması veya dijital dönüşüm ve teknolojik gelişimin sağlanması amacıyla yapacakları mal ve hizmet alımları,"
+      },
+      {
+       "bent_no": "z",
+       "metin": "(Ek:17/1/2019-7161/29 md.) Türkiye Cumhuriyeti tarafından tertiplenecek uluslararası organizasyonlar ve toplantılardan Cumhurbaşkanı tarafından belirlenenler için bu organizasyonların ve toplantıların yürütülmesine yönelik olarak sorumlu idare tarafından yapılacak mal ve hizmet alımları, aa) (Ek:5/12/2019-7194/44 md.) (İptal bent: Anayasa Mahkemesinin 18/5/2023 Tarihli ve E: 2020/11, K: 2023/98 Sayılı Kararı ile.) bb) (Ek:5/3/2022-7381/27 md.) Nükleer Düzenleme Kurumunun düzenleme ve denetlemeye ilişkin mal, hizmet ve danışmanlık hizmeti alımları, nükleer santral projeleri kapsamında saha ve fizibilite çalışmaları ile ilgili etüt, hizmet ve danışmanlık hizmeti alımları, Türkiye Enerji, Nükleer ve Maden Araştırma Kurumunun yürüttüğü ve desteklediği araştırma ve geliştirme projeleri için gerekli olan mal ve hizmet alımları ile bu projelerle doğrudan bağlantılı olan ve projenin yürütülmesi için zorunluluk arz eden yapım işleri ile Hesaplar Yönetim Kurulunun radyoaktif atık yönetimi özel hesabı ve işletmeden çıkarma özel hesabı ile ilgili danışmanlık hizmet alımları, (Ek bent: 2/7/2018-KHK-702/10 md.) (Mülga bent:5/3/2022-7381/27 md.)"
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ceza ve ihalelerden yasaklama hükümleri hariç bu Kanuna tâbi değildir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4734_m62",
+   "bolum": "İKİNCİ BÖLÜM - İhalelere Yönelik Başvurular ve İnceleme",
+   "madde_no": "Madde 62",
+   "madde_basligi": "İdarelerce uyulması gereken diğer kurallar",
+   "tam_metin": "(1) Bu Kanun kapsamındaki idarelerce mal veya hizmet alımları ile yapım işleri için ihaleye çıkılmadan önce aşağıda belirtilen hususlara uyulması zorunludur:\na) Yatırım projelerinin plânlanan sürede tamamlanarak ekonomiye kazandırılabilmesi amacıyla, birden fazla yılı kapsayan işlerde ihaleye çıkılabilmesi için, işin süresine uygun olarak yıllar itibariyle ödeneğin bütçelerinde bulunmasını sağlamak üzere programlamanın yapılmış olması zorunludur. İlk yıl için öngörülen ödenek, yılı merkezî yönetim bütçe kanununda belirlenen stratejik öneme sahip yatırımlar veya projeler hariç olmak üzere, proje maliyetinin % 10’undan az olamaz ve başlangıçta daha sonraki yıllar için programlanmış olan ödenek dilimleri sonraki yıllarda azaltılamaz.\nb) Öngörülen ödeneklerin kullanılmasına imkan verecek süre dikkate alınarak, idarelerce ihalelerin zamanında yapılması, birden fazla yılı kapsayan ve yatırım niteliği olan işlerde (doğal afetler nedeniyle yapılması gerekenler hariç) ise yılın ilk dokuz ayında ihalenin sonuçlandırılması esastır. (Ek ibare: 30/7/2003-4964/38 md.) Ancak ertesi malî yılda gerçekleştirilecek süreklilik arz eden mal ve hizmet alımları için bir önceki malî yıl sona ermeden ihaleye çıkılabilir.\nc) (Değişik: 18/4/2007-5625/5 md.) Yapım işlerinde arsa temin edilmeden, mülkiyet, kamulaştırma ve gerekli hallerde imar işlemleri tamamlanmadan ve uygulama projeleri yapılmadan ihaleye çıkılamaz. İhale konusu yapım işinin özgün nitelikte ve karmaşık olması nedeniyle teknik ve malî özelliklerinin gerekli olan netlikte belirlenemediği durumlarda ön veya kesin proje üzerinden ihaleye çıkılabilir. Uygulama projesi bulunan yapım işlerinde anahtar teslimi götürü bedel teklif alınmak suretiyle ihale yapılması zorunludur. Ancak, doğal afetler nedeniyle uygulama projesi yapılması için yeterli süre bulunmayan yapım işlerinde ön veya kesin proje üzerinden, her türlü onarım işleri ile işin yapımı sırasında belli aşamalarda arazi ve zemin etütleri gerekmesi veya uygulamada imar ve güzergâh değişikliklerinin muhtemel olması nedenleriyle ihaleden önce uygulama projesi yapılamayan, bina işleri hariç, yapım işlerinde ise kesin proje üzerinden ihaleye çıkılabilir. Bu işlerin uygulama projesi yapılabilen kısımlar için anahtar teslimi götürü bedel, uygulama projesi yapılamayan kısımlarda ise her bir kalem iş için birim fiyat teklif almak suretiyle ihale yapılabilir. Arsa temini, mülkiyet ve kamulaştırma işlemlerinin tamamlanması şartı, baraj ve büyük sulama, içmesuyu isale hattı, enerji nakil hattı, trafo, trafo merkezleri, şalt tesisleri, kaptajlar, su depoları, karayolu, liman ve havaalanı, demiryolu, petrol ve doğalgaz boru hattı projelerinde aranmaz.\nd) (Değişik: 30/7/2003-4964/38 md.) İdarelerce bütçesinin programlanmasında, ihalede ise isteklilerce verilen tekliflerin karşılaştırılmasında kullanılmak üzere tespit edilen yaklaşık maliyet isteklilere duyurulmaz.\ne) (Değişik: 20/11/2017-KHK-696/83 md. Aynen kabul: 1/2/2018-7079/78 md.)\n1) 5018 sayılı Kanuna ekli (I), (II), (III) ve (IV) sayılı cetvellerde yer alan kamu idareleri (MİT Müsteşarlığı hariç) ile bunlara bağlı döner sermayeli kuruluşlar, 375 sayılı Kanun Hükmünde Kararnameye ekli (I) sayılı listede yer alan idarelerin merkez ve taşra teşkilatları, il özel idareleri, belediyeler ile bağlı kuruluşları ve bunların üyesi olduğu mahalli idare birlikleri, birlikte veya ayrı ayrı sermayesinin yarısından fazlası il özel idareleri, belediyeler ve bağlı kuruluşlarına ait şirketler; merkezi yönetim, sosyal güvenlik kurumu, fon, kefalet sandığı, yatırım izleme ve koordinasyon başkanlığı, gençlik hizmetleri ve spor il müdürlüğü, mahalli idare ve şirket bütçelerinden veya döner sermaye bütçelerinden, anılan liste kapsamındaki diğer idareler için ise kendi bütçelerinden personel çalıştırılmasına dayalı hizmet alımı veya niteliği itibarıyla bu sonucu doğuracak şekilde alım yapamaz ve buna imkân sağlayan diğer mevzuat hükümleri uygulanmaz.\n2) Bu bendin uygulanmasında personel çalıştırılmasına dayalı hizmet alımı; bu Kanun ve diğer mevzuattaki hükümler uyarınca ihale konusu işte çalıştırılacak personel sayısının ihale dokümanında belirlendiği, bu personelin çalışma saatlerinin tamamının idare için kullanıldığı, yaklaşık maliyetinin en az %70’lik kısmının asgari işçilik maliyeti ile varsa ayni yemek ve yol giderleri dahil işçilik giderinden oluştuğu ve niteliği gereği süreklilik arz eden işlere ilişkin hizmet alımlarını ifade eder. Mahalli idare veya şirketlerinin bütçelerinden yapılan, yıl boyunca devam eden, niteliği gereği süreklilik arz eden ve haftalık çalışma saatlerinin tamamının idare için kullanıldığı park ve bahçe bakım ve onarımı ile çöp toplama, cadde, sokak, meydan ve benzerlerinin temizlik işlerine ilişkin alımlar personel çalıştırılmasına dayalı hizmet alımı olarak kabul edilir. Hizmet alım sözleşmesi kapsamında niteliği birbirinden farklı hizmet türlerinin bulunması halinde personel çalıştırılmasına dayalı olup olmama yönünden yapılacak değerlendirme her hizmet türü için ayrı ayrı yapılır. Danışmanlık hizmetleri, hastane bilgi yönetim sistemi hizmetleri ve çağrı merkezi hizmetlerine ilişkin alımlar personel çalıştırılmasına dayalı hizmet alımı olarak kabul edilmez.\n3) Kurum, hizmet alımının personel çalıştırılmasına dayalı olup olmadığı ya da niteliği itibarıyla bu sonucu doğurup doğurmadığı hususunda (2) numaralı alt bentte sayılan kriterleri ayrı ayrı ya da birlikte dikkate almak suretiyle usul ve esaslar belirlemeye yetkilidir.\nf) İhale dokümanı hazırlanmadan ilân yapılamaz. İlân sürelerinin hesaplanmasında ilânın yayımlandığı gün dikkate alınır, ihale günü veya son başvuru günü dikkate alınmaz. 13 üncü maddede belirtilen ilân sürelerine uyulmak üzere, ilân yapılmasına kadar geçecek süre de gözönüne alınarak ilân yapılacak yerlere yeterli süre öncesinde ilân metinlerinin gönderilmesi zorunludur.\ng) İhale için tespit olunan tarih tatil gününe rastlamışsa ihale, tekrar ilâna gerek kalmaksızın tatili takip eden ilk iş gününde aynı yer ve saatte yapılır ve bu saate kadar verilen teklifler kabul edilir. İhale saati çalışma saati dikkate alınarak tespit edilir. İlândan sonra çalışma saati değişse de ihale ilân edilen saatte yapılır.\nh) (Değişik: 20/11/2008-5812/24 md.) İş deneyimi bulunmayan mühendis veya mimarların, aldıkları lisans eğitimine uygun yapım işi ihalelerine başvurularında, toplam süresi onbeş yılı geçmemek kaydıyla mezuniyetlerinden sonra geçen her yıl, yüzyirmiikibinüçyüzseksenyedi Yeni Türk Lirası olarak hesaplanmak üzere 10 uncu madde kapsamındaki benzer iş deneyimi olarak dikkate alınır. Bu süre iş deneyimi bulunan mimar ve mühendisler için uygulanmaz. Bu bent kapsamında elde edilen deneyim mühendis ve mimarın beş yıldır en az % 51 hissesine sahip olduğu (…) tüzel kişiler tarafından da kullanılabilir.\nı) (Ek: 30/7/2003-4964/38 md.) Bu Kanunun 21 ve 22 nci maddelerindeki parasal limitler dahilinde yapılacak harcamaların yıllık toplamı, idarelerin bütçelerine bu amaçla konulacak ödeneklerin %10’unu Kamu İhale Kurulunun uygun görüşü olmadıkça aşamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun kapsamındaki idarelerce mal veya hizmet alımları ile yapım işleri için ihaleye çıkılmadan önce aşağıda belirtilen hususlara uyulması zorunludur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yatırım projelerinin plânlanan sürede tamamlanarak ekonomiye kazandırılabilmesi amacıyla, birden fazla yılı kapsayan işlerde ihaleye çıkılabilmesi için, işin süresine uygun olarak yıllar itibariyle ödeneğin bütçelerinde bulunmasını sağlamak üzere programlamanın yapılmış olması zorunludur. İlk yıl için öngörülen ödenek, yılı merkezî yönetim bütçe kanununda belirlenen stratejik öneme sahip yatırımlar veya projeler hariç olmak üzere, proje maliyetinin % 10’undan az olamaz ve başlangıçta daha sonraki yıllar için programlanmış olan ödenek dilimleri sonraki yıllarda azaltılamaz."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öngörülen ödeneklerin kullanılmasına imkan verecek süre dikkate alınarak, idarelerce ihalelerin zamanında yapılması, birden fazla yılı kapsayan ve yatırım niteliği olan işlerde (doğal afetler nedeniyle yapılması gerekenler hariç) ise yılın ilk dokuz ayında ihalenin sonuçlandırılması esastır. (Ek ibare: 30/7/2003-4964/38 md.) Ancak ertesi malî yılda gerçekleştirilecek süreklilik arz eden mal ve hizmet alımları için bir önceki malî yıl sona ermeden ihaleye çıkılabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "(Değişik: 18/4/2007-5625/5 md.) Yapım işlerinde arsa temin edilmeden, mülkiyet, kamulaştırma ve gerekli hallerde imar işlemleri tamamlanmadan ve uygulama projeleri yapılmadan ihaleye çıkılamaz. İhale konusu yapım işinin özgün nitelikte ve karmaşık olması nedeniyle teknik ve malî özelliklerinin gerekli olan netlikte belirlenemediği durumlarda ön veya kesin proje üzerinden ihaleye çıkılabilir. Uygulama projesi bulunan yapım işlerinde anahtar teslimi götürü bedel teklif alınmak suretiyle ihale yapılması zorunludur. Ancak, doğal afetler nedeniyle uygulama projesi yapılması için yeterli süre bulunmayan yapım işlerinde ön veya kesin proje üzerinden, her türlü onarım işleri ile işin yapımı sırasında belli aşamalarda arazi ve zemin etütleri gerekmesi veya uygulamada imar ve güzergâh değişikliklerinin muhtemel olması nedenleriyle ihaleden önce uygulama projesi yapılamayan, bina işleri hariç, yapım işlerinde ise kesin proje üzerinden ihaleye çıkılabilir. Bu işlerin uygulama projesi yapılabilen kısımlar için anahtar teslimi götürü bedel, uygulama projesi yapılamayan kısımlarda ise her bir kalem iş için birim fiyat teklif almak suretiyle ihale yapılabilir. Arsa temini, mülkiyet ve kamulaştırma işlemlerinin tamamlanması şartı, baraj ve büyük sulama, içmesuyu isale hattı, enerji nakil hattı, trafo, trafo merkezleri, şalt tesisleri, kaptajlar, su depoları, karayolu, liman ve havaalanı, demiryolu, petrol ve doğalgaz boru hattı projelerinde aranmaz."
+      },
+      {
+       "bent_no": "d",
+       "metin": "(Değişik: 30/7/2003-4964/38 md.) İdarelerce bütçesinin programlanmasında, ihalede ise isteklilerce verilen tekliflerin karşılaştırılmasında kullanılmak üzere tespit edilen yaklaşık maliyet isteklilere duyurulmaz."
+      },
+      {
+       "bent_no": "e",
+       "metin": "(Değişik: 20/11/2017-KHK-696/83 md. Aynen kabul: 1/2/2018-7079/78 md.)",
+       "alt_bentler": [
+        "5018 sayılı Kanuna ekli (I), (II), (III) ve (IV) sayılı cetvellerde yer alan kamu idareleri (MİT Müsteşarlığı hariç) ile bunlara bağlı döner sermayeli kuruluşlar, 375 sayılı Kanun Hükmünde Kararnameye ekli (I) sayılı listede yer alan idarelerin merkez ve taşra teşkilatları, il özel idareleri, belediyeler ile bağlı kuruluşları ve bunların üyesi olduğu mahalli idare birlikleri, birlikte veya ayrı ayrı sermayesinin yarısından fazlası il özel idareleri, belediyeler ve bağlı kuruluşlarına ait şirketler; merkezi yönetim, sosyal güvenlik kurumu, fon, kefalet sandığı, yatırım izleme ve koordinasyon başkanlığı, gençlik hizmetleri ve spor il müdürlüğü, mahalli idare ve şirket bütçelerinden veya döner sermaye bütçelerinden, anılan liste kapsamındaki diğer idareler için ise kendi bütçelerinden personel çalıştırılmasına dayalı hizmet alımı veya niteliği itibarıyla bu sonucu doğuracak şekilde alım yapamaz ve buna imkân sağlayan diğer mevzuat hükümleri uygulanmaz.",
+        "Bu bendin uygulanmasında personel çalıştırılmasına dayalı hizmet alımı; bu Kanun ve diğer mevzuattaki hükümler uyarınca ihale konusu işte çalıştırılacak personel sayısının ihale dokümanında belirlendiği, bu personelin çalışma saatlerinin tamamının idare için kullanıldığı, yaklaşık maliyetinin en az %70’lik kısmının asgari işçilik maliyeti ile varsa ayni yemek ve yol giderleri dahil işçilik giderinden oluştuğu ve niteliği gereği süreklilik arz eden işlere ilişkin hizmet alımlarını ifade eder. Mahalli idare veya şirketlerinin bütçelerinden yapılan, yıl boyunca devam eden, niteliği gereği süreklilik arz eden ve haftalık çalışma saatlerinin tamamının idare için kullanıldığı park ve bahçe bakım ve onarımı ile çöp toplama, cadde, sokak, meydan ve benzerlerinin temizlik işlerine ilişkin alımlar personel çalıştırılmasına dayalı hizmet alımı olarak kabul edilir. Hizmet alım sözleşmesi kapsamında niteliği birbirinden farklı hizmet türlerinin bulunması halinde personel çalıştırılmasına dayalı olup olmama yönünden yapılacak değerlendirme her hizmet türü için ayrı ayrı yapılır. Danışmanlık hizmetleri, hastane bilgi yönetim sistemi hizmetleri ve çağrı merkezi hizmetlerine ilişkin alımlar personel çalıştırılmasına dayalı hizmet alımı olarak kabul edilmez.",
+        "Kurum, hizmet alımının personel çalıştırılmasına dayalı olup olmadığı ya da niteliği itibarıyla bu sonucu doğurup doğurmadığı hususunda (2) numaralı alt bentte sayılan kriterleri ayrı ayrı ya da birlikte dikkate almak suretiyle usul ve esaslar belirlemeye yetkilidir."
+       ]
+      },
+      {
+       "bent_no": "f",
+       "metin": "İhale dokümanı hazırlanmadan ilân yapılamaz. İlân sürelerinin hesaplanmasında ilânın yayımlandığı gün dikkate alınır, ihale günü veya son başvuru günü dikkate alınmaz. 13 üncü maddede belirtilen ilân sürelerine uyulmak üzere, ilân yapılmasına kadar geçecek süre de gözönüne alınarak ilân yapılacak yerlere yeterli süre öncesinde ilân metinlerinin gönderilmesi zorunludur."
+      },
+      {
+       "bent_no": "g",
+       "metin": "İhale için tespit olunan tarih tatil gününe rastlamışsa ihale, tekrar ilâna gerek kalmaksızın tatili takip eden ilk iş gününde aynı yer ve saatte yapılır ve bu saate kadar verilen teklifler kabul edilir. İhale saati çalışma saati dikkate alınarak tespit edilir. İlândan sonra çalışma saati değişse de ihale ilân edilen saatte yapılır."
+      },
+      {
+       "bent_no": "h",
+       "metin": "(Değişik: 20/11/2008-5812/24 md.) İş deneyimi bulunmayan mühendis veya mimarların, aldıkları lisans eğitimine uygun yapım işi ihalelerine başvurularında, toplam süresi onbeş yılı geçmemek kaydıyla mezuniyetlerinden sonra geçen her yıl, yüzyirmiikibinüçyüzseksenyedi Yeni Türk Lirası olarak hesaplanmak üzere 10 uncu madde kapsamındaki benzer iş deneyimi olarak dikkate alınır. Bu süre iş deneyimi bulunan mimar ve mühendisler için uygulanmaz. Bu bent kapsamında elde edilen deneyim mühendis ve mimarın beş yıldır en az % 51 hissesine sahip olduğu (…) tüzel kişiler tarafından da kullanılabilir."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "(Ek: 30/7/2003-4964/38 md.) Bu Kanunun 21 ve 22 nci maddelerindeki parasal limitler dahilinde yapılacak harcamaların yıllık toplamı, idarelerin bütçelerine bu amaçla konulacak ödeneklerin %10’unu Kamu İhale Kurulunun uygun görüşü olmadıkça aşamaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4734_em8",
+   "bolum": "İKİNCİ BÖLÜM - İhalelere Yönelik Başvurular ve İnceleme",
+   "madde_no": "Ek Madde 8",
+   "madde_basligi": "Uygun görüş alınması ve görevlilerin sorumlulukları",
+   "tam_metin": "(1) (10/9/2014-6552/11 md.) (Değişik birinci fıkra: 20/11/2017-KHK-696/84 md.; Aynen kabul: 1/2/2018-7079/79 md.) 62 nci maddenin birinci fıkrasının (e) bendi kapsamında personel çalıştırılmasına dayalı hizmetler (danışmanlık hizmet alımları hariç) için ihaleye çıkılmadan önce; 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararname uyarınca yayımlanan Genel Yatırım ve Finansman Programı Kararı çerçevesinde, 233 sayılı Kanun Hükmünde Kararnameye tabi kamu iktisadi teşebbüsleri ve bağlı ortaklıklarının Hazine Müsteşarlığından, 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun çerçevesinde özelleştirme programında bulunanlardan sermayesinin %50’sinden fazlası kamuya ait işletmeci kuruluşların ise Özelleştirme İdaresi Başkanlığından uygun görüş alması zorunludur. Uygun görüş, bu kapsamda çalıştırılacak personel sayısı ile idareler, hizmet türleri, işin yapıldığı yer gibi ücret düzeyini etkileyen unsurlardan biri, birkaçı veya tamamı dikkate alınarak ihale dokümanında belirlenecek ücret ve benzeri mali ödemelere ilişkin tavanların tespitini de kapsar.\n(2) Uygun görüş alınmadan bu hizmetler için ihaleye çıkılamaz. (Mülga ikinci cümle: 20/11/2017-KHK-696/84 md.; Aynen kabul: 1/2/2018-7079/79 md.)(…)\n(3) 62 nci maddenin birinci fıkrasının (e) bendi uyarınca yapılan personel çalıştırılmasına dayalı hizmet alımı ihaleleri çerçevesinde çalıştırılan personel, ihale ve sözleşme konusu iş dışında başka bir işte çalıştırılamaz ve görevlendirilemez. Bu kapsamda, personel çalıştırılmasına dayalı hizmet alımı ihalesine çıkılmaması gerektiği hâlde ihaleye çıkılması, uygun görüş alınması gereken hâllerde alınmadan ihaleye çıkılması, ihale kapsamında çalıştırılan personelin sözleşme konusu işler dışında çalıştırılması, 4857 sayılı Kanunun 2 nci maddesinin yedinci fıkrası hükmüne aykırılık teşkil edecek şekilde işlem ve eylemler yapılması nedeniyle idare aleyhine zarar ortaya çıkması hâlinde, oluşan bu zararlar, bu zarara neden olduğu tespit edilenlere rücu edilmek suretiyle tahsil edilir. Ayrıca, bu kişiler hakkında uygulanacak ceza ve disiplin hükümleri saklı kalmak üzere, bu kişilere her türlü aylık, ödenek, zam, tazminat dâhil yapılan bir aylık net ödemelerin beş katı tutarında idari para cezası uygulanır. 4857 sayılı Kanunun 3 üncü maddesinin ikinci fıkrasında öngörülen itiraz veya diğer kanun yollarına başvurmayan kişilere ise her türlü aylık, ödenek, zam, tazminat dâhil yapılan bir aylık net ödemelerin iki katı tutarında idari para cezası uygulanır.\n(4) Bu maddenin uygulanmasına ilişkin usul ve esaslar Cumhurbaşkanı tarafından yürürlüğe konulan yönetmelikle düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(10/9/2014-6552/11 md.) (Değişik birinci fıkra: 20/11/2017-KHK-696/84 md.; Aynen kabul: 1/2/2018-7079/79 md.) 62 nci maddenin birinci fıkrasının (e) bendi kapsamında personel çalıştırılmasına dayalı hizmetler (danışmanlık hizmet alımları hariç) için ihaleye çıkılmadan önce; 8/6/1984 tarihli ve 233 sayılı Kamu İktisadi Teşebbüsleri Hakkında Kanun Hükmünde Kararname uyarınca yayımlanan Genel Yatırım ve Finansman Programı Kararı çerçevesinde, 233 sayılı Kanun Hükmünde Kararnameye tabi kamu iktisadi teşebbüsleri ve bağlı ortaklıklarının Hazine Müsteşarlığından, 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun çerçevesinde özelleştirme programında bulunanlardan sermayesinin %50’sinden fazlası kamuya ait işletmeci kuruluşların ise Özelleştirme İdaresi Başkanlığından uygun görüş alması zorunludur. Uygun görüş, bu kapsamda çalıştırılacak personel sayısı ile idareler, hizmet türleri, işin yapıldığı yer gibi ücret düzeyini etkileyen unsurlardan biri, birkaçı veya tamamı dikkate alınarak ihale dokümanında belirlenecek ücret ve benzeri mali ödemelere ilişkin tavanların tespitini de kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Uygun görüş alınmadan bu hizmetler için ihaleye çıkılamaz. (Mülga ikinci cümle: 20/11/2017-KHK-696/84 md.; Aynen kabul: 1/2/2018-7079/79 md.)(…)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "62 nci maddenin birinci fıkrasının (e) bendi uyarınca yapılan personel çalıştırılmasına dayalı hizmet alımı ihaleleri çerçevesinde çalıştırılan personel, ihale ve sözleşme konusu iş dışında başka bir işte çalıştırılamaz ve görevlendirilemez. Bu kapsamda, personel çalıştırılmasına dayalı hizmet alımı ihalesine çıkılmaması gerektiği hâlde ihaleye çıkılması, uygun görüş alınması gereken hâllerde alınmadan ihaleye çıkılması, ihale kapsamında çalıştırılan personelin sözleşme konusu işler dışında çalıştırılması, 4857 sayılı Kanunun 2 nci maddesinin yedinci fıkrası hükmüne aykırılık teşkil edecek şekilde işlem ve eylemler yapılması nedeniyle idare aleyhine zarar ortaya çıkması hâlinde, oluşan bu zararlar, bu zarara neden olduğu tespit edilenlere rücu edilmek suretiyle tahsil edilir. Ayrıca, bu kişiler hakkında uygulanacak ceza ve disiplin hükümleri saklı kalmak üzere, bu kişilere her türlü aylık, ödenek, zam, tazminat dâhil yapılan bir aylık net ödemelerin beş katı tutarında idari para cezası uygulanır. 4857 sayılı Kanunun 3 üncü maddesinin ikinci fıkrasında öngörülen itiraz veya diğer kanun yollarına başvurmayan kişilere ise her türlü aylık, ödenek, zam, tazminat dâhil yapılan bir aylık net ödemelerin iki katı tutarında idari para cezası uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu maddenin uygulanmasına ilişkin usul ve esaslar Cumhurbaşkanı tarafından yürürlüğe konulan yönetmelikle düzenlenir.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

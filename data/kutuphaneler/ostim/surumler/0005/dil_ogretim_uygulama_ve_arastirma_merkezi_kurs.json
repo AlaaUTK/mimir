@@ -1,0 +1,591 @@
+{
+ "mevzuat_id": "mevzuat:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs",
+ "ad": "OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Kurs (Öğretim ve Sınav) Yönergesi",
+ "kisa_ad": "Dil Öğretim Uygulama ve Araştırma Merkezi Kurs (Öğretim ve Sınav)…",
+ "madde_prefix": "dil_ogretim_uygulama_ve_arastirma_merkezi_kurs",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "032 DİL ÖĞRETİM UYGULAMA VE ARAŞTIRMA MERKEZİ KURS (ÖĞRETİM VE SINAV) YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, ön lisans, lisans ve lisansüstü eğitim düzeyinde öğrenim görmek isteyen uluslararası öğrencilere uygulanacak Türkçe Hazırlık Programı, Türkçe öğrenmek isteyen yabancılara yönelik Türkçe Kursları ve sınavlara ilişkin esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, ön lisans, lisans ve lisansüstü eğitim düzeyinde öğrenim görmek isteyen uluslararası öğrencilere uygulanacak Türkçe Hazırlık Programı, Türkçe öğrenmek isteyen yabancılara yönelik Türkçe Kursları ve sınavlara ilişkin esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi, Dil Öğretim Uygulama ve Araştırma Merkezinde açılan kursların türü, süreleri ve içerikleri, bu kurslara ait dönemler, kurlar, kurslara kayıt koşulları, kurslarda kullanılacak materyallerin hazırlanması ve seçimi, sınavların türleri, sınavların uygulanması ve değerlendirilmesi, kursla ilgili ücretler, DİLMER’de görev alacak öğretim elemanları ve idari personel, DİLMER’in işleyişi gibi esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi, Dil Öğretim Uygulama ve Araştırma Merkezinde açılan kursların türü, süreleri ve içerikleri, bu kurslara ait dönemler, kurlar, kurslara kayıt koşulları, kurslarda kullanılacak materyallerin hazırlanması ve seçimi, sınavların türleri, sınavların uygulanması ve değerlendirilmesi, kursla ilgili ücretler, DİLMER’de görev alacak öğretim elemanları ve idari personel, DİLMER’in işleyişi gibi esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge 2547 sayılı Yükseköğretim Kanunununu ile DİLMER Yönetmeliğine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge 2547 sayılı Yükseköğretim Kanunununu ile DİLMER Yönetmeliğine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen; Üniversite: OSTİM Teknik Üniversitesini, Rektör: OSTİM Teknik Üniversitesi Rektörünü, Senato: OSTİM Teknik Üniversitesi Senatosunu, OSTİMTECH DİLMER: OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezini Merkez: OSTİMTECH DİLMER’i Müdürlük: OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Müdürlüğünü, Müdür: OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Müdürünü, Yönetim Kurulu: OSTİMTECH DİLMER Yönetim Kurulunu, KAS: Kur Ara Sınavını, KSS: Kur Sonu Sınavını, STS: Seviye Tespit Sınavını, TYS: Türkçe Yeterlik Sınavını KİG: Kendi imkânıyla ve müdürlük tarafından belirlenen eğitim ücretini ödeyerek kuruma gelen öğrenciyi, ADÖOBM: Avrupa Dilleri Öğretimi Ortak Başvuru Metni",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen; Üniversite: OSTİM Teknik Üniversitesini, Rektör: OSTİM Teknik Üniversitesi Rektörünü, Senato: OSTİM Teknik Üniversitesi Senatosunu, OSTİMTECH DİLMER: OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezini Merkez: OSTİMTECH DİLMER’i Müdürlük: OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Müdürlüğünü, Müdür: OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Müdürünü, Yönetim Kurulu: OSTİMTECH DİLMER Yönetim Kurulunu, KAS: Kur Ara Sınavını, KSS: Kur Sonu Sınavını, STS: Seviye Tespit Sınavını, TYS: Türkçe Yeterlik Sınavını KİG: Kendi imkânıyla ve müdürlük tarafından belirlenen eğitim ücretini ödeyerek kuruma gelen öğrenciyi, ADÖOBM: Avrupa Dilleri Öğretimi Ortak Başvuru Metni",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m5",
+   "bolum": "İKİNCİ BÖLÜM - Kabul ve Kayıt Şartları, Ücretler",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başvuru ve Kabul",
+   "tam_metin": "(1) OSTİMTECH DİLMER’in açtığı yabancı dil kurslarına gerek OSTİM Teknik Üniversitesi öğrencileri ve personeli, gerekse Üniversite dışından her düzeyden kursiyer katılabilir.\n(2) Kursiyerler, şahsen veya e-posta yoluyla başvurarak istedikleri tarihteki bir kursa kayıtlarını yaptırabilirler.\n(3) Yurt dışından kurs ücretini yatırarak başvuran kursiyerlere “Kabul Belgesi (Akseptans)” yollanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİMTECH DİLMER’in açtığı yabancı dil kurslarına gerek OSTİM Teknik Üniversitesi öğrencileri ve personeli, gerekse Üniversite dışından her düzeyden kursiyer katılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kursiyerler, şahsen veya e-posta yoluyla başvurarak istedikleri tarihteki bir kursa kayıtlarını yaptırabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yurt dışından kurs ücretini yatırarak başvuran kursiyerlere “Kabul Belgesi (Akseptans)” yollanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m6",
+   "bolum": "İKİNCİ BÖLÜM - Kabul ve Kayıt Şartları, Ücretler",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kayıt",
+   "tam_metin": "(1) Öğrencilerin kayıtları, Yükseköğretim Kurulu ve Merkez Yönetim Kurulu tarafından belirlenen esaslara göre yapılır.\n(2) Kayıt için istenen belgelerin aslı veya onaylı örneği kabul edilir.\n(3) Yönetim Kurulu tarafından başka bir belge istenmediği takdirde, kayıt için kursiyerlerden 3 adet vesikalık fotoğraf, Üniversite tarafından onaylı nüfus cüzdanı (yabancı uyruklulardan pasaport) kopyası, ücretin yatırıldığına dair belge ve kurs başvuru formu istenir.\n(4) Çeşitli nedenlerle kursa gelemeyen ya da Madde 13’te belirlenen devam koşullarına uymayan kursiyerlerin yatırdıkları kurs ücretleri geri ödenmez. Ancak parasını yatıran kursiyerler, daha sonra açılacak muadil kurslardan birine kayıt yaptırabilirler.\n(5) OSTİMTECH DİLMER’e yapılan kurs ya da sınav başvuruları Merkez tarafından yönetilir, uygulanır ve sonuçlandırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilerin kayıtları, Yükseköğretim Kurulu ve Merkez Yönetim Kurulu tarafından belirlenen esaslara göre yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kayıt için istenen belgelerin aslı veya onaylı örneği kabul edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yönetim Kurulu tarafından başka bir belge istenmediği takdirde, kayıt için kursiyerlerden 3 adet vesikalık fotoğraf, Üniversite tarafından onaylı nüfus cüzdanı (yabancı uyruklulardan pasaport) kopyası, ücretin yatırıldığına dair belge ve kurs başvuru formu istenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Çeşitli nedenlerle kursa gelemeyen ya da Madde 13’te belirlenen devam koşullarına uymayan kursiyerlerin yatırdıkları kurs ücretleri geri ödenmez. Ancak parasını yatıran kursiyerler, daha sonra açılacak muadil kurslardan birine kayıt yaptırabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "OSTİMTECH DİLMER’e yapılan kurs ya da sınav başvuruları Merkez tarafından yönetilir, uygulanır ve sonuçlandırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m7",
+   "bolum": "İKİNCİ BÖLÜM - Kabul ve Kayıt Şartları, Ücretler",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kurs ve Sınav Ücretleri",
+   "tam_metin": "(1) Kursiyerlerden alınacak sınav ve kurs ücretleri, her kurs ve kur için, Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kursiyerlerden alınacak sınav ve kurs ücretleri, her kurs ve kur için, Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurs Öğretim Esasları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Açılacak Kurslar ve İçerikleri",
+   "tam_metin": "(1) OSTİMTECH DİLMER’de hangi kursların açılacağı gelen istekler dikkate alınarak her dönem başında Yönetim Kurulu kararıyla belirlenir. Başvuru sayısı 5’in altında olan kurslar açılmaz; ancak Yönetim Kurulunun önerisi ve Senato kararı ile başvuru sayısı 5’in altında olan kurslar da açılabilir.\n(2) Merkezde Türkiye Türkçesini öğretmeye, diksiyon, etkili konuşma, yazılı ve sözlü anlatım gibi dil becerilerini geliştirmeye yönelik kurslar açılabilir.\n(3) Kurslarda verilecek derslerin içerikleri, ADÖOBM belirlenen becerileri kazandırmaya yönelik olacak şekilde Merkez tarafından hazırlanır.\n(4) Açılan kurslarda öğrencilere dil seviyelerine göre yerleştirildikleri kurlara uygun öğretim uygulanır.\n(5) Türkiye Türkçesini öğretme dışında açılacak kursların eğitim süreleri, ders içerikleri, ders saatleri ve sınavları ile Yönetim Kurulu tarafından ayrıca belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİMTECH DİLMER’de hangi kursların açılacağı gelen istekler dikkate alınarak her dönem başında Yönetim Kurulu kararıyla belirlenir. Başvuru sayısı 5’in altında olan kurslar açılmaz; ancak Yönetim Kurulunun önerisi ve Senato kararı ile başvuru sayısı 5’in altında olan kurslar da açılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezde Türkiye Türkçesini öğretmeye, diksiyon, etkili konuşma, yazılı ve sözlü anlatım gibi dil becerilerini geliştirmeye yönelik kurslar açılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurslarda verilecek derslerin içerikleri, ADÖOBM belirlenen becerileri kazandırmaya yönelik olacak şekilde Merkez tarafından hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Açılan kurslarda öğrencilere dil seviyelerine göre yerleştirildikleri kurlara uygun öğretim uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Türkiye Türkçesini öğretme dışında açılacak kursların eğitim süreleri, ders içerikleri, ders saatleri ve sınavları ile Yönetim Kurulu tarafından ayrıca belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurs Öğretim Esasları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Kurslarda Kullanılacak Materyallerin Hazırlanması ve Seçimi",
+   "tam_metin": "(1) Kurslarda kullanılacak ders materyallerinin hazırlanması ve seçimi ile ilgili esaslar, ilgili kurs sorumlusu öğretim elemanı tarafından hazırlanır ve Yönetim Kurulu kararı ile belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurslarda kullanılacak ders materyallerinin hazırlanması ve seçimi ile ilgili esaslar, ilgili kurs sorumlusu öğretim elemanı tarafından hazırlanır ve Yönetim Kurulu kararı ile belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurs Öğretim Esasları",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Dil Seviyeleri, Eğitim Süreleri, Dersler ve Ders Saatleri",
+   "tam_metin": "(1) OSTİMTECH DİLMER’de Türkiye Türkçesi öğretimi, ADÖOBM’de belirlenen dil seviyelerine Temel Seviye (A1, A2), Orta Seviye (B1,B2); İleri Seviye (C1) ve (Akademik Türkçe) göre yapılır.\n(2) OSTİMTECH DİLMER’de Türkiye Türkçesi öğrenimi, yoğun programda A1, A2, B1, B2, C1 seviyesinde verilir ve her seviye 8 haftadan (200 ders saatinden) oluşur. Ek olarak Akademik Türkçe seviyesi 4 hafta 80 ders saatinden oluşur.\n(3) Seviye sonlarında derslere bir hafta ara verilir.\n(4) OSTİMTECH DİLMER’de Çerçeve Programı’na dayalı bir değerlendirme sistemi olan ADÖOBM’ye uygun olarak Anlama (Okuma, Dinleme), Konuşma (Üretimsel Konuşma, Karşılıklı Konuşma), Yazma (Yazılı Anlatım) ve destekleyici Dil Bilgisi becerilerine dayalı; A1, A2 (Başlangıç Düzeyi); B1, B2 (Orta Düzey) ve C1, Akademik Türkçe (İleri Düzey) düzeylerde dersler verilir.\n(5) Türkçe ve İngilizce Yoğun Programlar dışında açılacak tüm yabancı dil kursları standart program çerçevesinde düzenlenir.\n(6) Standart programlar,16 haftadan olmak üzere haftada 8 saat toplamda 96 ders saatinden oluşmaktadır. Standart programda kur geçme kriterleri ise öğrencinin KAS ve KSS’den geçer not almasıdır. Sınavları başarı ile tamamlayan adaylara katılmış olduğu seviyeyi tamamladığına dair sertifika verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİMTECH DİLMER’de Türkiye Türkçesi öğretimi, ADÖOBM’de belirlenen dil seviyelerine Temel Seviye (A1, A2), Orta Seviye (B1,B2); İleri Seviye (C1) ve (Akademik Türkçe) göre yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİMTECH DİLMER’de Türkiye Türkçesi öğrenimi, yoğun programda A1, A2, B1, B2, C1 seviyesinde verilir ve her seviye 8 haftadan (200 ders saatinden) oluşur. Ek olarak Akademik Türkçe seviyesi 4 hafta 80 ders saatinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Seviye sonlarında derslere bir hafta ara verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "OSTİMTECH DİLMER’de Çerçeve Programı’na dayalı bir değerlendirme sistemi olan ADÖOBM’ye uygun olarak Anlama (Okuma, Dinleme), Konuşma (Üretimsel Konuşma, Karşılıklı Konuşma), Yazma (Yazılı Anlatım) ve destekleyici Dil Bilgisi becerilerine dayalı; A1, A2 (Başlangıç Düzeyi); B1, B2 (Orta Düzey) ve C1, Akademik Türkçe (İleri Düzey) düzeylerde dersler verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Türkçe ve İngilizce Yoğun Programlar dışında açılacak tüm yabancı dil kursları standart program çerçevesinde düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Standart programlar,16 haftadan olmak üzere haftada 8 saat toplamda 96 ders saatinden oluşmaktadır. Standart programda kur geçme kriterleri ise öğrencinin KAS ve KSS’den geçer not almasıdır. Sınavları başarı ile tamamlayan adaylara katılmış olduğu seviyeyi tamamladığına dair sertifika verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurs Öğretim Esasları",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Devam Durumu",
+   "tam_metin": "(1) OSTİMTECH DİLMER’de Türkçe Hazırlık sınıfında bulunan öğrenciler için devam zorunludur. Türkçe Hazırlık öğrencileri, derslerin en az % 80’ine devam etmekle yükümlüdürler. Devamsızlıkları toplam ders saatinin % 20’sini aşan öğrenciler, KAS’a KSS’ye ve STS’ye katılamazlar, katılsalar dahi başarısız sayılırlar, kur katılım belgesi/sertifika talep edemezler, bir üst kura devam edemezler ve kuru tekrar ederler. Fakat kur hizmeti minumum 2 kur şeklinde sağlandığından öğrenciler parasını yatırmış olduğu kur sayısı kadar kur eğitim hizmeti almaya devam edebilecektir.\n(2) Öğrencilerin alacakları sağlık raporları derse devam sürelerinin hesabında dikkate alınmaz. Sağlık durumları dışında gerçekleşen olağanüstü durumlarda (ülkeye giriş-çıkış, vize, pasaport problemleri vs.) durumu belirten olayı açıklayan dilekçe ve kanıtları Müdürlüğe sunar. Müdürlük Yönetim Kuruluna iletir ve ilgili durum Yönetim Kurulu kararına göre belirlenir.\n(3) OSTİMTECH DİLMER’e kendi isteği ile kayıt olan ve kursiyer statüsünde bulunan öğrenciler için devam zorunludur. Kursiyer öğrenciler, derslerin en az % 60’ına devam etmekle yükümlüdürler. Devamsızlıkları toplam ders saatinin % 40’ını aşan öğrenciler, KAS’a, KSS’ye ve STS’ye katılamazlar, katılsalar dahi başarısız sayılırlar, kur katılım belgesi/sertifika talep edemezler, bir üst kura devam edemezler ve kuru tekrar ederler. Fakat kur hizmeti minumum 2 kur şeklinde sağlandığından öğrenciler parasını yatırmış olduğu kur sayısı kadar kur eğitim hizmeti almaya devam edebilecektir. Öğrencilerin alacakları sağlık raporları derse devam sürelerinin hesabında dikkate alınmaz. Sağlık durumları dışında gerçekleşen olağanüstü durumlarda (ülkeye giriş-çıkış, vize, pasaport problemleri vs.) durumu belirten olayı açıklayan dilekçe ve kanıtları müdürlüğe sunar. Müdürlük Yönetim Kuruluna iletir ve ilgili durum Yönetim Kurulu kararına göre belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİMTECH DİLMER’de Türkçe Hazırlık sınıfında bulunan öğrenciler için devam zorunludur. Türkçe Hazırlık öğrencileri, derslerin en az % 80’ine devam etmekle yükümlüdürler. Devamsızlıkları toplam ders saatinin % 20’sini aşan öğrenciler, KAS’a KSS’ye ve STS’ye katılamazlar, katılsalar dahi başarısız sayılırlar, kur katılım belgesi/sertifika talep edemezler, bir üst kura devam edemezler ve kuru tekrar ederler. Fakat kur hizmeti minumum 2 kur şeklinde sağlandığından öğrenciler parasını yatırmış olduğu kur sayısı kadar kur eğitim hizmeti almaya devam edebilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencilerin alacakları sağlık raporları derse devam sürelerinin hesabında dikkate alınmaz. Sağlık durumları dışında gerçekleşen olağanüstü durumlarda (ülkeye giriş-çıkış, vize, pasaport problemleri vs.) durumu belirten olayı açıklayan dilekçe ve kanıtları Müdürlüğe sunar. Müdürlük Yönetim Kuruluna iletir ve ilgili durum Yönetim Kurulu kararına göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "OSTİMTECH DİLMER’e kendi isteği ile kayıt olan ve kursiyer statüsünde bulunan öğrenciler için devam zorunludur. Kursiyer öğrenciler, derslerin en az % 60’ına devam etmekle yükümlüdürler. Devamsızlıkları toplam ders saatinin % 40’ını aşan öğrenciler, KAS’a, KSS’ye ve STS’ye katılamazlar, katılsalar dahi başarısız sayılırlar, kur katılım belgesi/sertifika talep edemezler, bir üst kura devam edemezler ve kuru tekrar ederler. Fakat kur hizmeti minumum 2 kur şeklinde sağlandığından öğrenciler parasını yatırmış olduğu kur sayısı kadar kur eğitim hizmeti almaya devam edebilecektir. Öğrencilerin alacakları sağlık raporları derse devam sürelerinin hesabında dikkate alınmaz. Sağlık durumları dışında gerçekleşen olağanüstü durumlarda (ülkeye giriş-çıkış, vize, pasaport problemleri vs.) durumu belirten olayı açıklayan dilekçe ve kanıtları müdürlüğe sunar. Müdürlük Yönetim Kuruluna iletir ve ilgili durum Yönetim Kurulu kararına göre belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sınav Türleri, Sınavların Uygulanması ve Değerlendirilmesi, Sınav Görevlileri ve Sınav Ücretleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Sınav Türleri",
+   "tam_metin": "(1) OSTİMTECH DİLMER’ de uygulanan sınavlar şunlardır: Türkçe Yeterlilik Sınavı (TYS), Seviye Tespit Sınava (STS), Kur Ara Sınavı (KAS), Kur Sonu Sınavı (KSS).\n(2) OSTİMTECH DİLMER veya Üniversitede öğrenim görmek isteyen ya da sertifika için başvuran adayların ve Merkez öğrencilerinin Türkçe dil yeterliliklerinin 12. maddenin 1. fıkrasında belirtilen dil seviyelerinden (kur) hangisine denk geldiğini belirleyen sınavlardır. Müdürlük tarafından gerçekleştirilen sınav türleri ve uygulama usulleri aşağıdaki gibidir; TYS (Türkçe Yeterlik Sınavı): Bu sınav iki farklı şekilde uygulanmaktadır:\na) YÖS ile üniversitede öğrencilik hakkı kazanan öğrencilerin kazandıkları bölüme başlayabilmeleri için öğrencinin Türkçe seviyesini belirlemek amacıyla TYS gerçekleştirilir. Öğrencilerin OSTİMTECH DİLMER’e geliş tarihlerinin farklılık göstermesi sebebiyle sınav, iki haftada bir gerçekleştirilir. Sınav sonucunda; öğrencinin Türkçe seviyesi belirlenir. Enstitü, fakülte, yüksekokul veya meslek yüksekokullarının belirlediği Türkçe yeterlilik seviyesini sağlayan öğrenciler Türkçe Hazırlık eğitiminden muaf tutularak bölümünde öğrenimine başlar; ilgili seviyenin altında kalan öğrenciler aşağıda bulunan TYS puanlarına istinaden uygun olduğu seviyenin sınıfına yerleştirilirler. Türkçe Hazırlık sınıfı öğrencileri için TYS’ye ilk girişte ücret alınmaz. TYS sınav ücreti her eğitim döneminde Yönetim Kurulu kararıyla belirlenir.\nb) Bu sınava OSTİMTECH DİLMER’de öğrenim görmeyen, ama Türkçe dil seviyesini sertifikayla belgelemek isteyen adaylar da girebilir. Sınav Yönetim Kurulu kararıyla belirlenen ve web sayfasında ilan edilen tarihlerde gerçekleştirilir. Sınav sonucunda öğrencinin Türkçe seviyesi belirlenir ve öğrencilere ilgili kur düzeyinde sertifika verilir. Sınav ücreti her eğitim döneminde Yönetim Kurulu kararıyla belirlenir. Öğrenciler sınav öncesinde ilgili ücreti yatırmakla ve ücret dekontunu müdürlüğe bildirmekle yükümlüdür.\nc) Müdürlük, ilgili TYS sonuçlarını en geç 7 iş günü içerisinde kurumsal web sayfasında duyurmakla ve Öğrenci İşleri Daire Başkanlığına bildirmekle yükümlüdür.\n(4) STS (Seviye Tespit Sınavı): Kendi imkânıyla Merkeze gelen öğrencilerin öğrenimlerine başlayacakları kurun tespit edilmesi amacıyla yapılan sınavdır. Merkez tarafından belirlenen herhangi bir tarihte bireysel veya toplu biçimde gerçekleştirilebilir. Sınav sonucunda; öğrencinin kur tespiti Merkez tarafından yapılır. Kuru belli olan öğrenci tarafından belirlenen ilgili kur ücret(ler)ini ödeyerek kursa başlar.\n(5) KAS (Kur Ara Sınavı): Merkez öğrencilerinin ilgili kur sürecinde girmek zorunda olduğu sınavlardır. Bu sınavlar Merkez tarafından uygulanır ve değerlendirilir. Bu sınavlar için Merkez öğrencilerinden herhangi bir ücret talep edilmez.\n(6) KSS (Kur Sonu Sınavı): Merkez öğrencilerinin ilgili kur sonunda girmek zorunda olduğu sınavlardır. Bu sınavlar Merkez tarafından uygulanır ve değerlendirilir. Başarılı bulunan öğrenciler bir üst kura devam eder. Başarısız olan öğrenciler ise kuru tekrarlar. Bu sınavlar için Merkez öğrencilerinden herhangi bir ücret talep edilmez.\n(7) Diğer Sınavlar: Yukarıda belirtilen sınavlar dışında oluşabilecek durumlarla ilgili sınav hazırlama, uygulama ve değerlendirme görevi Müdürlüğe aittir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİMTECH DİLMER’ de uygulanan sınavlar şunlardır: Türkçe Yeterlilik Sınavı (TYS), Seviye Tespit Sınava (STS), Kur Ara Sınavı (KAS), Kur Sonu Sınavı (KSS).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİMTECH DİLMER veya Üniversitede öğrenim görmek isteyen ya da sertifika için başvuran adayların ve Merkez öğrencilerinin Türkçe dil yeterliliklerinin 12. maddenin 1. fıkrasında belirtilen dil seviyelerinden (kur) hangisine denk geldiğini belirleyen sınavlardır. Müdürlük tarafından gerçekleştirilen sınav türleri ve uygulama usulleri aşağıdaki gibidir; TYS (Türkçe Yeterlik Sınavı): Bu sınav iki farklı şekilde uygulanmaktadır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "YÖS ile üniversitede öğrencilik hakkı kazanan öğrencilerin kazandıkları bölüme başlayabilmeleri için öğrencinin Türkçe seviyesini belirlemek amacıyla TYS gerçekleştirilir. Öğrencilerin OSTİMTECH DİLMER’e geliş tarihlerinin farklılık göstermesi sebebiyle sınav, iki haftada bir gerçekleştirilir. Sınav sonucunda; öğrencinin Türkçe seviyesi belirlenir. Enstitü, fakülte, yüksekokul veya meslek yüksekokullarının belirlediği Türkçe yeterlilik seviyesini sağlayan öğrenciler Türkçe Hazırlık eğitiminden muaf tutularak bölümünde öğrenimine başlar; ilgili seviyenin altında kalan öğrenciler aşağıda bulunan TYS puanlarına istinaden uygun olduğu seviyenin sınıfına yerleştirilirler. Türkçe Hazırlık sınıfı öğrencileri için TYS’ye ilk girişte ücret alınmaz. TYS sınav ücreti her eğitim döneminde Yönetim Kurulu kararıyla belirlenir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bu sınava OSTİMTECH DİLMER’de öğrenim görmeyen, ama Türkçe dil seviyesini sertifikayla belgelemek isteyen adaylar da girebilir. Sınav Yönetim Kurulu kararıyla belirlenen ve web sayfasında ilan edilen tarihlerde gerçekleştirilir. Sınav sonucunda öğrencinin Türkçe seviyesi belirlenir ve öğrencilere ilgili kur düzeyinde sertifika verilir. Sınav ücreti her eğitim döneminde Yönetim Kurulu kararıyla belirlenir. Öğrenciler sınav öncesinde ilgili ücreti yatırmakla ve ücret dekontunu müdürlüğe bildirmekle yükümlüdür."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müdürlük, ilgili TYS sonuçlarını en geç 7 iş günü içerisinde kurumsal web sayfasında duyurmakla ve Öğrenci İşleri Daire Başkanlığına bildirmekle yükümlüdür."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "STS (Seviye Tespit Sınavı): Kendi imkânıyla Merkeze gelen öğrencilerin öğrenimlerine başlayacakları kurun tespit edilmesi amacıyla yapılan sınavdır. Merkez tarafından belirlenen herhangi bir tarihte bireysel veya toplu biçimde gerçekleştirilebilir. Sınav sonucunda; öğrencinin kur tespiti Merkez tarafından yapılır. Kuru belli olan öğrenci tarafından belirlenen ilgili kur ücret(ler)ini ödeyerek kursa başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "KAS (Kur Ara Sınavı): Merkez öğrencilerinin ilgili kur sürecinde girmek zorunda olduğu sınavlardır. Bu sınavlar Merkez tarafından uygulanır ve değerlendirilir. Bu sınavlar için Merkez öğrencilerinden herhangi bir ücret talep edilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "KSS (Kur Sonu Sınavı): Merkez öğrencilerinin ilgili kur sonunda girmek zorunda olduğu sınavlardır. Bu sınavlar Merkez tarafından uygulanır ve değerlendirilir. Başarılı bulunan öğrenciler bir üst kura devam eder. Başarısız olan öğrenciler ise kuru tekrarlar. Bu sınavlar için Merkez öğrencilerinden herhangi bir ücret talep edilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Diğer Sınavlar: Yukarıda belirtilen sınavlar dışında oluşabilecek durumlarla ilgili sınav hazırlama, uygulama ve değerlendirme görevi Müdürlüğe aittir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sınav Türleri, Sınavların Uygulanması ve Değerlendirilmesi, Sınav Görevlileri ve Sınav Ücretleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Sınavların Uygulanması",
+   "tam_metin": "(1) Müdürlük tarafından uygulanacak sınavlarda, sınava katılanların ADÖOBM’ye uygun olarak hazırlanan sorularla okuma, yazma, konuşma, dinleme ve destekleyici olarak dil bilgisi becerileri ölçülmektedir. Her bir beceri için ayrı sınav ve oturum gerçekleştirilir. Beceri oturumları aynı gün içerisinde birbirini takip edecek şekilde yapılır.\n(2) Tüm sınavların uygulanması ve değerlendirmesinde Madde 17’de belirtilen sınav görevlileri görev yapar.\n(3) Merkezde yapılan sınavların içerikleri ve uygulanması aşağıdaki şekilde olur: Okuma ve Dilbilgisi Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan çoktan seçmeli, açık uçlu, eşleştirmeli, boşluk doldurmalı vb. sorulardan meydana gelmektedir. Soru sayısı ve sınav süresi, sınav türüne (TYS, STS, KAS, KSS) göre Merkez tarafından belirlenir. Yazma Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan ve sınava katılanların Türkçe yazma becerilerini ortaya çıkarmak üzere seviyelerine uygun bir metin yazmalarını sağlayacak açık uçlu sorulardan meydana gelmektedir. Sınavın süresi, gerçekleştirilme usulü ve soru sayısı ilgili Merkez tarafından belirlenir. Konuşma Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan sınava katılanların Türkçe konuşma becerilerini ortaya çıkarmak üzere seviyelerine uygun bir konuşma gerçekleştirmesi esasına dayanır. Sınavın süresi, gerçekleştirilme usulü ve soru sayısı ilgili Merkez tarafından belirlenir. Dinleme Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan ve sınava katılanların Türkçe dinleme becerilerini ortaya çıkarmak üzere seviyelerine uygun bir dinleme metnine verdikleri cevapların değerlendirilmesi esasına dayanır. Sınavın süresi, gerçekleştirilme usulü ve soru sayısı ilgili Merkez tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürlük tarafından uygulanacak sınavlarda, sınava katılanların ADÖOBM’ye uygun olarak hazırlanan sorularla okuma, yazma, konuşma, dinleme ve destekleyici olarak dil bilgisi becerileri ölçülmektedir. Her bir beceri için ayrı sınav ve oturum gerçekleştirilir. Beceri oturumları aynı gün içerisinde birbirini takip edecek şekilde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tüm sınavların uygulanması ve değerlendirmesinde Madde 17’de belirtilen sınav görevlileri görev yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkezde yapılan sınavların içerikleri ve uygulanması aşağıdaki şekilde olur: Okuma ve Dilbilgisi Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan çoktan seçmeli, açık uçlu, eşleştirmeli, boşluk doldurmalı vb. sorulardan meydana gelmektedir. Soru sayısı ve sınav süresi, sınav türüne (TYS, STS, KAS, KSS) göre Merkez tarafından belirlenir. Yazma Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan ve sınava katılanların Türkçe yazma becerilerini ortaya çıkarmak üzere seviyelerine uygun bir metin yazmalarını sağlayacak açık uçlu sorulardan meydana gelmektedir. Sınavın süresi, gerçekleştirilme usulü ve soru sayısı ilgili Merkez tarafından belirlenir. Konuşma Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan sınava katılanların Türkçe konuşma becerilerini ortaya çıkarmak üzere seviyelerine uygun bir konuşma gerçekleştirmesi esasına dayanır. Sınavın süresi, gerçekleştirilme usulü ve soru sayısı ilgili Merkez tarafından belirlenir. Dinleme Sınavı: Bu sınav, DİLMER Merkezi tarafından oluşturulan ve sınava katılanların Türkçe dinleme becerilerini ortaya çıkarmak üzere seviyelerine uygun bir dinleme metnine verdikleri cevapların değerlendirilmesi esasına dayanır. Sınavın süresi, gerçekleştirilme usulü ve soru sayısı ilgili Merkez tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sınav Türleri, Sınavların Uygulanması ve Değerlendirilmesi, Sınav Görevlileri ve Sınav Ücretleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Sınavların Değerlendirilmesi",
+   "tam_metin": "(1) TYS’ye giren adaylar aşağıdaki tabloda yer alan puan değerlerine göre değerlendirilir. 60 puan ve üzeri alan adaylar bölüme başlayabilir. Bu değerlendirme yapılırken 4 alandaki becerinin (Dinleme, Okuma, Konuşma, Yazma) toplamı alınır. Her bir beceri 25 tam puan üzerinden değerlendirilir. Adaylar her beceri için 25 puan üzerinden en az 15 puan almalıdır. 60 puanın altında kalan adaylar belirtilen seviyeden Türkçe Hazırlık eğitimine başlar.Geçme barajı puanı Senato Kurul kararı ile değiştirilebilir. PUAN SEVİYE 80-100 C1 60-80 B2 50-60 B1 40-50 A2\n(2) OSTİMTECH DİLMER’de kurs görmeden OSTİM Teknik Üniversitesinin öğretim dili Türkçe olan programlarında öğrenimine devam etmek isteyen öğrenciler, TYS’de 4 alandaki beceriden (Dinleme, Okuma, Konuşma, Yazma) ve destekleyici beceri olarak Dil Bilgisi becerisinin toplamının 100 tam puan üzerinden en az 60 olması ya enstitü, fakülte, yüksekokul ya da meslek yüksekokulların belirlediği Türkçe dil yeterliliği seviyesini sağlaması gerekmektedir.\n(3) STS’ye giren adaylar aşağıdaki tabloda yer alan puan değerlerine göre değerlendirilir. Bu değerlendirme yapılırken 4 alandaki becerinin (Dinleme, Okuma, Konuşma, Yazma) ve destekleyici beceri olarak Dil Bilgisi becerisinin ortalaması alınır. Her bir beceri 100 tam puan üzerinden değerlendirilir. STS sonucunda kursiyerlere sertifika ücreti karşılığında seviye sertifikası verilebilir. PUAN SEVİYE 70-100 B2 50-70 B1 30-50 A2 0-30 A1\n(4) Türkçe Hazırlık sınıfı ve yoğun programlara kayıtlı öğrenciler için kur geçme kriterleri; devam durumu, portfolyo/sunum, ödevler, KAS ve KSS’den alınan puanların tamamının ortalamasının hesaplanmasıyla belirlenir. Bu kriterlerinin tamamının minimum 60 puana ulaşması durumunda öğrenci bir sonraki seviyeye geçer. 60 puanın altında kalan öğrenciler kuru tekrar eder.\n(5) Standart Programlarda öğrenime devam eden öğrencilerin kur seviyelerine uygun olarak hazırlanmış sorulardan 4 alandaki becerisinin (Dinleme, Okuma, Konuşma, Yazma) ve destekleyici beceri olarak Dil Bilgisi becerisinin ortalamasının KSS’de 100 tam puan üzerinden en az 60 olması gerekir. 60 puan altında kalan öğrenciler katılım belgesi veya sertifika talep edemez. Belirlenen kurs ücretini yeniden ödeyerek aynı seviyeyi tekrar okuma hakkına sahiptir.\n(6) Standart Programlarda KSS’de başarı puanı 100 tam puan üzerinden 60'ın altında olan öğrencilere ikinci bir sınav hakkı tanınır. İkinci hakkında da başarılı olamayan öğrenciler aynı seviye (kur) kursunu tekrar ederler. İkinci sınavın yapılma zamanı Müdürlüğün teklifi ve Yönetim Kurulunun kararıyla belirlenir.\n(7) Öğrenciler alacakları sağlık raporları ve sağlık durumları dışında gerçekleşen olağanüstü durumlarda (ülkeye giriş-çıkış, vize, pasaport problemleri vs.) durumu belirten olayı açıklayan dilekçe ve kanıtları Müdürlüğe sunar. Müdürlük Yönetim Kuruluna iletir ve adayın telafi sınavına kabulü Yönetim Kurulu kararına göre belirlenir.\n(8) Bu Yönerge hükümlerine göre başarı koşullarını yerine getiremeyen öğrencilere bir alt kurun sertifikası verilir. OSTİMTECH DİLMER’in düzenlediği kurslara ait sertifikalarda Müdür ve Rektör’ün katılım belgesinde ise sadece Müdürün imzası bulunur.\n(9) Sertifika üzerinde, kişiye özel aday numarası, başarı ile tamamlanan programın dili, seviyesi, amacı belirtilir.\n(10) Sınav OSTİMTECH DİLMER’in genel web sayfasında duyurulur. Sertifika kursiyere elden teslim edilir. Sertifika düzenlenene kadar adaya e-imzalı geçici sınav sonuç belgesi verilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "TYS’ye giren adaylar aşağıdaki tabloda yer alan puan değerlerine göre değerlendirilir. 60 puan ve üzeri alan adaylar bölüme başlayabilir. Bu değerlendirme yapılırken 4 alandaki becerinin (Dinleme, Okuma, Konuşma, Yazma) toplamı alınır. Her bir beceri 25 tam puan üzerinden değerlendirilir. Adaylar her beceri için 25 puan üzerinden en az 15 puan almalıdır. 60 puanın altında kalan adaylar belirtilen seviyeden Türkçe Hazırlık eğitimine başlar.Geçme barajı puanı Senato Kurul kararı ile değiştirilebilir. PUAN SEVİYE 80-100 C1 60-80 B2 50-60 B1 40-50 A2",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİMTECH DİLMER’de kurs görmeden OSTİM Teknik Üniversitesinin öğretim dili Türkçe olan programlarında öğrenimine devam etmek isteyen öğrenciler, TYS’de 4 alandaki beceriden (Dinleme, Okuma, Konuşma, Yazma) ve destekleyici beceri olarak Dil Bilgisi becerisinin toplamının 100 tam puan üzerinden en az 60 olması ya enstitü, fakülte, yüksekokul ya da meslek yüksekokulların belirlediği Türkçe dil yeterliliği seviyesini sağlaması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "STS’ye giren adaylar aşağıdaki tabloda yer alan puan değerlerine göre değerlendirilir. Bu değerlendirme yapılırken 4 alandaki becerinin (Dinleme, Okuma, Konuşma, Yazma) ve destekleyici beceri olarak Dil Bilgisi becerisinin ortalaması alınır. Her bir beceri 100 tam puan üzerinden değerlendirilir. STS sonucunda kursiyerlere sertifika ücreti karşılığında seviye sertifikası verilebilir. PUAN SEVİYE 70-100 B2 50-70 B1 30-50 A2 0-30 A1",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Türkçe Hazırlık sınıfı ve yoğun programlara kayıtlı öğrenciler için kur geçme kriterleri; devam durumu, portfolyo/sunum, ödevler, KAS ve KSS’den alınan puanların tamamının ortalamasının hesaplanmasıyla belirlenir. Bu kriterlerinin tamamının minimum 60 puana ulaşması durumunda öğrenci bir sonraki seviyeye geçer. 60 puanın altında kalan öğrenciler kuru tekrar eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Standart Programlarda öğrenime devam eden öğrencilerin kur seviyelerine uygun olarak hazırlanmış sorulardan 4 alandaki becerisinin (Dinleme, Okuma, Konuşma, Yazma) ve destekleyici beceri olarak Dil Bilgisi becerisinin ortalamasının KSS’de 100 tam puan üzerinden en az 60 olması gerekir. 60 puan altında kalan öğrenciler katılım belgesi veya sertifika talep edemez. Belirlenen kurs ücretini yeniden ödeyerek aynı seviyeyi tekrar okuma hakkına sahiptir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Standart Programlarda KSS’de başarı puanı 100 tam puan üzerinden 60'ın altında olan öğrencilere ikinci bir sınav hakkı tanınır. İkinci hakkında da başarılı olamayan öğrenciler aynı seviye (kur) kursunu tekrar ederler. İkinci sınavın yapılma zamanı Müdürlüğün teklifi ve Yönetim Kurulunun kararıyla belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrenciler alacakları sağlık raporları ve sağlık durumları dışında gerçekleşen olağanüstü durumlarda (ülkeye giriş-çıkış, vize, pasaport problemleri vs.) durumu belirten olayı açıklayan dilekçe ve kanıtları Müdürlüğe sunar. Müdürlük Yönetim Kuruluna iletir ve adayın telafi sınavına kabulü Yönetim Kurulu kararına göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bu Yönerge hükümlerine göre başarı koşullarını yerine getiremeyen öğrencilere bir alt kurun sertifikası verilir. OSTİMTECH DİLMER’in düzenlediği kurslara ait sertifikalarda Müdür ve Rektör’ün katılım belgesinde ise sadece Müdürün imzası bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Sertifika üzerinde, kişiye özel aday numarası, başarı ile tamamlanan programın dili, seviyesi, amacı belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Sınav OSTİMTECH DİLMER’in genel web sayfasında duyurulur. Sertifika kursiyere elden teslim edilir. Sertifika düzenlenene kadar adaya e-imzalı geçici sınav sonuç belgesi verilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sınav Türleri, Sınavların Uygulanması ve Değerlendirilmesi, Sınav Görevlileri ve Sınav Ücretleri",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Sınav Görevlileri",
+   "tam_metin": "(1) Sınavlarda görev alacak personelin görev dağılımı Müdürlük tarafından şu şekilde gerçekleştirilir:\n(1) Sınav Koordinatörü: Sınavın, bütün salonlarda Kurs Yönergesine uygun biçimde yürütülmesinden ve Merkezin belirlediği yükümlülüklerden birinci derecede sorumludur. Sınavın hazırlanması, uygulanması ve değerlendirilmesinde görevli, Merkezlerin koordine edilmesi, sınav güvenliğinin sağlanması, sınavda ortaya çıkacak aksaklıkların giderilmesi vb. görevleri yapmakla yükümlüdür.\n(2) Salon Başkanı: Müdürlük tarafından belirlenir. Gerçekleştirilecek her oturumda Merkez tarafından verilen sınav evraklarının uygulanmasını, toplanmasını ve teslim edilmesini sağlar. Görevleri; • Sınav Koordinatöründen imza karşılığında, sınav başlangıcından 1 saat önce Salon Sınav Evrakını teslim almak, • Sınav öncesinde gözetmenlerle beraber salonunun sınava hazırlanmasını sağlamak, (gerekli ise uygun şekilde sıraları numaralandırmak) • Sınav evrakını dağıtmadan önce kontrol ederek, eksiklikler olup olmadığını tespit etmek, eksiklikler olması durumunda tutanak düzenleyerek Koordinatörüne durumu iletmek ve yeni soru kitapçığı/optik cevap kâğıdı temin etmek, • Sınava girecek öğrenci listesine uygun olarak öğrencilerin kimliklerinin kontrolünü sağlamak ve öğrencileri salona yerleştirmek, • Öğrenci sınav optik cevap kâğıdında kitapçık türünün doğru olarak kodlanmasını sağlamak, • Sınav başlamadan önce sınavda uyulacak kuralları yüksek sesle öğrencilere okumak ve sınavın zamanında başlamasını ve bitmesini sağlamak, • Salon Sınav Evrakını sınav bitiminde Sınav Koordinatörüne imza karşılığında teslim etmek.\n(3) Gözetmen / Yedek Gözetmen: Merkez tarafından belirlenir. Görevleri; • Görev yapacağı salonu Sınav Koordinatöründen öğrenir ve Sınav Görevli Listesini imzalar, geldiği saati yazar. Geldiğini Salon Başkanına bildirir. • Salon Başkanının yetki ve sorumluluğunda olmak üzere, görevlendirildiği salonda, sınavın kurallara uygun olarak yürütülmesini gözetir ve Salon Başkanına sınavla süreçleri ile ilgili her konuda yardım eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sınavlarda görev alacak personelin görev dağılımı Müdürlük tarafından şu şekilde gerçekleştirilir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": "Sınav Koordinatörü: Sınavın, bütün salonlarda Kurs Yönergesine uygun biçimde yürütülmesinden ve Merkezin belirlediği yükümlülüklerden birinci derecede sorumludur. Sınavın hazırlanması, uygulanması ve değerlendirilmesinde görevli, Merkezlerin koordine edilmesi, sınav güvenliğinin sağlanması, sınavda ortaya çıkacak aksaklıkların giderilmesi vb. görevleri yapmakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Salon Başkanı: Müdürlük tarafından belirlenir. Gerçekleştirilecek her oturumda Merkez tarafından verilen sınav evraklarının uygulanmasını, toplanmasını ve teslim edilmesini sağlar. Görevleri; • Sınav Koordinatöründen imza karşılığında, sınav başlangıcından 1 saat önce Salon Sınav Evrakını teslim almak, • Sınav öncesinde gözetmenlerle beraber salonunun sınava hazırlanmasını sağlamak, (gerekli ise uygun şekilde sıraları numaralandırmak) • Sınav evrakını dağıtmadan önce kontrol ederek, eksiklikler olup olmadığını tespit etmek, eksiklikler olması durumunda tutanak düzenleyerek Koordinatörüne durumu iletmek ve yeni soru kitapçığı/optik cevap kâğıdı temin etmek, • Sınava girecek öğrenci listesine uygun olarak öğrencilerin kimliklerinin kontrolünü sağlamak ve öğrencileri salona yerleştirmek, • Öğrenci sınav optik cevap kâğıdında kitapçık türünün doğru olarak kodlanmasını sağlamak, • Sınav başlamadan önce sınavda uyulacak kuralları yüksek sesle öğrencilere okumak ve sınavın zamanında başlamasını ve bitmesini sağlamak, • Salon Sınav Evrakını sınav bitiminde Sınav Koordinatörüne imza karşılığında teslim etmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Gözetmen / Yedek Gözetmen: Merkez tarafından belirlenir. Görevleri; • Görev yapacağı salonu Sınav Koordinatöründen öğrenir ve Sınav Görevli Listesini imzalar, geldiği saati yazar. Geldiğini Salon Başkanına bildirir. • Salon Başkanının yetki ve sorumluluğunda olmak üzere, görevlendirildiği salonda, sınavın kurallara uygun olarak yürütülmesini gözetir ve Salon Başkanına sınavla süreçleri ile ilgili her konuda yardım eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sınav Türleri, Sınavların Uygulanması ve Değerlendirilmesi, Sınav Görevlileri ve Sınav Ücretleri",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Sınav Ücretleri",
+   "tam_metin": "(1) Sınav ücretleri Merkeze ait banka hesabına yatırılmalı, dekontta sınava girecek kişinin adı-soyadı ve sınav türü mutlaka belirtilmelidir. Sınav ücretini ilgili hesaba yatıran kişi, banka dekontunun aslını ve pasaport fotokopisini/kimlik belgesini Merkezdeki kayıt görevlisine teslim ederek sınav giriş formu doldurmalıdır. Dönem boyunca gerçekleştirilecek sınavların ücretleri, (varsa) uygulanacak indirim oranları ilgili dönem başında Yönetim Kurulu tarafından belirlenir.\n(2) OSTİMTECH DİLMER’e kayıt yaptıran ve kurs ücreti ödeyen öğrenci ve personelden Yönetim Kurulu kararı ile belirlenen ücret talep edilir.\n(3) Merkezin iş birliği protokolü yaptığı kurum ve kuruluşlarda uygulanacak sınavlar ve sınav ücretlerinde ilgili protokolün maddeleri esas alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sınav ücretleri Merkeze ait banka hesabına yatırılmalı, dekontta sınava girecek kişinin adı-soyadı ve sınav türü mutlaka belirtilmelidir. Sınav ücretini ilgili hesaba yatıran kişi, banka dekontunun aslını ve pasaport fotokopisini/kimlik belgesini Merkezdeki kayıt görevlisine teslim ederek sınav giriş formu doldurmalıdır. Dönem boyunca gerçekleştirilecek sınavların ücretleri, (varsa) uygulanacak indirim oranları ilgili dönem başında Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİMTECH DİLMER’e kayıt yaptıran ve kurs ücreti ödeyen öğrenci ve personelden Yönetim Kurulu kararı ile belirlenen ücret talep edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkezin iş birliği protokolü yaptığı kurum ve kuruluşlarda uygulanacak sınavlar ve sınav ücretlerinde ilgili protokolün maddeleri esas alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Sınav Türleri, Sınavların Uygulanması ve Değerlendirilmesi, Sınav Görevlileri ve Sınav Ücretleri",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Sınav Ücretlerinin İadesi",
+   "tam_metin": "(1) Sınav, Merkez tarafından gerçekleştirilen bir hizmettir ve sınava giren kişilerin ödedikleri sınav ücreti herhangi bir durumda iade edilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sınav, Merkez tarafından gerçekleştirilen bir hizmettir ve sınava giren kişilerin ödedikleri sınav ücreti herhangi bir durumda iade edilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m20",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Disiplin işleri",
+   "tam_metin": "(1) Öğrenciler, kurslara devam ettikleri sürece OSTİMTECH öğrencisi sayılırlar ve ilgili kanun ve yönetmeliklere uymaları gerekir. Disiplin suçu işleyen öğrenciler hakkında 18/08/2012 tarihli ve 28388 sayılı Resmî Gazetede yayımlanan Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği ve 2547 sayılı kanunun 54. Maddesinde belirtilen hükümler uygulanır.\n(2) Kursiyerler için OSTİMTECH DİLMER disiplin kurulu, OSTİMTECH DİLMER Yönetim Kuruludur. Üniversitenin kayıtlı öğrencileri için disiplin kurulu üniversite Yönetim Kuruludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler, kurslara devam ettikleri sürece OSTİMTECH öğrencisi sayılırlar ve ilgili kanun ve yönetmeliklere uymaları gerekir. Disiplin suçu işleyen öğrenciler hakkında 18/08/2012 tarihli ve 28388 sayılı Resmî Gazetede yayımlanan Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği ve 2547 sayılı kanunun 54. Maddesinde belirtilen hükümler uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kursiyerler için OSTİMTECH DİLMER disiplin kurulu, OSTİMTECH DİLMER Yönetim Kuruludur. Üniversitenin kayıtlı öğrencileri için disiplin kurulu üniversite Yönetim Kuruludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m21",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Mali İşler",
+   "tam_metin": "(1) Kurslar için kursiyerlerden veya kuruluşlardan alınacak kurs ücretleri günün şartlarına göre her kurs ve kur için Yönetim Kurulu tarafından tespit edilir.\n(2) Merkez bünyesinde ders veren öğretim elemanlarına, yürürlükteki mevzuat hükümleri çerçevesinde Yönetim Kurulu’nun teklifi ve Rektörlük oluru ile belirlenecek esaslar dâhilinde ders ücreti ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurslar için kursiyerlerden veya kuruluşlardan alınacak kurs ücretleri günün şartlarına göre her kurs ve kur için Yönetim Kurulu tarafından tespit edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez bünyesinde ders veren öğretim elemanlarına, yürürlükteki mevzuat hükümleri çerçevesinde Yönetim Kurulu’nun teklifi ve Rektörlük oluru ile belirlenecek esaslar dâhilinde ders ücreti ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m23",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Mazeret Sınavları",
+   "tam_metin": "(1) Kabul edilebilir ve belgelendirilebilir mazeretleri sebebiyle sınavlara giremeyen öğrenciler, ilgili resmi evrakla Müdürlüğe yazılı olarak başvurur.\n(2) Başvurunun, söz konusu mazeretin bitimini takip eden 7 gün içinde yapılması gerekir.\n(3) Başvurusu, Müdürlük tarafında uygun bulunan öğrenciler, Merkezin belirleyeceği tarih ve yerde mazeret sınavına alınırlar.\n(4) Mazaret sınavının tekrarı yoktur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kabul edilebilir ve belgelendirilebilir mazeretleri sebebiyle sınavlara giremeyen öğrenciler, ilgili resmi evrakla Müdürlüğe yazılı olarak başvurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurunun, söz konusu mazeretin bitimini takip eden 7 gün içinde yapılması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başvurusu, Müdürlük tarafında uygun bulunan öğrenciler, Merkezin belirleyeceği tarih ve yerde mazeret sınavına alınırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Mazaret sınavının tekrarı yoktur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m24",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yaz Öğrenimi",
+   "tam_metin": "(1) Akademik yılsonunda, başarısız olan öğrenciler için, yeterli sayıda öğrencinin (en az 10 kişi) başvurusu olması hâlinde Müdürlüğün kararı ve Senatonun onayı ile yaz öğrenimi programı düzenlenebilir. Yaz öğrenimi ilgili hususlar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik yılsonunda, başarısız olan öğrenciler için, yeterli sayıda öğrencinin (en az 10 kişi) başvurusu olması hâlinde Müdürlüğün kararı ve Senatonun onayı ile yaz öğrenimi programı düzenlenebilir. Yaz öğrenimi ilgili hususlar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m25",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Harcama Yetkilisi",
+   "tam_metin": "(1) Merkezin harcama yetkilisi Rektördür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin harcama yetkilisi Rektördür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m26",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Personel İhtiyacı",
+   "tam_metin": "(1) Merkezin akademik, idari ve teknik personel ihtiyacı, 2547 sayılı Kanunun 13’üncü maddesine göre Rektör tarafından görevlendirilecek personel tarafından karşılanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin akademik, idari ve teknik personel ihtiyacı, 2547 sayılı Kanunun 13’üncü maddesine göre Rektör tarafından görevlendirilecek personel tarafından karşılanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m27",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Yönergede bulunmayan hükümler",
+   "tam_metin": "(1) Bu Yönergede bulunmayan konular için OSTİM Teknik Üniversitesi DİLMER Yönetmeliği ve Yönetim Kurulu’nun önerisi üzerine Üniversite Senatosunca alınacak kararlar uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede bulunmayan konular için OSTİM Teknik Üniversitesi DİLMER Yönetmeliği ve Yönetim Kurulu’nun önerisi üzerine Üniversite Senatosunca alınacak kararlar uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretim_uygulama_ve_arastirma_merkezi_kurs_m28",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Yürürlük ve yürütme",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Senatosunca onaylandığı tarihte yürürlüğe girer ve OSTİM Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Senatosunca onaylandığı tarihte yürürlüğe girer ve OSTİM Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

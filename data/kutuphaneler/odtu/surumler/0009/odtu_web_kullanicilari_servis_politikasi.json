@@ -1,0 +1,387 @@
+{
+ "mevzuat_id": "mevzuat:odtu_web_kullanicilari_servis_politikasi",
+ "ad": "ODTÜ Web Kullanıcıları Servis Politikası",
+ "kisa_ad": "Web Kullanıcıları Servis Politikası",
+ "madde_prefix": "odtu_web_kullanicilari_servis_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "127 Web Kullanıcıları Servis Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_web_kullanicilari_servis_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Web Kullanıcıları Servis Politikası Tanım ODTÜ Bilgi İşlem…",
+   "tam_metin": "(1) Web Kullanıcıları Servis Politikası Tanım ODTÜ Bilgi İşlem Daire Başkanlığı (BİDB) \"web kullanıcıları servisi\", ODTÜ'deki akademik-idari birimler, öğrenci toplulukları ve etkinlik organizasyonlarına yönelik web sayfası oluşturulabilmeleri amacıyla, ODTÜ merkezi sunucularından erişilebilen www**** şeklindeki kullanıcı kodlarının açılması, alan adının tanımlanması ve ardından gerçekleştirilen hizmetleri kapsamaktadır. BİDB, web kullanıcılarına web sayfalarını oluşturmaları için gerekli ve uygun (BİDB'nın teknik kapasitesi ve güvenlik konuları çerçevesinde) teknik altyapı ile araçları sağlamakla yükümlüdür. BİDB'nın web kullanıcıları tarafından oluşturulmuş web sayfalarının içeriği üzerinde herhangi bir sorumluluğu yoktur. Web kullanıcı kodu başvurusu yapan idari sorumlular bu sayfaların içeriğinden yasalar nezdinde sorumludur. BİDB bu sayfaların içeriğini kontrol ve takip etmekle yükümlü değildir; bu sayfaların içeriği ile ilgili güvence sağlamaz. BİDB hiç bir durumda, doğrudan veya dolaylı olarak, bu sayfalarda sunulan içeriğin kullanımı veya referans gösterilmesi ile ilgili oluşabilecek veya oluştuğu iddia edilebilecek sorun veya zararlardan sorumlu tutulamaz.\n(2) Servisten Yararlanabilecek Birimler/Kişiler ve Servisin Kapsamı ODTÜ'deki;\n(3) 1. Tüm akademik/idari birimler; bölüm/birimlerini tanıtmak, bölüm birim kapsamında servis, laboratuvar vb tanıtmak;\n(4) 2. Öğrenci topluluk ve takımları; topluluklarını ve faaliyetlerini tanıtmak ve etkinlikleri hakkında bilgi vermek;",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Web Kullanıcıları Servis Politikası Tanım ODTÜ Bilgi İşlem Daire Başkanlığı (BİDB) \"web kullanıcıları servisi\", ODTÜ'deki akademik-idari birimler, öğrenci toplulukları ve etkinlik organizasyonlarına yönelik web sayfası oluşturulabilmeleri amacıyla, ODTÜ merkezi sunucularından erişilebilen www**** şeklindeki kullanıcı kodlarının açılması, alan adının tanımlanması ve ardından gerçekleştirilen hizmetleri kapsamaktadır. BİDB, web kullanıcılarına web sayfalarını oluşturmaları için gerekli ve uygun (BİDB'nın teknik kapasitesi ve güvenlik konuları çerçevesinde) teknik altyapı ile araçları sağlamakla yükümlüdür. BİDB'nın web kullanıcıları tarafından oluşturulmuş web sayfalarının içeriği üzerinde herhangi bir sorumluluğu yoktur. Web kullanıcı kodu başvurusu yapan idari sorumlular bu sayfaların içeriğinden yasalar nezdinde sorumludur. BİDB bu sayfaların içeriğini kontrol ve takip etmekle yükümlü değildir; bu sayfaların içeriği ile ilgili güvence sağlamaz. BİDB hiç bir durumda, doğrudan veya dolaylı olarak, bu sayfalarda sunulan içeriğin kullanımı veya referans gösterilmesi ile ilgili oluşabilecek veya oluştuğu iddia edilebilecek sorun veya zararlardan sorumlu tutulamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Servisten Yararlanabilecek Birimler/Kişiler ve Servisin Kapsamı ODTÜ'deki;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1. Tüm akademik/idari birimler; bölüm/birimlerini tanıtmak, bölüm birim kapsamında servis, laboratuvar vb tanıtmak;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "2. Öğrenci topluluk ve takımları; topluluklarını ve faaliyetlerini tanıtmak ve etkinlikleri hakkında bilgi vermek;",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_web_kullanicilari_servis_politikasi_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "3. ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik",
+   "tam_metin": "(1) 3. ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyon sorumluları (ODTÜ mensubu olmaları gerekmektedir), bu etkinlik ve organizasyonlar hakkında bilgi vermek;\n(2) 4. Akademik personel ve yüksek lisans öğrencileri, akademik çalışmalarında kullanmak;\n(3) amaçlarıyla BİDB merkezi sunucularından erişebilecekleri web kullanıcı kodlarını edinebilirler.\n(4) Açılan web kullanıcı kodu, sadece gerekçesi belirtilmiş olan web sayfalarının hazırlanıp sunulması için kullanılabilir. Web kullanıcı kodu sorumlusu; bu kodun amacı doğrultusunda kullanılmasını sağlamakla yükümlüdür.\n(5) Üniversitede verilen derslere yönelik web sayfası oluşturmak amacıyla talep edilen web kullanıcı kodu başvuruları kabul edilmemektedir. Derslere yönelik web sayfası oluşturmak isteyen birim/kişilerin Enformatik Enstitüsü sorumluluğundaki ODTUClass sistemini kullanmaları önerilmektedir.\n(6) Başvuru Şekli Merkezi sistemler üzerinde açılan kullanıcı kodları en fazla 8 karakterli olabilir. Bu nedenle web kullanıcı kodları www***** şeklindedir; ***** yerine en fazla 5 karakterden oluşan ve web sayfasının amacına/konusuna uygun bir kısaltma olabilir.\n(7) ODTÜ Kuzey Kıbrıs Yerleşkesi'nden yapılan başvurularda açılacak olan kullanıcı kodu wwwk**** şeklinde olmalıdır.\n(8) Alan adları için teknik anlamda bir karakter kısıtlaması bulunmamaktadır, ancak seçilecek alan adının pratik sebeplerden ötürü 25 karakterden uzun olmaması, talep edilen kullanıcı hesabının içeriğine ve amacına uygun bir ifadeye sahip olması beklenmektedir.\n(9) ODTÜ Kuzey Kıbrıs Yerleşkesi'nden yapılan başvurularda alan adı www.*******.ncc.metu.edu.tr, www.*******.kkk.metu.edu.tr şekillerinde tanımlanacaktır.\n(10) İdari ve akademik birimlere yönelik web kullanıcı kodları ve alan adları ilgili birimin EİS (Elektronik İletişim Sistemi) kodları kullanılarak aşağıdaki şekilde tanımlanır:\n(11) Web kullanıcı kodu: wwweis Alan Adı: eis.metu.edu.tr Akademik ve idari birimlerimize bağlı bir servis ya da proje ile ilgili web hesapları için tanımlanan alan adı ilgili birime tahsis edilmiş alan adı ile beraber tanımlanır. Akademik bölüm dersleri ve ders kapsamında yapılan faaliyetler, ilgili bölüme tahsis edilmiş alan adının altında tanımlanır. Örneğin molsim-chem.metu.edu.tr, sp-ie.metu.edu.tr gibi.\n(12) Web kullanıcı kodu ve alan adı edinmek için \"Yeni Web Kullanıcı Kodu ve Alan Adı Başvuru Formu\" doldurulup gönderilmelidir. Web kullanıcı kodu başvurusunda bulunan kişi ilgili web sayfasının \"idari sorumlusu\" olur. Bu sebeple;\n(13) • Akademik ve idari birimler için ilgili birimin yöneticisi (fakülteler için dekan, enstitüler için enstitü müdürü, bölümler için bölüm başkanı, merkezler için merkez müdürü, idari birimler için daire başkanı, müdür gibi birim yöneticileri)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyon sorumluları (ODTÜ mensubu olmaları gerekmektedir), bu etkinlik ve organizasyonlar hakkında bilgi vermek;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "4. Akademik personel ve yüksek lisans öğrencileri, akademik çalışmalarında kullanmak;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "amaçlarıyla BİDB merkezi sunucularından erişebilecekleri web kullanıcı kodlarını edinebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Açılan web kullanıcı kodu, sadece gerekçesi belirtilmiş olan web sayfalarının hazırlanıp sunulması için kullanılabilir. Web kullanıcı kodu sorumlusu; bu kodun amacı doğrultusunda kullanılmasını sağlamakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Üniversitede verilen derslere yönelik web sayfası oluşturmak amacıyla talep edilen web kullanıcı kodu başvuruları kabul edilmemektedir. Derslere yönelik web sayfası oluşturmak isteyen birim/kişilerin Enformatik Enstitüsü sorumluluğundaki ODTUClass sistemini kullanmaları önerilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Başvuru Şekli Merkezi sistemler üzerinde açılan kullanıcı kodları en fazla 8 karakterli olabilir. Bu nedenle web kullanıcı kodları www***** şeklindedir; ***** yerine en fazla 5 karakterden oluşan ve web sayfasının amacına/konusuna uygun bir kısaltma olabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "ODTÜ Kuzey Kıbrıs Yerleşkesi'nden yapılan başvurularda açılacak olan kullanıcı kodu wwwk**** şeklinde olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Alan adları için teknik anlamda bir karakter kısıtlaması bulunmamaktadır, ancak seçilecek alan adının pratik sebeplerden ötürü 25 karakterden uzun olmaması, talep edilen kullanıcı hesabının içeriğine ve amacına uygun bir ifadeye sahip olması beklenmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "ODTÜ Kuzey Kıbrıs Yerleşkesi'nden yapılan başvurularda alan adı www.*******.ncc.metu.edu.tr, www.*******.kkk.metu.edu.tr şekillerinde tanımlanacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "İdari ve akademik birimlere yönelik web kullanıcı kodları ve alan adları ilgili birimin EİS (Elektronik İletişim Sistemi) kodları kullanılarak aşağıdaki şekilde tanımlanır:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Web kullanıcı kodu: wwweis Alan Adı: eis.metu.edu.tr Akademik ve idari birimlerimize bağlı bir servis ya da proje ile ilgili web hesapları için tanımlanan alan adı ilgili birime tahsis edilmiş alan adı ile beraber tanımlanır. Akademik bölüm dersleri ve ders kapsamında yapılan faaliyetler, ilgili bölüme tahsis edilmiş alan adının altında tanımlanır. Örneğin molsim-chem.metu.edu.tr, sp-ie.metu.edu.tr gibi.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Web kullanıcı kodu ve alan adı edinmek için \"Yeni Web Kullanıcı Kodu ve Alan Adı Başvuru Formu\" doldurulup gönderilmelidir. Web kullanıcı kodu başvurusunda bulunan kişi ilgili web sayfasının \"idari sorumlusu\" olur. Bu sebeple;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "• Akademik ve idari birimler için ilgili birimin yöneticisi (fakülteler için dekan, enstitüler için enstitü müdürü, bölümler için bölüm başkanı, merkezler için merkez müdürü, idari birimler için daire başkanı, müdür gibi birim yöneticileri)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_web_kullanicilari_servis_politikasi_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "3. ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik",
+   "tam_metin": "(1) • Öğrenci toplulukları için, ilgili topluluğun akademik danışmanları;\n(2) • Spor takımları için, ilgili topluluğun akademik danışmanı, ancak akademi danışman yoksa Spor Müdürlüğü'nden bir yetkili;\n(3) • Doktora/yüksek lisans öğrencileri için, tez danışmanları;\n(4) • Akademik araştırma grupları için söz konusu grubun akademik danışmanı;\n(5) • ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyonlar için, bu etkinlik/organizasyondan sorumlu bir akademik/idari personel;\n(6) başvuru formuna kişisel kullanıcı kodu ve şifresi ile girerek, başvuruyu yapmalıdır. ODTÜ Kuzey Kıbrıs Yerleşkesi'nden yapılan başvurularda başvurunun Kıbrıs Yerleşkesi üzerinden yapıldığı belirtilmelidir.\n(7) Web kullanıcı kodu ve alan adı ile ilgili gerekli tüm tanımlamalar yapıldıktan sonra kullanıcı kodundan sorumlu olacak kişinin e-posta adresine konu ile ilgili bilgi mesajı iletilir.\n(8) \"Web Kullanıcı Kodu Sorumluları\"nın sahip olması gereken özellikler:\n(9) Web kullanıcı kodundan sorumlu olacak kişilerin temel Unix bilgisi, HTML bilgisi ve/ya web sayfası hazırlama araçları kullanma becerisi, bilgi güvenliği okuryazarlığı ve teknik İngilizce bilgisine sahip olması gereklidir.\n(10) Kullanıcı Kodunun Açılması ve Alan Adının Tanımlanması Web kullanıcı kodu ve alan adı isteği BİDB'na ulaştıktan ve değerlendirildikten sonra;\n(11) • Başvuru sırasında iletilen talebe yönelik olarak daha önceden açılmış bir kullanıcı kodu varsa, talep sahibi konudan haberdar edilir. BİDB ve talep sahibi tarafından uygun görüldüğünde, talep sahibi var olan kullanıcı koduiçin yetkilendirilerek yeni şifreyi alması sağlanır.\n(12) • Başvuru sırasında iletilen talebe yönelik olarak daha önceden açılmış bir web kullanıcı kodu yoksa, www**** şeklinde bir kullanıcı kodu açılması için gerekli işlemler Kullanıcı Hizmetleri Grubu işbirliği ile yapılır.\n(13) • Benzer şekilde, talep edilen alan adı daha önceden tanımlı değilse ve uygun görülürse, gerekli tanımlamalar yapılır.\n(14) • Kıbrıs Yerleşkesi üzerinden yapılan web kullanıcı kodu başvuruları KKK Bilgi Teknolojileri Müdürlüğü'ne (KKK-BTM) ulaşmaktadır, yukarıdaki işlem aşamaları KKK- BTM için de geçerlidir. Kıbrıs Kampusu adına açılacak werb hesaplarının değerlendirme, tanımlama ve teknik desteği ODTÜ Kıbrıs Kampüsü BTM tarafından yürütülmektedir.\n(15) Web Kullanıcı Kodunun Kapatılması ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyonlar ile akademik çalışmalar için açılan kullanıcı kodları, başvuru formunda talep edilen sürenin bitiminde kapatılır.\n(16) Akademik ve idari birimler ile öğrenci toplulukları için tanımlanan web kullanıcı kodları ilgili birim/topluluk faaliyetleri sürdüğü sürece açık tutulmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "• Öğrenci toplulukları için, ilgili topluluğun akademik danışmanları;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Spor takımları için, ilgili topluluğun akademik danışmanı, ancak akademi danışman yoksa Spor Müdürlüğü'nden bir yetkili;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Doktora/yüksek lisans öğrencileri için, tez danışmanları;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Akademik araştırma grupları için söz konusu grubun akademik danışmanı;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyonlar için, bu etkinlik/organizasyondan sorumlu bir akademik/idari personel;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "başvuru formuna kişisel kullanıcı kodu ve şifresi ile girerek, başvuruyu yapmalıdır. ODTÜ Kuzey Kıbrıs Yerleşkesi'nden yapılan başvurularda başvurunun Kıbrıs Yerleşkesi üzerinden yapıldığı belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Web kullanıcı kodu ve alan adı ile ilgili gerekli tüm tanımlamalar yapıldıktan sonra kullanıcı kodundan sorumlu olacak kişinin e-posta adresine konu ile ilgili bilgi mesajı iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "\"Web Kullanıcı Kodu Sorumluları\"nın sahip olması gereken özellikler:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Web kullanıcı kodundan sorumlu olacak kişilerin temel Unix bilgisi, HTML bilgisi ve/ya web sayfası hazırlama araçları kullanma becerisi, bilgi güvenliği okuryazarlığı ve teknik İngilizce bilgisine sahip olması gereklidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Kullanıcı Kodunun Açılması ve Alan Adının Tanımlanması Web kullanıcı kodu ve alan adı isteği BİDB'na ulaştıktan ve değerlendirildikten sonra;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Başvuru sırasında iletilen talebe yönelik olarak daha önceden açılmış bir kullanıcı kodu varsa, talep sahibi konudan haberdar edilir. BİDB ve talep sahibi tarafından uygun görüldüğünde, talep sahibi var olan kullanıcı koduiçin yetkilendirilerek yeni şifreyi alması sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Başvuru sırasında iletilen talebe yönelik olarak daha önceden açılmış bir web kullanıcı kodu yoksa, www**** şeklinde bir kullanıcı kodu açılması için gerekli işlemler Kullanıcı Hizmetleri Grubu işbirliği ile yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "• Benzer şekilde, talep edilen alan adı daha önceden tanımlı değilse ve uygun görülürse, gerekli tanımlamalar yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "• Kıbrıs Yerleşkesi üzerinden yapılan web kullanıcı kodu başvuruları KKK Bilgi Teknolojileri Müdürlüğü'ne (KKK-BTM) ulaşmaktadır, yukarıdaki işlem aşamaları KKK- BTM için de geçerlidir. Kıbrıs Kampusu adına açılacak werb hesaplarının değerlendirme, tanımlama ve teknik desteği ODTÜ Kıbrıs Kampüsü BTM tarafından yürütülmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Web Kullanıcı Kodunun Kapatılması ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyonlar ile akademik çalışmalar için açılan kullanıcı kodları, başvuru formunda talep edilen sürenin bitiminde kapatılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Akademik ve idari birimler ile öğrenci toplulukları için tanımlanan web kullanıcı kodları ilgili birim/topluluk faaliyetleri sürdüğü sürece açık tutulmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_web_kullanicilari_servis_politikasi_m4",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 4",
+   "madde_basligi": "3. ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik",
+   "tam_metin": "(1) Web kullanıcı Kodu Sorumlularının Dikkat Etmesi Gerekenler\n(2) • Web kullanıcı kodu ile oluşturulan web sayfaları dahilinde erişime açılan her türlü dosya kullanıcı koduna ait dizin altında bulunan \"wwwhome\" dizini içine yerleştirilmelidir.\n(3) • Web sayfalarının altyapı, grafik ve içerik tasarımı ile güncellenmesi konularından ilgili birim/topluluk/kişiler sorumludur. BİDB web kullanıcı kodunun açılması ve kullanıma hazır hale getirilmesi esnasında karşılaşılan sorunlarla ilgili web kullanıcı kodu sahiplerine teknik destek/bilgi desteği sağlar; bunun dışındaki aşamalardan (altyapı, grafik ve içerik tasarımı, güncelleme vb.) sorumlu değildir.\n(4) • Web kullanıcı kodu ile hazırlanan web sayfalarının http://bidb.metu.edu.tr/politikalarve-kurallar adresinde yer alan yasal düzenlemeler, politikalar ve kurallara uygun olması zorunludur. Ayrıca, web sayfalarında kaynak/referans göstermeden bir başka şahsa/kuruma ait yazılı eser bulundurulmaması, eserin sahibinden izin alınmadan yayınlanmaması gerekmektedir.\n(5) • Söz konusu sayfalarda ilgili birimin/topluluğun/etkinliğin/organizasyonun/kişinin erişim bilgilerinin yer alması gerekmektedir. ODTÜ sunucuları üzerinde oluşturulan web sayfaları için bulunması zorunlu özellikler ve diğer içerik önerilerine bu sayfadan ulaşılabilir.\n(6) • Oluşturulan web sayfalarına ODTÜ web sayfalarından bağlantı sağlanması için web kullanıcı kodu sahibinin webadmin metu.edu.tr e-posta adresine isteğini bildirmesi gerekmektedir.\n(7) • Web kullanıcı kodunun işlevi sona erdiğinde, bu durum kullanıcı kodunun kapatılması için webadmin metu.edu.tr e-posta adresine bildirilmelidir.\n(8) • www****@metu.edu.tr adresi “Web Kullanıcı Servisi” kapsamında iletişim adresi olarak kullanılmaktadır ve düzenli olarak takip edilmelidir.\n(9) Web Kullanıcı Kodunun ve Oluşturulan Web Sayfasının Teknik Özellikleri\n(10) • Web kullanıcı kodları 250 MB öndeğer (default) kota kapasitesi ile açılmaktadır.\n(11) • Web kullanıcı kodları ile oluşturulan web sayfalarının esas adresi http://*******.metu.edu.tr şeklindedir.\n(12) • Aynı sayfaya http://*******.metu.edu.tr adresine ek olarak;\n(13) http://*******.odtu.edu.tr http://*******.metu.edu http://www.*******.metu.edu.tr http://www.*******.odtu.edu.tr http://www.*******.metu.eduadreslerinden de erişim tanımlanmaktadır.\n(14) • Web kullanıcısına ayrılmış olan alan, yedekleme ve program çalıştırma amaçları için kullanılamaz. Bu alanda bulundurulan dosyaların boyutlarının web sayfasının yavaş çalışması ve kota yetersizliği gibi sorunlara yol açmaması için düşük tutulmasına özen gösterilmelidir.\n(15) Web kullanıcılarına, talep etmeleri ve Web Kullanıcı Servisinin uygun görmesi halinde PostgreSQL ya da MySQL veritabanı yönetim sistemi altında, kullanıcı hesabıyla aynı isimde bir veritabanı tahsis edilmektedir. Konu hakkında gerekçeli talebin cc- ig@metu.edu.tr ile iletişime geçerek gerçekleştirilmesi gerekmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Web kullanıcı Kodu Sorumlularının Dikkat Etmesi Gerekenler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Web kullanıcı kodu ile oluşturulan web sayfaları dahilinde erişime açılan her türlü dosya kullanıcı koduna ait dizin altında bulunan \"wwwhome\" dizini içine yerleştirilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Web sayfalarının altyapı, grafik ve içerik tasarımı ile güncellenmesi konularından ilgili birim/topluluk/kişiler sorumludur. BİDB web kullanıcı kodunun açılması ve kullanıma hazır hale getirilmesi esnasında karşılaşılan sorunlarla ilgili web kullanıcı kodu sahiplerine teknik destek/bilgi desteği sağlar; bunun dışındaki aşamalardan (altyapı, grafik ve içerik tasarımı, güncelleme vb.) sorumlu değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Web kullanıcı kodu ile hazırlanan web sayfalarının http://bidb.metu.edu.tr/politikalarve-kurallar adresinde yer alan yasal düzenlemeler, politikalar ve kurallara uygun olması zorunludur. Ayrıca, web sayfalarında kaynak/referans göstermeden bir başka şahsa/kuruma ait yazılı eser bulundurulmaması, eserin sahibinden izin alınmadan yayınlanmaması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Söz konusu sayfalarda ilgili birimin/topluluğun/etkinliğin/organizasyonun/kişinin erişim bilgilerinin yer alması gerekmektedir. ODTÜ sunucuları üzerinde oluşturulan web sayfaları için bulunması zorunlu özellikler ve diğer içerik önerilerine bu sayfadan ulaşılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Oluşturulan web sayfalarına ODTÜ web sayfalarından bağlantı sağlanması için web kullanıcı kodu sahibinin webadmin metu.edu.tr e-posta adresine isteğini bildirmesi gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Web kullanıcı kodunun işlevi sona erdiğinde, bu durum kullanıcı kodunun kapatılması için webadmin metu.edu.tr e-posta adresine bildirilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• www****@metu.edu.tr adresi “Web Kullanıcı Servisi” kapsamında iletişim adresi olarak kullanılmaktadır ve düzenli olarak takip edilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Web Kullanıcı Kodunun ve Oluşturulan Web Sayfasının Teknik Özellikleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Web kullanıcı kodları 250 MB öndeğer (default) kota kapasitesi ile açılmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Web kullanıcı kodları ile oluşturulan web sayfalarının esas adresi http://*******.metu.edu.tr şeklindedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Aynı sayfaya http://*******.metu.edu.tr adresine ek olarak;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "http://*******.odtu.edu.tr http://*******.metu.edu http://www.*******.metu.edu.tr http://www.*******.odtu.edu.tr http://www.*******.metu.eduadreslerinden de erişim tanımlanmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "• Web kullanıcısına ayrılmış olan alan, yedekleme ve program çalıştırma amaçları için kullanılamaz. Bu alanda bulundurulan dosyaların boyutlarının web sayfasının yavaş çalışması ve kota yetersizliği gibi sorunlara yol açmaması için düşük tutulmasına özen gösterilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Web kullanıcılarına, talep etmeleri ve Web Kullanıcı Servisinin uygun görmesi halinde PostgreSQL ya da MySQL veritabanı yönetim sistemi altında, kullanıcı hesabıyla aynı isimde bir veritabanı tahsis edilmektedir. Konu hakkında gerekçeli talebin cc- ig@metu.edu.tr ile iletişime geçerek gerçekleştirilmesi gerekmektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_web_kullanicilari_servis_politikasi_m5",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 5",
+   "madde_basligi": "3. ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik",
+   "tam_metin": "(1) • Veri tabanı destekli kod kullanımında yukarıda belirtilen HTML bilgisinin yanı sıra iyi seviye programlama bilgisi, kurulacak program hakkında deneyim, bilgi güvenliği okuryazarlığı gibi yetkinlikler de sayfa sorumlusundan beklenmektedir. Veri tabanlı destekli web sunucularımız BİDB Bilgi Güvenliği Birimi (BGB) tarafından düzenli olarak kod analizi, penetrasyon testleri gibi kontrollere tabi tutulmaktadir. Olası güvenlik ihbarında BGB gerekli tedbirleri almaktadır. Bu sunucu altından yayınlanan web sayfalarının ve kodların içeriklerine BİDB’nin bir müdahale ya da teknik desteği bulunmamaktadır.\n(2) Yeni şifre talebi Kullanıcı koduna ait mevcut şifrenin kaybolması, unutulması, söz konusu web sayfasından sorumlu kişinin görevinden ayrılması vb. sebeplerle varolan şifreye ulaşılamaması durumunda yeniden şifre tanımlanabilmektedir. Yeni şifre talebi için;\n(3) • Akademik ve idari birimler için ilgili birimin yöneticisi (fakülteler için dekan, enstitüler için enstitü müdürü, bölümler için bölüm başkanı, merkezler için merkez müdürü, idari birimler için daire başkanı, müdür gibi birim yöneticileri)\n(4) • Kültür İşleri Müdürlüğüne bağlı olarak faaliyetlerini sürdüren öğrenci toplulukları için, ilgili topluluğun akademik danışmanları, akademik danışman mevcut değilse ya da ulaşılamıyorsa Kültür İşleri Müdürlüğünden bir yetkili;\n(5) • Spor Müdürlüğüne bağlı olarak faaliyetlerini sürdüren öğrenci toplulukları ve spor takımları için, ilgili takımın akademik danışmanı, akademik danışman mevcut değilse Spor Müdürlüğü'nden bir yetkili;\n(6) • Doktora/yüksek lisans öğrencileri için, tez danışmanları;\n(7) • Akademik araştırma grupları için ilgili grubun akademik danışmanı;\n(8) • ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyonlar için, bu etkinlik/organizasyondan sorumlu bir akademik/idari personel;\n(9) ODTÜ Kullanıcı Hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine girerek ‘’Şifrenizi mi Unuttunuz’’ bölümünden yeni şifre alabilir. (Bknz:\n(10) https://faq.cc.metu.edu.tr/tr/sss/odtu-kullanici-kodu-sifre-ve-kurtarma-e-postasi-islemleri ) Söz konusu web sayfasından sorumlu kişinin görevinden ayrılması vb. sebeplerle şifreye ulaşılamaması durumunda ise, belirlenen yeni web kullanıcı kodu sorumlusunun hotline@metu.edu.tr adresine bildirilmesi gerekmektedir. Yapılacak tanımlamadan sonra yeni sorumlu personel, ODTÜ Kullanıcı Hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresinden şifre alınabilir.\n(11) Web kullanıcı koduna ait şifrenin değiştirilmesi istendiğinde, yine benzer şekilde ODTÜ Kullanıcı hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine web kullanıcı adı ve mevcut şifre ile giriş yapıldıktan sonra ‘Şifre Değiştir’’ bölümünden değiştirilebilir. Bknz:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "• Veri tabanı destekli kod kullanımında yukarıda belirtilen HTML bilgisinin yanı sıra iyi seviye programlama bilgisi, kurulacak program hakkında deneyim, bilgi güvenliği okuryazarlığı gibi yetkinlikler de sayfa sorumlusundan beklenmektedir. Veri tabanlı destekli web sunucularımız BİDB Bilgi Güvenliği Birimi (BGB) tarafından düzenli olarak kod analizi, penetrasyon testleri gibi kontrollere tabi tutulmaktadir. Olası güvenlik ihbarında BGB gerekli tedbirleri almaktadır. Bu sunucu altından yayınlanan web sayfalarının ve kodların içeriklerine BİDB’nin bir müdahale ya da teknik desteği bulunmamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yeni şifre talebi Kullanıcı koduna ait mevcut şifrenin kaybolması, unutulması, söz konusu web sayfasından sorumlu kişinin görevinden ayrılması vb. sebeplerle varolan şifreye ulaşılamaması durumunda yeniden şifre tanımlanabilmektedir. Yeni şifre talebi için;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Akademik ve idari birimler için ilgili birimin yöneticisi (fakülteler için dekan, enstitüler için enstitü müdürü, bölümler için bölüm başkanı, merkezler için merkez müdürü, idari birimler için daire başkanı, müdür gibi birim yöneticileri)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Kültür İşleri Müdürlüğüne bağlı olarak faaliyetlerini sürdüren öğrenci toplulukları için, ilgili topluluğun akademik danışmanları, akademik danışman mevcut değilse ya da ulaşılamıyorsa Kültür İşleri Müdürlüğünden bir yetkili;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Spor Müdürlüğüne bağlı olarak faaliyetlerini sürdüren öğrenci toplulukları ve spor takımları için, ilgili takımın akademik danışmanı, akademik danışman mevcut değilse Spor Müdürlüğü'nden bir yetkili;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Doktora/yüksek lisans öğrencileri için, tez danışmanları;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Akademik araştırma grupları için ilgili grubun akademik danışmanı;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik ve organizasyonlar için, bu etkinlik/organizasyondan sorumlu bir akademik/idari personel;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "ODTÜ Kullanıcı Hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine girerek ‘’Şifrenizi mi Unuttunuz’’ bölümünden yeni şifre alabilir. (Bknz:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "https://faq.cc.metu.edu.tr/tr/sss/odtu-kullanici-kodu-sifre-ve-kurtarma-e-postasi-islemleri ) Söz konusu web sayfasından sorumlu kişinin görevinden ayrılması vb. sebeplerle şifreye ulaşılamaması durumunda ise, belirlenen yeni web kullanıcı kodu sorumlusunun hotline@metu.edu.tr adresine bildirilmesi gerekmektedir. Yapılacak tanımlamadan sonra yeni sorumlu personel, ODTÜ Kullanıcı Hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresinden şifre alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Web kullanıcı koduna ait şifrenin değiştirilmesi istendiğinde, yine benzer şekilde ODTÜ Kullanıcı hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine web kullanıcı adı ve mevcut şifre ile giriş yapıldıktan sonra ‘Şifre Değiştir’’ bölümünden değiştirilebilir. Bknz:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_web_kullanicilari_servis_politikasi_m6",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 6",
+   "madde_basligi": "3. ODTÜ tarafından organize edilen veya katılımda bulunulan ulusal/uluslararası etkinlik",
+   "tam_metin": "(1) https://faq.cc.metu.edu.tr/tr/sss/sifremi-nasil-degistirebilirim-yeni-sifre-secerken- neleredikkat-etmeliyim Kıbrıs Yerleşkesi üzerinden yapılan başvurular için ncc-cc@metu.edu.tr adresi kullanılmaktadır. Bu konuda işleyiş detayları için ODTÜ Kıbrıs Kampusu BTM ile iletişime geçilmelidir.\n(2) Kota arttırım talebi Web kullanıcı kodunun ilk açıldığında verilmiş olan öndeğer kotanın (250 MB) sayfanın amacı ve içeriğine bağlı olarak yetersiz kalması durumunda hot-line metu.edu.tr adresi ile iletişime geçilerek kota arttırım talebinde bulunulabilir. Kota arttırım talebi BİDB'nca incelenir; söz konusu web kullanıcı kodunun merkezi sunucu üzerinde kapladığı alan ve dosya kullanımı incelenip talep uygun görülürse kota arttırımı gerçekleştirilir.\n(3) Soru/sorunlar için iletişim Web kullanıcı kodu ile ilgili soru/sorunlar, detaylı açıklama ve varsa hata mesajları ile birlikte hot-line metu.edu.tr e-posta adresine iletilmelidir.\n(4) BİDB'nın web kullanıcıları servis politikasında diğer kişi ve kurumlara haber vermeden değişiklik yapma hakkı saklıdır. Ayrıca, BİDB merkezi web sunucusu üzerinde herhangi bir zamanda teknik değişiklikler yapma hakkına sahiptir. Bu değişiklikleri önceden kullanıcılara bildirebileceği gibi, anlık olarak yapılabilecek değişikliklerin önceden duyurulamaması da mümkün olabilir.\n(5) Web kullanıcıları bu metinde yer alan bilgileri izlemek ve olası değişikliklerden haberdar olmakla yükümlüdürler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "https://faq.cc.metu.edu.tr/tr/sss/sifremi-nasil-degistirebilirim-yeni-sifre-secerken- neleredikkat-etmeliyim Kıbrıs Yerleşkesi üzerinden yapılan başvurular için ncc-cc@metu.edu.tr adresi kullanılmaktadır. Bu konuda işleyiş detayları için ODTÜ Kıbrıs Kampusu BTM ile iletişime geçilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kota arttırım talebi Web kullanıcı kodunun ilk açıldığında verilmiş olan öndeğer kotanın (250 MB) sayfanın amacı ve içeriğine bağlı olarak yetersiz kalması durumunda hot-line metu.edu.tr adresi ile iletişime geçilerek kota arttırım talebinde bulunulabilir. Kota arttırım talebi BİDB'nca incelenir; söz konusu web kullanıcı kodunun merkezi sunucu üzerinde kapladığı alan ve dosya kullanımı incelenip talep uygun görülürse kota arttırımı gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Soru/sorunlar için iletişim Web kullanıcı kodu ile ilgili soru/sorunlar, detaylı açıklama ve varsa hata mesajları ile birlikte hot-line metu.edu.tr e-posta adresine iletilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "BİDB'nın web kullanıcıları servis politikasında diğer kişi ve kurumlara haber vermeden değişiklik yapma hakkı saklıdır. Ayrıca, BİDB merkezi web sunucusu üzerinde herhangi bir zamanda teknik değişiklikler yapma hakkına sahiptir. Bu değişiklikleri önceden kullanıcılara bildirebileceği gibi, anlık olarak yapılabilecek değişikliklerin önceden duyurulamaması da mümkün olabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Web kullanıcıları bu metinde yer alan bilgileri izlemek ve olası değişikliklerden haberdar olmakla yükümlüdürler.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

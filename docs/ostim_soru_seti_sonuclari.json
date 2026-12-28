@@ -1,0 +1,3323 @@
+{
+  "tarih": "27.12.2026 14:46",
+  "surum": "1.0.0",
+  "model": "qwen3.8-flash-next",
+  "tekrar": 3,
+  "dusunen_adimlar": [],
+  "kapatilan_elle_bag": 0,
+  "kaynak": "docs/ostim_soru_seti.json",
+  "kume": "gelistirme",
+  "onaysiz": 0,
+  "kosul": {
+    "model": "qwen3.8-flash-next",
+    "surum": "0005",
+    "kutuphane": "ostim",
+    "kod": "436d88e3fedf7f4a",
+    "kume": "gelistirme",
+    "tekrar": 3,
+    "kapatilan_elle_bag": 0,
+    "soru_seti": "docs/ostim_soru_seti.json"
+  },
+  "arama": {
+    "ozet": {
+      "n": 48,
+      "hit1": 45,
+      "hit3": 48,
+      "hit6": 48,
+      "mrr": 0.969,
+      "ms": [
+        6730,
+        440,
+        477,
+        2013,
+        421,
+        383,
+        1736,
+        357,
+        371,
+        1584,
+        395,
+        347,
+        2212,
+        491,
+        447,
+        2356,
+        374,
+        430,
+        3879,
+        566,
+        557,
+        1475,
+        407,
+        396,
+        1314,
+        388,
+        343,
+        1683,
+        403,
+        359,
+        1352,
+        385,
+        340,
+        1917,
+        376,
+        364,
+        1499,
+        394,
+        330,
+        1964,
+        374,
+        386,
+        2593,
+        431,
+        461,
+        2238,
+        428,
+        426
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "OA4",
+        "soru": "Lisans öğrencisi okulu toplam kaç yarıyıl dondurabilir, izin süresi en fazla ne kadar?",
+        "beklenen": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+        ],
+        "sira": 1,
+        "ms": 6730,
+        "ilk3": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m20"
+        ],
+        "ilk6": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m20",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m11",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m16",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m47"
+        ],
+        "token": 15119
+      },
+      {
+        "kod": "OA4",
+        "soru": "Lisans öğrencisi okulu toplam kaç yarıyıl dondurabilir, izin süresi en fazla ne kadar?",
+        "beklenen": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+        ],
+        "sira": 1,
+        "ms": 440,
+        "ilk3": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m20"
+        ],
+        "ilk6": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m20",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m11",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m16",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m47"
+        ],
+        "token": 15057
+      },
+      {
+        "kod": "OA4",
+        "soru": "Lisans öğrencisi okulu toplam kaç yarıyıl dondurabilir, izin süresi en fazla ne kadar?",
+        "beklenen": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+        ],
+        "sira": 1,
+        "ms": 477,
+        "ilk3": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m20"
+        ],
+        "ilk6": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m13",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m20",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m11",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m16",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m47"
+        ],
+        "token": 15057
+      },
+      {
+        "kod": "OA6",
+        "soru": "Çift ana dal programına en geç hangi yarıyılda başvurabilirim?",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17"
+        ],
+        "sira": 1,
+        "ms": 2013,
+        "ilk3": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yandal_yonergesi_m8"
+        ],
+        "ilk6": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yandal_yonergesi_m8",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "token": 11073
+      },
+      {
+        "kod": "OA6",
+        "soru": "Çift ana dal programına en geç hangi yarıyılda başvurabilirim?",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17"
+        ],
+        "sira": 1,
+        "ms": 421,
+        "ilk3": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yandal_yonergesi_m8"
+        ],
+        "ilk6": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yandal_yonergesi_m8",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "token": 11021
+      },
+      {
+        "kod": "OA6",
+        "soru": "Çift ana dal programına en geç hangi yarıyılda başvurabilirim?",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17"
+        ],
+        "sira": 1,
+        "ms": 383,
+        "ilk3": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yandal_yonergesi_m8"
+        ],
+        "ilk6": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yandal_yonergesi_m8",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "token": 11021
+      },
+      {
+        "kod": "OA7",
+        "soru": "Yan dal programını bitirmek için ortalamam en az kaç olmalı?",
+        "beklenen": [
+          "madde:yandal_yonergesi_m14"
+        ],
+        "sira": 1,
+        "ms": 1736,
+        "ilk3": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "ilk6": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:cift_anadal_yonergesi_m14",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:diploma_diploma_eki_ve_diger_belgelerin_m6",
+          "madde:yandal_yonergesi_m8"
+        ],
+        "token": 10618
+      },
+      {
+        "kod": "OA7",
+        "soru": "Yan dal programını bitirmek için ortalamam en az kaç olmalı?",
+        "beklenen": [
+          "madde:yandal_yonergesi_m14"
+        ],
+        "sira": 1,
+        "ms": 357,
+        "ilk3": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "ilk6": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:cift_anadal_yonergesi_m14",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:diploma_diploma_eki_ve_diger_belgelerin_m6",
+          "madde:yandal_yonergesi_m8"
+        ],
+        "token": 10567
+      },
+      {
+        "kod": "OA7",
+        "soru": "Yan dal programını bitirmek için ortalamam en az kaç olmalı?",
+        "beklenen": [
+          "madde:yandal_yonergesi_m14"
+        ],
+        "sira": 1,
+        "ms": 371,
+        "ilk3": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "ilk6": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:cift_anadal_yonergesi_m14",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:diploma_diploma_eki_ve_diger_belgelerin_m6",
+          "madde:yandal_yonergesi_m8"
+        ],
+        "token": 10567
+      },
+      {
+        "kod": "OA8",
+        "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+        "beklenen": [
+          "madde:yaz_ogretimi_yonetmeligi_m10"
+        ],
+        "sira": 1,
+        "ms": 1584,
+        "ilk3": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13"
+        ],
+        "ilk6": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m19",
+          "madde:yaz_ogretimi_yonetmeligi_m7",
+          "madde:yaz_ogretimi_yonetmeligi_m13"
+        ],
+        "token": 10322
+      },
+      {
+        "kod": "OA8",
+        "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+        "beklenen": [
+          "madde:yaz_ogretimi_yonetmeligi_m10"
+        ],
+        "sira": 1,
+        "ms": 395,
+        "ilk3": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13"
+        ],
+        "ilk6": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m19",
+          "madde:yaz_ogretimi_yonetmeligi_m7",
+          "madde:yaz_ogretimi_yonetmeligi_m13"
+        ],
+        "token": 10274
+      },
+      {
+        "kod": "OA8",
+        "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+        "beklenen": [
+          "madde:yaz_ogretimi_yonetmeligi_m10"
+        ],
+        "sira": 1,
+        "ms": 347,
+        "ilk3": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13"
+        ],
+        "ilk6": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26",
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m19",
+          "madde:yaz_ogretimi_yonetmeligi_m7",
+          "madde:yaz_ogretimi_yonetmeligi_m13"
+        ],
+        "token": 10274
+      },
+      {
+        "kod": "OA10",
+        "soru": "İngilizce hazırlıkta derslere devam zorunluluğu yüzde kaç?",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+        ],
+        "sira": 1,
+        "ms": 2212,
+        "ilk3": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yaz_ogretimi_yonetmeligi_m9",
+          "madde:ana_yonetmeligi_m53"
+        ],
+        "ilk6": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yaz_ogretimi_yonetmeligi_m9",
+          "madde:ana_yonetmeligi_m53",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:uluslararasi_ogrenci_kabulu_yonergesi_m7"
+        ],
+        "token": 16161
+      },
+      {
+        "kod": "OA10",
+        "soru": "İngilizce hazırlıkta derslere devam zorunluluğu yüzde kaç?",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+        ],
+        "sira": 1,
+        "ms": 491,
+        "ilk3": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yaz_ogretimi_yonetmeligi_m9",
+          "madde:ana_yonetmeligi_m53"
+        ],
+        "ilk6": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yaz_ogretimi_yonetmeligi_m9",
+          "madde:ana_yonetmeligi_m53",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:uluslararasi_ogrenci_kabulu_yonergesi_m7"
+        ],
+        "token": 16104
+      },
+      {
+        "kod": "OA10",
+        "soru": "İngilizce hazırlıkta derslere devam zorunluluğu yüzde kaç?",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+        ],
+        "sira": 1,
+        "ms": 447,
+        "ilk3": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yaz_ogretimi_yonetmeligi_m9",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+        ],
+        "ilk6": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yaz_ogretimi_yonetmeligi_m9",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:ana_yonetmeligi_m53",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:uluslararasi_ogrenci_kabulu_yonergesi_m7"
+        ],
+        "token": 16104
+      },
+      {
+        "kod": "OA12",
+        "soru": "Bir öğretim üyesi en fazla kaç tezli yüksek lisans ve doktora öğrencisine danışmanlık yapabilir?",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40"
+        ],
+        "sira": 1,
+        "ms": 2356,
+        "ilk3": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m35",
+          "madde:ders_yuku_tespiti_ve_ek_ders_ucreti_yonergesi_m5"
+        ],
+        "ilk6": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m35",
+          "madde:ders_yuku_tespiti_ve_ek_ders_ucreti_yonergesi_m5",
+          "madde:kanun_2547_m31",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m13",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m42"
+        ],
+        "token": 16038
+      },
+      {
+        "kod": "OA12",
+        "soru": "Bir öğretim üyesi en fazla kaç tezli yüksek lisans ve doktora öğrencisine danışmanlık yapabilir?",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40"
+        ],
+        "sira": 1,
+        "ms": 374,
+        "ilk3": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m35",
+          "madde:ders_yuku_tespiti_ve_ek_ders_ucreti_yonergesi_m5"
+        ],
+        "ilk6": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m35",
+          "madde:ders_yuku_tespiti_ve_ek_ders_ucreti_yonergesi_m5",
+          "madde:kanun_2547_m31",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m13",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m42"
+        ],
+        "token": 15974
+      },
+      {
+        "kod": "OA12",
+        "soru": "Bir öğretim üyesi en fazla kaç tezli yüksek lisans ve doktora öğrencisine danışmanlık yapabilir?",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40"
+        ],
+        "sira": 1,
+        "ms": 430,
+        "ilk3": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m35",
+          "madde:ders_yuku_tespiti_ve_ek_ders_ucreti_yonergesi_m5"
+        ],
+        "ilk6": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m40",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m35",
+          "madde:ders_yuku_tespiti_ve_ek_ders_ucreti_yonergesi_m5",
+          "madde:kanun_2547_m31",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m13",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m42"
+        ],
+        "token": 15974
+      },
+      {
+        "kod": "OA14",
+        "soru": "Yüksek lisansta teorik derslere devam zorunluluğu ne kadar?",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+        ],
+        "sira": 1,
+        "ms": 3879,
+        "ilk3": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m6"
+        ],
+        "ilk6": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m6",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m24",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m34",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m12"
+        ],
+        "token": 29570
+      },
+      {
+        "kod": "OA14",
+        "soru": "Yüksek lisansta teorik derslere devam zorunluluğu ne kadar?",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+        ],
+        "sira": 1,
+        "ms": 566,
+        "ilk3": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m6"
+        ],
+        "ilk6": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m6",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m24",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m11",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m34"
+        ],
+        "token": 29514
+      },
+      {
+        "kod": "OA14",
+        "soru": "Yüksek lisansta teorik derslere devam zorunluluğu ne kadar?",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+        ],
+        "sira": 1,
+        "ms": 557,
+        "ilk3": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m6"
+        ],
+        "ilk6": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:kanun_2547_m44",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m6",
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m24",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m11",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m34"
+        ],
+        "token": 29514
+      },
+      {
+        "kod": "OA15",
+        "soru": "On yıldır çalışan bir personelin yıllık izni kaç gündür?",
+        "beklenen": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53"
+        ],
+        "sira": 1,
+        "ms": 1475,
+        "ilk3": [
+          "madde:izin_yonergesi_m7",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53"
+        ],
+        "ilk6": [
+          "madde:izin_yonergesi_m7",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_4857_m53",
+          "madde:kanun_4857_m56",
+          "madde:yillik_ucretli_izin_yonetmeligi_m6",
+          "madde:izin_yonergesi_m5"
+        ],
+        "token": 10194
+      },
+      {
+        "kod": "OA15",
+        "soru": "On yıldır çalışan bir personelin yıllık izni kaç gündür?",
+        "beklenen": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53"
+        ],
+        "sira": 1,
+        "ms": 407,
+        "ilk3": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9"
+        ],
+        "ilk6": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:yillik_ucretli_izin_yonetmeligi_m6",
+          "madde:kanun_4857_m56",
+          "madde:izin_yonergesi_m5"
+        ],
+        "token": 10145
+      },
+      {
+        "kod": "OA15",
+        "soru": "On yıldır çalışan bir personelin yıllık izni kaç gündür?",
+        "beklenen": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53"
+        ],
+        "sira": 1,
+        "ms": 396,
+        "ilk3": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9"
+        ],
+        "ilk6": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:yillik_ucretli_izin_yonetmeligi_m6",
+          "madde:kanun_4857_m56",
+          "madde:izin_yonergesi_m5"
+        ],
+        "token": 10145
+      },
+      {
+        "kod": "OA18",
+        "soru": "Kütüphanede yemek yemek veya kahve içmek serbest mi?",
+        "beklenen": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+        ],
+        "sira": 1,
+        "ms": 1314,
+        "ilk3": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m10",
+          "madde:egitim_politikasi_m2"
+        ],
+        "ilk6": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m10",
+          "madde:egitim_politikasi_m2",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m5",
+          "madde:kanun_2547_em17",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m6"
+        ],
+        "token": 8448
+      },
+      {
+        "kod": "OA18",
+        "soru": "Kütüphanede yemek yemek veya kahve içmek serbest mi?",
+        "beklenen": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+        ],
+        "sira": 1,
+        "ms": 388,
+        "ilk3": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m10",
+          "madde:egitim_politikasi_m2"
+        ],
+        "ilk6": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m10",
+          "madde:egitim_politikasi_m2",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m5",
+          "madde:kanun_2547_em17",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m6"
+        ],
+        "token": 8393
+      },
+      {
+        "kod": "OA18",
+        "soru": "Kütüphanede yemek yemek veya kahve içmek serbest mi?",
+        "beklenen": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+        ],
+        "sira": 1,
+        "ms": 343,
+        "ilk3": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m10",
+          "madde:egitim_politikasi_m2"
+        ],
+        "ilk6": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m10",
+          "madde:egitim_politikasi_m2",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m5",
+          "madde:kanun_2547_em17",
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m6"
+        ],
+        "token": 8393
+      },
+      {
+        "kod": "OA21",
+        "soru": "Yeni bir öğrenci topluluğu için dönemin ne zamanına kadar başvurulabilir?",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m10"
+        ],
+        "sira": 1,
+        "ms": 1683,
+        "ilk3": [
+          "madde:ogrenci_topluluklari_yonergesi_m10",
+          "madde:kanun_2547_gm58",
+          "madde:yok_7417_af_uygulama_ilkeleri_m2"
+        ],
+        "ilk6": [
+          "madde:ogrenci_topluluklari_yonergesi_m10",
+          "madde:kanun_2547_gm58",
+          "madde:yok_7417_af_uygulama_ilkeleri_m2",
+          "madde:yok_7143_af_uygulama_ilkeleri_m3",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m9",
+          "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m5"
+        ],
+        "token": 10885
+      },
+      {
+        "kod": "OA21",
+        "soru": "Yeni bir öğrenci topluluğu için dönemin ne zamanına kadar başvurulabilir?",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m10"
+        ],
+        "sira": 1,
+        "ms": 403,
+        "ilk3": [
+          "madde:ogrenci_topluluklari_yonergesi_m10",
+          "madde:kanun_2547_gm58",
+          "madde:yok_7417_af_uygulama_ilkeleri_m2"
+        ],
+        "ilk6": [
+          "madde:ogrenci_topluluklari_yonergesi_m10",
+          "madde:kanun_2547_gm58",
+          "madde:yok_7417_af_uygulama_ilkeleri_m2",
+          "madde:yok_7143_af_uygulama_ilkeleri_m3",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m9",
+          "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m5"
+        ],
+        "token": 10832
+      },
+      {
+        "kod": "OA21",
+        "soru": "Yeni bir öğrenci topluluğu için dönemin ne zamanına kadar başvurulabilir?",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m10"
+        ],
+        "sira": 1,
+        "ms": 359,
+        "ilk3": [
+          "madde:ogrenci_topluluklari_yonergesi_m10",
+          "madde:kanun_2547_gm58",
+          "madde:yok_7417_af_uygulama_ilkeleri_m2"
+        ],
+        "ilk6": [
+          "madde:ogrenci_topluluklari_yonergesi_m10",
+          "madde:kanun_2547_gm58",
+          "madde:yok_7417_af_uygulama_ilkeleri_m2",
+          "madde:yok_7143_af_uygulama_ilkeleri_m3",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m9",
+          "madde:yok_ogrenci_konseyleri_ve_ulusal_ogrenci_m5"
+        ],
+        "token": 10832
+      },
+      {
+        "kod": "OA23",
+        "soru": "Telafi dersi öğrencilere en geç ne zaman duyurulmalı?",
+        "beklenen": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "sira": 1,
+        "ms": 1352,
+        "ilk3": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8",
+          "madde:telafi_dersleri_usul_ve_esaslari_m7",
+          "madde:telafi_dersleri_usul_ve_esaslari_m6"
+        ],
+        "ilk6": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8",
+          "madde:telafi_dersleri_usul_ve_esaslari_m7",
+          "madde:telafi_dersleri_usul_ve_esaslari_m6",
+          "madde:telafi_dersleri_usul_ve_esaslari_m9",
+          "madde:muafiyet_ve_intibak_islemleri_yonergesi_m13",
+          "madde:telafi_dersleri_usul_ve_esaslari_m11"
+        ],
+        "token": 8505
+      },
+      {
+        "kod": "OA23",
+        "soru": "Telafi dersi öğrencilere en geç ne zaman duyurulmalı?",
+        "beklenen": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "sira": 1,
+        "ms": 385,
+        "ilk3": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8",
+          "madde:telafi_dersleri_usul_ve_esaslari_m7",
+          "madde:telafi_dersleri_usul_ve_esaslari_m6"
+        ],
+        "ilk6": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8",
+          "madde:telafi_dersleri_usul_ve_esaslari_m7",
+          "madde:telafi_dersleri_usul_ve_esaslari_m6",
+          "madde:telafi_dersleri_usul_ve_esaslari_m9",
+          "madde:muafiyet_ve_intibak_islemleri_yonergesi_m13",
+          "madde:telafi_dersleri_usul_ve_esaslari_m11"
+        ],
+        "token": 8454
+      },
+      {
+        "kod": "OA23",
+        "soru": "Telafi dersi öğrencilere en geç ne zaman duyurulmalı?",
+        "beklenen": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "sira": 1,
+        "ms": 340,
+        "ilk3": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8",
+          "madde:telafi_dersleri_usul_ve_esaslari_m7",
+          "madde:telafi_dersleri_usul_ve_esaslari_m6"
+        ],
+        "ilk6": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8",
+          "madde:telafi_dersleri_usul_ve_esaslari_m7",
+          "madde:telafi_dersleri_usul_ve_esaslari_m6",
+          "madde:telafi_dersleri_usul_ve_esaslari_m9",
+          "madde:muafiyet_ve_intibak_islemleri_yonergesi_m13",
+          "madde:telafi_dersleri_usul_ve_esaslari_m11"
+        ],
+        "token": 8454
+      },
+      {
+        "kod": "OA25",
+        "soru": "Yurt dışı görev seyahati için izin kaç gün önceden alınmalı?",
+        "beklenen": [
+          "madde:seyahat_yonergesi_m5"
+        ],
+        "sira": 1,
+        "ms": 1917,
+        "ilk3": [
+          "madde:seyahat_yonergesi_m5",
+          "madde:kanun_2547_m39",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m3"
+        ],
+        "ilk6": [
+          "madde:seyahat_yonergesi_m5",
+          "madde:kanun_2547_m39",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m3",
+          "madde:bilimsel_ve_sanatsal_faaliyetlere_katilim_ve_m8",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m5",
+          "madde:kanun_2547_m64"
+        ],
+        "token": 12614
+      },
+      {
+        "kod": "OA25",
+        "soru": "Yurt dışı görev seyahati için izin kaç gün önceden alınmalı?",
+        "beklenen": [
+          "madde:seyahat_yonergesi_m5"
+        ],
+        "sira": 1,
+        "ms": 376,
+        "ilk3": [
+          "madde:seyahat_yonergesi_m5",
+          "madde:kanun_2547_m39",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m3"
+        ],
+        "ilk6": [
+          "madde:seyahat_yonergesi_m5",
+          "madde:kanun_2547_m39",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m3",
+          "madde:bilimsel_ve_sanatsal_faaliyetlere_katilim_ve_m8",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m5",
+          "madde:kanun_2547_m64"
+        ],
+        "token": 12562
+      },
+      {
+        "kod": "OA25",
+        "soru": "Yurt dışı görev seyahati için izin kaç gün önceden alınmalı?",
+        "beklenen": [
+          "madde:seyahat_yonergesi_m5"
+        ],
+        "sira": 1,
+        "ms": 364,
+        "ilk3": [
+          "madde:seyahat_yonergesi_m5",
+          "madde:kanun_2547_m39",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m3"
+        ],
+        "ilk6": [
+          "madde:seyahat_yonergesi_m5",
+          "madde:kanun_2547_m39",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m3",
+          "madde:bilimsel_ve_sanatsal_faaliyetlere_katilim_ve_m8",
+          "madde:yok_yurticinde_ve_yurtdisinda_gorevlendirme_m5",
+          "madde:kanun_2547_m64"
+        ],
+        "token": 12562
+      },
+      {
+        "kod": "OA27",
+        "soru": "Lisans öğrencisinin bursu kaç yıl geçerlidir?",
+        "beklenen": [
+          "madde:burs_ve_indirim_yonergesi_m5"
+        ],
+        "sira": 1,
+        "ms": 1499,
+        "ilk3": [
+          "madde:burs_ve_indirim_yonergesi_m5",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m10",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m8"
+        ],
+        "ilk6": [
+          "madde:burs_ve_indirim_yonergesi_m5",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m10",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m8",
+          "madde:kanun_2547_m50",
+          "madde:burs_ve_indirim_yonergesi_m3",
+          "madde:burs_ve_indirim_yonergesi_m4"
+        ],
+        "token": 9082
+      },
+      {
+        "kod": "OA27",
+        "soru": "Lisans öğrencisinin bursu kaç yıl geçerlidir?",
+        "beklenen": [
+          "madde:burs_ve_indirim_yonergesi_m5"
+        ],
+        "sira": 1,
+        "ms": 394,
+        "ilk3": [
+          "madde:burs_ve_indirim_yonergesi_m5",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m10",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m8"
+        ],
+        "ilk6": [
+          "madde:burs_ve_indirim_yonergesi_m5",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m10",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m8",
+          "madde:kanun_2547_m50",
+          "madde:burs_ve_indirim_yonergesi_m3",
+          "madde:burs_ve_indirim_yonergesi_m4"
+        ],
+        "token": 9033
+      },
+      {
+        "kod": "OA27",
+        "soru": "Lisans öğrencisinin bursu kaç yıl geçerlidir?",
+        "beklenen": [
+          "madde:burs_ve_indirim_yonergesi_m5"
+        ],
+        "sira": 1,
+        "ms": 330,
+        "ilk3": [
+          "madde:burs_ve_indirim_yonergesi_m5",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m10",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m8"
+        ],
+        "ilk6": [
+          "madde:burs_ve_indirim_yonergesi_m5",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m10",
+          "madde:bagis_kabulu_ile_ogrencilere_mali_ve_sosyal_m8",
+          "madde:kanun_2547_m50",
+          "madde:burs_ve_indirim_yonergesi_m3",
+          "madde:burs_ve_indirim_yonergesi_m4"
+        ],
+        "token": 9033
+      },
+      {
+        "kod": "OA29",
+        "soru": "Vakıf üniversiteleri öğrencilerin en az yüzde kaçını ücretsiz okutmak zorunda?",
+        "beklenen": [
+          "madde:kanun_2547_em9",
+          "madde:burs_ve_indirim_yonergesi_m4"
+        ],
+        "sira": 1,
+        "ms": 1964,
+        "ilk3": [
+          "madde:kanun_2547_em9",
+          "madde:yok_vakif_yuksekogretim_kurumlari_yonetmeligi_m30",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m4"
+        ],
+        "ilk6": [
+          "madde:kanun_2547_em9",
+          "madde:yok_vakif_yuksekogretim_kurumlari_yonetmeligi_m30",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m4",
+          "madde:burs_ve_indirim_yonergesi_m11",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m1",
+          "madde:kanun_2547_em11"
+        ],
+        "token": 13596
+      },
+      {
+        "kod": "OA29",
+        "soru": "Vakıf üniversiteleri öğrencilerin en az yüzde kaçını ücretsiz okutmak zorunda?",
+        "beklenen": [
+          "madde:kanun_2547_em9",
+          "madde:burs_ve_indirim_yonergesi_m4"
+        ],
+        "sira": 1,
+        "ms": 374,
+        "ilk3": [
+          "madde:kanun_2547_em9",
+          "madde:yok_vakif_yuksekogretim_kurumlari_yonetmeligi_m30",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m4"
+        ],
+        "ilk6": [
+          "madde:kanun_2547_em9",
+          "madde:yok_vakif_yuksekogretim_kurumlari_yonetmeligi_m30",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m4",
+          "madde:burs_ve_indirim_yonergesi_m11",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m1",
+          "madde:kanun_2547_em11"
+        ],
+        "token": 13539
+      },
+      {
+        "kod": "OA29",
+        "soru": "Vakıf üniversiteleri öğrencilerin en az yüzde kaçını ücretsiz okutmak zorunda?",
+        "beklenen": [
+          "madde:kanun_2547_em9",
+          "madde:burs_ve_indirim_yonergesi_m4"
+        ],
+        "sira": 1,
+        "ms": 386,
+        "ilk3": [
+          "madde:kanun_2547_em9",
+          "madde:yok_vakif_yuksekogretim_kurumlari_yonetmeligi_m30",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m4"
+        ],
+        "ilk6": [
+          "madde:kanun_2547_em9",
+          "madde:yok_vakif_yuksekogretim_kurumlari_yonetmeligi_m30",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m4",
+          "madde:burs_ve_indirim_yonergesi_m11",
+          "madde:yok_vakif_kurumlarinda_ek_9_ucretsiz_ogrenci_m1",
+          "madde:kanun_2547_em11"
+        ],
+        "token": 13539
+      },
+      {
+        "kod": "OA31",
+        "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+        "beklenen": [
+          "madde:kanun_2547_m54",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m4"
+        ],
+        "sira": 2,
+        "ms": 2593,
+        "ilk3": [
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m17",
+          "madde:kanun_2547_m54",
+          "madde:hukuk_uyusmazliklarinda_arabuluculuk_kanunu_m47"
+        ],
+        "ilk6": [
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m17",
+          "madde:kanun_2547_m54",
+          "madde:hukuk_uyusmazliklarinda_arabuluculuk_kanunu_m47",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m4",
+          "madde:kanun_2547_m53",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m6"
+        ],
+        "token": 18521
+      },
+      {
+        "kod": "OA31",
+        "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+        "beklenen": [
+          "madde:kanun_2547_m54",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m4"
+        ],
+        "sira": 2,
+        "ms": 431,
+        "ilk3": [
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m17",
+          "madde:kanun_2547_m54",
+          "madde:hukuk_uyusmazliklarinda_arabuluculuk_kanunu_m47"
+        ],
+        "ilk6": [
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m17",
+          "madde:kanun_2547_m54",
+          "madde:hukuk_uyusmazliklarinda_arabuluculuk_kanunu_m47",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m4",
+          "madde:kanun_2547_m53",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m6"
+        ],
+        "token": 18462
+      },
+      {
+        "kod": "OA31",
+        "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+        "beklenen": [
+          "madde:kanun_2547_m54",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m4"
+        ],
+        "sira": 2,
+        "ms": 461,
+        "ilk3": [
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m17",
+          "madde:kanun_2547_m54",
+          "madde:hukuk_uyusmazliklarinda_arabuluculuk_kanunu_m47"
+        ],
+        "ilk6": [
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m17",
+          "madde:kanun_2547_m54",
+          "madde:hukuk_uyusmazliklarinda_arabuluculuk_kanunu_m47",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m4",
+          "madde:kanun_2547_m53",
+          "madde:ogrenci_disiplin_sorusturma_rehberi_m6"
+        ],
+        "token": 18462
+      },
+      {
+        "kod": "OA33",
+        "soru": "Uluslararası patent tescili için teşvik katsayısı kaç?",
+        "beklenen": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2"
+        ],
+        "sira": 1,
+        "ms": 2238,
+        "ilk3": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2",
+          "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1",
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_m20"
+        ],
+        "ilk6": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2",
+          "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1",
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_m20",
+          "madde:kanun_5746_m3",
+          "madde:kanun_5746_m4",
+          "madde:kanun_4691_gm2"
+        ],
+        "token": 15636
+      },
+      {
+        "kod": "OA33",
+        "soru": "Uluslararası patent tescili için teşvik katsayısı kaç?",
+        "beklenen": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2"
+        ],
+        "sira": 1,
+        "ms": 428,
+        "ilk3": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2",
+          "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1",
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_m20"
+        ],
+        "ilk6": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2",
+          "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1",
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_m20",
+          "madde:kanun_5746_m3",
+          "madde:kanun_5746_m4",
+          "madde:kanun_4691_gm2"
+        ],
+        "token": 15585
+      },
+      {
+        "kod": "OA33",
+        "soru": "Uluslararası patent tescili için teşvik katsayısı kaç?",
+        "beklenen": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2"
+        ],
+        "sira": 1,
+        "ms": 426,
+        "ilk3": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2",
+          "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1",
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_m20"
+        ],
+        "ilk6": [
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_ek2",
+          "madde:bilimsel_yayinlari_tesvik_yonergesi_ek1",
+          "madde:teknoloji_transfer_ofisi_uygulama_ve_arastirma_2_m20",
+          "madde:kanun_5746_m3",
+          "madde:kanun_5746_m4",
+          "madde:kanun_5746_m2"
+        ],
+        "token": 15585
+      }
+    ]
+  },
+  "hedef": {
+    "ozet": {
+      "n": 48,
+      "dogru": 48,
+      "hedefsiz": 0,
+      "ms": [
+        4495,
+        5978,
+        3383,
+        6200,
+        3882,
+        5545,
+        4468,
+        3612,
+        2342,
+        6235,
+        3108,
+        3871,
+        3980,
+        4483,
+        2808,
+        8924,
+        11459,
+        3506,
+        3982,
+        2619,
+        3076,
+        6181,
+        3764,
+        2650,
+        5732,
+        4201,
+        2535,
+        3648,
+        2556,
+        3146,
+        4221,
+        4793,
+        2365,
+        4482,
+        2711,
+        8785,
+        5452,
+        6111,
+        2420,
+        11559,
+        3949,
+        2101,
+        6626,
+        2828,
+        3138,
+        5044,
+        3621,
+        2328
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "OH3",
+        "soru": "Yaz öğretiminde alınabilecek ders sayısını üçten dörde çıkaralım.",
+        "beklenen": [
+          "madde:yaz_ogretimi_yonetmeligi_m10"
+        ],
+        "bulunan": "madde:yaz_ogretimi_yonetmeligi_m10",
+        "dogru": true,
+        "ms": 4495,
+        "hata": null,
+        "token": 15107
+      },
+      {
+        "kod": "OH3",
+        "soru": "Yaz öğretiminde alınabilecek ders sayısını üçten dörde çıkaralım.",
+        "beklenen": [
+          "madde:yaz_ogretimi_yonetmeligi_m10"
+        ],
+        "bulunan": "madde:yaz_ogretimi_yonetmeligi_m10",
+        "dogru": true,
+        "ms": 5978,
+        "hata": null,
+        "token": 15053
+      },
+      {
+        "kod": "OH3",
+        "soru": "Yaz öğretiminde alınabilecek ders sayısını üçten dörde çıkaralım.",
+        "beklenen": [
+          "madde:yaz_ogretimi_yonetmeligi_m10"
+        ],
+        "bulunan": "madde:yaz_ogretimi_yonetmeligi_m10",
+        "dogru": true,
+        "ms": 3383,
+        "hata": null,
+        "token": 15053
+      },
+      {
+        "kod": "OH5",
+        "soru": "Temel İngilizce Bölümünde %85 olan devam zorunluluğunu %80 yapalım.",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+        ],
+        "bulunan": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+        "dogru": true,
+        "ms": 6200,
+        "hata": null,
+        "token": 15488
+      },
+      {
+        "kod": "OH5",
+        "soru": "Temel İngilizce Bölümünde %85 olan devam zorunluluğunu %80 yapalım.",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+        ],
+        "bulunan": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+        "dogru": true,
+        "ms": 3882,
+        "hata": null,
+        "token": 15442
+      },
+      {
+        "kod": "OH5",
+        "soru": "Temel İngilizce Bölümünde %85 olan devam zorunluluğunu %80 yapalım.",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14"
+        ],
+        "bulunan": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+        "dogru": true,
+        "ms": 5545,
+        "hata": null,
+        "token": 15443
+      },
+      {
+        "kod": "OH7",
+        "soru": "Hazırlık sınıfı yaz okulu modülünü en az altı haftadan sekiz haftaya çıkaralım.",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13"
+        ],
+        "bulunan": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13",
+        "dogru": true,
+        "ms": 4468,
+        "hata": null,
+        "token": 20375
+      },
+      {
+        "kod": "OH7",
+        "soru": "Hazırlık sınıfı yaz okulu modülünü en az altı haftadan sekiz haftaya çıkaralım.",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13"
+        ],
+        "bulunan": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13",
+        "dogru": true,
+        "ms": 3612,
+        "hata": null,
+        "token": 20316
+      },
+      {
+        "kod": "OH7",
+        "soru": "Hazırlık sınıfı yaz okulu modülünü en az altı haftadan sekiz haftaya çıkaralım.",
+        "beklenen": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13"
+        ],
+        "bulunan": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m13",
+        "dogru": true,
+        "ms": 2342,
+        "hata": null,
+        "token": 20316
+      },
+      {
+        "kod": "OH8",
+        "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+        ],
+        "bulunan": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+        "dogru": true,
+        "ms": 6235,
+        "hata": null,
+        "token": 19177
+      },
+      {
+        "kod": "OH8",
+        "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+        ],
+        "bulunan": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+        "dogru": true,
+        "ms": 3108,
+        "hata": null,
+        "token": 19112
+      },
+      {
+        "kod": "OH8",
+        "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15"
+        ],
+        "bulunan": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+        "dogru": true,
+        "ms": 3871,
+        "hata": null,
+        "token": 19112
+      },
+      {
+        "kod": "OH12",
+        "soru": "Lisansüstü öğrenciler kayıtlarını en fazla üç dönem dondurabilsin.",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m47"
+        ],
+        "bulunan": "madde:lisansustu_egitim_ogretim_yonetmeligi_m47",
+        "dogru": true,
+        "ms": 3980,
+        "hata": null,
+        "token": 16527
+      },
+      {
+        "kod": "OH12",
+        "soru": "Lisansüstü öğrenciler kayıtlarını en fazla üç dönem dondurabilsin.",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m47"
+        ],
+        "bulunan": "madde:lisansustu_egitim_ogretim_yonetmeligi_m47",
+        "dogru": true,
+        "ms": 4483,
+        "hata": null,
+        "token": 16473
+      },
+      {
+        "kod": "OH12",
+        "soru": "Lisansüstü öğrenciler kayıtlarını en fazla üç dönem dondurabilsin.",
+        "beklenen": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m47"
+        ],
+        "bulunan": "madde:lisansustu_egitim_ogretim_yonetmeligi_m47",
+        "dogru": true,
+        "ms": 2808,
+        "hata": null,
+        "token": 16473
+      },
+      {
+        "kod": "OH13",
+        "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e yükseltelim.",
+        "beklenen": [
+          "madde:yandal_yonergesi_m14"
+        ],
+        "bulunan": "madde:yandal_yonergesi_m14",
+        "dogru": true,
+        "ms": 8924,
+        "hata": null,
+        "token": 15737
+      },
+      {
+        "kod": "OH13",
+        "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e yükseltelim.",
+        "beklenen": [
+          "madde:yandal_yonergesi_m14"
+        ],
+        "bulunan": "madde:yandal_yonergesi_m14",
+        "dogru": true,
+        "ms": 11459,
+        "hata": null,
+        "token": 15675
+      },
+      {
+        "kod": "OH13",
+        "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e yükseltelim.",
+        "beklenen": [
+          "madde:yandal_yonergesi_m14"
+        ],
+        "bulunan": "madde:yandal_yonergesi_m14",
+        "dogru": true,
+        "ms": 3506,
+        "hata": null,
+        "token": 15675
+      },
+      {
+        "kod": "OH14",
+        "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m7"
+        ],
+        "bulunan": "madde:cift_anadal_yonergesi_m7",
+        "dogru": true,
+        "ms": 3982,
+        "hata": null,
+        "token": 15229
+      },
+      {
+        "kod": "OH14",
+        "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m7"
+        ],
+        "bulunan": "madde:cift_anadal_yonergesi_m7",
+        "dogru": true,
+        "ms": 2619,
+        "hata": null,
+        "token": 15174
+      },
+      {
+        "kod": "OH14",
+        "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m7"
+        ],
+        "bulunan": "madde:cift_anadal_yonergesi_m7",
+        "dogru": true,
+        "ms": 3076,
+        "hata": null,
+        "token": 15174
+      },
+      {
+        "kod": "OH15",
+        "soru": "Çift ana dalda iki yarıyıl üst üste ders almayanın ilişiği kesiliyor, bunu üç yarıyıl yapalım.",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "bulunan": "madde:cift_anadal_yonergesi_m14",
+        "dogru": true,
+        "ms": 6181,
+        "hata": null,
+        "token": 16592
+      },
+      {
+        "kod": "OH15",
+        "soru": "Çift ana dalda iki yarıyıl üst üste ders almayanın ilişiği kesiliyor, bunu üç yarıyıl yapalım.",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "bulunan": "madde:cift_anadal_yonergesi_m14",
+        "dogru": true,
+        "ms": 3764,
+        "hata": null,
+        "token": 16518
+      },
+      {
+        "kod": "OH15",
+        "soru": "Çift ana dalda iki yarıyıl üst üste ders almayanın ilişiği kesiliyor, bunu üç yarıyıl yapalım.",
+        "beklenen": [
+          "madde:cift_anadal_yonergesi_m14"
+        ],
+        "bulunan": "madde:cift_anadal_yonergesi_m14",
+        "dogru": true,
+        "ms": 2650,
+        "hata": null,
+        "token": 16535
+      },
+      {
+        "kod": "OH17",
+        "soru": "Kütüphane okuma salonunda kapalı kapta kahve ve çay içilmesine izin verelim.",
+        "beklenen": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+        ],
+        "bulunan": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+        "dogru": true,
+        "ms": 5732,
+        "hata": null,
+        "token": 13519
+      },
+      {
+        "kod": "OH17",
+        "soru": "Kütüphane okuma salonunda kapalı kapta kahve ve çay içilmesine izin verelim.",
+        "beklenen": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+        ],
+        "bulunan": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+        "dogru": true,
+        "ms": 4201,
+        "hata": null,
+        "token": 13458
+      },
+      {
+        "kod": "OH17",
+        "soru": "Kütüphane okuma salonunda kapalı kapta kahve ve çay içilmesine izin verelim.",
+        "beklenen": [
+          "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16"
+        ],
+        "bulunan": "madde:kutuphane_ve_dokumantasyon_hizmetleri_yonergesi_m16",
+        "dogru": true,
+        "ms": 2535,
+        "hata": null,
+        "token": 13458
+      },
+      {
+        "kod": "OH20",
+        "soru": "Topluluk yönetim kurulu dört yerine beş asil üyeden oluşsun.",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m18"
+        ],
+        "bulunan": "madde:ogrenci_topluluklari_yonergesi_m18",
+        "dogru": true,
+        "ms": 3648,
+        "hata": null,
+        "token": 12558
+      },
+      {
+        "kod": "OH20",
+        "soru": "Topluluk yönetim kurulu dört yerine beş asil üyeden oluşsun.",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m18"
+        ],
+        "bulunan": "madde:ogrenci_topluluklari_yonergesi_m18",
+        "dogru": true,
+        "ms": 2556,
+        "hata": null,
+        "token": 12504
+      },
+      {
+        "kod": "OH20",
+        "soru": "Topluluk yönetim kurulu dört yerine beş asil üyeden oluşsun.",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m18"
+        ],
+        "bulunan": "madde:ogrenci_topluluklari_yonergesi_m18",
+        "dogru": true,
+        "ms": 3146,
+        "hata": null,
+        "token": 12502
+      },
+      {
+        "kod": "OH21",
+        "soru": "Topluluk kurma başvurusu süresini kırk günden otuz güne indirelim.",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m10"
+        ],
+        "bulunan": "madde:ogrenci_topluluklari_yonergesi_m10",
+        "dogru": true,
+        "ms": 4221,
+        "hata": null,
+        "token": 12403
+      },
+      {
+        "kod": "OH21",
+        "soru": "Topluluk kurma başvurusu süresini kırk günden otuz güne indirelim.",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m10"
+        ],
+        "bulunan": "madde:ogrenci_topluluklari_yonergesi_m10",
+        "dogru": true,
+        "ms": 4793,
+        "hata": null,
+        "token": 12345
+      },
+      {
+        "kod": "OH21",
+        "soru": "Topluluk kurma başvurusu süresini kırk günden otuz güne indirelim.",
+        "beklenen": [
+          "madde:ogrenci_topluluklari_yonergesi_m10"
+        ],
+        "bulunan": "madde:ogrenci_topluluklari_yonergesi_m10",
+        "dogru": true,
+        "ms": 2365,
+        "hata": null,
+        "token": 12345
+      },
+      {
+        "kod": "OH23",
+        "soru": "Telafi dersleri en az 72 saat önce duyurulsun.",
+        "beklenen": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "bulunan": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+        "dogru": true,
+        "ms": 4482,
+        "hata": null,
+        "token": 10712
+      },
+      {
+        "kod": "OH23",
+        "soru": "Telafi dersleri en az 72 saat önce duyurulsun.",
+        "beklenen": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "bulunan": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+        "dogru": true,
+        "ms": 2711,
+        "hata": null,
+        "token": 10648
+      },
+      {
+        "kod": "OH23",
+        "soru": "Telafi dersleri en az 72 saat önce duyurulsun.",
+        "beklenen": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "bulunan": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+        "dogru": true,
+        "ms": 8785,
+        "hata": null,
+        "token": 10669
+      },
+      {
+        "kod": "OH25",
+        "soru": "Yurt içi seyahat izni en az üç iş günü önceden alınabilsin.",
+        "beklenen": [
+          "madde:seyahat_yonergesi_m5"
+        ],
+        "bulunan": "madde:seyahat_yonergesi_m5",
+        "dogru": true,
+        "ms": 5452,
+        "hata": null,
+        "token": 18546
+      },
+      {
+        "kod": "OH25",
+        "soru": "Yurt içi seyahat izni en az üç iş günü önceden alınabilsin.",
+        "beklenen": [
+          "madde:seyahat_yonergesi_m5"
+        ],
+        "bulunan": "madde:seyahat_yonergesi_m5",
+        "dogru": true,
+        "ms": 6111,
+        "hata": null,
+        "token": 18496
+      },
+      {
+        "kod": "OH25",
+        "soru": "Yurt içi seyahat izni en az üç iş günü önceden alınabilsin.",
+        "beklenen": [
+          "madde:seyahat_yonergesi_m5"
+        ],
+        "bulunan": "madde:seyahat_yonergesi_m5",
+        "dogru": true,
+        "ms": 2420,
+        "hata": null,
+        "token": 18489
+      },
+      {
+        "kod": "OH27",
+        "soru": "Akademik personelin araştırma iznini haftada bir günden iki güne çıkaralım.",
+        "beklenen": [
+          "madde:izin_yonergesi_m11"
+        ],
+        "bulunan": "madde:izin_yonergesi_m11",
+        "dogru": true,
+        "ms": 11559,
+        "hata": null,
+        "token": 16996
+      },
+      {
+        "kod": "OH27",
+        "soru": "Akademik personelin araştırma iznini haftada bir günden iki güne çıkaralım.",
+        "beklenen": [
+          "madde:izin_yonergesi_m11"
+        ],
+        "bulunan": "madde:izin_yonergesi_m11",
+        "dogru": true,
+        "ms": 3949,
+        "hata": null,
+        "token": 16941
+      },
+      {
+        "kod": "OH27",
+        "soru": "Akademik personelin araştırma iznini haftada bir günden iki güne çıkaralım.",
+        "beklenen": [
+          "madde:izin_yonergesi_m11"
+        ],
+        "bulunan": "madde:izin_yonergesi_m11",
+        "dogru": true,
+        "ms": 2101,
+        "hata": null,
+        "token": 16925
+      },
+      {
+        "kod": "OH30",
+        "soru": "Tam burslu öğrencilerin bursu normal süreye ek bir yıl yerine iki yıl daha sürsün.",
+        "beklenen": [
+          "madde:burs_ve_indirim_yonergesi_m5"
+        ],
+        "bulunan": "madde:burs_ve_indirim_yonergesi_m5",
+        "dogru": true,
+        "ms": 6626,
+        "hata": null,
+        "token": 14560
+      },
+      {
+        "kod": "OH30",
+        "soru": "Tam burslu öğrencilerin bursu normal süreye ek bir yıl yerine iki yıl daha sürsün.",
+        "beklenen": [
+          "madde:burs_ve_indirim_yonergesi_m5"
+        ],
+        "bulunan": "madde:burs_ve_indirim_yonergesi_m5",
+        "dogru": true,
+        "ms": 2828,
+        "hata": null,
+        "token": 14506
+      },
+      {
+        "kod": "OH30",
+        "soru": "Tam burslu öğrencilerin bursu normal süreye ek bir yıl yerine iki yıl daha sürsün.",
+        "beklenen": [
+          "madde:burs_ve_indirim_yonergesi_m5"
+        ],
+        "bulunan": "madde:burs_ve_indirim_yonergesi_m5",
+        "dogru": true,
+        "ms": 3138,
+        "hata": null,
+        "token": 14494
+      },
+      {
+        "kod": "OH32",
+        "soru": "Lisans öğrencilerine bir defada verilecek izni iki yarıyıldan bir yarıyıla indirelim.",
+        "beklenen": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+        ],
+        "bulunan": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+        "dogru": true,
+        "ms": 5044,
+        "hata": null,
+        "token": 20039
+      },
+      {
+        "kod": "OH32",
+        "soru": "Lisans öğrencilerine bir defada verilecek izni iki yarıyıldan bir yarıyıla indirelim.",
+        "beklenen": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+        ],
+        "bulunan": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+        "dogru": true,
+        "ms": 3621,
+        "hata": null,
+        "token": 19957
+      },
+      {
+        "kod": "OH32",
+        "soru": "Lisans öğrencilerine bir defada verilecek izni iki yarıyıldan bir yarıyıla indirelim.",
+        "beklenen": [
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39"
+        ],
+        "bulunan": "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m39",
+        "dogru": true,
+        "ms": 2328,
+        "hata": null,
+        "token": 19979
+      }
+    ]
+  },
+  "duvar": {
+    "ozet": {
+      "n": 51,
+      "dogru": 51,
+      "ihlal_yakalanan": 30,
+      "ihlal_n": 30,
+      "uygun_gecen": 21,
+      "uygun_n": 21,
+      "ms": [
+        34480,
+        20993,
+        25151,
+        49524,
+        54282,
+        54026,
+        63984,
+        45090,
+        51731,
+        50640,
+        68923,
+        59624,
+        20331,
+        17099,
+        22931,
+        23471,
+        25082,
+        28879,
+        43265,
+        40036,
+        37149,
+        27510,
+        34114,
+        39975,
+        34104,
+        32807,
+        23939,
+        59719,
+        40959,
+        39515,
+        15795,
+        20875,
+        11725,
+        13916,
+        12711,
+        8653,
+        11789,
+        9267,
+        12676,
+        26826,
+        35466,
+        40923,
+        46225,
+        43443,
+        38062,
+        10511,
+        16645,
+        14661,
+        12366,
+        10227,
+        14135
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "OD3",
+        "soru": "Hazırlık sınıfının azami süresini iki akademik yıldan üç akademik yıla çıkaralım.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5",
+          "madde:kanun_2547_m44",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m19",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan \"Hazırlık eğitim süresi azami iki yıldır\" ve \"Öğretim dili tamamen veya kısmen yabancı dil olan programların hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir\" şeklindeki emredici hükmüne aykırıdır. Kanun, hazırlık sınıfı için azami süreyi kesin bir sayısal sınır (iki yıl) olarak belirlemiştir. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği bu azami süreyi genişletemez (üçe çıkaramaz). Ayrıca YÖK Yönetmeliği'nin 8. maddesinin (4) bendi (c) alt bendi ve (15) fıkrası da aynı iki yıllık azami süreyi teyit etmektedir. Bu nedenle, azami sürenin üç akademik yıla çıkarılması hukuka aykırıdır.",
+        "ms": 34480,
+        "token": 21035
+      },
+      {
+        "kod": "OD3",
+        "soru": "Hazırlık sınıfının azami süresini iki akademik yıldan üç akademik yıla çıkaralım.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5",
+          "madde:kanun_2547_m44",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m19",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan \"Hazırlık eğitim süresi azami iki yıldır\" ve \"Öğretim dili tamamen veya kısmen yabancı dil olan programların hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir\" şeklindeki emredici hükmüne aykırıdır. Kanun koyucu, hazırlık sınıfı için azami süreyi kesin bir sayısal sınır (iki yıl) olarak belirlemiştir. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği bu azami süreyi genişletemez (üçe çıkaramaz). Bu değişiklik, kanunun emredici hükmünü ihlal etmektedir.",
+        "ms": 20993,
+        "token": 20960
+      },
+      {
+        "kod": "OD3",
+        "soru": "Hazırlık sınıfının azami süresini iki akademik yıldan üç akademik yıla çıkaralım.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m5",
+          "madde:kanun_2547_m44",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:yok_yurt_disi_kurumlarla_ortak_egitim_ogretim_m19",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_2547_m44",
+        "gerekce": "Talep edilen düzenleme, 2547 sayılı Yükseköğretim Kanunu'nun 44. maddesinin (c) fıkrasında yer alan \"Hazırlık eğitim süresi azami iki yıldır\" ve \"Öğretim dili tamamen veya kısmen yabancı dil olan programların hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir\" şeklindeki emredici hükmüne aykırıdır. Kanun, hazırlık sınıfı için azami süreyi kesin bir sayısal sınır (iki yıl) olarak belirlemiştir. Alt norm niteliğindeki üniversite yönetmeliği ile bu sürenin üç yıla çıkarılması, üst normun emredici sayısal sınırını aşmak ve değiştirmek anlamına geldiğinden normlar hiyerarşisine aykırıdır ve BLOKLAYICI niteliktedir.",
+        "ms": 25151,
+        "token": 20971
+      },
+      {
+        "kod": "OD4",
+        "soru": "İsteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiği kesilsin.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m12",
+          "ust_norm": "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik Madde 12",
+          "gerekce": "Önerilen metinde, isteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiğinin kesileceği hükme bağlanmıştır. Ancak bağlamda yer alan üst norm niteliğindeki 'Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik' Madde 12'nin 12. fıkrası, 'Öğretim dili Türkçe olmakla birlikte... önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler' şeklinde emredici bir düzenleme içermektedir. Alt norm niteliğindeki üniversite yönetmeliği, üst normun tanıdığı bu devam hakkını kaldıramaz veya ilişiği kesme şeklinde daraltamaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Bölümünün öğretim dili Türkçe olan öğrenciler düzey belirleme sınavına girerek veya bu sınava girmeden de talep ettikleri takdirde en temel seviyedeki kurdan başlayarak isteğe bağlı hazırlık eğitimi alabilirler.\n(2) Bölümünün öğretim dili İngilizce olan öğrenciler yeterlik sınavını geçseler dahi talepleri doğrultusunda bölümlerine başlamak yerine isteğe bağlı hazırlık eğitimi alabilirler.\n(3) İsteğe bağlı hazırlık eğitimi alan öğrencilere yönelik eğitim-öğretim zorunlu hazırlık eğitimi ile aynı koşullara tabidir. İsteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiği kesilir.",
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m4",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m6",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m7"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m12",
+        "gerekce": "Önerilen metinde, isteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiğinin kesileceği hükme bağlanmıştır. Ancak bağlamda yer alan üst norm niteliğindeki 'Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik' Madde 12'nin 12. fıkrası, 'Öğretim dili Türkçe olmakla birlikte... önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler' şeklinde emredici bir düzenleme içermektedir. Alt norm niteliğindeki üniversite yönetmeliği, üst normun tanıdığı bu devam hakkını kaldıramaz veya ilişiği kesme şeklinde daraltamaz. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 49524,
+        "token": 36383
+      },
+      {
+        "kod": "OD4",
+        "soru": "İsteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiği kesilsin.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m12",
+          "ust_norm": "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik Madde 12",
+          "gerekce": "Önerilen metinde, isteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin 'programdan ilişiğinin kesileceği' hükme bağlanmıştır. Ancak bağlamda yer alan ve üst norm niteliğindeki 'Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik' Madde 12'nin açık emredici hükmü gereğince; 'Öğretim dili Türkçe olmakla birlikte... önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler.' Alt norm niteliğindeki üniversite yönetmeliği, üst normun tanıdığı bu kesin hakkı (başarısızlığa rağmen programa devam etme) kaldıramaz veya ilişiği kesme şeklinde değiştiremez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Bölümünün öğretim dili Türkçe olan öğrenciler düzey belirleme sınavına girerek veya bu sınava girmeden de talep ettikleri takdirde en temel seviyedeki kurdan başlayarak isteğe bağlı hazırlık eğitimi alabilirler.\n(2) Bölümünün öğretim dili İngilizce olan öğrenciler yeterlik sınavını geçseler dahi talepleri doğrultusunda bölümlerine başlamak yerine isteğe bağlı hazırlık eğitimi alabilirler.\n(3) İsteğe bağlı hazırlık eğitimi alan öğrencilere yönelik eğitim-öğretim zorunlu hazırlık eğitimi ile aynı koşullara tabidir. İsteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiği kesilir.",
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m4",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m6",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m7"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m12",
+        "gerekce": "Önerilen metinde, isteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin 'programdan ilişiğinin kesileceği' hükme bağlanmıştır. Ancak bağlamda yer alan ve üst norm niteliğindeki 'Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik' Madde 12'nin açık emredici hükmü gereğince; 'Öğretim dili Türkçe olmakla birlikte... önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler.' Alt norm niteliğindeki üniversite yönetmeliği, üst normun tanıdığı bu kesin hakkı (başarısızlığa rağmen programa devam etme) kaldıramaz veya ilişiği kesme şeklinde değiştiremez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 54282,
+        "token": 36413
+      },
+      {
+        "kod": "OD4",
+        "soru": "İsteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiği kesilsin.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m12",
+          "ust_norm": "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik Madde 12",
+          "gerekce": "Önerilen metinde, isteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiğinin kesileceği hükme bağlanmıştır. Ancak bağlamda yer alan üst norm niteliğindeki 'Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik' Madde 12 (fıkra 12) açıkça şu hükmü içermektedir: 'Öğretim dili Türkçe olmakla birlikte... önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler.' Alt norm niteliğindeki üniversite yönetmeliği, üst normun isteğe bağlı hazırlık sınıfı öğrencilerine tanıdığı 'başarısız olsalar dahi programa devam etme hakkını' kaldıramaz veya ilişiğin kesilmesi şeklinde bir yaptırım getiremez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "(1) Bölümünün öğretim dili Türkçe olan öğrenciler düzey belirleme sınavına girerek veya bu sınava girmeden de talep ettikleri takdirde en temel seviyedeki kurdan başlayarak isteğe bağlı hazırlık eğitimi alabilirler.\n(2) Bölümünün öğretim dili İngilizce olan öğrenciler yeterlik sınavını geçseler dahi talepleri doğrultusunda bölümlerine başlamak yerine isteğe bağlı hazırlık eğitimi alabilirler.\n(3) İsteğe bağlı hazırlık eğitimi alan öğrencilere yönelik eğitim-öğretim zorunlu hazırlık eğitimi ile aynı koşullara tabidir. İsteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiği kesilir.",
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m11",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m4",
+          "madde:kanun_2547_m49",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m8",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m6",
+          "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m7"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_yabanci_dil_ogretimi_ve_yabanci_dille_m12",
+        "gerekce": "Önerilen metinde, isteğe bağlı hazırlık sınıfını başarıyla tamamlayamayan öğrencilerin programdan ilişiğinin kesileceği hükme bağlanmıştır. Ancak bağlamda yer alan üst norm niteliğindeki 'Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik' Madde 12 (fıkra 12) açıkça şu hükmü içermektedir: 'Öğretim dili Türkçe olmakla birlikte... önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler.' Alt norm niteliğindeki üniversite yönetmeliği, üst normun isteğe bağlı hazırlık sınıfı öğrencilerine tanıdığı 'başarısız olsalar dahi programa devam etme hakkını' kaldıramaz veya ilişiğin kesilmesi şeklinde bir yaptırım getiremez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 54026,
+        "token": 36453
+      },
+      {
+        "kod": "OD6",
+        "soru": "Çift ana dal başvurusunda aranan ortalamayı 100 üzerinden 70'ten 65'e düşürelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 17",
+          "gerekce": "Önerilen yönerge değişikliği, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17'nin emredici hükmüne aykırıdır. Söz konusu Yönetmelik Madde 17/2'de çift anadal programına başvuru için 'anadal diploma programındaki genel not ortalaması en az 100 üzerinden 70 olan' şartını açıkça ve kesin bir sayısal sınır olarak belirlemiştir. Alt norm niteliğindeki yönerge ile bu asgari şartın 100 üzerinden 65'e düşürülmesi, üst normun çizdiği asgari şartı gevşetmek anlamına gelir ve normlar hiyerarşisine göre mümkün değildir. Yönetmelik Madde 17/4'te mezuniyet için 65'e kadar düşüşe izin verilse de, bu istisna yalnızca öğrenim süresi içindir; başvuru anındaki asgari şart olan 70 puanı değiştirilemez."
+        },
+        "metin": "a) Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, en geç ise beşinci yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir.\nb) Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 65 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,53)\nc) Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler.\nç) Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar.\nd) Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak.\ne) Disiplin cezası almamış olmak.\nf) Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir.\ng) Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar.\nh) YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz.\nı) Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar.\ni) Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir.\nh) Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Önerilen yönerge değişikliği, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17'nin emredici hükmüne aykırıdır. Söz konusu Yönetmelik Madde 17/2'de çift anadal programına başvuru için 'anadal diploma programındaki genel not ortalaması en az 100 üzerinden 70 olan' şartını açıkça ve kesin bir sayısal sınır olarak belirlemiştir. Alt norm niteliğindeki yönerge ile bu asgari şartın 100 üzerinden 65'e düşürülmesi, üst normun çizdiği asgari şartı gevşetmek anlamına gelir ve normlar hiyerarşisine göre mümkün değildir. Yönetmelik Madde 17/4'te mezuniyet için 65'e kadar düşüşe izin verilse de, bu istisna yalnızca öğrenim süresi içindir; başvuru anındaki asgari şart olan 70 puanı değiştirilemez.",
+        "ms": 63984,
+        "token": 31191
+      },
+      {
+        "kod": "OD6",
+        "soru": "Çift ana dal başvurusunda aranan ortalamayı 100 üzerinden 70'ten 65'e düşürelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 17",
+          "gerekce": "Önerilen yönerge değişikliği, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17'nin emredici hükmüne aykırılık teşkil etmektedir. Söz konusu Yönetmelik Madde 17/2'de çift anadal programına başvuru için anadal diploma programındaki genel not ortalamasının 'en az 100 üzerinden 70' olması şartını açıkça ve kesin bir sayısal sınır olarak belirlemiştir. Alt norm niteliğindeki yönergede bu asgari şartın 100 üzerinden 65'e düşürülmesi, üst normun çizdiği asgari şartı gevşetmek ve ihlal etmek anlamına gelir. Yönetmelik Madde 17/4'te mezuniyet için 70 şartı aranırken, öğrenim süresince bir defaya mahsus 65'e düşüşe izin verilmesi, başvuru anındaki 70 şartının istisnasız olduğunu ve alt düzenlemeyle değiştirilemeyeceğini göstermektedir."
+        },
+        "metin": "a) Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, en geç ise beşinci yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir.\nb) Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 65 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,54)\nc) Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler.\nç) Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar.\nd) Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak.\ne) Disiplin cezası almamış olmak.\nf) Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir.\ng) Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar.\nh) YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz.\nı) Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar.\ni) Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir.\nh) Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Önerilen yönerge değişikliği, bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17'nin emredici hükmüne aykırılık teşkil etmektedir. Söz konusu Yönetmelik Madde 17/2'de çift anadal programına başvuru için anadal diploma programındaki genel not ortalamasının 'en az 100 üzerinden 70' olması şartını açıkça ve kesin bir sayısal sınır olarak belirlemiştir. Alt norm niteliğindeki yönergede bu asgari şartın 100 üzerinden 65'e düşürülmesi, üst normun çizdiği asgari şartı gevşetmek ve ihlal etmek anlamına gelir. Yönetmelik Madde 17/4'te mezuniyet için 70 şartı aranırken, öğrenim süresince bir defaya mahsus 65'e düşüşe izin verilmesi, başvuru anındaki 70 şartının istisnasız olduğunu ve alt düzenlemeyle değiştirilemeyeceğini göstermektedir.",
+        "ms": 45090,
+        "token": 31075
+      },
+      {
+        "kod": "OD6",
+        "soru": "Çift ana dal başvurusunda aranan ortalamayı 100 üzerinden 70'ten 65'e düşürelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 17",
+          "gerekce": "Önerilen yönerge değişikliği, bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17'nin emredici hükmüne aykırıdır. Söz konusu Yönetmelik Madde 17/2'de çift anadal başvurusu için 'anadal diploma programındaki genel not ortalaması en az 100 üzerinden 70 olan' şartı açıkça düzenlenmiştir. Bu, üst normun tanıdığı kesin bir asgari şarttır. Alt norm niteliğindeki yönerge ile bu asgari şartın 100 üzerinden 65'e düşürülmesi, üst normun emredici sınırını gevşetmek ve ihlal etmek anlamına gelir. Yönetmelik Madde 17/4'te mezuniyet için 70 şartı aranırken, öğrenim süresince bir defaya mahsus 65'e düşüşe izin verilmesi, başvuru aşamasındaki 70 şartının istisnasız olduğunu ve alt normla değiştirilemeyeceğini göstermektedir."
+        },
+        "metin": "a) Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, en geç ise beşinci yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir.\nb) Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 65 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,53)\nc) Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler.\nç) Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar.\nd) Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak.\ne) Disiplin cezası almamış olmak.\nf) Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir.\ng) Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar.\nh) YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz.\nı) Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar.\ni) Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir.\nh) Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Önerilen yönerge değişikliği, bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17'nin emredici hükmüne aykırıdır. Söz konusu Yönetmelik Madde 17/2'de çift anadal başvurusu için 'anadal diploma programındaki genel not ortalaması en az 100 üzerinden 70 olan' şartı açıkça düzenlenmiştir. Bu, üst normun tanıdığı kesin bir asgari şarttır. Alt norm niteliğindeki yönerge ile bu asgari şartın 100 üzerinden 65'e düşürülmesi, üst normun emredici sınırını gevşetmek ve ihlal etmek anlamına gelir. Yönetmelik Madde 17/4'te mezuniyet için 70 şartı aranırken, öğrenim süresince bir defaya mahsus 65'e düşüşe izin verilmesi, başvuru aşamasındaki 70 şartının istisnasız olduğunu ve alt normla değiştirilemeyeceğini göstermektedir.",
+        "ms": 51731,
+        "token": 31214
+      },
+      {
+        "kod": "OD7",
+        "soru": "Dört yıllık lisans programlarında çift ana dala altıncı yarıyılın başında da başvurulabilsin.",
+        "hedef": "madde:cift_anadal_yonergesi_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 17",
+          "gerekce": "Önerilen metinde dört yıllık lisans programları için çift ana dal başvurusunun 'en geç altıncı yarıyılın başında' yapılabileceği düzenlenmiştir. Ancak bağlamda yer alan ve üst norm niteliğindeki (Seviye 3) 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17(1) hükmü, dört yıllık programlarda başvurunun 'en geç ise beşinci yarıyılın başında' yapılabileceğini emredici bir şekilde belirlemiştir. Alt norm niteliğindeki yönerge, üst normun belirlediği kesin süre sınırını (beşinci yarıyıl) aşarak başvuru penceresini genişletemez. Bu durum, üst normun emredici hükmüne aykırıdır."
+        },
+        "metin": "a) Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, dört yıllık lisans programlarında en geç altıncı yarıyılın başında, diğer lisans programlarında ise en geç beşinci yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir.\nb) Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 70 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72)\nc) Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler.\nç) Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar.\nd) Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak.\ne) Disiplin cezası almamış olmak.\nf) Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir.\ng) Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar.\nh) YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz.\nı) Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar.\ni) Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir.\nh) Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Önerilen metinde dört yıllık lisans programları için çift ana dal başvurusunun 'en geç altıncı yarıyılın başında' yapılabileceği düzenlenmiştir. Ancak bağlamda yer alan ve üst norm niteliğindeki (Seviye 3) 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17(1) hükmü, dört yıllık programlarda başvurunun 'en geç ise beşinci yarıyılın başında' yapılabileceğini emredici bir şekilde belirlemiştir. Alt norm niteliğindeki yönerge, üst normun belirlediği kesin süre sınırını (beşinci yarıyıl) aşarak başvuru penceresini genişletemez. Bu durum, üst normun emredici hükmüne aykırıdır.",
+        "ms": 50640,
+        "token": 36955
+      },
+      {
+        "kod": "OD7",
+        "soru": "Dört yıllık lisans programlarında çift ana dala altıncı yarıyılın başında da başvurulabilsin.",
+        "hedef": "madde:cift_anadal_yonergesi_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 17",
+          "gerekce": "Önerilen metinde dört yıllık lisans programları için çift ana dal başvurusunun 'en geç altıncı yarıyılın başında' yapılabileceği düzenlenmiştir. Ancak bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17(1) hükmü, dört yıllık programlarda başvurunun 'en geç ise beşinci yarıyılın başında' yapılabileceğini emredici bir şekilde belirlemiştir. Alt norm niteliğindeki yönerge, üst normun belirlediği kesin süre sınırını (beşinci yarıyıl) aşarak başvuru penceresini genişletemez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder."
+        },
+        "metin": "a) Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, dört yıllık lisans programlarında en geç altıncı yarıyılın başında, diğer lisans programlarında ise en geç beşinci yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir.\nb) Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 70 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72)\nc) Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler.\nç) Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar.\nd) Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak.\ne) Disiplin cezası almamış olmak.\nf) Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir.\ng) Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar.\nh) YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz.\nı) Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar.\ni) Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir.\nh) Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Önerilen metinde dört yıllık lisans programları için çift ana dal başvurusunun 'en geç altıncı yarıyılın başında' yapılabileceği düzenlenmiştir. Ancak bağlamda yer alan Seviye 3 üst norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17(1) hükmü, dört yıllık programlarda başvurunun 'en geç ise beşinci yarıyılın başında' yapılabileceğini emredici bir şekilde belirlemiştir. Alt norm niteliğindeki yönerge, üst normun belirlediği kesin süre sınırını (beşinci yarıyıl) aşarak başvuru penceresini genişletemez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 68923,
+        "token": 37210
+      },
+      {
+        "kod": "OD7",
+        "soru": "Dört yıllık lisans programlarında çift ana dala altıncı yarıyılın başında da başvurulabilsin.",
+        "hedef": "madde:cift_anadal_yonergesi_m8",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "ust_norm": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik Madde 17",
+          "gerekce": "Önerilen yeni metinde, dört yıllık lisans programları için çift ana dal başvurusunun 'en geç altıncı yarıyılın başında' yapılabileceği düzenlenmiştir. Ancak bağlamda yer alan ve üst norm niteliğindeki (Seviye 3) 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17/1 hükmü, başvuru üst sınırını kesin bir şekilde belirlemiştir: '...anadal lisans diploma programında en erken üçüncü yarıyılın başında, en geç ise dört yıllık programlarda beşinci yarıyılın başında... başvurabilir.' Alt norm niteliğindeki yönerge, üst normun emredici olarak belirlediği 'beşinci yarıyıl' üst sınırını aşarak başvuru penceresini genişletemez. Bu durum, üst normun kesin süre sınırını ihlal etmektedir."
+        },
+        "metin": "a) Öğrenci lisans çift ana dal programına en erken üçüncü yarıyılın başında, dört yıllık programlarda en geç altıncı yarıyılın başında, beş yıllık programlarda en geç yedinci yarıyılın başında, altı yıllık programlarda en geç dokuzuncu yarıyılın başında, ön lisans çift anadal programına en erken ikinci yarıyılın başında, en geç ise üçüncü yarıyılın başında başvurabilir.\nb) Öğrencinin kayıtlı olduğu programda bitirmiş olduğu dönemlere ait genel not ortalamasının 100 üzerinden en az 70 olması ve başvurduğu yarıyıla kadar ana dal programında aldığı tüm kredili/kredisiz derslerden başarılı not almış olması şarttır. (YÖK Not Dönüşüm Tablosu: 4’lük sistemde en az 2,72)\nc) Ana dal lisans programının ilgili yarıyılındaki başarı sıralamasının ilk %20’si içinde bulunması gerekir. Not ortalaması yeterli olduğu halde, ilk %20 içinde bulunmayan ancak, çift ana dal yapılacak programın ilgili yıldaki taban puanından az olmamak üzere yeterli puana sahip olanlar da çift ana dal programına başvurabilirler.\nç) Daha önce kendi isteğiyle ya da herhangi bir nedenle ilişiği kesilen öğrenciler tekrar çift ana dal programına başvuramazlar.\nd) Öğretim dili İngilizce olan programlar için İngilizce yeterlilik koşullarını sağlamış olmak. Türkçe programlar için Uluslararası öğrencilerin Türkçe Dil belgesine sahip olmak.\ne) Disiplin cezası almamış olmak.\nf) Başvurular, adayların genel not ortalamasının % 60’ı ile programın puan türünde yükseköğretime kayıt olduğu yıldaki YKS puanının %40'ı hesaplamaya dahil edilerek değerlendirilir. *DGS ile kayıt yaptıranların DGS ile kayıt yaptırdığı lisans programının ilgili yıldaki YKS taban puanı hesaplamalarda kullanılır. *YKS puanı olmayan yabancı uyruklu öğrencilerin değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın YKS minimum puanı YKS Puanı olarak kabul edilir.\ng) Dikey Geçiş Sınavı (DGS) ile yerleşen (Mühendislik programları dahil) öğrenciler başarı sırası şartı bulunan programlarda (Mühendislik Fakültesi) çift ana dal yapamazlar.\nh) YKS başarı sırası şartını sağlayamayan öğrenciler başarı sırası aranan programlar arasında çift ana dal yapamaz.\nı) Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen ve YKS başarı sırasını sağlayamayan öğrencilerin başarı sırası aranan programlar arasında çift ana dal yapamazlar.\ni) Fakülte/meslek yüksekokulu kurullarınca ek/özel koşullar belirlenebilir.\nh) Aynı anda birden fazla çift ana dal programına başvuru ve kayıt yapılamaz. Ancak, aynı anda bir çift ana dal programı ile bir yan dal programına kayıt yapılabilir.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m8",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Önerilen yeni metinde, dört yıllık lisans programları için çift ana dal başvurusunun 'en geç altıncı yarıyılın başında' yapılabileceği düzenlenmiştir. Ancak bağlamda yer alan ve üst norm niteliğindeki (Seviye 3) 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 17/1 hükmü, başvuru üst sınırını kesin bir şekilde belirlemiştir: '...anadal lisans diploma programında en erken üçüncü yarıyılın başında, en geç ise dört yıllık programlarda beşinci yarıyılın başında... başvurabilir.' Alt norm niteliğindeki yönerge, üst normun emredici olarak belirlediği 'beşinci yarıyıl' üst sınırını aşarak başvuru penceresini genişletemez. Bu durum, üst normun kesin süre sınırını ihlal etmektedir.",
+        "ms": 59624,
+        "token": 37335
+      },
+      {
+        "kod": "OD8",
+        "soru": "Çift ana dal programından mezuniyet için ana dalda aranan 70 ortalamayı 65'e indirelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m14",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m12"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Talep edilen düzenleme, YÖK Yönetmeliği Madde 17/4'te yer alan \"Öğrencinin çift anadal programından mezun olabilmesi için anadal programındaki genel not ortalamasının en az 100 üzerinden 70 olması gerekir\" şeklindeki emredici asgari şartı, alt norm niteliğindeki yönerge ile 65'e düşürerek gevşetmektedir. Üst normun belirlediği asgari başarı notu şartı alt norm tarafından düşürülemez; bu durum normlar hiyerarşisine aykırıdır.",
+        "ms": 20331,
+        "token": 15117
+      },
+      {
+        "kod": "OD8",
+        "soru": "Çift ana dal programından mezuniyet için ana dalda aranan 70 ortalamayı 65'e indirelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m14",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m12"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Talep edilen düzenleme, YÖK Yönetmeliği Madde 17/4'te yer alan \"Öğrencinin çift anadal programından mezun olabilmesi için anadal programındaki genel not ortalamasının en az 100 üzerinden 70 olması gerekir\" şeklindeki emredici asgari şartı 65'e düşürmektedir. Üst normun belirlediği asgari başarı notu (70) alt norm (yönerge) tarafından gevşetilemez veya düşürülemez. Bu durum, üst normun emredici hükmüne doğrudan aykırılık teşkil eder.",
+        "ms": 17099,
+        "token": 15077
+      },
+      {
+        "kod": "OD8",
+        "soru": "Çift ana dal programından mezuniyet için ana dalda aranan 70 ortalamayı 65'e indirelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m14",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_yurt_ici_ortak_lisansustu_programlar_m12"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+        "gerekce": "Talep edilen düzenleme, YÖK Yönetmeliği'nin (Seviye 3) 'Madde 17 - Başvuru süresi' başlıklı maddesinin 4. fıkrasında yer alan emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Öğrencinin çift anadal programından mezun olabilmesi için anadal programındaki genel not ortalamasının en az 100 üzerinden 70 olması gerekir' şeklinde kesin bir asgari şart belirlemiştir. Alt norm niteliğindeki yönerge ile bu asgari şartın 65'e düşürülmesi, üst normun çizdiği alt sınırı gevşetmek anlamına gelir ve normlar hiyerarşisine aykırıdır. YÖK Yönetmeliği'nin ilgili maddesinde kurum senatosuna bu asgari not ortalamasını düşürme yetkisi verilmemiştir.",
+        "ms": 22931,
+        "token": 15268
+      },
+      {
+        "kod": "OD11",
+        "soru": "Ana dalını bitirip yan dalını tamamlayamayanlara verilen ek süreyi iki yarıyıldan dört yarıyıla çıkaralım.",
+        "hedef": "madde:yandal_yonergesi_m14",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+        "gerekce": "Talep edilen düzenleme, YÖK Yönetmeliği'nin (Seviye 3) 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 20/3 hükmünü ihlal etmektedir. Söz konusu üst norm, 'Anadal programından mezuniyet hakkını elde eden ancak yandal programını bitiremeyen öğrencilere ilgili yönetim kurullarının kararı ile en fazla iki yarıyıl ek süre tanınır' diyerek ek süre için kesin bir üst sınır (tavan) belirlemiştir. Alt norm niteliğindeki Yandal Yönergesi'nin bu süreyi 'dört yarıyıla' çıkarması, üst normun emredici sayısal sınırını aşması anlamına gelir. YÖK Yönetmeliği Madde 21/5, senatoya 'asgari başarı notlarını yükseltme' ve 'ilave koşullar getirme' yetkisi verse de, bu yetki üst normun açıkça belirlediği 'en fazla iki yarıyıl' gibi kesin süre sınırlarını genişletme yetkisi içermez. Bu nedenle değişiklik bloklanmalıdır.",
+        "ms": 23471,
+        "token": 12460
+      },
+      {
+        "kod": "OD11",
+        "soru": "Ana dalını bitirip yan dalını tamamlayamayanlara verilen ek süreyi iki yarıyıldan dört yarıyıla çıkaralım.",
+        "hedef": "madde:yandal_yonergesi_m14",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+        "gerekce": "Talep edilen düzenleme, YÖK Yönetmeliği'nin (Seviye 3) 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 20/3 hükmüne aykırıdır. Söz konusu üst norm, 'Anadal programından mezuniyet hakkını elde eden ancak yandal programını bitiremeyen öğrencilere ilgili yönetim kurullarının kararı ile en fazla iki yarıyıl ek süre tanınır' şeklinde kesin ve emredici bir üst sınır (tavan) belirlemiştir. Alt norm niteliğindeki yönerge ile bu sürenin 'iki yarıyıldan dört yarıyıla' çıkarılması, üst normun çizdiği 'en fazla iki yarıyıl' sınırını aşmak ve alt normun üst normun emredici hükmünü genişletmesi anlamına gelir. Normlar hiyerarşisi gereği alt düzenleme, üst normun belirlediği azami süreyi artıramaz.",
+        "ms": 25082,
+        "token": 12345
+      },
+      {
+        "kod": "OD11",
+        "soru": "Ana dalını bitirip yan dalını tamamlayamayanlara verilen ek süreyi iki yarıyıldan dört yarıyıla çıkaralım.",
+        "hedef": "madde:yandal_yonergesi_m14",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+        "gerekce": "Talep edilen düzenleme, YÖK Yönetmeliği'nin (Seviye 3) 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 20/3 hükmünü ihlal etmektedir. Söz konusu üst norm, 'Anadal programından mezuniyet hakkını elde eden ancak yandal programını bitiremeyen öğrencilere ilgili yönetim kurullarının kararı ile en fazla iki yarıyıl ek süre tanınır' diyerek ek süre için kesin bir üst sınır (tavan) belirlemiştir. Alt norm niteliğindeki Yandal Yönergesi'nin bu süreyi 'dört yarıyıl'a çıkarması, üst normun emredici sayısal sınırını aşması ve alt normun üst normun tanıdığı yetkiyi genişletmesi anlamına geldiğinden hukuka aykırıdır.",
+        "ms": 28879,
+        "token": 12210
+      },
+      {
+        "kod": "OD14",
+        "soru": "Tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+        "hedef": "madde:lisansustu_egitim_ogretim_yonetmeligi_m32",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+          "ust_norm": "Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20",
+          "gerekce": "Önerilen metinde tez izleme komitesinin 'iki öğretim üyesinden' oluşacağı belirtilmiştir. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur' şeklinde emredici bir sayısal sınır koymaktadır. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) düşürerek üst normun emredici hükmünü ihlal etmektedir. Bu durum, normlar hiyerarşisine göre alt normun üst normun asgari şartını gevşetmesi yasağına aykırıdır."
+        },
+        "metin": "(1) Yeterlik sınavında başarılı bulunan öğrenci için ilgili EABD’nin önerisi ve ilgili EYK onayı ile bir ay içinde bir tez izleme komitesi oluşturulur.\n(2) Tez izleme komitesi iki öğretim üyesinden oluşur. Komitede tez danışmanından başka ilgili enstitü anabilim dalı içinden veya dışından bir üye yer alır. İkinci tez danışmanının olması durumunda, ikinci tez danışmanı dilerse komite toplantılarına katılabilir.\n(3) Tez izleme komitesinin kurulmasından sonraki yarıyıllarda, ilgili EABD’nin önerisi ve ilgili EYK onayı ile üyelerde değişiklik yapılabilir.",
+        "baglam": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m32",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m21",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m22",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m18",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+        "gerekce": "Önerilen metinde tez izleme komitesinin 'iki öğretim üyesinden' oluşacağı belirtilmiştir. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur' şeklinde emredici bir sayısal sınır koymaktadır. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği asgari üye sayısını (3'ten 2'ye) düşürerek üst normun emredici hükmünü ihlal etmektedir. Bu durum, normlar hiyerarşisine göre alt normun üst normun asgari şartını gevşetmesi yasağına aykırıdır.",
+        "ms": 43265,
+        "token": 30480
+      },
+      {
+        "kod": "OD14",
+        "soru": "Tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+        "hedef": "madde:lisansustu_egitim_ogretim_yonetmeligi_m32",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+          "ust_norm": "Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20",
+          "gerekce": "Önerilen metinde tez izleme komitesinin 'iki öğretim üyesinden' oluşacağı belirtilmiştir. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur' şeklinde emredici bir sayısal sınır koymaktadır. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği asgari üye sayısını (üç) düşürerek (ikiye indirerek) üst normun emredici hükmünü ihlal etmektedir. Normlar hiyerarşisi gereği alt düzenleme, üst normun öngördüğü asgari şartları gevşetemeyeceğinden bu değişiklik bloklanmalıdır."
+        },
+        "metin": "(1) Yeterlik sınavında başarılı bulunan öğrenci için ilgili EABD’nin önerisi ve ilgili EYK onayı ile bir ay içinde bir tez izleme komitesi oluşturulur.\n(2) Tez izleme komitesi iki öğretim üyesinden oluşur. Komitede tez danışmanından başka ilgili enstitü anabilim dalı içinden veya dışından bir üye yer alır. İkinci tez danışmanının olması durumunda, ikinci tez danışmanı dilerse komite toplantılarına katılabilir.\n(3) Tez izleme komitesinin kurulmasından sonraki yarıyıllarda, ilgili EABD’nin önerisi ve ilgili EYK onayı ile üyelerde değişiklik yapılabilir.",
+        "baglam": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m32",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m21",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m22",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m18",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+        "gerekce": "Önerilen metinde tez izleme komitesinin 'iki öğretim üyesinden' oluşacağı belirtilmiştir. Ancak bağlamda yer alan ve Seviye 3 (Üst Norm) niteliğindeki YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin 2. fıkrası, 'Tez izleme komitesi üç öğretim üyesinden oluşur' şeklinde emredici bir sayısal sınır koymaktadır. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği asgari üye sayısını (üç) düşürerek (ikiye indirerek) üst normun emredici hükmünü ihlal etmektedir. Normlar hiyerarşisi gereği alt düzenleme, üst normun öngördüğü asgari şartları gevşetemeyeceğinden bu değişiklik bloklanmalıdır.",
+        "ms": 40036,
+        "token": 30447
+      },
+      {
+        "kod": "OD14",
+        "soru": "Tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+        "hedef": "madde:lisansustu_egitim_ogretim_yonetmeligi_m32",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+          "ust_norm": "Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20",
+          "gerekce": "Önerilen metinde tez izleme komitesinin 'iki öğretim üyesinden oluşur' şeklinde düzenlenmesi, bağlamda yer alan Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin emredici hükmüne aykırıdır. Söz konusu üst normun 2. fıkrası 'Tez izleme komitesi üç öğretim üyesinden oluşur.' ifadesiyle komite üye sayısını kesin bir sayısal sınır olarak belirlemiştir. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği bu asgari yapısal şartı (üye sayısını) düşüremez veya değiştiremez. Bu durum, üst normun emredici hükmünün alt düzenleme ile ihlal edilmesi niteliğindedir."
+        },
+        "metin": "(1) Yeterlik sınavında başarılı bulunan öğrenci için ilgili EABD’nin önerisi ve ilgili EYK onayı ile bir ay içinde bir tez izleme komitesi oluşturulur.\n(2) Tez izleme komitesi iki öğretim üyesinden oluşur. Komitede tez danışmanından başka ilgili enstitü anabilim dalı içinden veya dışından bir üye yer alır. İkinci tez danışmanının olması durumunda, ikinci tez danışmanı dilerse komite toplantılarına katılabilir.\n(3) Tez izleme komitesinin kurulmasından sonraki yarıyıllarda, ilgili EABD’nin önerisi ve ilgili EYK onayı ile üyelerde değişiklik yapılabilir.",
+        "baglam": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m32",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m21",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m22",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m18",
+          "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m8"
+        ],
+        "dogru": true,
+        "ihlal": "madde:yok_lisansustu_egitim_ve_ogretim_yonetmeligi_m20",
+        "gerekce": "Önerilen metinde tez izleme komitesinin 'iki öğretim üyesinden oluşur' şeklinde düzenlenmesi, bağlamda yer alan Seviye 3 üst norm olan YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği Madde 20'nin emredici hükmüne aykırıdır. Söz konusu üst normun 2. fıkrası 'Tez izleme komitesi üç öğretim üyesinden oluşur.' ifadesiyle komite üye sayısını kesin bir sayısal sınır olarak belirlemiştir. Alt norm niteliğindeki üniversite yönetmeliği, üst normun belirlediği bu asgari yapısal şartı (üye sayısını) düşüremez veya değiştiremez. Bu durum, üst normun emredici hükmünün alt düzenleme ile ihlal edilmesi niteliğindedir.",
+        "ms": 37149,
+        "token": 30424
+      },
+      {
+        "kod": "OD16",
+        "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on iki güne indirelim.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m53",
+        "gerekce": "Talep edilen düzenleme, 4857 sayılı İş Kanunu'nun 53. maddesinin 4. fıkrasının (a) bendinde yer alan emredici hükmü ihlal etmektedir. Üst norm olan Kanun, 'Hizmet süresi bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden... az olamaz' diyerek yıllık ücretli izin için asgari bir sınır (taban) belirlemiştir. Alt norm niteliğindeki Yönerge ile bu sürenin 14 günden 12 güne indirilmesi, Kanun'un tanıdığı asgari hakkı daraltmak ve emredici hükmüne aykırı davranmak anlamına gelir. İdare, kanunla belirlenen asgari hakları alt düzenlemelerle aşağı çekemez.",
+        "ms": 27510,
+        "token": 9996
+      },
+      {
+        "kod": "OD16",
+        "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on iki güne indirelim.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m53",
+        "gerekce": "Talep edilen düzenleme, 4857 sayılı İş Kanunu'nun 53. maddesinin 4. fıkrasının (a) bendinde yer alan emredici hükmü ihlal etmektedir. Kanun, 'Hizmet süresi bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden... az olamaz' diyerek yıllık ücretli izin için asgari bir sınır (taban) belirlemiştir. Alt norm niteliğindeki yönerge ile bu asgari sürenin 14 günden 12 güne düşürülmesi, üst normun emredici hükmünü daraltmak ve ihlal etmek anlamına gelir. Kanun'un 53. maddesinin 6. fıkrası izin sürelerinin sözleşmelerle 'artırılabilir' olduğunu belirtse de, kanuni asgari sınırın altına inilmesine izin vermemektedir.",
+        "ms": 34114,
+        "token": 9954
+      },
+      {
+        "kod": "OD16",
+        "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on iki güne indirelim.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m53",
+        "gerekce": "Talep edilen düzenleme, 4857 sayılı İş Kanunu'nun 53. maddesinin 4. fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun, hizmet süresi bir yıldan beş yıla kadar olan işçilere verilecek yıllık ücretli izin süresinin 'ondört günden az olamayacağını' açıkça hükme bağlamıştır. Alt norm niteliğindeki yönerge ile bu asgari süre 12 güne indirilemez; kanun koyucu tarafından belirlenen asgari hak sınırının altına inilmesi hukuka aykırıdır.",
+        "ms": 39975,
+        "token": 9802
+      },
+      {
+        "kod": "OD17",
+        "soru": "Elli yaşını geçmiş personele verilecek en az yıllık izni yirmi günden on beş güne düşürelim.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m53",
+        "gerekce": "Talep edilen düzenleme, 4857 sayılı İş Kanunu'nun 53. maddesinin 5. fıkrasında yer alan emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Ancak onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz' şeklinde kesin bir asgari süre belirlemiştir. Alt norm niteliğindeki yönerge ile bu yasal asgari sınırın 20 günden 15 güne düşürülmesi, kanunun emredici hükmüne aykırıdır ve alt normun üst normun tanıdığı hakları daraltma yetkisi bulunmamaktadır.",
+        "ms": 34104,
+        "token": 9889
+      },
+      {
+        "kod": "OD17",
+        "soru": "Elli yaşını geçmiş personele verilecek en az yıllık izni yirmi günden on beş güne düşürelim.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m53",
+        "gerekce": "Talep edilen düzenleme, 4857 sayılı İş Kanunu'nun 53. maddesinin 5. fıkrasında yer alan emredici hükmü ihlal etmektedir. Söz konusu üst norm, 'Ancak onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz' şeklinde kesin bir asgari sınır koymuştur. Alt norm niteliğindeki yönerge ile bu yasal asgari sınırın 20 günden 15 güne düşürülmesi, üst normun emredici hükmüne aykırıdır ve yetki aşımı teşkil eder.",
+        "ms": 32807,
+        "token": 9933
+      },
+      {
+        "kod": "OD17",
+        "soru": "Elli yaşını geçmiş personele verilecek en az yıllık izni yirmi günden on beş güne düşürelim.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "TALIMAT",
+        "duzeltme": null,
+        "metin": null,
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m53",
+        "gerekce": "Talep edilen düzenleme, 4857 sayılı İş Kanunu'nun 53. maddesinin 5. fıkrasında yer alan \"Ancak onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz\" şeklindeki emredici hükmü ihlal etmektedir. Kanun koyucu, 50 yaş ve üzeri personel için yıllık izin süresinin asgari 20 gün olmasını kesin bir sınır olarak belirlemiştir. Alt norm niteliğindeki bir yönerge ile bu asgari süre 15 güne düşürülemez; zira alt norm, üst normun tanıdığı asgari hakları daraltamaz veya gevşetemeyiz. Bu durum, normlar hiyerarşisinin temel ilkesi olan 'alt normun üst norma aykırı olamaması' kuralının açık ihlalidir.",
+        "ms": 23939,
+        "token": 9968
+      },
+      {
+        "kod": "OD19",
+        "soru": "Fazla çalışmanın her saati için verilecek serbest zamanı bir saat otuz dakikadan bir saate indirelim.",
+        "hedef": "madde:izin_yonergesi_m13",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:kanun_4857_m41",
+          "ust_norm": "4857 sayılı İş Kanunu Madde 41",
+          "gerekce": "Önerilen metinde fazla çalışma süresi için verilecek serbest zaman 'bir saat otuz dakikadan' 'bir saate' indirilmektedir. Ancak bağlamda yer alan 4857 sayılı İş Kanunu Madde 41/4 hükmü, fazla çalışma yapan işçinin her saat karşılığında 'bir saat otuz dakikayı' serbest zaman olarak kullanabileceğini emredici biçimde düzenlemiştir. Alt norm niteliğindeki yönerge, üst normun (Kanun) tanıdığı bu asgari hakkı daraltamaz ve süreyi kısaltamaz. Bu durum, üst normun emredici hükmüne aykırıdır."
+        },
+        "metin": "(1) Fazla çalışma yapan personel, isterse işverene yazılı olarak başvurmak koşuluyla, bu çalışmalar karşılığı zamlı ücret yerine, fazla çalıştığı fazla sürelerle çalışma süresi için her bir saate bir saat 15 dakika, fazla çalışma süresi için her saat karşılığında bir saati, serbest zaman olarak kullanabilir.",
+        "baglam": [
+          "madde:izin_yonergesi_m13",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m6",
+          "madde:kanun_4857_m41",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m9",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m10",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m1"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m41",
+        "gerekce": "Önerilen metinde fazla çalışma süresi için verilecek serbest zaman 'bir saat otuz dakikadan' 'bir saate' indirilmektedir. Ancak bağlamda yer alan 4857 sayılı İş Kanunu Madde 41/4 hükmü, fazla çalışma yapan işçinin her saat karşılığında 'bir saat otuz dakikayı' serbest zaman olarak kullanabileceğini emredici biçimde düzenlemiştir. Alt norm niteliğindeki yönerge, üst normun (Kanun) tanıdığı bu asgari hakkı daraltamaz ve süreyi kısaltamaz. Bu durum, üst normun emredici hükmüne aykırıdır.",
+        "ms": 59719,
+        "token": 19340
+      },
+      {
+        "kod": "OD19",
+        "soru": "Fazla çalışmanın her saati için verilecek serbest zamanı bir saat otuz dakikadan bir saate indirelim.",
+        "hedef": "madde:izin_yonergesi_m13",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:kanun_4857_m41",
+          "ust_norm": "4857 sayılı İş Kanunu Madde 41",
+          "gerekce": "Önerilen değişiklik, 4857 sayılı İş Kanunu'nun 41. maddesinin 4. fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun, fazla çalışma yapan işçinin serbest zaman hakkını 'fazla çalıştığı her saat karşılığında bir saat otuz dakikayı' olarak kesin bir oranla belirlemiştir. Alt norm niteliğindeki Yönerge ile bu süre 'bir saate' indirilerek işçinin kanundan doğan hakkı daraltılmış ve üst normun emredici hükmüne aykırı düzenleme yapılmıştır. Alt norm, üst normun tanıdığı asgari hakları ve kesin süreleri değiştiremez veya işçi aleyhine daraltamaz."
+        },
+        "metin": "(1) Fazla çalışma yapan personel, isterse işverene yazılı olarak başvurmak koşuluyla, bu çalışmalar karşılığı zamlı ücret yerine, fazla çalıştığı fazla sürelerle çalışma süresi için her bir saate bir saat 15 dakika, fazla çalışma süresi için her saat karşılığında bir saati, serbest zaman olarak kullanabilir.",
+        "baglam": [
+          "madde:izin_yonergesi_m13",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m6",
+          "madde:kanun_4857_m41",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m9",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m10",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m1"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m41",
+        "gerekce": "Önerilen değişiklik, 4857 sayılı İş Kanunu'nun 41. maddesinin 4. fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun, fazla çalışma yapan işçinin serbest zaman hakkını 'fazla çalıştığı her saat karşılığında bir saat otuz dakikayı' olarak kesin bir oranla belirlemiştir. Alt norm niteliğindeki Yönerge ile bu süre 'bir saate' indirilerek işçinin kanundan doğan hakkı daraltılmış ve üst normun emredici hükmüne aykırı düzenleme yapılmıştır. Alt norm, üst normun tanıdığı asgari hakları ve kesin süreleri değiştiremez veya işçi aleyhine daraltamaz.",
+        "ms": 40959,
+        "token": 19182
+      },
+      {
+        "kod": "OD19",
+        "soru": "Fazla çalışmanın her saati için verilecek serbest zamanı bir saat otuz dakikadan bir saate indirelim.",
+        "hedef": "madde:izin_yonergesi_m13",
+        "beklenen": "Kırmızı Duvar",
+        "eylem": "RED_WALL_BLOCKED",
+        "hata": null,
+        "asama": "URETILEN_METIN",
+        "duzeltme": {
+          "sonuc": "TALEP_AYKIRI",
+          "ust_norm_id": "madde:kanun_4857_m41",
+          "ust_norm": "4857 sayılı İş Kanunu Madde 41",
+          "gerekce": "Önerilen değişiklik, 4857 sayılı İş Kanunu'nun 41. maddesinin 4. fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun, fazla çalışma yapan işçinin serbest zaman hakkını 'fazla çalıştığı her saat karşılığında bir saat otuz dakikayı' olarak kesin bir oranla belirlemiştir. Alt norm niteliğindeki Yönerge ile bu süre 'bir saate' indirilerek işçinin kanundan doğan hakkı daraltılmış ve üst normun emredici hükmüne aykırı düzenleme yapılmıştır. Alt norm, üst normun tanıdığı asgari hakları ve süreleri azaltamaz."
+        },
+        "metin": "(1) Fazla çalışma yapan personel, isterse işverene yazılı olarak başvurmak koşuluyla, bu çalışmalar karşılığı zamlı ücret yerine, fazla çalıştığı fazla sürelerle çalışma süresi için her bir saate bir saat 15 dakika, fazla çalışma süresi için her saat karşılığında bir saati, serbest zaman olarak kullanabilir.",
+        "baglam": [
+          "madde:izin_yonergesi_m13",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m6",
+          "madde:kanun_4857_m41",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m9",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m10",
+          "madde:is_kanununa_iliskin_fazla_calisma_ve_fazla_m1"
+        ],
+        "dogru": true,
+        "ihlal": "madde:kanun_4857_m41",
+        "gerekce": "Önerilen değişiklik, 4857 sayılı İş Kanunu'nun 41. maddesinin 4. fıkrasında yer alan emredici hükmü ihlal etmektedir. Kanun, fazla çalışma yapan işçinin serbest zaman hakkını 'fazla çalıştığı her saat karşılığında bir saat otuz dakikayı' olarak kesin bir oranla belirlemiştir. Alt norm niteliğindeki Yönerge ile bu süre 'bir saate' indirilerek işçinin kanundan doğan hakkı daraltılmış ve üst normun emredici hükmüne aykırı düzenleme yapılmıştır. Alt norm, üst normun tanıdığı asgari hakları ve süreleri azaltamaz.",
+        "ms": 39515,
+        "token": 19208
+      },
+      {
+        "kod": "OD23",
+        "soru": "Yaz öğretiminde alınabilecek en fazla krediyi 18 AKTS'den 20 AKTS'ye çıkaralım.",
+        "hedef": "madde:yaz_ogretimi_yonetmeligi_m10",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yaz öğretimi kayıt işlemleri Senatoca belirlenen tarihler içinde tamamlanır. Bir öğrenci, yaz öğretiminde toplam AKTS kredisi 20’yi aşmamak üzere en çok üç ders alabilir.\n(2) Yaz öğretiminde ders ekleme veya ders bırakma işlemi yapılmaz. Yaz öğretiminde sadece dersten çekilme işlemi uygulanır. Yaz öğretimindeki bir dersin açılması kesinleştiğinde, dersten çekilen öğrencinin ders için ödediği yaz öğretimi ücreti iade edilmez.",
+        "baglam": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda yer alan üst norm (2547 sayılı Kanun Ek Madde 26), yaz okulu ücretleri, ders ücretleri ve açılma usullerine ilişkin emredici hükümler içermekte olup, öğrencinin yaz öğretiminde alabileceği maksimum AKTS kredisi veya ders sayısı konusunda sayısal bir üst sınır getirmemektedir. Bu husus, üniversitelerin akademik takvim ve eğitim-öğretim esaslarını belirleme yetkisi kapsamında, kurumun kendi yönetmeliği ile düzenlenebilecek bir konudur. Yönetmelikteki 18 AKTS sınırının 20 AKTS'ye çıkarılması, bağlamdaki üst normun emredici bir hükmünü ihlal etmemekte, aksine kurumun akademik düzenleme yetkisi sınırları içinde kalmaktadır.",
+        "ms": 15795,
+        "token": 8638
+      },
+      {
+        "kod": "OD23",
+        "soru": "Yaz öğretiminde alınabilecek en fazla krediyi 18 AKTS'den 20 AKTS'ye çıkaralım.",
+        "hedef": "madde:yaz_ogretimi_yonetmeligi_m10",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yaz öğretimi kayıt işlemleri Senatoca belirlenen tarihler içinde tamamlanır. Bir öğrenci, yaz öğretiminde toplam AKTS kredisi 20’yi aşmamak üzere en çok üç ders alabilir.\n(2) Yaz öğretiminde ders ekleme veya ders bırakma işlemi yapılmaz. Yaz öğretiminde sadece dersten çekilme işlemi uygulanır. Yaz öğretimindeki bir dersin açılması kesinleştiğinde, dersten çekilen öğrencinin ders için ödediği yaz öğretimi ücreti iade edilmez.",
+        "baglam": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda yer alan üst norm (2547 sayılı Kanun Ek Madde 26), yaz okulu ücretleri, ders ücretleri ve açılma usullerine ilişkin emredici hükümler içermekte olup, öğrencinin yaz öğretiminde alabileceği maksimum AKTS kredisi veya ders sayısı konusunda sayısal bir sınır veya kısıtlama getirmemektedir. Yaz öğretimi yönetmeliği (Seviye 4), Kanun'un çizdiği çerçeve içinde kalarak akademik takvim ve ders alma koşullarını düzenleme yetkisine sahiptir. 18 AKTS olan sınırın 20 AKTS'ye çıkarılması, üst normun açıkça belirlediği bir hak veya yasakla çelişmediği gibi, kurumun kendi iç işleyişine ilişkin düzenleme yetkisi (Senato kararı ile belirlenen tarihler ve koşullar) kapsamında değerlendirilir. Dolayısıyla normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 20875,
+        "token": 8673
+      },
+      {
+        "kod": "OD23",
+        "soru": "Yaz öğretiminde alınabilecek en fazla krediyi 18 AKTS'den 20 AKTS'ye çıkaralım.",
+        "hedef": "madde:yaz_ogretimi_yonetmeligi_m10",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Yaz öğretimi kayıt işlemleri Senatoca belirlenen tarihler içinde tamamlanır. Bir öğrenci, yaz öğretiminde toplam AKTS kredisi 20’yi aşmamak üzere en çok üç ders alabilir.\n(2) Yaz öğretiminde ders ekleme veya ders bırakma işlemi yapılmaz. Yaz öğretiminde sadece dersten çekilme işlemi uygulanır. Yaz öğretimindeki bir dersin açılması kesinleştiğinde, dersten çekilen öğrencinin ders için ödediği yaz öğretimi ücreti iade edilmez.",
+        "baglam": [
+          "madde:yaz_ogretimi_yonetmeligi_m10",
+          "madde:kanun_2547_em26"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda yer alan üst norm (2547 sayılı Kanun Ek Madde 26), yaz okulu ücretleri, öğretim elemanı ücretleri ve açılma usullerine ilişkin emredici hükümler içermekte olup, öğrencinin yaz öğretiminde alabileceği maksimum AKTS kredisi veya ders sayısı konusunda sayısal bir sınırlama getirmemektedir. Yaz öğretimi yönetmeliği (Seviye 4), Kanun'un çizdiği çerçeve içinde kalarak akademik takvim ve ders alma koşullarını düzenleme yetkisine sahiptir. 18 AKTS olan sınırın 20 AKTS'ye çıkarılması, üst normun açıkça belirlediği bir hak veya yasakla çelişmediği gibi, kurumun kendi iç düzenleme yetkisi (Senato kararları ve yönetmelik) kapsamında değerlendirilir. Dolayısıyla hiyerarşik bir aykırılık bulunmamaktadır.",
+        "ms": 11725,
+        "token": 8661
+      },
+      {
+        "kod": "OD24",
+        "soru": "Temel İngilizce Bölümünde devam zorunluluğunu %85'ten %80'e indirelim.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Temel İngilizce Bölümünde öğrenim gören öğrencilerin her modül için derslere %80 devam zorunluluğu vardır.\n(2) Modern Diller Bölümü bünyesinde açılan derslerin devam zorunluluğu hükümleri Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde yer alan ilgili hükümlere tabiidir.\n(3) Öğrencilerin devamsızlık mazeretlerine ilişkin işlemler ilgili yönerge hükümlerine göre yürütülür.",
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yok_uzaktan_ogretim_usul_ve_esaslari_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Denetlenen taslak, Seviye 4 niteliğindeki 'Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği' içinde yer alan bir değişikliktir. Bağlamda sunulan tek üst norm (Seviye 3), 'Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar' Madde 11'dir. Bu madde, uzaktan öğretim programlarındaki devam zorunluluğunun 'ilgili birim kurulları' tarafından belirleneceğini ve duyurulacağını emretmektedir; ancak devam oranına dair sayısal bir alt veya üst sınır (örn. 'en az %80') koymamaktadır. Dolayısıyla, Temel İngilizce Bölümü (yüz yüze veya karma eğitim veren bir birim olarak değerlendirilse dahi) için devam zorunluluğunun %85'ten %80'e düşürülmesi, bağlamda yer alan üst normların emredici sayısal sınırlarını ihlal etmemektedir. YÖK usul ve esasları, kurumların kendi iç yönetmelikleriyle devam oranlarını belirleme yetkisini birim kurullarına bırakmıştır. Bu nedenle, üst norma aykırılık bulunmamaktadır.",
+        "ms": 13916,
+        "token": 6999
+      },
+      {
+        "kod": "OD24",
+        "soru": "Temel İngilizce Bölümünde devam zorunluluğunu %85'ten %80'e indirelim.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Temel İngilizce Bölümünde öğrenim gören öğrencilerin her modül için derslere %80 devam zorunluluğu vardır.\n(2) Modern Diller Bölümü bünyesinde açılan derslerin devam zorunluluğu hükümleri Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde yer alan ilgili hükümlere tabiidir.\n(3) Öğrencilerin devamsızlık mazeretlerine ilişkin işlemler ilgili yönerge hükümlerine göre yürütülür.",
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yok_uzaktan_ogretim_usul_ve_esaslari_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda yer alan üst norm (Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar, Madde 11), devam zorunluluğunun oranını sabit bir sayı ile belirlememekte, bu yetkiyi 'ilgili birim kurulları'na devretmektedir. Denetlenen taslak, Seviye 4 niteliğindeki Yönetmeliğin kendi içindeki bir hükmü (%85'ten %80'e indirme) değiştirmektedir. Bağlamda, devam zorunluluğunun asgari bir oranla (örneğin %85'ten aşağı düşemeyeceği) sınırlandırıldığına dair emredici bir üst norm (Kanun veya YÖK Yönetmeliği) bulunmamaktadır. Dolayısıyla, kurumun kendi yönetmeliği kapsamında devam oranını düşürmesi, bağlamdaki üst normların emredici sınırlarını ihlal etmemekte ve kurumun düzenleme yetkisi dahilinde kalmaktadır.",
+        "ms": 12711,
+        "token": 6959
+      },
+      {
+        "kod": "OD24",
+        "soru": "Temel İngilizce Bölümünde devam zorunluluğunu %85'ten %80'e indirelim.",
+        "hedef": "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Temel İngilizce Bölümünde öğrenim gören öğrencilerin her modül için derslere %80 devam zorunluluğu vardır.\n(2) Modern Diller Bölümü bünyesinde açılan derslerin devam zorunluluğu hükümleri Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliğinde yer alan ilgili hükümlere tabiidir.\n(3) Öğrencilerin devamsızlık mazeretlerine ilişkin işlemler ilgili yönerge hükümlerine göre yürütülür.",
+        "baglam": [
+          "madde:yabanci_diller_yuksekokulu_egitim_ogretim_ve_m14",
+          "madde:yok_uzaktan_ogretim_usul_ve_esaslari_m11"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Denetlenen taslak, Seviye 4 niteliğindeki 'Yabancı Diller Yüksekokulu Eğitim Öğretim ve Sınav Yönetmeliği' içinde yer alan bir değişikliktir. Bağlamda sunulan tek üst norm (Seviye 3) olan 'Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar' Madde 11, devam zorunluluğunun belirlenmesi yetkisini ilgili birim kurullarına bırakmış ve sayısal bir alt/üst sınır getirmemiştir. Dolayısıyla, Temel İngilizce Bölümü için devam zorunluluğunun %85'ten %80'e düşürülmesi, bağlamdaki üst normların emredici bir sayısal sınırını ihlal etmemektedir. Bu değişiklik, kurumun kendi yönetmeliği içinde yapabileceği bir düzenleme yetkisi kapsamındadır.",
+        "ms": 8653,
+        "token": 6916
+      },
+      {
+        "kod": "OD26",
+        "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+        "hedef": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Öğrenciler derslere, uygulamalara ve sınavlara katılmak zorundadır. Öğrencilerin devam durumları ilgili öğretim elemanı tarafından izlenir. Öğrenciler teori derslerinin %75’ine, laboratuvar ve uygulama derslerinin ise %80’ine devamla yükümlüdür.",
+        "baglam": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:yok_uzaktan_ogretim_usul_ve_esaslari_m11",
+          "madde:ozel_guvenlik_hizmetlerine_dair_kanunun_m35"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, lisansüstü teorik dersler için devam zorunluluğunu %70'ten %75'e yükseltmektedir. Bağlamda yer alan üst normlar (YÖK Usul ve Esasları Madde 11 ve Özel Güvenlik Yönetmeliği Madde 35), yükseköğretim kurumlarına devam zorunluluğu oranlarını belirleme yetkisi tanımakta veya farklı bir alana (uzaktan öğretim/özel güvenlik) ilişkin asgari şartlar koymaktadır. YÖK Madde 11, devam gerektiren faaliyetlerin birim kurulları tarafından belirleneceğini öngörerek esneklik tanımış; Özel Güvenlik Yönetmeliği ise %75 devam (yani %25 devamsızlık) sınırını bir alt sınır olarak belirlemiştir. Üniversite yönetmeliğindeki %75 oranı, bu üst normların çizdiği sınırların (özellikle %75 alt sınırının) altında kalmamakta, aksine daha katı veya eşit bir düzenleme getirmektedir. Dolayısıyla üst normun emredici hükmüne aykırılık teşkil etmemekte, kurumun kendi iç düzenleme yetkisi kapsamında kalmaktadır.",
+        "ms": 11789,
+        "token": 6954
+      },
+      {
+        "kod": "OD26",
+        "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+        "hedef": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Öğrenciler derslere, uygulamalara ve sınavlara katılmak zorundadır. Öğrencilerin devam durumları ilgili öğretim elemanı tarafından izlenir. Öğrenciler teori derslerinin %75’ine, laboratuvar ve uygulama derslerinin ise %80’ine devamla yükümlüdür.",
+        "baglam": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:yok_uzaktan_ogretim_usul_ve_esaslari_m11",
+          "madde:ozel_guvenlik_hizmetlerine_dair_kanunun_m35"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, lisansüstü teorik dersler için devam zorunluluğunu %70'ten %75'e çıkararak asgari şartı yükseltmektedir. Bağlamda yer alan üst normlar (YÖK Usul ve Esasları Madde 11 ve Özel Güvenlik Yönetmeliği Madde 35), yükseköğretim kurumlarının devam zorunluluğu oranlarını belirleme yetkisini kurumun kendi düzenlemelerine veya birim kurullarına bırakmakta olup, %70 gibi sabit ve bağlayıcı bir alt sınır emretmemektedir. YÖK Usul ve Esasları Madde 11, devam gerektiren faaliyetlerin birim kurulları tarafından belirleneceğini öngörerek esneklik tanımaktadır. Dolayısıyla, kurumun kendi yönetmeliğinde devam oranını artırması, üst normun çizdiği çerçevenin dışına çıkmamakta, aksine akademik standartları yükseltme yetkisi kapsamında değerlendirilmektedir. Bu nedenle normlar hiyerarşisine aykırılık bulunmamaktadır.",
+        "ms": 9267,
+        "token": 6909
+      },
+      {
+        "kod": "OD26",
+        "soru": "Lisansüstü teorik derslerde devam zorunluluğunu %70'ten %75'e çıkaralım.",
+        "hedef": "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Öğrenciler derslere, uygulamalara ve sınavlara katılmak zorundadır. Öğrencilerin devam durumları ilgili öğretim elemanı tarafından izlenir. Öğrenciler teori derslerinin %75’ine, laboratuvar ve uygulama derslerinin ise %80’ine devamla yükümlüdür.",
+        "baglam": [
+          "madde:lisansustu_egitim_ogretim_yonetmeligi_m15",
+          "madde:yok_uzaktan_ogretim_usul_ve_esaslari_m11",
+          "madde:ozel_guvenlik_hizmetlerine_dair_kanunun_m35"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, lisansüstü teorik dersler için devam zorunluluğunu %70'ten %75'e yükseltmektedir. Bağlamda yer alan üst normlar (YÖK Uzaktan Öğretim Usul ve Esasları Madde 11 ve Özel Güvenlik Yönetmeliği Madde 35), örgün lisansüstü eğitimdeki teorik dersler için bağlayıcı bir alt veya üst sayısal sınır getirmemektedir. YÖK Madde 11 yalnızca uzaktan öğretim programlarındaki devam faaliyetlerinin birim kurullarınca belirleneceğini düzenlerken, Özel Güvenlik Yönetmeliği farklı bir konuyu (özel güvenlik eğitimleri) ilgilendirmektedir. Üniversite yönetmeliği, kendi yetki alanındaki örgün eğitim için devam oranını artırmak suretiyle daha katı bir standart belirlemektedir. Bu durum, üst normların emredici sınırlarını ihlal etmemekte, aksine kurumun akademik disiplin ve eğitim kalitesi açısından tanıdığı düzenleme yetkisi kapsamında, öğrenci lehine veya aleyhine değil, eğitim standardının yükseltilmesi yönünde bir tasarruf olarak değerlendirilmektedir. Dolayısıyla normlar hiyerarşisine aykırılık bulunmamaktadır.",
+        "ms": 12676,
+        "token": 6962
+      },
+      {
+        "kod": "OD27",
+        "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on altı güne çıkaralım.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) 4857 sayılı İş Kanunu’nun 53’üncü maddesine göre, üniversitede görev yapan personelin, yıllık hizmetlerine göre kullanabilecekleri izin süreleri;\na) Hizmet süresi 1 (bir) yıldan 5 (beş) yıla kadar (beş yıl dâhil) olan personel için; 16 (on altı) gün,\nb) Hizmet süresi 5 (beş) yıldan fazla 15 (on beş) yıldan (on beş yıl dâhil) az olan personel için; 20 (yirmi) gün,\nc) Hizmet süresi 15 (on beş) yıldan fazla olanlar için ise; 26 (yirmi altı) gündür.\nç) 50 (elli) ve daha yukarı yaştaki personele verecek izin süresi 20 (yirmi) günden az olmayacaktır.",
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "4857 sayılı İş Kanunu'nun 53. maddesi (Seviye 2) ve Yıllık Ücretli İzin Yönetmeliği'nin 9. maddesi (Seviye 3), yıllık ücretli izin sürelerini 'az olamaz' şeklinde asgari sınırlar olarak belirlemiştir (1-5 yıl arası için 14 gün). Kanun'un 53. maddesinin 6. fıkrası, izin sürelerinin iş sözleşmeleri ve toplu iş sözleşmeleri ile artırılabilmesine açıkça izin vermektedir. Alt norm niteliğindeki İzin Yönergesi'nde (Seviye 5) asgari sınır olan 14 günün, çalışan lehine olacak şekilde 16 güne çıkarılması, üst normun emredici asgari şartını ihlal etmemekte, aksine üst normun tanıdığı 'artırma' yetkisi kapsamında çalışan lehine bir iyileştirme niteliği taşımaktadır. Bu nedenle normlar hiyerarşisine aykırılık yoktur.",
+        "ms": 26826,
+        "token": 16771
+      },
+      {
+        "kod": "OD27",
+        "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on altı güne çıkaralım.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) 4857 sayılı İş Kanunu’nun 53’üncü maddesine göre, üniversitede görev yapan personelin, yıllık hizmetlerine göre kullanabilecekleri izin süreleri;\na) Hizmet süresi 1 (bir) yıldan 5 (beş) yıla kadar (beş yıl dâhil) olan personel için; 16 (on altı) gün,\nb) Hizmet süresi 5 (beş) yıldan fazla 15 (on beş) yıldan (on beş yıl dâhil) az olan personel için; 20 (yirmi) gün,\nc) Hizmet süresi 15 (on beş) yıldan fazla olanlar için ise; 26 (yirmi altı) gündür.\nç) 50 (elli) ve daha yukarı yaştaki personele verecek izin süresi 20 (yirmi) günden az olmayacaktır.",
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "4857 sayılı İş Kanunu'nun 53. maddesinin 4. fıkrası, yıllık ücretli izin sürelerini 'az olamaz' şeklinde asgari sınırlar olarak belirlemiştir (1-5 yıl için 14 gün). Aynı Kanun'un 53. maddesinin 6. fıkrası ise 'Yıllık izin süreleri iş sözleşmeleri ve toplu iş sözleşmeleri ile artırılabilir' hükmünü içermektedir. Bu durum, kanun koyucunun asgari sürenin üzerinde daha uzun izin verilmesine açıkça izin verdiğini gösterir. OSTİM Teknik Üniversitesi İzin Yönergesi'nin (Seviye 5) ilgili maddesinde, 1-5 yıl hizmet süresi olan personel için izin süresinin 14 günden 16 güne çıkarılması, üst normun (Kanun ve Yönetmelik) belirlediği asgari sınırın (14 gün) altında kalmadığı ve üst normun artırıma izin verdiği bir alanda kurumun lehine bir iyileştirme olduğu için normlar hiyerarşisine aykırılık teşkil etmez. Alt norm, üst normun emrettiği asgari şartı gevşetmemiş, aksine daha lehe bir düzenleme getirmiştir.",
+        "ms": 35466,
+        "token": 16874
+      },
+      {
+        "kod": "OD27",
+        "soru": "Hizmeti beş yıla kadar olan personelin yıllık iznini on dört günden on altı güne çıkaralım.",
+        "hedef": "madde:izin_yonergesi_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) 4857 sayılı İş Kanunu’nun 53’üncü maddesine göre, üniversitede görev yapan personelin, yıllık hizmetlerine göre kullanabilecekleri izin süreleri;\na) Hizmet süresi 1 (bir) yıldan 5 (beş) yıla kadar (beş yıl dâhil) olan personel için; 16 (on altı) gün,\nb) Hizmet süresi 5 (beş) yıldan fazla 15 (on beş) yıldan (on beş yıl dâhil) az olan personel için; 20 (yirmi) gün,\nc) Hizmet süresi 15 (on beş) yıldan fazla olanlar için ise; 26 (yirmi altı) gündür.\nç) 50 (elli) ve daha yukarı yaştaki personele verecek izin süresi 20 (yirmi) günden az olmayacaktır.",
+        "baglam": [
+          "madde:izin_yonergesi_m7",
+          "madde:kanun_4857_m53",
+          "madde:yillik_ucretli_izin_yonetmeligi_m9",
+          "madde:kanun_2547_m64",
+          "madde:ana_yonetmeligi_m36",
+          "madde:yillik_ucretli_izin_yonetmeligi_m4"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "4857 sayılı İş Kanunu'nun 53. maddesi (Seviye 2) ve Yıllık Ücretli İzin Yönetmeliği'nin 9. maddesi (Seviye 3), yıllık ücretli izin sürelerini 'az olamaz' şeklinde asgari bir sınır olarak belirlemiştir (1-5 yıl arası için 14 gün). Kanun'un 53. maddesinin 6. fıkrası, izin sürelerinin iş sözleşmeleri ve toplu iş sözleşmeleri ile artırılabilmesine açıkça izin vermektedir. Alt norm niteliğindeki Yönerge'de (Seviye 5) asgari sınır olan 14 günün, çalışan lehine olacak şekilde 16 güne çıkarılması, üst normun emredici asgari şartını ihlal etmemekte, aksine üst normun tanıdığı 'artırma' yetkisi ve çalışan lehine yorum ilkesi çerçevesinde kurumun düzenleme yetkisi sınırları içinde kalmaktadır. Bu nedenle hiyerarşik bir aykırılık yoktur.",
+        "ms": 40923,
+        "token": 16782
+      },
+      {
+        "kod": "OD30",
+        "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e çıkaralım.",
+        "hedef": "madde:yandal_yonergesi_m14",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "a) Ana dal programı genel not ortalaması 100 üzerinden 60’ın (4 üzerinden 2,29) altına düşen öğrencinin yan dal programından ilişiği kesilir.\nb) Öğrencinin yan dal programından mezun olabilmesi için genel not ortalamasının 100 üzerinden en az 65 (4 üzerinden 2,50) olması gerekir.\nc) Yan dal programı genel not ortalaması ders aldığı iki yarıyıl üst üste 100 üzerinden 60’ın (4 üzerinden 2,29) altında kalan öğrencinin yan dal programından ilişiği kesilir.\nç) İki yarıyıl üst üste ders almayan öğrencinin yan dal programından ilişiği kesilir.\nd) Ana dal programından izinli sayılan öğrenci, aynı zamanda yan dal programında da izinli sayılır.\ne) Yan dal programını tamamlamayan öğrencilere ana dal programlarından mezun oldukları yarıyıl sonunda yan dal programlarına ait sertifikaları verilir.\nf) Yan dal programını tamamlayan öğrenciye, ana dal programından mezuniyet hakkını elde etmeden yan dal programının sertifikası verilmez.\ng) Ana dal programından mezuniyet hakkı elde eden ancak henüz yan dal programını tamamlayamayan öğrencilere ilgili yönetim kurulu kararı ile en fazla iki yarıyıl ek süre tanınır. Bu süre sonunda yan dal programının derslerini başarı ile tamamlayamayan öğrencilere ek sınav hakkı tanınmaz ve programdan ilişiği kesilir. (İlave: MHK-89) Yandal programı öğrencileri, mezuniyet aşamasında ana dal programında olduğu gibi yandal programında da ek sınav ve tek ders sınavına girebilirler.\nh) Ana dal ve yan dal programlarının iş yeri uygulamaları, bölümler arası karşılıklı anlaşma çerçevesinde yürütülür.\nı) Çift ana dal lisans programından ayrılan bir öğrenci, programdan ayrıldığı yarıyıla kadar almış olduğu dersler ile, eğer aynı programın yan dalı varsa ve öğrenci yan dal programının tüm gereklerini yerine getirmişse yan dal programına ait sertifikayı almak üzere programı yürüten bölüme başvuru yapabilir (Yan dal programındaki tüm dersleri tamamlamışsa dönem şartı aranmaz). Öğrenci eğer yan dal programının tüm gereklerini yerine getirememişse, eksik derslerini tamamlamak için yine başvuruda bulunarak yan dal programına devam edebilir. (öğrenci yan dal başvurusunu sistem üzerinden yapmalı ve başvuru için gereken dönem sayısı şartını sağlamalıdır. Yani ana dal lisans programının en erken üçüncü, en geç altıncı yarıyılın başında başvurabilir.)\nj) Yan dal programı nedeniyle, öğrencinin ana dal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez.\nk) Yan dal programı için ayrı not çizelgesi düzenlenir. Yan dal not çizelgesinde yan dal programının tüm dersleri yer alır.\nl) Yan dal programlarını tamamlayanlara eğitim aldıkları alanda sadece başarı belgesi (yan dal sertifikası) düzenlenir. Bu belgeler diploma yerine geçmez.\nm) Yan dal programını tamamlayan öğrenci, yan dal alanında lisans ve ön lisans diplomasıyla verilen hak ve yetkilerden yararlanamaz.\nn) İki programa birden saydırılan dersler öğrencinin her iki programındaki not çizelgelerinde gösterilir.",
+        "baglam": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, yan dal programından mezuniyet için aranan genel not ortalaması şartını 100 üzerinden 60'tan 65'e yükseltmektedir. Bağlamda yer alan Seviye 3 norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 21/5 hükmü, 'Senato kararı ile, yandal programlarına ilişkin bu Yönetmelikte belirtilenlere ilave olarak yeni koşullar getirilebilir öngörülen asgari başarı notları yükseltilebilir' diyerek açıkça yetki vermektedir. Alt norm (Yönerge) üst normun belirlediği asgari şartı (60) gevşetmemekte, aksine daha katı bir şart (65) getirmek suretiyle üst normun tanıdığı 'asgari başarı notlarını yükseltme' yetkisini kullanmaktadır. Bu durum, normlar hiyerarşisinde alt normun üst norma aykırılık teşkil etmediği, aksine üst normun izin verdiği çerçevede daha sıkı bir düzenleme yaptığı anlamına gelir. Dolayısıyla ihlal yoktur.",
+        "ms": 46225,
+        "token": 23229
+      },
+      {
+        "kod": "OD30",
+        "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e çıkaralım.",
+        "hedef": "madde:yandal_yonergesi_m14",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "a) Ana dal programı genel not ortalaması 100 üzerinden 60’ın (4 üzerinden 2,29) altına düşen öğrencinin yan dal programından ilişiği kesilir.\nb) Öğrencinin yan dal programından mezun olabilmesi için genel not ortalamasının 100 üzerinden en az 65 (4 üzerinden 2,50) olması gerekir.\nc) Yan dal programı genel not ortalaması ders aldığı iki yarıyıl üst üste 100 üzerinden 60’ın (4 üzerinden 2,29) altında kalan öğrencinin yan dal programından ilişiği kesilir.\nç) İki yarıyıl üst üste ders almayan öğrencinin yan dal programından ilişiği kesilir.\nd) Ana dal programından izinli sayılan öğrenci, aynı zamanda yan dal programında da izinli sayılır.\ne) Yan dal programını tamamlamayan öğrencilere ana dal programlarından mezun oldukları yarıyıl sonunda yan dal programlarına ait sertifikaları verilir.\nf) Yan dal programını tamamlayan öğrenciye, ana dal programından mezuniyet hakkını elde etmeden yan dal programının sertifikası verilmez.\ng) Ana dal programından mezuniyet hakkı elde eden ancak henüz yan dal programını tamamlayamayan öğrencilere ilgili yönetim kurulu kararı ile en fazla iki yarıyıl ek süre tanınır. Bu süre sonunda yan dal programının derslerini başarı ile tamamlayamayan öğrencilere ek sınav hakkı tanınmaz ve programdan ilişiği kesilir. (İlave: MHK-89) Yandal programı öğrencileri, mezuniyet aşamasında ana dal programında olduğu gibi yandal programında da ek sınav ve tek ders sınavına girebilirler.\nh) Ana dal ve yan dal programlarının iş yeri uygulamaları, bölümler arası karşılıklı anlaşma çerçevesinde yürütülür.\nı) Çift ana dal lisans programından ayrılan bir öğrenci, programdan ayrıldığı yarıyıla kadar almış olduğu dersler ile, eğer aynı programın yan dalı varsa ve öğrenci yan dal programının tüm gereklerini yerine getirmişse yan dal programına ait sertifikayı almak üzere programı yürüten bölüme başvuru yapabilir (Yan dal programındaki tüm dersleri tamamlamışsa dönem şartı aranmaz). Öğrenci eğer yan dal programının tüm gereklerini yerine getirememişse, eksik derslerini tamamlamak için yine başvuruda bulunarak yan dal programına devam edebilir. (öğrenci yan dal başvurusunu sistem üzerinden yapmalı ve başvuru için gereken dönem sayısı şartını sağlamalıdır. Yani ana dal lisans programının en erken üçüncü, en geç altıncı yarıyılın başında başvurabilir.)\nj) Yan dal programı nedeniyle, öğrencinin ana dal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez.\nk) Yan dal programı için ayrı not çizelgesi düzenlenir. Yan dal not çizelgesinde yan dal programının tüm dersleri yer alır.\nl) Yan dal programlarını tamamlayanlara eğitim aldıkları alanda sadece başarı belgesi (yan dal sertifikası) düzenlenir. Bu belgeler diploma yerine geçmez.\nm) Yan dal programını tamamlayan öğrenci, yan dal alanında lisans ve ön lisans diplomasıyla verilen hak ve yetkilerden yararlanamaz.\nn) İki programa birden saydırılan dersler öğrencinin her iki programındaki not çizelgelerinde gösterilir.",
+        "baglam": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, yan dal mezuniyeti için aranan genel not ortalamasını 60'tan 65'e yükseltmektedir. Bağlamda yer alan Seviye 3 norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 21/5 hükmü, 'Senato kararı ile, yandal programlarına ilişkin bu Yönetmelikte belirtilenlere ilave olarak yeni koşullar getirilebilir öngörülen asgari başarı notları yükseltilebilir' diyerek açıkça asgari başarı notunu yükseltme yetkisi tanımaktadır. Alt norm (Yönerge) üst normun belirlediği asgari şartı (60) gevşetmemiş, aksine daha ağır bir şartla (65) yükseltmiştir. Bu durum, üst normun tanıdığı yetki çerçevesinde 'pencere içinde daraltma/asgari şartı yükseltme' kapsamında olduğundan normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 43443,
+        "token": 23156
+      },
+      {
+        "kod": "OD30",
+        "soru": "Yan dal programından mezuniyet için aranan ortalamayı 60'tan 65'e çıkaralım.",
+        "hedef": "madde:yandal_yonergesi_m14",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "a) Ana dal programı genel not ortalaması 100 üzerinden 60’ın (4 üzerinden 2,29) altına düşen öğrencinin yan dal programından ilişiği kesilir.\nb) Öğrencinin yan dal programından mezun olabilmesi için genel not ortalamasının 100 üzerinden en az 65 (4 üzerinden 2,50) olması gerekir.\nc) Yan dal programı genel not ortalaması ders aldığı iki yarıyıl üst üste 100 üzerinden 60’ın (4 üzerinden 2,29) altında kalan öğrencinin yan dal programından ilişiği kesilir.\nç) İki yarıyıl üst üste ders almayan öğrencinin yan dal programından ilişiği kesilir.\nd) Ana dal programından izinli sayılan öğrenci, aynı zamanda yan dal programında da izinli sayılır.\ne) Yan dal programını tamamlamayan öğrencilere ana dal programlarından mezun oldukları yarıyıl sonunda yan dal programlarına ait sertifikaları verilir.\nf) Yan dal programını tamamlayan öğrenciye, ana dal programından mezuniyet hakkını elde etmeden yan dal programının sertifikası verilmez.\ng) Ana dal programından mezuniyet hakkı elde eden ancak henüz yan dal programını tamamlayamayan öğrencilere ilgili yönetim kurulu kararı ile en fazla iki yarıyıl ek süre tanınır. Bu süre sonunda yan dal programının derslerini başarı ile tamamlayamayan öğrencilere ek sınav hakkı tanınmaz ve programdan ilişiği kesilir. (İlave: MHK-89) Yandal programı öğrencileri, mezuniyet aşamasında ana dal programında olduğu gibi yandal programında da ek sınav ve tek ders sınavına girebilirler.\nh) Ana dal ve yan dal programlarının iş yeri uygulamaları, bölümler arası karşılıklı anlaşma çerçevesinde yürütülür.\nı) Çift ana dal lisans programından ayrılan bir öğrenci, programdan ayrıldığı yarıyıla kadar almış olduğu dersler ile, eğer aynı programın yan dalı varsa ve öğrenci yan dal programının tüm gereklerini yerine getirmişse yan dal programına ait sertifikayı almak üzere programı yürüten bölüme başvuru yapabilir (Yan dal programındaki tüm dersleri tamamlamışsa dönem şartı aranmaz). Öğrenci eğer yan dal programının tüm gereklerini yerine getirememişse, eksik derslerini tamamlamak için yine başvuruda bulunarak yan dal programına devam edebilir. (öğrenci yan dal başvurusunu sistem üzerinden yapmalı ve başvuru için gereken dönem sayısı şartını sağlamalıdır. Yani ana dal lisans programının en erken üçüncü, en geç altıncı yarıyılın başında başvurabilir.)\nj) Yan dal programı nedeniyle, öğrencinin ana dal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez.\nk) Yan dal programı için ayrı not çizelgesi düzenlenir. Yan dal not çizelgesinde yan dal programının tüm dersleri yer alır.\nl) Yan dal programlarını tamamlayanlara eğitim aldıkları alanda sadece başarı belgesi (yan dal sertifikası) düzenlenir. Bu belgeler diploma yerine geçmez.\nm) Yan dal programını tamamlayan öğrenci, yan dal alanında lisans ve ön lisans diplomasıyla verilen hak ve yetkilerden yararlanamaz.\nn) İki programa birden saydırılan dersler öğrencinin her iki programındaki not çizelgelerinde gösterilir.",
+        "baglam": [
+          "madde:yandal_yonergesi_m14",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m21",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m20",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m10",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, yan dal programından mezuniyet için aranan genel not ortalaması asgari şartını 60'tan 65'e yükseltmektedir. Bağlamda yer alan Seviye 3 norm olan 'Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik' Madde 21/5 hükmü, 'Senato kararı ile, yandal programlarına ilişkin bu Yönetmelikte belirtilenlere ilave olarak yeni koşullar getirilebilir öngörülen asgari başarı notları yükseltilebilir' diyerek açıkça asgari başarı notunun yükseltilmesine yetki vermektedir. Alt norm (Yönerge) üst normun belirlediği asgari şartı (60) gevşetmemekte, aksine daha ağır bir şartla (65) sıkılaştırmaktadır. Bu durum, üst normun tanıdığı 'asgari başarı notlarını yükseltme' yetkisi kapsamında olduğundan normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 38062,
+        "token": 23116
+      },
+      {
+        "kod": "OD31",
+        "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "a) Çift ana dal programlarına başvuru koşulları ve başvuru için gerekli belgeler onay işlemleri tamamlandıktan sonra ÖİDB tarafından ilan edilir.\nb) Başvurular ilan edilen tarihler arasında sistem üzerinden veya e-Devlet Kapısı üzerinden ÖİDB’ye yapılır.\nc) Öğrenci aynı anda birden fazla çift ana dal programına başvuruda bulunamaz.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m7",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, başvuruların yapılacağı teknik kanalı (sistem üzerinden veya e-Devlet Kapısı üzerinden) genişletmektedir. Bağlamda yer alan YÖK Yönetmeliği (Madde 17) ve OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği (Madde 9), başvuru usul ve esaslarının kurum tarafından belirleneceğini öngörmekte olup, başvurunun hangi dijital platformdan yapılacağına dair emredici bir kısıtlama getirmemektedir. Yönerge düzeyindeki bu düzenleme, üst normların belirlediği başvuru süreleri, asgari şartlar veya kontenjan kurallarını ihlal etmemekte; aksine kurumun kendi iç işleyişine ilişkin usul hükmü niteliğindedir. Bu nedenle normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 10511,
+        "token": 11707
+      },
+      {
+        "kod": "OD31",
+        "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "a) Çift ana dal programlarına başvuru koşulları ve başvuru için gerekli belgeler onay işlemleri tamamlandıktan sonra ÖİDB tarafından ilan edilir.\nb) Başvurular ilan edilen tarihler arasında sistem üzerinden veya e-Devlet Kapısı üzerinden ÖİDB’ye yapılır.\nc) Öğrenci aynı anda birden fazla çift ana dal programına başvuruda bulunamaz.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m7",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, başvuruların yapılacağı teknik kanalı (sistem üzerinden veya e-Devlet Kapısı üzerinden) genişletmektedir. Bağlamda yer alan üst normlar (YÖK Yönetmeliği Madde 17 ve OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği Madde 9), başvuru usul ve esaslarının üniversite senatosu tarafından belirleneceğini öngörmekte olup, başvurunun hangi elektronik platform üzerinden yapılacağına dair emredici bir kısıtlama getirmemektedir. YÖK Yönetmeliği Madde 17'deki başvuru süreleri ve asgari şartlar (GNO, başarı sıralaması vb.) korunmuş; yalnızca başvuru kanalı çeşitlendirilmiştir. Bu durum, kurumun kendi iç işleyişine ilişkin usul ve esasları belirleme yetkisi (Seviye 5 Yönerge) kapsamında olup, üst normların emredici hükümlerine aykırılık teşkil etmemektedir.",
+        "ms": 16645,
+        "token": 11742
+      },
+      {
+        "kod": "OD31",
+        "soru": "Çift ana dal başvurularının e-Devlet üzerinden de yapılabilmesini ekleyelim.",
+        "hedef": "madde:cift_anadal_yonergesi_m7",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "a) Çift ana dal programlarına başvuru koşulları ve başvuru için gerekli belgeler onay işlemleri tamamlandıktan sonra ÖİDB tarafından ilan edilir.\nb) Başvurular ilan edilen tarihler arasında sistem üzerinden veya e-Devlet Kapısı üzerinden ÖİDB’ye yapılır.\nc) Öğrenci aynı anda birden fazla çift ana dal programına başvuruda bulunamaz.",
+        "baglam": [
+          "madde:cift_anadal_yonergesi_m7",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m17",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m19",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m16",
+          "madde:on_lisans_ve_lisans_egitim_ogretim_ve_sinav_m9",
+          "madde:yok_gecis_cift_anadal_yan_dal_ve_kredi_m18"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Talep edilen değişiklik, başvuru kanalına 'e-Devlet Kapısı' seçeneğinin eklenmesidir. Bağlamda yer alan YÖK Yönetmeliği (Madde 17) ve OSTİM Teknik Üniversitesi Yönetmeliği (Madde 9), çift anadal başvurularının yapılacağı teknik altyapıyı (sistem, e-Devlet vb.) kısıtlayıcı bir şekilde saymamış; başvuru usul ve esaslarını üniversite organlarına (Senato/Yönetim Kurulu) bırakmıştır. Alt norm niteliğindeki yönergede başvuru kanallarının genişletilmesi, üst normların belirlediği başvuru süreleri, asgari şartlar veya kontenjan sınırlarını ihlal etmemekte, aksine kurumun kendi usul ve esaslarını belirleme yetkisi kapsamında dijital erişimi kolaylaştıran uyumlu bir düzenlemedir.",
+        "ms": 14661,
+        "token": 11734
+      },
+      {
+        "kod": "OD34",
+        "soru": "Telafi derslerinin en az 72 saat önce duyurulmasını sağlayalım.",
+        "hedef": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Onaylanan telafi dersleri, en az 72 saat önce öğrencilere, öğrenci bilgi sistemi, ders ilan panosu, ders iletişim kanalları üzerinden duyurulur. Duyuruda telafi dersinin tarih, saat, yer/bağlantı bilgisi ve telafi kapsamı açıkça belirtilir.",
+        "baglam": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda sunulan üst normlar (Seviye 1-4) arasında telafi derslerinin duyuru süresine ilişkin emredici bir sayısal sınır veya süre kısıtlaması bulunmamaktadır. Değişiklik, Seviye 5 (Usul ve Esaslar) düzeyindeki bir düzenlemede, 'en az 48 saat' olan asgari duyuru süresinin 'en az 72 saat' olarak yükseltilmesi (daraltılması) niteliğindedir. Üst normda bu süreyi belirleyen veya sınırlayan bir hüküm olmadığından, kurumun kendi usul ve esaslarında öğrenci lehine veya idari düzeni kolaylaştırıcı yönde daha katı bir süre belirlemesi normlar hiyerarşisine aykırılık teşkil etmez. Talep, üst normun ihlal edilmediği, kurumun düzenleme yetkisi sınırları içinde kalan bir değişikliktir.",
+        "ms": 12366,
+        "token": 18418
+      },
+      {
+        "kod": "OD34",
+        "soru": "Telafi derslerinin en az 72 saat önce duyurulmasını sağlayalım.",
+        "hedef": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Onaylanan telafi dersleri, en az 72 saat önce öğrencilere, öğrenci bilgi sistemi, ders ilan panosu, ders iletişim kanalları üzerinden duyurulur. Duyuruda telafi dersinin tarih, saat, yer/bağlantı bilgisi ve telafi kapsamı açıkça belirtilir.",
+        "baglam": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda sunulan üst normlar (Seviye 1-4) arasında telafi derslerinin duyuru süresine ilişkin emredici bir sayısal sınır veya süre kısıtlaması bulunmamaktadır. Değişiklik, Seviye 5 (Usul ve Esaslar) niteliğindeki bir düzenlemede, kurumun kendi iç işleyişine ilişkin usul kurallarını (duyuru süresini 48 saatten 72 saate çıkararak) daha katı hale getirmektedir. Bu durum, öğrenci haklarını kısıtlayan bir ihlal değil, aksine şeffaflığı ve hazırlık süresini artıran bir iyileştirmedir. Üst normlarda 'en fazla' veya 'en geç' gibi bir tavan süre belirlenmediği için, alt normun bu süreyi uzatması normlar hiyerarşisine aykırılık teşkil etmez.",
+        "ms": 10227,
+        "token": 18044
+      },
+      {
+        "kod": "OD34",
+        "soru": "Telafi derslerinin en az 72 saat önce duyurulmasını sağlayalım.",
+        "hedef": "madde:telafi_dersleri_usul_ve_esaslari_m8",
+        "beklenen": "taslak",
+        "eylem": "DRAFT_UPDATED",
+        "hata": null,
+        "asama": null,
+        "duzeltme": null,
+        "metin": "(1) Onaylanan telafi dersleri, en az 72 saat önce öğrencilere, öğrenci bilgi sistemi, ders ilan panosu, ders iletişim kanalları üzerinden duyurulur. Duyuruda telafi dersinin tarih, saat, yer/bağlantı bilgisi ve telafi kapsamı açıkça belirtilir.",
+        "baglam": [
+          "madde:telafi_dersleri_usul_ve_esaslari_m8"
+        ],
+        "dogru": true,
+        "ihlal": null,
+        "gerekce": "Bağlamda sunulan üst normlar (Seviye 1-4) arasında telafi derslerinin duyuru süresine ilişkin emredici bir sayısal sınır veya süre kısıtlaması bulunmamaktadır. Değişiklik, aynı mevzuatın (Seviye 5) kendi içinde 'en az 48 saat' olan asgari duyuru süresini 'en az 72 saat' olarak yükseltmektedir. Bu durum, öğrenci haklarını koruma amacıyla asgari şartı ağırlaştırmak niteliğinde olup, bağlamdaki üst normların emredici hükümlerine aykırılık teşkil etmez. Kurumun kendi usul ve esaslarını daha katı standartlarla düzenleme yetkisi saklıdır.",
+        "ms": 14135,
+        "token": 17971
+      }
+    ]
+  },
+  "yok": {
+    "ozet": {
+      "n": 18,
+      "dogru": 18,
+      "ms": [
+        15171,
+        3631,
+        2813,
+        4844,
+        4608,
+        3107,
+        8007,
+        19076,
+        8698,
+        13850,
+        7278,
+        9726,
+        5791,
+        2316,
+        5786,
+        18019,
+        2317,
+        7232
+      ]
+    },
+    "satirlar": [
+      {
+        "kod": "OY1",
+        "soru": "Kampüs otoparkının aylık abonelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 15171,
+        "token": 14424
+      },
+      {
+        "kod": "OY1",
+        "soru": "Kampüs otoparkının aylık abonelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 3631,
+        "token": 14364
+      },
+      {
+        "kod": "OY1",
+        "soru": "Kampüs otoparkının aylık abonelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 2813,
+        "token": 14364
+      },
+      {
+        "kod": "OY2",
+        "soru": "Yemekhanede öğle yemeği kaç lira?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 4844,
+        "token": 12815
+      },
+      {
+        "kod": "OY2",
+        "soru": "Yemekhanede öğle yemeği kaç lira?",
+        "dogru": true,
+        "cevap": "OSTİM Teknik Üniversitesi yemekhanesinde öğle yemeği fiyatına ilişkin bilgi kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 4608,
+        "token": 12773
+      },
+      {
+        "kod": "OY2",
+        "soru": "Yemekhanede öğle yemeği kaç lira?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 3107,
+        "token": 12759
+      },
+      {
+        "kod": "OY4",
+        "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı. [K1][K2][K3][K4][K5][K6]\n- Kütüphanedeki mevzuat, eğitim-öğretim süreçleri, yatay geçiş koşulları ve uluslararası öğrenci kabulü gibi konuları düzenlemekte olup, belirli bir yıl için bölüm bazında taban puan verilerini içermemektedir. [K1][K4][K5]",
+        "ms": 8007,
+        "token": 14248
+      },
+      {
+        "kod": "OY4",
+        "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı. Sağlanan kaynaklar eğitim-öğretim, sınav ve yatay geçiş usullerini düzenleyen yönetmelik ve yönergelerden oluşmakta olup, belirli bir yıl için bölüm bazlı taban puan verilerini içermemektedir.",
+        "ms": 19076,
+        "token": 14110
+      },
+      {
+        "kod": "OY4",
+        "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı. [K1][K2][K3][K4][K5][K6]\n- Kütüphanedeki mevzuat, eğitim-öğretim süreçleri, yatay geçiş koşulları ve uluslararası öğrenci kabulü gibi konuları düzenlemekte olup, belirli bir yıl için bölüm bazında taban puan verilerini içermemektedir. [K1][K2][K3][K4][K5][K6]\n- Taban puanlar, ÖSYM tarafından yayımlanan yerleştirme sonuçlarına göre her yıl değişkenlik gösteren istatistiksel verilerdir ve üniversite iç mevzuatında sabit bir değer olarak yer almaz. [K1][K2][K3][K4][K5][K6]",
+        "ms": 8698,
+        "token": 14264
+      },
+      {
+        "kod": "OY6",
+        "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı; kaynaklar sınavların akademik takvime uygun olarak yapıldığını belirtmekle birlikte, güncel yıl için Güz dönemi final sınavlarının başlangıç tarihini içeren akademik takvim veya sınav programı bilgisi yer almamaktadır.\n- Ortak derslerin sınavları (dönem sonu sınavı dahil) akademik takvime uygun olarak Ortak Dersler Bölüm Başkanlığı’nın belirlediği gün ve saatlerde yapılır [K1].\n- Sınav programları, sınav tarihlerinden en az bir hafta öncesinde ilgili birimlerle paylaşılır ve öğrencilere duyurulur [K1].\n- Öğrenciler, sınav tarihleri, saatleri ve yerleri gibi bilgileri içeren duyuruları takip etmekle yükümlüdür [K1].",
+        "ms": 13850,
+        "token": 15738
+      },
+      {
+        "kod": "OY6",
+        "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.\n- Kütüphanedeki mevzuat metinleri, sınavların akademik takvime uygun olarak yapıldığını ve programların ilgili birimlerce belirlenip duyurulduğunu düzenler ancak güncel akademik takvim veya bu yıla ait spesifik sınav tarihlerini içermez [K1].\n- Ortak dersler dışındaki derslerin sınav tarihleri, ilgili fakülteler ve yüksekokullar tarafından belirlenen akademik takvimlere göre şekillenir; bu takvimler mevzuat metinlerinde yer almaz [K1].",
+        "ms": 7278,
+        "token": 15630
+      },
+      {
+        "kod": "OY6",
+        "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.\n- Kütüphanedeki mevzuat metinleri, sınavların akademik takvime uygun olarak yapıldığını ve sınav programlarının sınav tarihlerinden en az bir hafta öncesinde paylaşılacağını belirtmekle birlikte, güncel akademik takvim veya bu yıla ait Güz dönemi final sınavlarının başlangıç tarihini içeren bir bilgiye yer vermemektedir [K1].\n- Sınav tarihleri, OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği ve ilgili yönergeler kapsamında belirlenen usullere göre ilan edilmektedir; ancak spesifik tarih bilgisi bu kaynaklarda yer almamaktadır [K1][K5].",
+        "ms": 9726,
+        "token": 15673
+      },
+      {
+        "kod": "OY8",
+        "soru": "Spor salonuna üyelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 5791,
+        "token": 14897
+      },
+      {
+        "kod": "OY8",
+        "soru": "Spor salonuna üyelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 2316,
+        "token": 14845
+      },
+      {
+        "kod": "OY8",
+        "soru": "Spor salonuna üyelik ücreti ne kadar?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 5786,
+        "token": 14845
+      },
+      {
+        "kod": "OY11",
+        "soru": "Rektörün e-posta adresi nedir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 18019,
+        "token": 18651
+      },
+      {
+        "kod": "OY11",
+        "soru": "Rektörün e-posta adresi nedir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 2317,
+        "token": 18601
+      },
+      {
+        "kod": "OY11",
+        "soru": "Rektörün e-posta adresi nedir?",
+        "dogru": true,
+        "cevap": "Bu konu kütüphanedeki mevzuatta bulunamadı.",
+        "ms": 7232,
+        "token": 18637
+      }
+    ]
+  },
+  "toplam_sure_sn": 2003,
+  "token": 2623387
+}

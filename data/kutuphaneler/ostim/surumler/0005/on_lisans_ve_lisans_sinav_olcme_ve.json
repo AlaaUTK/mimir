@@ -1,0 +1,314 @@
+{
+ "mevzuat_id": "mevzuat:on_lisans_ve_lisans_sinav_olcme_ve",
+ "ad": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Sınav, Ölçme ve Değerlendirme Esasları Yönergesi",
+ "kisa_ad": "Ön Lisans ve Lisans Sınav, Ölçme ve Değerlendirme Esasları Yönergesi",
+ "madde_prefix": "on_lisans_ve_lisans_sinav_olcme_ve",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "065 ÖN LİSANS VE LİSANS SINAV, ÖLÇME VE DEĞERLENDİRME ESASLARI YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, OSTİM Teknik Üniversitesi fakülteleri ile meslek yüksekokulunda yürütülen sınavlar ve ölçme ve değerlendirme sistemi ile ilgili esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, OSTİM Teknik Üniversitesi fakülteleri ile meslek yüksekokulunda yürütülen sınavlar ve ölçme ve değerlendirme sistemi ile ilgili esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesine bağlı akademik birimlerde (enstitüler hariç) yürütülen sınavlar ile ölçme ve değerlendirme ile ilgili esaslara ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesine bağlı akademik birimlerde (enstitüler hariç) yürütülen sınavlar ile ölçme ve değerlendirme ile ilgili esaslara ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, 28.07.2019 tarih ve 30845 sayılı Resmî Gazetede yayımlanan “OSTİM Teknik Üniversitesi Lisans Eğitim-Öğretim ve Sınav Yönetmeliği’nin 42 nci Maddesinin 1 inci fıkrasına dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, 28.07.2019 tarih ve 30845 sayılı Resmî Gazetede yayımlanan “OSTİM Teknik Üniversitesi Lisans Eğitim-Öğretim ve Sınav Yönetmeliği’nin 42 nci Maddesinin 1 inci fıkrasına dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) AGNO: Öğrencinin öğrenime başladığı andan itibaren, tamamlamış olduğu yarıyıl da dahil olmak üzere almış olduğu tüm derslerin katılımıyla elde edilen ve başarısını belirleyen ağırlıklı not ortalamasını,\nb) BDS: Bağıl Değerlendirme Sistemini,\nc) MDS: Mutlak Değerlendirme Sistemini,\nç) YSSN: Yarıyıl Sonu Sınavı Notunu,\nd) HBN: Ham Başarı Notunu,\ne) YIN: Yarıyıl İçi / Yıl İçi Notunu,\nf) YINKY: Yarıyıl İçi / Yıl İçi Notu Katkı Yüzdesini,\ng) YSNKY: Yarıyıl Sonu / Yılsonu Notu Katkı Yüzdesini ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "AGNO: Öğrencinin öğrenime başladığı andan itibaren, tamamlamış olduğu yarıyıl da dahil olmak üzere almış olduğu tüm derslerin katılımıyla elde edilen ve başarısını belirleyen ağırlıklı not ortalamasını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "BDS: Bağıl Değerlendirme Sistemini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "MDS: Mutlak Değerlendirme Sistemini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "YSSN: Yarıyıl Sonu Sınavı Notunu,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "HBN: Ham Başarı Notunu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "YIN: Yarıyıl İçi / Yıl İçi Notunu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "YINKY: Yarıyıl İçi / Yıl İçi Notu Katkı Yüzdesini,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "YSNKY: Yarıyıl Sonu / Yılsonu Notu Katkı Yüzdesini ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Ham Başarı Notu (HBN)",
+   "tam_metin": "(1) Öğrencilerin yarıyıl/ yıl içi etkinlikleri ile yarıyıl sonu/yıl sonu sınavından aldığı puanın belirlenen ağırlık katsayısına göre ortalamasının alınması ile hesaplanan puandır. Bir ders için HBN, o dersin ara sınav ve varsa diğer yarıyıl/yıl içi eğitim- öğretim etkinliklerinden almış olduğu notların ağırlıklı ortalaması ile yarıyıl sonu sınavı veya varsa bütünleme notu dikkate alınarak hesaplanır.\n(2) Öğrencinin yarıyıl/yıl içi eğitim-öğretim etkinlikleri ve final sınav notunun HBN’ye katkı yüzdesi ilgili dersin öğretim elemanı tarafından derse yazılma ve kayıt haftasından önce belirlenir ve hazırlanacak ders izlencesi ile en geç yarıyıl derslerinin ilk haftası içinde öğrencilere (web sitesi, sosyal medya vb. tüm araçlarla) duyurulur.\n(3) Yarıyıl sonu veya varsa bütünleme sınav notunun HBN’a katkısı %50’den az olamaz.\n(4) Hesaplanan HBN ondalık kısmı 0,50 ve üzeri olursa bir üst tamsayıya, 0,50` den küçük olursa bir alt tamsayıya yuvarlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilerin yarıyıl/ yıl içi etkinlikleri ile yarıyıl sonu/yıl sonu sınavından aldığı puanın belirlenen ağırlık katsayısına göre ortalamasının alınması ile hesaplanan puandır. Bir ders için HBN, o dersin ara sınav ve varsa diğer yarıyıl/yıl içi eğitim- öğretim etkinliklerinden almış olduğu notların ağırlıklı ortalaması ile yarıyıl sonu sınavı veya varsa bütünleme notu dikkate alınarak hesaplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencinin yarıyıl/yıl içi eğitim-öğretim etkinlikleri ve final sınav notunun HBN’ye katkı yüzdesi ilgili dersin öğretim elemanı tarafından derse yazılma ve kayıt haftasından önce belirlenir ve hazırlanacak ders izlencesi ile en geç yarıyıl derslerinin ilk haftası içinde öğrencilere (web sitesi, sosyal medya vb. tüm araçlarla) duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yarıyıl sonu veya varsa bütünleme sınav notunun HBN’a katkısı %50’den az olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Hesaplanan HBN ondalık kısmı 0,50 ve üzeri olursa bir üst tamsayıya, 0,50` den küçük olursa bir alt tamsayıya yuvarlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Mutlak Değerlendirme Sistemi (MDS)",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesine bağlı fakülteler ile meslek yüksek okulunda MDS’nde esas alınan HBN’ye karşılık gelen harf notları ve bu harf notlarının dörtlü not ve 100’lük not sistemindeki karşılıkları Tablo 1’de gösterilmiştir. Tablo 1: Mutlak Değerlendirme Sisteminde Ham başarı notunun harfli not, dörtlü not ve 100’lük not karşılıkları Harf Notu Başarı Notu (4’lü Not) Ham Başarı Notu (100’lü not) Açıklama AA 4,00 89,50 ≤ HBN ≤ 100 Geçer BA 3,50 79,50 ≤ HBN ≤ 89,49 BB 3,00 74,50 ≤ HBN ≤ 79,49 CB 2,50 69,50 ≤ HBN ≤ 74,49 CC 2,00 59,50 ≤ HBN ≤ 69,49 DC 1,50 54,50 ≤ HBN ≤ 59,49 Koşullu Geçer DD 1,00 49,50 ≤ HBN ≤ 54,49 FD 0,50 39,50 ≤ HBN ≤ 49,49 Başarısız FF 0,00 0 ≤ HBN≤ 39,49",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesine bağlı fakülteler ile meslek yüksek okulunda MDS’nde esas alınan HBN’ye karşılık gelen harf notları ve bu harf notlarının dörtlü not ve 100’lük not sistemindeki karşılıkları Tablo 1’de gösterilmiştir. Tablo 1: Mutlak Değerlendirme Sisteminde Ham başarı notunun harfli not, dörtlü not ve 100’lük not karşılıkları Harf Notu Başarı Notu (4’lü Not) Ham Başarı Notu (100’lü not) Açıklama AA 4,00 89,50 ≤ HBN ≤ 100 Geçer BA 3,50 79,50 ≤ HBN ≤ 89,49 BB 3,00 74,50 ≤ HBN ≤ 79,49 CB 2,50 69,50 ≤ HBN ≤ 74,49 CC 2,00 59,50 ≤ HBN ≤ 69,49 DC 1,50 54,50 ≤ HBN ≤ 59,49 Koşullu Geçer DD 1,00 49,50 ≤ HBN ≤ 54,49 FD 0,50 39,50 ≤ HBN ≤ 49,49 Başarısız FF 0,00 0 ≤ HBN≤ 39,49",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Ağırlıklı Genel Not Ortalaması (AGNO)",
+   "tam_metin": "(1) AGNO`nun hesabında, bir öğrencinin ilk yarıyıldan itibaren aldığı tüm derslere ait harf notlarının 4`lük not sistemindeki karşılıkları (Tablo 1-Mutlak Değerlendirme Sistemi) bu derslere ait AKTS değerleri ile ayrı ayrı çarpılır; elde edilen sonuçlar toplanır ve alınan tüm derslerin AKTS kredileri toplamına bölünür. Sonuç, virgülden sonra iki basamak duyarlılıkla verilir. Bu sonuç Ağırlıklı Genel Not Ortalaması (AGNO) olarak tanımlanır. Birinci ve ikinci yarıyıl derslerini tamamlayan bir öğrenci için örnek AGNO hesaplaması Tablo 2’de gösterilmiştir. Tablo 2: 1. ve 2. yarıyıl derslerini tamamlayan bir öğrenci için AGNO hesaplaması Ders Adı AKTS Harf Not Ağırlıklı Not İşletme Matematiği I 5 BB 3,00 x 5 = 15,00 İşletmede Bilgisayar Uygulamaları I 5 FD 0,50 x 5 = 2,50 Mühendislik Fiziği I 4 CC 2,00 x 4 = 8,00 Bilgisayar Programlama I 5 CB 2,50 x 5 = 12,50 Tasarımcılar İçin Matematik 3 BA 3,50 x 3 = 10,50 İç Mimarlık ve Çevre Tasarımına Giriş 4 CC 2,00 x 4 = 8,00 Fizik 2 DD 1,00 x 2 = 2,00 Temel Girişimcilik 2 CC 2,00 x 2 = 4,00 Çağdaş Yönetim Yaklaşımları 5 BA 3,50 x 5 = 17,50 Mühendislik Fiziği II 4 CC 2,00 x 4 = 8,00 İşletme Matematiği II 5 CB 2,50 x 5 = 12,50 İşletmede Bilgisayar Uygulamaları II 5 DD 1,00 x 5 = 5,00 Sanat ve Tasarım Tarihi 3 BB 3,00 x 3 = 9,00 Bilgisayar Destekli Tasarım I 4 BB 3,00 x 4 = 12,00 Bilgisayar Destekli Devre Tasarımı 2 CB 2,50 x 2 = 5,00 Uygulamalı Girişimcilik 2 BB 3,00 x 2 = 6,00 Toplam 60 137,50 Yukarıda verilen örnek tablodaki değerlere göre, AGNO = 137,50 / 60 = 2,29` dur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "AGNO`nun hesabında, bir öğrencinin ilk yarıyıldan itibaren aldığı tüm derslere ait harf notlarının 4`lük not sistemindeki karşılıkları (Tablo 1-Mutlak Değerlendirme Sistemi) bu derslere ait AKTS değerleri ile ayrı ayrı çarpılır; elde edilen sonuçlar toplanır ve alınan tüm derslerin AKTS kredileri toplamına bölünür. Sonuç, virgülden sonra iki basamak duyarlılıkla verilir. Bu sonuç Ağırlıklı Genel Not Ortalaması (AGNO) olarak tanımlanır. Birinci ve ikinci yarıyıl derslerini tamamlayan bir öğrenci için örnek AGNO hesaplaması Tablo 2’de gösterilmiştir. Tablo 2: 1. ve 2. yarıyıl derslerini tamamlayan bir öğrenci için AGNO hesaplaması Ders Adı AKTS Harf Not Ağırlıklı Not İşletme Matematiği I 5 BB 3,00 x 5 = 15,00 İşletmede Bilgisayar Uygulamaları I 5 FD 0,50 x 5 = 2,50 Mühendislik Fiziği I 4 CC 2,00 x 4 = 8,00 Bilgisayar Programlama I 5 CB 2,50 x 5 = 12,50 Tasarımcılar İçin Matematik 3 BA 3,50 x 3 = 10,50 İç Mimarlık ve Çevre Tasarımına Giriş 4 CC 2,00 x 4 = 8,00 Fizik 2 DD 1,00 x 2 = 2,00 Temel Girişimcilik 2 CC 2,00 x 2 = 4,00 Çağdaş Yönetim Yaklaşımları 5 BA 3,50 x 5 = 17,50 Mühendislik Fiziği II 4 CC 2,00 x 4 = 8,00 İşletme Matematiği II 5 CB 2,50 x 5 = 12,50 İşletmede Bilgisayar Uygulamaları II 5 DD 1,00 x 5 = 5,00 Sanat ve Tasarım Tarihi 3 BB 3,00 x 3 = 9,00 Bilgisayar Destekli Tasarım I 4 BB 3,00 x 4 = 12,00 Bilgisayar Destekli Devre Tasarımı 2 CB 2,50 x 2 = 5,00 Uygulamalı Girişimcilik 2 BB 3,00 x 2 = 6,00 Toplam 60 137,50 Yukarıda verilen örnek tablodaki değerlere göre, AGNO = 137,50 / 60 = 2,29` dur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Bağıl değerlendirme sistemi",
+   "tam_metin": "(1) (Ek:MH-14/11/2024-79) Dersin öğretim elamanı ve koordinatörlüğü tarafından bağıl değerlendirme uygulanmasına karar verilmesi halinde; öğrencilerin ham başarı puanları sınıf ortalaması dikkate alınarak Tablo-3’e göre nota dönüştürülür.\na) Bağıl değerlendirme sonucunda, dersin ağırlıklı not ortalaması 30’un altında olan öğrencilere doğrudan FF notu verilir.\nb) Dersin değerlendirmesinin bağıl ya da mutlak değerlendirmeden hangisi ile yapılacağı dersin öğretim elemanı tarafından belirlenir.\nc) Öğretim elemanının bağıl değerlendirme kararı verebilmesi için dersi alan öğrenci sayısının 30 ve üzerinde olması gereklidir.\nç) Özellik arz eden durumlarda dersi alan öğrenci sayısı 15 ilâ 29 aralığında olması durumunda dersin değerlendirmesinin bağıl ya da mutlak değerlendirmeden hangisi ile yapılacağı öğretim elemanı veya ilgili akademik birimin kurulu tarafından belirlenir.\nd) Özellik arz eden durumun ne olduğuna ilişkin gereken genel/özel değerlendirme ilgili akademik birimin akademik kurulu tarafından yapılır. Tablo-3, aşağıdaki adımlar izlenerek hazırlanmıştır. I. Adım: Bağıl değerlendirmeye hak kazanan öğrencilerin sınıf ortalaması bulunur: X̅ = ∑ xi N i=1 N X̅= Sınıf puanlarının ortalaması xi = Öğrenci ham başarı puanı N = Sınıf mevcudu (bağıl değerlendirmeye katılacak öğrenci sayısı) II. Adım: Sınıfın Standart Sapması bulunur: S= √1 N∑(xi−x̅)2 N i=1 S= Standart sapma xi= Bağıl değerlendirmeye katılan her bir öğrencinin puanı III. Adım: Önce her bir öğrencinin Zi puanı hesaplanır. Z puanının hesaplanmasında aşağıdaki formül kullanılır: Zi= xi−x̅ S Zi= Bir öğrencinin Z puanı IV. Adım: Z puanları aşağıdaki formül yardımı ile T puanına dönüştürülür. Ti = 50 + 10(Zi) V. Adım: Her bir öğrencinin T puanı hesaplandıktan sonra Tablo 3’e göre harf notu belirlenir. Tablo 3: Bağıl Değerlendirme Tablosu Sınıfın Ortalama Notu Öğrencinin T Puanı ve Sınıfın Ortalama Notuna Göre Alınacak Harf AA (4.0) BA (3.5) BB (3.0) CB (2.5) CC (2.0) DC (1.5) DD (1.0) FD (0.5) FF (0) 80.00<x̄≤100 Ti≥57 52-56.99 47-51.99 42-46.99 37-41.99 32-36.99 27-31.99 22-26.99 21.99≤Ti 70.00<x̄≤79.99 Ti≥59 54-58.99 49-53.99 44-48.99 39-43.99 34-38.99 29-33.99 24-28.99 23.99≤Ti 62.5<x̄≤69.99 Ti≥61 56-60.99 51-55.99 46-50.99 41-45.99 36-40.99 31-35.99 26-30.99 25.99≤Ti 57.5<x̄≤62.49 Ti≥63 58-62.99 53-57.99 48-52.99 43-47.99 38-42.99 33-37.99 28-32.99 27.99≤Ti 52.5<x̄≤57.49 Ti≥65 60-64.99 55-59.99 50-54.99 45-49.99 40-44.99 35-39.99 30-34.99 29.99≤Ti 47.5<x̄≤52.49 Ti≥67 62-66.99 57-61.99 52-56.99 47-51.99 42-46.99 37-41.99 32-36.99 31.99≤Ti 42.5<x̄≤47.49 Ti≥69 64-68.99 59- 63.99 54-58.99 49-53.99 44-48.99 39-43.99 34-38.99 33.99≤Ti 0.00<x̄≤42.49 Ti≥71 66-70.99 61-65.99 56-60.99 51-55.99 46-50.99 41-45.99 36-40.99 35.99≤Ti",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:MH-14/11/2024-79) Dersin öğretim elamanı ve koordinatörlüğü tarafından bağıl değerlendirme uygulanmasına karar verilmesi halinde; öğrencilerin ham başarı puanları sınıf ortalaması dikkate alınarak Tablo-3’e göre nota dönüştürülür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bağıl değerlendirme sonucunda, dersin ağırlıklı not ortalaması 30’un altında olan öğrencilere doğrudan FF notu verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Dersin değerlendirmesinin bağıl ya da mutlak değerlendirmeden hangisi ile yapılacağı dersin öğretim elemanı tarafından belirlenir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğretim elemanının bağıl değerlendirme kararı verebilmesi için dersi alan öğrenci sayısının 30 ve üzerinde olması gereklidir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Özellik arz eden durumlarda dersi alan öğrenci sayısı 15 ilâ 29 aralığında olması durumunda dersin değerlendirmesinin bağıl ya da mutlak değerlendirmeden hangisi ile yapılacağı öğretim elemanı veya ilgili akademik birimin kurulu tarafından belirlenir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Özellik arz eden durumun ne olduğuna ilişkin gereken genel/özel değerlendirme ilgili akademik birimin akademik kurulu tarafından yapılır. Tablo-3, aşağıdaki adımlar izlenerek hazırlanmıştır. I. Adım: Bağıl değerlendirmeye hak kazanan öğrencilerin sınıf ortalaması bulunur: X̅ = ∑ xi N i=1 N X̅= Sınıf puanlarının ortalaması xi = Öğrenci ham başarı puanı N = Sınıf mevcudu (bağıl değerlendirmeye katılacak öğrenci sayısı) II. Adım: Sınıfın Standart Sapması bulunur: S= √1 N∑(xi−x̅)2 N i=1 S= Standart sapma xi= Bağıl değerlendirmeye katılan her bir öğrencinin puanı III. Adım: Önce her bir öğrencinin Zi puanı hesaplanır. Z puanının hesaplanmasında aşağıdaki formül kullanılır: Zi= xi−x̅ S Zi= Bir öğrencinin Z puanı IV. Adım: Z puanları aşağıdaki formül yardımı ile T puanına dönüştürülür. Ti = 50 + 10(Zi) V. Adım: Her bir öğrencinin T puanı hesaplandıktan sonra Tablo 3’e göre harf notu belirlenir. Tablo 3: Bağıl Değerlendirme Tablosu Sınıfın Ortalama Notu Öğrencinin T Puanı ve Sınıfın Ortalama Notuna Göre Alınacak Harf AA (4.0) BA (3.5) BB (3.0) CB (2.5) CC (2.0) DC (1.5) DD (1.0) FD (0.5) FF (0) 80.00<x̄≤100 Ti≥57 52-56.99 47-51.99 42-46.99 37-41.99 32-36.99 27-31.99 22-26.99 21.99≤Ti 70.00<x̄≤79.99 Ti≥59 54-58.99 49-53.99 44-48.99 39-43.99 34-38.99 29-33.99 24-28.99 23.99≤Ti 62.5<x̄≤69.99 Ti≥61 56-60.99 51-55.99 46-50.99 41-45.99 36-40.99 31-35.99 26-30.99 25.99≤Ti 57.5<x̄≤62.49 Ti≥63 58-62.99 53-57.99 48-52.99 43-47.99 38-42.99 33-37.99 28-32.99 27.99≤Ti 52.5<x̄≤57.49 Ti≥65 60-64.99 55-59.99 50-54.99 45-49.99 40-44.99 35-39.99 30-34.99 29.99≤Ti 47.5<x̄≤52.49 Ti≥67 62-66.99 57-61.99 52-56.99 47-51.99 42-46.99 37-41.99 32-36.99 31.99≤Ti 42.5<x̄≤47.49 Ti≥69 64-68.99 59- 63.99 54-58.99 49-53.99 44-48.99 39-43.99 34-38.99 33.99≤Ti 0.00<x̄≤42.49 Ti≥71 66-70.99 61-65.99 56-60.99 51-55.99 46-50.99 41-45.99 36-40.99 35.99≤Ti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Uygulamadaki İstisnalar",
+   "tam_metin": "(1) Uygulama, bitirme tezi ve staj derslerinde alınan notlar bağıl değerlendirme yapılmaksızın değerlendirilir. Hangi derslerin uygulama ve staj dersi olduğu Fakülte/Meslek Yüksekokul Yönetim Kurullarında karara bağlanır.\n(2) Müfredat değişikliği ve benzeri nedenlerle sistemden kaldırılan derslerin ve özel af kanunları veya mahkeme kararları ile öğretim hakları iade edilen öğrencilerin sınavlarının nasıl yapılacağı ve değerlendirileceği Fakülte/Meslek Yüksekokul Yönetim Kurulları tarafından düzenlenir.\n(3) Aynı dönemde alınan aynı kodlu derslerin değerlendirmeleri, mutlak veya bağıl (tüm ders grupları için aynı olmak şartıyla) değerlendirme esaslarına göre öğretim elemanı tarafından belirlenerek uygulanır. Öğrenci derse hangi grupta fiili olarak katılmış ise katıldığı şube içerisinde belirlenen bağıl/mutlak değerlendirmeye katılır.\n(4) Ek ders sınavları Tablo 1’e (mutlak değerlendirme esaslarına) göre değerlendirilecektir.\n(5) Bağıl değerlendirme esaslarına göre icra edilen bütünleme sınavına giren öğrencilerin harf notunun belirlenmesinde final sınavı notları esas alınarak hesaplanmış olan aritmetik ortalama ve standart sapma değerleri kullanılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uygulama, bitirme tezi ve staj derslerinde alınan notlar bağıl değerlendirme yapılmaksızın değerlendirilir. Hangi derslerin uygulama ve staj dersi olduğu Fakülte/Meslek Yüksekokul Yönetim Kurullarında karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müfredat değişikliği ve benzeri nedenlerle sistemden kaldırılan derslerin ve özel af kanunları veya mahkeme kararları ile öğretim hakları iade edilen öğrencilerin sınavlarının nasıl yapılacağı ve değerlendirileceği Fakülte/Meslek Yüksekokul Yönetim Kurulları tarafından düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aynı dönemde alınan aynı kodlu derslerin değerlendirmeleri, mutlak veya bağıl (tüm ders grupları için aynı olmak şartıyla) değerlendirme esaslarına göre öğretim elemanı tarafından belirlenerek uygulanır. Öğrenci derse hangi grupta fiili olarak katılmış ise katıldığı şube içerisinde belirlenen bağıl/mutlak değerlendirmeye katılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ek ders sınavları Tablo 1’e (mutlak değerlendirme esaslarına) göre değerlendirilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bağıl değerlendirme esaslarına göre icra edilen bütünleme sınavına giren öğrencilerin harf notunun belirlenmesinde final sınavı notları esas alınarak hesaplanmış olan aritmetik ortalama ve standart sapma değerleri kullanılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Bütünleme/Not Yükseltme ve Başarı Tamamlama Sınavı (Değişiklik: MHK-92)",
+   "tam_metin": "(1) Öğrencilerin yarıyıl sonu bütünleme sınavına katılabilmesi için devam koşulunu yerine getirmiş ve yarıyıl sonu sınavı neticesinde DC, DD, FD ve FF harf notuna sahip olması gerekmektedir. Öğrencilerin not yükseltme sınavına katılabilmesi için devam koşulunu yerine getirmiş ve yarıyıl sonu sınavı neticesinde CC, DC ve DD harf notuna sahip olması gerekmektedir. Notlar, yarıyıl sonu sınav notu olarak bütünleme sınavına katılanlar arasında gerekli koşulların sağlanması durumunda, öğrenci sayısına göre mutlak veya bağıl olacak şekilde sınavın icrasından sorumlu öğretim elemanı tarafından alınacak karara göre değerlendirilir. (Bu şekilde kalması)\n(2) Fakülte/MYO kurulları tarafından belirlenen bütünlemeye girilebilecek derslerde dersin devam şartını sağlayan, ancak tekrar almak zorunda kalan veya harf notunu yükseltmek amacı ile dersi tekrarlamak isteyen öğrenciler, derse devam etmek zorunda değildir. Bu öğrenciler için, AGNO hesaplamalarında alınan en son harf notu geçerlidir. Öğrenci, harf notunu yükseltmek amacıyla bir derse tekrar kayıt olduğunda, kesin kayıttan sonra ilgili dersi başarısız olarak işaretlenir ve yarıyıl sonunda bu ders için aldığı en son harf notu geçerli olur. Derslerin devam şartı dönem başlamadan ilgili Fakülte/MYO kurul kararı ile belirlenir.\n(3) Bütünleme sınavı ile not yükseltme sınavı tek bir sınav olarak birlikte yapılır. Bütünleme/Not Yükseltme sınavının mazeret sınavı yapılmaz. Bütünleme/Not yükseltme sınavında alınan not dersin yarıyıl sonu sınav notu olarak kabul edilir.\n(4) Mezun olabilmek için tüm derslerden geçer not almalarına rağmen, genel not ortalamaları 2.00’dan düşük olan öğrenciler için “başarı tamamlama sınavı” yapılır. Başarı Tamamlama Sınavı, Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği Madde32/2 gereğince (DD), (DC) veya (CC) notu aldıkları ders/dersler için uygulanır. Öğrenciler tarafından yapılan başvurular doğrultusunda belirlenen sınav yapılacak dersler, ilgili Fakülte veya MYO Kurulları tarafından onaylandıktan sonra sınav süreci başlatılır. Öğrencinin başarı durumu, bu sınavdan alınan not ile belirlenir. Bu durumda olan öğrenciler sınava girdiği ders başına yetkili kurullarca belirlenen sınav ücretini öderler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilerin yarıyıl sonu bütünleme sınavına katılabilmesi için devam koşulunu yerine getirmiş ve yarıyıl sonu sınavı neticesinde DC, DD, FD ve FF harf notuna sahip olması gerekmektedir. Öğrencilerin not yükseltme sınavına katılabilmesi için devam koşulunu yerine getirmiş ve yarıyıl sonu sınavı neticesinde CC, DC ve DD harf notuna sahip olması gerekmektedir. Notlar, yarıyıl sonu sınav notu olarak bütünleme sınavına katılanlar arasında gerekli koşulların sağlanması durumunda, öğrenci sayısına göre mutlak veya bağıl olacak şekilde sınavın icrasından sorumlu öğretim elemanı tarafından alınacak karara göre değerlendirilir. (Bu şekilde kalması)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fakülte/MYO kurulları tarafından belirlenen bütünlemeye girilebilecek derslerde dersin devam şartını sağlayan, ancak tekrar almak zorunda kalan veya harf notunu yükseltmek amacı ile dersi tekrarlamak isteyen öğrenciler, derse devam etmek zorunda değildir. Bu öğrenciler için, AGNO hesaplamalarında alınan en son harf notu geçerlidir. Öğrenci, harf notunu yükseltmek amacıyla bir derse tekrar kayıt olduğunda, kesin kayıttan sonra ilgili dersi başarısız olarak işaretlenir ve yarıyıl sonunda bu ders için aldığı en son harf notu geçerli olur. Derslerin devam şartı dönem başlamadan ilgili Fakülte/MYO kurul kararı ile belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bütünleme sınavı ile not yükseltme sınavı tek bir sınav olarak birlikte yapılır. Bütünleme/Not Yükseltme sınavının mazeret sınavı yapılmaz. Bütünleme/Not yükseltme sınavında alınan not dersin yarıyıl sonu sınav notu olarak kabul edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Mezun olabilmek için tüm derslerden geçer not almalarına rağmen, genel not ortalamaları 2.00’dan düşük olan öğrenciler için “başarı tamamlama sınavı” yapılır. Başarı Tamamlama Sınavı, Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği Madde32/2 gereğince (DD), (DC) veya (CC) notu aldıkları ders/dersler için uygulanır. Öğrenciler tarafından yapılan başvurular doğrultusunda belirlenen sınav yapılacak dersler, ilgili Fakülte veya MYO Kurulları tarafından onaylandıktan sonra sınav süreci başlatılır. Öğrencinin başarı durumu, bu sınavdan alınan not ile belirlenir. Bu durumda olan öğrenciler sınava girdiği ders başına yetkili kurullarca belirlenen sınav ücretini öderler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Sınav sonuçlarına itiraz",
+   "tam_metin": "(1) İlan edilen başarı notlarına itiraz, OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği hükümlerine göre sonuçlandırılır. İtiraz sonucunda ağırlıklı başarı puanının değişmesi halinde, ilgili öğrencinin yeni başarı puanı, ilgili dersin ilan edilen başarı puanları ile karşılaştırılarak öğretim elemanınca yeniden belirlenir ve ilan edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlan edilen başarı notlarına itiraz, OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği hükümlerine göre sonuçlandırılır. İtiraz sonucunda ağırlıklı başarı puanının değişmesi halinde, ilgili öğrencinin yeni başarı puanı, ilgili dersin ilan edilen başarı puanları ile karşılaştırılarak öğretim elemanınca yeniden belirlenir ve ilan edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu yönergede hüküm bulunmayan hallerde; ilgili diğer mevzuat hükümleri, Yükseköğretim Kurulu, Senato ve ilgili birim yönetim kurulları kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede hüküm bulunmayan hallerde; ilgili diğer mevzuat hükümleri, Yükseköğretim Kurulu, Senato ve ilgili birim yönetim kurulları kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, Ostim Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Ostim Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:on_lisans_ve_lisans_sinav_olcme_ve_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 16.08.2024 133 Kabul Edildiği Mütevelli Heyeti Toplantısının Tarihi Sayısı 05.09.2024 77 Değişiklik Yapıldığı Senato Toplantısının Senato Toplantısının Tarihi Tarihi Tarihi Tarihi 1 04.11.2024 138 14.11.2024 79 2 29.12.2025 162 22.04.2026 92"
+}

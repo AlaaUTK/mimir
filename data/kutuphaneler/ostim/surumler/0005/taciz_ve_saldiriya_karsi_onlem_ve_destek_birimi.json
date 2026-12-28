@@ -1,0 +1,314 @@
+{
+ "mevzuat_id": "mevzuat:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi",
+ "ad": "OSTİM Teknik Üniversitesi Taciz ve Saldırıya Karşı Önlem ve Destek Birimi Yönergesi",
+ "kisa_ad": "Taciz ve Saldırıya Karşı Önlem ve Destek Birimi Yönergesi",
+ "madde_prefix": "taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "070 TACİZ VE SALDIRIYA KARŞI ÖNLEM VE DESTEK BİRİMİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) Bu Yönergenin amacı; OSTİM Teknik Üniversitesi akademik ve idari personeli ile öğrencilerini karşılaşabilecekleri cinsel taciz ve saldırı olayları konusunda hukuki ve psikolojik destek vermek ve çözüm aramakla görevlendirilmiş olan Cinsel Tacize ve Saldırıya Karşı Destek Biriminin yapısını ve görevlerini düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; OSTİM Teknik Üniversitesi akademik ve idari personeli ile öğrencilerini karşılaşabilecekleri cinsel taciz ve saldırı olayları konusunda hukuki ve psikolojik destek vermek ve çözüm aramakla görevlendirilmiş olan Cinsel Tacize ve Saldırıya Karşı Destek Biriminin yapısını ve görevlerini düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) 2547 sayılı Yükseköğretim Kanunu, 4857 sayılı İş Kanunu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2547 sayılı Yükseköğretim Kanunu, 4857 sayılı İş Kanunu.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Üniversite: OSTİM Teknik Üniversitesini,\nb) Akademik personel: Profesör, Doçent, Dr.Öğr. Üyesi, Öğretim Görevlisi, Araştırma Görevlisini,\nc) İdari personel: Genel idare, teknik ve yardımcı hizmetler sınıflarını,\nç) Öğrenci: Önlisans, lisans ve lisansüstü öğrenim görenleri,\nd) Diğer çalışanlar (işletme, tedarikçi vb kuruluş çalışanları)\ne) Cinsel taciz: Kişiyle vücut teması bulunmadan yapılan ve rızaya dayalı olmayan, cinsel içerikli söz, tavır veya diğer davranış biçimlerini,\nf) Basit taciz: Tehdit, şantaj ya da hakaret unsuru taşımayan, ancak rahatsız edici, istenilmeyen ortamları yaratan hareketleri,\ng) Sürekli taciz: Basit tacizin, uyarılara rağmen sürekli yapılmasını,\nğ) Ağır taciz: Tehdit, şantaj ya da hakaret ve benzeri fiillerle ortaya çıkan ve kişinin davranışlarını kontrol etmeye yönelik hareketleri,\nh) Cinsel saldırı: Rızaya dayalı olmayan cinsel davranışlarla bir kimsenin vücut dokunulmazlığının ihlalini,\nı) Birim: OSTİM Teknik Üniversitesi Taciz ve Saldırıya Karşı Destek ve Önlem Birimini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Akademik personel: Profesör, Doçent, Dr.Öğr. Üyesi, Öğretim Görevlisi, Araştırma Görevlisini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İdari personel: Genel idare, teknik ve yardımcı hizmetler sınıflarını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci: Önlisans, lisans ve lisansüstü öğrenim görenleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Diğer çalışanlar (işletme, tedarikçi vb kuruluş çalışanları)"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Cinsel taciz: Kişiyle vücut teması bulunmadan yapılan ve rızaya dayalı olmayan, cinsel içerikli söz, tavır veya diğer davranış biçimlerini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Basit taciz: Tehdit, şantaj ya da hakaret unsuru taşımayan, ancak rahatsız edici, istenilmeyen ortamları yaratan hareketleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Sürekli taciz: Basit tacizin, uyarılara rağmen sürekli yapılmasını,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Ağır taciz: Tehdit, şantaj ya da hakaret ve benzeri fiillerle ortaya çıkan ve kişinin davranışlarını kontrol etmeye yönelik hareketleri,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Cinsel saldırı: Rızaya dayalı olmayan cinsel davranışlarla bir kimsenin vücut dokunulmazlığının ihlalini,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Birim: OSTİM Teknik Üniversitesi Taciz ve Saldırıya Karşı Destek ve Önlem Birimini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Cinsel taciz ve türleri",
+   "tam_metin": "(1) Cinsel taciz; taciz niteliğindeki hareketlerin yoğunluğuna ve niteliğine göre:\na) Basit taciz: laf atmak, cinsel içerikli şaka yapmak ve iltifatlarda bulunmak ya da argo sözcükler kullanmak vb.\nb) Sürekli taciz: Basit tacizin, uyarılara rağmen sürekli yapılması halinde söz konusu olur.\nc) Ağır taciz: cinsel içerikli teklife uymadığı durumlarda kişinin öğrencilik, akademik ya da iş hayatıyla ilgili bedeller ödeyeceğinin, uyduğu takdirde ise hak etmediği kazançlar sağlanacağının açık olarak söylendiği veya ima yoluyla belirtildiği durumlar vb.\nç) Cinsel saldırı: sarılmak, ellemek, okşamak, dokunmak vb. olarak (bunlarla sınırlı olmamak üzere) adlandırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Cinsel taciz; taciz niteliğindeki hareketlerin yoğunluğuna ve niteliğine göre:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Basit taciz: laf atmak, cinsel içerikli şaka yapmak ve iltifatlarda bulunmak ya da argo sözcükler kullanmak vb."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sürekli taciz: Basit tacizin, uyarılara rağmen sürekli yapılması halinde söz konusu olur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ağır taciz: cinsel içerikli teklife uymadığı durumlarda kişinin öğrencilik, akademik ya da iş hayatıyla ilgili bedeller ödeyeceğinin, uyduğu takdirde ise hak etmediği kazançlar sağlanacağının açık olarak söylendiği veya ima yoluyla belirtildiği durumlar vb."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Cinsel saldırı: sarılmak, ellemek, okşamak, dokunmak vb. olarak (bunlarla sınırlı olmamak üzere) adlandırılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Disiplin suç ve cezaları",
+   "tam_metin": "(1) Akademik personel için 2547 sayılı Kanunun 53. maddesi uyarınca:\na) Basit taciz halinde kınama cezası.\nb) Sürekli taciz halinde ücretten kesme cezası.\nc) Ağır taciz halinde birden fazla ücretten kesme cezası.\nç) Cinsel saldırı halinde kamu görevinden çıkarma cezası.\n(2) İdari personel için 4857 sayılı İş Kanunu uyarınca:\na) Basit taciz halinde kınama cezası.\nb) Sürekli taciz halinde ücretten kesme cezası.\nc) Ağır taciz halinde birden fazla ücretten kesme cezası. 2\nç) Cinsel saldırı halinde iş akdinin haklı nedenle feshi.\n(3) Öğrenciler için 2547 sayılı Kanunun 54. maddesi uyarınca;\na) Basit taciz halinde kınama cezası.\nb) Sürekli taciz halinde 1 aya kadar uzaklaştırma cezası.\nc) Ağır taciz halinde iki yarıyıl uzaklaştırma cezası.\nç) Cinsel saldırı halinde yükseköğretim kurumundan çıkarma cezası.\n(4) Disiplin cezası verilmesine sebep olmuş fiilin tekerrüründe bir derece ağır ceza uygulanır.\n(5) Disiplin ve ceza işleri yürürlükteki mevzuata göre yetkili disiplin amiri ve/veya disiplin kurulları tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik personel için 2547 sayılı Kanunun 53. maddesi uyarınca:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Basit taciz halinde kınama cezası."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sürekli taciz halinde ücretten kesme cezası."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ağır taciz halinde birden fazla ücretten kesme cezası."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Cinsel saldırı halinde kamu görevinden çıkarma cezası."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İdari personel için 4857 sayılı İş Kanunu uyarınca:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Basit taciz halinde kınama cezası."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sürekli taciz halinde ücretten kesme cezası."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ağır taciz halinde birden fazla ücretten kesme cezası. 2"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Cinsel saldırı halinde iş akdinin haklı nedenle feshi."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrenciler için 2547 sayılı Kanunun 54. maddesi uyarınca;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Basit taciz halinde kınama cezası."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sürekli taciz halinde 1 aya kadar uzaklaştırma cezası."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ağır taciz halinde iki yarıyıl uzaklaştırma cezası."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Cinsel saldırı halinde yükseköğretim kurumundan çıkarma cezası."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Disiplin cezası verilmesine sebep olmuş fiilin tekerrüründe bir derece ağır ceza uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Disiplin ve ceza işleri yürürlükteki mevzuata göre yetkili disiplin amiri ve/veya disiplin kurulları tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Taciz ve Saldırıya Karşı Önlem ve Destek Birimi Kurulunun Oluşumu ve Görevleri",
+   "tam_metin": "(1) Birim Koordinatörü; Rektör tarafından iki yıl süre ile görevlendirilir.\n(2) Birim Kurulu; Birim Koordinatörünün Başkanlığında Rektör tarafından iki yıl süre ile görevlendirilen beş akademik personel ve bir avukat olmak üzere yedi kişiden oluşur. Kurula toplantının mahiyetine göre Rektör onayıyla bir idari personel davet edilir.\n(3) Birim Kurulu; toplantı yeter sayısı üye sayısının yarısından fazlası, karar yeter sayısı katılanların salt çoğunluğudur.\n(4) Birim Kurulu Rektörün onayından sonra yürürlüğe girecek olan çalışma usul ve esaslarını belirler.\n(5) Disiplin ve ceza hükümleri kapsamında kişilerin doğrudan doğruya ilgili makamlara başvuru hakkı saklıdır.\n(6) Cinsel tacize veya saldırıya uğradığını düşünen kişiler Birime sözlü veya yazılı olarak başvuru yapabilir.\n(7) Birim Kurulu uygun gördüğü olaylar için Rektör’ün onayı ile inceleme başlatır.\n(8) Birim Kurulu bilgi ve belgeleri toplama, ifade alma, tanık dinleme, bilirkişiye başvurma, keşif yapma, inceleme yapma ve ilgili makamlarla yazışma yetkisini haizdir\n(9) Birim Kurulu yaptığı inceleme sonucunda, konunun disiplin suçu oluşturduğu kanaatine varırsa değerlendirmesini içeren rapor ve eklerini Rektörlüğe iletir.\n(10) Rektör, Birim Kurulunun Kararı ve eki raporu yetkili disiplin amirine iletir.\n(11) Disiplin ve ceza işleri (Soruşturmacı görevlendirmesi, yetkili disiplin amiri veya disiplin kurulu tarafından verilecek ceza vd.) yürürlükteki mevzuata göre yürütülür.\n(12) Tüm iş ve işlemlerde gizlilik esasına riayet edilir ve yazışmalar “Gizli” ibareli fiziksel ortamda yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Birim Koordinatörü; Rektör tarafından iki yıl süre ile görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birim Kurulu; Birim Koordinatörünün Başkanlığında Rektör tarafından iki yıl süre ile görevlendirilen beş akademik personel ve bir avukat olmak üzere yedi kişiden oluşur. Kurula toplantının mahiyetine göre Rektör onayıyla bir idari personel davet edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Birim Kurulu; toplantı yeter sayısı üye sayısının yarısından fazlası, karar yeter sayısı katılanların salt çoğunluğudur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Birim Kurulu Rektörün onayından sonra yürürlüğe girecek olan çalışma usul ve esaslarını belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Disiplin ve ceza hükümleri kapsamında kişilerin doğrudan doğruya ilgili makamlara başvuru hakkı saklıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Cinsel tacize veya saldırıya uğradığını düşünen kişiler Birime sözlü veya yazılı olarak başvuru yapabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Birim Kurulu uygun gördüğü olaylar için Rektör’ün onayı ile inceleme başlatır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Birim Kurulu bilgi ve belgeleri toplama, ifade alma, tanık dinleme, bilirkişiye başvurma, keşif yapma, inceleme yapma ve ilgili makamlarla yazışma yetkisini haizdir",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Birim Kurulu yaptığı inceleme sonucunda, konunun disiplin suçu oluşturduğu kanaatine varırsa değerlendirmesini içeren rapor ve eklerini Rektörlüğe iletir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Rektör, Birim Kurulunun Kararı ve eki raporu yetkili disiplin amirine iletir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Disiplin ve ceza işleri (Soruşturmacı görevlendirmesi, yetkili disiplin amiri veya disiplin kurulu tarafından verilecek ceza vd.) yürürlükteki mevzuata göre yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Tüm iş ve işlemlerde gizlilik esasına riayet edilir ve yazışmalar “Gizli” ibareli fiziksel ortamda yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge OSTİM Teknik Üniversitesi Senato ve Mütevelli Heyet Kararı ile yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge OSTİM Teknik Üniversitesi Senato ve Mütevelli Heyet Kararı ile yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:taciz_ve_saldiriya_karsi_onlem_ve_destek_birimi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin  Kabul Edildiği  Mütevelli Heyet Kararının Tarihi Sayısı 09/3/2023 70"
+}

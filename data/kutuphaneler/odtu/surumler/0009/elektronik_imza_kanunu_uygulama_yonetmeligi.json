@@ -1,0 +1,1285 @@
+{
+ "mevzuat_id": "mevzuat:elektronik_imza_kanunu_uygulama_yonetmeligi",
+ "ad": "Elektronik İmza Kanunu Uygulama Yönetmeliği",
+ "kisa_ad": "Elektronik İmza Kanunu Uygulama Yönetmeliği",
+ "madde_prefix": "elektronik_imza_kanunu_uygulama_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Elektronik İmza Kanunu Uygulama Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; elektronik imzanın hukuki ve teknik yönleri ile uygulanmasına ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; elektronik imzanın hukuki ve teknik yönleri ile uygulanmasına ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik; bildirim ve sertifikasyon süreçlerine, güvenli elektronik imza oluşturma ve doğrulama verileri ile araçlarına, elektronik sertifika hizmet sağlayıcısı, Kurum, nitelikli elektronik sertifika sahibi ve üçüncü kişilerin yükümlülüklerine, denetime, faaliyetin sona erme hallerine, zaman damgasına, yabancı elektronik sertifikalara, güvenliğe, teknik ve mali hususlara ilişkin usul ve esasları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; bildirim ve sertifikasyon süreçlerine, güvenli elektronik imza oluşturma ve doğrulama verileri ile araçlarına, elektronik sertifika hizmet sağlayıcısı, Kurum, nitelikli elektronik sertifika sahibi ve üçüncü kişilerin yükümlülüklerine, denetime, faaliyetin sona erme hallerine, zaman damgasına, yabancı elektronik sertifikalara, güvenliğe, teknik ve mali hususlara ilişkin usul ve esasları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik 15/1/2004 tarihli ve 5070 sayılı Elektronik İmza Kanununa dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik 15/1/2004 tarihli ve 5070 sayılı Elektronik İmza Kanununa dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) (Değişik:RG-15/10/2021-31629) Bu Yönetmelikte geçen;\na) Arşiv: Bu Yönetmeliğin 14 üncü maddesinin ikinci fıkrasında belirtilen ve Elektronik Sertifika Hizmet Sağlayıcısının saklamakla yükümlü olduğu bilgi, belge ve elektronik verileri,\nb) Bildirim Şartları: Kanunun 8 inci maddesinin ikinci fıkrasında belirtilen şartları,\nc) Denetim: Elektronik Sertifika Hizmet Sağlayıcısının her türlü faaliyet ve işleyişinin ilgili mevzuat hükümlerine uygunluğunun incelenerek; muhtemel hata, noksanlık, usulsüzlük ve/veya suiistimallerin tespit edilmesi ve ilgili mevzuatta öngörülen yaptırımların uygulanması amacıyla yapılan çalışmalar bütününü,\nç) Dizin: Geçerli sertifikaları içinde bulunduran elektronik depoyu,\nd) Elektronik Kimlik Doğrulama Sistemi (EKDS): Türkiye Cumhuriyeti kimlik kartının elektronik kimlik doğrulama işlemlerinde kullanılabilmesini sağlayan sistemi,\ne) EKDS standardı: Türk Standartları Enstitüsü (TSE) tarafından EKDS ile ilgili belirlenen TS 13678, TS 13679, TS 13680 ve TS 136 standartlarını,\nf) EKDS Yönetmeliği: 22/10/2020 tarihli ve 31282 sayılı Resmî Gazete’de yayımlanan Türkiye Cumhuriyeti Kimlik Kartı Elektronik Kimlik Doğrulama Sistemi Yönetmeliğini,\ng) Erişim Verisi: Güvenli elektronik imza oluşturma araçlarına erişim için kullanılan parola, biyometrik değer gibi verileri,\nğ) ESHS: Elektronik Sertifika Hizmet Sağlayıcısını,\nh) İnceleme: Kuruma yapılan bildirimin gerekli şartları sağlayıp sağlamadığını tespit etmek amacıyla yapılan çalışmalar bütününü,\nı) Güvenli Erişim Modülü (GEM) Akıllı Kartı: Kart erişim cihazı üzerindeki kriptografik işlemlerin gerçekleştirilmesi için kullanılan güvenlik modülünü,\ni) Güvenli iletişim sertifikası: Kart Erişim Cihazı ve rol sunucusu arasında güvenli hat kurmak için gerekli olan sertifikayı,\nj) Görevli ESHS: EKDS Yönetmeliği kapsamında belirlenerek Türkiye Cumhuriyeti İçişleri Bakanlığı Nüfus ve Vatandaşlık İşleri Gene Müdürlüğünün internet sayfasından duyurulan ESHS’yi,\nk) İptal Durum Kaydı: Kullanım süresi dolmamış sertifikaların iptal bilgisinin yer aldığı, iptal zamanının tam olarak tespit edilmesine imkân veren ve üçüncü kişilerin hızlı ve güvenli bir biçimde ulaşabileceği kaydı,\nl) Kanun: 15/1/2004 tarihli ve 5070 sayılı Elektronik İmza Kanununu,\nm) Kart Erişim Cihazı (KEC): Vatandaşın kimliğini doğrulama işlevi için kullanılan terminali,\nn) KEC standardı: Elektronik kimlik kartları için güvenli kart erişim cihazları ile ilgili TSE tarafından belirlenen TS 13582, TS 13583, TS 13584 ve TS 13585 standartlarını,\no) Kimlik Doğrulama Bildirimi (KDB): KEC’in GEM Akıllı Kart aracılığı ile elektronik kimlik doğrulama için kimlik kartı ile etkileşim halinde yapmış olduğu kriptografik ve biyometrik işlemlerin sonucunu gösteren elektronik bildirimi,\nö) Kimlik Doğrulama Başarım Onayı (KDBO): Kimlik doğrulama sunucusu DS tarafından KDB’nin doğrulanması sonrasında oluşturulan ve Uygulama Sunucusuna gönderilen sayısal veriyi,\np) Kimlik Doğrulama Hizmet Sağlayıcı (KDHS): EKDS standartlarına uygun olarak elektronik kimlik doğrulama ve kimlik doğrulamanın arşivlenmesine ilişkin hizmeti sağlayan kamu veya özel hukuk tüzel kişilerini,\nr) Kimlik Doğrulama Yönetmeliği: 26/6/2021 tarihli ve 31523 sayılı Resmî Gazete’de yayımlanan Elektronik Haberleşme Sektöründe Başvuru Sahibinin Kimliğinin Doğrulanma Süreci Hakkında Yönetmeliği,\ns) Kimlik kartı: Türkiye Cumhuriyeti vatandaşlarının kimliğini ispata yarayan Türkiye Cumhuriyeti Kimlik Kartını,\nş) Kurul: Bilgi Teknolojileri ve İletişim Kurulunu,\nt) Kurum: Bilgi Teknolojileri ve İletişim Kurumunu,\nu) Kurumsal Başvuru: Bir tüzel kişiliğin çalışanları veya müşterileri veya üyeleri veya hissedarları adına yaptığı nitelikli elektronik sertifika başvurusunu,\nü) Nitelikli Elektronik Sertifika: Kanunun 9 uncu maddesinde sayılan nitelikleri haiz elektronik sertifikayı,\nv) NVİGM: Türkiye Cumhuriyeti İçişleri Bakanlığı Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünü,\ny) Özet değeri: 6/1/2005 tarihli ve 25692 sayılı Resmî Gazete’de yayımlanan Elektronik İmza ile İlgili Süreçlere ve Teknik Kriterlere İlişkin Tebliğin 6 ncı maddesinde yer alan özetleme algoritmalarından biri kullanılarak hesaplanan değeri,\nz) Özetleme Algoritması: İmzalanacak elektronik verilerin sabit uzunlukta bir özetinin çıkarılmasında kullanılan algoritmayı, aa) Rol sertifikası: Rol doğrulamada kullanılan yetki sertifikasını, bb) Rol sunucusu: Rol doğrulamada kullanılan ve kimlik kartındaki alanlara erişen sunucuyu, cc) Sertifika Özet Değeri: Sertifikanın, özetleme algoritması ile elde edilen çıktısını, çç) Sertifika İlkeleri: ESHS’nin işleyişi ile ilgili genel kuralları içeren belgeyi, dd) Sertifika Uygulama Esasları: Sertifika ilkelerinde yer alan hususların nasıl uygulanacağını detaylı olarak anlatan belgeyi, ee) Sertifika Mali Sorumluluk Sigortası: ESHS’nin, Kanundan doğan yükümlülüklerini yerine getirmemesi sonucu doğacak zararların karşılanması amacıyla yaptırmakla yükümlü olduğu sigortayı, ff) Zaman Damgası İlkeleri: Zaman damgası ve hizmetleri ile ilgili genel kuralları içeren belgeyi, gg) Zaman Damgası Uygulama Esasları: Zaman damgası ilkelerinde yer alan hususların nasıl uygulanacağını detaylı olarak anlatan belgeyi ifade eder.\n(2) Bu Yönetmelikte yer almayan tanımlar için Kanunda yer alan tanımlar geçerlidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-15/10/2021-31629) Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Arşiv: Bu Yönetmeliğin 14 üncü maddesinin ikinci fıkrasında belirtilen ve Elektronik Sertifika Hizmet Sağlayıcısının saklamakla yükümlü olduğu bilgi, belge ve elektronik verileri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bildirim Şartları: Kanunun 8 inci maddesinin ikinci fıkrasında belirtilen şartları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Denetim: Elektronik Sertifika Hizmet Sağlayıcısının her türlü faaliyet ve işleyişinin ilgili mevzuat hükümlerine uygunluğunun incelenerek; muhtemel hata, noksanlık, usulsüzlük ve/veya suiistimallerin tespit edilmesi ve ilgili mevzuatta öngörülen yaptırımların uygulanması amacıyla yapılan çalışmalar bütününü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dizin: Geçerli sertifikaları içinde bulunduran elektronik depoyu,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Elektronik Kimlik Doğrulama Sistemi (EKDS): Türkiye Cumhuriyeti kimlik kartının elektronik kimlik doğrulama işlemlerinde kullanılabilmesini sağlayan sistemi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "EKDS standardı: Türk Standartları Enstitüsü (TSE) tarafından EKDS ile ilgili belirlenen TS 13678, TS 13679, TS 13680 ve TS 136 standartlarını,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "EKDS Yönetmeliği: 22/10/2020 tarihli ve 31282 sayılı Resmî Gazete’de yayımlanan Türkiye Cumhuriyeti Kimlik Kartı Elektronik Kimlik Doğrulama Sistemi Yönetmeliğini,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Erişim Verisi: Güvenli elektronik imza oluşturma araçlarına erişim için kullanılan parola, biyometrik değer gibi verileri,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "ESHS: Elektronik Sertifika Hizmet Sağlayıcısını,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İnceleme: Kuruma yapılan bildirimin gerekli şartları sağlayıp sağlamadığını tespit etmek amacıyla yapılan çalışmalar bütününü,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Güvenli Erişim Modülü (GEM) Akıllı Kartı: Kart erişim cihazı üzerindeki kriptografik işlemlerin gerçekleştirilmesi için kullanılan güvenlik modülünü,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Güvenli iletişim sertifikası: Kart Erişim Cihazı ve rol sunucusu arasında güvenli hat kurmak için gerekli olan sertifikayı,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Görevli ESHS: EKDS Yönetmeliği kapsamında belirlenerek Türkiye Cumhuriyeti İçişleri Bakanlığı Nüfus ve Vatandaşlık İşleri Gene Müdürlüğünün internet sayfasından duyurulan ESHS’yi,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "İptal Durum Kaydı: Kullanım süresi dolmamış sertifikaların iptal bilgisinin yer aldığı, iptal zamanının tam olarak tespit edilmesine imkân veren ve üçüncü kişilerin hızlı ve güvenli bir biçimde ulaşabileceği kaydı,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Kanun: 15/1/2004 tarihli ve 5070 sayılı Elektronik İmza Kanununu,"
+      },
+      {
+       "bent_no": "m",
+       "metin": "Kart Erişim Cihazı (KEC): Vatandaşın kimliğini doğrulama işlevi için kullanılan terminali,"
+      },
+      {
+       "bent_no": "n",
+       "metin": "KEC standardı: Elektronik kimlik kartları için güvenli kart erişim cihazları ile ilgili TSE tarafından belirlenen TS 13582, TS 13583, TS 13584 ve TS 13585 standartlarını,"
+      },
+      {
+       "bent_no": "o",
+       "metin": "Kimlik Doğrulama Bildirimi (KDB): KEC’in GEM Akıllı Kart aracılığı ile elektronik kimlik doğrulama için kimlik kartı ile etkileşim halinde yapmış olduğu kriptografik ve biyometrik işlemlerin sonucunu gösteren elektronik bildirimi,"
+      },
+      {
+       "bent_no": "ö",
+       "metin": "Kimlik Doğrulama Başarım Onayı (KDBO): Kimlik doğrulama sunucusu DS tarafından KDB’nin doğrulanması sonrasında oluşturulan ve Uygulama Sunucusuna gönderilen sayısal veriyi,"
+      },
+      {
+       "bent_no": "p",
+       "metin": "Kimlik Doğrulama Hizmet Sağlayıcı (KDHS): EKDS standartlarına uygun olarak elektronik kimlik doğrulama ve kimlik doğrulamanın arşivlenmesine ilişkin hizmeti sağlayan kamu veya özel hukuk tüzel kişilerini,"
+      },
+      {
+       "bent_no": "r",
+       "metin": "Kimlik Doğrulama Yönetmeliği: 26/6/2021 tarihli ve 31523 sayılı Resmî Gazete’de yayımlanan Elektronik Haberleşme Sektöründe Başvuru Sahibinin Kimliğinin Doğrulanma Süreci Hakkında Yönetmeliği,"
+      },
+      {
+       "bent_no": "s",
+       "metin": "Kimlik kartı: Türkiye Cumhuriyeti vatandaşlarının kimliğini ispata yarayan Türkiye Cumhuriyeti Kimlik Kartını,"
+      },
+      {
+       "bent_no": "ş",
+       "metin": "Kurul: Bilgi Teknolojileri ve İletişim Kurulunu,"
+      },
+      {
+       "bent_no": "t",
+       "metin": "Kurum: Bilgi Teknolojileri ve İletişim Kurumunu,"
+      },
+      {
+       "bent_no": "u",
+       "metin": "Kurumsal Başvuru: Bir tüzel kişiliğin çalışanları veya müşterileri veya üyeleri veya hissedarları adına yaptığı nitelikli elektronik sertifika başvurusunu,"
+      },
+      {
+       "bent_no": "ü",
+       "metin": "Nitelikli Elektronik Sertifika: Kanunun 9 uncu maddesinde sayılan nitelikleri haiz elektronik sertifikayı,"
+      },
+      {
+       "bent_no": "v",
+       "metin": "NVİGM: Türkiye Cumhuriyeti İçişleri Bakanlığı Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünü,"
+      },
+      {
+       "bent_no": "y",
+       "metin": "Özet değeri: 6/1/2005 tarihli ve 25692 sayılı Resmî Gazete’de yayımlanan Elektronik İmza ile İlgili Süreçlere ve Teknik Kriterlere İlişkin Tebliğin 6 ncı maddesinde yer alan özetleme algoritmalarından biri kullanılarak hesaplanan değeri,"
+      },
+      {
+       "bent_no": "z",
+       "metin": "Özetleme Algoritması: İmzalanacak elektronik verilerin sabit uzunlukta bir özetinin çıkarılmasında kullanılan algoritmayı, aa) Rol sertifikası: Rol doğrulamada kullanılan yetki sertifikasını, bb) Rol sunucusu: Rol doğrulamada kullanılan ve kimlik kartındaki alanlara erişen sunucuyu, cc) Sertifika Özet Değeri: Sertifikanın, özetleme algoritması ile elde edilen çıktısını, çç) Sertifika İlkeleri: ESHS’nin işleyişi ile ilgili genel kuralları içeren belgeyi, dd) Sertifika Uygulama Esasları: Sertifika ilkelerinde yer alan hususların nasıl uygulanacağını detaylı olarak anlatan belgeyi, ee) Sertifika Mali Sorumluluk Sigortası: ESHS’nin, Kanundan doğan yükümlülüklerini yerine getirmemesi sonucu doğacak zararların karşılanması amacıyla yaptırmakla yükümlü olduğu sigortayı, ff) Zaman Damgası İlkeleri: Zaman damgası ve hizmetleri ile ilgili genel kuralları içeren belgeyi, gg) Zaman Damgası Uygulama Esasları: Zaman damgası ilkelerinde yer alan hususların nasıl uygulanacağını detaylı olarak anlatan belgeyi ifade eder."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmelikte yer almayan tanımlar için Kanunda yer alan tanımlar geçerlidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m5",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İlkeler",
+   "tam_metin": "(1) Bu Yönetmeliğin uygulanmasında aşağıdaki temel ilkeler göz önüne alınır;\na) Objektif nedenler aksini gerektirmedikçe, niceliksel ve niteliksel devamlılık, güvenilirlik, ayrımcı olmama, düzenlilik, verimlilik, açıklık, şeffaflık ve kaynakların etkin kullanılması,\nb) Tüketici haklarının korunması,\nc) Hizmet kalitesinin sağlanması,\nd) Etkin ve sürdürülebilir rekabet ortamının sağlanması ve devamına yönelik uygulamaların teşvik edilmesi,\ne) Uluslararası standartların dikkate alınması,\nf) Elektronik imza kullanımının yaygınlaşması için yeni yatırımların ve uygulamaların özendirilmesi,\ng) Elektronik sertifika sahibinin, talep ettiği hizmet ya da ürünler dışında herhangi bir hizmeti ya da ürünü satın almak zorunda bırakılmaması,\nh) Bir hizmetin ya da ürünün diğer bir hizmetin ya da ürünün ücreti yoluyla desteklenmesinden veya karşılanmasından kaçınılması.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin uygulanmasında aşağıdaki temel ilkeler göz önüne alınır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Objektif nedenler aksini gerektirmedikçe, niceliksel ve niteliksel devamlılık, güvenilirlik, ayrımcı olmama, düzenlilik, verimlilik, açıklık, şeffaflık ve kaynakların etkin kullanılması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tüketici haklarının korunması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hizmet kalitesinin sağlanması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Etkin ve sürdürülebilir rekabet ortamının sağlanması ve devamına yönelik uygulamaların teşvik edilmesi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Uluslararası standartların dikkate alınması,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Elektronik imza kullanımının yaygınlaşması için yeni yatırımların ve uygulamaların özendirilmesi,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Elektronik sertifika sahibinin, talep ettiği hizmet ya da ürünler dışında herhangi bir hizmeti ya da ürünü satın almak zorunda bırakılmaması,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Bir hizmetin ya da ürünün diğer bir hizmetin ya da ürünün ücreti yoluyla desteklenmesinden veya karşılanmasından kaçınılması."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Bildirim Süreci",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Bildirimin Yapılması",
+   "tam_metin": "(1) Kamu kurum ve kuruluşları ile gerçek veya özel hukuk tüzel kişileri, ESHS olma talebini içeren dilekçeyi ve Ek-1’de yer alan bilgi ve belgeleri eksiksiz olarak Kuruma ibraz etmek suretiyle bildirimde bulunur. ESHS yapmış olduğu bildirimde, bildirim şartlarını sağladığını ayrıntılı bir biçimde gösterir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu kurum ve kuruluşları ile gerçek veya özel hukuk tüzel kişileri, ESHS olma talebini içeren dilekçeyi ve Ek-1’de yer alan bilgi ve belgeleri eksiksiz olarak Kuruma ibraz etmek suretiyle bildirimde bulunur. ESHS yapmış olduğu bildirimde, bildirim şartlarını sağladığını ayrıntılı bir biçimde gösterir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Bildirim Süreci",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Bildirimin İncelenmesi ve Sonuçları",
+   "tam_metin": "(1) Kurum, yapılan bildirimi derhal incelemeye alır ve incelemeyi iki (2) ay içinde sonuçlandırır. Bildirim şartlarını eksiksiz olarak yerine getiren ESHS, bildirim yaptığı tarihten iki (2) ay sonra faaliyete geçer.\n(2) Kurum, inceleme sonucunda bildirim şartlarından bir veya birkaçının eksikliğini veya yerine getirilmediğini tespit ederse, bu eksikliklerin giderilmesi için ESHS’ye bir (1) ayı geçmemek üzere bir süre verir. ESHS bu sürenin sonuna kadar faaliyette bulunamaz. ESHS, Kurum tarafından verilen süre içinde bildirim şartlarındaki eksiklikleri giderdiğini ispatlayan bilgi ve belgeleri Kuruma sunar. Bu şartları sağladığı Kurum tarafından tespit edilen ESHS, bildirim yaptığı tarihten itibaren iki (2) aylık sürenin tamamlanmış olması halinde faaliyete geçer. Kurum, vermiş olduğu sürenin sonuna kadar bildirim şartlarındaki eksiklikleri gidermeyen ESHS’nin ESHS olma vasfını kaybettiğine karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum, yapılan bildirimi derhal incelemeye alır ve incelemeyi iki (2) ay içinde sonuçlandırır. Bildirim şartlarını eksiksiz olarak yerine getiren ESHS, bildirim yaptığı tarihten iki (2) ay sonra faaliyete geçer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurum, inceleme sonucunda bildirim şartlarından bir veya birkaçının eksikliğini veya yerine getirilmediğini tespit ederse, bu eksikliklerin giderilmesi için ESHS’ye bir (1) ayı geçmemek üzere bir süre verir. ESHS bu sürenin sonuna kadar faaliyette bulunamaz. ESHS, Kurum tarafından verilen süre içinde bildirim şartlarındaki eksiklikleri giderdiğini ispatlayan bilgi ve belgeleri Kuruma sunar. Bu şartları sağladığı Kurum tarafından tespit edilen ESHS, bildirim yaptığı tarihten itibaren iki (2) aylık sürenin tamamlanmış olması halinde faaliyete geçer. Kurum, vermiş olduğu sürenin sonuna kadar bildirim şartlarındaki eksiklikleri gidermeyen ESHS’nin ESHS olma vasfını kaybettiğine karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Bildirim Süreci",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Bildirimdeki Değişiklikler",
+   "tam_metin": "(1) ESHS, faaliyete geçtikten sonra, yapmış olduğu bildirimde herhangi bir değişiklik meydana gelmesi halinde, bu değişiklikleri yedi\n(7) gün içinde Kuruma bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS, faaliyete geçtikten sonra, yapmış olduğu bildirimde herhangi bir değişiklik meydana gelmesi halinde, bu değişiklikleri yedi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "gün içinde Kuruma bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Nitelikli Elektronik Sertifika Başvurusu",
+   "tam_metin": "(1) ESHS, nitelikli elektronik sertifika vereceği kişilerin kimliğini; (Ek ibare:RG-15/10/2021-31629) kimlik kartı, nüfus cüzdanı, pasaport, sürücü belgesi gibi fotoğraflı ve geçerli resmi belgelere (Ek ibare:RG-15/10/2021-31629) veya elektronik ortamda Kimlik Doğrulama Yönetmeliği hükümlerine göre göre tespit eder. Nitelikli elektronik sertifika verilecek kişi kimlik tespiti esnasında bizzat hazır bulunur.\n(2) ESHS, nitelikli elektronik sertifika verilecek kişinin kimliğinin birinci fıkra hükümlerine göre önceden tespit edilmiş olduğu hallerde veya kurumsal başvurularda kimlik tespiti için bizzat hazır bulunma şartını aramayabilir. (Ek cümle:RG-15/10/2021-31629) Kimlik kartı ile 13/Ç maddesine ve elektronik ortamda Kimlik Doğrulama Yönetmeliği hükümlerine göre kişinin kimliğinin doğrulanması halinde bizzat hazır bulunma şartı aranmayabilir. Kurumsal başvuru sahibi, adına başvuruda bulunduğu kişilerin nitelikli elektronik sertifika taleplerini yazılı olarak belgelendirir. Nitelikli elektronik sertifika başvurusu sırasında sertifika verilecek kişiye ait kimliğin doğru ve güvenilir biçimde tespit edilmesinden ESHS sorumludur.\n(3) ESHS, nitelikli elektronik sertifika sahibinin diğer bir kişi adına hareket edebilme yetkisinin, mesleki veya diğer kişisel bilgilerinin sertifikada yer alması durumunda, bu bilgileri resmi belgelere dayanarak eksiksiz, doğru ve güvenilir biçimde tespit eder; sertifika verilecek kişiden, sertifika vermek için gerekli olan bilgiler hariç bilgi talep edemez. ESHS, bu bilgileri nitelikli elektronik sertifika sahibinin onayı olmaksızın üçüncü kişilere iletemez ve başka amaçlarla kullanamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS, nitelikli elektronik sertifika vereceği kişilerin kimliğini; (Ek ibare:RG-15/10/2021-31629) kimlik kartı, nüfus cüzdanı, pasaport, sürücü belgesi gibi fotoğraflı ve geçerli resmi belgelere (Ek ibare:RG-15/10/2021-31629) veya elektronik ortamda Kimlik Doğrulama Yönetmeliği hükümlerine göre göre tespit eder. Nitelikli elektronik sertifika verilecek kişi kimlik tespiti esnasında bizzat hazır bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ESHS, nitelikli elektronik sertifika verilecek kişinin kimliğinin birinci fıkra hükümlerine göre önceden tespit edilmiş olduğu hallerde veya kurumsal başvurularda kimlik tespiti için bizzat hazır bulunma şartını aramayabilir. (Ek cümle:RG-15/10/2021-31629) Kimlik kartı ile 13/Ç maddesine ve elektronik ortamda Kimlik Doğrulama Yönetmeliği hükümlerine göre kişinin kimliğinin doğrulanması halinde bizzat hazır bulunma şartı aranmayabilir. Kurumsal başvuru sahibi, adına başvuruda bulunduğu kişilerin nitelikli elektronik sertifika taleplerini yazılı olarak belgelendirir. Nitelikli elektronik sertifika başvurusu sırasında sertifika verilecek kişiye ait kimliğin doğru ve güvenilir biçimde tespit edilmesinden ESHS sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS, nitelikli elektronik sertifika sahibinin diğer bir kişi adına hareket edebilme yetkisinin, mesleki veya diğer kişisel bilgilerinin sertifikada yer alması durumunda, bu bilgileri resmi belgelere dayanarak eksiksiz, doğru ve güvenilir biçimde tespit eder; sertifika verilecek kişiden, sertifika vermek için gerekli olan bilgiler hariç bilgi talep edemez. ESHS, bu bilgileri nitelikli elektronik sertifika sahibinin onayı olmaksızın üçüncü kişilere iletemez ve başka amaçlarla kullanamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Nitelikli Elektronik Sertifikanın Oluşturulması",
+   "tam_metin": "(1) (Değişik:RG-04/02/2006-26070) ESHS, nitelikli elektronik sertifika başvurusundan sonra sertifikayı oluşturur ve sertifika sahibine teslim eder. Nitelikli elektronik sertifikanın geçerlilik süresi sözleşme ve/veya taahhütnameler ile belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-04/02/2006-26070) ESHS, nitelikli elektronik sertifika başvurusundan sonra sertifikayı oluşturur ve sertifika sahibine teslim eder. Nitelikli elektronik sertifikanın geçerlilik süresi sözleşme ve/veya taahhütnameler ile belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Nitelikli Elektronik Sertifikanın Yayımlanması",
+   "tam_metin": "(1) ESHS, sertifika sahibinin onayını almak kaydıyla nitelikli elektronik sertifikayı kamuya açık bir dizinde yayımlar. ESHS, dizin hizmetinin kesintisiz olarak verilmesini sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS, sertifika sahibinin onayını almak kaydıyla nitelikli elektronik sertifikayı kamuya açık bir dizinde yayımlar. ESHS, dizin hizmetinin kesintisiz olarak verilmesini sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Nitelikli Elektronik Sertifikanın Yenilenmesi",
+   "tam_metin": "(1) Nitelikli elektronik sertifika, geçerlilik süresinin sona ermesinden önce sertifika sahibinin veya sertifika sahibinin onayını almak koşuluyla kurumsal başvuru sahibinin talebi doğrultusunda ESHS tarafından yenilenebilir. ESHS nitelikli elektronik sertifikayı, sertifika sahibine ait bilgilerin geçerliliğini doğrulayarak yeniler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Nitelikli elektronik sertifika, geçerlilik süresinin sona ermesinden önce sertifika sahibinin veya sertifika sahibinin onayını almak koşuluyla kurumsal başvuru sahibinin talebi doğrultusunda ESHS tarafından yenilenebilir. ESHS nitelikli elektronik sertifikayı, sertifika sahibine ait bilgilerin geçerliliğini doğrulayarak yeniler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Nitelikli Elektronik Sertifikanın İptal Edilmesi",
+   "tam_metin": "(1) Nitelikli elektronik sertifikanın iptaline ilişkin talepler; ESHS, sertifika sahibi ve sözleşme ile belirlenen kişiler tarafından yapılabilir. ESHS; bu duruma ilişkin taleplerin yapılabilmesini, asgari olarak telefonla ve kesintisiz sağlar. ESHS nitelikli elektronik sertifika sahibini söz konusu durum hakkında bilgilendirir. Kurumsal başvurularda başvuru sahibi de bilgilendirilir.\n(2) İptal talebinin alınmasından sonra nitelikli elektronik sertifika derhal iptal edilir. İptal edilen nitelikli elektronik sertifika, geçerlilik süresi sonuna kadar iptal durum kayıtlarında yer alır. ESHS, nitelikli elektronik sertifikalara ilişkin iptal durum kaydını herhangi bir kimlik doğrulamasına gerek olmaksızın ücretsiz ve kesintisiz olarak kamu erişimine açık tutar. Kayıtların bir sonraki güncelleme zamanı söz konusu kayıtlarda açıkça gösterilir. ESHS, nitelikli elektronik sertifikayı geçmişe yönelik olarak iptal edemez.\n(3) ESHS’nin imza oluşturma verisinin çalınması, kaybolması, gizliliğinin veya güvenilirliğinin ortadan kalkması ya da sertifika ilkelerinin değişmesi gibi sertifika sahibinin kusurunun bulunmadığı durumların sonucunda nitelikli elektronik sertifikaların ESHS tarafından iptal edilmesi ve yenilenmesi halinde, yenileme işlemleri için hiçbir ücret talep edilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Nitelikli elektronik sertifikanın iptaline ilişkin talepler; ESHS, sertifika sahibi ve sözleşme ile belirlenen kişiler tarafından yapılabilir. ESHS; bu duruma ilişkin taleplerin yapılabilmesini, asgari olarak telefonla ve kesintisiz sağlar. ESHS nitelikli elektronik sertifika sahibini söz konusu durum hakkında bilgilendirir. Kurumsal başvurularda başvuru sahibi de bilgilendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İptal talebinin alınmasından sonra nitelikli elektronik sertifika derhal iptal edilir. İptal edilen nitelikli elektronik sertifika, geçerlilik süresi sonuna kadar iptal durum kayıtlarında yer alır. ESHS, nitelikli elektronik sertifikalara ilişkin iptal durum kaydını herhangi bir kimlik doğrulamasına gerek olmaksızın ücretsiz ve kesintisiz olarak kamu erişimine açık tutar. Kayıtların bir sonraki güncelleme zamanı söz konusu kayıtlarda açıkça gösterilir. ESHS, nitelikli elektronik sertifikayı geçmişe yönelik olarak iptal edemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS’nin imza oluşturma verisinin çalınması, kaybolması, gizliliğinin veya güvenilirliğinin ortadan kalkması ya da sertifika ilkelerinin değişmesi gibi sertifika sahibinin kusurunun bulunmadığı durumların sonucunda nitelikli elektronik sertifikaların ESHS tarafından iptal edilmesi ve yenilenmesi halinde, yenileme işlemleri için hiçbir ücret talep edilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13a",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13/A",
+   "madde_basligi": "Kimlik kartına nitelikli elektronik sertifika yüklenmesine ilişkin genel hususlar",
+   "tam_metin": "(1) (Ek:RG-15/10/2021-31629) ESHS, kimlik kartına uzaktan nitelikli elektronik sertifika ve benzer altyapıyı kullanan farklı elektronik sertifikalar yükleyebilir.\n(2) ESHS, kimlik kartına uzaktan nitelikli elektronik sertifika yükleme, yenileme ve iptal işlemlerini kendi rol ve güvenli iletişim sertifikalarını kullanarak KDHS üzerinden veya EKDS yönetmeliği ve EKDS standartlarına uygun olarak doğrudan KEC ile güvenli iletişim sağlayarak ve öze anahtarların cihazdan dışarı çıkmaması, veri sızıntısı olmaması için yazılımsal ve donanımsal gerekli tüm tedbirleri alarak/aldırarak yapabilir. Güvenli iletişim esnasında kullanılan tüm bileşenlerin (KDHS ve sistemleri, KEC cihazı ve sistemleri) Türkiye Cumhuriyeti sınırları içerisinde olması sağlanır.\n(3) ESHS internet sayfasından, başvuru sahibinin kimlik kartına nitelikli elektronik sertifika yüklenmesi talebinin ön başvurusunu alabilir. Bu başvurunun uygun bulunması halinde, başvuru sahibini nitelikli elektronik sertifika yükleme işleminin yapılacağı KEC’in olduğu yere yönlendirebilir.\n(4) Kimlik kartına nitelikli elektronik sertifika ve benzer altyapıyı kullanan farklı elektronik sertifikaların yüklenebilmesi için gerekli olan rol ve güvenli iletişim sertifikaları sadece Kanun kapsamında faaliyet gösteren ESHS’lere verilir.\n(5) Görevli ESHS tarafından rol ve güvenli iletişim sertifikaları KEC Standardı (TS 13585) ile belirlenen sürelere uygun üretilir.\n(6) Görevli ESHS, rol ve güvenli iletişim sertifikalarına ilişkin diğer ESHS’lerden ücret talep edemez.\n(7) ESHS, kimlik kartı vasıtasıyla kimlik doğrulayarak uzaktan gerçekleştirilen;\na) Nitelikli elektronik sertifika yükleme,\nb) Nitelikli elektronik sertifika yenileme,\nc) Nitelikli elektronik sertifika iptal işlemlerinin kesintisiz olarak yapılmasını sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/10/2021-31629) ESHS, kimlik kartına uzaktan nitelikli elektronik sertifika ve benzer altyapıyı kullanan farklı elektronik sertifikalar yükleyebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ESHS, kimlik kartına uzaktan nitelikli elektronik sertifika yükleme, yenileme ve iptal işlemlerini kendi rol ve güvenli iletişim sertifikalarını kullanarak KDHS üzerinden veya EKDS yönetmeliği ve EKDS standartlarına uygun olarak doğrudan KEC ile güvenli iletişim sağlayarak ve öze anahtarların cihazdan dışarı çıkmaması, veri sızıntısı olmaması için yazılımsal ve donanımsal gerekli tüm tedbirleri alarak/aldırarak yapabilir. Güvenli iletişim esnasında kullanılan tüm bileşenlerin (KDHS ve sistemleri, KEC cihazı ve sistemleri) Türkiye Cumhuriyeti sınırları içerisinde olması sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS internet sayfasından, başvuru sahibinin kimlik kartına nitelikli elektronik sertifika yüklenmesi talebinin ön başvurusunu alabilir. Bu başvurunun uygun bulunması halinde, başvuru sahibini nitelikli elektronik sertifika yükleme işleminin yapılacağı KEC’in olduğu yere yönlendirebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kimlik kartına nitelikli elektronik sertifika ve benzer altyapıyı kullanan farklı elektronik sertifikaların yüklenebilmesi için gerekli olan rol ve güvenli iletişim sertifikaları sadece Kanun kapsamında faaliyet gösteren ESHS’lere verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Görevli ESHS tarafından rol ve güvenli iletişim sertifikaları KEC Standardı (TS 13585) ile belirlenen sürelere uygun üretilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Görevli ESHS, rol ve güvenli iletişim sertifikalarına ilişkin diğer ESHS’lerden ücret talep edemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "ESHS, kimlik kartı vasıtasıyla kimlik doğrulayarak uzaktan gerçekleştirilen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Nitelikli elektronik sertifika yükleme,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Nitelikli elektronik sertifika yenileme,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Nitelikli elektronik sertifika iptal işlemlerinin kesintisiz olarak yapılmasını sağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13b",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13/B",
+   "madde_basligi": "ESHS’nin rol ve güvenli iletişim sertifikası",
+   "tam_metin": "(1) (Ek:RG-15/10/2021-31629) ESHS, rol ve güvenli iletişim sertifikası başvurusuna ilişkin aşağıdaki işlemleri yapar:\na) Rol sunucusu temin ve kurulumunu kendi bünyesinde TSE tarafından EKDS ile ilgili yayımlanan TS 13681 standardına uygun olarak gerçekleştirir.\nb) Rol sertifikası ve güvenli iletişim sertifikası için gerekli olan anahtar çiftlerini KEC standardında (TS 13585) belirlenen güvenli elektronik imza oluşturma aracında üretir.\nc) Rol Sertifikası ve Güvenli İletişim Sertifikası için üretmiş olduğu Sertifika İmzalama Talepleri (Certificate Signing Request - CSR) ve Ro Sunucusunun ilgili EKDS standartları ile EKDS Yönetmeliğine uygun olduğuna ilişkin yetkili kurum ve kuruluşlardan alınan belge ile birlikte Kuruma başvuruda bulunur, Kurumun onayını alır ve bu onayı NVİGM’ye iletir.\n(2) NVİGM, ESHS’nin başvurusunu inceler ve uygun bulunması halinde başvuruyu Görevli ESHS’ye iletir. Aksi durumda başvuru sahibi ESHS’y bilgi verir.\n(3) Görevli ESHS Rol ve Güvenli İletişim Sertifikalarını üretir ve güvenli bir şekilde başvuru sahibi ESHS’ye iletir.\n(4) ESHS Rol ve Güvenli İletişim Sertifikalarını kendi güvenli elektronik imza oluşturma aracına yükler.\n(5) Rol Sertifikası ve Güvenli İletişim Sertifikalarının yenilenmesi halinde bu maddenin birinci fıkrasının (c) bendi kapsamında istenen bilgi ve belgeler tekrar Kuruma sunulmaz. ESHS bu sertifikaların yenilenmesine ilişkin NVİGM’ye başvuruda bulunur ve başvuru NVİGM tarafından görevli ESHS’y iletilir. Görevli ESHS tarafından Rol ve Güvenli İletişim Sertifikaları yenilenir ve başvuru sahibi ESHS’ye iletir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/10/2021-31629) ESHS, rol ve güvenli iletişim sertifikası başvurusuna ilişkin aşağıdaki işlemleri yapar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Rol sunucusu temin ve kurulumunu kendi bünyesinde TSE tarafından EKDS ile ilgili yayımlanan TS 13681 standardına uygun olarak gerçekleştirir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rol sertifikası ve güvenli iletişim sertifikası için gerekli olan anahtar çiftlerini KEC standardında (TS 13585) belirlenen güvenli elektronik imza oluşturma aracında üretir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rol Sertifikası ve Güvenli İletişim Sertifikası için üretmiş olduğu Sertifika İmzalama Talepleri (Certificate Signing Request - CSR) ve Ro Sunucusunun ilgili EKDS standartları ile EKDS Yönetmeliğine uygun olduğuna ilişkin yetkili kurum ve kuruluşlardan alınan belge ile birlikte Kuruma başvuruda bulunur, Kurumun onayını alır ve bu onayı NVİGM’ye iletir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "NVİGM, ESHS’nin başvurusunu inceler ve uygun bulunması halinde başvuruyu Görevli ESHS’ye iletir. Aksi durumda başvuru sahibi ESHS’y bilgi verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Görevli ESHS Rol ve Güvenli İletişim Sertifikalarını üretir ve güvenli bir şekilde başvuru sahibi ESHS’ye iletir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "ESHS Rol ve Güvenli İletişim Sertifikalarını kendi güvenli elektronik imza oluşturma aracına yükler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Rol Sertifikası ve Güvenli İletişim Sertifikalarının yenilenmesi halinde bu maddenin birinci fıkrasının (c) bendi kapsamında istenen bilgi ve belgeler tekrar Kuruma sunulmaz. ESHS bu sertifikaların yenilenmesine ilişkin NVİGM’ye başvuruda bulunur ve başvuru NVİGM tarafından görevli ESHS’y iletilir. Görevli ESHS tarafından Rol ve Güvenli İletişim Sertifikaları yenilenir ve başvuru sahibi ESHS’ye iletir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13c",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13/C",
+   "madde_basligi": "Kimlik kartına nitelikli elektronik sertifika yüklenirken kullanılacak KEC",
+   "tam_metin": "(1) (Ek:RG-15/10/2021-31629) ESHS, kimlik kartına uzaktan nitelikli elektronik sertifika yüklemek, yenilemek ve iptal etmek amacıyla kullanılacak KEC’e ilişkin aşağıdaki bilgi ve belgeleri Kuruma iletir:\na) KEC üretici bilgileri,\nb) KEC’in kullanıldığı yer veya uygulama bilgisini,\nc) KEC’in, TSE tarafından yayınlanan KEC standartlarına uygunluğunun gösterir bilgi ve belgeyi,\nç) Güvenli elektronik imza oluşturma aracı olarak kullanılacak KEC’in ortak kriterler uygunluk belgesini,\nd) KEC’in ortak kriterlerden geçen KEC donanım yazılımının (firmware) veya ortak kriterlerden geçen KEC güncellenen donanım yazılımının özet değerini,\ne) Nitelikli elektronik sertifika yüklerken kullanılacak KEC’in donanım yazılımının özet değerinin, ortak kriterlerden geçen KEC donanım yazılımının özet değeri ile eşdeğer olmasının sağlanabilmesi için gerekli güvenlik tedbirlerini alacağına ilişkin taahhütnameyi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/10/2021-31629) ESHS, kimlik kartına uzaktan nitelikli elektronik sertifika yüklemek, yenilemek ve iptal etmek amacıyla kullanılacak KEC’e ilişkin aşağıdaki bilgi ve belgeleri Kuruma iletir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "KEC üretici bilgileri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "KEC’in kullanıldığı yer veya uygulama bilgisini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "KEC’in, TSE tarafından yayınlanan KEC standartlarına uygunluğunun gösterir bilgi ve belgeyi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Güvenli elektronik imza oluşturma aracı olarak kullanılacak KEC’in ortak kriterler uygunluk belgesini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "KEC’in ortak kriterlerden geçen KEC donanım yazılımının (firmware) veya ortak kriterlerden geçen KEC güncellenen donanım yazılımının özet değerini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Nitelikli elektronik sertifika yüklerken kullanılacak KEC’in donanım yazılımının özet değerinin, ortak kriterlerden geçen KEC donanım yazılımının özet değeri ile eşdeğer olmasının sağlanabilmesi için gerekli güvenlik tedbirlerini alacağına ilişkin taahhütnameyi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13ch",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13/Ç",
+   "madde_basligi": "Kimlik kartı vasıtasıyla nitelikli elektronik sertifika başvurusu",
+   "tam_metin": "(1) (Ek:RG-15/10/2021-31629) Kimlik kartı vasıtasıyla başvuru sahibinin kimlik doğrulama işlemi EKDS Yönetmeliğinin 30 uncu maddesinin birinci fıkrasının (h) bendine uygun olarak yapılır.\n(2) Kimlik doğrulama için TS 13679 standardına uygun olarak KDB ve KDBO üretilir. EKDS standardına uygun olarak KDB içerisinde asgari;\na) Kimliği doğrulanan kişinin Kimlik Kartı doğrulama sertifikası örneği,\nb) Doğrulamada kullanılan yöntem bilgisi,\nc) Doğrulama zaman bilgisi yer alır.\n(3) EKDS standardına uygun olarak KDBO içerisinde asgari;\na) Kimlik Doğrulama Bildiriminin Tekil Numarası,\nb) KEC Seri Numarası,\nc) KDB Doğrulama İsteğinin Özeti,\nç) Biyometrik Doğrulama Durumu yer alır.\n(4) Ayrıca KDBO’ya ek olarak;\na) KEC’in üretici firma bilgisi,\nb) KEC’in markası ve seri numarası,\nc) KEC’in donanım yazılımı bilgisi,\nç) KEC’in donanım yazılımının özet değeri,\nd) Görevli ESHS tarafından imzalanmış ve GEM bildirim imzalama açık anahtarını içeren sertifikası ilgili ESHS’ye iletilir.\n(5) ESHS, başvuru sahibinin Kimlik Kartı ve KEC kullanmak suretiyle Kimlik Doğrulama Yönetmeliğine uygun olarak başvuru belgesini PADES LTV formatında oluşturur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/10/2021-31629) Kimlik kartı vasıtasıyla başvuru sahibinin kimlik doğrulama işlemi EKDS Yönetmeliğinin 30 uncu maddesinin birinci fıkrasının (h) bendine uygun olarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kimlik doğrulama için TS 13679 standardına uygun olarak KDB ve KDBO üretilir. EKDS standardına uygun olarak KDB içerisinde asgari;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kimliği doğrulanan kişinin Kimlik Kartı doğrulama sertifikası örneği,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Doğrulamada kullanılan yöntem bilgisi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Doğrulama zaman bilgisi yer alır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "EKDS standardına uygun olarak KDBO içerisinde asgari;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kimlik Doğrulama Bildiriminin Tekil Numarası,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "KEC Seri Numarası,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "KDB Doğrulama İsteğinin Özeti,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Biyometrik Doğrulama Durumu yer alır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ayrıca KDBO’ya ek olarak;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "KEC’in üretici firma bilgisi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "KEC’in markası ve seri numarası,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "KEC’in donanım yazılımı bilgisi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "KEC’in donanım yazılımının özet değeri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Görevli ESHS tarafından imzalanmış ve GEM bildirim imzalama açık anahtarını içeren sertifikası ilgili ESHS’ye iletilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ESHS, başvuru sahibinin Kimlik Kartı ve KEC kullanmak suretiyle Kimlik Doğrulama Yönetmeliğine uygun olarak başvuru belgesini PADES LTV formatında oluşturur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13d",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13/D",
+   "madde_basligi": "Kimlik kartına nitelikli elektronik sertifika yüklenmesi",
+   "tam_metin": "(1) (Ek:RG-15/10/2021-31629) ESHS kimlik kartına uzaktan nitelikli elektronik sertifika yüklenebilmesi için öncelikle 13/Ç maddesine uygun olarak başvuru sahibinin kimliğini doğrular.\n(2) Kimlik kartında daha önceden yüklenmiş sertifika mevcut ise başvuru sahibi bu sertifikalara ilişkin KEC vasıtasıyla bilgilendirilir.\n(3) Kimlik kartında nitelikli elektronik sertifika yüklenebilecek bütün alanların dolu olması halinde, başvuru sahibi KEC vasıtasıyla bilgilendirilir ve yeni nitelikli elektronik sertifikanın kimlik kartına yüklenmesi için var olan sertifikalardan hangi sertifikanın üzerine yazılacağına ilişkin başvuru sahibinin onayı alınarak başvurunun yapıldığı ESHS’ye iletilir.\n(4) ESHS’ye başvuru sahibinin yeni sertifika talebi, KEC vasıtasıyla doğrudan ya da KDHS üzerinden iletilir. Bu talebin içerisinde aşağıdak bilgilerin yer alması sağlanır:\na) Kimlik doğrulama sonucunda üretilen ve başvuru sahibine ait olan KDB’nin KDBO,\nb) KEC’in donanım yazılımının özet değeri,\nc) Sertifika üretimi için başvuru sahibinin sertifika geçerlilik süresine ilişkin talep bilgisi,\nç) Başvuru sahibinin Kimlik Kartı doğrulama sertifikası örneği.\n(5) ESHS, gelen başvuru talebine ilişkin; talebin geldiği KEC’e ait bilgilerin, Kuruma bildirmiş olduğu bilgiler ile uyumlu olduğunu, KDBO’nun 13/Ç maddesinde belirtilen kriterlere uygun olduğunu ve EKDS Yönetmeliği kapsamında yetkili bir KDHS tarafından üretilmiş olduğunu kontrol eder.\n(6) ESHS, kendisine gelen başvuru sahibinin Kimlik Kartı doğrulama sertifikası örneği içerisinde yer alan bilgileri kullanarak nitelikli elektronik sertifikayı üretir, kendi güvenli iletişim sertifikası ve rol sertifikasını kullanarak KEC ile güvenli iletişim kurar, sertifikayı ve anahtarları doğrudan veya KDHS üzerinden KEC’e iletir.\n(7) ESHS’den gelen sertifika ve anahtarlar KEC vasıtasıyla güvenli bir şekilde kimlik kartına yüklenir.\n(8) Kimlik kartında önceden yüklenmiş elektronik sertifika olup olmadığı kontrol edilir. Yüklenecek nitelikli elektronik sertifika ilk sertifika ise başvuru sahibinin erişim verisini oluşturması sağlanır. Kimlik kartında yüklü başka elektronik sertifika bulunması halinde başvuru sahibine “kimlik kartındaki tüm sertifikalarda aynı erişim verisinin geçerli olacağı” bilgisi verilerek onayı alınır, isterse yeni erişim verisini oluşturması ve başvuru sahibi tarafından oluşturulan erişim verisinin kimlik kartına yazılması sağlanır.\n(9) Kimlik kartına yüklenen nitelikli elektronik sertifikaya ilişkin başvuru taahhütnamesi ve özet değeri KEC vasıtasıyla başvuru sahibine gösterilir ve kimlik kartına yüklenen yeni nitelikli elektronik sertifika ile imzalaması sağlanır. İmzalanan taahhütname başvuru sahibine iletilir. ESHS bu taahhütnamenin doğruluğunu ve geçerliliğini kontrol eder ve nitelikli elektronik sertifikanın imzalama işlemlerinde kullanılmasını sağlar. Taahhütnameye ilişkin doğrulamanın geçerli olmaması halinde ESHS tarafından sertifika sahibi bilgilendirilerek sertifika askıya alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/10/2021-31629) ESHS kimlik kartına uzaktan nitelikli elektronik sertifika yüklenebilmesi için öncelikle 13/Ç maddesine uygun olarak başvuru sahibinin kimliğini doğrular.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kimlik kartında daha önceden yüklenmiş sertifika mevcut ise başvuru sahibi bu sertifikalara ilişkin KEC vasıtasıyla bilgilendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kimlik kartında nitelikli elektronik sertifika yüklenebilecek bütün alanların dolu olması halinde, başvuru sahibi KEC vasıtasıyla bilgilendirilir ve yeni nitelikli elektronik sertifikanın kimlik kartına yüklenmesi için var olan sertifikalardan hangi sertifikanın üzerine yazılacağına ilişkin başvuru sahibinin onayı alınarak başvurunun yapıldığı ESHS’ye iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "ESHS’ye başvuru sahibinin yeni sertifika talebi, KEC vasıtasıyla doğrudan ya da KDHS üzerinden iletilir. Bu talebin içerisinde aşağıdak bilgilerin yer alması sağlanır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kimlik doğrulama sonucunda üretilen ve başvuru sahibine ait olan KDB’nin KDBO,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "KEC’in donanım yazılımının özet değeri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sertifika üretimi için başvuru sahibinin sertifika geçerlilik süresine ilişkin talep bilgisi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Başvuru sahibinin Kimlik Kartı doğrulama sertifikası örneği."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ESHS, gelen başvuru talebine ilişkin; talebin geldiği KEC’e ait bilgilerin, Kuruma bildirmiş olduğu bilgiler ile uyumlu olduğunu, KDBO’nun 13/Ç maddesinde belirtilen kriterlere uygun olduğunu ve EKDS Yönetmeliği kapsamında yetkili bir KDHS tarafından üretilmiş olduğunu kontrol eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "ESHS, kendisine gelen başvuru sahibinin Kimlik Kartı doğrulama sertifikası örneği içerisinde yer alan bilgileri kullanarak nitelikli elektronik sertifikayı üretir, kendi güvenli iletişim sertifikası ve rol sertifikasını kullanarak KEC ile güvenli iletişim kurar, sertifikayı ve anahtarları doğrudan veya KDHS üzerinden KEC’e iletir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "ESHS’den gelen sertifika ve anahtarlar KEC vasıtasıyla güvenli bir şekilde kimlik kartına yüklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Kimlik kartında önceden yüklenmiş elektronik sertifika olup olmadığı kontrol edilir. Yüklenecek nitelikli elektronik sertifika ilk sertifika ise başvuru sahibinin erişim verisini oluşturması sağlanır. Kimlik kartında yüklü başka elektronik sertifika bulunması halinde başvuru sahibine “kimlik kartındaki tüm sertifikalarda aynı erişim verisinin geçerli olacağı” bilgisi verilerek onayı alınır, isterse yeni erişim verisini oluşturması ve başvuru sahibi tarafından oluşturulan erişim verisinin kimlik kartına yazılması sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Kimlik kartına yüklenen nitelikli elektronik sertifikaya ilişkin başvuru taahhütnamesi ve özet değeri KEC vasıtasıyla başvuru sahibine gösterilir ve kimlik kartına yüklenen yeni nitelikli elektronik sertifika ile imzalaması sağlanır. İmzalanan taahhütname başvuru sahibine iletilir. ESHS bu taahhütnamenin doğruluğunu ve geçerliliğini kontrol eder ve nitelikli elektronik sertifikanın imzalama işlemlerinde kullanılmasını sağlar. Taahhütnameye ilişkin doğrulamanın geçerli olmaması halinde ESHS tarafından sertifika sahibi bilgilendirilerek sertifika askıya alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13e",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13/E",
+   "madde_basligi": "Kimlik kartındaki nitelikli elektronik sertifikanın yenilenmesi",
+   "tam_metin": "(1) (Ek:RG-15/10/2021-31629) ESHS, sertifika sahibinin uzaktan nitelikli elektronik sertifika yenileme talebine ilişkin kimlik doğrulama işlemini 13/Ç maddesine uygun olarak gerçekleştirir.\n(2) Kimlik kartındaki sertifikalar, sertifika sahibine KEC vasıtasıyla gösterilir, sertifika sahibinin yenilemek istediği nitelikli elektronik sertifikayı seçmesi sağlanır ve başvuru sahibinin nitelikli elektronik sertifika yenileme talebi doğrudan veya KDHS üzerinden ESHS’ye iletilir. Bu talebin içerisinde;\na) Kimlik doğrulama sonucunda üretilen ve yenileme talebinde bulunan sertifika sahibine ait KDB’ye ait KDBO’nun,\nb) KEC’in donanım yazılımının özet değerinin,\nc) Sertifika yenilenmesi için başvuru sahibinin sertifika geçerlilik süresine ilişkin talep bilgisinin,\nç) Sertifika sahibinin Kimlik Kartı doğrulama sertifikası örneğinin yer alması sağlanır.\n(3) ESHS öncelikle gelen nitelikli elektronik sertifika yenileme talebindeki sertifikanın kendisine ait olup olmadığını kontrol eder. Sertifika kendisine ait değilse başvuru sahibinin nitelikli elektronik sertifika yenileme talebini reddeder. Sertifika kendisine ait ise ESHS gelen yenileme talebine ilişkin olarak, talebin geldiği KEC’e ait bilgilerin Kuruma bildirmiş olduğu bilgiler ile uyumlu olduğunu, KDB’nin 13/Ç maddesinde belirtilen kriterlere uygun olduğunu ve EKDS Yönetmeliği kapsamında yetkili bir KDHS tarafından üretilmiş olduğunu kontrol eder.\n(4) ESHS, sertifika sahibinin Kimlik Kartı doğrulama sertifikası örneği içerisinde yer alan bilgileri kullanarak nitelikli elektronik sertifikayı yeniler. Kendi güvenli iletişim sertifikası ve rol sertifikasını kullanarak KEC ile güvenli iletişim kurar. Sertifikayı ve anahtarları doğrudan veya KDHS üzerinden güvenli bir şekilde KEC’e iletir. ESHS’den gelen sertifika KEC vasıtasıyla güvenli bir şekilde kimlik kartına yüklenir.\n(5) Kimlik kartında önceden yüklenmiş elektronik sertifika olup olmadığı kontrol edilir. Kimlik kartında yüklü başka elektronik sertifika mevcutsa sertifika sahibine “kimlik kartındaki tüm sertifikalarda aynı erişim verisinin geçerli olacağı” bilgisi verilir. Başvuru sahibi isterse yeni erişim verisini oluşturması ve başvuru sahibi tarafından oluşturulan yeni erişim verisinin kimlik kartına yazılması sağlanır.\n(6) Kimlik kartında yenilenen nitelikli elektronik sertifikaya ilişkin başvuru taahhütnamesi ve özet değeri KEC vasıtasıyla başvuru sahibine gösterilir ve kimlik kartında yenilenen nitelikli elektronik sertifika ile imzalaması sağlanır. İmzalanan taahhütname başvuru sahibine iletilir. ESHS bu taahhütnamenin doğruluğunu ve geçerliliğini kontrol eder ve nitelikli elektronik sertifikanın imzalama işlemlerinde kullanılmasını sağlar. Taahhütnameye ilişkin doğrulamanın geçerli olmaması halinde ESHS tarafından sertifika sahibi bilgilendirilerek sertifika askıya alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/10/2021-31629) ESHS, sertifika sahibinin uzaktan nitelikli elektronik sertifika yenileme talebine ilişkin kimlik doğrulama işlemini 13/Ç maddesine uygun olarak gerçekleştirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kimlik kartındaki sertifikalar, sertifika sahibine KEC vasıtasıyla gösterilir, sertifika sahibinin yenilemek istediği nitelikli elektronik sertifikayı seçmesi sağlanır ve başvuru sahibinin nitelikli elektronik sertifika yenileme talebi doğrudan veya KDHS üzerinden ESHS’ye iletilir. Bu talebin içerisinde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kimlik doğrulama sonucunda üretilen ve yenileme talebinde bulunan sertifika sahibine ait KDB’ye ait KDBO’nun,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "KEC’in donanım yazılımının özet değerinin,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sertifika yenilenmesi için başvuru sahibinin sertifika geçerlilik süresine ilişkin talep bilgisinin,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sertifika sahibinin Kimlik Kartı doğrulama sertifikası örneğinin yer alması sağlanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS öncelikle gelen nitelikli elektronik sertifika yenileme talebindeki sertifikanın kendisine ait olup olmadığını kontrol eder. Sertifika kendisine ait değilse başvuru sahibinin nitelikli elektronik sertifika yenileme talebini reddeder. Sertifika kendisine ait ise ESHS gelen yenileme talebine ilişkin olarak, talebin geldiği KEC’e ait bilgilerin Kuruma bildirmiş olduğu bilgiler ile uyumlu olduğunu, KDB’nin 13/Ç maddesinde belirtilen kriterlere uygun olduğunu ve EKDS Yönetmeliği kapsamında yetkili bir KDHS tarafından üretilmiş olduğunu kontrol eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "ESHS, sertifika sahibinin Kimlik Kartı doğrulama sertifikası örneği içerisinde yer alan bilgileri kullanarak nitelikli elektronik sertifikayı yeniler. Kendi güvenli iletişim sertifikası ve rol sertifikasını kullanarak KEC ile güvenli iletişim kurar. Sertifikayı ve anahtarları doğrudan veya KDHS üzerinden güvenli bir şekilde KEC’e iletir. ESHS’den gelen sertifika KEC vasıtasıyla güvenli bir şekilde kimlik kartına yüklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kimlik kartında önceden yüklenmiş elektronik sertifika olup olmadığı kontrol edilir. Kimlik kartında yüklü başka elektronik sertifika mevcutsa sertifika sahibine “kimlik kartındaki tüm sertifikalarda aynı erişim verisinin geçerli olacağı” bilgisi verilir. Başvuru sahibi isterse yeni erişim verisini oluşturması ve başvuru sahibi tarafından oluşturulan yeni erişim verisinin kimlik kartına yazılması sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kimlik kartında yenilenen nitelikli elektronik sertifikaya ilişkin başvuru taahhütnamesi ve özet değeri KEC vasıtasıyla başvuru sahibine gösterilir ve kimlik kartında yenilenen nitelikli elektronik sertifika ile imzalaması sağlanır. İmzalanan taahhütname başvuru sahibine iletilir. ESHS bu taahhütnamenin doğruluğunu ve geçerliliğini kontrol eder ve nitelikli elektronik sertifikanın imzalama işlemlerinde kullanılmasını sağlar. Taahhütnameye ilişkin doğrulamanın geçerli olmaması halinde ESHS tarafından sertifika sahibi bilgilendirilerek sertifika askıya alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m13f",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sertifikasyon Süreci, Kimlik Kartına Nitelikli Elektronik Sertifika Yüklenmesi, Yenilenmesi ve İptali (1)",
+   "madde_no": "Madde 13/F",
+   "madde_basligi": "Kimlik kartındaki nitelikli elektronik sertifikanın iptal edilmesi",
+   "tam_metin": "(1) (Ek:RG-15/10/2021-31629) Sertifika sahibi tarafından kimlik kartındaki nitelikli elektronik sertifikanın iptal talepleri aşağıda belirlenen usullerden birisi ile yapılabilir:\na) 13 üncü maddenin birinci fıkrasında yer alan yöntemlerden birisiyle,\nb) KEC vasıtasıyla.\n(2) Kimlik kartındaki nitelikli elektronik sertifikanın iptalinin uzaktan KEC vasıtasıyla gerçekleştirilmesi halinde sertifika sahibinin nitelikli elektronik sertifika iptal talebine ilişkin kimlik doğrulama işlemi ESHS tarafından 13/Ç maddesine uygun olarak gerçekleştirilir.\n(3) Kimlik kartındaki sertifikalar, sertifika sahibine KEC vasıtasıyla gösterilir, sertifika sahibinin iptal etmek istediği nitelikli elektronik sertifikayı seçmesi sağlanır ve başvuru sahibinin nitelikli elektronik sertifikanın iptaline ilişkin talebi doğrudan veya KDHS üzerinden ESHS’ye iletilir. Bu talebin içerisinde;\na) Kimlik doğrulama sonucunda üretilen ve iptal talebinde bulunan sertifika sahibine ait KDB’ye ait KDBO’nun,\nb) KEC’in donanım yazılımının özet değerinin,\nc) İptal edilecek sertifikanın yer alması sağlanır.\n(4) ESHS öncelikle gelen iptal talebindeki nitelikli elektronik sertifikanın kendisine ait olup olmadığını kontrol eder. Nitelikli elektronik sertifika kendisine ait değilse başvuru sahibinin iptal talebini reddeder. Nitelikli elektronik sertifika kendisine ait ise gelen iptal talebini derhal işleme alır ve bu talebe ilişkin olarak, talebin geldiği KEC’e ait bilgilerin Kuruma bildirmiş olduğu bilgiler ile uyumlu olduğunu, KDBO’nun 13/Ç maddesinde belirtilen kriterlere uygun olduğunu ve EKDS Yönetmeliği kapsamında yetkili bir KDHS tarafından üretilmiş olduğunu kontrol ettikten sonra nitelikli elektronik sertifikayı iptal eder.\n(5) ESHS kendi güvenli iletişim sertifikası ve rol sertifikasını kullanarak KEC ile doğrudan veya KDHS üzerinden güvenli iletişim kurar ve KEC vasıtasıyla kimlik kartından nitelikli elektronik sertifikanın ve anahtarın silinmesini sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-15/10/2021-31629) Sertifika sahibi tarafından kimlik kartındaki nitelikli elektronik sertifikanın iptal talepleri aşağıda belirlenen usullerden birisi ile yapılabilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "13 üncü maddenin birinci fıkrasında yer alan yöntemlerden birisiyle,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "KEC vasıtasıyla."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kimlik kartındaki nitelikli elektronik sertifikanın iptalinin uzaktan KEC vasıtasıyla gerçekleştirilmesi halinde sertifika sahibinin nitelikli elektronik sertifika iptal talebine ilişkin kimlik doğrulama işlemi ESHS tarafından 13/Ç maddesine uygun olarak gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kimlik kartındaki sertifikalar, sertifika sahibine KEC vasıtasıyla gösterilir, sertifika sahibinin iptal etmek istediği nitelikli elektronik sertifikayı seçmesi sağlanır ve başvuru sahibinin nitelikli elektronik sertifikanın iptaline ilişkin talebi doğrudan veya KDHS üzerinden ESHS’ye iletilir. Bu talebin içerisinde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kimlik doğrulama sonucunda üretilen ve iptal talebinde bulunan sertifika sahibine ait KDB’ye ait KDBO’nun,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "KEC’in donanım yazılımının özet değerinin,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İptal edilecek sertifikanın yer alması sağlanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "ESHS öncelikle gelen iptal talebindeki nitelikli elektronik sertifikanın kendisine ait olup olmadığını kontrol eder. Nitelikli elektronik sertifika kendisine ait değilse başvuru sahibinin iptal talebini reddeder. Nitelikli elektronik sertifika kendisine ait ise gelen iptal talebini derhal işleme alır ve bu talebe ilişkin olarak, talebin geldiği KEC’e ait bilgilerin Kuruma bildirmiş olduğu bilgiler ile uyumlu olduğunu, KDBO’nun 13/Ç maddesinde belirtilen kriterlere uygun olduğunu ve EKDS Yönetmeliği kapsamında yetkili bir KDHS tarafından üretilmiş olduğunu kontrol ettikten sonra nitelikli elektronik sertifikayı iptal eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "ESHS kendi güvenli iletişim sertifikası ve rol sertifikasını kullanarak KEC ile doğrudan veya KDHS üzerinden güvenli iletişim kurar ve KEC vasıtasıyla kimlik kartından nitelikli elektronik sertifikanın ve anahtarın silinmesini sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Yükümlülükler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "ESHS’nin Yükümlülükleri",
+   "tam_metin": "(1) ESHS; nitelikli elektronik sertifika verilecek kişiyi nitelikli elektronik sertifika vermeden önce asgari olarak;\na) Kanunda öngörülen sınırlamalar saklı kalmak üzere, güvenli elektronik imzanın elle atılan imza ile eşdeğer olduğuna,\nb) İmza oluşturma verisini ve aracını başkasına kullandırmamasına,\nc) Nitelikli elektronik sertifikanın kullanımı ile ilgili usul ve sınırlamaların kapsamına,\nd) Nitelikli elektronik sertifikanın iptal durumuna,\ne) Nitelikli elektronik sertifika sahibi ile arasında çıkacak uyuşmazlıklarda başvurulabilecek alternatif uyuşmazlık çözüm yollarına,\nf) (Değişik:RG-04/02/2006-26070) Sözleşmenin ve/veya taahhütnamelerin hüküm ve şartlarında meydana gelecek değişikliklere, ilişkin yazılı olarak bilgilendirir.\n(2) ESHS;\na) Geçerlilik süresi sona eren nitelikli elektronik sertifikaları,\nb) Nitelikli elektronik sertifika başvurusunda talep edilen bilgi, belge ve elektronik verileri,\nc) Sertifika ilkelerini ve sertifika uygulama esaslarını,\nd) Zaman damgası ilkelerini ve zaman damgası uygulama esaslarını,\ne) Geçerlilik süresinin sona ermesinden itibaren kendi sertifikasını,\nf) Nitelikli elektronik sertifika yönetimine ilişkin tüm işlemlere, bu işlemlerin yapıldığı zamana ve işlemleri yapan kişiye veya kişilere ait bilgileri içeren kaydı,\ng) (Ek:RG-15/10/2021-31629) Kimlik kartı vasıtasıyla uzaktan nitelikli elektronik sertifika yönetimine ilişkin tüm işlemlere, bu işlemlerin yapıldığı zamana işlemleri yapan kişi veya kişilere ait bilgileri içeren kaydı güvenliğini, gizliliğini, bütünlüğünü sağlayarak en az yirmi (20) yıl süreyle saklar.\n(3) ESHS;\na) Sertifika uygulama esaslarının sertifika sahibini veya üçüncü kişileri ilgilendiren bölümlerini ve sertifika ilkelerini internet sayfasında yayımlamakla, b)Nitelikli elektronik sertifika, zaman damgası ve elektronik imza ile ilgili hizmetlere ait ücretleri, bunları uygulamaya koyduktan sonra en geç onbeş (15) gün içinde Kuruma bildirmekle,\nc) Sertifika mali sorumluluk sigortası yaptırmakla,\nd) Nitelikli elektronik sertifika sahibine imza oluşturma aracı vermesi durumunda, bu aracın güvenli imza oluşturma aracı olmasını sağlamakla, yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS; nitelikli elektronik sertifika verilecek kişiyi nitelikli elektronik sertifika vermeden önce asgari olarak;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kanunda öngörülen sınırlamalar saklı kalmak üzere, güvenli elektronik imzanın elle atılan imza ile eşdeğer olduğuna,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İmza oluşturma verisini ve aracını başkasına kullandırmamasına,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Nitelikli elektronik sertifikanın kullanımı ile ilgili usul ve sınırlamaların kapsamına,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Nitelikli elektronik sertifikanın iptal durumuna,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Nitelikli elektronik sertifika sahibi ile arasında çıkacak uyuşmazlıklarda başvurulabilecek alternatif uyuşmazlık çözüm yollarına,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "(Değişik:RG-04/02/2006-26070) Sözleşmenin ve/veya taahhütnamelerin hüküm ve şartlarında meydana gelecek değişikliklere, ilişkin yazılı olarak bilgilendirir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ESHS;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Geçerlilik süresi sona eren nitelikli elektronik sertifikaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Nitelikli elektronik sertifika başvurusunda talep edilen bilgi, belge ve elektronik verileri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sertifika ilkelerini ve sertifika uygulama esaslarını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Zaman damgası ilkelerini ve zaman damgası uygulama esaslarını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Geçerlilik süresinin sona ermesinden itibaren kendi sertifikasını,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Nitelikli elektronik sertifika yönetimine ilişkin tüm işlemlere, bu işlemlerin yapıldığı zamana ve işlemleri yapan kişiye veya kişilere ait bilgileri içeren kaydı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "(Ek:RG-15/10/2021-31629) Kimlik kartı vasıtasıyla uzaktan nitelikli elektronik sertifika yönetimine ilişkin tüm işlemlere, bu işlemlerin yapıldığı zamana işlemleri yapan kişi veya kişilere ait bilgileri içeren kaydı güvenliğini, gizliliğini, bütünlüğünü sağlayarak en az yirmi (20) yıl süreyle saklar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sertifika uygulama esaslarının sertifika sahibini veya üçüncü kişileri ilgilendiren bölümlerini ve sertifika ilkelerini internet sayfasında yayımlamakla, b)Nitelikli elektronik sertifika, zaman damgası ve elektronik imza ile ilgili hizmetlere ait ücretleri, bunları uygulamaya koyduktan sonra en geç onbeş (15) gün içinde Kuruma bildirmekle,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sertifika mali sorumluluk sigortası yaptırmakla,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Nitelikli elektronik sertifika sahibine imza oluşturma aracı vermesi durumunda, bu aracın güvenli imza oluşturma aracı olmasını sağlamakla, yükümlüdür."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Yükümlülükler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Nitelikli Elektronik Sertifika Sahibinin Yükümlülükleri",
+   "tam_metin": "(1) Â– Nitelikli elektronik sertifika sahibi;\na) Nitelikli elektronik sertifika almak için gerekli tüm bilgi ve belgeleri eksiksiz ve doğru olarak sağlamakla, b)ESHS’ye vermiş olduğu bilgilerde değişiklik meydana gelmesi halinde ESHS’yi derhal bilgilendirmekle,\nc) İmza oluşturma verisini kendisi üretmesi durumunda Elektronik İmza ile İlgili Süreçlere ve Teknik Kriterlere İlişkin Tebliğ ile belirlenen algoritmaları ve parametreleri kullanmakla,\nd) İmza oluşturma ve doğrulama verilerini sadece elektronik imza oluşturma ve doğrulama amaçlı olarak ve nitelikli elektronik sertifikanın içerdiği kullanıma ve maddi kapsama ilişkin sınırlamalar dahilinde kullanmakla,\ne) İmza oluşturma verisini başkalarına kullandırmamakla ve bu konuda gerekli tedbirleri almakla,\nf) İmza oluşturma verisinin gizliliğinden veya güvenliğinden şüphe etmesi durumunda ESHS’yi derhal bilgilendirmekle,\ng) Güvenli elektronik imza oluşturma aracını kullanmakla,\nh) İmza oluşturma ve doğrulama verilerinin ESHS’ye ait olmayan yerlerde ve araçlarla üretilmesi durumunda gerekli güvenliği sağlamakla, i)İmza oluşturma aracının veya erişim verisinin kaybolması, çalınması, güvenilirliğinden şüphe edilmesi durumunda ESHS’yi derhal bilgilendirmekle, yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Â– Nitelikli elektronik sertifika sahibi;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Nitelikli elektronik sertifika almak için gerekli tüm bilgi ve belgeleri eksiksiz ve doğru olarak sağlamakla, b)ESHS’ye vermiş olduğu bilgilerde değişiklik meydana gelmesi halinde ESHS’yi derhal bilgilendirmekle,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İmza oluşturma verisini kendisi üretmesi durumunda Elektronik İmza ile İlgili Süreçlere ve Teknik Kriterlere İlişkin Tebliğ ile belirlenen algoritmaları ve parametreleri kullanmakla,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İmza oluşturma ve doğrulama verilerini sadece elektronik imza oluşturma ve doğrulama amaçlı olarak ve nitelikli elektronik sertifikanın içerdiği kullanıma ve maddi kapsama ilişkin sınırlamalar dahilinde kullanmakla,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İmza oluşturma verisini başkalarına kullandırmamakla ve bu konuda gerekli tedbirleri almakla,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İmza oluşturma verisinin gizliliğinden veya güvenliğinden şüphe etmesi durumunda ESHS’yi derhal bilgilendirmekle,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Güvenli elektronik imza oluşturma aracını kullanmakla,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İmza oluşturma ve doğrulama verilerinin ESHS’ye ait olmayan yerlerde ve araçlarla üretilmesi durumunda gerekli güvenliği sağlamakla, i)İmza oluşturma aracının veya erişim verisinin kaybolması, çalınması, güvenilirliğinden şüphe edilmesi durumunda ESHS’yi derhal bilgilendirmekle, yükümlüdür."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Yükümlülükler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Üçüncü Kişilerin Yükümlülükleri",
+   "tam_metin": "(1) Üçüncü kişiler;\na) Sertifikanın “nitelikli elektronik sertifika” olup olmadığını kontrol etmekle,\nb) Nitelikli elektronik sertifikanın iptal ve geçerlilik durumunu kontrol etmekle veya güvenli elektronik imza doğrulama aracı kullanmakla,\nc) Nitelikli elektronik sertifikanın kullanımına yönelik herhangi bir kısıtlamanın olup olmadığını kontrol etmekle, yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üçüncü kişiler;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sertifikanın “nitelikli elektronik sertifika” olup olmadığını kontrol etmekle,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Nitelikli elektronik sertifikanın iptal ve geçerlilik durumunu kontrol etmekle veya güvenli elektronik imza doğrulama aracı kullanmakla,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Nitelikli elektronik sertifikanın kullanımına yönelik herhangi bir kısıtlamanın olup olmadığını kontrol etmekle, yükümlüdür."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Yükümlülükler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Kurumun Yükümlülükleri",
+   "tam_metin": "(1) Kurum, ESHS’lerin bildirim sürecine ve faaliyet durumuna ilişkin bilgileri internet sayfasında yayımlar.\n(2) Kurum, elektronik imzaya ilişkin yaptığı çalışmalarla ve sektörün durumuyla ilgili yıllık durum raporu hazırlar ve internet sayfasında yayımlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum, ESHS’lerin bildirim sürecine ve faaliyet durumuna ilişkin bilgileri internet sayfasında yayımlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurum, elektronik imzaya ilişkin yaptığı çalışmalarla ve sektörün durumuyla ilgili yıllık durum raporu hazırlar ve internet sayfasında yayımlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m18",
+   "bolum": "BEŞİNCİ BÖLÜM - Teknik Hususlar ve Güvenlik",
+   "madde_no": "Madde 18",
+   "madde_basligi": "İmza Oluşturma ve Doğrulama Verileri",
+   "tam_metin": "(1) ESHS, kendi imza oluşturma ve doğrulama verileri ile sertifikasını Türkiye Cumhuriyeti sınırları içerisinde oluşturur ve imza oluşturma verisini hiçbir şekilde bu sınırların dışına çıkaramaz.\n(2) ESHS’ye ait imza oluşturma ve doğrulama verilerinin geçerlilik süresi on (10) yılı aşamaz.\n(3) ESHS, faaliyete geçmesini müteakip yedi (7) gün içinde; sertifikasının sertifika özet değerini ve özetleme algoritmasını kendi internet sayfasında yayımlar, ulusal yayın yapan en yüksek tirajlı üç (3) gazetede ilan vermek suretiyle kamuoyuna duyurur ve gazete ilanlarının bir örneğini Kuruma iletir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS, kendi imza oluşturma ve doğrulama verileri ile sertifikasını Türkiye Cumhuriyeti sınırları içerisinde oluşturur ve imza oluşturma verisini hiçbir şekilde bu sınırların dışına çıkaramaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ESHS’ye ait imza oluşturma ve doğrulama verilerinin geçerlilik süresi on (10) yılı aşamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS, faaliyete geçmesini müteakip yedi (7) gün içinde; sertifikasının sertifika özet değerini ve özetleme algoritmasını kendi internet sayfasında yayımlar, ulusal yayın yapan en yüksek tirajlı üç (3) gazetede ilan vermek suretiyle kamuoyuna duyurur ve gazete ilanlarının bir örneğini Kuruma iletir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m19",
+   "bolum": "BEŞİNCİ BÖLÜM - Teknik Hususlar ve Güvenlik",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Güvenlik Kriterleri",
+   "tam_metin": "(1) ESHS özel hukuk tüzel kişisi ise, kurucu ortakları, tüzel kişiliği temsile yetkili yöneticileri ve istihdam ettiği veya ettirdiği personeli; gerçek kişi ise kendisi, temsile yetkili yöneticileri ve istihdam ettirdiği personeli taksirli suçlar hariç olmak üzere, affa uğramış olsalar bile ağır hapis veya altı (6) aydan fazla hapis yahut basit veya nitelikli zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtekarlık, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı suçlar ile istimal ve istihlak kaçakçılığı dışında kalan kaçakçılık suçları, resmi ihale ve alım satımlara fesat karıştırma, kara para aklama veya devlet sırlarını açığa vurma, vergi kaçakçılığı ya da iştirak veya bilişim alanındaki suçlar nedeniyle hüküm giymemiş olmalıdır.\n(2) ESHS; bilgi güvenliği, elektronik imza teknolojileri ve veri tabanı yönetimi alanlarında yeteri kadar teknik personel istihdam eder veya ettirir. Teknik personel, konusunda yeterli mesleki deneyime sahip ya da ilgili alanlarda eğitim almış olmalıdır. ESHS organizasyon şemasında istihdam ettiği veya ettirdiği tüm personelinin görev tanımını ve dağılımını belirler.\n(3) ESHS; güvenli sistem ve cihazlar kullanır, bu sistem ve cihazlar ile bunların bulunduğu bina veya alanın korunmasını sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS özel hukuk tüzel kişisi ise, kurucu ortakları, tüzel kişiliği temsile yetkili yöneticileri ve istihdam ettiği veya ettirdiği personeli; gerçek kişi ise kendisi, temsile yetkili yöneticileri ve istihdam ettirdiği personeli taksirli suçlar hariç olmak üzere, affa uğramış olsalar bile ağır hapis veya altı (6) aydan fazla hapis yahut basit veya nitelikli zimmet, irtikap, rüşvet, hırsızlık, dolandırıcılık, sahtekarlık, inancı kötüye kullanma, dolanlı iflas gibi yüz kızartıcı suçlar ile istimal ve istihlak kaçakçılığı dışında kalan kaçakçılık suçları, resmi ihale ve alım satımlara fesat karıştırma, kara para aklama veya devlet sırlarını açığa vurma, vergi kaçakçılığı ya da iştirak veya bilişim alanındaki suçlar nedeniyle hüküm giymemiş olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ESHS; bilgi güvenliği, elektronik imza teknolojileri ve veri tabanı yönetimi alanlarında yeteri kadar teknik personel istihdam eder veya ettirir. Teknik personel, konusunda yeterli mesleki deneyime sahip ya da ilgili alanlarda eğitim almış olmalıdır. ESHS organizasyon şemasında istihdam ettiği veya ettirdiği tüm personelinin görev tanımını ve dağılımını belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS; güvenli sistem ve cihazlar kullanır, bu sistem ve cihazlar ile bunların bulunduğu bina veya alanın korunmasını sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m20",
+   "bolum": "ALTINCI BÖLÜM - Mali Hususlar",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Nitelikli Elektronik Sertifika, Zaman Damgası ve İlgili Hizmetlerin Ücretleri",
+   "tam_metin": "(1) Nitelikli elektronik sertifika, zaman damgası ve ilgili hizmetlere ait ESHS’lerin uymakla yükümlü olduğu ücretlerin alt ve üst sınırlarının belirlenmesine ilişkin usul ve esaslar Kurum tarafından tespit edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Nitelikli elektronik sertifika, zaman damgası ve ilgili hizmetlere ait ESHS’lerin uymakla yükümlü olduğu ücretlerin alt ve üst sınırlarının belirlenmesine ilişkin usul ve esaslar Kurum tarafından tespit edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m21",
+   "bolum": "ALTINCI BÖLÜM - Mali Hususlar",
+   "madde_no": "Madde 21",
+   "madde_basligi": "İdari Ücret",
+   "tam_metin": "(1) (Değişik:RG-17/10/2006-26322) Kurum ESHS’den bir önceki yıla ait nitelikli elektronik sertifika, zaman damgası ve elektronik imzalarla ilgili hizmetlerin net satışlarının binde dördü ( % 0,4) kadar idari ücret alır. ESHS, bu ücretin tespit edilebilmesini teminen sunmuş olduğu hizmetler ile bu hizmetlere ilişkin hesapları ayrıştırır. İdari ücretin tamamı Nisan ayının son iş gününe kadar Kuruma ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-17/10/2006-26322) Kurum ESHS’den bir önceki yıla ait nitelikli elektronik sertifika, zaman damgası ve elektronik imzalarla ilgili hizmetlerin net satışlarının binde dördü ( % 0,4) kadar idari ücret alır. ESHS, bu ücretin tespit edilebilmesini teminen sunmuş olduğu hizmetler ile bu hizmetlere ilişkin hesapları ayrıştırır. İdari ücretin tamamı Nisan ayının son iş gününe kadar Kuruma ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m22",
+   "bolum": "YEDİNCİ BÖLÜM - Denetim Usul ve Esasları",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Denetim Usul ve Esasları",
+   "tam_metin": "(1) 28 – (Mülga: RG-30/03/2007-26478)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "28 – (Mülga: RG-30/03/2007-26478)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m29",
+   "bolum": "SEKİZİNCİ BÖLÜM - Faaliyetin Sona Ermesi",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Kurum Tarafından Faaliyete Son Verilmesi",
+   "tam_metin": "(1) Kurum, yaptığı denetim sonucunda, ESHS’nin faaliyetinin devamı sırasında bildirim şartlarından birini veya birkaçını kaybettiğini tespit etmesi halinde ESHS’ye bu eksikliğin giderilmesi için bir (1) aya kadar süre verir ve bu süre içinde ESHS’nin faaliyetini durdurur. Kurum, vermiş olduğu sürenin sonunda eksikliğin giderilmemesi veya Kanunun 18 inci maddesindeki suçların işlendiği tarihten itibaren geriye doğru üç (3) yıl içinde üçüncü kez işlenmiş olması halinde ESHS’nin faaliyetine son verir.\n(2) Birinci fıkrada geçen faaliyete son verme hallerinden birinin gerçekleşmesi ile faaliyetine son verilen ESHS, faaliyete son verme kararının tebliği tarihinden itibaren onbeş (15) gün içinde faaliyette bulunan herhangi bir ESHS ile nitelikli elektronik sertifikaların devri konusunda anlaşabilir. Kurum, taraflar arasında anlaşma sağlanması durumunda, faaliyetine son verilen ESHS’nin oluşturduğu nitelikli elektronik sertifikaların anlaşma sağlanan ESHS’ye devredilmesine karar verir. Faaliyetine son verilen ESHS ile faaliyette bulunan herhangi bir ESHS arasında onbeş (15) gün içinde nitelikli elektronik sertifikaların devrine ilişkin anlaşma sağlanamaması durumunda Kurum, sertifikaların herhangi bir ESHS’ye devrine re’sen karar verir. Nitelikli elektronik sertifikaları devralan ESHS sertifika yenileme işlemlerini başlatır ve devir kararının tebliği tarihinden itibaren bir (1) ay içinde bu işlemleri tamamlar. Kurum, uygun görmesi halinde, bir (1) ayı geçmemek üzere ek süre verebilir.\n(3) ESHS, Kurumun faaliyete son verme kararının tebliğinden itibaren elektronik sertifika, zaman damgası ve elektronik imzalarla ilgili hizmetleri sağlayamaz. Ancak, sertifika yenileme işlemleri tamamlanıncaya kadar iptal durum kaydı hizmetini devam ettirir.\n(4) Faaliyetine son verilen ESHS nitelikli elektronik sertifikaları devralan ESHS’ye kimlik doğrulamada kullanılan belgeleri, dizini, arşivi ve sertifika yenileme işlemlerinin tamamlanmasından sonra iptal durum kaydını devreder ve kendi imza oluşturma verisi ile yedeklerini imha eder.\n(5) Kurum, nitelikli elektronik sertifikaları re’sen devredebileceği herhangi bir ESHS’nin bulunmaması durumunda, faaliyetine son verdiği ESHS’nin oluşturduğu nitelikli elektronik sertifikaların iptal edilmesine karar verir. Faaliyetine son verilen ESHS son iptal durum kaydını oluşturduktan sonra kendi imza oluşturma verisi ile yedeklerini imha eder, geçerlilik süresi en geç sona eren nitelikli elektronik sertifikanın geçerlilik süresi sonuna kadar iptal durum kaydı hizmetini devam ettirir ve arşivi en az yirmi (20) yıl süreyle saklar.\n(6) Kurum, nitelikli elektronik sertifikaların devrine ilişkin kararları internet sayfasında yayımlar. Faaliyetine son verilen ESHS devire ilişkin kararları nitelikli elektronik sertifika sahiplerine elektronik posta ile duyurur ve internet sayfasında yayımlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum, yaptığı denetim sonucunda, ESHS’nin faaliyetinin devamı sırasında bildirim şartlarından birini veya birkaçını kaybettiğini tespit etmesi halinde ESHS’ye bu eksikliğin giderilmesi için bir (1) aya kadar süre verir ve bu süre içinde ESHS’nin faaliyetini durdurur. Kurum, vermiş olduğu sürenin sonunda eksikliğin giderilmemesi veya Kanunun 18 inci maddesindeki suçların işlendiği tarihten itibaren geriye doğru üç (3) yıl içinde üçüncü kez işlenmiş olması halinde ESHS’nin faaliyetine son verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birinci fıkrada geçen faaliyete son verme hallerinden birinin gerçekleşmesi ile faaliyetine son verilen ESHS, faaliyete son verme kararının tebliği tarihinden itibaren onbeş (15) gün içinde faaliyette bulunan herhangi bir ESHS ile nitelikli elektronik sertifikaların devri konusunda anlaşabilir. Kurum, taraflar arasında anlaşma sağlanması durumunda, faaliyetine son verilen ESHS’nin oluşturduğu nitelikli elektronik sertifikaların anlaşma sağlanan ESHS’ye devredilmesine karar verir. Faaliyetine son verilen ESHS ile faaliyette bulunan herhangi bir ESHS arasında onbeş (15) gün içinde nitelikli elektronik sertifikaların devrine ilişkin anlaşma sağlanamaması durumunda Kurum, sertifikaların herhangi bir ESHS’ye devrine re’sen karar verir. Nitelikli elektronik sertifikaları devralan ESHS sertifika yenileme işlemlerini başlatır ve devir kararının tebliği tarihinden itibaren bir (1) ay içinde bu işlemleri tamamlar. Kurum, uygun görmesi halinde, bir (1) ayı geçmemek üzere ek süre verebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS, Kurumun faaliyete son verme kararının tebliğinden itibaren elektronik sertifika, zaman damgası ve elektronik imzalarla ilgili hizmetleri sağlayamaz. Ancak, sertifika yenileme işlemleri tamamlanıncaya kadar iptal durum kaydı hizmetini devam ettirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Faaliyetine son verilen ESHS nitelikli elektronik sertifikaları devralan ESHS’ye kimlik doğrulamada kullanılan belgeleri, dizini, arşivi ve sertifika yenileme işlemlerinin tamamlanmasından sonra iptal durum kaydını devreder ve kendi imza oluşturma verisi ile yedeklerini imha eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kurum, nitelikli elektronik sertifikaları re’sen devredebileceği herhangi bir ESHS’nin bulunmaması durumunda, faaliyetine son verdiği ESHS’nin oluşturduğu nitelikli elektronik sertifikaların iptal edilmesine karar verir. Faaliyetine son verilen ESHS son iptal durum kaydını oluşturduktan sonra kendi imza oluşturma verisi ile yedeklerini imha eder, geçerlilik süresi en geç sona eren nitelikli elektronik sertifikanın geçerlilik süresi sonuna kadar iptal durum kaydı hizmetini devam ettirir ve arşivi en az yirmi (20) yıl süreyle saklar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kurum, nitelikli elektronik sertifikaların devrine ilişkin kararları internet sayfasında yayımlar. Faaliyetine son verilen ESHS devire ilişkin kararları nitelikli elektronik sertifika sahiplerine elektronik posta ile duyurur ve internet sayfasında yayımlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m30",
+   "bolum": "SEKİZİNCİ BÖLÜM - Faaliyetin Sona Ermesi",
+   "madde_no": "Madde 30",
+   "madde_basligi": "ESHS’nin Faaliyetine Son Vermesi",
+   "tam_metin": "(1) ESHS faaliyetine son vereceği tarihten en az üç (3) ay önce durumu Kuruma yazılı olarak bildirir. ESHS, faaliyetine son verme kararının Kuruma bildirilmesinden itibaren nitelikli elektronik sertifika başvurusu kabul edemez ve yeni nitelikli elektronik sertifika oluşturamaz.\n(2) ESHS faaliyetine son vereceği tarihten en az üç (3) ay önce faaliyetine son verme kararını internet sayfasında yayımlar, sertifika sahiplerine elektronik posta ile bildirir ve ulusal yayın yapan en yüksek tirajlı üç (3) gazetede ilan vermek suretiyle kamuoyuna duyurur.\n(3) ESHS; faaliyetine son verme tarihine kadar geçerlilik süresi sona ermeyecek ve kullanımı faaliyette bulunan herhangi bir ESHS tarafından sağlanabilecek nitelikli elektronik sertifikaları, faaliyete son verme tarihinden bir (1) ay öncesine kadar faaliyette bulunan herhangi bir ESHS’ye devredebilir. Faaliyetine son veren ESHS devir hususunda sertifika sahiplerini elektronik posta ile bilgilendirir. Nitelikli elektronik sertifikaların devredilmesi halinde sertifikaları devralan ESHS sertifika yenileme işlemlerini başlatır ve bir (1) ay içinde bu işlemleri tamamlar. Kurum, uygun görmesi halinde, bir (1) ayı geçmemek üzere ek süre verebilir.\n(4) Nitelikli elektronik sertifikaları devreden ESHS sertifikaları devralan ESHS’ye kimlik doğrulamada kullanılan belgeleri, dizini, arşivi ve sertifika yenileme işlemlerinin tamamlanmasından sonra iptal durum kaydını devreder ve kendi imza oluşturma verisi ile yedeklerini imha eder.\n(5) Faaliyetine son verme tarihinden bir (1) ay öncesine kadar nitelikli elektronik sertifikaların devredilememesi veya nitelikli elektronik sertifikaların kullanımının faaliyette bulunan herhangi bir ESHS tarafından sağlanamaması durumunda, faaliyetine son vermek isteyen ESHS nitelikli elektronik sertifikaları faaliyete son verme tarihinde iptal eder. Faaliyetine son veren ESHS son iptal durum kaydını oluşturduktan sonra kendi imza oluşturma verisi ile yedeklerini imha eder, geçerlilik süresi en geç sona eren nitelikli elektronik sertifikanın geçerlilik süresi sonuna kadar iptal durum kaydı hizmetini devam ettirir ve arşivi en az yirmi (20) yıl süreyle saklar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS faaliyetine son vereceği tarihten en az üç (3) ay önce durumu Kuruma yazılı olarak bildirir. ESHS, faaliyetine son verme kararının Kuruma bildirilmesinden itibaren nitelikli elektronik sertifika başvurusu kabul edemez ve yeni nitelikli elektronik sertifika oluşturamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ESHS faaliyetine son vereceği tarihten en az üç (3) ay önce faaliyetine son verme kararını internet sayfasında yayımlar, sertifika sahiplerine elektronik posta ile bildirir ve ulusal yayın yapan en yüksek tirajlı üç (3) gazetede ilan vermek suretiyle kamuoyuna duyurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ESHS; faaliyetine son verme tarihine kadar geçerlilik süresi sona ermeyecek ve kullanımı faaliyette bulunan herhangi bir ESHS tarafından sağlanabilecek nitelikli elektronik sertifikaları, faaliyete son verme tarihinden bir (1) ay öncesine kadar faaliyette bulunan herhangi bir ESHS’ye devredebilir. Faaliyetine son veren ESHS devir hususunda sertifika sahiplerini elektronik posta ile bilgilendirir. Nitelikli elektronik sertifikaların devredilmesi halinde sertifikaları devralan ESHS sertifika yenileme işlemlerini başlatır ve bir (1) ay içinde bu işlemleri tamamlar. Kurum, uygun görmesi halinde, bir (1) ayı geçmemek üzere ek süre verebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Nitelikli elektronik sertifikaları devreden ESHS sertifikaları devralan ESHS’ye kimlik doğrulamada kullanılan belgeleri, dizini, arşivi ve sertifika yenileme işlemlerinin tamamlanmasından sonra iptal durum kaydını devreder ve kendi imza oluşturma verisi ile yedeklerini imha eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Faaliyetine son verme tarihinden bir (1) ay öncesine kadar nitelikli elektronik sertifikaların devredilememesi veya nitelikli elektronik sertifikaların kullanımının faaliyette bulunan herhangi bir ESHS tarafından sağlanamaması durumunda, faaliyetine son vermek isteyen ESHS nitelikli elektronik sertifikaları faaliyete son verme tarihinde iptal eder. Faaliyetine son veren ESHS son iptal durum kaydını oluşturduktan sonra kendi imza oluşturma verisi ile yedeklerini imha eder, geçerlilik süresi en geç sona eren nitelikli elektronik sertifikanın geçerlilik süresi sonuna kadar iptal durum kaydı hizmetini devam ettirir ve arşivi en az yirmi (20) yıl süreyle saklar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m31",
+   "bolum": "DOKUZUNCU BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Zaman Damgası ve Hizmetleri",
+   "tam_metin": "(1) ESHS, zaman damgası ve hizmetlerini sağlamakla yükümlüdür. Nitelikli elektronik sertifika sahibi, bu hizmeti talep etmesi halinde alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS, zaman damgası ve hizmetlerini sağlamakla yükümlüdür. Nitelikli elektronik sertifika sahibi, bu hizmeti talep etmesi halinde alır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m32",
+   "bolum": "DOKUZUNCU BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Yabancı Elektronik Sertifikaların Kabul Edilmesi",
+   "tam_metin": "(1) Yabancı elektronik sertifikaların hukuki sonuçlarına ve kabul edilmesine ilişkin şartlar milletlerarası anlaşmalarla belirlenir.\n(2) Milletlerarası anlaşma bulunmaması halinde, yabancı bir ülkede kurulu bir ESHS tarafından verilen elektronik sertifikaların Türkiye’de kurulu bir ESHS tarafından kabul edilmesi için asgari olarak;\na) Yabancı elektronik sertifikanın, Kanunda ve bu Yönetmelikte yer alan nitelikli elektronik sertifikanın teknik şartlarını taşıması,\nb) Yabancı ESHS’nin kurulu bulunduğu ülkede ESHS olarak faaliyet göstermesi, gerekir.\n(3) Türkiye’de kurulu bir ESHS, kabul edeceği yabancı elektronik sertifika ile ilgili aşağıdaki belgeleri, sertifikaların kullanımına başlanmadan bir\n(1) ay önce Kuruma verir; a)Elektronik sertifikalarını kabul edeceği yabancı ESHS’nin kendi sertifikasının örneği, b)Yabancı ESHS’nin kurulu bulunduğu ülkede ESHS olduğuna dair yetkili merciden alınmış belge,\nc) Yabancı elektronik sertifikanın, Kanun ve bu Yönetmelikte yer alan nitelikli elektronik sertifikanın teknik şartlarını taşıdığına dair bilgi ve belgeler.\n(5) Kurum, yabancı ESHS’ye ait bilgileri internet sayfasında yayımlar.\n(6) Kabul edilen yabancı elektronik sertifikaların kullanılması sonucunda doğacak her türlü zarardan sertifikaları kabul eden Türkiye’deki ESHS de sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yabancı elektronik sertifikaların hukuki sonuçlarına ve kabul edilmesine ilişkin şartlar milletlerarası anlaşmalarla belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Milletlerarası anlaşma bulunmaması halinde, yabancı bir ülkede kurulu bir ESHS tarafından verilen elektronik sertifikaların Türkiye’de kurulu bir ESHS tarafından kabul edilmesi için asgari olarak;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yabancı elektronik sertifikanın, Kanunda ve bu Yönetmelikte yer alan nitelikli elektronik sertifikanın teknik şartlarını taşıması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yabancı ESHS’nin kurulu bulunduğu ülkede ESHS olarak faaliyet göstermesi, gerekir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Türkiye’de kurulu bir ESHS, kabul edeceği yabancı elektronik sertifika ile ilgili aşağıdaki belgeleri, sertifikaların kullanımına başlanmadan bir",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": "ay önce Kuruma verir; a)Elektronik sertifikalarını kabul edeceği yabancı ESHS’nin kendi sertifikasının örneği, b)Yabancı ESHS’nin kurulu bulunduğu ülkede ESHS olduğuna dair yetkili merciden alınmış belge,",
+     "bentler": [
+      {
+       "bent_no": "c",
+       "metin": "Yabancı elektronik sertifikanın, Kanun ve bu Yönetmelikte yer alan nitelikli elektronik sertifikanın teknik şartlarını taşıdığına dair bilgi ve belgeler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kurum, yabancı ESHS’ye ait bilgileri internet sayfasında yayımlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kabul edilen yabancı elektronik sertifikaların kullanılması sonucunda doğacak her türlü zarardan sertifikaları kabul eden Türkiye’deki ESHS de sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m33",
+   "bolum": "DOKUZUNCU BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Faaliyet Raporu",
+   "tam_metin": "(1) ESHS, Kuruma her yıl Mart ayı sonuna kadar bir önceki yıla ilişkin rapor verir. Rapor asgari aşağıdaki unsurları içerir;\na) Oluşturulan sertifika türleri ve sayıları, b)Her bir sertifika türüne göre iptal edilen sertifika sayısı, c)ESHS’nin geçmiş yıla ait mali durumunu gösterir bilgi ve belgeler, d)Varsa kendisine devredilen sertifikaların durumuna ilişkin bilgiler, e)ESHS’nin bir sonraki yıla ait pazar öngörüleri,\nf) Kurum tarafından istenecek diğer bilgi ve belgeler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ESHS, Kuruma her yıl Mart ayı sonuna kadar bir önceki yıla ilişkin rapor verir. Rapor asgari aşağıdaki unsurları içerir;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Oluşturulan sertifika türleri ve sayıları, b)Her bir sertifika türüne göre iptal edilen sertifika sayısı, c)ESHS’nin geçmiş yıla ait mali durumunu gösterir bilgi ve belgeler, d)Varsa kendisine devredilen sertifikaların durumuna ilişkin bilgiler, e)ESHS’nin bir sonraki yıla ait pazar öngörüleri,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kurum tarafından istenecek diğer bilgi ve belgeler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m34",
+   "bolum": "DOKUZUNCU BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 34",
+   "madde_basligi": "Teknik Hususlara İlişkin Tebliğ",
+   "tam_metin": "(1) Nitelikli elektronik sertifika başvurusu, sertifikanın oluşturulması, yayımlanması, yenilenmesi, iptali ve arşivleme süreçleri dahil olmak üzere ESHS’nin işleyişine, imza oluşturma ve doğrulama verilerine, sertifika ilkelerine ve sertifika uygulama esaslarına, imza oluşturma ve doğrulama araçlarına, ESHS’nin faaliyetleri için kullandığı sistem, cihaz ile fiziki güvenliğine, personeline, zaman damgasına ve hizmetlerine ilişkin uyulması gereken teknik kriterler tebliğ ile belirlenir. Kurum gerekli görülen hallerde tebliği günceller.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Nitelikli elektronik sertifika başvurusu, sertifikanın oluşturulması, yayımlanması, yenilenmesi, iptali ve arşivleme süreçleri dahil olmak üzere ESHS’nin işleyişine, imza oluşturma ve doğrulama verilerine, sertifika ilkelerine ve sertifika uygulama esaslarına, imza oluşturma ve doğrulama araçlarına, ESHS’nin faaliyetleri için kullandığı sistem, cihaz ile fiziki güvenliğine, personeline, zaman damgasına ve hizmetlerine ilişkin uyulması gereken teknik kriterler tebliğ ile belirlenir. Kurum gerekli görülen hallerde tebliği günceller.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m35",
+   "bolum": "DOKUZUNCU BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 35",
+   "madde_basligi": "Hüküm Bulunmayan Haller",
+   "tam_metin": "(1) Elektronik imzayla ilgili bu Yönetmelikte hüküm bulunmayan haller için Kurul Kararı ile düzenleme yapılır.\n(2) Geçici Hükümler Geçici Madde – ESHS, Kurum tarafından nitelikli elektronik sertifika, zaman damgası ve ilgili hizmetlere ait ücretlerin alt ve üst sınırları belirleninceye kadar, 5 inci maddede yer alan genel ilkeler çerçevesinde nitelikli elektronik sertifika, zaman damgası ve ilgili hizmetlere ilişkin ücretleri belirleyebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik imzayla ilgili bu Yönetmelikte hüküm bulunmayan haller için Kurul Kararı ile düzenleme yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Geçici Hükümler Geçici Madde – ESHS, Kurum tarafından nitelikli elektronik sertifika, zaman damgası ve ilgili hizmetlere ait ücretlerin alt ve üst sınırları belirleninceye kadar, 5 inci maddede yer alan genel ilkeler çerçevesinde nitelikli elektronik sertifika, zaman damgası ve ilgili hizmetlere ilişkin ücretleri belirleyebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m36",
+   "bolum": "DOKUZUNCU BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 36",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:elektronik_imza_kanunu_uygulama_yonetmeligi_m37",
+   "bolum": "DOKUZUNCU BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 37",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini (Değişik ibare:RG-15/10/2021-31629) Kurul Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini (Değişik ibare:RG-15/10/2021-31629) Kurul Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

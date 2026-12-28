@@ -1,0 +1,542 @@
+{
+ "mevzuat_id": "mevzuat:proje_gelistirme_ve_yonetim_ofisi_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisi Yönergesi",
+ "kisa_ad": "Proje Geliştirme ve Yönetim Ofisi Yönergesi",
+ "madde_prefix": "proje_gelistirme_ve_yonetim_ofisi_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "066 PROJE GELİŞTİRME VE YÖNETİM OFİSİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisinin yönetim ve işleyişine ilişkin esas ve usulleri düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisinin yönetim ve işleyişine ilişkin esas ve usulleri düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge; Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisinin amacına, faaliyetlerine, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisinin amacına, faaliyetlerine, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 03/12/2018 tarih 30614 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 23’üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 03/12/2018 tarih 30614 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 23’üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Koordinatör: Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisi Koordinatörünü,\nb) Mütevelli Heyet: Ostim Teknik Üniversitesi Mütevelli Heyetini,\nc) Ofis: Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisini,\nç) Öğrenci: Ostim Teknik Üniversitesi öğrencilerini,\nd) Rektör: Ostim Teknik Üniversitesi Rektörünü,\ne) Üniversite: Ostim Teknik Üniversitesini,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Koordinatör: Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisi Koordinatörünü,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mütevelli Heyet: Ostim Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ofis: Ostim Teknik Üniversitesi Proje Geliştirme ve Yönetim Ofisini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci: Ostim Teknik Üniversitesi öğrencilerini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Rektör: Ostim Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversite: Ostim Teknik Üniversitesini,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Ofisin Amacı ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Ofisin amacı",
+   "tam_metin": "(1) Proje Geliştirme ve Yönetim Ofisi’nin amaçları şunlardır:\na) Üniversite bünyesinde yapılan tüm projelerin ön hazırlıklarının yapılması, takip edilmesi, sözleşmelerinin yürütülmesi, arşivlenmesi, kayıt altına alınması, raporlanması ile ilgili olarak bilgi ve belgelerin yönetiminin gerçekleştirilmesi ile projeleri hazırlayan Üniversite birimlerinin projeleri yürütmesinin sağlanması.\nb) Üniversitenin aldığı projelerin finansal ve idari süreçlerinde koordinasyonun sağlanması.\nc) Üniversitedeki projeler ve faaliyetler ile ilgili raporların hazırlanması ile bu amaçla verilerin temin edilmesi.\nç) Üniversite birimlerinde proje hazırlanması konusunda teknik destek ve personel desteği verilmesi.\nd) Rektörün, projeler ile ilgili vereceği diğer görev ve talimatların yerine getirilmesi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje Geliştirme ve Yönetim Ofisi’nin amaçları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite bünyesinde yapılan tüm projelerin ön hazırlıklarının yapılması, takip edilmesi, sözleşmelerinin yürütülmesi, arşivlenmesi, kayıt altına alınması, raporlanması ile ilgili olarak bilgi ve belgelerin yönetiminin gerçekleştirilmesi ile projeleri hazırlayan Üniversite birimlerinin projeleri yürütmesinin sağlanması."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitenin aldığı projelerin finansal ve idari süreçlerinde koordinasyonun sağlanması."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversitedeki projeler ve faaliyetler ile ilgili raporların hazırlanması ile bu amaçla verilerin temin edilmesi."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite birimlerinde proje hazırlanması konusunda teknik destek ve personel desteği verilmesi."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Rektörün, projeler ile ilgili vereceği diğer görev ve talimatların yerine getirilmesi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Ofisin Amacı ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Ofisin faaliyet alanları",
+   "tam_metin": "(1) Proje Geliştirme ve Yönetim Ofisi’nin faaliyet alanları şunlardır:\na) Üniversite bünyesinde hazırlanan tüm projelere ilişkin gerekli her türlü ön çalışmanın yapılabilmesi için bu amaçla diğer birimlerde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi.\nb) Üniversite adına proje hazırlanması için ulusal ve uluslararası düzeyde çağrıların takip edilmesi, tekliflerin hazırlanması amacı ile gerekli görüşmelerin yapılması ve ortaklıkların kurulması veya bu faaliyetlerin gerçekleştirilmesi amacıyla Üniversite birimleri arasında koordinasyonunun yürütülmesi.\nc) Proje sözleşmelerinin onaylanmasının ilgili birimler nezdinde takibinin yapılması, bu amaçla Üniversite birimlerinde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi.\nç) Projelerin kabul edilmesinden itibaren yönetimine ilişkin gerekli tüm hazırlıkların yapılması ve bu amaçla Üniversite birimlerinde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi.\nd) Projelerin finansal süreçlerinin takip edilmesi, bu amaçla Üniversite birimlerinde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi.\ne) Projelerle ilgili gerekli raporlamaların yapılması.\n(2) (Ek: MH-05.09.2024/77) Projeler Bürosu aşağıdaki görevleri yerine getirir:\na) Bu Yönerge ile Ofise verilen görevlerin yapılmasının sekretarya ve destek hizmetlerini yürütmek,\nb) Projelere ilişkin veri tabanının kayıtlarını yapmak, (web sayfası üzerinden yayınlamak) ve bu verileri üçer aylık dönemler itibariyle Koordinatöre sunmak,\nc) Ulusal ve uluslararası proje çağrılarını haftalık takip ederek ilgili akademisyenlere ve birimlere duyurmak (web sitesi, toplantılar, seminerler, vb.) üzere Koordinatöre sunmak.\nç) Üniversite birimlerince gerçekleştirilen proje faaliyetlerine ilişkin yıllık faaliyet raporunun hazırlanmasıyla ilgili dokümanları sistematik olarak Koordinatöre vermek.\n(3) (Ek: MH-05.09.2024/77) Projeler Bürosunda, görevlerin yerine getirebilmesi için yeterli sayıda personel görevlendirilir. Projeler Bürosu, Koordinatöre bağlı olarak çalışır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje Geliştirme ve Yönetim Ofisi’nin faaliyet alanları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite bünyesinde hazırlanan tüm projelere ilişkin gerekli her türlü ön çalışmanın yapılabilmesi için bu amaçla diğer birimlerde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite adına proje hazırlanması için ulusal ve uluslararası düzeyde çağrıların takip edilmesi, tekliflerin hazırlanması amacı ile gerekli görüşmelerin yapılması ve ortaklıkların kurulması veya bu faaliyetlerin gerçekleştirilmesi amacıyla Üniversite birimleri arasında koordinasyonunun yürütülmesi."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Proje sözleşmelerinin onaylanmasının ilgili birimler nezdinde takibinin yapılması, bu amaçla Üniversite birimlerinde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Projelerin kabul edilmesinden itibaren yönetimine ilişkin gerekli tüm hazırlıkların yapılması ve bu amaçla Üniversite birimlerinde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Projelerin finansal süreçlerinin takip edilmesi, bu amaçla Üniversite birimlerinde gerçekleştirilen tüm faaliyetlerin koordinasyonunun yürütülmesi."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Projelerle ilgili gerekli raporlamaların yapılması."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek: MH-05.09.2024/77) Projeler Bürosu aşağıdaki görevleri yerine getirir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu Yönerge ile Ofise verilen görevlerin yapılmasının sekretarya ve destek hizmetlerini yürütmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Projelere ilişkin veri tabanının kayıtlarını yapmak, (web sayfası üzerinden yayınlamak) ve bu verileri üçer aylık dönemler itibariyle Koordinatöre sunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ulusal ve uluslararası proje çağrılarını haftalık takip ederek ilgili akademisyenlere ve birimlere duyurmak (web sitesi, toplantılar, seminerler, vb.) üzere Koordinatöre sunmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite birimlerince gerçekleştirilen proje faaliyetlerine ilişkin yıllık faaliyet raporunun hazırlanmasıyla ilgili dokümanları sistematik olarak Koordinatöre vermek."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Ek: MH-05.09.2024/77) Projeler Bürosunda, görevlerin yerine getirebilmesi için yeterli sayıda personel görevlendirilir. Projeler Bürosu, Koordinatöre bağlı olarak çalışır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Ofisin yönetim organları",
+   "tam_metin": "(1) (Değişiklik: MH-05.09.2024/77) Ofisin yönetim birimleri\na) Yönetim Kurulu,\nb) Koordinatör\nc) Tam zamanlı ofis çalışanları\nç) Danışman /yarım zamanlı çalışanlar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişiklik: MH-05.09.2024/77) Ofisin yönetim birimleri",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Koordinatör"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Tam zamanlı ofis çalışanları"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Danışman /yarım zamanlı çalışanlar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) (Ek: MH-05.09.2024/77) Yönetim Kurulu, Rektör tarafından atanan bir üye Rektör Yardımcısı olmak üzere yedi üyeden oluşur. Rektör Yardımcısı, Yönetim Kurulunun başkanıdır.\n(2) Yönetim Kurulu aşağıdaki görevleri yerine getirir:\na) Üniversitenin stratejik hedeflerini gerçekleştirecek proje plan ve politikaları belirlemek, uygulamak, izlemek, gerektiğinde revize etmek,\nb) Üniversitenin stratejik öncelikleri, planları ve hedefleri doğrultusunda, projelerin sayısını artırmak amacıyla projelerin teşvik edilmesi ve desteklenmesi için stratejiler belirlemek,\nc) Üniversitenin proje yapabilme kapasitesini en yüksek seviyede belirlemek, bunları akademik birimlere kapasitelerine göre dağıtmak, gerçekleşmelerini izlemek, destek olmak ve raporlamak,\nç) OSTİM Sanayi Bölgesi ile diğer sanayi bölgelerindeki işletme ve şirketler ile diğer üniversite, kurum ve kuruluşların projelere katılımını sağlamak,\nd) Araştırma altyapısının geliştirilmesi ve araştırma performansının artırılması için gereken adımları planlamak,\ne) Araştırmacıların yeteneklerini geliştirmek için eğitim programları düzenlemek ve kaynaklar sağlamak,\nf) Araştırma etiği, yayın politikaları ve fikri mülkiyet hakları gibi konularda politikalar geliştirmek,\ng) Araştırma projelerinin izlenmesi ve değerlendirilmesi için yöntemler ve kriterler belirlemek,\nğ) OSTİM Teknik Üniversitesi Rektörlüğü’nün verdiği diğer görevleri yerine getirmek.\n(3) Yönetim Kurulu ayda en az bir kere düzenli olarak toplanır. Gerektiğinde birden fazla toplantı yapabilir. Toplantılara, Rektör Yardımcısı başkanlık yapar. Komisyon Başkanının olmadığı toplantılarda Koordinatör başkanlık görevini yürütür. Her toplantıda görüşülen konular ve alınan kararlar tutanak ile tespit edilir ve toplantıya katılanlar tarafından imzalanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: MH-05.09.2024/77) Yönetim Kurulu, Rektör tarafından atanan bir üye Rektör Yardımcısı olmak üzere yedi üyeden oluşur. Rektör Yardımcısı, Yönetim Kurulunun başkanıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu aşağıdaki görevleri yerine getirir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitenin stratejik hedeflerini gerçekleştirecek proje plan ve politikaları belirlemek, uygulamak, izlemek, gerektiğinde revize etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitenin stratejik öncelikleri, planları ve hedefleri doğrultusunda, projelerin sayısını artırmak amacıyla projelerin teşvik edilmesi ve desteklenmesi için stratejiler belirlemek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversitenin proje yapabilme kapasitesini en yüksek seviyede belirlemek, bunları akademik birimlere kapasitelerine göre dağıtmak, gerçekleşmelerini izlemek, destek olmak ve raporlamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "OSTİM Sanayi Bölgesi ile diğer sanayi bölgelerindeki işletme ve şirketler ile diğer üniversite, kurum ve kuruluşların projelere katılımını sağlamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Araştırma altyapısının geliştirilmesi ve araştırma performansının artırılması için gereken adımları planlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Araştırmacıların yeteneklerini geliştirmek için eğitim programları düzenlemek ve kaynaklar sağlamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Araştırma etiği, yayın politikaları ve fikri mülkiyet hakları gibi konularda politikalar geliştirmek,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Araştırma projelerinin izlenmesi ve değerlendirilmesi için yöntemler ve kriterler belirlemek,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "OSTİM Teknik Üniversitesi Rektörlüğü’nün verdiği diğer görevleri yerine getirmek."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yönetim Kurulu ayda en az bir kere düzenli olarak toplanır. Gerektiğinde birden fazla toplantı yapabilir. Toplantılara, Rektör Yardımcısı başkanlık yapar. Komisyon Başkanının olmadığı toplantılarda Koordinatör başkanlık görevini yürütür. Her toplantıda görüşülen konular ve alınan kararlar tutanak ile tespit edilir ve toplantıya katılanlar tarafından imzalanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Koordinatör",
+   "tam_metin": "(1) Koordinatör, proje geliştirme ve yönetimi konularında deneyimli Üniversitenin akademik veya idari kadrosu içinden Rektör tarafından iki yıl için görevlendirilir. Süresi dolan Koordinatör yeniden görevlendirilebilir. Süresi dolmadan görevinden ayrılan Koordinatörün yerine aynı usulle yeniden görevlendirme yapılır. Yeniden görevlendirilen Koordinatör, eski Koordinatörün görev yaptığı süreden bağımsız olarak, yeniden iki yıl için görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Koordinatör, proje geliştirme ve yönetimi konularında deneyimli Üniversitenin akademik veya idari kadrosu içinden Rektör tarafından iki yıl için görevlendirilir. Süresi dolan Koordinatör yeniden görevlendirilebilir. Süresi dolmadan görevinden ayrılan Koordinatörün yerine aynı usulle yeniden görevlendirme yapılır. Yeniden görevlendirilen Koordinatör, eski Koordinatörün görev yaptığı süreden bağımsız olarak, yeniden iki yıl için görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Koordinatörün görevleri",
+   "tam_metin": "(1) Koordinatör; Ofisin çalışma kapasitesinin rasyonel bir şekilde kullanılmasından, çalışmaların düzenli bir şekilde yürütülmesinden, faaliyetlerin gözetim ve denetiminin yapılmasından sorumludur.\n(2) Koordinatörün görevleri şunlardır:\na) Ofisin kısa, orta ve uzun vadeli çalışma programını hazırlamak.\nb) Üniversite bünyesinde yürütülen ve/veya hazırlanan projelerin planlama, koordinasyon, izleme ve değerlendirme işlerini yürütmek.\nc) Ofis çalışanlarının iş planı hazırlamak ve izlemesini yapmak.\nç) Proje hazırlanması yada yürütülmesi sırasında gerekli görülen ihtiyaçlar konusunda ilgili birimleri bilgilendirerek talepte bulunmak.\nd) Ofisin faaliyetleri sebebiyle aylık, altı aylık ve yıllık olarak Rektörlüğe ve Mütevelli heyete rapor sunmak.\ne) Üniversitenin başvuru yapmasının faydalı olacağı proje çağrılarını belirlemek ve proje teklifi hazırlamak üzere Rektöre öneri sunmak.\nf) Üniversite dışından kurum ve kuruluşlar ile proje ortaklıkları kurulması konusunda Rektöre teklifte bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Koordinatör; Ofisin çalışma kapasitesinin rasyonel bir şekilde kullanılmasından, çalışmaların düzenli bir şekilde yürütülmesinden, faaliyetlerin gözetim ve denetiminin yapılmasından sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Koordinatörün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ofisin kısa, orta ve uzun vadeli çalışma programını hazırlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite bünyesinde yürütülen ve/veya hazırlanan projelerin planlama, koordinasyon, izleme ve değerlendirme işlerini yürütmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ofis çalışanlarının iş planı hazırlamak ve izlemesini yapmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Proje hazırlanması yada yürütülmesi sırasında gerekli görülen ihtiyaçlar konusunda ilgili birimleri bilgilendirerek talepte bulunmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ofisin faaliyetleri sebebiyle aylık, altı aylık ve yıllık olarak Rektörlüğe ve Mütevelli heyete rapor sunmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversitenin başvuru yapmasının faydalı olacağı proje çağrılarını belirlemek ve proje teklifi hazırlamak üzere Rektöre öneri sunmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite dışından kurum ve kuruluşlar ile proje ortaklıkları kurulması konusunda Rektöre teklifte bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Tam zamanlı ofis çalışanı",
+   "tam_metin": "(1) Tam Zamanlı Ofis Çalışanı: Üniversitenin Ofisin faaliyet alanına giren konularda çalışan projeler konusunda çalışmaya istekli ofisin çalışma usul ve koşullarını kabul eden akademik ve idari kadro arasından Koordinatörün önerisi ve Rektörün onayı ile belirlenen süre için görevlendirilir.\n(2) Süresi dolan tam zamanlı Ofis Çalışanı yeniden görevlendirilebilir. Süresi bitmeden ayrılanların veya altı aydan fazla Üniversite dışında görevlendirilenlerin yerine, kalan süreyi tamamlamak üzere aynı usulle tam zamanlı ofis çalışanı görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tam Zamanlı Ofis Çalışanı: Üniversitenin Ofisin faaliyet alanına giren konularda çalışan projeler konusunda çalışmaya istekli ofisin çalışma usul ve koşullarını kabul eden akademik ve idari kadro arasından Koordinatörün önerisi ve Rektörün onayı ile belirlenen süre için görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Süresi dolan tam zamanlı Ofis Çalışanı yeniden görevlendirilebilir. Süresi bitmeden ayrılanların veya altı aydan fazla Üniversite dışında görevlendirilenlerin yerine, kalan süreyi tamamlamak üzere aynı usulle tam zamanlı ofis çalışanı görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Tam zamanlı ofis çalışanın görevleri",
+   "tam_metin": "(1) Tam zamanlı ofis çalışanının görevleri şunlardır:\na) Ofisin faaliyetlerinin planlanmasında ve yürütülmesinde koordinatörün belirlediği iş tanımına uygun işleri yapmak.\nb) Üniversitenin belirlediği İlgili mevzuatla düzenlenen kurallara uymak",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tam zamanlı ofis çalışanının görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ofisin faaliyetlerinin planlanmasında ve yürütülmesinde koordinatörün belirlediği iş tanımına uygun işleri yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitenin belirlediği İlgili mevzuatla düzenlenen kurallara uymak"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yarı zamanlı ofis çalışanı",
+   "tam_metin": "(1) Ofisin faaliyet alanına giren konularda proje bazlı olarak çalışmak üzere yer aldığı projenin talep ettiği deneyim ve eğitime sahip, projelerin süre ve görev tanımlarıyla sınırlı çalışan Üniversite dışından ya da akademik veya idari kadro arasından Koordinatörün önerisi ve Rektör onayı ile yer aldıkları projede görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ofisin faaliyet alanına giren konularda proje bazlı olarak çalışmak üzere yer aldığı projenin talep ettiği deneyim ve eğitime sahip, projelerin süre ve görev tanımlarıyla sınırlı çalışan Üniversite dışından ya da akademik veya idari kadro arasından Koordinatörün önerisi ve Rektör onayı ile yer aldıkları projede görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yarı zamanlı ofis çalışanının görevleri",
+   "tam_metin": "(1) Yarı zamanlı ofis çalışanının görevleri şunlardır:\na) Projelerin planlanmasında ve yürütülmesinde koordinatörün belirlediği iş tanımına uygun işleri yapmak.\nb) Üniversitenin belirlediği ilgili mevzuatla düzenlenen kurallara uymak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yarı zamanlı ofis çalışanının görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Projelerin planlanmasında ve yürütülmesinde koordinatörün belirlediği iş tanımına uygun işleri yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitenin belirlediği ilgili mevzuatla düzenlenen kurallara uymak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Ofisin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Proje Yürütücüsünün görev ve sorumlulukları",
+   "tam_metin": "(1) Ek: MH-05.09.2024/77) Proje Yürütücüsü aşağıdaki görev ve sorumlulukları yerine getirir:\na) Bir proje fikri olan ve/veya herhangi bir kurum/kuruluşa proje başvurusunda bulunmayı planlayan başvuru sahibi son başvuru tarihinden belirli bir süre önce başvurmak istediği fon kaynağı ve program hakkında Ofis’i bilgilendirir.\nb) Proje Yürütücüsü projenin takibi ve yürütülmesinde tek yetkili ve sorumlu kişidir. Ofis tüm süreçleri proje yürütücüsü üzerinden takip eder.\nc) Son başvuru tarihine uyumlu kalabilmek adına Ofis ile birlikte başvuru sürecinde yapılacak çalışmalar için zaman planı oluşturur.\nç) İmza süreçleri tamamlanmış olan başvuru dosyasını fon sağlayıcı kuruluş tarafından belirlenen başvuru yöntemine göre (internet üzerinden ve/veya posta yolu ile) başvuru yapılacak kurum/kuruluşa Ofisi aracılığıyla teslim eder ve dosyanın bir kopyasını Ofise iletir.\nd) Eğer başvuru sahibi bir fon kaynağına kendisi başvuruyorsa, başvurusunun fon kaynağına gönderilen son halini Ofis ile paylaşır.\ne) Projenin başvuru yapılan dış kaynak tarafından fonlanacağı bilgisi proje başvuru sahibine iletilmiş ise proje başvuru sahibi gerekli işlemlerin başlatılması için Ofisi konu hakkında bilgilendirir.\nf) Fon sağlayan kuruluş tarafından gönderilen sözleşmeyi belirtilen kurallara bağlı olarak tek kopya veya iki kopya olarak hazırlayarak format ve içerik açısından incelenmek üzere Ofis aracılığıyla Hukuk Birimi’ne gönderir.\ng) Sözleşme format ve içerik açısından Hukuk Birimi tarafından onaylandığında, Proje yürütücüsü sözleşme ile birlikte diğer gerekli birimlerin onaylarının alınması için ilgili proje başvuru süreci için belirlenmiş olan son başvuru tarihinden en az 10 işgünü önce Ofise iletir.\nğ) Proje TÜBİTAK tarafından destekleniyor ve proje ekibinde bursiyer çalışacak ise; bursiyerin Üniversite’nin bordrolu çalışanı olması durumunda ödemeler İnsan Kaynakları Birimi tarafından yapılır. Bu sebeple gerekli formlar ve belgeler doldurularak İnsan Kaynakları Birimi’ne iletilerek takipte kalınabilmesi açısından Ofise ve Mali İşler Birimi’ne birer kopya gönderir. Bursiyer Üniversite çalışanı değil ise ödemeler Proje hesabından yapılır.\nh) Proje ekibinde çalışan bursiyerin değiştirilmesi, yeni bir bursiyerin eklenmesi, öğrencilik durumunun ya da SGK ile çalışma durumunun değişmesi durumunda tüm değişiklikleri Ofis/Mali İşler Birimi/İnsan Kaynakları Birimi’ne, TÜBİTAK projeleri için aynı zamanda TÜBİTAK’a yazılı olarak bildirir.\nı) Proje ekibinde yer alan çalışanlar için yapılacak sözleşmeler konusunda Üniversite’nin mevcut başvuru ve onay süreçleri izlenerek Ofis aracılığıyla Hukuk Birimi ile irtibata geçerek sözleşme hazırlanmasını sağlar.\ni) Projeye fon sağlayan kuruma yapılan tüm değişiklik talepleri (bütçe kalem değişikliği, fasıl aktarımı vs.) konusunda Ofis’i ve Mali İşler Birimi’ni bilgilendirir.\nj) Projenin kabul edilen dönem sonunda tamamlanması sonucu proje bitiş işlemleri ile ilgili Ofisi, Mali İşler Birimi ve İnsan Kaynakları Birimi’ni bilgilendirir.\nk) Biten projenin sonlandığı bilgisini proje veri tabanına ekleyerek gerekli dokümanları/raporları Ofis ile paylaşır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ek: MH-05.09.2024/77) Proje Yürütücüsü aşağıdaki görev ve sorumlulukları yerine getirir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bir proje fikri olan ve/veya herhangi bir kurum/kuruluşa proje başvurusunda bulunmayı planlayan başvuru sahibi son başvuru tarihinden belirli bir süre önce başvurmak istediği fon kaynağı ve program hakkında Ofis’i bilgilendirir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Proje Yürütücüsü projenin takibi ve yürütülmesinde tek yetkili ve sorumlu kişidir. Ofis tüm süreçleri proje yürütücüsü üzerinden takip eder."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Son başvuru tarihine uyumlu kalabilmek adına Ofis ile birlikte başvuru sürecinde yapılacak çalışmalar için zaman planı oluşturur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İmza süreçleri tamamlanmış olan başvuru dosyasını fon sağlayıcı kuruluş tarafından belirlenen başvuru yöntemine göre (internet üzerinden ve/veya posta yolu ile) başvuru yapılacak kurum/kuruluşa Ofisi aracılığıyla teslim eder ve dosyanın bir kopyasını Ofise iletir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Eğer başvuru sahibi bir fon kaynağına kendisi başvuruyorsa, başvurusunun fon kaynağına gönderilen son halini Ofis ile paylaşır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Projenin başvuru yapılan dış kaynak tarafından fonlanacağı bilgisi proje başvuru sahibine iletilmiş ise proje başvuru sahibi gerekli işlemlerin başlatılması için Ofisi konu hakkında bilgilendirir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Fon sağlayan kuruluş tarafından gönderilen sözleşmeyi belirtilen kurallara bağlı olarak tek kopya veya iki kopya olarak hazırlayarak format ve içerik açısından incelenmek üzere Ofis aracılığıyla Hukuk Birimi’ne gönderir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Sözleşme format ve içerik açısından Hukuk Birimi tarafından onaylandığında, Proje yürütücüsü sözleşme ile birlikte diğer gerekli birimlerin onaylarının alınması için ilgili proje başvuru süreci için belirlenmiş olan son başvuru tarihinden en az 10 işgünü önce Ofise iletir."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Proje TÜBİTAK tarafından destekleniyor ve proje ekibinde bursiyer çalışacak ise; bursiyerin Üniversite’nin bordrolu çalışanı olması durumunda ödemeler İnsan Kaynakları Birimi tarafından yapılır. Bu sebeple gerekli formlar ve belgeler doldurularak İnsan Kaynakları Birimi’ne iletilerek takipte kalınabilmesi açısından Ofise ve Mali İşler Birimi’ne birer kopya gönderir. Bursiyer Üniversite çalışanı değil ise ödemeler Proje hesabından yapılır."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Proje ekibinde çalışan bursiyerin değiştirilmesi, yeni bir bursiyerin eklenmesi, öğrencilik durumunun ya da SGK ile çalışma durumunun değişmesi durumunda tüm değişiklikleri Ofis/Mali İşler Birimi/İnsan Kaynakları Birimi’ne, TÜBİTAK projeleri için aynı zamanda TÜBİTAK’a yazılı olarak bildirir."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Proje ekibinde yer alan çalışanlar için yapılacak sözleşmeler konusunda Üniversite’nin mevcut başvuru ve onay süreçleri izlenerek Ofis aracılığıyla Hukuk Birimi ile irtibata geçerek sözleşme hazırlanmasını sağlar."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Projeye fon sağlayan kuruma yapılan tüm değişiklik talepleri (bütçe kalem değişikliği, fasıl aktarımı vs.) konusunda Ofis’i ve Mali İşler Birimi’ni bilgilendirir."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Projenin kabul edilen dönem sonunda tamamlanması sonucu proje bitiş işlemleri ile ilgili Ofisi, Mali İşler Birimi ve İnsan Kaynakları Birimi’ni bilgilendirir."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Biten projenin sonlandığı bilgisini proje veri tabanına ekleyerek gerekli dokümanları/raporları Ofis ile paylaşır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Ekipman ve demirbaşlar",
+   "tam_metin": "(1) Ofis tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman ve demirbaşlar, Ofisin kullanımına tahsis edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ofis tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman ve demirbaşlar, Ofisin kullanımına tahsis edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosunun kabulü, Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosunun kabulü, Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:proje_gelistirme_ve_yonetim_ofisi_yonergesi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Ostim Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Ostim Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 27/11/2019 18/3 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 28/11/2019 46/11"
+}

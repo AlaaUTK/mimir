@@ -1,0 +1,1215 @@
+{
+ "mevzuat_id": "mevzuat:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Öğrenci Destek ve Koordinasyon Merkezi Yönergesi",
+ "kisa_ad": "Öğrenci Destek ve Koordinasyon Merkezi Yönergesi",
+ "madde_prefix": "ogrenci_destek_ve_koordinasyon_merkezi_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "058 ÖĞRENCİ DESTEK VE KOORDİNASYON MERKEZİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; OSTİM Teknik Üniversitesi öğrencilerinin akademik, idari, sosyal ve üniversite yaşamına ilişkin ihtiyaç, talep, öneri ve sorunlarının etkin, hızlı ve öğrenci odaklı bir yaklaşımla belirlenmesini, değerlendirilmesini ve çözümler bulunmasını sağlamak; öğrencilerin üniversite memnuniyetini artırmak; öğrenciler ile Üniversitenin akademik ve idari birimleri arasındaki iletişim ve koordinasyonu güçlendirmek; öğrenci geri bildirimlerini kurumsal iyileştirme süreçlerine dönüştürmek üzere OSTİM Teknik Üniversitesi Öğrenci Destek ve Koordinasyon Merkezi'nin kuruluş, görev, yetki ve çalışma usul ve esaslarını düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; OSTİM Teknik Üniversitesi öğrencilerinin akademik, idari, sosyal ve üniversite yaşamına ilişkin ihtiyaç, talep, öneri ve sorunlarının etkin, hızlı ve öğrenci odaklı bir yaklaşımla belirlenmesini, değerlendirilmesini ve çözümler bulunmasını sağlamak; öğrencilerin üniversite memnuniyetini artırmak; öğrenciler ile Üniversitenin akademik ve idari birimleri arasındaki iletişim ve koordinasyonu güçlendirmek; öğrenci geri bildirimlerini kurumsal iyileştirme süreçlerine dönüştürmek üzere OSTİM Teknik Üniversitesi Öğrenci Destek ve Koordinasyon Merkezi'nin kuruluş, görev, yetki ve çalışma usul ve esaslarını düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge; OSTİM Teknik Üniversitesi Öğrenci Destek ve Koordinasyon Merkezi'nin teşkilat yapısını, görev ve yetkilerini, çalışma usul ve esaslarını, öğrenci talep ve geri bildirimlerinin alınması, değerlendirilmesi, yönlendirilmesi, izlenmesi ve sonuçlandırılması süreçlerini, öğrenci memnuniyetinin ölçülmesi ve raporlanmasını ve ilgili akademik ve idari birimlerle yürütülecek koordinasyon faaliyetlerini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; OSTİM Teknik Üniversitesi Öğrenci Destek ve Koordinasyon Merkezi'nin teşkilat yapısını, görev ve yetkilerini, çalışma usul ve esaslarını, öğrenci talep ve geri bildirimlerinin alınması, değerlendirilmesi, yönlendirilmesi, izlenmesi ve sonuçlandırılması süreçlerini, öğrenci memnuniyetinin ölçülmesi ve raporlanmasını ve ilgili akademik ve idari birimlerle yürütülecek koordinasyon faaliyetlerini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge;\na) 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu,\nb) Yükseköğretim Kurulu tarafından yürürlüğe konulan ilgili yönetmelikler,\nc) Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Kurulu Yönetmeliği,\nç) OSTİM Teknik Üniversitesi Ana Yönetmeliği ve ilgili diğer mevzuat hükümlerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yükseköğretim Kurulu tarafından yürürlüğe konulan ilgili yönetmelikler,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Kurulu Yönetmeliği,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "OSTİM Teknik Üniversitesi Ana Yönetmeliği ve ilgili diğer mevzuat hükümlerine dayanılarak hazırlanmıştır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Üniversite: OSTİM Teknik Üniversitesini,\nb) Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,\nc) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nç) İlgili Rektör Yardımcısı: OSTİM Teknik Üniversitesi eğitimden sorumlu Rektör Yardımcısını,\nç) Senato: OSTİM Teknik Üniversitesi Senatosunu,\nd) Merkez: OSTİM Teknik Üniversitesi Öğrenci Destek ve Koordinasyon Merkezini,\ne) Merkez Kurulu: Yapısı bu Yönergede belirlenen Kurulu,\nf) Merkez Koordinatörü: Merkezin faaliyetlerini yürütmek ve koordine etmek üzere görevlendirilen akademik personeli,\ng) Merkez Uzmanı: Merkezin faaliyetlerinin yürütülmesinde görev alan idari personeli,\nğ) Öğrenci: OSTİM Teknik Üniversitesinde öğrenim gören ön lisans, lisans ve lisansüstü öğrencileri,\nh) Öğrenci Kurulu: oluşturulan OSTİM Teknik Üniversitesi Öğrenci Kurulunu,\nı) Öğrenci Temsilcisi: İlgili mevzuat ve Üniversite düzenlemeleri uyarınca öğrencileri temsil etmek üzere seçilen öğrenciyi,\ni) Öğrenci talebi: Öğrencinin şikayet, bilgi, yönlendirme, destek, hizmet, işlem veya çözüm talebi ile birlikte öğrencilerin Üniversite hizmetleri ve deneyimleri hakkında ilettikleri şikayet, görüş, öneri, memnuniyet, memnuniyetsizlik ve değerlendirmeleri,\nj) Öğrenci Talep Yönetim Sistemi: Öğrenci taleplerinin alınması, kayıt altına alınması, sınıflandırılması, ilgili birime yönlendirilmesi, izlenmesi ve sonuçlandırılmasını sağlayan fiziksel veya elektronik yönetim sistemini,\nk) İlgili birim: Öğrenci talebi ile ilgili akademik veya idari birimi, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlgili Rektör Yardımcısı: OSTİM Teknik Üniversitesi eğitimden sorumlu Rektör Yardımcısını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Senato: OSTİM Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez: OSTİM Teknik Üniversitesi Öğrenci Destek ve Koordinasyon Merkezini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkez Kurulu: Yapısı bu Yönergede belirlenen Kurulu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Merkez Koordinatörü: Merkezin faaliyetlerini yürütmek ve koordine etmek üzere görevlendirilen akademik personeli,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkez Uzmanı: Merkezin faaliyetlerinin yürütülmesinde görev alan idari personeli,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Öğrenci: OSTİM Teknik Üniversitesinde öğrenim gören ön lisans, lisans ve lisansüstü öğrencileri,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Öğrenci Kurulu: oluşturulan OSTİM Teknik Üniversitesi Öğrenci Kurulunu,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Öğrenci Temsilcisi: İlgili mevzuat ve Üniversite düzenlemeleri uyarınca öğrencileri temsil etmek üzere seçilen öğrenciyi,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Öğrenci talebi: Öğrencinin şikayet, bilgi, yönlendirme, destek, hizmet, işlem veya çözüm talebi ile birlikte öğrencilerin Üniversite hizmetleri ve deneyimleri hakkında ilettikleri şikayet, görüş, öneri, memnuniyet, memnuniyetsizlik ve değerlendirmeleri,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Öğrenci Talep Yönetim Sistemi: Öğrenci taleplerinin alınması, kayıt altına alınması, sınıflandırılması, ilgili birime yönlendirilmesi, izlenmesi ve sonuçlandırılmasını sağlayan fiziksel veya elektronik yönetim sistemini,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "İlgili birim: Öğrenci talebi ile ilgili akademik veya idari birimi, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Organları ve Görevleri:",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Merkez Koordinatörü,\nb) Merkez Uzmanı,\nc) Öğrenci Kurulu,\nç) Merkez Kurulu,\nd) Gerektiğinde Merkez faaliyetlerine destek vermek üzere görevlendirilen akademik ve idari personel.\n(2) Merkez, Rektöre bağlı olarak faaliyet gösterir. Rektör adına merkezin yönetim ve koordinasyonunu ilgili Rektör Yardımcısı yürütür.\n(3) Merkezin faaliyetlerinin akademik ve idari birimlerle iş birliği ve koordinasyon içerisinde yürütülmesi esastır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez Koordinatörü,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez Uzmanı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci Kurulu,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkez Kurulu,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Gerektiğinde Merkez faaliyetlerine destek vermek üzere görevlendirilen akademik ve idari personel."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez, Rektöre bağlı olarak faaliyet gösterir. Rektör adına merkezin yönetim ve koordinasyonunu ilgili Rektör Yardımcısı yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkezin faaliyetlerinin akademik ve idari birimlerle iş birliği ve koordinasyon içerisinde yürütülmesi esastır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Organları ve Görevleri:",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Merkez Koordinatörü",
+   "tam_metin": "(1) Merkez Koordinatöründe;\na) Güçlü iletişim ve koordinasyon becerisi,\nb) Öğrenci odaklı yaklaşım,\nc) Süreç yönetimi ve problem çözme yetkinliği,\nç) Üniversitenin mevcut süreçlerine hâkimiyet,\nd) Yabancı dil yeterliliği,\ne) Empati ve temsil yeteneği,\nf) Girişkenlik ve sonuç odaklılık,\ng) Stres ve kriz durumlarında sağlıklı iletişim kurabilme,\nğ) Psikolojik dayanıklılık nitelikleri aranır.\n(2) Merkez Koordinatörü, ilgili Rektör Yardımcısının önerisi üzerine Rektör tarafından akademik personel arasından görevlendirilir.\n(3) Merkez Koordinatörü, ilgili Rektör Yardımcısına bağlı olarak Merkezin faaliyetlerini sevk, idare, koordine eder.\n(4) Merkez Koordinatörü tarafından Merkezin faaliyetleri ve yapılan çalışmalar hakkında üçer aylık dönemler itibariyle rapor hazırlanır ve Rektörlük Makamına sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Koordinatöründe;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Güçlü iletişim ve koordinasyon becerisi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci odaklı yaklaşım,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Süreç yönetimi ve problem çözme yetkinliği,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversitenin mevcut süreçlerine hâkimiyet,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yabancı dil yeterliliği,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Empati ve temsil yeteneği,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Girişkenlik ve sonuç odaklılık,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Stres ve kriz durumlarında sağlıklı iletişim kurabilme,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Psikolojik dayanıklılık nitelikleri aranır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez Koordinatörü, ilgili Rektör Yardımcısının önerisi üzerine Rektör tarafından akademik personel arasından görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkez Koordinatörü, ilgili Rektör Yardımcısına bağlı olarak Merkezin faaliyetlerini sevk, idare, koordine eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Merkez Koordinatörü tarafından Merkezin faaliyetleri ve yapılan çalışmalar hakkında üçer aylık dönemler itibariyle rapor hazırlanır ve Rektörlük Makamına sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Organları ve Görevleri:",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkez Koordinatörünün görev ve yetkileri",
+   "tam_metin": "(1) Merkez Koordinatörünün görev ve yetkileri şunlardır:\na) Merkezin faaliyetlerini ilgili Rektör Yardımcısına bağlı olarak planlamak, yönetmek ve koordine etmek,\nb) Öğrenci taleplerinin etkin biçimde alınması, değerlendirilmesi, ilgili birimlere aktarılması, takip edilmesi, talepte bulunan öğrencilere geri bildirim yapılması çalışmalarını yönetmek ve koordine etmek,\nc) Öğrenci geri bildirimlerini analiz ederek tekrarlayan ve sistematik sorunları tespit etmek,\nç) Sistematik sorunların çözümüne yönelik iyileştirme önerileri geliştirmek,\nd) Öğrencilerin Üniversite hizmetlerine etkin erişimini kolaylaştıracak uygulamalar geliştirmek,\ne) İlgili akademik ve idari birimlerle öğrenci taleplerine ilişkin gerektiğinde toplantılar yapmak ve koordinasyonu sağlamak,\nf) Öğrenci memnuniyeti ve öğrenci deneyimine ilişkin her akademik dönem en az bir defa olmak üzere ölçme ve değerlendirme yapmak,\ng) Öğrenci memnuniyetini artırmak,\nğ) Stratejik Plandaki öğrenci memnuniyet hedefini gerçekleştirmek,\nh) Öğrenci Kurulu ile Merkez arasındaki iletişim ve koordinasyonu sağlamak,\nı) Merkezin faaliyetleri ve çalışmaları hakkında üçer aylık raporlar düzenlemek ve Rektöre sunmak,\nk) Merkez personelinin görev dağılımını yapmak ve çalışmalarını koordine etmek,\nl) Üniversite yönetimi tarafından Merkeze verilen diğer görevleri yerine getirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Koordinatörünün görev ve yetkileri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin faaliyetlerini ilgili Rektör Yardımcısına bağlı olarak planlamak, yönetmek ve koordine etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci taleplerinin etkin biçimde alınması, değerlendirilmesi, ilgili birimlere aktarılması, takip edilmesi, talepte bulunan öğrencilere geri bildirim yapılması çalışmalarını yönetmek ve koordine etmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci geri bildirimlerini analiz ederek tekrarlayan ve sistematik sorunları tespit etmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sistematik sorunların çözümüne yönelik iyileştirme önerileri geliştirmek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencilerin Üniversite hizmetlerine etkin erişimini kolaylaştıracak uygulamalar geliştirmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İlgili akademik ve idari birimlerle öğrenci taleplerine ilişkin gerektiğinde toplantılar yapmak ve koordinasyonu sağlamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Öğrenci memnuniyeti ve öğrenci deneyimine ilişkin her akademik dönem en az bir defa olmak üzere ölçme ve değerlendirme yapmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Öğrenci memnuniyetini artırmak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Stratejik Plandaki öğrenci memnuniyet hedefini gerçekleştirmek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Öğrenci Kurulu ile Merkez arasındaki iletişim ve koordinasyonu sağlamak,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Merkezin faaliyetleri ve çalışmaları hakkında üçer aylık raporlar düzenlemek ve Rektöre sunmak,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Merkez personelinin görev dağılımını yapmak ve çalışmalarını koordine etmek,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Üniversite yönetimi tarafından Merkeze verilen diğer görevleri yerine getirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Organları ve Görevleri:",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Merkez Uzmanı",
+   "tam_metin": "(1) Merkez Uzmanı, ilgili Rektör Yardımcısının teklifi üzerine Rektör tarafından Merkez Koordinatörüne bağlı olarak çalışmak ve Merkezin idari iş ve işlemlerini yerine getirmek üzere görevlendirilen idari personeldir.\n(2) Merkez Uzmanında;\na) Güçlü iletişim becerisi,\nb) Öğrenci odaklı hizmet anlayışı,\nc) Empati yeteneği,\nç) Problem çözme ve yönlendirme becerisi,\nd) Süreç takibi ve koordinasyon yeteneği,\ne) Yabancı dil yeterliliği,\nf) Gizlilik ve etik ilkelere bağlılık,\ng) Hizmet kalitesine ve sürekli iyileştirmeye yatkınlık nitelikleri aranır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Uzmanı, ilgili Rektör Yardımcısının teklifi üzerine Rektör tarafından Merkez Koordinatörüne bağlı olarak çalışmak ve Merkezin idari iş ve işlemlerini yerine getirmek üzere görevlendirilen idari personeldir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez Uzmanında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Güçlü iletişim becerisi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci odaklı hizmet anlayışı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Empati yeteneği,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Problem çözme ve yönlendirme becerisi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Süreç takibi ve koordinasyon yeteneği,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yabancı dil yeterliliği,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Gizlilik ve etik ilkelere bağlılık,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Hizmet kalitesine ve sürekli iyileştirmeye yatkınlık nitelikleri aranır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Organları ve Görevleri:",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Merkez Uzmanının görevleri",
+   "tam_metin": "(1) Merkez Uzmanının görevleri şunlardır:\na) Merkez Koordinatörü tarafından verilen görevleri yapmak,\nb) Öğrenci taleplerini yüz yüze, elektronik ortamda, telefonla veya diğer iletişim kanalları aracılığıyla almak ve bu talepleri değerlendirilmek üzere Merkez Koordinatörüne sunmak,\nc) Öğrenci taleplerini kayıt altına almak ve sınıflandırmak,\nç) Öğrenci taleplerini ilgili birimlerde sonuçlarını takip etmek ve Merkez Koordinatörüne bilgi vermek,\nd) Sonuçlanan öğrenci talepleri hakkında ilgili öğrencileri bilgilendirmek,\ne) Öğrenci talepleri ve bunlara ilişkin yapılan işlemler ile geri bildirimleri konusunda kayıt, takip, raporlama ve veri analiz sistemi oluşturmak,\nf) Tekrarlayan öğrenci sorunlarını Merkez Koordinatörüne raporlamak,\ng) Öğrenci memnuniyeti ölçümlerine destek olmak,\nğ) Merkez Koordinatörü tarafından verilen diğer görevleri yerine getirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Uzmanının görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez Koordinatörü tarafından verilen görevleri yapmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci taleplerini yüz yüze, elektronik ortamda, telefonla veya diğer iletişim kanalları aracılığıyla almak ve bu talepleri değerlendirilmek üzere Merkez Koordinatörüne sunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci taleplerini kayıt altına almak ve sınıflandırmak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci taleplerini ilgili birimlerde sonuçlarını takip etmek ve Merkez Koordinatörüne bilgi vermek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Sonuçlanan öğrenci talepleri hakkında ilgili öğrencileri bilgilendirmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci talepleri ve bunlara ilişkin yapılan işlemler ile geri bildirimleri konusunda kayıt, takip, raporlama ve veri analiz sistemi oluşturmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Tekrarlayan öğrenci sorunlarını Merkez Koordinatörüne raporlamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Öğrenci memnuniyeti ölçümlerine destek olmak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Merkez Koordinatörü tarafından verilen diğer görevleri yerine getirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Organları ve Görevleri:",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Öğrenci Kurulu",
+   "tam_metin": "(1) Öğrenci Kurulu, ilgili yükseköğretim mevzuatı hükümleri doğrultusunda öğrencilerin görüş, öneri, talep ve beklentilerinin Üniversite yönetimine aktarılmasında Merkez ile iş birliği içerisinde çalışır. İlgili Rek.Yrdc.lığının başlattığı süreç ile akademik birimlerden seçilen temsilcilerin isimleri, ilgili Rek.Yrdc.lığı bünyesindeki Merkez Sekreteryasına yollanır\n(2) Öğrenci Kurulunun kuruluşu ve organları, ilgili Üniversite düzenlemesi çerçevesinde; Genel Kurul, Yönetim Kurulu, Başkan şeklinde düzenlenmiştir.\n(3) Öğrenci Kurulu, Merkez bünyesinde öğrencilerle sürekli iletişim kurmak amacıyla bir temsilci bulundurur.\n(4) Öğrenci temsilcisi;\na) Öğrencilerle görüşür,\nb) Öğrencilerin talep, öneri ve beklentilerini alır,\nc) Gerekli gördüğü hususları Merkez Koordinatörünü iletir,\nç) Öğrencilerin çözüm mekanizmalarına erişimini kolaylaştırır,\nd) Merkez tarafından yürütülen öğrenci geri bildirim çalışmalarına katkı sağlar.\n(5) Öğrenci Kurulu tarafından Merkeze iletilen talepler, ilgili mevzuat ve Üniversitenin yetki ve sorumlulukları çerçevesinde değerlendirilir.\n(6) Merkez, Öğrenci Kurulunun mevzuattan kaynaklanan görev ve yetkilerinin yerine geçemez ve Öğrenci Kurulunun bağımsız temsil niteliğini ortadan kaldıracak uygulamalarda bulunamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci Kurulu, ilgili yükseköğretim mevzuatı hükümleri doğrultusunda öğrencilerin görüş, öneri, talep ve beklentilerinin Üniversite yönetimine aktarılmasında Merkez ile iş birliği içerisinde çalışır. İlgili Rek.Yrdc.lığının başlattığı süreç ile akademik birimlerden seçilen temsilcilerin isimleri, ilgili Rek.Yrdc.lığı bünyesindeki Merkez Sekreteryasına yollanır",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenci Kurulunun kuruluşu ve organları, ilgili Üniversite düzenlemesi çerçevesinde; Genel Kurul, Yönetim Kurulu, Başkan şeklinde düzenlenmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrenci Kurulu, Merkez bünyesinde öğrencilerle sürekli iletişim kurmak amacıyla bir temsilci bulundurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrenci temsilcisi;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencilerle görüşür,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencilerin talep, öneri ve beklentilerini alır,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Gerekli gördüğü hususları Merkez Koordinatörünü iletir,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrencilerin çözüm mekanizmalarına erişimini kolaylaştırır,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez tarafından yürütülen öğrenci geri bildirim çalışmalarına katkı sağlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenci Kurulu tarafından Merkeze iletilen talepler, ilgili mevzuat ve Üniversitenin yetki ve sorumlulukları çerçevesinde değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Merkez, Öğrenci Kurulunun mevzuattan kaynaklanan görev ve yetkilerinin yerine geçemez ve Öğrenci Kurulunun bağımsız temsil niteliğini ortadan kaldıracak uygulamalarda bulunamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m11",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Organları ve Görevleri:",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Merkez Kurulu",
+   "tam_metin": "(1) Merkez Kurulu, Öğrenci Destek ve Koordinasyon Merkezine gelen başvuruları ele alır, çözüm mekanizmalarını görüşür ve devam eden faaliyetler kapsamında Üniversite ilgili birimleri ile koordinasyonu sağlar.\n(2) Merkez Kurulu en az iki ayda bir kez veya gerektiğinde kurul başkanın daveti ile toplanır. Toplantı katılımcıları, ilgili toplantı ihtiyaçlarına göre değişiklikgösterebilir. Rektörün olmadığı Merkez Kurulu toplantılarına ilgili Rektör yardımcısı başkanlık eder.\n(3) Merkez Kurulunun organizasyon yapısı aşağıdaki gibidir: • Rektör • Rektör Yardımcıları • Dekanlar • Yüksekokul Müdürleri, • Enstitü Müdürleri • Genel Sekreter • Genel Sekreter Yardımcıları • Merkez Koordinatörü • Merkez Uzmanı • Üniversite Kalite Müdürü • Uluslararası Ofis temsilcisi • ERASMUS Koordinatörü • Öğrenci İşleri Daire Başkanlığı temsilcisi • Mali İşler Daire Başkanlığı temsilcisi • Strateji Geliştirme Daire Başkanlığı temsilcisi • Yapı İşleri Teknik ve Destek Hizmetler Daire Başkanlığı temsilcisi • Bilgi Yönetimi Daire Başkanlığı temsilcisi • Sağlık Kültür ve Spor Müdürlüğü temsilcisi • KARPİEM temsilcisi • Psikolojik Danışmanlık ve Rehberlik Uzmanı • Engelli Öğrenci Birimi temsilcisi • Kurum Avukatı • Öğrenci Kurulu Başkanı • Öğrenci Temsilcisi",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Kurulu, Öğrenci Destek ve Koordinasyon Merkezine gelen başvuruları ele alır, çözüm mekanizmalarını görüşür ve devam eden faaliyetler kapsamında Üniversite ilgili birimleri ile koordinasyonu sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez Kurulu en az iki ayda bir kez veya gerektiğinde kurul başkanın daveti ile toplanır. Toplantı katılımcıları, ilgili toplantı ihtiyaçlarına göre değişiklikgösterebilir. Rektörün olmadığı Merkez Kurulu toplantılarına ilgili Rektör yardımcısı başkanlık eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkez Kurulunun organizasyon yapısı aşağıdaki gibidir: • Rektör • Rektör Yardımcıları • Dekanlar • Yüksekokul Müdürleri, • Enstitü Müdürleri • Genel Sekreter • Genel Sekreter Yardımcıları • Merkez Koordinatörü • Merkez Uzmanı • Üniversite Kalite Müdürü • Uluslararası Ofis temsilcisi • ERASMUS Koordinatörü • Öğrenci İşleri Daire Başkanlığı temsilcisi • Mali İşler Daire Başkanlığı temsilcisi • Strateji Geliştirme Daire Başkanlığı temsilcisi • Yapı İşleri Teknik ve Destek Hizmetler Daire Başkanlığı temsilcisi • Bilgi Yönetimi Daire Başkanlığı temsilcisi • Sağlık Kültür ve Spor Müdürlüğü temsilcisi • KARPİEM temsilcisi • Psikolojik Danışmanlık ve Rehberlik Uzmanı • Engelli Öğrenci Birimi temsilcisi • Kurum Avukatı • Öğrenci Kurulu Başkanı • Öğrenci Temsilcisi",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Öğrenci Talep Süreçleri Öğrenci Talep Süreçleri, Bilgi Yönetimi Daire Başkanlığınca yapılacak/temin edilecek “Merkez Yazılımı” vasıtasıyla elektronik ortam desteğiyle yürütülecek ve arşivlenecektir.",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Öğrenci talep süreçleri",
+   "tam_metin": "(1) Öğrenci taleplerine ilişkin süreçler aşağıdaki gibidir:\na) Öğrenci talep başvuruları\nb) Öğrenci talebinin kayıt altına alınması\nc) Öğrenci talebin sınıflandırılması\nd) İlgili birime yönlendirme İlgili birim tarafından talebin değerlendirilmesi, sonuçlandırılması ve sonucundan Merkez Koordinatörüne bilgi verilmesi Talepte bulunan öğrencinin bilgilendirilmesi",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci taleplerine ilişkin süreçler aşağıdaki gibidir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci talep başvuruları"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci talebinin kayıt altına alınması"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci talebin sınıflandırılması"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İlgili birime yönlendirme İlgili birim tarafından talebin değerlendirilmesi, sonuçlandırılması ve sonucundan Merkez Koordinatörüne bilgi verilmesi Talepte bulunan öğrencinin bilgilendirilmesi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Öğrenci Talep Süreçleri Öğrenci Talep Süreçleri, Bilgi Yönetimi Daire Başkanlığınca yapılacak/temin edilecek “Merkez Yazılımı” vasıtasıyla elektronik ortam desteğiyle yürütülecek ve arşivlenecektir.",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Öğrenci talep başvurusu",
+   "tam_metin": "(1) Öğrenci talep başvurusu Merkez Koordinatörü veya Merkez Uzmanına aşağıdaki şekillerde yapılabilir:\na) Öğrenci tarafından doğrudan sözlü olarak ifade edilerek,\nb) Elektronik başvuru sistemi üzerinden\nc) E-posta ile,\nç) Telefon ile,\nd) Üniversitenin dijital iletişim kanalları üzerinden\ne) Öğrenci Temsilcisi vasıtasıyla,\nf) Gerektiğinde diğer iletişim kanalları aracılığıyla yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci talep başvurusu Merkez Koordinatörü veya Merkez Uzmanına aşağıdaki şekillerde yapılabilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci tarafından doğrudan sözlü olarak ifade edilerek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Elektronik başvuru sistemi üzerinden"
+      },
+      {
+       "bent_no": "c",
+       "metin": "E-posta ile,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Telefon ile,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversitenin dijital iletişim kanalları üzerinden"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci Temsilcisi vasıtasıyla,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Gerektiğinde diğer iletişim kanalları aracılığıyla yapılabilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Öğrenci Talep Süreçleri Öğrenci Talep Süreçleri, Bilgi Yönetimi Daire Başkanlığınca yapılacak/temin edilecek “Merkez Yazılımı” vasıtasıyla elektronik ortam desteğiyle yürütülecek ve arşivlenecektir.",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Talebin kayıt altına alınması",
+   "tam_metin": "(1) Merkeze ulaşan öğrenci taleplerinden mümkün olanlar Öğrenci Talep Yönetim Sistemine kaydedilir.\n(2) Kayıtta;\na) Başvuru tarihi,\nb) Başvurunun konusu,\nc) Talebin türü,\nç) İlgili birim,\nd) Öncelik seviyesi,\ne) Yapılan işlem,\nf) Sonuç,\ng) Sonuçlandırma tarihi,\nğ) Gerektiğinde öğrenci memnuniyet değerlendirmesi gibi bilgiler yer alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkeze ulaşan öğrenci taleplerinden mümkün olanlar Öğrenci Talep Yönetim Sistemine kaydedilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kayıtta;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başvuru tarihi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Başvurunun konusu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Talebin türü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlgili birim,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öncelik seviyesi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yapılan işlem,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Sonuç,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Sonuçlandırma tarihi,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Gerektiğinde öğrenci memnuniyet değerlendirmesi gibi bilgiler yer alır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Öğrenci Talep Süreçleri Öğrenci Talep Süreçleri, Bilgi Yönetimi Daire Başkanlığınca yapılacak/temin edilecek “Merkez Yazılımı” vasıtasıyla elektronik ortam desteğiyle yürütülecek ve arşivlenecektir.",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Talebin sınıflandırılması",
+   "tam_metin": "(1) Öğrenci talepleri aşağıdaki kategorilerden biri veya birkaçı kapsamında değerlendirilir:\na) Bilgi ve yönlendirme,\nb) Akademik süreçler,\nc) İdari süreçler,\nç) Öğrenci işleri,\nd) Mali işlemler,\ne) Sosyal ve kültürel hizmetler,\nf) Kariyer ve istihdam,\ng) Uluslararası öğrenci hizmetleri,\nğ) Psikolojik ve sosyal destek,\nh) Fiziksel ve teknik koşullar,\nı) Eğitim-öğretim hizmetleri ve akademisyenler,\ni) Şikâyet,\nj) Öneri,\nk) Bilgi İşlem İhtiyaçları,\nl) Diğer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci talepleri aşağıdaki kategorilerden biri veya birkaçı kapsamında değerlendirilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bilgi ve yönlendirme,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Akademik süreçler,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İdari süreçler,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci işleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Mali işlemler,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Sosyal ve kültürel hizmetler,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kariyer ve istihdam,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Uluslararası öğrenci hizmetleri,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Psikolojik ve sosyal destek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Fiziksel ve teknik koşullar,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Eğitim-öğretim hizmetleri ve akademisyenler,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Şikâyet,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Öneri,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Bilgi İşlem İhtiyaçları,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Diğer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Öğrenci Talep Süreçleri Öğrenci Talep Süreçleri, Bilgi Yönetimi Daire Başkanlığınca yapılacak/temin edilecek “Merkez Yazılımı” vasıtasıyla elektronik ortam desteğiyle yürütülecek ve arşivlenecektir.",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Talebin yönlendirilmesi ve takibi",
+   "tam_metin": "(1) Merkez, kendi görev ve yetki alanı dışında bulunan öğrenci taleplerini ilgili akademik veya idari birime yönlendirir.\n(2) Merkez tarafından yönlendirilen taleplerin sonuçlandırılma süreci takip edilir.\n(3) İlgili birimlerden talebin sonucu hakkında bilgi alınır.\n(4) Sonuçtan talepte bulunan öğrenciye bilgi veriler.\n(5) Merkez, ilgili birimin yerine geçerek karar alamaz; ancak öğrencinin talebinin yetkili birim tarafından değerlendirilmesini ve sürecin sonuçlandırılmasını takip eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez, kendi görev ve yetki alanı dışında bulunan öğrenci taleplerini ilgili akademik veya idari birime yönlendirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez tarafından yönlendirilen taleplerin sonuçlandırılma süreci takip edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgili birimlerden talebin sonucu hakkında bilgi alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Sonuçtan talepte bulunan öğrenciye bilgi veriler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Merkez, ilgili birimin yerine geçerek karar alamaz; ancak öğrencinin talebinin yetkili birim tarafından değerlendirilmesini ve sürecin sonuçlandırılmasını takip eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Öğrenci Talep Süreçleri Öğrenci Talep Süreçleri, Bilgi Yönetimi Daire Başkanlığınca yapılacak/temin edilecek “Merkez Yazılımı” vasıtasıyla elektronik ortam desteğiyle yürütülecek ve arşivlenecektir.",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Öncelikli ve acil durumlar",
+   "tam_metin": "(1) Öğrencinin güvenliği, sağlığı, eğitim hakkı veya temel hak ve menfaatleri açısından gecikmesinde sakınca bulunan öğrenci talepleri öncelikli olarak değerlendirilir.\n(2) Acil veya hassas nitelikteki başvurular, ilgili mevzuat ve Üniversitenin yetkili birimleri çerçevesinde derhal ilgili birimlere bildirilir.\n(3) Psikolojik, sağlık, güvenlik, şiddet, taciz, tehdit veya benzeri hassas durumlarda Merkez kendi uzmanlık ve yetki sınırlarını aşmadan öğrenciyi uygun profesyonel ve kurumsal destek mekanizmalarına yönlendirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencinin güvenliği, sağlığı, eğitim hakkı veya temel hak ve menfaatleri açısından gecikmesinde sakınca bulunan öğrenci talepleri öncelikli olarak değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Acil veya hassas nitelikteki başvurular, ilgili mevzuat ve Üniversitenin yetkili birimleri çerçevesinde derhal ilgili birimlere bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Psikolojik, sağlık, güvenlik, şiddet, taciz, tehdit veya benzeri hassas durumlarda Merkez kendi uzmanlık ve yetki sınırlarını aşmadan öğrenciyi uygun profesyonel ve kurumsal destek mekanizmalarına yönlendirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m18",
+   "bolum": "BEŞİNCİ BÖLÜM - Öğrenci Memnuniyeti ve Sürekli İyileştirme",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Öğrenci memnuniyetinin ölçülmesi",
+   "tam_metin": "(1) Merkez, öğrencilerin Üniversite hizmetleri ve Üniversitedeki öğrenim deneyimlerine ilişkin memnuniyet düzeylerini düzenli olarak ölçer. Ölçülmesini Strateji Da.Bşk.lığı ile koordine eder.\n(2) Bu kapsamda;\na) Öğrenci memnuniyet anketleri,\nb) Hizmet sonrası kısa değerlendirmeler,\nc) Odak grup görüşmeleri,\nç) Öğrenci Kurulu görüşmeleri,\nd) Bireysel görüşmeler,\ne) Dijital geri bildirim kanalları,\nf) Diğer uygun ölçme ve değerlendirme yöntemleri kullanılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez, öğrencilerin Üniversite hizmetleri ve Üniversitedeki öğrenim deneyimlerine ilişkin memnuniyet düzeylerini düzenli olarak ölçer. Ölçülmesini Strateji Da.Bşk.lığı ile koordine eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu kapsamda;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci memnuniyet anketleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Hizmet sonrası kısa değerlendirmeler,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Odak grup görüşmeleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci Kurulu görüşmeleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bireysel görüşmeler,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Dijital geri bildirim kanalları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Diğer uygun ölçme ve değerlendirme yöntemleri kullanılabilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m19",
+   "bolum": "BEŞİNCİ BÖLÜM - Öğrenci Memnuniyeti ve Sürekli İyileştirme",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Verilerin değerlendirilmesi",
+   "tam_metin": "(1) Merkez, öğrenci taleplerini ve geri bildirimlerini düzenli olarak analiz eder.\n(2) Analizlerde özellikle;\na) En sık karşılaşılan sorunlar,\nb) Tekrarlayan sorunlar,\nc) Birim bazında yoğunlaşan sorunlar,\nç) Çözüm süreleri,\nd) Öğrenci memnuniyet düzeyleri,\ne) Öğrenci memnuniyetsizliğinin temel nedenleri,\nf) Öğrencilerin önerileri,\ng) İyileştirme ihtiyacı bulunan süreçler dikkate alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez, öğrenci taleplerini ve geri bildirimlerini düzenli olarak analiz eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Analizlerde özellikle;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "En sık karşılaşılan sorunlar,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tekrarlayan sorunlar,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Birim bazında yoğunlaşan sorunlar,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Çözüm süreleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrenci memnuniyet düzeyleri,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci memnuniyetsizliğinin temel nedenleri,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Öğrencilerin önerileri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İyileştirme ihtiyacı bulunan süreçler dikkate alınır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m20",
+   "bolum": "BEŞİNCİ BÖLÜM - Öğrenci Memnuniyeti ve Sürekli İyileştirme",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Sürekli iyileştirme",
+   "tam_metin": "(1) Merkez Kurulu sürekli iyileştirmeden sorumludur. Merkez Kurulu tarafından Öğrenci Talep Yönetim Sisteminin işleyişi gözden geçirilir, talepler analiz edilir, değerlendirilir, öğrenci geri bildirimlerinden elde edilen veriler doğrultusunda Üniversite süreçlerinin geliştirilmesine yönelik iyileştirme önerileri geliştiriler ve uygulamaya konulur. .\n(2) Sistematik veya tekrarlayan sorunlar tespit edilmesi halinde ilgili akademik ve idari birimlerle birlikte iyileştirme çalışmaları başlatılabilir.\n(3) Merkez tarafından iyileştirme çalışmalarının sonuçları izlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Kurulu sürekli iyileştirmeden sorumludur. Merkez Kurulu tarafından Öğrenci Talep Yönetim Sisteminin işleyişi gözden geçirilir, talepler analiz edilir, değerlendirilir, öğrenci geri bildirimlerinden elde edilen veriler doğrultusunda Üniversite süreçlerinin geliştirilmesine yönelik iyileştirme önerileri geliştiriler ve uygulamaya konulur. .",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sistematik veya tekrarlayan sorunlar tespit edilmesi halinde ilgili akademik ve idari birimlerle birlikte iyileştirme çalışmaları başlatılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkez tarafından iyileştirme çalışmalarının sonuçları izlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m20t2",
+   "bolum": "ALTINCI BÖLÜM - Koordinasyon ve Raporlama",
+   "madde_no": "Madde 20 (2. kez)",
+   "madde_basligi": "Birimlerle koordinasyon",
+   "tam_metin": "(1) İlgili Rektör Yardımcısı Merkez ile ilgili tüm faaliyetlerin koordinasyonundan sorumludur.\n(2) Merkez, gerekli gördüğü durumlarda öğrenci talepleri konusunda bilgi talep edebilir.\n(3) İlgili Rektör Yardımcısı sistematik sorunların çözümü amacıyla ilgili birimlerle koordinasyon toplantıları gerçekleştirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili Rektör Yardımcısı Merkez ile ilgili tüm faaliyetlerin koordinasyonundan sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez, gerekli gördüğü durumlarda öğrenci talepleri konusunda bilgi talep edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgili Rektör Yardımcısı sistematik sorunların çözümü amacıyla ilgili birimlerle koordinasyon toplantıları gerçekleştirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m21",
+   "bolum": "ALTINCI BÖLÜM - Koordinasyon ve Raporlama",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Raporlama",
+   "tam_metin": "(1) Merkez Koordinatörü tarafından Merkezin faaliyetleri hakkında üçer aylık ve yıllık raporu hazırlanır ve Rektöre sunulur.\n(2) Raporlarda asgari olarak;\na) Toplam öğrenci başvuru sayısı,\nb) Başvuruların konularına göre dağılım,\nc) Sonuçlandırılan ve devam eden başvuru sayıları,\nç) Ortalama çözüm süreleri,\nd) Tekrarlayan sorunlar,\ne) Öğrenci Temsilcisi tarafından iletilen konular,\nf) Gerçekleştirilen iyileştirme faaliyetleri,\ng) Önerilen yeni iyileştirme önerileri yer alır.\nğ) Öğrenci memnuniyet sonuçları geçmiş yıllar ve dönemler ile karşılaştırmalı olarak,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez Koordinatörü tarafından Merkezin faaliyetleri hakkında üçer aylık ve yıllık raporu hazırlanır ve Rektöre sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Raporlarda asgari olarak;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Toplam öğrenci başvuru sayısı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Başvuruların konularına göre dağılım,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sonuçlandırılan ve devam eden başvuru sayıları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Ortalama çözüm süreleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Tekrarlayan sorunlar,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci Temsilcisi tarafından iletilen konular,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Gerçekleştirilen iyileştirme faaliyetleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Önerilen yeni iyileştirme önerileri yer alır."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Öğrenci memnuniyet sonuçları geçmiş yıllar ve dönemler ile karşılaştırmalı olarak,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m22",
+   "bolum": "YEDİNCİ BÖLÜM - Gizlilik ve Kişisel Verilerin Korunması",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Gizlilik",
+   "tam_metin": "(1) Merkeze yapılan başvurular kapsamında edinilen kişisel ve özel nitelikli bilgiler, ilgili mevzuatın öngördüğü esaslar çerçevesinde gizlilik içinde muhafaza edilir.\n(2) Öğrencinin açıkça talep etmediği veya ilgili mevzuat gerektirmediği sürece, başvuru sahibinin kimliğinin gereksiz şekilde paylaşılmaması esastır.\n(3) Öğrenciye ait bilgiler yalnızca başvurunun değerlendirilmesi ve sonuçlandırılması için gerekli kişilerle ve gerekli olduğu ölçüde paylaşılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkeze yapılan başvurular kapsamında edinilen kişisel ve özel nitelikli bilgiler, ilgili mevzuatın öngördüğü esaslar çerçevesinde gizlilik içinde muhafaza edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencinin açıkça talep etmediği veya ilgili mevzuat gerektirmediği sürece, başvuru sahibinin kimliğinin gereksiz şekilde paylaşılmaması esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrenciye ait bilgiler yalnızca başvurunun değerlendirilmesi ve sonuçlandırılması için gerekli kişilerle ve gerekli olduğu ölçüde paylaşılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m23",
+   "bolum": "YEDİNCİ BÖLÜM - Gizlilik ve Kişisel Verilerin Korunması",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Kişisel verilerin korunması",
+   "tam_metin": "(1) Merkez faaliyetleri kapsamında kişisel verilerin işlenmesinde yürürlükteki kişisel verilerin korunmasına ilişkin mevzuat hükümlerine uyulur.\n(2) Öğrenci taleplerine ilişkin kayıt ve raporlamalarda gerekli olmayan kişisel verilerin kullanılmasından kaçınılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez faaliyetleri kapsamında kişisel verilerin işlenmesinde yürürlükteki kişisel verilerin korunmasına ilişkin mevzuat hükümlerine uyulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenci taleplerine ilişkin kayıt ve raporlamalarda gerekli olmayan kişisel verilerin kullanılmasından kaçınılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m24",
+   "bolum": "SEKİZİNCİ BÖLÜM - Çalışma İlkeleri ve Performans Göstergeleri",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Çalışma ilkeleri",
+   "tam_metin": "(1) Merkez faaliyetlerinde aşağıdaki çalışma ilkeleri esas alınır:\na) Öğrenci odaklılık,\nb) Erişilebilirlik,\nc) Çözüm odaklılık,\nc) Hızlı geri dönüş,\nd) Tarafsızlık,\ne) Gizlilik,\nf) Nezaket ve saygı,\ng) Süreç takibi,\nğ) Hesap verebilirlik,\nh) Sürekli iyileştirme.\n(2) Merkez, öğrenciyi Üniversite içerisinde birimler arasında yönlendirmek yerine “tek temas noktası ve koordinasyon” anlayışıyla hizmetlerini sunar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez faaliyetlerinde aşağıdaki çalışma ilkeleri esas alınır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci odaklılık,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Erişilebilirlik,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çözüm odaklılık,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hızlı geri dönüş,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Tarafsızlık,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Gizlilik,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Nezaket ve saygı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Süreç takibi,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Hesap verebilirlik,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Sürekli iyileştirme."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez, öğrenciyi Üniversite içerisinde birimler arasında yönlendirmek yerine “tek temas noktası ve koordinasyon” anlayışıyla hizmetlerini sunar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m25",
+   "bolum": "SEKİZİNCİ BÖLÜM - Çalışma İlkeleri ve Performans Göstergeleri",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Performans göstergeleri",
+   "tam_metin": "(1) Merkezin performansının değerlendirilmesinde aşağıdaki göstergeler başta olmak üzere Rektörlük tarafından belirlenen göstergeler kullanılır:\na) İlk geri dönüş süresi,\nb) Öğrenci taleplerinin ortalama sonuçlandırılma süresi,\nc) Öğrenci taleplerinin sonuçlandırılma oranı,\nç) Öğrenci memnuniyet oranı,\nd) Tekrarlayan sorunların azaltılması,\ne) Öğrenci geri bildirimlerine dayalı gerçekleştirilen iyileştirme sayısı,\nf) Öğrenci Temsilcisi tarafından iletilen sorunların çözüm oranı,\ng) Öğrenci memnuniyet göstergelerindeki yıllık değişim oranı.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin performansının değerlendirilmesinde aşağıdaki göstergeler başta olmak üzere Rektörlük tarafından belirlenen göstergeler kullanılır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlk geri dönüş süresi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci taleplerinin ortalama sonuçlandırılma süresi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci taleplerinin sonuçlandırılma oranı,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci memnuniyet oranı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Tekrarlayan sorunların azaltılması,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci geri bildirimlerine dayalı gerçekleştirilen iyileştirme sayısı,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Öğrenci Temsilcisi tarafından iletilen sorunların çözüm oranı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Öğrenci memnuniyet göstergelerindeki yıllık değişim oranı."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m26",
+   "bolum": "DOKUZUNCU BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Merkezin çalışma alanları ve kaynakları",
+   "tam_metin": "(1) Merkezin faaliyetlerini etkin biçimde yürütebilmesi amacıyla Rektörlük tarafından uygun çalışma alanı, teknik altyapı, iletişim araçları ve gerekli diğer kaynaklar sağlanır.\n(2) Merkez bünyesinde öğrencilerin kolaylıkla erişebileceği fiziksel ve dijital başvuru kanalları oluşturulabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyetlerini etkin biçimde yürütebilmesi amacıyla Rektörlük tarafından uygun çalışma alanı, teknik altyapı, iletişim araçları ve gerekli diğer kaynaklar sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez bünyesinde öğrencilerin kolaylıkla erişebileceği fiziksel ve dijital başvuru kanalları oluşturulabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m27",
+   "bolum": "DOKUZUNCU BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Diğer birimlerle iş birliği",
+   "tam_metin": "(1) Üniversitenin tüm akademik ve idari birimleri, öğrencilerin sorunlarının çözümü ve öğrenci memnuniyetinin artırılması amacıyla Merkez ile iş birliği yapar.\n(2) Merkez, görevlerini yerine getirirken Üniversitenin mevcut akademik ve idari süreçlerine müdahale etmeksizin koordinasyon ve takip görevini yürütür.\n(3) Merkezin tüm fiziki, elektronik, altyapı, üstyapı ve İnsan Kaynakları ihtiyaçları ilgili Rek.Yrdc.lığı koordinesinde Genel Sekreterlik tarafından sağlanır ve yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin tüm akademik ve idari birimleri, öğrencilerin sorunlarının çözümü ve öğrenci memnuniyetinin artırılması amacıyla Merkez ile iş birliği yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkez, görevlerini yerine getirirken Üniversitenin mevcut akademik ve idari süreçlerine müdahale etmeksizin koordinasyon ve takip görevini yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkezin tüm fiziki, elektronik, altyapı, üstyapı ve İnsan Kaynakları ihtiyaçları ilgili Rek.Yrdc.lığı koordinesinde Genel Sekreterlik tarafından sağlanır ve yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m29",
+   "bolum": "DOKUZUNCU BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönergede hüküm bulunmayan hallerde ilgili yükseköğretim mevzuatı, emsal kararlar ve uygulamalar ile Üniversitenin diğer düzenlemeleri ve Mütevelli Heyet kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede hüküm bulunmayan hallerde ilgili yükseköğretim mevzuatı, emsal kararlar ve uygulamalar ile Üniversitenin diğer düzenlemeleri ve Mütevelli Heyet kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m30",
+   "bolum": "DOKUZUNCU BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından kabul edildiği tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından kabul edildiği tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_destek_ve_koordinasyon_merkezi_yonergesi_m31",
+   "bolum": "DOKUZUNCU BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 03.09.2026 175 Kabul Edildiği Müteve li Heyeti Toplantısının Tarihi Sayısı 12.11.2026 96"
+}

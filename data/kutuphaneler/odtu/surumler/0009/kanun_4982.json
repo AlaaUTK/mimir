@@ -1,0 +1,693 @@
+{
+ "mevzuat_id": "mevzuat:kanun_4982",
+ "ad": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+ "kisa_ad": "4982 s. Bilgi Edinme Hakkı Kanunu",
+ "madde_prefix": "kanun_4982",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "4982 Bilgi Edinme Hakkı Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_4982_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı; demokratik ve şeffaf yönetimin gereği olan eşitlik, tarafsızlık ve açıklık ilkelerine uygun olarak kişilerin bilgi edinme hakkını kullanmalarına ilişkin esas ve usulleri düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı; demokratik ve şeffaf yönetimin gereği olan eşitlik, tarafsızlık ve açıklık ilkelerine uygun olarak kişilerin bilgi edinme hakkını kullanmalarına ilişkin esas ve usulleri düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun; kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarının faaliyetlerinde uygulanır. 1.11.1984 tarihli ve 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun hükümleri saklıdır.\n(2) (Ek fıkra: 12/7/2013-6495/33 md.; İptal fıkra: Anayasa Mahkemesi’nin 4/12/2014 tarihli ve E.:2013/114, K.:2014/184 sayılı Kararı ile.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun; kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarının faaliyetlerinde uygulanır. 1.11.1984 tarihli ve 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun hükümleri saklıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek fıkra: 12/7/2013-6495/33 md.; İptal fıkra: Anayasa Mahkemesi’nin 4/12/2014 tarihli ve E.:2013/114, K.:2014/184 sayılı Kararı ile.)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Kanunda geçen;\na) Kurum ve kuruluş: Bu Kanunun 2 nci maddesinde geçen ve kapsama dahil olan bilgi edinme başvurusu yapılacak bütün makam ve mercileri,\nb) Başvuru sahibi: Bu Kanun kapsamında bilgi edinme hakkını kullanarak kurum ve kuruluşlara başvuran gerçek ve tüzel kişileri,\nc) Bilgi: Kurum ve kuruluşların sahip oldukları kayıtlarda yer alan bu Kanun kapsamındaki her türlü veriyi,\nd) Belge: Kurum ve kuruluşların sahip oldukları bu Kanun kapsamındaki yazılı, basılı veya çoğaltılmış dosya, evrak, kitap, dergi, broşür, etüt, mektup, program, talimat, kroki, plân, film, fotoğraf, teyp ve video kaseti, harita, elektronik ortamda kaydedilen her türlü bilgi, haber ve veri taşıyıcılarını,\ne) Bilgi veya belgeye erişim: İstenen bilgi veya belgenin niteliğine göre, kurum ve kuruluşlarca, başvuru sahibine söz konusu bilgi veya belgenin bir kopyasının verilmesini, kopya verilmesinin mümkün olmadığı hâllerde, başvuru sahibinin bilgi veya belgenin aslını inceleyerek not almasına veya içeriğini görmesine veya işitmesine izin verilmesini,\nf) Kurul: Bilgi Edinme Değerlendirme Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kurum ve kuruluş: Bu Kanunun 2 nci maddesinde geçen ve kapsama dahil olan bilgi edinme başvurusu yapılacak bütün makam ve mercileri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Başvuru sahibi: Bu Kanun kapsamında bilgi edinme hakkını kullanarak kurum ve kuruluşlara başvuran gerçek ve tüzel kişileri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bilgi: Kurum ve kuruluşların sahip oldukları kayıtlarda yer alan bu Kanun kapsamındaki her türlü veriyi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Belge: Kurum ve kuruluşların sahip oldukları bu Kanun kapsamındaki yazılı, basılı veya çoğaltılmış dosya, evrak, kitap, dergi, broşür, etüt, mektup, program, talimat, kroki, plân, film, fotoğraf, teyp ve video kaseti, harita, elektronik ortamda kaydedilen her türlü bilgi, haber ve veri taşıyıcılarını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bilgi veya belgeye erişim: İstenen bilgi veya belgenin niteliğine göre, kurum ve kuruluşlarca, başvuru sahibine söz konusu bilgi veya belgenin bir kopyasının verilmesini, kopya verilmesinin mümkün olmadığı hâllerde, başvuru sahibinin bilgi veya belgenin aslını inceleyerek not almasına veya içeriğini görmesine veya işitmesine izin verilmesini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kurul: Bilgi Edinme Değerlendirme Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m4",
+   "bolum": "İKİNCİ BÖLÜM - Bilgi Edinme Hakkı ve Bilgi Verme Yükümlülüğü",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Bilgi edinme hakkı",
+   "tam_metin": "(1) Herkes bilgi edinme hakkına sahiptir.\n(2) Türkiye'de ikamet eden yabancılar ile Türkiye'de faaliyette bulunan yabancı tüzel kişiler, isteyecekleri bilgi kendileriyle veya faaliyet alanlarıyla ilgili olmak kaydıyla ve karşılıklılık ilkesi çerçevesinde, bu Kanun hükümlerinden yararlanırlar.\n(3) Türkiye'nin taraf olduğu uluslararası sözleşmelerden doğan hak ve yükümlülükleri saklıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Herkes bilgi edinme hakkına sahiptir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Türkiye'de ikamet eden yabancılar ile Türkiye'de faaliyette bulunan yabancı tüzel kişiler, isteyecekleri bilgi kendileriyle veya faaliyet alanlarıyla ilgili olmak kaydıyla ve karşılıklılık ilkesi çerçevesinde, bu Kanun hükümlerinden yararlanırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Türkiye'nin taraf olduğu uluslararası sözleşmelerden doğan hak ve yükümlülükleri saklıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m5",
+   "bolum": "İKİNCİ BÖLÜM - Bilgi Edinme Hakkı ve Bilgi Verme Yükümlülüğü",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bilgi verme yükümlülüğü",
+   "tam_metin": "(1) Kurum ve kuruluşlar, bu Kanunda yer alan istisnalar dışındaki her türlü bilgi veya belgeyi başvuranların yararlanmasına sunmak ve bilgi edinme başvurularını etkin, süratli ve doğru sonuçlandırmak üzere, gerekli idarî ve teknik tedbirleri almakla yükümlüdürler.\n(2) Bu Kanun yürürlüğe girdiği tarihten itibaren diğer kanunların bu Kanuna aykırı hükümleri uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşlar, bu Kanunda yer alan istisnalar dışındaki her türlü bilgi veya belgeyi başvuranların yararlanmasına sunmak ve bilgi edinme başvurularını etkin, süratli ve doğru sonuçlandırmak üzere, gerekli idarî ve teknik tedbirleri almakla yükümlüdürler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Kanun yürürlüğe girdiği tarihten itibaren diğer kanunların bu Kanuna aykırı hükümleri uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m6",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Başvuru usulü",
+   "tam_metin": "(1) Bilgi edinme başvurusu, başvuru sahibinin adı ve soyadı, imzası, oturma yeri veya iş adresini, başvuru sahibi tüzel kişi ise tüzel kişinin unvanı ve adresi ile yetkili kişinin imzasını ve yetki belgesini içeren dilekçe ile istenen bilgi veya belgenin bulunduğu kurum veya kuruluşa yapılır. Bu başvuru, kişinin kimliğinin ve imzasının veya yazının kimden neşet ettiğinin tespitine yarayacak başka bilgilerin yasal olarak belirlenebilir olması kaydıyla elektronik ortamda veya diğer iletişim araçlarıyla da yapılabilir.\n(2) Dilekçede, istenen bilgi veya belgeler açıkça belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilgi edinme başvurusu, başvuru sahibinin adı ve soyadı, imzası, oturma yeri veya iş adresini, başvuru sahibi tüzel kişi ise tüzel kişinin unvanı ve adresi ile yetkili kişinin imzasını ve yetki belgesini içeren dilekçe ile istenen bilgi veya belgenin bulunduğu kurum veya kuruluşa yapılır. Bu başvuru, kişinin kimliğinin ve imzasının veya yazının kimden neşet ettiğinin tespitine yarayacak başka bilgilerin yasal olarak belirlenebilir olması kaydıyla elektronik ortamda veya diğer iletişim araçlarıyla da yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Dilekçede, istenen bilgi veya belgeler açıkça belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 7",
+   "madde_basligi": "İstenecek bilgi veya belgenin niteliği",
+   "tam_metin": "(1) Bilgi edinme başvurusu, başvurulan kurum ve kuruluşların ellerinde bulunan veya görevleri gereği bulunması gereken bilgi veya belgelere ilişkin olmalıdır.\n(2) Kurum ve kuruluşlar, ayrı veya özel bir çalışma, araştırma, inceleme ya da analiz neticesinde oluşturulabilecek türden bir bilgi veya belge için yapılacak başvurulara olumsuz cevap verebilirler.\n(3) İstenen bilgi veya belge, başvurulan kurum ve kuruluştan başka bir yerde bulunuyorsa, başvuru dilekçesi bu kurum ve kuruluşa gönderilir ve durum ilgiliye yazılı olarak bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilgi edinme başvurusu, başvurulan kurum ve kuruluşların ellerinde bulunan veya görevleri gereği bulunması gereken bilgi veya belgelere ilişkin olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurum ve kuruluşlar, ayrı veya özel bir çalışma, araştırma, inceleme ya da analiz neticesinde oluşturulabilecek türden bir bilgi veya belge için yapılacak başvurulara olumsuz cevap verebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İstenen bilgi veya belge, başvurulan kurum ve kuruluştan başka bir yerde bulunuyorsa, başvuru dilekçesi bu kurum ve kuruluşa gönderilir ve durum ilgiliye yazılı olarak bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yayımlanmış veya kamuya açıklanmış bilgi veya belgeler",
+   "tam_metin": "(1) Kurum ve kuruluşlarca yayımlanmış veya yayın, broşür, ilân ve benzeri yollarla kamuya açıklanmış bilgi veya belgeler, bilgi edinme başvurularına konu olamaz. Ancak, yayımlanmış veya kamuya açıklanmış bilgi veya belgelerin ne şekilde, ne zaman ve nerede yayımlandığı veya açıklandığı başvurana bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşlarca yayımlanmış veya yayın, broşür, ilân ve benzeri yollarla kamuya açıklanmış bilgi veya belgeler, bilgi edinme başvurularına konu olamaz. Ancak, yayımlanmış veya kamuya açıklanmış bilgi veya belgelerin ne şekilde, ne zaman ve nerede yayımlandığı veya açıklandığı başvurana bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Gizli bilgileri ayırarak bilgi veya belge verme",
+   "tam_metin": "(1) İstenen bilgi veya belgelerde, gizlilik dereceli veya açıklanması yasaklanan bilgiler ile açıklanabilir nitelikte olanlar birlikte bulunuyor ve bunlar birbirlerinden ayrılabiliyorsa, söz konusu bilgi veya belge, gizlilik dereceli veya açıklanması yasaklanan bilgiler çıkarıldıktan sonra başvuranın bilgisine sunulur. Ayırma gerekçesi başvurana yazılı olarak bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İstenen bilgi veya belgelerde, gizlilik dereceli veya açıklanması yasaklanan bilgiler ile açıklanabilir nitelikte olanlar birlikte bulunuyor ve bunlar birbirlerinden ayrılabiliyorsa, söz konusu bilgi veya belge, gizlilik dereceli veya açıklanması yasaklanan bilgiler çıkarıldıktan sonra başvuranın bilgisine sunulur. Ayırma gerekçesi başvurana yazılı olarak bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Bilgi veya belgeye erişim",
+   "tam_metin": "(1) Kurum ve kuruluşlar, başvuru sahibine istenen belgenin onaylı bir kopyasını verirler.\n(2) Bilgi veya belgenin niteliği gereği kopyasının verilmesinin mümkün olmadığı veya kopya çıkarılmasının aslına zarar vereceği hâllerde, kurum ve kuruluşlar ilgilinin;\na) Yazılı veya basılı belgeler için, söz konusu belgenin aslını incelemesi ve not alabilmesini,\nb) Ses kaydı şeklindeki bilgi veya belgelerde bunları dinleyebilmesini,\nc) Görüntü kaydı şeklindeki bilgi veya belgelerde bunları izleyebilmesini, sağlarlar.\n(3) Bilgi veya belgenin yukarıda belirtilenlerden farklı bir şekilde elde edilmesi mümkün ise, belgeye zarar vermemek koşuluyla bu olanak sağlanır.\n(4) Başvurunun yapıldığı kurum ve kuruluş, erişimine olanak sağladığı bilgi veya belgeler için başvuru sahibinden erişimin gerektirdiği maliyet tutarı kadar bir ücreti bütçeye gelir kaydedilmek üzere tahsil edebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşlar, başvuru sahibine istenen belgenin onaylı bir kopyasını verirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilgi veya belgenin niteliği gereği kopyasının verilmesinin mümkün olmadığı veya kopya çıkarılmasının aslına zarar vereceği hâllerde, kurum ve kuruluşlar ilgilinin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yazılı veya basılı belgeler için, söz konusu belgenin aslını incelemesi ve not alabilmesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ses kaydı şeklindeki bilgi veya belgelerde bunları dinleyebilmesini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Görüntü kaydı şeklindeki bilgi veya belgelerde bunları izleyebilmesini, sağlarlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bilgi veya belgenin yukarıda belirtilenlerden farklı bir şekilde elde edilmesi mümkün ise, belgeye zarar vermemek koşuluyla bu olanak sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Başvurunun yapıldığı kurum ve kuruluş, erişimine olanak sağladığı bilgi veya belgeler için başvuru sahibinden erişimin gerektirdiği maliyet tutarı kadar bir ücreti bütçeye gelir kaydedilmek üzere tahsil edebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Bilgi veya belgeye erişim süreleri",
+   "tam_metin": "(1) Kurum ve kuruluşlar, başvuru üzerine istenen bilgi veya belgeye erişimi onbeş iş günü içinde sağlarlar. Ancak istenen bilgi veya belgenin, başvurulan kurum ve kuruluş içindeki başka bir birimden sağlanması; başvuru ile ilgili olarak bir başka kurum ve kuruluşun görüşünün alınmasının gerekmesi veya başvuru içeriğinin birden fazla kurum ve kuruluşu ilgilendirmesi durumlarında bilgi veya belgeye erişim otuz iş günü içinde sağlanır. Bu durumda, sürenin uzatılması ve bunun gerekçesi başvuru sahibine yazılı olarak ve onbeş iş günlük sürenin bitiminden önce bildirilir.\n(2) 10 uncu maddede belirtilen bilgi veya belgelere erişim için gereken maliyet tutarının idare tarafından başvuru sahibine bildirilmesiyle onbeş iş günlük süre kesilir. Başvuru sahibi onbeş iş günü içinde ücreti ödemezse talebinden vazgeçmiş sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşlar, başvuru üzerine istenen bilgi veya belgeye erişimi onbeş iş günü içinde sağlarlar. Ancak istenen bilgi veya belgenin, başvurulan kurum ve kuruluş içindeki başka bir birimden sağlanması; başvuru ile ilgili olarak bir başka kurum ve kuruluşun görüşünün alınmasının gerekmesi veya başvuru içeriğinin birden fazla kurum ve kuruluşu ilgilendirmesi durumlarında bilgi veya belgeye erişim otuz iş günü içinde sağlanır. Bu durumda, sürenin uzatılması ve bunun gerekçesi başvuru sahibine yazılı olarak ve onbeş iş günlük sürenin bitiminden önce bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "10 uncu maddede belirtilen bilgi veya belgelere erişim için gereken maliyet tutarının idare tarafından başvuru sahibine bildirilmesiyle onbeş iş günlük süre kesilir. Başvuru sahibi onbeş iş günü içinde ücreti ödemezse talebinden vazgeçmiş sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Başvuruların cevaplandırılması",
+   "tam_metin": "(1) Kurum ve kuruluşlar, bilgi edinme başvurularıyla ilgili cevaplarını yazılı olarak veya elektronik ortamda başvuru sahibine bildirirler. Başvurunun reddedilmesi hâlinde bu kararın gerekçesi ve buna karşı başvuru yolları belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşlar, bilgi edinme başvurularıyla ilgili cevaplarını yazılı olarak veya elektronik ortamda başvuru sahibine bildirirler. Başvurunun reddedilmesi hâlinde bu kararın gerekçesi ve buna karşı başvuru yolları belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 13",
+   "madde_basligi": "İtiraz usulü",
+   "tam_metin": "(1) Bilgi edinme istemi (…) reddedilen başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren onbeş gün içinde Kurula itiraz edebilir. Kurul, bu konudaki kararını otuz iş günü içinde verir. Kurum ve kuruluşlar, Kurulun istediği her türlü bilgi veya belgeyi onbeş iş günü içinde vermekle yükümlüdürler.\n(2) Kurula itiraz, başvuru sahibinin idarî yargıya başvurma süresini durdurur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilgi edinme istemi (…) reddedilen başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren onbeş gün içinde Kurula itiraz edebilir. Kurul, bu konudaki kararını otuz iş günü içinde verir. Kurum ve kuruluşlar, Kurulun istediği her türlü bilgi veya belgeyi onbeş iş günü içinde vermekle yükümlüdürler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurula itiraz, başvuru sahibinin idarî yargıya başvurma süresini durdurur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilgi Edinme Başvurusu",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Bilgi Edinme Değerlendirme Kurulu",
+   "tam_metin": "(1) Bilgi edinme başvurusuyla ilgili yapılacak itirazlar üzerine, (…) verilen kararları incelemek ve kurum ve kuruluşlar için bilgi edinme hakkının kullanılmasına ilişkin olarak kararlar vermek üzere; Bilgi Edinme Değerlendirme Kurulu oluşturulmuştur.\n(2) Kurul; birer üyesi Yargıtay ve Danıştay genel kurullarının kendi kurumları içinden önerecekleri ikişer aday, birer üyesi ceza hukuku, idare hukuku ve anayasa hukuku alanlarında profesör veya doçent unvanına sahip kişiler, bir üyesi Türkiye Barolar Birliğinin baro başkanı seçilme yeterliliğine sahip kişiler içinden göstereceği iki aday, iki üyesi en az genel müdür düzeyinde görev yapmakta olanlar ve bir üyesi de Adalet Bakanının önerisi üzerine bu Bakanlıkta idarî görevlerde çalışan hâkimler arasından Cumhurbaşkanınca seçilecek dokuz üyeden oluşur.\n(3) Kurul üyeliğine önerilen adayların muvafakatları aranır.\n(4) Kurul Başkanı, kurul üyelerince kendi aralarından seçilir.\n(5) Kurul, en az ayda bir defa veya ihtiyaç duyulduğu her zaman Başkanın çağrısı üzerine toplanır.\n(6) Kurul üyelerinin görev süreleri dört yıldır. Görev süresi sona erenler yeniden seçilebilirler. Görev süresi dolmadan görevinden ayrılan üyenin yerine aynı usule göre seçilen üye, yerine seçildiği üyenin görev süresini tamamlar. Yeni seçilen Kurul göreve başlayıncaya kadar önceki Kurul görevine devam eder.\n(7) Kurul üyelerine 10.2.1954 tarihli ve 6245 sayılı Harcırah Kanunu hükümleri saklı kalmak kaydıyla fiilen görev yaptıkları her gün için (3000) gösterge rakamının memur aylık katsayısı ile çarpımı sonucu bulunacak miktarda huzur hakkı ödenir. Bu ödemelerde damga vergisi hariç herhangi bir kesinti yapılmaz. (Ek cümle: 17/11/2005-5432/2 md.) Bir ayda fiilen görev yapılan gün sayısının dördü aşması halinde, aşan günler için huzur hakkı ödenmez.\n(8) Kurul, belirleyeceği konularda komisyonlar ve çalışma grupları kurabilir; ayrıca gerekli gördüğü takdirde, ilgili bakanlık ile diğer kurum ve kuruluşların ve sivil toplum örgütlerinin temsilcilerini bilgi almak üzere toplantılarına katılmaya davet edebilir.\n(9) Kurulun sekretarya hizmetleri Adalet Bakanlığı tarafından yerine getirilir.\n(10) Kurulun görev ve çalışmalarına ilişkin esas ve usuller Cumhurbaşkanlığınca hazırlanarak yürürlüğe konulacak bir yönetmelikle düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilgi edinme başvurusuyla ilgili yapılacak itirazlar üzerine, (…) verilen kararları incelemek ve kurum ve kuruluşlar için bilgi edinme hakkının kullanılmasına ilişkin olarak kararlar vermek üzere; Bilgi Edinme Değerlendirme Kurulu oluşturulmuştur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurul; birer üyesi Yargıtay ve Danıştay genel kurullarının kendi kurumları içinden önerecekleri ikişer aday, birer üyesi ceza hukuku, idare hukuku ve anayasa hukuku alanlarında profesör veya doçent unvanına sahip kişiler, bir üyesi Türkiye Barolar Birliğinin baro başkanı seçilme yeterliliğine sahip kişiler içinden göstereceği iki aday, iki üyesi en az genel müdür düzeyinde görev yapmakta olanlar ve bir üyesi de Adalet Bakanının önerisi üzerine bu Bakanlıkta idarî görevlerde çalışan hâkimler arasından Cumhurbaşkanınca seçilecek dokuz üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurul üyeliğine önerilen adayların muvafakatları aranır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kurul Başkanı, kurul üyelerince kendi aralarından seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kurul, en az ayda bir defa veya ihtiyaç duyulduğu her zaman Başkanın çağrısı üzerine toplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kurul üyelerinin görev süreleri dört yıldır. Görev süresi sona erenler yeniden seçilebilirler. Görev süresi dolmadan görevinden ayrılan üyenin yerine aynı usule göre seçilen üye, yerine seçildiği üyenin görev süresini tamamlar. Yeni seçilen Kurul göreve başlayıncaya kadar önceki Kurul görevine devam eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Kurul üyelerine 10.2.1954 tarihli ve 6245 sayılı Harcırah Kanunu hükümleri saklı kalmak kaydıyla fiilen görev yaptıkları her gün için (3000) gösterge rakamının memur aylık katsayısı ile çarpımı sonucu bulunacak miktarda huzur hakkı ödenir. Bu ödemelerde damga vergisi hariç herhangi bir kesinti yapılmaz. (Ek cümle: 17/11/2005-5432/2 md.) Bir ayda fiilen görev yapılan gün sayısının dördü aşması halinde, aşan günler için huzur hakkı ödenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Kurul, belirleyeceği konularda komisyonlar ve çalışma grupları kurabilir; ayrıca gerekli gördüğü takdirde, ilgili bakanlık ile diğer kurum ve kuruluşların ve sivil toplum örgütlerinin temsilcilerini bilgi almak üzere toplantılarına katılmaya davet edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Kurulun sekretarya hizmetleri Adalet Bakanlığı tarafından yerine getirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Kurulun görev ve çalışmalarına ilişkin esas ve usuller Cumhurbaşkanlığınca hazırlanarak yürürlüğe konulacak bir yönetmelikle düzenlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yargı denetimi dışında kalan işlemler",
+   "tam_metin": "(1) Yargı denetimi dışında kalan idarî işlemlerden kişinin çalışma hayatını ve mesleki onurunu etkileyecek nitelikte olanlar, bu Kanun kapsamına dahildir. Bu şekilde sağlanan bilgi edinme hakkı işlemin yargı denetimine açılması sonucunu doğurmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yargı denetimi dışında kalan idarî işlemlerden kişinin çalışma hayatını ve mesleki onurunu etkileyecek nitelikte olanlar, bu Kanun kapsamına dahildir. Bu şekilde sağlanan bilgi edinme hakkı işlemin yargı denetimine açılması sonucunu doğurmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Devlet sırrına ilişkin bilgi veya belgeler",
+   "tam_metin": "(1) Açıklanması hâlinde Devletin emniyetine, dış ilişkilerine, millî savunmasına ve millî güvenliğine açıkça zarar verecek ve niteliği itibarıyla Devlet sırrı olan gizlilik dereceli bilgi veya belgeler, bilgi edinme hakkı kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açıklanması hâlinde Devletin emniyetine, dış ilişkilerine, millî savunmasına ve millî güvenliğine açıkça zarar verecek ve niteliği itibarıyla Devlet sırrı olan gizlilik dereceli bilgi veya belgeler, bilgi edinme hakkı kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Ülkenin ekonomik çıkarlarına ilişkin bilgi veya belgeler",
+   "tam_metin": "(1) Açıklanması ya da zamanından önce açıklanması hâlinde, ülkenin ekonomik çıkarlarına zarar verecek veya haksız rekabet ve kazanca sebep olacak bilgi veya belgeler, bu Kanun kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açıklanması ya da zamanından önce açıklanması hâlinde, ülkenin ekonomik çıkarlarına zarar verecek veya haksız rekabet ve kazanca sebep olacak bilgi veya belgeler, bu Kanun kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 18",
+   "madde_basligi": "İstihbarata ilişkin bilgi veya belgeler",
+   "tam_metin": "(1) Sivil ve askerî istihbarat birimlerinin görev ve faaliyetlerine ilişkin bilgi veya belgeler, bu Kanun kapsamı dışındadır.\n(2) Ancak, bu bilgi ve belgeler kişilerin çalışma hayatını ve meslek onurunu etkileyecek nitelikte ise, istihbarata ilişkin bilgi ve belgeler bilgi edinme hakkı kapsamı içindedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sivil ve askerî istihbarat birimlerinin görev ve faaliyetlerine ilişkin bilgi veya belgeler, bu Kanun kapsamı dışındadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ancak, bu bilgi ve belgeler kişilerin çalışma hayatını ve meslek onurunu etkileyecek nitelikte ise, istihbarata ilişkin bilgi ve belgeler bilgi edinme hakkı kapsamı içindedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 19",
+   "madde_basligi": "İdarî soruşturmaya ilişkin bilgi veya belgeler",
+   "tam_metin": "(1) Kurum ve kuruluşların yetkili birimlerince yürütülen idarî soruşturmalarla ilgili olup, açıklanması veya zamanından önce açıklanması hâlinde;\na) Kişilerin özel hayatına açıkça haksız müdahale sonucunu doğuracak,\nb) Kişilerin veya soruşturmayı yürüten görevlilerin hayatını ya da güvenliğini tehlikeye sokacak,\nc) Soruşturmanın güvenliğini tehlikeye düşürecek,\nd) Gizli kalması gereken bilgi kaynağının açığa çıkmasına neden olacak veya soruşturma ile ilgili benzeri bilgi ve bilgi kaynaklarının temin edilmesini güçleştirecek, bilgi veya belgeler, bu Kanun kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşların yetkili birimlerince yürütülen idarî soruşturmalarla ilgili olup, açıklanması veya zamanından önce açıklanması hâlinde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kişilerin özel hayatına açıkça haksız müdahale sonucunu doğuracak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kişilerin veya soruşturmayı yürüten görevlilerin hayatını ya da güvenliğini tehlikeye sokacak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Soruşturmanın güvenliğini tehlikeye düşürecek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Gizli kalması gereken bilgi kaynağının açığa çıkmasına neden olacak veya soruşturma ile ilgili benzeri bilgi ve bilgi kaynaklarının temin edilmesini güçleştirecek, bilgi veya belgeler, bu Kanun kapsamı dışındadır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Adlî soruşturma ve kovuşturmaya ilişkin bilgi veya belgeler",
+   "tam_metin": "(1) Açıklanması veya zamanından önce açıklanması hâlinde;\na) Suç işlenmesine yol açacak,\nb) Suçların önlenmesi ve soruşturulması ya da suçluların kanunî yollarla yakalanıp kovuşturulmasını tehlikeye düşürecek,\nc) Yargılama görevinin gereğince yerine getirilmesini engelleyecek,\nd) Hakkında dava açılmış bir kişinin adil yargılanma hakkını ihlâl edecek, Nitelikteki bilgi veya belgeler, bu Kanun kapsamı dışındadır. 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, 18.6.1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu, 6.1.1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu ve diğer özel kanun hükümleri saklıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açıklanması veya zamanından önce açıklanması hâlinde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Suç işlenmesine yol açacak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Suçların önlenmesi ve soruşturulması ya da suçluların kanunî yollarla yakalanıp kovuşturulmasını tehlikeye düşürecek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yargılama görevinin gereğince yerine getirilmesini engelleyecek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Hakkında dava açılmış bir kişinin adil yargılanma hakkını ihlâl edecek, Nitelikteki bilgi veya belgeler, bu Kanun kapsamı dışındadır. 4.4.1929 tarihli ve 1412 sayılı Ceza Muhakemeleri Usulü Kanunu, 18.6.1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu, 6.1.1982 tarihli ve 2577 sayılı İdari Yargılama Usulü Kanunu ve diğer özel kanun hükümleri saklıdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Özel hayatın gizliliği",
+   "tam_metin": "(1) Kişinin izin verdiği hâller saklı kalmak üzere, özel hayatın gizliliği kapsamında, açıklanması hâlinde kişinin sağlık bilgileri ile özel ve aile hayatına, şeref ve haysiyetine, meslekî ve ekonomik değerlerine haksız müdahale oluşturacak bilgi veya belgeler, bilgi edinme hakkı kapsamı dışındadır.\n(2) Kamu yararının gerektirdiği hâllerde, kişisel bilgi veya belgeler, kurum ve kuruluşlar tarafından, ilgili kişiye en az yedi gün önceden haber verilerek yazılı rızası alınmak koşuluyla açıklanabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kişinin izin verdiği hâller saklı kalmak üzere, özel hayatın gizliliği kapsamında, açıklanması hâlinde kişinin sağlık bilgileri ile özel ve aile hayatına, şeref ve haysiyetine, meslekî ve ekonomik değerlerine haksız müdahale oluşturacak bilgi veya belgeler, bilgi edinme hakkı kapsamı dışındadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kamu yararının gerektirdiği hâllerde, kişisel bilgi veya belgeler, kurum ve kuruluşlar tarafından, ilgili kişiye en az yedi gün önceden haber verilerek yazılı rızası alınmak koşuluyla açıklanabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m22",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Haberleşmenin gizliliği",
+   "tam_metin": "(1) Haberleşmenin gizliliği esasını ihlâl edecek bilgi veya belgeler, bu Kanun kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Haberleşmenin gizliliği esasını ihlâl edecek bilgi veya belgeler, bu Kanun kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m23",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Ticarî sır",
+   "tam_metin": "(1) Kanunlarda ticarî sır olarak nitelenen bilgi veya belgeler ile, kurum ve kuruluşlar tarafından gerçek veya tüzel kişilerden gizli kalması kaydıyla sağlanan ticarî ve malî bilgiler, bu Kanun kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanunlarda ticarî sır olarak nitelenen bilgi veya belgeler ile, kurum ve kuruluşlar tarafından gerçek veya tüzel kişilerden gizli kalması kaydıyla sağlanan ticarî ve malî bilgiler, bu Kanun kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m24",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Fikir ve sanat eserleri",
+   "tam_metin": "(1) Fikir ve sanat eserlerine ilişkin olarak yapılacak bilgi edinme başvuruları hakkında ilgili kanun hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fikir ve sanat eserlerine ilişkin olarak yapılacak bilgi edinme başvuruları hakkında ilgili kanun hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m25",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Kurum içi düzenlemeler",
+   "tam_metin": "(1) Kurum ve kuruluşların, kamuoyunu ilgilendirmeyen ve sadece kendi personeli ile kurum içi uygulamalarına ilişkin düzenlemeler hakkındaki bilgi veya belgeler, bilgi edinme hakkının kapsamı dışındadır. Ancak, söz konusu düzenlemeden etkilenen kurum çalışanlarının bilgi edinme hakları saklıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşların, kamuoyunu ilgilendirmeyen ve sadece kendi personeli ile kurum içi uygulamalarına ilişkin düzenlemeler hakkındaki bilgi veya belgeler, bilgi edinme hakkının kapsamı dışındadır. Ancak, söz konusu düzenlemeden etkilenen kurum çalışanlarının bilgi edinme hakları saklıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m26",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Kurum içi görüş, bilgi notu ve tavsiyeler",
+   "tam_metin": "(1) Kurum ve kuruluşların faaliyetlerini yürütmek üzere, elde ettikleri görüş, bilgi notu, teklif ve tavsiye niteliğindeki bilgi veya belgeler, kurum ve kuruluş tarafından aksi kararlaştırılmadıkça bilgi edinme hakkı kapsamındadır.\n(2) Bilimsel, kültürel, istatistik, teknik, tıbbî, malî, hukukî ve benzeri uzmanlık alanlarında yasal olarak görüş verme yükümlülüğü bulunan kişi, birim ya da kurumların görüşleri, kurum ve kuruluşların alacakları kararlara esas teşkil etmesi kaydıyla bilgi edinme istemlerine açıktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşların faaliyetlerini yürütmek üzere, elde ettikleri görüş, bilgi notu, teklif ve tavsiye niteliğindeki bilgi veya belgeler, kurum ve kuruluş tarafından aksi kararlaştırılmadıkça bilgi edinme hakkı kapsamındadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilimsel, kültürel, istatistik, teknik, tıbbî, malî, hukukî ve benzeri uzmanlık alanlarında yasal olarak görüş verme yükümlülüğü bulunan kişi, birim ya da kurumların görüşleri, kurum ve kuruluşların alacakları kararlara esas teşkil etmesi kaydıyla bilgi edinme istemlerine açıktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m27",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Tavsiye ve mütalaa talepleri",
+   "tam_metin": "(1) Tavsiye ve mütalaa talepleri bu Kanun kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tavsiye ve mütalaa talepleri bu Kanun kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m28",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bilgi Edinme Hakkının Sınırları",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Gizliliği kaldırılan bilgi veya belgeler",
+   "tam_metin": "(1) Gizliliği kaldırılmış olan bilgi veya belgeler, bu Kanunda belirtilen diğer istisnalar kapsamına girmiyor ise, bilgi edinme başvurularına açık hâle gelir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Gizliliği kaldırılmış olan bilgi veya belgeler, bu Kanunda belirtilen diğer istisnalar kapsamına girmiyor ise, bilgi edinme başvurularına açık hâle gelir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m29",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Ceza hükümleri",
+   "tam_metin": "(1) Bu Kanunun uygulanmasında ihmâli, kusuru veya kastı bulunan memurlar ve diğer kamu görevlileri hakkında, işledikleri fiillerin genel hükümler çerçevesinde ceza kovuşturması gerektirmesi hususu saklı kalmak kaydıyla, tâbi oldukları mevzuatta yer alan disiplin cezaları uygulanır.\n(2) Bu Kanunla erişilen bilgi ve belgeler ticarî amaçla çoğaltılamaz ve kullanılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun uygulanmasında ihmâli, kusuru veya kastı bulunan memurlar ve diğer kamu görevlileri hakkında, işledikleri fiillerin genel hükümler çerçevesinde ceza kovuşturması gerektirmesi hususu saklı kalmak kaydıyla, tâbi oldukları mevzuatta yer alan disiplin cezaları uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Kanunla erişilen bilgi ve belgeler ticarî amaçla çoğaltılamaz ve kullanılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m30",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Rapor düzenlenmesi",
+   "tam_metin": "(1) Kurum ve kuruluşlar, bir önceki yıla ait olmak üzere;\na) Kendilerine yapılan bilgi edinme başvurularının sayısını,\nb) Olumlu cevaplanarak bilgi veya belgelere erişim sağlanan başvuru sayısını,\nc) Reddedilen başvuru sayısı ve bunların dağılımını gösterir istatistik bilgileri,\nd) Gizli ya da sır niteliğindeki bilgiler çıkarılarak ya da bu nitelikteki bilgiler ayrılarak bilgi veya belgelere erişim sağlanan başvuru sayısını,\ne) Başvurunun reddedilmesi üzerine itiraz edilen başvuru sayısı ile bunların sonuçlarını, Gösterir bir rapor hazırlayarak, bu raporları her yıl Şubat ayının sonuna kadar Bilgi Edinme Değerlendirme Kuruluna gönderirler. Bağlı, ilgili ve ilişkili kamu kurum ve kuruluşları raporlarını bağlı, ilgili ya da ilişkili oldukları bakanlık vasıtasıyla iletirler. Kurul, hazırlayacağı genel raporu, söz konusu kurum ve kuruluşların raporları ile birlikte her yıl Nisan ayının sonuna kadar Türkiye Büyük Millet Meclisine gönderir. Bu raporlar takip eden iki ay içinde Türkiye Büyük Millet Meclisi Başkanlığınca kamuoyuna açıklanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum ve kuruluşlar, bir önceki yıla ait olmak üzere;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kendilerine yapılan bilgi edinme başvurularının sayısını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Olumlu cevaplanarak bilgi veya belgelere erişim sağlanan başvuru sayısını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Reddedilen başvuru sayısı ve bunların dağılımını gösterir istatistik bilgileri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Gizli ya da sır niteliğindeki bilgiler çıkarılarak ya da bu nitelikteki bilgiler ayrılarak bilgi veya belgelere erişim sağlanan başvuru sayısını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Başvurunun reddedilmesi üzerine itiraz edilen başvuru sayısı ile bunların sonuçlarını, Gösterir bir rapor hazırlayarak, bu raporları her yıl Şubat ayının sonuna kadar Bilgi Edinme Değerlendirme Kuruluna gönderirler. Bağlı, ilgili ve ilişkili kamu kurum ve kuruluşları raporlarını bağlı, ilgili ya da ilişkili oldukları bakanlık vasıtasıyla iletirler. Kurul, hazırlayacağı genel raporu, söz konusu kurum ve kuruluşların raporları ile birlikte her yıl Nisan ayının sonuna kadar Türkiye Büyük Millet Meclisine gönderir. Bu raporlar takip eden iki ay içinde Türkiye Büyük Millet Meclisi Başkanlığınca kamuoyuna açıklanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m31",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Yönetmelik",
+   "tam_metin": "(1) Bu Kanunun uygulanması ile ilgili esas ve usullerin belirlenmesine ilişkin yönetmelik, Kanunun yayımını takip eden altı ay içinde Cumhurbaşkanlığı tarafından hazırlanarak (…) yürürlüğe konulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun uygulanması ile ilgili esas ve usullerin belirlenmesine ilişkin yönetmelik, Kanunun yayımını takip eden altı ay içinde Cumhurbaşkanlığı tarafından hazırlanarak (…) yürürlüğe konulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m32",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Kanun yayımı tarihinden itibaren altı ay sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun yayımı tarihinden itibaren altı ay sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4982_m33",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Kanun hükümlerini Cumhurbaşkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun hükümlerini Cumhurbaşkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

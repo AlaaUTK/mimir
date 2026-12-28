@@ -1,0 +1,450 @@
+{
+ "mevzuat_id": "mevzuat:izin_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi İzin Yönergesi",
+ "kisa_ad": "İzin Yönergesi",
+ "madde_prefix": "izin_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "047 İZİN YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:izin_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; OSTİM Teknik Üniversitesinde görev yapan idari ve akademik personel izin işlemlerinin usul ve esaslarını belirlemektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; OSTİM Teknik Üniversitesinde görev yapan idari ve akademik personel izin işlemlerinin usul ve esaslarını belirlemektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge; OSTİM Teknik Üniversitesi’nde görev yapan tüm idari ve akademik personeli kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; OSTİM Teknik Üniversitesi’nde görev yapan tüm idari ve akademik personeli kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge; 4.11.1981 tarihli ve 2547 sayılı Yüksek Öğretim Kanunu, 10.06.2003 tarihli ve 4857 sayılı İş Kanunu, 03.03.2004 tarihli ve 25391 sayılı Yıllık Ücretli İzin Yönetmeliği ve 06.04.2004 tarihli ve 25425 sayılı İş Kanunu’na İlişkin Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği’ne dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; 4.11.1981 tarihli ve 2547 sayılı Yüksek Öğretim Kanunu, 10.06.2003 tarihli ve 4857 sayılı İş Kanunu, 03.03.2004 tarihli ve 25391 sayılı Yıllık Ücretli İzin Yönetmeliği ve 06.04.2004 tarihli ve 25425 sayılı İş Kanunu’na İlişkin Fazla Çalışma ve Fazla Sürelerle Çalışma Yönetmeliği’ne dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönerge ’de geçen;\na) Akademik Personel: Ostim Teknik Üniversitesi’nde görev yapan tam ve yarı zamanlı Öğretim üyeleri, Öğretim görevlileri ve araştırma görevlilerini,\nb) Birim Amiri: Ostim Teknik Üniversitesi’nde görev yapan Rektör, Dekan, Enstitü Müdürü, Yüksekokul Müdürü, Meslek Yüksekokul Müdürü, Genel Sekreter, Daire Başkanı\nc) Fazla Çalışma: Haftalık 45 saati aşan çalışmaları,\nç) İdari Personel: Ostim Teknik Üniversitesinde görev yapan İdari personeli,\nd) İşveren: Üniversiteyi,\ne) Senato: Ostim Teknik Üniversitesi Senatosunu,\nf) Üniversite: Ostim Teknik Üniversitesini,\ng) Yönetim Kurulu: Ostim Teknik Üniversitesi Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge ’de geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Akademik Personel: Ostim Teknik Üniversitesi’nde görev yapan tam ve yarı zamanlı Öğretim üyeleri, Öğretim görevlileri ve araştırma görevlilerini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Birim Amiri: Ostim Teknik Üniversitesi’nde görev yapan Rektör, Dekan, Enstitü Müdürü, Yüksekokul Müdürü, Meslek Yüksekokul Müdürü, Genel Sekreter, Daire Başkanı"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Fazla Çalışma: Haftalık 45 saati aşan çalışmaları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İdari Personel: Ostim Teknik Üniversitesinde görev yapan İdari personeli,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşveren: Üniversiteyi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Senato: Ostim Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite: Ostim Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yönetim Kurulu: Ostim Teknik Üniversitesi Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yıllık ücretli izne hak kazanma ve izin kullanma dönemi",
+   "tam_metin": "(1) Üniversite Akademik ve İdari personeline verilecek yıllık ücretli izinler aşağıda belirtilen esaslar doğrultusunda hak edilir ve kullandırılır:\na) 4857 sayılı Kanun gereği Akademik ve İdari personel, işe başladığı günden başlayarak deneme süresi de dâhil olmak üzere, fiili olarak 1 (bir) yılı tamamladığında yıllık izne hak kazanır.\nb) Her hizmet yılına ait hak edilen yıllık izin, 4857 Sayılı İş Kanunu’nun 54’üncü maddesinde belirtildiği gibi gelecek hizmet yılı içinde kullanılır. Yıllık izinlerin ait olduğu yıl içinde kullanılması esastır.\nc) İzinler, Personelin talebi, kurumun ilkeleri ve işin gerekleri göz önüne alınarak amirin uygun bulacağı zamanlarda kullanılabilir. Olağanüstü hallerde ve Rektörlük tarafından görülen lüzum üzerine izin kullanılması durdurulabileceği gibi, birikmiş izinler toplu olarak da verilebilir. Bu durumda yönetimin kararı esastır.\nç) Hizmet süresi 1 (bir) yıldan az olan personel, birim amiri uygun görüş bildirirse ilk hak edeceği yıllık iznine mahsuben (en fazla 10 gün) izin kullanılır. Mahsuben izin kullanan personel, yıllık ücretli izin hakkı dolmadan işten ayrılırsa kullanılan izin ücreti alacaklarından mahsup edilir. Personelin alacaklarının kullanılan avans izne yetmemesi halinde izinden kalan borç tutarı personele bildirildiği tarihten itibaren 1 ay içerisinde ödenir.\nd) İlgili yıla ilişkin iznin bir bölümünün on günden aşağı olmamak üzere kullanılması gerekir. Kalan izin süresinin kullanımı ilgili personelin talebi ve birim amirinin onayına bağlıdır.\ne) Yıllık ücretli izin günlerinin hesabında izin süresine rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz.\nf) Yıllık ücretli izin sırasında hastalanan personelin Sosyal Güvenlik Kurumu tarafından kabul edilen hastalık raporunu zamanında ibraz etmesi veya ilgili birim amirine ulaştırması durumunda, hasta olduğu günler yıllık izninden sayılmaz.\ng) Birimlerdeki iş planlamalarının yapılmasını sağlamak amacıyla her yıl 31 Aralık tarihine kadar tüm personel bir sonraki yılda kullanacağı iznin planlamasını yaparak ilgili birimlere bildirmek zorundadır. Acil durumlar dışında, izinler planlanan ve amirlerce uygun görülen zamanlarda kullanılır.\nğ) Olağanüstü durumlarda yıllık izin durdurulur ve kalan yıllık izinlerini daha sonra kullanmak üzere personel görevinin başına çağrılır.\nh) Akademik personelin yıllık izinlerini zorunlu hâller dışında eğitim-öğretim dönemleri dışında ve yarıyıl tatilinde kullanması esastır. Ancak, zorunlu hallerde personelin izin formu ile birlikte mazeretini beyan etmesi ve mazeretinin geçerli olduğunun kabul edilmesi hâlinde yıllık izin kullanabilir.\nı) İzin vermeye yetkili birim amirleri, izne ayrılacak personelin yerine kimin vekâlet edeceğini personel izne ayrılmadan önce belirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Akademik ve İdari personeline verilecek yıllık ücretli izinler aşağıda belirtilen esaslar doğrultusunda hak edilir ve kullandırılır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "4857 sayılı Kanun gereği Akademik ve İdari personel, işe başladığı günden başlayarak deneme süresi de dâhil olmak üzere, fiili olarak 1 (bir) yılı tamamladığında yıllık izne hak kazanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Her hizmet yılına ait hak edilen yıllık izin, 4857 Sayılı İş Kanunu’nun 54’üncü maddesinde belirtildiği gibi gelecek hizmet yılı içinde kullanılır. Yıllık izinlerin ait olduğu yıl içinde kullanılması esastır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İzinler, Personelin talebi, kurumun ilkeleri ve işin gerekleri göz önüne alınarak amirin uygun bulacağı zamanlarda kullanılabilir. Olağanüstü hallerde ve Rektörlük tarafından görülen lüzum üzerine izin kullanılması durdurulabileceği gibi, birikmiş izinler toplu olarak da verilebilir. Bu durumda yönetimin kararı esastır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Hizmet süresi 1 (bir) yıldan az olan personel, birim amiri uygun görüş bildirirse ilk hak edeceği yıllık iznine mahsuben (en fazla 10 gün) izin kullanılır. Mahsuben izin kullanan personel, yıllık ücretli izin hakkı dolmadan işten ayrılırsa kullanılan izin ücreti alacaklarından mahsup edilir. Personelin alacaklarının kullanılan avans izne yetmemesi halinde izinden kalan borç tutarı personele bildirildiği tarihten itibaren 1 ay içerisinde ödenir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İlgili yıla ilişkin iznin bir bölümünün on günden aşağı olmamak üzere kullanılması gerekir. Kalan izin süresinin kullanımı ilgili personelin talebi ve birim amirinin onayına bağlıdır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yıllık ücretli izin günlerinin hesabında izin süresine rastlayan ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yıllık ücretli izin sırasında hastalanan personelin Sosyal Güvenlik Kurumu tarafından kabul edilen hastalık raporunu zamanında ibraz etmesi veya ilgili birim amirine ulaştırması durumunda, hasta olduğu günler yıllık izninden sayılmaz."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Birimlerdeki iş planlamalarının yapılmasını sağlamak amacıyla her yıl 31 Aralık tarihine kadar tüm personel bir sonraki yılda kullanacağı iznin planlamasını yaparak ilgili birimlere bildirmek zorundadır. Acil durumlar dışında, izinler planlanan ve amirlerce uygun görülen zamanlarda kullanılır."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Olağanüstü durumlarda yıllık izin durdurulur ve kalan yıllık izinlerini daha sonra kullanmak üzere personel görevinin başına çağrılır."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Akademik personelin yıllık izinlerini zorunlu hâller dışında eğitim-öğretim dönemleri dışında ve yarıyıl tatilinde kullanması esastır. Ancak, zorunlu hallerde personelin izin formu ile birlikte mazeretini beyan etmesi ve mazeretinin geçerli olduğunun kabul edilmesi hâlinde yıllık izin kullanabilir."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "İzin vermeye yetkili birim amirleri, izne ayrılacak personelin yerine kimin vekâlet edeceğini personel izne ayrılmadan önce belirler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "İzin vermeye Yetkili Amirler",
+   "tam_metin": "(1) Akademik ve İdari personel için izin vermeye yetkili amirler şunlardır:\na) Mütevelli Heyeti Başkanı; Rektöre,\nb) Rektör; Rektör yardımcısına, Dekan, Meslek Yüksekokulu Müdürü, Araştırma ve Uygulama Merkez Müdürü, Enstitü Müdürü,\nc) Dekan; Dekan yardımcısına, ilgili dekanlığa bağlı öğretim elemanlarına ve idari personele,\nç) Genel Sekreter; genel sekreter yardımcısına\nd) Meslek Yüksek Okulu Müdürü; İlgili meslek yüksekokulu müdür yardımcısına, Meslek Yüksekokulu öğretim elemanlarına ve idari personele,\ne) Enstitü Müdürü; Enstitü Müdür Yardımcısına ve ilgili Enstitüye bağlı idari personele,\nf) İdari Birim Amiri (Daire Başkanı/Müdür); Biriminde görevli idari personele,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik ve İdari personel için izin vermeye yetkili amirler şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Mütevelli Heyeti Başkanı; Rektöre,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektör; Rektör yardımcısına, Dekan, Meslek Yüksekokulu Müdürü, Araştırma ve Uygulama Merkez Müdürü, Enstitü Müdürü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Dekan; Dekan yardımcısına, ilgili dekanlığa bağlı öğretim elemanlarına ve idari personele,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Genel Sekreter; genel sekreter yardımcısına"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Meslek Yüksek Okulu Müdürü; İlgili meslek yüksekokulu müdür yardımcısına, Meslek Yüksekokulu öğretim elemanlarına ve idari personele,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Enstitü Müdürü; Enstitü Müdür Yardımcısına ve ilgili Enstitüye bağlı idari personele,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İdari Birim Amiri (Daire Başkanı/Müdür); Biriminde görevli idari personele,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yıllık Ücretli İzin Süreleri",
+   "tam_metin": "(1) 4857 sayılı İş Kanunu’nun 53’üncü maddesine göre, üniversitede görev yapan personelin, yıllık hizmetlerine göre kullanabilecekleri izin süreleri;\na) Hizmet süresi 1 (bir) yıldan 5 (beş) yıla kadar (beş yıl dâhil) olan personel için; 14 (on dört) gün,\nb) Hizmet süresi 5 (beş) yıldan fazla 15 (on beş) yıldan (on beş yıl dâhil) az olan personel için; 20 (yirmi) gün,\nc) Hizmet süresi 15 (on beş) yıldan fazla olanlar için ise; 26 (yirmi altı) gündür.\nç) 50 (elli) ve daha yukarı yaştaki personele verecek izin süresi 20 (yirmi) günden az olmayacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4857 sayılı İş Kanunu’nun 53’üncü maddesine göre, üniversitede görev yapan personelin, yıllık hizmetlerine göre kullanabilecekleri izin süreleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hizmet süresi 1 (bir) yıldan 5 (beş) yıla kadar (beş yıl dâhil) olan personel için; 14 (on dört) gün,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Hizmet süresi 5 (beş) yıldan fazla 15 (on beş) yıldan (on beş yıl dâhil) az olan personel için; 20 (yirmi) gün,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hizmet süresi 15 (on beş) yıldan fazla olanlar için ise; 26 (yirmi altı) gündür."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "50 (elli) ve daha yukarı yaştaki personele verecek izin süresi 20 (yirmi) günden az olmayacaktır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Mazeret İzini",
+   "tam_metin": "(1) Mazeret izinleri 4857 sayılı İş Kanunu’nun 55’inci maddesinin (ı) bendinde yer alan ve aşağıda belirtilen hükümler çerçevesinde kullanılır.\na) Personelin kendisinin evlenmesinde 3 (üç) iş günü,\nb) Personelin çocuğunun doğumunda 5 (beş) iş günü\nc) Personelin anne, baba, eş, çocuk veya kardeşinin ölümünde 3 (üç) iş günü\nç) Personelin en az yüzde yetmiş (%70) oranında engelli veya kronik hastalığı olan çocuğunun tedavisinde, hastalık raporuna dayalı olarak ve çalışan ebeveynden sadece biri tarafından kullanılması kaydıyla, bir yıl içerisinde toptan veya bölümler hâlinde, on güne kadar ücretli izin verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mazeret izinleri 4857 sayılı İş Kanunu’nun 55’inci maddesinin (ı) bendinde yer alan ve aşağıda belirtilen hükümler çerçevesinde kullanılır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Personelin kendisinin evlenmesinde 3 (üç) iş günü,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Personelin çocuğunun doğumunda 5 (beş) iş günü"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Personelin anne, baba, eş, çocuk veya kardeşinin ölümünde 3 (üç) iş günü"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Personelin en az yüzde yetmiş (%70) oranında engelli veya kronik hastalığı olan çocuğunun tedavisinde, hastalık raporuna dayalı olarak ve çalışan ebeveynden sadece biri tarafından kullanılması kaydıyla, bir yıl içerisinde toptan veya bölümler hâlinde, on güne kadar ücretli izin verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m9",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Hastalık izni",
+   "tam_metin": "(1) Hastalık izni aşağıda belirtilen ilkeler doğrultusunda kullanılır.\na) Personel, hastalığını raporla belgelemesi durumunda hastalığı süresince izinli sayılır.\nb) Sağlık raporunun aynı gün içerisinde İnsan Kaynakları Daire Başkanlığı’na ulaştırılması gerekir.\nc) Aynı takvim ayı içerisinde personelin tek seferde veya bölümler hâlinde 2 (iki) güne kadar olan rapor günlerine ait ücreti personel maaşından kesilmez, ancak 3 (üç) gün ve üzeri olan rapor günlerine ait ücreti bağlı olduğu sosyal güvenlik kurumu tarafından ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hastalık izni aşağıda belirtilen ilkeler doğrultusunda kullanılır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Personel, hastalığını raporla belgelemesi durumunda hastalığı süresince izinli sayılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sağlık raporunun aynı gün içerisinde İnsan Kaynakları Daire Başkanlığı’na ulaştırılması gerekir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Aynı takvim ayı içerisinde personelin tek seferde veya bölümler hâlinde 2 (iki) güne kadar olan rapor günlerine ait ücreti personel maaşından kesilmez, ancak 3 (üç) gün ve üzeri olan rapor günlerine ait ücreti bağlı olduğu sosyal güvenlik kurumu tarafından ödenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m10",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Doğum izni",
+   "tam_metin": "(1) Kadın personelin doğum izni, 4857 Sayılı Kanunu’n 74. maddesi gereğince aşağıdaki esaslara göre düzenlenir:\na) Hamile personelin, doğumdan önce 8 ve doğumdan sonra 8 hafta olmak üzere toplam 16 haftalık süre için çalıştırılmamaları esastır.\nb) Ancak, doğum öncesi üçüncü haftaya kadar “çalışabilir raporu” alan ve sağlık durumu uygun olan personelin talebi hâlinde, çalıştığı süreler doğum sonrası süreye eklenir.\nc) Doğumdan önce 8 haftalık süre içinde doğum izninde iken erken doğum yapan personel, doğumdan önceki iznini de doğum sonrasına aktarabilir. Bu süreler hekim raporu ile belirlenir.\nç) Doğum yapan kadın çalışana, 16 haftalık süreyi tamamladıktan sonra, talep etmesi durumunda en fazla 6 aya kadar ücretsiz izin verilir.\nd) Kadın personele bir yaşından küçük çocuklarını emzirmeleri için günde toplam bir buçuk saat süt izni verilir. Bu sürenin hangi saatler arasında ve kaça bölünerek kullanılacağını personel kendisi belirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kadın personelin doğum izni, 4857 Sayılı Kanunu’n 74. maddesi gereğince aşağıdaki esaslara göre düzenlenir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hamile personelin, doğumdan önce 8 ve doğumdan sonra 8 hafta olmak üzere toplam 16 haftalık süre için çalıştırılmamaları esastır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ancak, doğum öncesi üçüncü haftaya kadar “çalışabilir raporu” alan ve sağlık durumu uygun olan personelin talebi hâlinde, çalıştığı süreler doğum sonrası süreye eklenir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Doğumdan önce 8 haftalık süre içinde doğum izninde iken erken doğum yapan personel, doğumdan önceki iznini de doğum sonrasına aktarabilir. Bu süreler hekim raporu ile belirlenir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Doğum yapan kadın çalışana, 16 haftalık süreyi tamamladıktan sonra, talep etmesi durumunda en fazla 6 aya kadar ücretsiz izin verilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kadın personele bir yaşından küçük çocuklarını emzirmeleri için günde toplam bir buçuk saat süt izni verilir. Bu sürenin hangi saatler arasında ve kaça bölünerek kullanılacağını personel kendisi belirler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m11",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Akademik personel araştırma izni",
+   "tam_metin": "(1) En az 1 yıllık çalışma süresini doldurmuş olan akademik personelin, kütüphane, tez, araştırma, yüksek lisans, doktora çalışmaları vb. akademik faaliyetleriyle ilgili olarak bölüm/program/anabilim dalı başkanının önerisi ve dekanın/müdürün teklifi üzerine Üniversite Yönetim Kurulunun kararıyla haftada 1 gün üniversite dışında bulunabilmesi için izin verilebilir.\n(2) Araştırma görevlilerinde 1 yıllık çalışma süresini doldurmuş olma koşulu aranmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "En az 1 yıllık çalışma süresini doldurmuş olan akademik personelin, kütüphane, tez, araştırma, yüksek lisans, doktora çalışmaları vb. akademik faaliyetleriyle ilgili olarak bölüm/program/anabilim dalı başkanının önerisi ve dekanın/müdürün teklifi üzerine Üniversite Yönetim Kurulunun kararıyla haftada 1 gün üniversite dışında bulunabilmesi için izin verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Araştırma görevlilerinde 1 yıllık çalışma süresini doldurmuş olma koşulu aranmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m12",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Aylıksız (ücretsiz) izin",
+   "tam_metin": "(1) Aşağıdaki koşullarda ücretsiz izin verilebilir.\na) Eğitim amaçlı ücretsiz izinler Akademik personel için, bilimsel ve akademik çalışmalarda bulunmak, mesleki gelişimlerine katkıda bulunmak amacıyla yurt içi veya dışında bulunan üniversitelerde görevlendirilmek üzere ilgili Yönetim Kurulu Kararı üzerine Üniversite Yönetim Kurulunun kararıyla ücretsiz izin verilebilir. Bu kapsamda yurt dışına bilimsel ve akademik çalışma için ekli taahhütnameyi imzalamak suretiyle ücretsiz izinli gideceklerin dönüşlerinde, yurtiçi ücretsiz izinli oldukları sürenin yarısı ve yurt dışı ücretsiz izinli oldukları sürenin tamamı kadar üniversitede hizmet yapması zorunludur.\nb) Diğer ücretsiz izinler\n1) Akademik ve idari personelin izin talepleri; bir dönem önce bildirilmeli, izin talebine ait gerekçeli dilekçesi, kesin tarihleri ve diğer koşullar sağlanmış olmalıdır.\n2) Ücretsiz izin talebinde bulunabilmesi için personelin üniversitede en az bir yılını doldurmuş olması şarttır.\n3) Bununla birlikte, 1 yılını doldurmamış akademik personele, mesleği ile alakalı, kendisine ve üniversiteye katkı sağlayacak yurt içi ve yurt dışı eğitim, sertifikasyon programları gibi zorunlu hâllerde belgelendirilmiş ve gerekçelendirilmiş yazılı talebi üzerine, istisnai olarak Üniversite Yönetim Kurulu kararı ve Rektörlük Makamının onayıyla 2 aya kadar ücretsiz izin kullandırılabilir.\n4) Ücretsiz izine ayrılan personelin özlük hakları ücretsiz izin süresince askıya alınır. Bu süre boyunca herhangi bir ücret tahakkuku yapılmaz. Ücretsiz izinde geçirilen süre, yıllık ücretli izin ve emeklilik süresinin hesabında dikkate alınmaz.\n5) Ücretsiz İzin dönüşünden itibaren herhangi bir mazeret göstermeksizin göreve başlamayanlar, çalışma haklarını kaybeder ve istifa etmiş sayılırlar.\n6) Ücretsiz izin dönüş tarihleri, personelin bağlı bulunduğu birim amiri tarafından kontrol edilir, süre sonunda göreve başlamayan personel hakkında durum tespiti yapılarak Personel Müdürlüğüne bildirilir.\n7) Analık izninin bitiminden itibaren çocuğunun bakımı ve yetiştirilmesi amacıyla ve çocuğun hayatta olması kaydıyla kadın işçi ile üç yaşını doldurmamış çocuğu evlat edinen kadın veya erkek işçilere istekleri hâlinde, birinci doğumda altmış gün, ikinci doğumda yüz yirmi gün, sonraki doğumlarda ise yüz seksen gün süreyle haftalık çalışma süresinin yarısı kadar ücretsiz izin verilir. Çoğul doğum hâlinde bu sürelere otuzar gün eklenir. Çocuğun engelli doğduğunun doktor raporu ile belgelendirilmesi hâlinde bu süre üç yüz altmış gün olarak uygulanır. Bu hükümlerden yararlanılan süre içerisinde süt iznine ilişkin hükümler uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıdaki koşullarda ücretsiz izin verilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Eğitim amaçlı ücretsiz izinler Akademik personel için, bilimsel ve akademik çalışmalarda bulunmak, mesleki gelişimlerine katkıda bulunmak amacıyla yurt içi veya dışında bulunan üniversitelerde görevlendirilmek üzere ilgili Yönetim Kurulu Kararı üzerine Üniversite Yönetim Kurulunun kararıyla ücretsiz izin verilebilir. Bu kapsamda yurt dışına bilimsel ve akademik çalışma için ekli taahhütnameyi imzalamak suretiyle ücretsiz izinli gideceklerin dönüşlerinde, yurtiçi ücretsiz izinli oldukları sürenin yarısı ve yurt dışı ücretsiz izinli oldukları sürenin tamamı kadar üniversitede hizmet yapması zorunludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Diğer ücretsiz izinler",
+       "alt_bentler": [
+        "Akademik ve idari personelin izin talepleri; bir dönem önce bildirilmeli, izin talebine ait gerekçeli dilekçesi, kesin tarihleri ve diğer koşullar sağlanmış olmalıdır.",
+        "Ücretsiz izin talebinde bulunabilmesi için personelin üniversitede en az bir yılını doldurmuş olması şarttır.",
+        "Bununla birlikte, 1 yılını doldurmamış akademik personele, mesleği ile alakalı, kendisine ve üniversiteye katkı sağlayacak yurt içi ve yurt dışı eğitim, sertifikasyon programları gibi zorunlu hâllerde belgelendirilmiş ve gerekçelendirilmiş yazılı talebi üzerine, istisnai olarak Üniversite Yönetim Kurulu kararı ve Rektörlük Makamının onayıyla 2 aya kadar ücretsiz izin kullandırılabilir.",
+        "Ücretsiz izine ayrılan personelin özlük hakları ücretsiz izin süresince askıya alınır. Bu süre boyunca herhangi bir ücret tahakkuku yapılmaz. Ücretsiz izinde geçirilen süre, yıllık ücretli izin ve emeklilik süresinin hesabında dikkate alınmaz.",
+        "Ücretsiz İzin dönüşünden itibaren herhangi bir mazeret göstermeksizin göreve başlamayanlar, çalışma haklarını kaybeder ve istifa etmiş sayılırlar.",
+        "Ücretsiz izin dönüş tarihleri, personelin bağlı bulunduğu birim amiri tarafından kontrol edilir, süre sonunda göreve başlamayan personel hakkında durum tespiti yapılarak Personel Müdürlüğüne bildirilir.",
+        "Analık izninin bitiminden itibaren çocuğunun bakımı ve yetiştirilmesi amacıyla ve çocuğun hayatta olması kaydıyla kadın işçi ile üç yaşını doldurmamış çocuğu evlat edinen kadın veya erkek işçilere istekleri hâlinde, birinci doğumda altmış gün, ikinci doğumda yüz yirmi gün, sonraki doğumlarda ise yüz seksen gün süreyle haftalık çalışma süresinin yarısı kadar ücretsiz izin verilir. Çoğul doğum hâlinde bu sürelere otuzar gün eklenir. Çocuğun engelli doğduğunun doktor raporu ile belgelendirilmesi hâlinde bu süre üç yüz altmış gün olarak uygulanır. Bu hükümlerden yararlanılan süre içerisinde süt iznine ilişkin hükümler uygulanmaz."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m13",
+   "bolum": "İKİNCİ BÖLÜM - İzinler, İzinlerde Uygulanacak Genel Usul ve Esaslar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Fazla mesai karşılığı serbest zaman izni",
+   "tam_metin": "(1) Fazla çalışma yapan personel, isterse işverene yazılı olarak başvurmak koşuluyla, bu çalışmalar karşılığı zamlı ücret yerine, fazla çalıştığı fazla sürelerle çalışma süresi için her bir saate bir saat 15 dakika, fazla çalışma süresi için her saat karşılığında bir saat otuz dakikayı, serbest zaman olarak kullanabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fazla çalışma yapan personel, isterse işverene yazılı olarak başvurmak koşuluyla, bu çalışmalar karşılığı zamlı ücret yerine, fazla çalıştığı fazla sürelerle çalışma süresi için her bir saate bir saat 15 dakika, fazla çalışma süresi için her saat karşılığında bir saat otuz dakikayı, serbest zaman olarak kullanabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yöneticilerin izin günlerinde vekâlet",
+   "tam_metin": "(1) Akademik ve idari yöneticiler; yerine vekil belirlenip gerekli yetkilendirmeyi yaptıktan sonra izne ayrılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik ve idari yöneticiler; yerine vekil belirlenip gerekli yetkilendirmeyi yaptıktan sonra izne ayrılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Hüküm bulunmayan hâller",
+   "tam_metin": "(1) Bu Yönerge’de hüküm bulunmayan hâllerde ilgili mevzuat hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge’de hüküm bulunmayan hâllerde ilgili mevzuat hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge, Ostim Teknik Üniversitesi Mütevelli Heyetin onayladığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Ostim Teknik Üniversitesi Mütevelli Heyetin onayladığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:izin_yonergesi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge Ostim Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge Ostim Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 09.12.2024 140 Kabul Edildiği Müteve li Heyeti Toplantısının Tarihi Sayısı 20.02.2025 84"
+}

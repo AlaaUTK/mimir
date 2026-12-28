@@ -1,0 +1,437 @@
+{
+ "mevzuat_id": "mevzuat:merkez_turk_silahli_kuvvetleri_modelleme_ve",
+ "ad": "ODTÜ Türk Silahlı Kuvvetleri Modelleme ve Simülasyon Araştırma ve Uygulama Merkezi Yönetmeliği",
+ "kisa_ad": "Türk Silahlı Kuvvetleri Modelleme ve Simülasyon Araştırma ve…",
+ "madde_prefix": "merkez_turk_silahli_kuvvetleri_modelleme_ve",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2001-05-24",
+ "kaynak_dosya": "003 TÜRK SİLAHLI KUVVETLERİ MODELLEME VE SİMÜLASYON ARAŞTIRMA VE UYGULAMA MERKEZİ YÖNETMELİĞİ (RG 24.05.2001).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Tanım",
+   "tam_metin": "a) Bu yönetmelikle 2547 sayılı kanunun 2880 sayılı kanunla değişik 3/j maddesindeki tanıma dayanılarak, Orta Doğu Teknik Üniversitesi Rektörlüğü’ne bağlı olmak üzere Genelkurmay Başkanlığı (Gnkur.Bşk.lığı) ve Savunma Sanayii Müsteşarlığı (SSM) ile birlikte, ODTÜ Yerleşkesinde ODTÜ-TSK Modelleme ve Simülasyon Araştırma ve Uygulama Merkezi kurulmuştur.\nb) Bu Yönetmelikte Orta Doğu Teknik Üniversitesi “ODTÜ”, Türk Silahlı Kuvvetleri “TSK”, Genelkurmay Başkanlığı “Gnkur.Bşk.lığı”, Savunma Sanayii Müsteşarlığı “SSM”, Gnkur.Bşk.lığı ve SSM birlikte “Kurum”, ODTÜ-TSK Modelleme ve Simülasyon Araştırma ve Uygulama Merkezi de “Merkez” olarak anılacaktır.\nc) Merkez’in işletmesi ODTÜ ile Kurum arasında imzalanan anlaşmalar, işbirliği ve uygulama protokolleriyle sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu yönetmelikle 2547 sayılı kanunun 2880 sayılı kanunla değişik 3/j maddesindeki tanıma dayanılarak, Orta Doğu Teknik Üniversitesi Rektörlüğü’ne bağlı olmak üzere Genelkurmay Başkanlığı (Gnkur.Bşk.lığı) ve Savunma Sanayii Müsteşarlığı (SSM) ile birlikte, ODTÜ Yerleşkesinde ODTÜ-TSK Modelleme ve Simülasyon Araştırma ve Uygulama Merkezi kurulmuştur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bu Yönetmelikte Orta Doğu Teknik Üniversitesi “ODTÜ”, Türk Silahlı Kuvvetleri “TSK”, Genelkurmay Başkanlığı “Gnkur.Bşk.lığı”, Savunma Sanayii Müsteşarlığı “SSM”, Gnkur.Bşk.lığı ve SSM birlikte “Kurum”, ODTÜ-TSK Modelleme ve Simülasyon Araştırma ve Uygulama Merkezi de “Merkez” olarak anılacaktır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez’in işletmesi ODTÜ ile Kurum arasında imzalanan anlaşmalar, işbirliği ve uygulama protokolleriyle sağlanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Merkezin Amacı",
+   "tam_metin": "a) TSK’nin Modelleme ve Simülasyon (MODSİM) Sistemi kapsamındaki ihtiyaçlarına yönelik olarak tanımlanacak temel ve uygulamalı araştırma ve geliştirme projelerini gerçekleştirmek.\nb) Yurtdışındaki araştırma ve uygulama merkezlerinde, akademik ortamlarda ve endüstride olan MODSİM konusundaki gelişmeleri takip etmek ülkemize kazandırmak.\nc) MODSİM alanında uygulanan metodlarda ve teknolojilerde geliştirici, özgün bilimsel araştırma ortamı oluşturarak yaratıcılığı özendirmek.\nd) Gnkur.Bşk.lığının talep edeceği hizmetleri vermek, bu çerçevede MODSİM ürünlerinin standartlara uygunluğunun tesbit edilebilmesi amacıyla analizler yapmak ve analiz yöntemlerini geliştirmek.\ne) MODSİM konusunda ihtiyaç duyan kuruluşlara Sürekli Eğitim Merkezi (SEM) ile işbirliği yaparak eğitim ve öğretim desteğinde bulunmak, kısa süreli kurslar açmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "TSK’nin Modelleme ve Simülasyon (MODSİM) Sistemi kapsamındaki ihtiyaçlarına yönelik olarak tanımlanacak temel ve uygulamalı araştırma ve geliştirme projelerini gerçekleştirmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtdışındaki araştırma ve uygulama merkezlerinde, akademik ortamlarda ve endüstride olan MODSİM konusundaki gelişmeleri takip etmek ülkemize kazandırmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "MODSİM alanında uygulanan metodlarda ve teknolojilerde geliştirici, özgün bilimsel araştırma ortamı oluşturarak yaratıcılığı özendirmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Gnkur.Bşk.lığının talep edeceği hizmetleri vermek, bu çerçevede MODSİM ürünlerinin standartlara uygunluğunun tesbit edilebilmesi amacıyla analizler yapmak ve analiz yöntemlerini geliştirmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "MODSİM konusunda ihtiyaç duyan kuruluşlara Sürekli Eğitim Merkezi (SEM) ile işbirliği yaparak eğitim ve öğretim desteğinde bulunmak, kısa süreli kurslar açmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Çalışma Alanı",
+   "tam_metin": "(1) Merkez, amacı doğrultusunda aşağıdaki alanlarda çalışmalarını yürütür:\na) Ulusal ve uluslararası eğitim ve araştırma kuruluşlarıyla MODSİM konusunda işbirliği yapmak.\nb) Bilimsel ve teknik çalışmalar kapsamında kongre, seminer, konferans ve diğer bilimsel toplantılar düzenlemek.\nc) MODSİM konularında, Kurum’un ihtiyaç olarak belirleyeceği alanlarda araştırma, inceleme, geliştirme ve uygulama projeleri yapmak, kamu/özel kuruluşlar ile ortaklaşa MODSİM projelerini gerçekleştirmek ve bu konudaki çalışmaları desteklemek.\nd) Kurum’un MODSİM konularındaki test ve analiz taleplerini karşılamak.\ne) Araştırma ve uygulama çalışmaları sonunda sağlanan bulguların gizlilik kapsamına girmemesi durumunda bilimsel yayın yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez, amacı doğrultusunda aşağıdaki alanlarda çalışmalarını yürütür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ulusal ve uluslararası eğitim ve araştırma kuruluşlarıyla MODSİM konusunda işbirliği yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilimsel ve teknik çalışmalar kapsamında kongre, seminer, konferans ve diğer bilimsel toplantılar düzenlemek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "MODSİM konularında, Kurum’un ihtiyaç olarak belirleyeceği alanlarda araştırma, inceleme, geliştirme ve uygulama projeleri yapmak, kamu/özel kuruluşlar ile ortaklaşa MODSİM projelerini gerçekleştirmek ve bu konudaki çalışmaları desteklemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kurum’un MODSİM konularındaki test ve analiz taleplerini karşılamak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Araştırma ve uygulama çalışmaları sonunda sağlanan bulguların gizlilik kapsamına girmemesi durumunda bilimsel yayın yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Örgütlenme ve Yönetim",
+   "tam_metin": "(1) Merkez’in Organları şunlardır:\na) Yönetim Kurulu\nb) Merkez Müdürü\nc) Yönetim Kurulu Başkanı\nd) Danışma Kurulu\ne) İdari ve Laboratuvar Birimleri ile Proje Grupları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez’in Organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulu"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez Müdürü"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yönetim Kurulu Başkanı"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Danışma Kurulu"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İdari ve Laboratuvar Birimleri ile Proje Grupları"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "a) Yönetim Kurulu, ODTÜ Rektörünün, ilgili Fakülte ve Enstitülerin görüşünü alarak görevlendireceği 3 üye, TSK’nin görevlendireceği 3 üye ve SSM’nin görevlendireceği 1 üye olmak üzere toplam 7 üyeden oluşur.\nb) Yönetim Kurulu ilk toplantısında Yönetim Kurulu Başkanını salt çoğunlukla seçer. Bu seçim 3 yılda bir yeniden yapılır.\nc) Yönetim Kurulunun görev süresi 3 yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı birimden ve aynı yöntemle bir üye görevlendirilir.\nd) Kararlar oy çokluğu ile alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulu, ODTÜ Rektörünün, ilgili Fakülte ve Enstitülerin görüşünü alarak görevlendireceği 3 üye, TSK’nin görevlendireceği 3 üye ve SSM’nin görevlendireceği 1 üye olmak üzere toplam 7 üyeden oluşur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu ilk toplantısında Yönetim Kurulu Başkanını salt çoğunlukla seçer. Bu seçim 3 yılda bir yeniden yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yönetim Kurulunun görev süresi 3 yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı birimden ve aynı yöntemle bir üye görevlendirilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kararlar oy çokluğu ile alınır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yönetim Kurulunun Görevleri",
+   "tam_metin": "(1) Yönetim Kurulu, ayda en az bir defa toplanarak aşağıdaki görevleri yürütmekle yükümlüdür:\na) Bu Yönetmelikle belirlenen amaçlar doğrultusunda Merkez’in işletme, idame, güvenlik, personel ve lojistik ihtiyaçlarının giderilmesi ile ilgili temel ilke, esas ve usulleri belirlemek, güncel tutmak, uygulama kararlarını vermek ve alınan kararların icrasını takip etmek.\nb) Temel ilke, esas ve usuller doğrultusunda gerekli yönerge ve talimatların hazırlanmasını ODTÜ ve Kurum temsilcilerinden oluşacak çalışma grupları vasıtasıyla sağlamak.\nc) MODSİM projelerini gerçekleştirmek üzere kurulan proje gruplarının çalışma esaslarını belirlemek.\nd) Merkez’de yapılacak projelerin gerçekleştirilmesi sırasında olabilecek sorunları, yetkili en üst makam olarak gidermek.\ne) Merkez Müdürünün hazırlayacağı yıllık faaliyet ve üç aylık gelişme raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde ODTÜ Rektörlüğü’ne ve Kurum’a sunmak. Merkez’in müteakip yıl içerisinde yapacağı çalışmaları belirlemek ve buna göre Merkez’in Yıllık Çalışma Plan, Program ve Bütçe dokümanının hazırlanmasını sağlamak.\nf) Yurtiçi ve yurtdışı kamu/özel kuruluşları ile ortaklaşa yürütülecek çalışmaların temel ilke, esas ve usullerini saptamak.\ng) Merkez’de gerçekleştirilecek projelerin mali boyutları hususunda görüş bildirmek.\nh) Merkez bünyesinde ihtiyaç duyulduğunda yeni birimler oluşturmak.\ni) Merkez harcamalarına ilişkin rapor hazırlatmak ve izlemek.\nj) Merkez’de gerçekleştirilecek projelerin teknik olurluğu konusunda karar vermek.\nk) Merkez’in düzenleyeceği eğitim ve öğretim programlarına katılanlara verilecek belgeler konusundaki ilke, esas ve usulleri belirlemek ve Üniversite Senatosuna sunmak.\nl) İhtiyaç halinde Danışma Kurulunu oluşturmak amacı ile ilgili kuruluşları belirlemek ve gerekli girişimleri yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, ayda en az bir defa toplanarak aşağıdaki görevleri yürütmekle yükümlüdür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu Yönetmelikle belirlenen amaçlar doğrultusunda Merkez’in işletme, idame, güvenlik, personel ve lojistik ihtiyaçlarının giderilmesi ile ilgili temel ilke, esas ve usulleri belirlemek, güncel tutmak, uygulama kararlarını vermek ve alınan kararların icrasını takip etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Temel ilke, esas ve usuller doğrultusunda gerekli yönerge ve talimatların hazırlanmasını ODTÜ ve Kurum temsilcilerinden oluşacak çalışma grupları vasıtasıyla sağlamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "MODSİM projelerini gerçekleştirmek üzere kurulan proje gruplarının çalışma esaslarını belirlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez’de yapılacak projelerin gerçekleştirilmesi sırasında olabilecek sorunları, yetkili en üst makam olarak gidermek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkez Müdürünün hazırlayacağı yıllık faaliyet ve üç aylık gelişme raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde ODTÜ Rektörlüğü’ne ve Kurum’a sunmak. Merkez’in müteakip yıl içerisinde yapacağı çalışmaları belirlemek ve buna göre Merkez’in Yıllık Çalışma Plan, Program ve Bütçe dokümanının hazırlanmasını sağlamak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtiçi ve yurtdışı kamu/özel kuruluşları ile ortaklaşa yürütülecek çalışmaların temel ilke, esas ve usullerini saptamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkez’de gerçekleştirilecek projelerin mali boyutları hususunda görüş bildirmek."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Merkez bünyesinde ihtiyaç duyulduğunda yeni birimler oluşturmak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Merkez harcamalarına ilişkin rapor hazırlatmak ve izlemek."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Merkez’de gerçekleştirilecek projelerin teknik olurluğu konusunda karar vermek."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Merkez’in düzenleyeceği eğitim ve öğretim programlarına katılanlara verilecek belgeler konusundaki ilke, esas ve usulleri belirlemek ve Üniversite Senatosuna sunmak."
+      },
+      {
+       "bent_no": "l",
+       "metin": "İhtiyaç halinde Danışma Kurulunu oluşturmak amacı ile ilgili kuruluşları belirlemek ve gerekli girişimleri yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkez Müdürü",
+   "tam_metin": "a) Merkez Müdürü, MODSİM konusunda araştırma yapmış, bilgi ve deneyimi olan Yönetim Kurulunun ODTÜ öğretim üyesi üyeleri arasından Rektör tarafından üç yıl süre ile görevlendirilir. Süresi biten Merkez Müdürü yeniden görevlendirilebilir.\nb) Rektör, en fazla iki kişiyi Merkez Müdürünün önerisi ile, müdür yardımcılığında görevlendirebilir.\nc) Merkez Müdürü görevi başında olmadığı zaman Merkez Müdür Yardımcılarından birisini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir Müdür görevlendirilir.\nd) Merkezde çalışan personelin idari amiridir.\ne) Merkez’de yürütülen projelerin teknik ve idari koordinatörü olup, bu projelerde görev alabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez Müdürü, MODSİM konusunda araştırma yapmış, bilgi ve deneyimi olan Yönetim Kurulunun ODTÜ öğretim üyesi üyeleri arasından Rektör tarafından üç yıl süre ile görevlendirilir. Süresi biten Merkez Müdürü yeniden görevlendirilebilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektör, en fazla iki kişiyi Merkez Müdürünün önerisi ile, müdür yardımcılığında görevlendirebilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez Müdürü görevi başında olmadığı zaman Merkez Müdür Yardımcılarından birisini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir Müdür görevlendirilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkezde çalışan personelin idari amiridir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkez’de yürütülen projelerin teknik ve idari koordinatörü olup, bu projelerde görev alabilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Merkez Müdürünün Görevleri",
+   "tam_metin": "a) Merkez’i temsil etmek.\nb) Yönetim Kurulunun aldığı kararları uygulamak.\nc) Merkez’e bağlı laboratuvar birimlerinin, proje gruplarının, idari ve teknik personelinin düzenli ve verimli çalışmasını sağlamak.\nd) Gelir gider hesaplarını takip etmek ve Yönetim Kuruluna bilgi vermek.\ne) Merkez’in yıllık faaliyet raporunu, üç aylık gelişme raporu, bir sonraki yılın çalışma plan ve program taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak.\nf) Merkez demirbaşlarının takibi ve korunması için tedbirler almak.\ng) Merkezde görev yapacak her türlü idari ve teknik personelin görevlendirilmesi için Yönetim Kurulunun olurunu aldıktan sonra önerileri Rektörün onayına sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez’i temsil etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulunun aldığı kararları uygulamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez’e bağlı laboratuvar birimlerinin, proje gruplarının, idari ve teknik personelinin düzenli ve verimli çalışmasını sağlamak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Gelir gider hesaplarını takip etmek ve Yönetim Kuruluna bilgi vermek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkez’in yıllık faaliyet raporunu, üç aylık gelişme raporu, bir sonraki yılın çalışma plan ve program taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Merkez demirbaşlarının takibi ve korunması için tedbirler almak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkezde görev yapacak her türlü idari ve teknik personelin görevlendirilmesi için Yönetim Kurulunun olurunu aldıktan sonra önerileri Rektörün onayına sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yönetim Kurulu Başkanının Görevleri",
+   "tam_metin": "a) Yönetim Kuruluna başkanlık etmek.\nb) Yönetim ve danışma kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek.\nc) Merkez’in ilgili kamu ve özel kuruluşları ile iletişimi ve işbirliğini kuvvetlendirmek için girişimlerde bulunmak.\nd) Yönetim Kurulu üyelerinin görev sürelerinin bitiminde, yeni üyelerin belirlenmesi için Rektörlük ve Kurum nezdinde gereken girişimleri yapmak.\ne) Yönetim Kurulu tarafından alınan kararların icra faaliyetlerini takip etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kuruluna başkanlık etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim ve danışma kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez’in ilgili kamu ve özel kuruluşları ile iletişimi ve işbirliğini kuvvetlendirmek için girişimlerde bulunmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yönetim Kurulu üyelerinin görev sürelerinin bitiminde, yeni üyelerin belirlenmesi için Rektörlük ve Kurum nezdinde gereken girişimleri yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Kurulu tarafından alınan kararların icra faaliyetlerini takip etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Danışma Kurulu ve Görevleri",
+   "tam_metin": "(1) Danışma Kurulu, Yönetim Kurulu’nun ihtiyaç duyduğu konularda ilgili kuruşların MODSİM konusundaki öneri ve düşüncelerini almak amacıyla, tercihan aşağıdaki kuruluş ve alanlardan belirlenen temsilcilerden oluşur:\na) Milli Savunma Bakanlığı\nb) Kurum\nc) ODTÜ ve diğer üniversitelerin konuyla ilgili bölümlerinden öğretim üyeleri\nd) ODTÜ Sürekli Eğitim Merkezi\ne) Konu ile ilgili meslek kuruluşlarından birer temsilci\nf) MODSİM konusunda faaliyet gösteren yerli ve yabancı özel şirketler\ng) ODTÜ ve Kurum’un uygun göreceği diğer kuruluşlar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Yönetim Kurulu’nun ihtiyaç duyduğu konularda ilgili kuruşların MODSİM konusundaki öneri ve düşüncelerini almak amacıyla, tercihan aşağıdaki kuruluş ve alanlardan belirlenen temsilcilerden oluşur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Milli Savunma Bakanlığı"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kurum"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ ve diğer üniversitelerin konuyla ilgili bölümlerinden öğretim üyeleri"
+      },
+      {
+       "bent_no": "d",
+       "metin": "ODTÜ Sürekli Eğitim Merkezi"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Konu ile ilgili meslek kuruluşlarından birer temsilci"
+      },
+      {
+       "bent_no": "f",
+       "metin": "MODSİM konusunda faaliyet gösteren yerli ve yabancı özel şirketler"
+      },
+      {
+       "bent_no": "g",
+       "metin": "ODTÜ ve Kurum’un uygun göreceği diğer kuruluşlar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Laboratuvar Birimleri ve Proje Grupları",
+   "tam_metin": "(1) Merkez, amaçları doğrultusunda araştırma, eğitim ve uygulama faaliyetlerini, laboratuvar birimleri ve proje grupları aracılığıyla yürütür. Merkez birimlerinin ve proje gruplarının kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez, amaçları doğrultusunda araştırma, eğitim ve uygulama faaliyetlerini, laboratuvar birimleri ve proje grupları aracılığıyla yürütür. Merkez birimlerinin ve proje gruplarının kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_turk_silahli_kuvvetleri_modelleme_ve_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

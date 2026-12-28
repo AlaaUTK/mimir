@@ -1,0 +1,247 @@
+{
+ "mevzuat_id": "mevzuat:kartvizit_basim_usul_ve_esaslari",
+ "ad": "OSTİM Teknik Üniversitesi Kartvizit Basım Usul ve Esasları",
+ "kisa_ad": "Kartvizit Basım Usul ve Esasları",
+ "madde_prefix": "kartvizit_basim_usul_ve_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "091 KARTVİZİT BASIM USUL VE ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu usul ve esasların amacı, OSTİM Teknik Üniversitesi’nde görev yapan akademik ve idari personelin kartvizit basımına ilişkin usul ve esasları belirlemektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esasların amacı, OSTİM Teknik Üniversitesi’nde görev yapan akademik ve idari personelin kartvizit basımına ilişkin usul ve esasları belirlemektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m1t2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1 (2. kez)",
+   "madde_basligi": "Kapsamı",
+   "tam_metin": "(1) Bu usul ve esaslar, OSTİM Teknik Üniversitesi’nde görev yapan akademik ve idari personeli kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esaslar, OSTİM Teknik Üniversitesi’nde görev yapan akademik ve idari personeli kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kartvizit ücretleri",
+   "tam_metin": "(1) Kartvizit basım ücretleri Üniversitemiz bütçesinden karşılanacak olan akademik ve idari birim personelleri aşağıda belirlenmiştir.\na) Rektör,\nb) Rektör Danışmanları,\nc) Rektör Yardımcıları,\nç) Dekan,\nd) Dekan Yardımcıları,\ne) MYO Müdürü,\nf) MYO Müdür Yardımcıları,\ng) Enstitü Müdürleri\nğ) Yabancı Diller Yüksekokulu Müdürü\nh) Yabancı Diller Yüksekokulu Müdür Yardımcıları\nı) Genel Sekreter,\ni) Genel Sekreter Yardımcıları,\nj) Daire Başkanları\nk) Bağımsız İdari Birim Müdürleri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kartvizit basım ücretleri Üniversitemiz bütçesinden karşılanacak olan akademik ve idari birim personelleri aşağıda belirlenmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Rektör,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektör Danışmanları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör Yardımcıları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dekan,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dekan Yardımcıları,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "MYO Müdürü,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "MYO Müdür Yardımcıları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Enstitü Müdürleri"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yabancı Diller Yüksekokulu Müdürü"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Yabancı Diller Yüksekokulu Müdür Yardımcıları"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Genel Sekreter,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Genel Sekreter Yardımcıları,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Daire Başkanları"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Bağımsız İdari Birim Müdürleri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Uluslararası İlişkiler Ofis Müdürlüğüne, Öğrenci İşleri Daire Başkanlığına…",
+   "tam_metin": "(1) Uluslararası İlişkiler Ofis Müdürlüğüne, Öğrenci İşleri Daire Başkanlığına, Satın Alma Müdürlüğüne yapılacak kartvizitlerde isim yer almayacak birim kartviziti basılacaktır. Tasarımda kurumun dahili ve cep telefonu yer alacaktır. Gelen öğrencilere ve firmalara bu kartvizitler verilerek devamlılık sağlanacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uluslararası İlişkiler Ofis Müdürlüğüne, Öğrenci İşleri Daire Başkanlığına, Satın Alma Müdürlüğüne yapılacak kartvizitlerde isim yer almayacak birim kartviziti basılacaktır. Tasarımda kurumun dahili ve cep telefonu yer alacaktır. Gelen öğrencilere ve firmalara bu kartvizitler verilerek devamlılık sağlanacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Bunu dışında kartvizit bastırmak isteyen tüm personel üniversitenin…",
+   "tam_metin": "(1) Bunu dışında kartvizit bastırmak isteyen tüm personel üniversitenin kurumsal tasarımını kullanarak ücretini kendisi karşılamak şartı ile Satın Alma Müdürlüğüne isteklerini bildirerek Üniversiteye sağlanan indirimden faydalanılabilecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bunu dışında kartvizit bastırmak isteyen tüm personel üniversitenin kurumsal tasarımını kullanarak ücretini kendisi karşılamak şartı ile Satın Alma Müdürlüğüne isteklerini bildirerek Üniversiteye sağlanan indirimden faydalanılabilecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Kartvizit basımı",
+   "tam_metin": "(1) Kartvizit ihtiyacı olan akademik veya idari birim eğitim öğretim dönemi başlamadan önce, en az 1000 adet olarak EBYS üzerinden Malzeme/Hizmet Talep Formu kısmından Belge Son Onay Makamı Rektörlük Makamı seçilerek imzaya çıkarılacaktır. Basılan kartın bitmesi ve tekrar ihtiyaç olunması halinde yeniden Rektörlük Makamı onayına çıkılarak basımı sağlanabilecektir.\n(2) İnsan Kaynakları Daire Başkanlığınca iş başvurusu kabul edilen personele kart vizit talebi sorulur, kart vizit talebi olana işe başladıklarında kart vizit bastırılması sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kartvizit ihtiyacı olan akademik veya idari birim eğitim öğretim dönemi başlamadan önce, en az 1000 adet olarak EBYS üzerinden Malzeme/Hizmet Talep Formu kısmından Belge Son Onay Makamı Rektörlük Makamı seçilerek imzaya çıkarılacaktır. Basılan kartın bitmesi ve tekrar ihtiyaç olunması halinde yeniden Rektörlük Makamı onayına çıkılarak basımı sağlanabilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İnsan Kaynakları Daire Başkanlığınca iş başvurusu kabul edilen personele kart vizit talebi sorulur, kart vizit talebi olana işe başladıklarında kart vizit bastırılması sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Rektörlük Makamının onay verdiği kartvizit basımı ilgili birim…",
+   "tam_metin": "(1) Rektörlük Makamının onay verdiği kartvizit basımı ilgili birim tarafından tasarımı yapılmak üzere Basın ve Halkla İlişkiler Daire Başkanlığına gönderilecektir. Gönderilirken aşağıdaki bilgilerin Türkçe ve İngilizce olarak doğru bir şekilde gönderilmesi gerekmektedir.\na) Personelin adı ve soyadı\nb) Görev unvanı\nc) Birimi\nç) İletişim Bilgileri (telefon, posta)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektörlük Makamının onay verdiği kartvizit basımı ilgili birim tarafından tasarımı yapılmak üzere Basın ve Halkla İlişkiler Daire Başkanlığına gönderilecektir. Gönderilirken aşağıdaki bilgilerin Türkçe ve İngilizce olarak doğru bir şekilde gönderilmesi gerekmektedir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Personelin adı ve soyadı"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Görev unvanı"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Birimi"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İletişim Bilgileri (telefon, posta)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kartvizit tasarımı",
+   "tam_metin": "(1) Kartvizitlerin tasarımı Basın ve Halkla İlişkiler Daire Başkanlığı tarafından üniversitenin kurumsal kimlik standartlarına uygun olarak yapılacak, tasarımı tamamlanan kartvizit en geç 3 gün içerisinde talebin geldiği birime geri gönderilecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kartvizitlerin tasarımı Basın ve Halkla İlişkiler Daire Başkanlığı tarafından üniversitenin kurumsal kimlik standartlarına uygun olarak yapılacak, tasarımı tamamlanan kartvizit en geç 3 gün içerisinde talebin geldiği birime geri gönderilecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "İlgili birim EBYS üzerinden ihtiyacı Genel Sekreterlik Makamına…",
+   "tam_metin": "(1) İlgili birim EBYS üzerinden ihtiyacı Genel Sekreterlik Makamına; Rektörlük Makamı onayını ve PDF formatında kartvizit tasarımını da ekleyerek kartvizit basılmasına ilişkin talebini gönderecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili birim EBYS üzerinden ihtiyacı Genel Sekreterlik Makamına; Rektörlük Makamı onayını ve PDF formatında kartvizit tasarımını da ekleyerek kartvizit basılmasına ilişkin talebini gönderecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar, Mütevelli Heyetin onayı ile yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, Mütevelli Heyetin onayı ile yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kartvizit_basim_usul_ve_esaslari_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esaslar hükümlerini, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar hükümlerini, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 16.09.2024 135 Kabul Edildiği Mütevelli Heyeti Toplantısının Tarihi Sayısı 14.11.2024 79"
+}

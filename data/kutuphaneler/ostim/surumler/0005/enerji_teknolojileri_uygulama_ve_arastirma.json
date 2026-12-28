@@ -1,0 +1,543 @@
+{
+ "mevzuat_id": "mevzuat:enerji_teknolojileri_uygulama_ve_arastirma",
+ "ad": "OSTİM Teknik Üniversitesi Enerji Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Enerji Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "enerji_teknolojileri_uygulama_ve_arastirma",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "003 ENERJİ TEKNOLOJİLERİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, Ostim Teknik Üniversitesi Enerji Teknolojileri Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, bu organların görevlerine ve çalışma şekillerine ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, Ostim Teknik Üniversitesi Enerji Teknolojileri Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, bu organların görevlerine ve çalışma şekillerine ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, Ostim Teknik Üniversitesi Enerji Teknolojileri Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, bu organların görevlerine ve çalışma şekillerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, Ostim Teknik Üniversitesi Enerji Teknolojileri Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, bu organların görevlerine ve çalışma şekillerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Merkez: Ostim Teknik Üniversitesi Enerji Teknolojileri Uygulama ve Araştırma Merkezini\nb) Müdür: Merkezin Müdürünü,\nc) Mütevelli Heyeti: Ostim Teknik Üniversitesi Mütevelli Heyetini\nç) Rektör: Ostim Teknik Üniversitesi Rektörünü,\nd) Üniversite Ostim Teknik Üniversitesini,\ne) Yönetim Kurulu: Merkezin Yönetim Kurulunu ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez: Ostim Teknik Üniversitesi Enerji Teknolojileri Uygulama ve Araştırma Merkezini"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mütevelli Heyeti: Ostim Teknik Üniversitesi Mütevelli Heyetini"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Ostim Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite Ostim Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Kurulu: Merkezin Yönetim Kurulunu ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amaçları",
+   "tam_metin": "(1) Merkezin amaçları; enerji ile ilgili akademik çalışmalar yapmak, araştırma ve geliştirme hizmetleri sunmak, eğitim vermek, kurs ve bilimsel etkinlikler düzenlemek, ulusal ve uluslararası kurum ve kuruluşlarla ilişki ve iş birliğinin geliştirilmesine katkıda bulunmaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları; enerji ile ilgili akademik çalışmalar yapmak, araştırma ve geliştirme hizmetleri sunmak, eğitim vermek, kurs ve bilimsel etkinlikler düzenlemek, ulusal ve uluslararası kurum ve kuruluşlarla ilişki ve iş birliğinin geliştirilmesine katkıda bulunmaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Merkezin faaliyet alanları",
+   "tam_metin": "(1) Merkezin faaliyet alanları şunlardır:\na) Enerji konusunda Üniversite, özel sektör ve kamu işbirliğinde yapılan Ar-Ge faaliyetlerinin koordinasyonuna katkıda bulunmak.\nb) Üniversitede enerji konusunda yapılan araştırmaları desteklemek ve yönlendirmek.\nc) Enerji alanında ulusal veya uluslararası sempozyum, konferans ve seminer düzenlemek.\nç) Toplumda, enerji alanındaki ihtiyaçlar ve problemler konusunda farkındalığı arttırmaya yönelik çalışmalar yapmak, kamuoyunu bilinçlendirmek, aydınlatmak ve bilgilendirmek.\nd) Enerji güvenliğine yönelik çalışmalar yapmak.\ne) Sürdürülebilir kalkınmanın sağlanması için, sürdürülebilir enerji kaynaklarının temin edilmesi konusunda projeler geliştirmek ve yürütmek.\nf) Enerji sektöründe araç-gereç ve insan gücünün dış kaynaklara bağımlılığını azaltacak yöntem ve teknikler üzerinde çalışmalar yaparak ekonomik ve sosyal kalkınmaya katkıda bulunmak.\ng) Enerji verimliliği konusunda çalışmalar yapmak.\nğ) Fosil, yenilenebilir, nükleer ve benzeri yeni enerji kaynaklarının bulunması, yeni enerji alanlarının kullanıma açılması gibi konularda çalışmalarda bulunmak.\nh) Enerji kaynaklarının sürdürülebilirliği konusunda stratejiler geliştirmek ve bu yönde çalışmalar yapmak.\nı) Enerji kaynaklarının araştırılması, üretilmesi, nakledilmesi ve tüketilmesi esnasında ortaya çıkan çevresel sorunlara ilişkin araştırmalar yapmak.\ni) Enerji alanında çok disiplinli endüstriyel Ar-Ge çalışmaları yapmak.\nj) Enerji yatırımları konusunda çalışmalar yapmak.\nk) Enerji alanında özel sektöre ve kamuya yönelik danışmanlık hizmetleri vermek.\nl) Enerji konusunda farklı bilim dallarının, özel sektör, diğer ulusal ve uluslararası kurum ve kuruluşların erişebileceği bir veri merkezi oluşturmak.\nm) Enerji alanında eğitim ve ilgili mevzuat çerçevesinde sertifikasyon hizmetlerinde bulunmak.\nn) Enerji konusunda çalışan ulusal ve uluslararası kurum ve kuruluşlarla iş birliği yapmak, bilimsel, teknik bilgi ve hizmet alışverişinde bulunmak.\no) Kentsel enerji sakınımı konusunda çalışmalar yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet alanları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Enerji konusunda Üniversite, özel sektör ve kamu işbirliğinde yapılan Ar-Ge faaliyetlerinin koordinasyonuna katkıda bulunmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitede enerji konusunda yapılan araştırmaları desteklemek ve yönlendirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Enerji alanında ulusal veya uluslararası sempozyum, konferans ve seminer düzenlemek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Toplumda, enerji alanındaki ihtiyaçlar ve problemler konusunda farkındalığı arttırmaya yönelik çalışmalar yapmak, kamuoyunu bilinçlendirmek, aydınlatmak ve bilgilendirmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Enerji güvenliğine yönelik çalışmalar yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Sürdürülebilir kalkınmanın sağlanması için, sürdürülebilir enerji kaynaklarının temin edilmesi konusunda projeler geliştirmek ve yürütmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Enerji sektöründe araç-gereç ve insan gücünün dış kaynaklara bağımlılığını azaltacak yöntem ve teknikler üzerinde çalışmalar yaparak ekonomik ve sosyal kalkınmaya katkıda bulunmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Enerji verimliliği konusunda çalışmalar yapmak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Fosil, yenilenebilir, nükleer ve benzeri yeni enerji kaynaklarının bulunması, yeni enerji alanlarının kullanıma açılması gibi konularda çalışmalarda bulunmak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Enerji kaynaklarının sürdürülebilirliği konusunda stratejiler geliştirmek ve bu yönde çalışmalar yapmak."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Enerji kaynaklarının araştırılması, üretilmesi, nakledilmesi ve tüketilmesi esnasında ortaya çıkan çevresel sorunlara ilişkin araştırmalar yapmak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Enerji alanında çok disiplinli endüstriyel Ar-Ge çalışmaları yapmak."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Enerji yatırımları konusunda çalışmalar yapmak."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Enerji alanında özel sektöre ve kamuya yönelik danışmanlık hizmetleri vermek."
+      },
+      {
+       "bent_no": "l",
+       "metin": "Enerji konusunda farklı bilim dallarının, özel sektör, diğer ulusal ve uluslararası kurum ve kuruluşların erişebileceği bir veri merkezi oluşturmak."
+      },
+      {
+       "bent_no": "m",
+       "metin": "Enerji alanında eğitim ve ilgili mevzuat çerçevesinde sertifikasyon hizmetlerinde bulunmak."
+      },
+      {
+       "bent_no": "n",
+       "metin": "Enerji konusunda çalışan ulusal ve uluslararası kurum ve kuruluşlarla iş birliği yapmak, bilimsel, teknik bilgi ve hizmet alışverişinde bulunmak."
+      },
+      {
+       "bent_no": "o",
+       "metin": "Kentsel enerji sakınımı konusunda çalışmalar yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür.\nb) Yönetim Kurulu.\nc) Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Rektör tarafından üç yıl süre ile Üniversitenin tam zamanlı öğretim elemanları veya çalışanları arasından görevlendirilir. Görev süresi sona eren Müdür tekrar görevlendirilebilir.\n(2) Müdür, çalışmalarında kendisine yardımcı olmak üzere Üniversitenin tam zamanlı çalışanları arasından en fazla iki kişiyi müdür yardımcısı olarak görevlendirmek üzere Rektörün onayına sunar.\n(3) Müdürün görevi sona erdiğinde yardımcılarının da görevi sona erer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Rektör tarafından üç yıl süre ile Üniversitenin tam zamanlı öğretim elemanları veya çalışanları arasından görevlendirilir. Görev süresi sona eren Müdür tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdür, çalışmalarında kendisine yardımcı olmak üzere Üniversitenin tam zamanlı çalışanları arasından en fazla iki kişiyi müdür yardımcısı olarak görevlendirmek üzere Rektörün onayına sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Müdürün görevi sona erdiğinde yardımcılarının da görevi sona erer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkezi temsil etmek.\nb) Yönetim Kurulu ve Danışma Kurulu toplantı gündemini hazırlamak ve toplantılarını koordine etmek.\nc) Yönetim Kurulunun aldığı kararları ve hazırladığı çalışma programını uygulamak.\nç) Merkez içinde hazırlanan projeleri, Merkezin amaçları doğrultusunda yönetmek.\nd) Her akademik yıl başlamadan bir ay öncesinde Merkezin yıllık faaliyet planı ve bütçesini hazırlayarak Yönetim Kurulunun görüşünü aldıktan sonra Rektörün onayına sunmak.\ne) Her akademik yıl sonunu takip eden bir ay içinde, yürütülen faaliyetlerle ilgili rapor düzenlemek ve Yönetim Kuruluna sunmak.\nf) Merkezin ve Merkeze bağlı birimlerin, çalışma ve proje gruplarının çalışmalarını düzenlemek.\ng) Merkeze bağlı birim, çalışma ve proje gruplarının yöneticilerini belirlemek için Yönetim Kuruluna öneride bulunmak, birim ve grup çalışmalarında iş birliği ve koordinasyonu sağlamak.\nğ) Eğitim, kurs, çalıştay, kongre, sertifika programı, sempozyum, seminer ve benzeri program ve projelerin düzenlenmesini, yürütülmesini, yönlendirilmesini ve denetimini sağlamak; uygulanan programlara ve faaliyetlere ilişkin koordinasyonu sağlamak.\nh) Merkezin yürüttüğü ve projelendirdiği faaliyetler konusunda ilgililerle görüşmeler yapmak, ihalelere katılmak, sözleşmeler hazırlayarak Yönetim Kuruluna sunmak.\nı) Personel alımı ve görevlendirilmesiyle ilgili teklifleri Rektöre sunmak.\ni) Merkez bünyesinde oluşturulan çalışma gruplarını ve komisyonları koordine etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu ve Danışma Kurulu toplantı gündemini hazırlamak ve toplantılarını koordine etmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yönetim Kurulunun aldığı kararları ve hazırladığı çalışma programını uygulamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkez içinde hazırlanan projeleri, Merkezin amaçları doğrultusunda yönetmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Her akademik yıl başlamadan bir ay öncesinde Merkezin yıllık faaliyet planı ve bütçesini hazırlayarak Yönetim Kurulunun görüşünü aldıktan sonra Rektörün onayına sunmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Her akademik yıl sonunu takip eden bir ay içinde, yürütülen faaliyetlerle ilgili rapor düzenlemek ve Yönetim Kuruluna sunmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Merkezin ve Merkeze bağlı birimlerin, çalışma ve proje gruplarının çalışmalarını düzenlemek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkeze bağlı birim, çalışma ve proje gruplarının yöneticilerini belirlemek için Yönetim Kuruluna öneride bulunmak, birim ve grup çalışmalarında iş birliği ve koordinasyonu sağlamak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Eğitim, kurs, çalıştay, kongre, sertifika programı, sempozyum, seminer ve benzeri program ve projelerin düzenlenmesini, yürütülmesini, yönlendirilmesini ve denetimini sağlamak; uygulanan programlara ve faaliyetlere ilişkin koordinasyonu sağlamak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Merkezin yürüttüğü ve projelendirdiği faaliyetler konusunda ilgililerle görüşmeler yapmak, ihalelere katılmak, sözleşmeler hazırlayarak Yönetim Kuruluna sunmak."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Personel alımı ve görevlendirilmesiyle ilgili teklifleri Rektöre sunmak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Merkez bünyesinde oluşturulan çalışma gruplarını ve komisyonları koordine etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu, Merkezin karar organıdır.\n(2) Yönetim Kurulu; Rektör veya Rektör Yardımcısı başkanlığında, Müdür, her fakülteden ve meslek yüksekokulundan belirlenecek birer öğretim elemanı, Üniversitenin kurul, komite ve konseylerinde görevli olanlardan belirlenecek bir kişi ve enerji alanında çalışmalar yapan dört sektör temsilcisi olmak üzere en az on kişiden oluşur.\n(3) Müdür dışındaki Yönetim Kurulu üyeleri Rektör tarafından bir yıl süre ile görevlendirilir. Görev süresi biten üyeler yeniden görevlendirilebilir.\n(4) Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla en az iki ayda bir toplanır ve kararlar toplantıya katılanların oy çokluğu ile alınır. Oyların eşitliği halinde Rektörün yoksa Rektör Yardımcısının kullandığı oy yönünde çoğunluk sağlanmış sayılır. Müdür gerekli gördüğünde Yönetim Kurulunu olağanüstü toplantıya çağırabilir.\n(5) Yönetim Kurulu toplantılarına oy hakkı olmamak şartıyla birim, proje ve çalışma grubu yöneticileri davet edilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Merkezin karar organıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu; Rektör veya Rektör Yardımcısı başkanlığında, Müdür, her fakülteden ve meslek yüksekokulundan belirlenecek birer öğretim elemanı, Üniversitenin kurul, komite ve konseylerinde görevli olanlardan belirlenecek bir kişi ve enerji alanında çalışmalar yapan dört sektör temsilcisi olmak üzere en az on kişiden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Müdür dışındaki Yönetim Kurulu üyeleri Rektör tarafından bir yıl süre ile görevlendirilir. Görev süresi biten üyeler yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla en az iki ayda bir toplanır ve kararlar toplantıya katılanların oy çokluğu ile alınır. Oyların eşitliği halinde Rektörün yoksa Rektör Yardımcısının kullandığı oy yönünde çoğunluk sağlanmış sayılır. Müdür gerekli gördüğünde Yönetim Kurulunu olağanüstü toplantıya çağırabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yönetim Kurulu toplantılarına oy hakkı olmamak şartıyla birim, proje ve çalışma grubu yöneticileri davet edilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun görevleri",
+   "tam_metin": "(1) Yönetim Kurulunun görevleri şunlardır:\na) Merkezin çalışmaları ve yönetimi ile ilgili kararları almak.\nb) Merkezin faaliyet ve bütçe planlarını değerlendirmek.\nc) Birim, çalışma ve proje gruplarının kuruluş ve çalışma ilkeleri ile ilgili usul ve esasları belirlemek.\nç) Müdür ve Yönetim Kurulu üyelerinin önerilerini karara bağlamak.\nd) Birim, çalışma ve proje gruplarının faaliyetlerini denetlemek.\ne) Sunulan projelerin Merkezin amaçlarına uygun olup olmadığına karar vermek ve uygun projeler için çalışma ortamı hazırlamak.\nf) Yurt içi ve yurt dışı iş birliği ilkelerini belirlemek ve önerilerini karara bağlamak.\ng) Merkezce desteklenen uygulama, araştırma ve çalışmalarla ilgili araştırıcı, telif, patent gibi haklara ait esasları, ürün ve hizmetlerin ücretlerini belirlemek.\nğ) Müdürün önereceği veya Kurula getireceği işler hakkında karar almak.\nh) Rektöre sunulacak olan Merkezin yıllık faaliyet raporunu, bir sonraki yıla ait çalışma programını görüşmek.\nı) Açılması planlanan eğitim programlarında görevlendirilecek öğretim elemanlarını ve eğitmenleri belirlemek.\ni) Faaliyet sonunda verilecek belgeleri belirlemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin çalışmaları ve yönetimi ile ilgili kararları almak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkezin faaliyet ve bütçe planlarını değerlendirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Birim, çalışma ve proje gruplarının kuruluş ve çalışma ilkeleri ile ilgili usul ve esasları belirlemek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Müdür ve Yönetim Kurulu üyelerinin önerilerini karara bağlamak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Birim, çalışma ve proje gruplarının faaliyetlerini denetlemek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Sunulan projelerin Merkezin amaçlarına uygun olup olmadığına karar vermek ve uygun projeler için çalışma ortamı hazırlamak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurt içi ve yurt dışı iş birliği ilkelerini belirlemek ve önerilerini karara bağlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkezce desteklenen uygulama, araştırma ve çalışmalarla ilgili araştırıcı, telif, patent gibi haklara ait esasları, ürün ve hizmetlerin ücretlerini belirlemek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Müdürün önereceği veya Kurula getireceği işler hakkında karar almak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Rektöre sunulacak olan Merkezin yıllık faaliyet raporunu, bir sonraki yıla ait çalışma programını görüşmek."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Açılması planlanan eğitim programlarında görevlendirilecek öğretim elemanlarını ve eğitmenleri belirlemek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Faaliyet sonunda verilecek belgeleri belirlemek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışma Kurulu ve görevleri",
+   "tam_metin": "(1) Danışma Kurulu, Merkezin faaliyetleri ile ilgili faaliyette bulunan ve en az 1/3’ü Üniversite çalışanlarından olmak üzere Rektör tarafından belirlenecek en fazla 15 üyeden oluşur. Danışma Kurulu üyelerinin görev süresi iki yıldır. Süresi dolan üyeler yeniden görevlendirilebilir.\n(2) Danışma Kurulu, ilk toplantısında bir başkan seçer. Danışma Kurulu sekreterliği Müdür tarafından yürütülür.\n(3) Danışma Kurulu, Yönetim Kurulu Başkanının daveti üzerine yılda en az iki kez toplanır ve Merkezin faaliyetleri ve verilecek olan hizmetlerin planlanması, pazarlanması ve geliştirilmesi ile ilgili tavsiye niteliğinde görüş ve önerilerde bulunur. Danışma Kurulu toplantısı için salt çoğunluk aranmaz. Kararlar katılanların salt çoğunluğu ile alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Merkezin faaliyetleri ile ilgili faaliyette bulunan ve en az 1/3’ü Üniversite çalışanlarından olmak üzere Rektör tarafından belirlenecek en fazla 15 üyeden oluşur. Danışma Kurulu üyelerinin görev süresi iki yıldır. Süresi dolan üyeler yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Danışma Kurulu, ilk toplantısında bir başkan seçer. Danışma Kurulu sekreterliği Müdür tarafından yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Danışma Kurulu, Yönetim Kurulu Başkanının daveti üzerine yılda en az iki kez toplanır ve Merkezin faaliyetleri ve verilecek olan hizmetlerin planlanması, pazarlanması ve geliştirilmesi ile ilgili tavsiye niteliğinde görüş ve önerilerde bulunur. Danışma Kurulu toplantısı için salt çoğunluk aranmaz. Kararlar katılanların salt çoğunluğu ile alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Merkeze bağlı birimler, çalışma ve proje grupları",
+   "tam_metin": "(1) Merkezin amaçları doğrultusunda, faaliyet alanlarıyla ilgili çeşitli birimler, çalışma ve proje grupları oluşturulabilir.\n(2) Birimler, Yönetim Kurulunun teklifi ve Rektörün onayıyla kurulur. Yönetici ve çalışacak elemanlar Yönetim Kurulunun teklifi ve Rektörün onayıyla ve en fazla üç yıllık süre için görevlendirilir. Süresi bitenler yeniden görevlendirilebilir.\n(3) Çalışma ve proje grupları, Müdürün teklifi ve Yönetim Kurulunun onayıyla kurulur. Çalışma ve proje grubu yöneticisi ve çalışanları Müdürün teklifi ve Yönetim Kurulunun onayıyla ve belirli bir süre için görevlendirilir. Süresi bitenler aynı usulle yeniden görevlendirilebilir.\n(4) Birimler, çalışma ve proje gruplarının kuruluş ve çalışma ilkeleri ile ilgili usul ve esaslar Yönetim Kurulunca belirlenir ve belirlenmiş olan çalışma usul ve esasları dâhilinde faaliyetlerini sürdürürler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları doğrultusunda, faaliyet alanlarıyla ilgili çeşitli birimler, çalışma ve proje grupları oluşturulabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birimler, Yönetim Kurulunun teklifi ve Rektörün onayıyla kurulur. Yönetici ve çalışacak elemanlar Yönetim Kurulunun teklifi ve Rektörün onayıyla ve en fazla üç yıllık süre için görevlendirilir. Süresi bitenler yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Çalışma ve proje grupları, Müdürün teklifi ve Yönetim Kurulunun onayıyla kurulur. Çalışma ve proje grubu yöneticisi ve çalışanları Müdürün teklifi ve Yönetim Kurulunun onayıyla ve belirli bir süre için görevlendirilir. Süresi bitenler aynı usulle yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Birimler, çalışma ve proje gruplarının kuruluş ve çalışma ilkeleri ile ilgili usul ve esaslar Yönetim Kurulunca belirlenir ve belirlenmiş olan çalışma usul ve esasları dâhilinde faaliyetlerini sürdürürler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Personel ihtiyacı",
+   "tam_metin": "(1) Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesine göre Müdürün önerisi üzerine Rektör tarafından görevlendirilecek kişilerce karşılanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesine göre Müdürün önerisi üzerine Rektör tarafından görevlendirilecek kişilerce karşılanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Ekipman ve demirbaşlar",
+   "tam_metin": "(1) Merkez tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman ve demirbaş Merkezin demirbaşına dahil edilerek kullanımına tahsis edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman ve demirbaş Merkezin demirbaşına dahil edilerek kullanımına tahsis edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Harcama yetkilisi",
+   "tam_metin": "(1) Merkezin harcama yetkilisi Mütevelli Heyeti Başkanıdır. Mütevelli Heyeti bu yetkisini, kısmen veya tamamen Rektöre veya Müdüre devredebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin harcama yetkilisi Mütevelli Heyeti Başkanıdır. Mütevelli Heyeti bu yetkisini, kısmen veya tamamen Rektöre veya Müdüre devredebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yönetmelikte hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönetmelikte hüküm bulunmayan hallerde ilgili diğer mevzuat hükümleri ile Senato kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte hüküm bulunmayan hallerde ilgili diğer mevzuat hükümleri ile Senato kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:enerji_teknolojileri_uygulama_ve_arastirma_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Ostim Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Ostim Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

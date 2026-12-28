@@ -1,0 +1,390 @@
+{
+ "mevzuat_id": "mevzuat:merkez_uzaktan_egitim_yonetmeligi",
+ "ad": "ODTÜ Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Uzaktan Eğitim Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_uzaktan_egitim_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2020-08-31",
+ "kaynak_dosya": "035 UZAKTAN EĞİTİM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ (RG 31.08.2020).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, Orta Doğu Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, Orta Doğu Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Danışma Kurulu: Merkezin Danışma Kurulunu,\nb) Merkez (ODTÜ UZEM): Orta Doğu Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezini,\nc) Müdür: Merkezin Müdürünü,\nç) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nd) Üniversite: Orta Doğu Teknik Üniversitesini,\ne) Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Danışma Kurulu: Merkezin Danışma Kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez (ODTÜ UZEM): Orta Doğu Teknik Üniversitesi Uzaktan Eğitim Uygulama ve Araştırma Merkezini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amaçları",
+   "tam_metin": "(1) Merkezin amaçları şunlardır:\na) Bilgi ve iletişim teknolojileri destekli, ön lisans, lisans, lisansüstü, sürekli eğitim ve topluma hizmet dahil tüm eğitim programlarını uzaktan eğitim kapsamında planlamak, geliştirmek, desteklemek ve yürütmek. b ) Üniversite içi ve dışı birim, kurum ve kuruluşlarla iş birliği içerisinde, ulusal ve uluslararası uzaktan eğitim ihtiyaçlarını sağlayacak çözümler üretmek.\nc) Uzaktan eğitim konularında araştırmalar yapmak.\nç) Yapılan araştırmaların sonuçları ışığında yenilikçi teknolojilerle zenginleştirilmiş uzaktan eğitim faaliyetlerini sürekli geliştirmek ve iyileştirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bilgi ve iletişim teknolojileri destekli, ön lisans, lisans, lisansüstü, sürekli eğitim ve topluma hizmet dahil tüm eğitim programlarını uzaktan eğitim kapsamında planlamak, geliştirmek, desteklemek ve yürütmek. b ) Üniversite içi ve dışı birim, kurum ve kuruluşlarla iş birliği içerisinde, ulusal ve uluslararası uzaktan eğitim ihtiyaçlarını sağlayacak çözümler üretmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Uzaktan eğitim konularında araştırmalar yapmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yapılan araştırmaların sonuçları ışığında yenilikçi teknolojilerle zenginleştirilmiş uzaktan eğitim faaliyetlerini sürekli geliştirmek ve iyileştirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Merkezin faaliyet alanları",
+   "tam_metin": "(1) Merkezin faaliyet alanları şunlardır: a ) Üniversitede yenilikçi bilgi ve iletişim teknolojilerine dayalı uzaktan eğitim yoluyla oluşturulacak ders, laboratuvar, seminer, kurs ve benzeri eğitim programları ile ilgili koordinasyonu sağlamak, analiz/tasarım/geliştirme yapmak, geliştirme süreçlerine destek vermek.\nb) Üniversite birimlerinde ve Üniversite dışında yürütülen uzaktan eğitim faaliyetleri için kullanılacak eğitsel içerikleri endüstri standartlarına uygun şekilde geliştirmek ve yürütme/izleme süreçlerinde destek sağlamak.\nc) Uzaktan eğitime ilişkin teknik ve eğitim alt yapısını sağlamak, geliştirmek ve sürdürmek ve bu konulardaki çalışmaları Üniversite içindeki ilgili diğer teknik birimlerle koordinasyon içinde yürütmek, bir bölümü veya tamamı uzaktan eğitimle yürütülen akademik programlar için öğretim elemanı ve öğrenci destek hizmetleri, ölçme ve değerlendirme çalışmaları yapmak.\nç) Uzaktan eğitim konularına ilişkin olarak hizmet sunan diğer kurum ve kuruluşlarla iş birliği yapmak.\nd) Uzaktan eğitim konularında halkla ilişkiler ve tanıtım faaliyetlerini yapmak, konferans, sempozyum ve yarışmalar gibi etkinlikleri organize etmek ve bu etkinlikleri organize eden birimlere destek olmak. e ) Uzaktan eğitim için hazırlanan sistemlerin ve ders materyallerinin kullanıcı deneyimi testlerini ve kullanabilirlik çalışmalarını yapmak.\nf) Uzaktan eğitim konusunda yenilikçi yaklaşımlar ve ürünler gelişmesine yönelik araştırma ve geliştirme çalışmaları yapmak, patentler almak, araştırmacılara kaynak ve altyapı desteğinde bulunmak.\ng) Kamu, özel, sivil toplum, ulusal ve uluslararası kuruluşların talep etmeleri durumunda; görevde yükselme, unvan değişikliği, yeterlik, seçme, kurum içi ve giriş sınavları gibi sınavları gerçekleştirmek için tüm sınav sürecini yürütmek. ğ ) Toplumdaki engelli ve/veya dezavantajlı bireylere yönelik nitelikli eğitim fırsatları sunulması için uzaktan eğitim projeleri ve programlar geliştirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet alanları şunlardır: a ) Üniversitede yenilikçi bilgi ve iletişim teknolojilerine dayalı uzaktan eğitim yoluyla oluşturulacak ders, laboratuvar, seminer, kurs ve benzeri eğitim programları ile ilgili koordinasyonu sağlamak, analiz/tasarım/geliştirme yapmak, geliştirme süreçlerine destek vermek.",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Üniversite birimlerinde ve Üniversite dışında yürütülen uzaktan eğitim faaliyetleri için kullanılacak eğitsel içerikleri endüstri standartlarına uygun şekilde geliştirmek ve yürütme/izleme süreçlerinde destek sağlamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Uzaktan eğitime ilişkin teknik ve eğitim alt yapısını sağlamak, geliştirmek ve sürdürmek ve bu konulardaki çalışmaları Üniversite içindeki ilgili diğer teknik birimlerle koordinasyon içinde yürütmek, bir bölümü veya tamamı uzaktan eğitimle yürütülen akademik programlar için öğretim elemanı ve öğrenci destek hizmetleri, ölçme ve değerlendirme çalışmaları yapmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Uzaktan eğitim konularına ilişkin olarak hizmet sunan diğer kurum ve kuruluşlarla iş birliği yapmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Uzaktan eğitim konularında halkla ilişkiler ve tanıtım faaliyetlerini yapmak, konferans, sempozyum ve yarışmalar gibi etkinlikleri organize etmek ve bu etkinlikleri organize eden birimlere destek olmak. e ) Uzaktan eğitim için hazırlanan sistemlerin ve ders materyallerinin kullanıcı deneyimi testlerini ve kullanabilirlik çalışmalarını yapmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Uzaktan eğitim konusunda yenilikçi yaklaşımlar ve ürünler gelişmesine yönelik araştırma ve geliştirme çalışmaları yapmak, patentler almak, araştırmacılara kaynak ve altyapı desteğinde bulunmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kamu, özel, sivil toplum, ulusal ve uluslararası kuruluşların talep etmeleri durumunda; görevde yükselme, unvan değişikliği, yeterlik, seçme, kurum içi ve giriş sınavları gibi sınavları gerçekleştirmek için tüm sınav sürecini yürütmek. ğ ) Toplumdaki engelli ve/veya dezavantajlı bireylere yönelik nitelikli eğitim fırsatları sunulması için uzaktan eğitim projeleri ve programlar geliştirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür.\nb) Yönetim Kurulu.\nc) Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Merkezin faaliyet alanları konusunda araştırma, uygulama ve eğitim deneyimine sahip öğretim elemanları arasından Rektör tarafından üç yıl süre ile görevlendirilir. Görev süresi dolan Müdür, tekrar görevlendirilebilir.\n(2) Müdürün önerisi üzerine en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Merkezin faaliyet alanları konusunda araştırma, uygulama ve eğitim deneyimine sahip öğretim elemanları arasından Rektör tarafından üç yıl süre ile görevlendirilir. Görev süresi dolan Müdür, tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdürün önerisi üzerine en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkezi temsil etmek.\nb) Yönetim Kurulunu ve Danışma Kurulunu toplantıya çağırmak ve bu kurullara başkanlık etmek. c ) Üniversite Yönetim Kurulu ve Yönetim Kurulu kararlarını uygulamak, gerekli koordinasyonu ve denetimi sağlamak, Merkezin idari işlerini yürütmek.\nç) Merkezin faaliyetlerinin amaçlara uygun, bilimsel ve etik ilkelere bağlı olarak düzenli bir biçimde sürdürülmesini ve geliştirilmesini sağlamak.\nd) Her faaliyet dönemi sonunda, Merkezin yıllık çalışma raporu ile bir sonraki yılın çalışma programı taslağını hazırlamak ve Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulunu ve Danışma Kurulunu toplantıya çağırmak ve bu kurullara başkanlık etmek. c ) Üniversite Yönetim Kurulu ve Yönetim Kurulu kararlarını uygulamak, gerekli koordinasyonu ve denetimi sağlamak, Merkezin idari işlerini yürütmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkezin faaliyetlerinin amaçlara uygun, bilimsel ve etik ilkelere bağlı olarak düzenli bir biçimde sürdürülmesini ve geliştirilmesini sağlamak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Her faaliyet dönemi sonunda, Merkezin yıllık çalışma raporu ile bir sonraki yılın çalışma programı taslağını hazırlamak ve Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan Üniversitenin öğretim elemanları arasından Rektör tarafından görevlendirilen dört üye ve Müdür olmak üzere toplam beş üyeden oluşur.\n(2) Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.\n(3) Yönetim Kurulu, Müdürün başkanlığında olağan olarak her öğretim döneminde en az bir kez salt çoğunlukla toplanır ve kararlar oy çokluğu ile alınır. Oyların eşitliği halinde Müdürün oyu yönünde karar alınmış sayılır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan Üniversitenin öğretim elemanları arasından Rektör tarafından görevlendirilen dört üye ve Müdür olmak üzere toplam beş üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yönetim Kurulu, Müdürün başkanlığında olağan olarak her öğretim döneminde en az bir kez salt çoğunlukla toplanır ve kararlar oy çokluğu ile alınır. Oyların eşitliği halinde Müdürün oyu yönünde karar alınmış sayılır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun görevleri",
+   "tam_metin": "(1) Yönetim Kurulunun görevleri şunlardır:\na) Merkezin faaliyet alanları doğrultusunda gerekli kararları almak.\nb) Merkezin yıllık çalışma programını ve faaliyet raporunu değerlendirmek.\nc) Danışma Kurulunun önerilerini değerlendirmek ve karara bağlamak.\nç) Merkezin çalışma alanı ile ilgili kişi, kurum ve kuruluşlar ile iş birliği esaslarını belirlemek.\nd) Merkezin bütçe önerilerini hazırlayarak Rektöre sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin faaliyet alanları doğrultusunda gerekli kararları almak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkezin yıllık çalışma programını ve faaliyet raporunu değerlendirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulunun önerilerini değerlendirmek ve karara bağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkezin çalışma alanı ile ilgili kişi, kurum ve kuruluşlar ile iş birliği esaslarını belirlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkezin bütçe önerilerini hazırlayarak Rektöre sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışma Kurulu",
+   "tam_metin": "(1) Danışma Kurulu, Merkezin faaliyet alanlarında uzman olan Üniversite içinden ve/veya dışından en fazla dokuz üyeden oluşur. Danışma Kurulu üyeleri Rektör tarafından görevlendirilir. Danışma Kurulu üyelerinin görev süresi üç yıldır. Görev süresi sona eren üyeler yeniden görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Merkezin faaliyet alanlarında uzman olan Üniversite içinden ve/veya dışından en fazla dokuz üyeden oluşur. Danışma Kurulu üyeleri Rektör tarafından görevlendirilir. Danışma Kurulu üyelerinin görev süresi üç yıldır. Görev süresi sona eren üyeler yeniden görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Danışma Kurulunun görevi",
+   "tam_metin": "(1) Danışma Kurulu, Merkezin çalışmalarını, uzun vadeli bilimsel ve yönetsel planlarını değerlendirir ve Yönetim Kuruluna önerilerde bulunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Merkezin çalışmalarını, uzun vadeli bilimsel ve yönetsel planlarını değerlendirir ve Yönetim Kuruluna önerilerde bulunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Alt çalışma birimleri",
+   "tam_metin": "(1) Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.\n(2) Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.\n(3) Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür görevlendirir. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür görevlendirir. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Harcama yetkilisi",
+   "tam_metin": "(1) Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini rektör yardımcısına ve/veya Müdüre devredebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini rektör yardımcısına ve/veya Müdüre devredebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzaktan_egitim_yonetmeligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

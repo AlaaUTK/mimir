@@ -1,0 +1,247 @@
+{
+ "mevzuat_id": "mevzuat:egitim_komisyonu_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Eğitim Komisyonu Yönergesi",
+ "kisa_ad": "Eğitim Komisyonu Yönergesi",
+ "madde_prefix": "egitim_komisyonu_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "034 EĞİTİM KOMİSYONU YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlamalar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, Eğitim Komisyonu’nun düzenli ve etkin bir şekilde çalışmasını sağlamak amacıyla komisyonun kuruluş, görev ve sorumluluklarına ilişkin çalışma esaslarını belirlemek, ilgili birimlerden gönderilen ve komisyonda mevzuat ve akademik uygulamalar açısından görüşülmesi gereken konularla ilgili ilkeleri düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, Eğitim Komisyonu’nun düzenli ve etkin bir şekilde çalışmasını sağlamak amacıyla komisyonun kuruluş, görev ve sorumluluklarına ilişkin çalışma esaslarını belirlemek, ilgili birimlerden gönderilen ve komisyonda mevzuat ve akademik uygulamalar açısından görüşülmesi gereken konularla ilgili ilkeleri düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlamalar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Eğitim Komisyonu’nun oluşumu, işleyişi, çalışma ilkeleri ve görevlerini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Eğitim Komisyonu’nun oluşumu, işleyişi, çalışma ilkeleri ve görevlerini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlamalar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge 2547 sayılı Yükseköğretim Kanunu’nun 14/b-2 ve 14/b-8’ inci maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge 2547 sayılı Yükseköğretim Kanunu’nun 14/b-2 ve 14/b-8’ inci maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlamalar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Komisyon: Eğitim Komisyonunu,\nç) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nd) Üniversite: OSTİM Teknik Üniversitesini,\ne) Senato: OSTİM Teknik Üniversitesi Senatosunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Komisyon: Eğitim Komisyonunu,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Senato: OSTİM Teknik Üniversitesi Senatosunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Komisyonun Oluşumu, Görevleri ve Çalışma Esasları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Komisyonun Oluşumu",
+   "tam_metin": "(1) Eğitim komisyonu; eğitim öğretimden sorumlu rektör yardımcısı başkanlığında Meslek Yüksekokulu’ndan dört akademik personel, fakültelerden bir akademik personel, Kariyer Planlama ve İşbaşı Eğitim Ofisi’nden bir personel, Hayat Boyu Öğrenme Uygulama ve Araştırma Merkezi Müdürlüğü’nden bir personel ve öğrenci işlerinden sorumlu genel sekreter yardımcısı ile öğrenci işleri daire başkanından oluşur. Öğrenci işleri daire başkanı raportörlük görevi yapar.\n(2) Komisyonda görev alacak akademik ve idari personeller, Senatonun teklifi üzerine Rektör tarafından iki (2) yıllığına görevlendirilir. Rektör yardımcısı, genel sekreter yardımcısı ve öğrenci işleri daire başkanı komisyonun daimi üyesidir, ayrıca görevlendirilmelerine gerek yoktur.\n(3) Eğitim komisyonu salt çoğunlukla toplanır ve oyçokluğu ile karar alır. Oylamalarda eşitlik olması halinde, başkanın kullandığı oy yönünde çoğunluk sağlanmış sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Eğitim komisyonu; eğitim öğretimden sorumlu rektör yardımcısı başkanlığında Meslek Yüksekokulu’ndan dört akademik personel, fakültelerden bir akademik personel, Kariyer Planlama ve İşbaşı Eğitim Ofisi’nden bir personel, Hayat Boyu Öğrenme Uygulama ve Araştırma Merkezi Müdürlüğü’nden bir personel ve öğrenci işlerinden sorumlu genel sekreter yardımcısı ile öğrenci işleri daire başkanından oluşur. Öğrenci işleri daire başkanı raportörlük görevi yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Komisyonda görev alacak akademik ve idari personeller, Senatonun teklifi üzerine Rektör tarafından iki (2) yıllığına görevlendirilir. Rektör yardımcısı, genel sekreter yardımcısı ve öğrenci işleri daire başkanı komisyonun daimi üyesidir, ayrıca görevlendirilmelerine gerek yoktur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Eğitim komisyonu salt çoğunlukla toplanır ve oyçokluğu ile karar alır. Oylamalarda eşitlik olması halinde, başkanın kullandığı oy yönünde çoğunluk sağlanmış sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Komisyonun Oluşumu, Görevleri ve Çalışma Esasları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Komisyonun görevleri",
+   "tam_metin": "(1) Komisyonun görevleri;\na) Yeni akademik birimler ile bölüm/programlarının açılması tekliflerinin incelenmesi,\nb) Açık olan programa öğrenci alınması tekliflerinin incelenmesi,\nc) Kontenjanların belirlenmesi tekliflerinin incelenmesi,\nç) Bölüm/program bazlı olarak eğitim dilin tekliflerinin incelenmesi,\nç) Eğitim öğretim altyapısının hazırlanması için gerekli araştırmaların yapılması, eksikliklerin tespit edilmesi,\nd) Program müfredatlarında yeni ders açılması, kapatılması, değişikliği veya dersin isminin değişikliği tekliflerinin incelenmesi,\ne) Müfredatların incelenmesi ve özellikle Mesleki Yeterlilikler Kurumu’nun yeterlilikler çerçevesinin müfredatlarda yer almasının sağlanması,\nf) Üniversitenin eğitim ve öğretimi ile ilgili yasal düzenlemelerinin (yönetmelik, yönerge, esas ve ilkeler vb.) hazırlanması ve incelenmesi,\ng) Çift anadal, yandal ve yatay geçiş şartları ile kontenjanlarını belirlenmesi,\nğ) Akademik birimlerin önerisi üzerine akademik takvimin hazırlanması,\nh) Üniversitenin uyguladığı uygulamalı eğitim modelinin esaslarının belirlenmesi, takibinin yapılması ve geliştirilmesine yönelik çalışmalar yapılması,\nı) Hayat Boyu Öğrenme Uygulama ve Araştırma Merkezi tarafından planlanan eğitimlerin ön lisans ve lisans programlarının müfredatı ile uyumlu olması anlamında içerik çalışması yapılması, konularında çalışmalar yapmak ve senatoya görüş bildirilmektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Komisyonun görevleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yeni akademik birimler ile bölüm/programlarının açılması tekliflerinin incelenmesi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Açık olan programa öğrenci alınması tekliflerinin incelenmesi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kontenjanların belirlenmesi tekliflerinin incelenmesi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bölüm/program bazlı olarak eğitim dilin tekliflerinin incelenmesi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Eğitim öğretim altyapısının hazırlanması için gerekli araştırmaların yapılması, eksikliklerin tespit edilmesi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Program müfredatlarında yeni ders açılması, kapatılması, değişikliği veya dersin isminin değişikliği tekliflerinin incelenmesi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Müfredatların incelenmesi ve özellikle Mesleki Yeterlilikler Kurumu’nun yeterlilikler çerçevesinin müfredatlarda yer almasının sağlanması,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversitenin eğitim ve öğretimi ile ilgili yasal düzenlemelerinin (yönetmelik, yönerge, esas ve ilkeler vb.) hazırlanması ve incelenmesi,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Çift anadal, yandal ve yatay geçiş şartları ile kontenjanlarını belirlenmesi,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Akademik birimlerin önerisi üzerine akademik takvimin hazırlanması,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Üniversitenin uyguladığı uygulamalı eğitim modelinin esaslarının belirlenmesi, takibinin yapılması ve geliştirilmesine yönelik çalışmalar yapılması,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Hayat Boyu Öğrenme Uygulama ve Araştırma Merkezi tarafından planlanan eğitimlerin ön lisans ve lisans programlarının müfredatı ile uyumlu olması anlamında içerik çalışması yapılması, konularında çalışmalar yapmak ve senatoya görüş bildirilmektir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Komisyonun Oluşumu, Görevleri ve Çalışma Esasları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Komisyonun çalışma esasları",
+   "tam_metin": "(1) Komisyonun çalışma esasları aşağıdaki gibidir;\na) Senatonun danışma organı olarak görev yapar.\nb) Gerekli gördüğü durumlarda, belirli konularda çalışma grupları ve kendisine bağlı alt komisyonlar oluşturabilir.\nc) Komisyon ayda en az bir (1) defa toplanır. Gerekli hallerde rektör yardımcısı Komisyonu olağanüstü toplantıya davet edebilir.\nç) Komisyon gerekli görülmesi durumunda, gündemdeki maddelerin görüşülmesi esnasında, ilgili akademik veya idari birimin yöneticisini ve/veya diğer personeli görüşlerini almak üzere komisyon toplantısına davet edebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Komisyonun çalışma esasları aşağıdaki gibidir;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Senatonun danışma organı olarak görev yapar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Gerekli gördüğü durumlarda, belirli konularda çalışma grupları ve kendisine bağlı alt komisyonlar oluşturabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Komisyon ayda en az bir (1) defa toplanır. Gerekli hallerde rektör yardımcısı Komisyonu olağanüstü toplantıya davet edebilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Komisyon gerekli görülmesi durumunda, gündemdeki maddelerin görüşülmesi esnasında, ilgili akademik veya idari birimin yöneticisini ve/veya diğer personeli görüşlerini almak üzere komisyon toplantısına davet edebilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yönergede hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönergede hüküm bulunmayan hallerde; Senato ve Üniversite Yönetim Kurulu Kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede hüküm bulunmayan hallerde; Senato ve Üniversite Yönetim Kurulu Kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Senatoda tarafından kabul edilip Mütevelli heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Senatoda tarafından kabul edilip Mütevelli heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:egitim_komisyonu_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 13/01/2020 19/2 Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 16/01/2020 47/5"
+}

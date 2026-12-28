@@ -1,0 +1,422 @@
+{
+ "mevzuat_id": "mevzuat:merkez_uzay_ve_hizlandirici_teknolojiler",
+ "ad": "ODTÜ Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_uzay_ve_hizlandirici_teknolojiler",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2019-04-15",
+ "kaynak_dosya": "036 UZAY VE HIZLANDIRICI TEKNOLOJİLER UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ (RG 15.04.2019).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesi Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesi Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik; Orta Doğu Teknik Üniversitesi Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; Orta Doğu Teknik Üniversitesi Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Danışma Kurulu: Merkezin Danışma Kurulunu,\nb) Merkez (İVME-R): Orta Doğu Teknik Üniversitesi Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezini,\nc) Müdür: Merkezin Müdürünü,\nç) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nd) Üniversite (ODTÜ): Orta Doğu Teknik Üniversitesini,\ne) Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Danışma Kurulu: Merkezin Danışma Kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez (İVME-R): Orta Doğu Teknik Üniversitesi Uzay ve Hızlandırıcı Teknolojiler Uygulama ve Araştırma Merkezini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite (ODTÜ): Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amaçları",
+   "tam_metin": "(1) Merkezin amaçları şunlardır:\na) Türkiye’nin uzay ve hızlandırıcı konusunda ortaya koyduğu ulusal hedeflere ulaşabilmesi, bu hedeflere ulaşırken bilimsel, teknolojik ve ekonomik dışa bağımlılığı en aza indirgeyebilmesi ve geliştirilecek özgün teknolojilerle dünya pazarında pay ve söz sahibi olabilmesi için, ulusal bilimsel ve teknolojik gelişimi destekleyecek bir uzmanlık merkezi olmak.\nb) Uzay ve hızlandırıcı teknolojileri alanında araştırma, geliştirme ve uygulama çalışmaları yürütmek.\nc) Uzay ve hızlandırıcı teknolojilerine yönelik analiz, tasarım, test, devreye alma ve entegrasyon çalışmaları yapmak ve bu alanlarda Türkiye’nin rekabet gücünü arttırmak.\nç) Uzay ve hızlandırıcı teknolojilerinin toplum çıkarları doğrultusunda en verimli biçimde kullanılması ve uygulanması yönünde yöntemler geliştirmek ve bunu toplumun ve sanayinin hizmetine sunmak.\nd) Gerekli bilgi birikimi ile altyapıyı oluşturarak, kamu ve sanayi kuruluşlarının bu alandaki ihtiyaçlarına cevap vermek, yatırım yapmalarını cesaretlendirmek ve yatırım yapanlara gerekli AR-GE desteğini vermek.\ne) Uzay ve hızlandırıcı teknolojilerinin ve uygulamalarının toplumun farklı kesimlerine tanıtılmasını sağlamak, bu konuda toplumsal bilinci ve duyarlılığı artırmak.\nf) Ulusal ve uluslararası proje ve faaliyetlere katılarak uzay ve hızlandırıcı altyapısını güçlendirmek.\ng) Türkiye’de uzay ve hızlandırıcı teknolojileri alanında çalışan genç araştırmacılar için cazibe ortamı yaratarak beyin göçünü azaltmak, yurt dışında bu alanda çalışanların ülkeye geri dönüşü için imkân yaratmak. Bu alandaki nitelikli insan gücü ihtiyacını gidermeye katkı sağlamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Türkiye’nin uzay ve hızlandırıcı konusunda ortaya koyduğu ulusal hedeflere ulaşabilmesi, bu hedeflere ulaşırken bilimsel, teknolojik ve ekonomik dışa bağımlılığı en aza indirgeyebilmesi ve geliştirilecek özgün teknolojilerle dünya pazarında pay ve söz sahibi olabilmesi için, ulusal bilimsel ve teknolojik gelişimi destekleyecek bir uzmanlık merkezi olmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Uzay ve hızlandırıcı teknolojileri alanında araştırma, geliştirme ve uygulama çalışmaları yürütmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Uzay ve hızlandırıcı teknolojilerine yönelik analiz, tasarım, test, devreye alma ve entegrasyon çalışmaları yapmak ve bu alanlarda Türkiye’nin rekabet gücünü arttırmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Uzay ve hızlandırıcı teknolojilerinin toplum çıkarları doğrultusunda en verimli biçimde kullanılması ve uygulanması yönünde yöntemler geliştirmek ve bunu toplumun ve sanayinin hizmetine sunmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Gerekli bilgi birikimi ile altyapıyı oluşturarak, kamu ve sanayi kuruluşlarının bu alandaki ihtiyaçlarına cevap vermek, yatırım yapmalarını cesaretlendirmek ve yatırım yapanlara gerekli AR-GE desteğini vermek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Uzay ve hızlandırıcı teknolojilerinin ve uygulamalarının toplumun farklı kesimlerine tanıtılmasını sağlamak, bu konuda toplumsal bilinci ve duyarlılığı artırmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Ulusal ve uluslararası proje ve faaliyetlere katılarak uzay ve hızlandırıcı altyapısını güçlendirmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Türkiye’de uzay ve hızlandırıcı teknolojileri alanında çalışan genç araştırmacılar için cazibe ortamı yaratarak beyin göçünü azaltmak, yurt dışında bu alanda çalışanların ülkeye geri dönüşü için imkân yaratmak. Bu alandaki nitelikli insan gücü ihtiyacını gidermeye katkı sağlamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Merkezin faaliyet alanları",
+   "tam_metin": "(1) Merkezin faaliyet alanları şunlardır:\na) Uzay ve hızlandırıcı teknolojileri alanında araştırma yapmak, ulusal ve uluslararası projeler yürütmek.\nb) Ulusal ve uluslararası düzeyde ilgili kurslar, konferanslar, seminerler, yarışmalar, kongreler, sempozyumlar düzenlemek.\nc) Üniversite mensuplarının araştırma faaliyetlerine destek olmak.\nç) Öğrencilerin ilgili konularda yaptığı lisans, yüksek lisans ve doktora seviyesinde araştırma çalışmalarına destek vermek, gerekli altyapıyı sağlayarak uzman insan kaynağı yetiştirmek.\nd) Merkezin amaçları doğrultusunda ulusal ve uluslararası kuruluşlarla işbirliği yapmak.\ne) Kamu ve özel sektöre ihtiyaç duydukları alanlarda araştırma, inceleme, danışmanlık ve benzeri hizmetleri vermek; tasarım, analiz, test, devreye alma ve teknoloji geliştirme desteği sağlamak.\nf) Bilimsel görüş vermek, rapor hazırlamak, uzay ve hızlandırıcı teknolojileri konusunda farkındalık yaratmak.\ng) Üniversite öğrencilerinin Merkezin amaçlarına uygun toplum ve bilim içerikli faaliyetlerini desteklemek.\nğ) Merkezin amaçlarına uygun diğer çalışmaları yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet alanları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uzay ve hızlandırıcı teknolojileri alanında araştırma yapmak, ulusal ve uluslararası projeler yürütmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ulusal ve uluslararası düzeyde ilgili kurslar, konferanslar, seminerler, yarışmalar, kongreler, sempozyumlar düzenlemek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversite mensuplarının araştırma faaliyetlerine destek olmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrencilerin ilgili konularda yaptığı lisans, yüksek lisans ve doktora seviyesinde araştırma çalışmalarına destek vermek, gerekli altyapıyı sağlayarak uzman insan kaynağı yetiştirmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkezin amaçları doğrultusunda ulusal ve uluslararası kuruluşlarla işbirliği yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kamu ve özel sektöre ihtiyaç duydukları alanlarda araştırma, inceleme, danışmanlık ve benzeri hizmetleri vermek; tasarım, analiz, test, devreye alma ve teknoloji geliştirme desteği sağlamak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bilimsel görüş vermek, rapor hazırlamak, uzay ve hızlandırıcı teknolojileri konusunda farkındalık yaratmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite öğrencilerinin Merkezin amaçlarına uygun toplum ve bilim içerikli faaliyetlerini desteklemek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Merkezin amaçlarına uygun diğer çalışmaları yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür.\nb) Yönetim Kurulu.\nc) Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Merkezin faaliyet alanı ile ilgili çalışma yapan Üniversite öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.\n(2) Müdürün önerisi üzerine en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Merkezin faaliyet alanı ile ilgili çalışma yapan Üniversite öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdürün önerisi üzerine en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek.\nb) Yönetim Kurulu kararlarını uygulamak.\nc) Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak.\nç) Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu kararlarını uygulamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen altı üye ile birlikte toplam yedi üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.\n(2) Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Oyların eşitliği durumunda Müdürün oyu yönünde karar alınmış sayılır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen altı üye ile birlikte toplam yedi üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Oyların eşitliği durumunda Müdürün oyu yönünde karar alınmış sayılır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun görevleri",
+   "tam_metin": "(1) Yönetim Kurulunun görevleri şunlardır:\na) Merkezin araştırma, tasarım, geliştirme ve uygulama faaliyetlerini inceleyerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak.\nb) Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek ve sunulan raporu değerlendirmek.\nc) Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içindeki ve yurt dışındaki kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin araştırma, tasarım, geliştirme ve uygulama faaliyetlerini inceleyerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek ve sunulan raporu değerlendirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içindeki ve yurt dışındaki kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışma Kurulu",
+   "tam_metin": "(1) Danışma Kurulu, Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri, istekleri halinde ilgili özel/kamu kurum ve kuruluşlarının temsilcileri, diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri arasından Müdürün önerisi üzerine Rektör tarafından görevlendirilen kişilerden oluşur. Danışma Kurulunda en fazla dokuz üye bulunur. Danışma Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda bir defa toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri, istekleri halinde ilgili özel/kamu kurum ve kuruluşlarının temsilcileri, diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri arasından Müdürün önerisi üzerine Rektör tarafından görevlendirilen kişilerden oluşur. Danışma Kurulunda en fazla dokuz üye bulunur. Danışma Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda bir defa toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Danışma Kurulunun görevleri",
+   "tam_metin": "(1) Danışma Kurulunun görevleri şunlardır:\na) Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek.\nb) Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak.\nc) Merkezin çalışmaları hakkında değerlendirmeler yapmak ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin çalışmaları hakkında değerlendirmeler yapmak ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Alt çalışma birimleri",
+   "tam_metin": "(1) Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.\n(2) Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.\n(3) Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür görevlendirir. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür görevlendirir. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Harcama yetkilisi",
+   "tam_metin": "(1) Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_uzay_ve_hizlandirici_teknolojiler_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,855 @@
+Kütüphane Kurallar ve Politikalar
+Orta Doğu Teknik Üniversitesi Açık Bilim Politikası
+ Giriş
+Bilgi ve iletişim teknolojilerindeki gelişim ve değişim, bilginin üretilme, kaydedilme ve erişim
+biçimlerini önemli ölçüde etkilemiştir. Üretilen bilginin kamuyla bedelsiz paylaşımı, verimli ve
+yeniden kullanım gereksinimi, dünyada “açık erişim” ve “açık bilim” kavramını geliştirmiştir. Bu
+doğrultuda, Orta Doğu Teknik Üniversitesi (ODTÜ), bilimin ve teknolojinin ilerlemesine ileri düzeyde
+katkı sağlamayı, açık, tekrarlanabilir ve güvenilir araştırma çıktıları ile uygulamalarını benimseyerek
+toplum ve tüm paydaşları yararına bilginin geniş yayılımını taahhüt eder.
+ODTÜ açık bilimin araştırmayı daha şeffaf ve özenli kılmaya katkıda bulunduğuna; yenilikçiliği ve
+toplumun tüm kesimlerinin bilimsel çalışmalara katılımını teşvik ettiğine inanır. Bunun için yayınlara,
+ders kaynaklarına ve araştırma verilerine açık erişim ile açık bilimi özendiren ve destekleyen araçları
+ve araştırma süreçlerini geliştirmeye ve kullanmaya özen gösterir.
+Dayanak
+Bu politika ve yönerge metni, 2547 sayılı Yükseköğretim Kanunu’nun 4/c ve 12/c maddeleri ile
+Yükseköğretim Kurulu’nun ortaya koyduğu Üniversiteler için Model Açık Bilim Politikasına ve 6698
+sayılı Kişisel Verilerin Korunması Kanunu’na uygunluğu esas alır. Lisansüstü tezlerin açık erişimi için
+Lisansüstü Tezlerin Elektronik Kopyalarının Teslim Alınması, Saklanması ve Erişime Açılması
+Hakkındaki Yönerge geçerlidir.
+Yetki Alanı ve Politikanın Etkisi
+Bu politika, ODTÜ mensup ve öğrencileri tarafından basılı ve elektronik ortamda üretilen tüm
+bilimsel çalışmaları, açık ders malzemeleri ile görsel-işitsel kaynakları kapsar ve bu çalışmaların
+OpenMETU sisteminde depolanmasının ilkelerini belirler. Bu kapsama, ODTÜ dışından arşive
+konulması talebiyle iletilen açık ders ve benzeri materyaller de dâhildir. Araştırmanın üçüncü
+taraflarca finanse edildiği durumlarda, erişim hakları, depolama ve saklama ile ilgili taraflarla yapılan
+herhangi bir anlaşma, bu politikaya göre önceliklidir.
+
+Haklar, Sorumluluklar ve Görevler
+Orta Doğu Teknik Üniversitesi aşağıdakilerden sorumludur:
+c.    Kamu tarafından finanse edilen bilimsel çalışmaların ve araştırma çıktılarının yine kamu ile
+ücretsiz olarak paylaşılmasını desteklemek.
+d.    ODTÜ’de üretilen bilimsel bilginin sistematik ve doğru olarak indekslenmesi, korunması ve
+gelecek kuşaklara aktarılmasını sağlamak.
+e.    Açık Bilim sistemini, ulusal ve uluslararası harmanlama ve listeleme sistemlerine (TAA, OAI,
+BASE, ROAR, OpenAIRE, ROARMAP, Dspace, OpenDOAR, Open Education Consortium vb.) kayıt
+etmek.
+f.    Bilimsel bilginin paylaşımı yoluyla yapılacak yeni araştırmalarda ulusal ve uluslararası işbirliğinin
+gelişimine katkı sağlamak.
+g.    ODTÜ Açık Ders Malzemelerinin (Open Courseware - OCW) kullanımını yaygınlaştırmak.
+h.    Açık Bilim uygulamaları yolu ile vatandaş bilimi projelerine katılımı desteklemek.
+i.    Akademik arşivin içeriğini sistem tarafından sağlanan istatistiklerle izlemek ve politika
+uyumluluğunu gözetmek.
+j.    Araştırma değerlendirmesi ve ölçme kriterlerini iyileştirmede Açık Bilim uygulamalarını
+yerleştirmek ve açık akran değerlendirmesi deneyimini sağlamak.
+k.    Araştırmacılara uygun rehberlik için mekanizmalar ve hizmetler sağlamak ve bu hizmetleri
+geliştirmek.
+l.    Veri yönetimi planlarının geliştirilmesi ile ilgili konuları içeren, ancak bunlarla sınırlı olmayan
+ulusal ve Avrupa Birliği yasalarına uyumlu veriler ile ilgili tüm konulardan sorumlu bir veri yöneticisi
+atamak.
+m.    Üniversitenin akademik arşiv ve diğer araştırma altyapılarının FAIR veri ilkeleri
+(Findable=Bulunabilir, Accessible=Erişilebilir, Interoperable=Birlikte Çalışabilir, Reusable=Yeniden
+Kullanılabilir) ve Avrupa Açık Bilim Bulutu teknik özellikleriyle uyumluluğunu sağlamak.
+n.    Araştırmacıların içerik ve veri paylaşımında Creative Commons vb. lisansları kullanarak
+paylaşım şartlarını belirlemelerini sağlamak.
+o.    Benzersiz tanımlayıcıların (DOI'ler, ORCID veya diğerleri gibi) kullanımının zorunluluğunu
+sağlamak.
+Araştırmacılar aşağıdakilerden sorumludur:
+1.    Bu politika ve yönergede belirtilen ilke ve şartlara uygun olarak yayınlarını, verilerini ve eğitim
+kaynaklarını yönetmek.
+2.    Katkı sağladıkları bilimsel çalışmaların ön baskı, son baskı veya yayıncı baskısının yayıncının izin
+verdiği koşullar doğrultusunda OpenMETU sistemine zamanında konulmasını sağlamak.
+3.    Öncelikli üçüncü taraflarla herhangi bir anlaşma olmaması durumunda, yayınların ve verilerin
+üretimi, işlenmesi, depolanması, yönetimi ve dağıtımı ile ilgili örgütsel, düzenleyici, kurumsal ve
+diğer sözleşmelerden doğan yasal yükümlülüklere uymak.
+4.    Verilerin işlenmesini yöneten ilkelerin (mevcut politika ve fon verenlerin yetkilerine uygun
+olarak) bir veri yönetim planında yer almasını sağlamak.
+Yayınlara Açık Erişim
+1.    Araştırmacılar akademik arşive tam metnin (yayınlanmış makale veya makalenin
+yayınlanmadan önceki hakem kontrolünden geçmiş kopyasının) yanı sıra ilgili üst verilerin önceden
+veya yayınlandıktan sonra makine tarafından okunabilir elektronik kopyasını zamanında koymakla
+veya konulmasını sağlamakla sorumludurlar. Bu durum, yayınların açık erişimde yayımlanması (Altın
+Açık Erişim) durumunda da geçerlidir.
+2.    “Yeşil Açık Erişim” söz konusu olduğunda, tüm yayınların tam metinlerinin en fazla 6 ay içinde
+(ya da sosyal bilimler ve beşeri bilimlerdeki yayınlar için 12 ay içerisinde) standart bir açık lisans
+altında erişilebilir olması gerekir. Monografların akademik arşive konulması zorunludur, ancak yayıncı
+ambargosu sona erene kadar erişim kapalı kalır.
+3.    “Kapalı” yayınların görünürlüklerini artırmak amacıyla bu tür yayınların üst verilerinin açık bir
+şekilde erişilebilir olması gereklidir.
+4.    ODTÜ, mensup ve öğrencilerini, telif hakkı sahipliğini korumaya ve sadece yayınlama için
+
+gerekli olan haklar konusunda yayıncılara lisans vermeye teşvik eder. (Bu, yayın sözleşmesinde ek
+kullanılarak mümkündür. Bkz: https://sparcopen.org/wp- content/uploads/2016/01/Access-
+Reuse_Addendum.pdf).
+5.    ODTÜ, araştırmacılarını mevcut politikanın yürürlüğe girdiği tarihten önceki yayınlarını
+akademik arşive koymaya ve bu yayınları mümkün olan en kısa sürede açık bir şekilde erişilebilir
+kılmaya teşvik eder.
+6.    ODTÜ, mensup ve öğrencilerinin yayınlarını bireysel veya kurumsal olarak değerlendirirken
+(araştırma performans teşvik, atama ve yükseltme sistemleri değerlendirmeleri dahil) sadece üst
+veri ve tam metinleri yukarıda belirtilen şartlara uygun olarak akademik arşive konulan yayınları
+değerlendirir.
+7.    ODTÜ mensup ve öğrencileri birden fazla kurumdan birden fazla yazarla işbirliği ile
+hazırladıkları çalışmaları OpenMETU sisteminde depolayabilir. Birden fazla ODTÜ mensup ve
+öğrencisi tarafından gerçekleştirilmiş çok yazarlı çalışmalarda kaynağı, yazarlardan birisi, DOI
+numarası ve diğer yazarların isimlerini de ekleyerek OpenMETU sistemine aktarır veya aktarılmasını
+sağlar.
+Araştırma Verilerine Açık Erişim
+1.    ODTÜ, araştırmacılarının bilimsel çalışmalarda elde ettikleri verileri uluslararası standartlara
+uygun (verilerin ve hizmetlerin açık ve FAIR ilkelerine uygun, izlenebilir ve kullanılabilir olduğunu
+güvenceye alan) OpenMETU’ye koymaları için gerekli teşvik ve düzenlemeleri sağlar.
+2.    ODTÜ Araştırma Ekosistemi “mümkün olduğunca açık, gerektiği kadar kapalı” ilkesine uyar.
+Eğer veriler yasal, gizlilik veya ilgili diğer (örneğin hassas veri veya kişisel veriler) nedenlerle açık
+değilse bu anlaşılır biçimde açıklanmalıdır. Verilerin bulunmasını sağlayan üst verileri her durumda
+sağlar.
+3.    ODTÜ, Açık Bilim kaynaklarının izlenmesi için Açık Bilim Bulutu şartlarına uygun uygulamaları
+teşvik eder.
+4.    ODTÜ araştırmacıları, dahil oldukları her araştırma faaliyeti için uygun bir veri yönetim planı
+sunar.
+5.    ODTÜ araştırmacıları, uygun lisansların belirlenmesi yoluyla proje sonrası kullanım haklarını
+tanımlar.
+6.    ODTÜ araştırma verileri için minimum arşiv süresi, kalıcı bir tanımlayıcının atanmasından sonra
+10 yıldır. Gerekli arşiv süresinin sona ermesinden sonra veya yasal ve etik nedenlerden dolayı bu
+kayıtların silinmesi veya imha edilmesi durumunda, bu tür eylemlerin tüm yasal ve etik
+perspektiflerinin dikkate alınması gerekir.
+Açık Bilim
+ODTÜ Açık Bilim uygulamaları anlayışını, yayınlar ve verilere açık erişimin ötesinde, aktif olarak
+teşvik eder. Örneğin vatandaş bilimi projelerine katılım, açık akran değerlendirmesinin kullanımı,
+açık eğitim kaynaklarının kullanımı, açık ve standart açık lisanslar altındaki verilerin ve içeriğin
+serbest bırakılmasını ve bunların gelişimini izler.
+Altyapı
+1.    ODTÜ, Açık Bilime geçişi gerçekleştirmek için gerekli altyapıyı oluşturur; finansmanı,
+sürdürülebilirliğini, yaygın ve etkili kullanımını sağlamak üzere gerekli tedbirleri alır.
+2.    ODTÜ, OpenMETU sisteminde indekslenen verilerin tek merkezden tüm kullanıcılara hızlı ve
+uluslararası standartlara uygun olarak işlerliğini sağlar.
+3.    OpenMETU sistemi, OAI-PMH protokolü, Open Education Consortium ve OpenAIRE gibi
+uluslararası açık erişim sistem, rehber ve konsorsiyumlar ile uyumlu çalışır ve Avrupa Açık Bilim
+Bulutu ile bağlantılıdır.
+
+Araştırma Değerlendirme ve Ölçme
+1.    ODTÜ, fon sağlayıcı kuruluşlar ve diğer uygun birimler ile işbirliği içinde konuyla ilgili
+Avrupa’daki gelişmeleri ve Avrupa Açık Bilim Politikası Platformu'nun çalışmalarını izleyerek
+araştırma kalitesini ve Açık Bilim davranış ve uygulamalarını teşvik eden bir araştırma
+değerlendirme çerçevesi geliştirmeyi taahhüt eder. Farklı disiplinler ve farklı kariyer aşamalarında
+olan araştırmacılar üzerindeki etkilerini dikkate alır.
+2.    Açık Bilim uygulamalarını kullanan araştırmacılar için ödül mekanizmalarının oluşturulmasını
+(örneğin açık platformlar aracılığıyla kesin olmayan sonuçları paylaşmayı, açık yazılım ve diğer
+araçları kullanmayı, açık işbirlikli projelere katılımı (vatandaş bilimi, açık ders kaynakları
+paylaşmayı) vb.) taahhüt eder.
+Eğitim
+1.    ODTÜ, Açık Bilim farkındalığının artması, benimsenmesi ve uygulanması; araştırmacılar ile  
+destek   personelinin   veri   yönetim   becerilerini   geliştirmek   için   Kütüphane   ve
+Dokümantasyon Daire Başkanlığı, Bilgi İşlem Daire Başkanlığı ve diğer uygun birimler ve kurumlarla
+işbirliği içerisinde eğitim kursları açmayı koordine eder. Bu tür eğitim kursları, açık erişim yayıncılığı,
+açık veri, veri yönetimi, araştırma verisi ve araştırma etiği için gerekli bilgileri içerir ve becerileri
+geliştirir.
+1.    Eğitim  farklı  disiplinler  dikkate  alınarak  tüm  kariyer  aşamalarındaki  araştırmacılara
+sunulur ve müfredata dahil edilir.
+2.    Bu faaliyetler için uygun finansman sağlanır ve bu amaçla fon sağlayıcı kuruluşlar ile birlikte
+diğer paydaşlarla olan sinerjiler araştırılır.
+Politikanın ve Yönergenin Geçerliliği
+Bu politika ve yönerge, Orta Doğu Teknik Üniversitesi Senatosu tarafından her iki yılda bir gözden
+geçirilecek ve güncellenecektir. ODTÜ Rektörlüğü, bu politika ve yönergenin uygulanmasından
+sorumlu olacak ve gerektiğinde ortaya çıkabilecek anlaşmazlıkların çözümünde ve politika ve
+yönergede yapılabilecek değişiklikler konusunda yürütücü görevini üstlenecektir. Bu politikanın ve
+yönergenin tamamı geçerlilik tarihinden itibaren bir yıl boyunca, araştırma verileriyle ilgili olan kısmı
+ise aynı tarihten itibaren iki yıl boyunca pilot olarak uygulanacaktır.
+Orta Doğu Teknik Üniversitesi Açık Bilim Komisyonu
+ODTÜ Açık Bilim Politikası ve Yönergesinin uygulanmasını izlemek, desteklemek, değerlendirmek ve
+gerektiğinde güncellemek için gerekli çalışmaları yapar. Açık bilimin ve açık erişimin ODTÜ’de
+tanıtımını ve yürütülmesini sağlar. Bunun için gerekli işleyiş kurallarını belirler ve Açık Bilim Danışma
+Kurulu ile koordineli olarak çalışır. Komisyon, Rektörün görevlendireceği Rektör Yardımcısının
+başkanlığında ve yılda iki kereden az olmamak suretiyle gerekli gördüğü durumlarda toplanır.
+Komisyonun uzman üyeleri bu göreve üç yıl süreliğine Rektörlük tarafından atanır. Bu üyeler görev
+sürelerinin sonunda yeniden atanabilir. Komisyon üyeleri,
+1.    KDDB’den sorumlu Rektör Yardımcısı
+2.    BİDB’den sorumlu Rektör Yardımcısı
+3.    Kütüphane ve Dokümantasyon Daire Başkanı
+4.    Bilgi İşlem Daire Başkanı
+5.    Açık Bilim ve Kurumsal Arşiv konularında uzman en az iki öğretim üyesi
+6.    BİDB ilgili personeli
+7.    KDDB ilgili personelinden oluşur.
+Komite, gerekli gördüğü hallerde politika ve yönergeyi revize etmekten sorumlu olacaktır. Öneri ve
+
+görüşler ODTÜ Rektörlüğüne sunulacaktır.
+Açık Bilim Koordinatörleri
+Açık Bilim Koordinatörleri bağlı oldukları akademik birimlerde açık bilim ve açık erişim tanıtım ve
+farkındalık çalışmalarını koordine eder. Gerektiğinde açık bilim kapsamında ilgili birim, kurul ve
+komisyonlara birimi ile ilgili veri ve bilgi sağlar. Her akademik birim yöneticisi bu amaçla bir
+koordinatörü görevlendirir. Bu koordinatör, kalite koordinatörü ile aynı kişi olabileceği gibi konunun
+uzmanı farklı bir öğretim elemanı da olabilir. Açık bilim koordinatörü ataması ve değişikliği en geç iki
+iş günü içinde Açık Bilim Komisyonu Başkanlığına yazılı olarak bildirilir.
+Açık Bilim Danışma Kurulu
+Açık bilimin fakültelerde, enstitülerde ve yüksekokullarda tanıtım ve farkındalık çalışmalarını
+koordine eder. Gerekli durumlarda OpenMETU’de bulunan bir yayının veya çalışmanın erişim
+koşulunu belirler. Kurul, Açık Bilim Koordinatörleri ile işbirliği içinde çalışır ve gerektiğinde Açık Bilim
+Komisyonuna görüş sunar.
+Açık Bilim Danışma Kurulu aşağıdaki üyelerden oluşur. Danışma Kuruluna üyelerin kendi aralarından
+seçeceği bir üye bir yıl boyunca başkanlık eder. Aynı üye tekrar başkan olarak seçilebilir.
+1.    Fen Edebiyat Fakültesi Açık Bilim Koordinatörü
+2.    Mimarlık Fakültesi Açık Bilim Koordinatörü
+3.    Mühendislik Fakültesi Açık Bilim Koordinatörü
+4.    İktisadi İdari Bilimler Fakültesi Açık Bilim Koordinatörü
+5.    Eğitim Fakültesi Açık Bilim Koordinatörü
+6.    Yabancı Diller Yüksek Okulu Açık Bilim Koordinatörü
+7.    Meslek Yüksekokulu Açık Bilim Koordinatörü
+8.    Uygulamalı Matematik Enstitüsü Açık Bilim Koordinatörü
+9.    Enformatik Enstitüsü Açık Bilim Koordinatörü
+10.    Deniz Bilimleri Enstitüsü Açık Bilim Koordinatörü
+11.    Sosyal Bilimler Enstitüsü Açık Bilim Koordinatörü
+12.    Fen Bilimleri Enstitüsü Açık Bilim Koordinatörü
+13.    Müzik ve Güzel Sanatlar Bölümü Başkanlığı Açık Bilim Koordinatörü
+14.    Türk Dili Bölümü Başkanlığı Açık Bilim Koordinatörü.
+Yararlanma Hakkı
+OpenMETU’de  yer  alan  bilimsel  ve  entelektüel  çalışmalardan  yararlanma  hakkı  aşağıda
+belirtilen koşullarda gerçekleştirilir.
+1.    İsteyen herkes sistemde kayıtlı olup erişime açık olan çalışmalara serbestçe erişebilir.
+ç.   Sistemde  yer  alan  bilgi  kaynakları  kullanıldığında,  kullanan  kişi  tarafından  kaynak
+gösterilmesi bilimsel etik açısından gerekli ve zorunludur.
+Yürürlük
+Bu politika ve yönerge, Orta Doğu Teknik Üniversitesi Senatosunun 12.2.2019 tarihli ve 2019/2 nolu
+toplantısında alınan 2 nolu kararı ile yürürlüğe girmiştir.
+Yürütme
+Bu Politika ve Yönerge Orta Doğu Teknik Üniversitesi Rektörlüğünce yürütülür.
+EK: Kısaltmalar ve Tanımlar Kısaltmalar
+
+OpenMETU: ODTÜ açık bilim/erişim ve kurumsal arşiv sistemi
+ODTÜ: Orta Doğu Teknik Üniversitesi
+Üniversite: Orta Doğu Teknik Üniversitesi
+KDDB: Kütüphane ve Dokümantasyon Daire Başkanlığı
+BİDB: Bilgi İşlem Daire Başkanlığı
+TÜBİTAK: Türkiye Bilimsel ve Teknolojik Araştırma Kurumu
+YÖK: Yükseköğretim Kurulu
+OECD: Ekonomik İşbirliği ve Kalkınma Örgütü
+OAI-PMH: Open Archives Initiative Protocol for Metadata Harvesting OpenAIRE: Bir Avrupa
+Komisyonu açık bilim altyapı projesinin adı ORCID: Open Researcher and Contributor Identifier
+OCW: Open Courseware
+DOI: Digital Object Identifier - Sayısal Nesne Tanımlayıcı
+FAIR: Findable-Accessible-Interoperable-Reusable
+Tanımlar
+⦁    Açık Akran Değerlendirmesi: İnceleme ve yayın süresi boyunca hem inceleyenin hem de yazarın
+birbirlerinin kimlikleri hakkında bilgi sahibi olduğu bir bilimsel inceleme mekanizması olarak
+tanımlanmaktadır.
+⦁    Açık Bilim: Bilimin; yayınların, araştırma verilerinin, laboratuvar notlarının ve diğer araştırma
+süreçlerinin ücretsiz erişilebildiği, araştırmanın yeniden kullanımı, dağıtımı ve üretilmesine izin veren
+koşullarla, diğer araştırmacıların birlikte çalışabileceği ve katkıda bulunabileceği şekilde yapılmasıdır.
+⦁    Açık Eğitim Kaynakları (Open Education Resources): OECD'ye göre “başkaları tarafından eğitim
+amaçlı olarak serbestçe yeniden kullanmaya ve sürekli iyileştirmeye izin veren açık lisansları
+kullanan öğretim, öğrenme ve araştırma materyalleri”dir.
+⦁    Açık Erişim: Bilimsel literatürün internet aracılığıyla finansal, yasal ve teknik bariyerler
+olmaksızın erişilebilir, okunabilir, kaydedilebilir, kopyalanabilir, yazdırılabilir, taranabilir, tam metne
+bağlantı verilebilir, dizinlenebilir, yazılıma veri olarak aktarılabilir ve her türlü yasal amaç için
+kullanılabilir olmasıdır.
+⦁    Altın Yol Açık Erişim: Akademik dergilerde yayınlanan araştırmacıların çalışmalarının, yayınlanan
+dergi aracılığıyla ve yayınlandığı andan itibaren açık erişim olmasıdır.
+⦁    Yeşil Yol Açık Erişim: Araştırmacıların, akademik dergilerde yayımlanan çalışmalarının yayına
+kabul edilmiş sürümünün birer kopyasının açık arşivlerde açık erişim olmasıdır.
+⦁    Açık Veri: Herhangi bir telif hakkı, patent ya da diğer kontrol mekanizmalarına tabi olmaksızın
+herkes tarafından ücretsiz ve özgürce kullanılabilen, tekrar kullanılabilen ve dağıtılabilen veridir.
+⦁    Akademik Çalışmalar: ODTÜ mensuplarının ve öğrencilerinin araştırmaları, aldıkları fonlar ve
+yaratıcı faaliyetleri sonucu ortaya çıkan tüm çalışmaları ifade eder.
+⦁    Akademik Arşivler ve Konu Arşivleri: Kamu kaynaklarıyla desteklenen bilimsel araştırmalardan
+üretilen yayınları, verileri ve diğer fikri ürünleri (tezler, ders malzemeleri, çalışma raporları vb.)
+toplayan, düzenleyen ve uzun dönemli olarak arşivleyen sistemlerdir.
+⦁    Ambargo: Akademik arşiv sisteminde yer alan ODTÜ mensup ve öğrencilerine ait bilimsel
+çalışmaların çeşitli sebeplerle (makale yayınlama, patent başvurusu kurumsal ve ulusal çıkarlar vb.)
+belirli bir süre erişime kapalı kalmasını ifade eder.
+⦁    Araştırma: Bilginin ilerletilmesi hedefi ile her türlü yaratıcı ve sistematik çalışma olarak
+tanımlanmaktadır.
+⦁    Araştırma Verisi: Bilimsel yayınlarda sunulan sonuçları doğrulamak için kullanılan veriler (örn.
+istatistikler, deney sonuçları, ölçümler, gözlemler, görüşme kayıtları, görüntüler, vb.) veya bir proje
+sırasında kullanılan ve veri yönetim planında açıklanan diğer verilerdir.
+⦁    Araştırmacı: Çalışanlar ve doktora öğrencilerinin de dahil olduğu, istihdam düzeylerine
+bakılmaksızın, her seviyeden ODTÜ araştırma personelinin herhangi bir üyesi olarak
+tanımlanmaktadır.
+⦁    Avrupa Açık Bilim Bulutu (European Open Science Cloud – EOSC): Avrupa Komisyonu’nun Nisan
+2018’de ayrıntılarını açıkladığı, Avrupa Birliği’ndeki 1,7 milyon
+araştırmacı ve 70 milyon bilim ve teknoloji uzmanının akademik dergi ve kitaplarda “gömülü”
+
+verisinin toplanmasını ve bu verilerin herkesin kullanımına açılmasını hedefleyen bir projedir.
+https://ec.europa.eu/research/openscience/index.cfm?pg=open- science-cloud
+⦁    Bilgi Kaynakları: Kütüphane koleksiyonunda bulunan basılı (kitap, dergi, gazete, rapor vb.),
+elektronik (çevrimiçi veri tabanları), çoklu ortam (CD-ROM, DVD-ROM, VHS vb.) kaynaklarını ifade
+eder.
+⦁    Depolama: Bilimsel ve entelektüel çalışmaların ODTÜ akademik arşivi sistemine depolama
+sürecini ifade eder.
+⦁    DOI (Digital Object Identifier - Sayısal Nesne Tanımlayıcı): Online ortamda bulunan bir fikri
+mülkiyeti ya da bu fikri mülkiyetin bir parçasını tanımlayan tanımlayıcılardır. ⦁   
+https://www.doi.org/
+⦁    Kurumsal Arşiv: ODTÜ’de üretilen bilimsel ve entelektüel çalışmaların arşivlenerek/saklanarak
+açık erişime sunulduğu dijital ortam içeren sistemi tanımlar.
+⦁    OAI-PMH: Açık Arşivler Girişimi tarafından geliştirilen bir protokoldür. Bu protokol bir arşivdeki
+üst veri tanımlarını harmanlamak (ya da toplamak) için kullanılır.
+⦁    Bilimsel ve Entelektüel Çalışmalar: ODTÜ mensuplarının ve öğrencilerinin araştırmaları, aldıkları
+fonlar ve üretici/yaratıcı faaliyetleri sonucu ortaya çıkardıkları; makale, tez, kitap/kitap bölümü,
+görsel işitsel materyal, bildiri, sunum, proje, tasarım, rapor, patent, ders materyali, yazılım ürünü
+gibi çalışmaları ifade eder.
+⦁    FAIR Prensipleri: Araştırma verisi yönetiminde veya Avrupa Açık Bilim Bulutu ile ilgili
+girişimlerden herhangi birinde yer alan bir kısaltmadır. Verinin Findable (bulunabilir), Accessible
+(erişilebilir), Interoperable (birlikte çalışabilir), Reusable (yeniden kullanılabilir) olması prensiplerine
+dayanmaktadır. ⦁    https://www.go⦁    -fair.org/fair-principles
+⦁    ORCID (Open Researcher and Contributer ID): Araştırmacıları benzersiz olarak tanımlayan ve
+bilimsel faaliyetler arasında otomatik bağlantıyı destekleyen kalıcı bir dijital tanımlayıcıdır.
+⦁    OpenAIRE: Avrupa Komisyonunun açık bilim hedefleri doğrultusunda bilimsel yayın çıktılarına,
+açık araştırma verilerine ve araştırma bilgisine erişime, verileri analiz etmeye olanak sağlayan ve
+içerik sağlayıcılara çeşitli servisler sunan teknik açık erişim altyapı proje⦁    sidir. www.openaire.eu
+⦁    OpenMETU: ODTÜ araştırmacılarının yayınlarına ve araştırma verilerine açık erişim sağlayan
+kurumsal arşivdir.
+⦁    Creative Commons Lisans: Creative Commons, entellektüel, kültürel ya da sanatsal yaratıcı
+çalışmaların kullanımı ve paylaşımını mümkün kılan, kâr amacı gütmeyen bir organizasyondur.
+Yayının diğer araştırmacılar tarafından her türlü kullanımını engellemek yerine, gerekirse başka
+çalışmalara temel oluşturmasına izin verildiğini belirten lisanstır.
+⦁    Telif Hakkı: Kişinin her türlü fikri çabası ile ürettiği ürünler üzerinde hukuken sahip olduğu maddi
+ve manevi hakların tamamıdır.
+⦁    Üst Veri: Bir bilgi kaynağını tanımlayan veri kümesi. Başka bir ifadeyle, sayısal bilgilerin ve bilgi
+kaynaklarının bulunması, kimliklendirilmesi, kullanımı ve yönetimi ile ilgili yapılandırılmış, tanımlayıcı
+bilgidir.
+⦁    Veri Yönetim Planı: Araştırmacıların araştırma veri kalitesi, veri paylaşımı ve veri güvenliği
+konusundaki sorumluluklarını nasıl karşılayacaklarını gösteren bir araçtır.
+⦁    Yayın: Kurumda bulunan araştırmacıların hakemli yayınlanmış (veya yayınlanmakta olan)
+çalışmaları olarak tanımlanır.
+⦁    Açık Ders Malzemesi (OCW): Toplumun yararlanmasına açık, erişilebilir ders malzemesi.
+Sosyal Medya Politikası
+Tanımlar
+Sosyal Medya: Web 2.0’ın kullanıcı hizmetine sunulmasıyla birlikte, tek yönlü bilgi paylaşımından, çift taraflı
+ve eş zamanlı bilgi paylaşımına ulaşılmasını sağlayan medya sistemidir. Ayrıca sosyal medya; kişilerin internet
+üzerinde birbirleriyle zaman ve mekân sınırlaması olmadan (mobil tabanlı), paylaşımın, tartışmanın esas
+olduğu bir insanî iletişim şeklidir
+
+Kütüphane: ODTÜ Kütüphane ve Dokümantasyon Daire Başkanlığı
+KİB: Kurumsal İletişim Birimi
+Kullanıcı: ODTÜ Kütüphanesi’ni kullanan otomasyon sistemine kayıtlı kişiler
+Kapsam
+Kütüphane sosyal medya hesaplarından paylaşılması planlanan içeriklere ait kurallar bu politika ile belirlenir.
+Kullanıcıları ilgilendiren duyurular; kütüphane hizmetlerinde yenilikler/değişimler, çalışma saatleri, yeni
+abonelikler, yayın alımları, özel günlere ait görsel içerikler, videolar vb. bilgileri içerir.
+Süreç
+Kütüphane sosyal medya hesapları kütüphane adına KİB tarafından yönetilmektedir.
+ 
+İçerik yönetilen bu hesaplar (facebook, twitter, intagram, youtube, pinterest) kütüphaneye ait resmi
+hesaplar olup web sayfasında bağlantıları bulunmaktadır.
+ 
+Hesaplarda paylaşılan görseller, videolar KİB tarafından (yarı zamanlı öğrenciler ve ODTÜ Grafik
+Tasarım Birimi yardımı ile tasarlanmaktadır).
+ 
+Tasarımı tarafımıza ait olmayan görseller sahibinden izin alınmak koşulu ile kullanılmaktadır.
+Genel İlkeler
+ODTÜ Kütüphanesi;
+Telif haklarına saygılıdır.
+ 
+Tasarımını yapmadığı içerikleri sahiplerinden izin almadan paylaşmaz.
+ 
+Tüm kullanıcı ve takipçilerine eşit davranır.
+ 
+Doğruluğu kanıtlanmamış içerikleri paylaşmaz.
+ 
+
+Kişisel Verilerin Korunması Kanunu uyarınca kullanıcıların bilgileri paylaşılmaz.
+ 
+Tarafsızdır. (Dil, din, ırk ayrımı yapmaz)
+ 
+Politik içerikler paylaşmaz
+ 
+Hesap içeriklerinde reklam kullanmaz.
+ 
+Paylaşımlar için yapılan iyi ya da kötü (küfür, hakaret vb. olumsuz örnek oluşturabilecek) yorumları
+silmez.
+ 
+Sosyal medya üzerinden yöneltilen sorulara yanıt verir.
+ 
+Sansüre karşıdır.
+ 
+Kendi tasarladığı içeriklerde değişim ya da güncelleme hakkını saklı tutar.
+ 
+Sosyal medya hesaplarının kullanıcı girişi adresleri ve şifreleri KİB personelinde bulunur.
+Paylaşımların altına üçüncü kişiler tarafından yapılan yorumlar için sorumluluk kabul etmez.
+Tasarımı kütüphane tarafından yapılan içerikleri ve görselleri, kaynakçada belirtilmek ve görsellerde
+değişiklik yapılmamak koşulu ile Creative Commons ve açık erişim ilkeleri doğrultusunda kişilerin
+kullanımına ve paylaşımına sunar.
+Güncellik
+Mevcut politika; içerik ve tasarım yönetiminden sorumlu kişi/kişiler tarafından, her akademik yıl başlangıcında
+gözden geçirilir ve gerekli durumlarda güncellenir.
+ 
+ 
+Koleksiyon Geliştirme Politikası
+
+1. BÖLÜM
+Amaç
+ODTÜ Kütüphanesi Koleksiyon Geliştirme Politikasının amacı;
+• ODTÜ bünyesi içerisinde öğretim, araştırma faaliyetleri ve topluma hizmet için nitelikli, doğru, güvenilir ve
+evrensel bilgiye çağdaş olanaklarla erişilmesini sağlamak amacıyla ODTÜ Kütüphanesi’nde yürütülmekte olan,
+bilgi kaynaklarının seçimi, sağlanması ve erişime sunulması süreçlerine yönelik ilke ve kuralları açıklamak,
+• Kullanıcıların bilgi ihtiyaçlarını karşılamak,
+• Koleksiyonun dengeli ve güncel olmasını sağlamak,
+• Bütçeyi etkin kullanmak,
+• Koleksiyonun yapısı ve kapsamının geliştirilmesi yönünde ölçütleri ve ilkeleri öne çıkarmaktır.
+ 
+Tanımlar
+Koleksiyon: Kütüphaneye daha önceden belirlenmiş bir politika uyarınca satın alma, abonelik, değişim, bağış
+yoluyla sağlanan bilgi kaynakları topluluğudur (Bayram, t.y.).
+Seçim: Kütüphane koleksiyonuna hangi bilgi kaynaklarının sağlanacağına karar verme süreci ve bir karar
+verme biçimidir (Evans, 2005, s.9).
+Sağlama: Bilgi kaynaklarının kütüphane koleksiyonuna satın alma, abonelik, bağış ya da değişim yoluyla dâhil
+edilme işlemlerini kapsayan bir süreçtir (Evans, 2005, s.9).
+Görsel-İşitsel Bilgi Kaynakları: Ses, hareket ve resim unsurlarını içeren kayıt ortamındaki bilgi kaynakları
+(Royan, 2004, s.7) (Örn.; DVD, VCD, CD, videokaset, ses kaseti, vb.) .
+2. BÖLÜM
+Kütüphane Kullanıcıları
+ODTÜ’de çalışan veya emekli olan akademik ve idari personel, “ek görevli” statüsünde olanlar, DOSAP
+kapsamındaki araştırmacılar, lisansüstü, lisans ve önlisans öğrencileri (uluslararası değişim öğrencileri dahil),
+ODTÜ Geliştirme Vakfı ve Teknokent çalışanları ile protokol yapılan üniversitelerin akademik personeli ve resmi
+kurumların uzman personeli Kütüphane’ye üye olabilirler ve Kütüphane kaynak ve hizmetlerinden yararlanırlar
+(Bkz. Kütüphane Yönergesi; Madde 4).
+Sadece ODTÜ akademik ve idari personeli ile öğrencileri kitap ve diğer bilgi kaynaklarının satın alınmasını
+önerebilir.
+ 
+Sorumluluklar
+Koleksiyon geliştirme politikasının oluşturulması, uygulanması ve güncel tutulmasından Kütüphane yönetimi
+ve birimler sorumludur. 
+
+Kütüphaneciler, kullanıcılardan aldıkları geri bildirimlerle ve yıl içinde yaptıkları koleksiyon analizleri
+doğrultusunda koleksiyondaki konu dağılımının dengeli ve güncel olmasını sağlamakla sorumludur.
+ 
+3. BÖLÜM
+Basılı Kitap Koleksiyonu
+ODTÜ Kütüphanesi basılı kitap koleksiyonu, Amerikan Kongre Kütüphanesi Sınıflama Sistemi’ne (Library of
+Congress) göre sınıflandırılmakta ve açık raf sistemiyle hizmete sunulmaktadır.
+Kitap Seçim İşlemleri
+Kütüphane, koleksiyon geliştirme politikası olarak satın alma ve bağış yöntemlerini kullanmaktadır. Hangi
+yöntem kullanılırsa kullanılsın, sağlanan bilgi kaynakları üniversitenin öğretim alanlarına paralel olarak ve
+kullanıcıların ihtiyacına göre nicelik ve nitelik açısından geliştirilmektedir.
+Kitap alım istek ve önerileri ODTÜ Kütüphanesi’ne çeşitli yollarla iletilmektedir:
+• Kütüphane web sayfasında yer alan Kitap/Ders Kitabı Sipariş Formu [1],
+• E-posta[2] ,
+• ODTÜ mensup ve öğrencilerinin mevcut ve değişen bilgi gereksinimlerini karşılamak, koleksiyonun bilinçli ve
+dengeli bir şekilde geliştirilmesini sağlamak amacıyla gerekli durumlarda Kütüphaneciler ile Bölümleri temsil
+eden öğretim elemanları arasında ortak bir çalışma yürütülmektedir.
+ 
+Kitap Seçim Kriterleri
+• Telif Hakları
+Sağlanacak kitapların 5846 Sayılı Fikir ve Sanat Eserleri Kanunu (Ek 1)’na uygun olması gerekmektedir.
+Korsan kitap olarak üretilmiş bilgi kaynakları ya da fotokopi ile çoğaltılmış kitaplar koleksiyona
+eklenmemektedir.
+• Kapsam
+Kitap koleksiyonunun ODTÜ’nün eğitim-öğretim, araştırma alanları, kültürel ve entelektüel gereksinimleri
+doğrultusunda konulara göre dengeli bir şekilde geliştirilmesi amaçlanmaktadır. 
+• Güncellik
+ODTÜ’nün eğitim-öğretim, araştırma alanları ile ilgili en güncel ve geçerli bilgileri içeren bilgi kaynakları takip
+edilmektedir. Özellikle fen bilimleri, teknoloji ve mühendislik alanlarında seçilecek bilgi kaynaklarının son 5
+yılda yayımlanmış olmasına dikkat edilmektedir. Sosyal Bilimler alanlarında ise öğretim elemanlarının geri
+bildirimlerine göre eski basımlı kitaplar da değerlendirilerek koleksiyona dâhil edilmektedir.
+• Düzey
+
+Üniversitede yürütülen lisans ve lisansüstü programlar ile araştırma alanlarının desteklenmesi
+amaçlandığından alanlarında tanınan, güvenilir, yetkinlik kazanmış yayınevleri tarafından yayımlanan kitapların
+seçilmesi önem taşımaktadır.
+Kitapların öğretim programını desteklemesinin yanı sıra Bölümlerde ve Rektörlüğe bağlı araştırma
+merkezlerinde yürütülmekte olan tez, proje ve bağımsız araştırma faaliyetlerini destekler nitelikte olması ile
+kullanıcılarımızı kültürel açıdan destekleme koşulu göz önünde bulundurulmaktadır.
+• Fazla Kopyalar
+Talep edilen basılı kitaba, mevcut veri tabanları üzerinden tam metin erişilebilir olması durumunda ayrıca basılı
+biçimde sağlanmamaktadır.
+ 
+Aşağıda belirtilen gereksinimler doğrultusunda birden fazla kopya koleksiyona dâhil edilmektedir.
+• Ders kitabı niteliğinde olan ve yoğun kullanılan kitaplar,
+• Ödünç alma oranı yüksek olan kitaplar,
+• Fiziksel açıdan yıpranmış olan kitaplar,
+• Kayıp kitaplar.
+• Maliyet
+Koleksiyona eklenmesi için talep edilen kitaplar, bütçe olanakları ve konu dengesinin sağlanması amacıyla
+Kütüphane yönetimi ve talepte bulunan kullanıcıyla birlikte yeniden değerlendirilmektedir.
+Maliyeti, konu alanı için tanımlanan üst limiti (Bilim ve Teknoloji alanları için 250$, Sosyal Bilimler 100$) aşan
+kitapların sağlanması konusu, talepte bulunan kullanıcı ile birlikte yeniden değerlendirilmektedir.
+Talep edilen basılı kitapların (piyasada mevcut ise) maliyeti daha düşük olduğu için öncelikle ince kapak
+(paperback) olan baskı formatı tercih edilmektedir. İlgili kitabın piyasada sadece kalın kapaklı baskısı
+(hardback) olması durumunda bu baskı sağlanmaktadır. 
+• Dil
+Üniversitenin eğitim-öğretim ve araştırma programlarına uygun olarak İngilizce ve Türkçe başta olmak üzere,
+kullanıcıdan gelen talepler doğrultusunda farklı dillerde de kitap alımı yapılmaktadır. 
+• Baskı Durumu ve Fiziki Biçim
+Talep edilen kitabın, sipariş işlemlerinin yapıldığı tarih itibariyle baskıda olması gerekmektedir. Basımı olmayan
+kitaplar için ikinci el kitap alımı yapılmamaktadır.
+Kitaplar için farklı fiziki baskı biçimleri ve sağlama koşulları aşağıda belirtilmektedir:
+• Tıpkıbasım (reprint): Eski basımlı ya da nadir eserlerin özgün basımından kısaltılarak yayınlanan tıpkıbasım
+kitaplar kullanıcılar tarafından talep edildiğinde alınmaktadır. 
+
+• Spiral cilt ve sayfaları çıkarılabilir dosya (loose-leaf) baskılar: Bu tür baskı biçimlerinin satın alınması,
+kullanışsız olması nedeniyle tercih edilmemektedir. Kullanıcılar tarafından, sağlanmasının zorunluluğu
+bildirildiğinde başka baskısı mevcut değil ise sağlanabilmektedir. 
+ 
+Kitap Sağlama İşlemleri 
+Satın Alma İşlemleri
+Kütüphaneye ulaşan kitap istek ve önerileri, belirlenen seçim ölçütleri kapsamında değerlendirildikten sonra
+Koleksiyona dâhil edilmesine karar verilenler için satın alma süreci başlatılmaktadır. 
+Kitaplar, Kütüphane ve Dokümantasyon Daire Başkanlığı’na tahsis edilen bütçe kapsamında ihale ve doğrudan
+alım yöntemleri ile sağlanmaktadır. 
+Sipariş kayıtları oluşturulan kitapların ihale listeleri hazırlanmaktadır. Acil kitap alımını gerektiren durumlarda
+ise yıl içinde, bütçe koşulları çerçevesinde, dönem dönem doğrudan alım listeleri oluşturulmaktadır.
+İhale yoluyla sağlanacak kitap alımları Kamu İhale Kanunu'na göre yapılmaktadır. İhale süreci nedeniyle ihale
+edilen kitapların rafa çıkış süresi ortalama 4-6 aydır.
+ 
+Bağış İşlemleri
+Üniversitenin eğitim-öğretim, araştırma, kültürel ve entelektüel faaliyetlerini destekler nitelikteki kaynaklar
+kütüphane koleksiyonuna dâhil edilmektedir. 
+Bağışlanan bilgi kaynaklarının koleksiyona uygunluğuna Değer ve Tespit Komisyonu tarafından, gerekli
+durumlarda ilgili uzmanlardan görüş alınarak karar verilmektedir. Kütüphane, bağış yapılan kaynakların
+koleksiyona eklenip eklenmeyeceği ve hangi bölümde yer alacağı konusunda karar verme sorumluluğu ve
+yetkisine sahiptir. 
+Bağışlanan koleksiyon için özel bir alan ya da raf oluşturulmaz, kütüphane içindeki bütünlüğe ve yerleşim
+düzenine uygun olarak mevcut koleksiyona dâhil edilir. 
+Kütüphaneye kaynak bağışında bulunmak isteyen kişilerin Taşınır Mal 
+Yönetmeliği gereğince "Bağış Kitap Formu" doldurmaları zorunludur.
+Kütüphane koleksiyonu için uygunluğuna karar verilen kaynak(lar) teknik işlemleri yapıldıktan sonra
+koleksiyona eklenmekte, listesi oluşturulmakta ve bağış yapan kişiye ya da kuruma, bağış sahibinin talebi
+üzerine Üniversitemiz adına teşekkür mektubu gönderilmektedir.
+Koleksiyona dâhil edilmeyen kaynak(lar) ise; bağış yapan kişiye iade edilmekte veya bağış sahibinin onayı ile
+ihtiyacı olan başka üniversite, okul ya da kurumlara gönderilmektedir.
+Bağış İlkeleri
+Kütüphanemize bağışlanacak bilgi kaynaklarının;
+• Üniversitemizin eğitim, öğretim, araştırma alanlarını ve kültürel ihtiyaçlarını karşılayacak nitelikte olması,
+
+• Kütüphane koleksiyonunda mevcut olmaması,
+• Fiziksel olarak kullanıma uygun durumda olması,
+• Fotokopi vb. yollarla çoğaltılmamış olması,
+• Kaynağın niteliğine ve kullanım sıklığına göre gerektiğinde fazla nüsha olarak da alınabilmesi,
+• Sosyal Bilimler dışındaki bilgi kaynaklarının yayın tarihi son 5 yıldan eski olmaması gerekmektedir.
+• Posta yoluyla gelen her bağışın koleksiyona katılması söz konusu değildir.
+Nadir Eserler
+Nadir eserler koleksiyonu, aşağıda belirtilen kriterler doğrultusunda oluşturulur;
+• Yazma ve taş baskı eserler,
+• 1928 ve öncesi yıllarda Osmanlıca, Arapça, Farsça dillerinde yazılan eserler,
+• 1801 ve öncesi yıllarda Latince harflerle basılan eserler,
+• Özel baskı tekniklerine ve cilt özelliklerine sahip olan eserler,
+• Sınırlı sayıda basılan ya da ikinci nüshası bulunmayan eserler,
+• Eski basımlı olan ve baskısı tükenmiş eserler,
+• Önemli yazarlar ya da önemli kişiler tarafından imzalanmış, üzerine notlar alınmış eserler,
+• Eserlerini bastırmamış yazarların müsvedde halindeki kitap ve mektupları,
+• Estetik değeri olan, değerli görseller içeren eserler (çizim, gravür, tezhip, minyatür, ebru vb.).
+Referans Koleksiyonu
+Referans koleksiyonu, farklı konularda ya da belirli bir konuda yetkin bilgileri içeren, belirli bir konuya yönelik
+bir soruya hızlı cevap sağlayabilen ve o konu hakkında özet bilgi sunan türde bilgi kaynaklarının bulunduğu
+koleksiyondur. Referans Koleksiyonu, Kütüphane’de ayrı bir birimde yer almaktadır ve ödünç verilmemektedir. 
+İstatistiksel kaynaklar, haritalar, atlaslar, ansiklopediler, sözlükler, el kitapları, bibliyografik kaynaklar,
+rehberler, almanaklar, abstraktlar, indeksler ve yıllıklar Referans Koleksiyonunda yer alan bilgi kaynaklarıdır. 
+ODTÜ Kütüphanesi, bilgiye erişimde yer ve zaman sınırını ortadan kaldırmak amacıyla kesintisiz erişim imkânı
+sunan e-referans koleksiyonu oluşturmaktadır.
+ 
+Tez Koleksiyonu
+ODTÜ’de hazırlanan yüksek lisans ve doktora tezlerinin basılı kopyaları Üniversite Senatosu kararıyla
+kütüphanede bulundurulmaktadır.
+
+Elektronik Tez Arşivi oluşturmak amacı ile 2003 yılının Eylül ayından itibaren hazırlanan tezlerin elektronik
+kopyaları da koleksiyonda yer almaktadır. 
+Basılı bir tezin fotokopi ya da elektronik olarak çoğaltılması yazarının iznine bağlıdır.
+Rezerv Koleksiyonu (Kısa Süreli Ödünç Verilen Kitaplar)
+ODTÜ Kütüphanesi’nde öğretim elemanlarının istek ve önerileri doğrultusunda ders kaynaklarından oluşturulan
+koleksiyon, öğrencilere kısa süreli (bir saatlik, üç saatlik, gecelik, vb.) ödünç verilmektedir. 
+Öğretim elemanlarının Kısa Süreli Ödünç Verme Koleksiyonuna Kitap Ekleme ve Çıkarma Formu ile bildirdikleri
+ders kitapları, her 40 öğrenci için 1 kitap olacak şekilde sağlanmaktadır. Söz konusu kitapların, ders dönemi
+başlamadan önce talep edilmesi gerekmektedir.
+Rezerv Koleksiyonuna Dâhil Edilmeyen Materyaller:
+• Güncel ve ciltli dergiler,
+• Referans kaynakları (İngilizce-Türkçe Sözlükler hariç),
+• Genel koleksiyonda bulunan ancak ödünç verilmeyen kaynaklar,
+Rezerv Koleksiyonundan Bilgi Kaynağı Çıkartma: 
+• Öğretim elemanının, rezerv koleksiyonundan çıkartılmasını istediği kitaplar için web sayfasındaki Kısa Süreli
+Ödünç Verme Koleksiyonuna Kitap Ekleme ve Çıkarma Formu’nu doldurması gerekmektedir.
+• Koleksiyon her dönem sonunda gözden geçirilmekte ve kullanılmayan kitaplar rezerv koleksiyonundan
+çıkartılarak uzun süreli ödünç verme koleksiyonuna eklenmektedir.
+ 
+Görsel İşitsel Bilgi Kaynakları Koleksiyonu
+ODTÜ mensup ve öğrencilerinin, kütüphane koleksiyonunda yer almasını istedikleri görsel-işitsel bilgi
+kaynakları değerlendirildikten sonra abonelik ya da satın alma yoluyla sağlanmaktadır.
+ 
+Görsel-İşitsel Bilgi Kaynakları seçilirken ;
+• Eğitimi ve kullanıcı taleplerini destekleyecek nitelikte ve formatta olması önem taşımaktadır,
+• Kültürel amaçlı yayınlarda kullanıcının düzeyine ve birikimine uygun olması gerekmektedir,
+• Korsan ya da kopyalanmış materyal satın alınmamakta ve bağış olarak kabul edilmemektedir.
+ 
+Basılı Süreli Yayın Koleksiyonu 
+Seçim ve Sağlama İşlemleri
+Dijital koleksiyona geçişin yaşandığı günümüzde elektronik koleksiyon oluşturma ve geliştirme kapsamında
+süreli yayınların basılı aboneliği yerine elektronik abonelik tercih edilmektedir.
+
+ 
+Değerlendirme ve Seçim Kriterleri
+Mevcut ve koleksiyona yeni katılacak basılı süreli yayın/ları değerlendirme kriterleri:
+• Yeni basılı süreli yayın abonelik istekleri; ODTÜ kullanıcılarından (akademik ve idari personel, öğrenciler) ve
+yayınevlerinden gelen öneriler ile Kütüphanecilerin mevcut koleksiyonun eksiklerini gidermeye yönelik yaptığı
+araştırmalar sonucunda elde edinilen bilgilere göre belirlenir. 
+• Yeni abonelik istekleri, elektronik posta ve Web üzerinden gönderilen yayın istek formu aracılığı ile iletilir.
+• Tüm istekler, mevcut basılı koleksiyon ve elektronik dergi koleksiyonundan kontrol edilir.
+• İsteklere ait fiyatlandırma modeli, kaynağın çıkış aralığı, etki faktörü, nerelerde indekslendiği, yayıncısı,
+bilimsel nitelikli/ hakemli olup olmadığı, eğitim dili vb. bilgiler saptanır.
+• İçerik analizi yapılarak koleksiyona uygunluğu kontrol edilir.
+• İsteğin elektronik formatı yayınlanmıyorsa, basılı formatı değerlendirmeye alınır.
+• İsteklerin, Ankara’daki diğer üniversite kütüphanelerini koleksiyonlarında olup olmadığı kontrol edilir.
+• Yayınların seçimi ve değerlendirilmesi Süreli Yayınlar Birimi ve Kütüphane Yönetimi tarafından, belirlenen
+değerlendirme ölçütleri esas alınarak yapılır.
+• Mevcut basılı süreli yayınlar için yıl içinde basımı duran, bibliyografik değişikliği olan yayınların takibi yapılır.
+Basılı Süreli Yayınların Sağlanması
+Basılı süreli yayınların sağlanma yolları:
+• Yurtiçi ve yurtdışından ihale ve doğrudan temin yöntemiyle abonelik sağlama, 
+• Bağış ve değişim yöntemiyle sağlama.
+ 
+Bağış ve Değişim Kriterleri
+Kişi ya da kurumlardan, bağış ve değişim yoluyla sağlanacak süreli yayınlardan basımı devam edenler
+Kütüphane’ye en az iki yıl düzenli gönderilmesi koşuluyla, basımı devam etmeyenler ise kullanıcıların bilgi
+gereksinimi göz önüne alınarak kabul edilmektedir. 
+Bağış ya da değişim yoluyla sağlanacak süreli yayınların eğitim/öğretim diline ve araştırma alanlarına
+uygunluğu göz önünde bulundurulur. 
+Kaynağın içeriğinin Türkiye Cumhuriyeti Anayasasına, 5846 Sayılı Fikir ve Sanat Eserleri Kanununa ve Yüksek
+Öğretim Kanununa uygun olması gerekir. 5846 Sayılı Fikir ve Sanat Eserleri Kanunu gereğince Kütüphanemize
+kesinlikle korsan ve/veya fotokopi yayın kabul edilmez, satın alınmaz.
+Gazeteler ve fiziksel olarak yıpranmış süreli yayınlar koleksiyona dahil edilmemektedir.
+ 
+
+Aboneliğin Sonlandırılması ve Elektronik Formata Dönüştürülmesi
+Basılı süreli yayınlar aşağıda belirtilen kriterler çerçevesinde değerlendirilerek aboneliğinin sonlandırılmasına
+karar verilir:
+• Düzensiz ve geç çıkışlı olması,
+• Fiyat artışları,
+• Kullanımı,
+• Koleksiyondaki mevcut arşiv bilgisi,
+• Elektronik koleksiyon ile çakışma, 
+• Elektronik kopyasının arşiv erişiminin olması,
+• Bütçeye uygunluğu,
+• Açık erişim olarak yayınlanmaya devam etmesi. 
+ 
+Elektronik Kaynak Koleksiyonu
+Elektronik kaynak koleksiyonu, online erişim sağlanan, lisanslı ve açık erişimli bilgi kaynaklarından
+oluşmaktadır. Elektronik kaynaklar, abonelik ve/veya satın alma yoluyla sağlanmaktadır.
+ 
+Elektronik kaynak türleri:
+• E-dergi veritabanları 
+• Tek e-dergiler
+• E-kitap veritabanları
+• Dizin ve öz veritabanları
+• E-Referans veritabanları (sözlükler, ansiklopediler, tezler, standartlar, vb.)
+• E-gazeteler
+• İstatistiki veri içeren veritabanları
+• Çoklu ortam (multimedia) kaynaklar
+ 
+Elektronik Kaynak Seçimi
+
+Elektronik kaynak seçimi, üniversite mensuplarının talepleri doğrultusunda Süreli Yayınlar Birimi ve Kütüphane
+Yönetimi tarafından yapılmaktadır.
+Yeni Elektronik Kaynakların Seçimi
+Yeni bir e-kaynak için seçim süreci kullanıcılardan gelen istekler (e-posta, veritabanı/e-dergi
+istek/değerlendirme formu), yayınevlerinden gelen öneriler ve kütüphane çalışanlarının önerilerinin
+değerlendirilmesiyle başlar. Bir e-kaynağın ön değerlendirme aşamasında aşağıdaki kriterler dikkate alınır;
+• Üniversitenin eğitim-öğretim ve araştırma programlarına uygunluğu,
+• Mevcut koleksiyonda, muadil bir kaynağın var olup olmaması,
+• İlgili e-kaynağın daha önce değerlendirilip değerlendirilmediği,
+Değerlendirmeye alınan bir e-kaynağın detaylı bir biçimde incelenmesi için deneme erişimi olanakları araştırılır.
+Deneme erişimi mümkün olmayan kaynakların değerlendirilmesi, Web sayfasından ya da kaynağın
+yayıncısından sağlanan bilgiler doğrultusunda yapılmaktadır.
+Seçim Kriterleri
+Bir elektronik kaynağın koleksiyona eklenmesi için aşağıda sıralanan özellikleri maksimum düzeyde sağlıyor
+olması beklenmektedir.
+İçerik özellikleri bakımından;
+• Üniversite’nin eğitim-öğretim ve araştırma alanlarına uygunluğu,
+• Mevcut koleksiyona katkı sağlıyor olması,
+• Alanında otorite olması.
+Teknik gereksinimler ve kullanım özellikleri bakımından;
+• IP temelli ve uzaktan erişim sağlaması,
+• Kullanım istatistiği sağlaması,
+• Teknik altyapıyla uyum ve diğer sistemlerle entegrasyon sağlaması,
+• Kullanıcı dostu arayüze sahip olması,
+• Veri indirebilme, kopyalama ve çıktı alma opsiyonlarını sunması.
+ 
+Sağlayıcı/Aracı firma ve yayıncının desteği; 
+• Kullanıcı eğitimi verilmesi,
+• Teknik destek sağlanması,
+• Arayüzün istekler doğrultusunda özelleştirilmesi,
+
+• Veri arşivleme (yedekleme, veri arşivleyen sistemlerle (LOCKSS, vs.) işbirliği).
+• Aracı firmanın yetkinliği ve güvenilirliği.
+ 
+Fiyatlandırma modeli;
+• FTE temelli fiyatlandırma,
+• Eş zamanlı kullanıcı sayısına göre fiyatlandırma,
+• Konsorsiyum fiyatlandırmasının bulunması,
+• Seçilen koleksiyona göre fiyatlandırma.
+ 
+Lisanslama özellikleri bakımından;
+• Erişime ilişkin konular;
+• Kullanımına yetki/izin verilmiş kullanıcı,
+• Erişim yöntemleri (IP ile erişim, çok/sınırsız kullanıcılı, tek kullanıcılı erişim, vb.),
+• Geriye dönük erişim; arşivleme ve aboneliğin sonlandırılması halinde sahip olunacak haklar. 
+• Kullanımına ilişkin konular;
+• Kütüphaneler arası ödünç verme,
+• Görüntüleme, indirme ve çıktı alma,
+• Sağlayıcı/aracı firmanın sorumlulukları,
+• Yasal konular (ödeme şartları, ödeme süresi).
+ 
+Basılı koleksiyon ile çakışma;
+Koleksiyona eklenmesi düşünülen bilgi kaynağının hem basılı hem de elektronik erişimi olduğunda aşağıda
+belirtilen maddeler göz önünde bulundurularak elektronik erişimi tercih edilmektedir:
+• Elektronik kopya, basılısı ile aynı içeriği sunmalı ya da daha fazlasını vermelidir,
+• Elektronik kopyadaki metin ve görsellerin (grafikler, tablolar, vs.) kalitesi en az basılısındaki kadar ya da
+ondan daha üst düzeyde olmalıdır,
+• Elektronik erişimli bilgi kaynağının fiyatı, basılı kopyası ile aynı ya da daha düşük olması tercih edilir.
+Elektronik erişimli bilgi kaynağı fiyatının daha yüksek olduğu durumlarda, ödenen ücret karşılığında yayınevi
+sağlanan kaynak ile birlikte daha fazla içerik sunmalıdır.
+Mevcut Elektronik Kaynakların Değerlendirilmesi
+
+Mevcut elektronik kaynak aboneliklerinin devamlılığı aşağıdaki ölçütler dikkate alınarak değerlendirilmektedir:
+• Kullanım;
+• Kullanım istatistikleri ve yıllara göre değişimi,
+• Birim maliyet analizi,
+• Satın alma/abonelik modelleri ve fiyatlamadaki değişiklikler,
+• Lisanslama özellikleri;
+• Arşiv hakları ile ilgili değişiklikler,
+• Kullanım koşullarındaki değişiklikler,
+• Erişim yöntemlerindeki değişiklikler.
+• Platform değişikliği söz konusuysa yeni platform özellikleri,
+• İçerik ve çakışma analizinin yenilenmesi/tekrarlanması,
+• Kullanıcı görüşleri.
+ 
+Elektronik Kaynakların Sağlanması
+Seçimi yapılan elektronik kaynakların sağlanma işlemleri aşağıdaki kriterler dikkate alınarak ilgili birimlerle
+birlikte yürütülür;
+• Elektronik kaynak temini için ayrılan bütçe, ödeme şekli ve zamanı,
+• Ödeme sürecinde gerekli belgelerin sağlanması (proforma, tek yetkili sağlayıcı belgesi, fatura).
+Aboneliklerin Sonlandırılması
+Aşağıda sıralanan durumlarda bir elektronik kaynağın aboneliğine son verilmesine karar verilebilir.
+• Kullanımın beklenen düzeyde olmaması ve arttırma çalışmalarına rağmen, kullanım düzeyinin değişmemesi,
+• Abonelik tutarında beklenmeyen yüksek artışlar (içerik değişiklikleri hariç),
+• İçerik açısından örtüşen başka bir elektronik kaynağın, mevcut elektronik kaynaktan daha düşük maliyetle
+sağlanabilir durumda olması,
+• Erişim özelliklerinin olumsuz yönde değişmesi.
+ 
+4.BÖLÜM
+Bütçe
+
+Kütüphane, eğitim-öğretim ve araştırma faaliyetlerini, bilimsel yayınlarla desteklemek üzere, mevcut
+koleksiyonunun sürdürülmesi ve geliştirilmesi hedefiyle Maliye Bakanlığınca belirlenen bütçeyi ihtiyaca göre
+planlayıp kullanmaktadır. Bütçenin dağılımı ve kullanımı Kütüphane Yönetimi ve ilgili birimler tarafından
+belirlenmektedir.
+Bütçe Dağılımı ve Kullanımı:
+• Basılı kitap
+• Basılı süreli yayın
+• Veritabanı
+• E-Dergi
+• E-Kitap
+Planlama, Maliye Bakanlığınca belirlenen bütçe serbestlikleri dahilinde yapılmaktadır (Ocak, Nisan, Temmuz,
+Ekim). Satın Alma ve Muhasebe Birimi tarafından sene başlarında yapılan harcama planı yıl boyunca
+uygulanmaktadır.
+5. BÖLÜM
+Koleksiyon Yönetimi
+Koleksiyon Değerlendirme
+Koleksiyon geliştirme politikası, Kütüphane bünyesindeki koleksiyonun yenilenerek geliştirilmesini
+hedeflemektedir. Koleksiyonun etkinliğini en üst seviyeye getirmek için düzenli periyodlarla koleksiyonun
+değerlendirilmesi ve gerekli görüldüğü durumlarda ayıklanması ve yenilenmesi gerekmektedir. Bu
+değerlendirmeler kapsamında yürütülen işlemler aşağıda belirtilmiştir:
+• Konuların koleksiyondaki yoğunluğu her yıl sonu Kütüphane Yönetimi ile Sağlama ve Kataloglama Birimi
+tarafından değerlendirilir. Bu değerlendirme kapsamında, materyal alımı için Bölümlere ayrılan bütçe,
+Bölümlerin konu alanlarına yönelik koleksiyon yoğunluğu ve bu koleksiyon dahilindeki materyallerin kullanım
+oranı arasındaki denge analiz edilmektedir. Dağılımın yetersiz kaldığı konu alanları tespit edilir ise takip eden
+satın alım sürecinde bu konu alanlarının geliştirilmesi ve konular arası dengenin sağlanması planlanır.
+• Ayıklama ve yenileme işlemleri.
+ 
+İşbirliği Çalışmaları
+Konsorsiyumlar
+ODTÜ Kütüphanesi, üniversite ve araştırma kütüphanelerinin en uygun fiyatla, en fazla e-bilgi kaynağına
+erişimlerini sağlamak, ölçek ekonomisi çerçevesinde bu ürünlere yapılan yatırımı paylaşmak, Türkiye’deki
+akademisyen ve öğrencilerin küresel bilgi ağına en üst düzeyde erişimlerini gerçekleştirerek, eğitim ve
+araştırmaya kütüphanelerin desteğini arttırmak için ortak çalışmalar yürütmek amacıyla kurulmuş Anadolu
+Üniversite Kütüphaneleri Konsorsiyumu (ANKOS) üyesidir. ANKOS, konsorsiyuma katılan kurumların
+kullanıcılarının eğitimsel ve araştırmaya yönelik ihtiyaçlarının karşılanması için daha fazla kaynak sağlama gibi
+konularda üyeler arasında ortak politika birliğinin sağlanmasını hedeflemektedir. Telif hakları, lisans
+anlaşmaları ve dünyadaki diğer konsorsiyumlar konusunda yurt içi ve yurt dışında uygun enstitü ve
+
+organizasyonlarla işbirliği çalışmalarını yürütür.
+ 
+Üniversite ve Araştırma Kurumları
+Türkiye'deki üniversite ve araştırma kurumlarının tam zamanlı olarak çalışan personeli; Orta Doğu Teknik
+Üniversitesi Kütüphanesi'nden, kendi bağlı bulunduğu kurumun Kütüphanelerarası Ödünç Verme Sorumlusu
+aracılığı ile kitap ödünç alabilir, makale fotokopisi veya tez fotokopisi (izni varsa) sağlayabilir.
+ 
+Orta Doğu Teknik Üniversitesi'nde tam zamanlı olarak çalışan akademik ve idari personel, Kütüphanelerarası
+Ödünç Verme Hizmeti yoluyla, Türkiye'deki diğer araştırma kurumlarının kütüphanelerinden kitap ödünç
+alabilir, makale veya tez fotokopisi isteyebilir.
+ 
+Koruma ve Ciltleme
+Basılı bilgi kaynaklarını yıpranmalara karşı korumak ve kullanım nedeni ile yıpranan koleksiyonu tekrar
+kullanıcının hizmetine sunmak amacıyla ciltleme işlemi uygulanmaktadır.
+Envanter İşlemleri 
+Basılı koleksiyonun farklı yöntemlerle, belirli zaman aralıklarında envanter işlemleri yürütülür.
+Ayıklama
+Ayıklama işlemleri, mevzuata uygun olarak Kütüphanenin Sağlama ve Kataloglama Birimi ile Raf Hizmetleri
+Birimi ve konu uzmanlarından oluşacak Terkin Komisyonu’nun ortaklaşa çalışmaları ile yürütülür.
+Aşağıda belirtilen türde bilgi kaynakları koleksiyondan ayıklanır ya da depoya alınır;
+• Fiziksel açıdan zarar görmüş ve kullanılamaz durumdakiler,
+• Son 10 yıl içerisinde hiç kullanılmamış ve fazla kopyası olanlar,
+• Elektronik kopyası sağlanabilenler,
+• Teknolojik olarak kullanım mümkün olmayanlar (örn. Disket, Kaset),
+• Yeni basımları bulunaın bilgi kaynaklarının eski basımları (özellikle rezerv kitapları).
+Kayıp Materyaller
+Sayım işlemleri sonucuna göre belirlenen kayıp bilgi kaynakları, kullanım oranları dikkate alınarak yeniden
+sağlanır.
+ 
+________________________________________
+[1] ODTÜ mensup ve öğrencileri bilgi kaynağı alınması talebinde bulunabilirler.
+ 
+
+Geri Bildirim ve Öneri Politikası
+AMAÇ
+ODTÜ Kütüphane ve Dokümantasyon Daire Başkanlığı, Üniversitemiz eğitim-öğretim ve araştırma faaliyetleri
+doğrultusundaki bilgi gereksinimlerini karşılamak üzere, ISO 9001 Kalite Yönetim Sistemi ve ISO 27001 Bilgi Güvenliği
+Yönetim Sistemi kapsamında tanımladığı iş süreçlerini nitelikli, doğru, güvenilir ve evrensel bilgiye erişim misyonuyla
+gerçekleştirmektedir. 
+Başkanlığımız, üretilen mevcut hizmetler ve süreçler doğrultusunda memnuniyet oranlarının anlaşılması, iyileştirme
+fırsatlarının belirlenmesi ve hizmetlerin geliştirilmesi amacıyla yürüttüğü “Geri Bildirim ve Öneri Politikası” çerçevesinde
+tüm paydaşlarımızdan iletilen bildirimleri şeffaflık ve tarafsızlık ilkeleriyle değerlendirmektedir. Amacımız, tüm kurumsal
+hizmetler ve iş süreçleri kapsamında yüksek seviyede memnuniyet sağlamak ve sürekli iyileştirme yaklaşımını kurumsal
+olarak desteklemektir. 
+KAPSAM
+Bu politika, ODTÜ Kütüphane ve Dokümantasyon Daire Başkanlığı’nın tüm iç ve dış paydaşlarını (öğrenci,
+akademik/idari personel, dış kullanıcı) kapsamaktadır.
+TANIMLAR
+Geri Bildirim: ODTÜ Kütüphanesinin idari ve akademik faaliyetlerinden sağlayacağı kazanımlarından etkilenen paydaşlara
+ait öneri, talep/istek ve şikayetlere ilişkin edinilen bilgidir.
+Paydaş: ODTÜ Kütüphanesinin idari ve akademik faaliyetlerinden doğrudan ya da dolaylı olarak etkilenen aynı zamanda
+kurumsal stratejik ve operasyonel risk ve fırsatları etkileyen kitledir.  
+Öneri/İstek: ODTÜ Kütüphanesinin mevcut hizmet ve uygulamalarının iyileştirilmesine yönelik görüş ve düşüncelerdir. 
+Şikâyet: ODTÜ Kütüphanesinin iç ve dış paydaşlarının hizmet ve uygulama süreçlerine ilişkin memnuniyetsizliğini ifade
+eden görüş ve düşüncelerdir. 
+SÜREÇ
+Geri bildirimler, Kütüphane ve Dokümantasyon Daire Başkanlığı’na farklı kanallar aracılığıyla iletilmektedir. Bu kanallara
+yönelik kullanılabilecek araçlar aşağıda belirtilmektedir;
+-    E-posta: lib-hot-line@metu.edu.tr , referans@metu.edu.tr , kddb@metu.edu.tr  
+-    Uygulama: https://metufix.metu.edu.tr  
+-    Genel Sekreterlik: https://gs-form.metu.edu.tr/  
+ODTÜ Kütüphanesi’ne iletilen öneri ve şikayetler Kalite Yönetim Birimi tarafından kayıt altına alınmaktadır. Kısa
+zamanda müdahale edilerek çözülebilecek/uygulanabilecek bildirimler ilgili birim sorumlusuyla iletişime geçilerek
+sonuçlandırılmaktadır. Uygulanması zaman alabilecek bildirimler yıllık değerlendirme toplantısında görüşülmek üzere
+gündeme eklenmektedir. Her iki durumda da elde edilen sonuç doğrultusunda ilgili kullanıcıya, bildirimi ilettiği kanal
+üzerinden yazılı cevap gönderilmektedir. 
+ 
+ 
+Kalite Politikası
+ODTÜ Kütüphanesi olarak bizler, temel değerlerimizden ödün vermeden;
+ 
+ 
+Zengin basılı ve elektronik kitap ve dergi koleksiyonumuzu, değişen kaynak çeşitliliğini göz önüne alarak
+her geçen gün çoğaltacak,
+Elektronik kaynakların kullanım oranını en üst seviyeye taşıyarak rekabet gücümüzü artıracak,
+Güçlü teknik donanımımızla teknolojik değişime uyum sağlama becerimizi sürdürecek,
+Verdiğimiz hizmetin kalitesini, her zaman daha iyisi olacağı inancı ile sürekli iyileştirecek,
+Örgütsel ve yönetsel becerilerimizi işbirliği ve dayanışma kültürümüzle çoğaltacak,
+Çalışanlarımızın nitelik ve nicelik açıdan yeterliliği için gerekli her türlü çabayı harcayacak,
+Çalışanlarımızın sürekli eğitimini destekleyecek eğitim programları ile çalışanların etkinliğini artıracak,
+
+Fiziksel ortamımızın güvenli, emniyetli ve yeterli olması için gerekli kaynakların ayrılmasını sağlayacak,
+Kurumsal risk ve fırsat belirlemelerine yönelik faaliyetleri zamanında planlayacak istenmeyen etkileri
+önleyerek yenilikleri uygulama olasılıklarını yakalayacak,
+Kurumsal faaliyetlerin uygulanmasına yönelik tüm yasal mevzuat ve düzenleyicilerden doğan şartların
+tanımlanması, duyurulması ve güncel tutulmasını sağlayacak,
+Kurumsallaştırmayı başardığımız işletim ve yönetim sistemimizle kendimizi sürekli ölçecek ve
+geliştireceğiz.      
+ 
+ 
+Cevat GÜVEN
+Kütüphane ve Dokumantasyon Daire Başkanı
+ 

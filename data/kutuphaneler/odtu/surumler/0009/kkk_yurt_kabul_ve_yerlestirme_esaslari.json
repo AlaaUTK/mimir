@@ -1,0 +1,197 @@
+{
+ "mevzuat_id": "mevzuat:kkk_yurt_kabul_ve_yerlestirme_esaslari",
+ "ad": "ODTÜ Kuzey Kıbrıs Kampusu Yurt Kabul ve Yerleştirme Esasları",
+ "kisa_ad": "KKK Yurt Kabul ve Yerleştirme Esasları",
+ "madde_prefix": "kkk_yurt_kabul_ve_yerlestirme_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "140 KKK Yurt Kabul ve Yerleştirme Esasları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kkk_yurt_kabul_ve_yerlestirme_esaslari_giris",
+   "bolum": "GİRİŞ",
+   "madde_no": "Giriş",
+   "madde_basligi": "Dayanak ve karar",
+   "tam_metin": "(1) ODTÜ KUZEY KIBRIS KAMPUSU YURT KABUL VE YERLEŞTİRME ESASLARI",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ KUZEY KIBRIS KAMPUSU YURT KABUL VE YERLEŞTİRME ESASLARI",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_yurt_kabul_ve_yerlestirme_esaslari_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "YURT PUANI (YP) = TEMEL PUAN (TP) –…",
+   "tam_metin": "(1) YURT PUANI (YP) = TEMEL PUAN (TP) – CEZA PUANI (CP)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YURT PUANI (YP) = TEMEL PUAN (TP) – CEZA PUANI (CP)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_yurt_kabul_ve_yerlestirme_esaslari_m2",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 2",
+   "madde_basligi": "TEMEL PUAN (TP): Başarı Durumu Puanı (BD), Aile…",
+   "tam_metin": "(1) TEMEL PUAN (TP): Başarı Durumu Puanı (BD), Aile İkamet Yeri Puanı (AİY) ve Sosyo- Ekonomik Durum Puanı (SED) kullanılarak aşağıdaki şekilde hesaplanır: TP = 0,70*BD + 0,30*AİY + SED A) Başarı Durumu Puanı (BD): ÖSYS puanı (ÖSYS), İngilizce Puanı (İP), dönem not ortalaması (GPA) ve genel not ortalaması (CGPA) kullanılarak aşağıdaki şekilde hesaplanır:\na) İlk kayıt yaptıran öğrenciler için: BD = ÖSYS\nb) En az bir dönem hazırlık okulunda okumuş, lisans programına başlamamış öğrenciler için: BD = 0,55*İP+0,45*ÖSYS\nc) Hazırlık okulunda okumuş lisans öğrencilerinin ilk yılları ve daha sonraki yıllarda tüm lisans öğrencileri için: BD = 0,5*GPA+0,5*CGPA\nd) Doğrudan lisans programına başlamış öğrenciler için, ilk yıllarında: BD = 0,55*CGPA+0,45*ÖSYS ÖSYS, CGPA ve GPA puanları, öğrenciyle aynı programda ve aynı yılda bulunan öğrenciler dikkate alınarak , YYK’nın belirleyeceği esaslara göre hesaplanır. İP puanı, tüm Hazırlık öğrencileri dikkate alınarak YYK’nın belirleyeceği esaslara göre hesaplanır. B) Aile İkamet Yeri Puanı (AİY, en çok 100 puan): Öğrencinin ailesinin ikamet ettiği yere bağlı olarak aşağıdaki puanlardan biri verilir:\na) A Grubu (100 puan): Ailenin ikamet yeri, kampusa toplu taşıma araçlarıyla 1 saat veya daha kısa sürede ulaşmaya imkân vermiyorsa (KKTC dışı, Karpaz bölgesi, Gazi Mağusa bölgesi gibi).\nb) B Grubu (50 puan): Ailenin ikamet yeri, kampusa toplu taşıma araçlarıyla 30 dakika ile 1 saat arasında bir sürede ulaşmaya imkân veriyorsa (Girne, Lefkoşa, Lefke bölgeleri gibi).\nc) C Grubu (20 puan): Ailenin ikamet yeri, kampusa toplu taşıma araçlarıyla veya yürüyerek 30 dakikadan az bir sürede ulaşmaya imkân veriyorsa (Güzelyurt, Kalkanlı bölgesi gibi). C) Sosyo-Ekonomik Durum Puanı (SED) : Yalnızca 4 kişilik odalar için yapılacak yerleştirmede dikkate alınır.\na) İlk iki tercihi 4 kişilik oda olan tüm öğrencilere 10 puan verilir.\nb) ODTÜ KKK’de okuyan kardeşlerin her birine 10’ar puan verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "TEMEL PUAN (TP): Başarı Durumu Puanı (BD), Aile İkamet Yeri Puanı (AİY) ve Sosyo- Ekonomik Durum Puanı (SED) kullanılarak aşağıdaki şekilde hesaplanır: TP = 0,70*BD + 0,30*AİY + SED A) Başarı Durumu Puanı (BD): ÖSYS puanı (ÖSYS), İngilizce Puanı (İP), dönem not ortalaması (GPA) ve genel not ortalaması (CGPA) kullanılarak aşağıdaki şekilde hesaplanır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlk kayıt yaptıran öğrenciler için: BD = ÖSYS"
+      },
+      {
+       "bent_no": "b",
+       "metin": "En az bir dönem hazırlık okulunda okumuş, lisans programına başlamamış öğrenciler için: BD = 0,55*İP+0,45*ÖSYS"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hazırlık okulunda okumuş lisans öğrencilerinin ilk yılları ve daha sonraki yıllarda tüm lisans öğrencileri için: BD = 0,5*GPA+0,5*CGPA"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Doğrudan lisans programına başlamış öğrenciler için, ilk yıllarında: BD = 0,55*CGPA+0,45*ÖSYS ÖSYS, CGPA ve GPA puanları, öğrenciyle aynı programda ve aynı yılda bulunan öğrenciler dikkate alınarak , YYK’nın belirleyeceği esaslara göre hesaplanır. İP puanı, tüm Hazırlık öğrencileri dikkate alınarak YYK’nın belirleyeceği esaslara göre hesaplanır. B) Aile İkamet Yeri Puanı (AİY, en çok 100 puan): Öğrencinin ailesinin ikamet ettiği yere bağlı olarak aşağıdaki puanlardan biri verilir:"
+      },
+      {
+       "bent_no": "a",
+       "metin": "A Grubu (100 puan): Ailenin ikamet yeri, kampusa toplu taşıma araçlarıyla 1 saat veya daha kısa sürede ulaşmaya imkân vermiyorsa (KKTC dışı, Karpaz bölgesi, Gazi Mağusa bölgesi gibi)."
+      },
+      {
+       "bent_no": "b",
+       "metin": "B Grubu (50 puan): Ailenin ikamet yeri, kampusa toplu taşıma araçlarıyla 30 dakika ile 1 saat arasında bir sürede ulaşmaya imkân veriyorsa (Girne, Lefkoşa, Lefke bölgeleri gibi)."
+      },
+      {
+       "bent_no": "c",
+       "metin": "C Grubu (20 puan): Ailenin ikamet yeri, kampusa toplu taşıma araçlarıyla veya yürüyerek 30 dakikadan az bir sürede ulaşmaya imkân veriyorsa (Güzelyurt, Kalkanlı bölgesi gibi). C) Sosyo-Ekonomik Durum Puanı (SED) : Yalnızca 4 kişilik odalar için yapılacak yerleştirmede dikkate alınır."
+      },
+      {
+       "bent_no": "a",
+       "metin": "İlk iki tercihi 4 kişilik oda olan tüm öğrencilere 10 puan verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ KKK’de okuyan kardeşlerin her birine 10’ar puan verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_yurt_kabul_ve_yerlestirme_esaslari_m3",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 3",
+   "madde_basligi": "CEZA PUANI (CP): Disiplin Ceza Puanı, Yanlış Beyan…",
+   "tam_metin": "(1) CEZA PUANI (CP): Disiplin Ceza Puanı, Yanlış Beyan Ceza Puanı ve Tercih Ceza Puanından oluşur. A) Disiplin Ceza Puanı: Yurtlar Yönetmeliği ve Öğrenci Disiplin Yönergesi kapsamında verilen cezalar birlikte dikkate alınır. Ceza puanları, cezanın verildiği akademik yılı takip eden akademik yıl için yapılan başvurularda dikkate alınır, bunu takip eden akademik yıllar için yapılan başvurularda dikkate alınmaz. Birden fazla disiplin cezası alan öğrenci için aldığı cezaların karşılığı olan puanların toplamı uygulanır.\na) Uyarı: 5 puan\nb) Kınama: 10 puan\nc) 1 hafta uzaklaştırma: 30 puan\nd) 2 hafta uzaklaştırma: 40 puan\ne) 3 hafta uzaklaştırma: 50 puan\nf) 30 gün uzaklaştırma: 60 puan\ng) 30 günden fazla uzaklaştırma: 75 puan B) Yanlış Beyan Ceza Puanı: Yurt yerleştirmeleri ile ilgili yanlış beyanda bulunanlar veya sahte belge getirenlere 100 ceza puanı uygulanır ve konu YYK tarafından Öğrenci Disiplin Amirine bildirilir. Bu puan, öğrencinin daha sonraki tüm yurt başvuruları için dikkate alınır. C) Tercih Ceza Puanı: Tercihleri arasında yer almasına karşın, tahsis edilen yurt odasının ücretini belirtilen süre içinde ödemeyenlere uygulanacak ceza puanı her yıl YYK’da görüşülüp karara bağlanır. Birinci yerleştirmede yerleştirildiği oda tipinin ücretini ödemeyenlere aynı akademik yıl için, diğer yerleştirmelerde yerleştirildiği oda tipinin ücretini ödemeyenlere ise bir sonraki akademik yıl için yapılacak başvurularda geçerli olmak üzere bu ceza puanı uygulanır. Herhangi bir yerleştirmede yerleştirildiği oda tipinin ücretini ödeyen, ancak oda tipini değiştirmek için bunu takip eden yerleştirme döneminde tekrar başvuranlara uygulanacak ceza puanı miktarı her yıl YYK’da görüşülüp karara bağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "CEZA PUANI (CP): Disiplin Ceza Puanı, Yanlış Beyan Ceza Puanı ve Tercih Ceza Puanından oluşur. A) Disiplin Ceza Puanı: Yurtlar Yönetmeliği ve Öğrenci Disiplin Yönergesi kapsamında verilen cezalar birlikte dikkate alınır. Ceza puanları, cezanın verildiği akademik yılı takip eden akademik yıl için yapılan başvurularda dikkate alınır, bunu takip eden akademik yıllar için yapılan başvurularda dikkate alınmaz. Birden fazla disiplin cezası alan öğrenci için aldığı cezaların karşılığı olan puanların toplamı uygulanır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uyarı: 5 puan"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kınama: 10 puan"
+      },
+      {
+       "bent_no": "c",
+       "metin": "1 hafta uzaklaştırma: 30 puan"
+      },
+      {
+       "bent_no": "d",
+       "metin": "2 hafta uzaklaştırma: 40 puan"
+      },
+      {
+       "bent_no": "e",
+       "metin": "3 hafta uzaklaştırma: 50 puan"
+      },
+      {
+       "bent_no": "f",
+       "metin": "30 gün uzaklaştırma: 60 puan"
+      },
+      {
+       "bent_no": "g",
+       "metin": "30 günden fazla uzaklaştırma: 75 puan B) Yanlış Beyan Ceza Puanı: Yurt yerleştirmeleri ile ilgili yanlış beyanda bulunanlar veya sahte belge getirenlere 100 ceza puanı uygulanır ve konu YYK tarafından Öğrenci Disiplin Amirine bildirilir. Bu puan, öğrencinin daha sonraki tüm yurt başvuruları için dikkate alınır. C) Tercih Ceza Puanı: Tercihleri arasında yer almasına karşın, tahsis edilen yurt odasının ücretini belirtilen süre içinde ödemeyenlere uygulanacak ceza puanı her yıl YYK’da görüşülüp karara bağlanır. Birinci yerleştirmede yerleştirildiği oda tipinin ücretini ödemeyenlere aynı akademik yıl için, diğer yerleştirmelerde yerleştirildiği oda tipinin ücretini ödemeyenlere ise bir sonraki akademik yıl için yapılacak başvurularda geçerli olmak üzere bu ceza puanı uygulanır. Herhangi bir yerleştirmede yerleştirildiği oda tipinin ücretini ödeyen, ancak oda tipini değiştirmek için bunu takip eden yerleştirme döneminde tekrar başvuranlara uygulanacak ceza puanı miktarı her yıl YYK’da görüşülüp karara bağlanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_yurt_kabul_ve_yerlestirme_esaslari_m4",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 4",
+   "madde_basligi": "YURDA KABUL ÖZEL KOŞULLARI A) Yurt garantisi verilenler",
+   "tam_metin": "(1) YURDA KABUL ÖZEL KOŞULLARI A) Yurt garantisi verilenler:\na) Yurt burslular\nb) Özürlüler\nc) İlk iki yıl garantisi olanlar İlk kez kayıt yaptıranlar İkinci yılını tamamlamamışlar B) Yurda kabul edilmeyecekler:\na) Yurttan kesin çıkarma cezası alanlar\nb) Yurtta kaldığı halde dönemlik yurt ücretini dönem sonuna kadar ödemeyenler (YYK tarafından değerlendirilecek mücbir sebepler dışında)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YURDA KABUL ÖZEL KOŞULLARI A) Yurt garantisi verilenler:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt burslular"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Özürlüler"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlk iki yıl garantisi olanlar İlk kez kayıt yaptıranlar İkinci yılını tamamlamamışlar B) Yurda kabul edilmeyecekler:"
+      },
+      {
+       "bent_no": "a",
+       "metin": "Yurttan kesin çıkarma cezası alanlar"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yurtta kaldığı halde dönemlik yurt ücretini dönem sonuna kadar ödemeyenler (YYK tarafından değerlendirilecek mücbir sebepler dışında)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kkk_yurt_kabul_ve_yerlestirme_esaslari_m5",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 5",
+   "madde_basligi": "YURDA YERLEŞTİRME (ODA TİPİ TAHSİSİ) A) Her eğitim-öğretim…",
+   "tam_metin": "(1) YURDA YERLEŞTİRME (ODA TİPİ TAHSİSİ) A) Her eğitim-öğretim yılı için en az üç aşamada yerleştirme yapılır:\na) 1. Yerleştirme: Mevcut öğrenciler (Mayıs ayında)\nb) 2. Yerleştirme: Yeni ve mevcut öğrenciler (Eylül ayında)\nc) 3. Yerleştirme: Ek kontenjanlar, geç kayıt yaptıran öğrenciler, mevcut ve yeni öğrenciler (Ekim ayında) YYK kararıyla bir akademik yıl içerisindeki yerleştirme sayısı artırılabilir. B) Her yerleştirme için ayrılacak oda kontenjanları ve oda tipi tahsis yöntemi, YYK tarafından belirlenir. C) Yurda yerleştirilen öğrenci YYK tarafından belirlenen tarihler içinde ücretini yatırmadığı takdirde hakkını kaybeder ve sonraki yerleştirmelerde 3C uyarınca ceza puanı alır. D) Yurda yerleştirilen ve ücretini yatıran öğrenci, yerleştirildiği oda hakkı saklı kalmak üzere daha sonraki yerleştirmede yeniden başvurabilir. Ancak yerleştirme puanı 3C uyarınca eksiltilir. E) Her yerleştirme için ayrı başvuru yapılması gerekmekte olup puanlar son duruma göre her başvuru için yeniden hesaplanır. F) Üniversitenin özel anlaşma ile aldığı öğrenciler için anlaşma hükümleri uyarınca yerleştirme yapılır. G) Eğitim-öğretim yılı içinde yurda girmek veya oda tipini değiştirmek isteyen öğrencilerin talepleri YYK veya YYK Başkanı tarafından boş yer durumuna göre değerlendirilerek sonuçlandırılır. H) Sosyo-Ekonomik Durum ve Aile İkamet Yeri ile ilgili olarak öğrencilerden istenen belgeler YYK tarafından belirlenir ve öğrencilere ilan edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YURDA YERLEŞTİRME (ODA TİPİ TAHSİSİ) A) Her eğitim-öğretim yılı için en az üç aşamada yerleştirme yapılır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "1. Yerleştirme: Mevcut öğrenciler (Mayıs ayında)"
+      },
+      {
+       "bent_no": "b",
+       "metin": "2. Yerleştirme: Yeni ve mevcut öğrenciler (Eylül ayında)"
+      },
+      {
+       "bent_no": "c",
+       "metin": "3. Yerleştirme: Ek kontenjanlar, geç kayıt yaptıran öğrenciler, mevcut ve yeni öğrenciler (Ekim ayında) YYK kararıyla bir akademik yıl içerisindeki yerleştirme sayısı artırılabilir. B) Her yerleştirme için ayrılacak oda kontenjanları ve oda tipi tahsis yöntemi, YYK tarafından belirlenir. C) Yurda yerleştirilen öğrenci YYK tarafından belirlenen tarihler içinde ücretini yatırmadığı takdirde hakkını kaybeder ve sonraki yerleştirmelerde 3C uyarınca ceza puanı alır. D) Yurda yerleştirilen ve ücretini yatıran öğrenci, yerleştirildiği oda hakkı saklı kalmak üzere daha sonraki yerleştirmede yeniden başvurabilir. Ancak yerleştirme puanı 3C uyarınca eksiltilir. E) Her yerleştirme için ayrı başvuru yapılması gerekmekte olup puanlar son duruma göre her başvuru için yeniden hesaplanır. F) Üniversitenin özel anlaşma ile aldığı öğrenciler için anlaşma hükümleri uyarınca yerleştirme yapılır. G) Eğitim-öğretim yılı içinde yurda girmek veya oda tipini değiştirmek isteyen öğrencilerin talepleri YYK veya YYK Başkanı tarafından boş yer durumuna göre değerlendirilerek sonuçlandırılır. H) Sosyo-Ekonomik Durum ve Aile İkamet Yeri ile ilgili olarak öğrencilerden istenen belgeler YYK tarafından belirlenir ve öğrencilere ilan edilir."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

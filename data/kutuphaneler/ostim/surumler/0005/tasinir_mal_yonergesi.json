@@ -1,0 +1,387 @@
+{
+ "mevzuat_id": "mevzuat:tasinir_mal_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Taşınır Mal Yönergesi",
+ "kisa_ad": "Taşınır Mal Yönergesi",
+ "madde_prefix": "tasinir_mal_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "078 TAŞINIR MAL YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; OSTİM Teknik Üniversitesine ait taşınır eşyaların kaydı, muhafazası, kullanımı, devri, zimmeti, kampüs dışına çıkarılması, envanteri ve kayıttan düşülmesi işlemlerine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; OSTİM Teknik Üniversitesine ait taşınır eşyaların kaydı, muhafazası, kullanımı, devri, zimmeti, kampüs dışına çıkarılması, envanteri ve kayıttan düşülmesi işlemlerine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi tüm akademik ve idari birimlerinde kullanılan veya bu birimler adına satın alınan, üretilen ya da bağış yoluyla edinilen tüm taşınır eşyaları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi tüm akademik ve idari birimlerinde kullanılan veya bu birimler adına satın alınan, üretilen ya da bağış yoluyla edinilen tüm taşınır eşyaları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge; 2547 sayılı Yükseköğretim Kanunu, 2809 sayılı Yükseköğretim Kurumları Teşkilatı Kanununun ek 174 üncü maddesi, Vakıf Yükseköğretim Kurumları Yönetmeliği, 3.12.2018 tarihli ve 30614 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiş bulunan OSTİM Teknik Üniversitesi Ana Yönetmeliğinin 11 inci maddesi ve ilgili diğer mevzuat hükümlerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; 2547 sayılı Yükseköğretim Kanunu, 2809 sayılı Yükseköğretim Kurumları Teşkilatı Kanununun ek 174 üncü maddesi, Vakıf Yükseköğretim Kurumları Yönetmeliği, 3.12.2018 tarihli ve 30614 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiş bulunan OSTİM Teknik Üniversitesi Ana Yönetmeliğinin 11 inci maddesi ve ilgili diğer mevzuat hükümlerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Üniversite: OSTİM Teknik Üniversitesini,\nb) Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,\nc) Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanını,\nç) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nd) Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,\ne) Taşınır Eşya: Dayanıklı ve dayanıksız taşınırları,\nf) Dayanıklı taşınır: Kısa sürede tüketilmeyen ve uzun yıllar boyunca defalarca kullanılabilen eşyaları,\ng) Dayanıksız taşınır: Tüketilen taşınırları,\ng) Taşınır Yönetim Sistemi: Taşınırların edinilmesinden tüketilmesine veya hurdaya ayrılmasına kadar geçen süreçlerin elektronik ortamda kayıt, takip, kontrol ve raporlanmasını sağlayan merkezi bilgi sistemini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Taşınır Eşya: Dayanıklı ve dayanıksız taşınırları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Dayanıklı taşınır: Kısa sürede tüketilmeyen ve uzun yıllar boyunca defalarca kullanılabilen eşyaları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Dayanıksız taşınır: Tüketilen taşınırları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Taşınır Yönetim Sistemi: Taşınırların edinilmesinden tüketilmesine veya hurdaya ayrılmasına kadar geçen süreçlerin elektronik ortamda kayıt, takip, kontrol ve raporlanmasını sağlayan merkezi bilgi sistemini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Ayniyat Biriminin Görevleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Ayniyat Birimi",
+   "tam_metin": "(1) Ayniyat Birimi; taşınır eşyaların kaydı, muhafazası, depolanması, dağıtımı, zimmetlenmesi, envanterinin tutulması ve raporlanmasından sorumludur. Bu birim Üniversitenin kayıtlarını esas alarak dayanıklı taşınırlarının 1 Temmuz – 31 Ağustos tarihleri arasında dayanıklı taşınırların sayımının yapar ve sayım sonucunu Rektörlüğe bir rapor ile sunar. Sayımda gerekmesi halinde Ayniyat Biriminin talebi üzerine Genel Sekreterlikçe başka birimlerden yeterli sayıda personel görevlendirilir.\n(2) Genel Sekreterlikçe gerekli görülmesi halinde dayanıklı taşınır yıllık envanter sayımı bu maddenin birinci fıkrasından farklı bir tarihte yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ayniyat Birimi; taşınır eşyaların kaydı, muhafazası, depolanması, dağıtımı, zimmetlenmesi, envanterinin tutulması ve raporlanmasından sorumludur. Bu birim Üniversitenin kayıtlarını esas alarak dayanıklı taşınırlarının 1 Temmuz – 31 Ağustos tarihleri arasında dayanıklı taşınırların sayımının yapar ve sayım sonucunu Rektörlüğe bir rapor ile sunar. Sayımda gerekmesi halinde Ayniyat Biriminin talebi üzerine Genel Sekreterlikçe başka birimlerden yeterli sayıda personel görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Genel Sekreterlikçe gerekli görülmesi halinde dayanıklı taşınır yıllık envanter sayımı bu maddenin birinci fıkrasından farklı bir tarihte yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Ayniyat Biriminin Görevleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Ayniyat Biriminin görevleri",
+   "tam_metin": "(1) Ayniyat Birimi;\na) Muayenesi tamamlanan taşınır eşyaları teslim almak ve kayıtlarını yapmak.\nb) Taşınır eşyaları depolarda uygun koşullarda muhafaza etmek.\nc) Taşınır eşyaların giriş–çıkış işlemlerini kayıt altına almak.\nç) Dayanıklı taşınırları ilgililere zimmetle teslim etmek.\nd) Dayanıklı taşınırları yılda bir kez yerinde saymak ve kontrol etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ayniyat Birimi;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Muayenesi tamamlanan taşınır eşyaları teslim almak ve kayıtlarını yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Taşınır eşyaları depolarda uygun koşullarda muhafaza etmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Taşınır eşyaların giriş–çıkış işlemlerini kayıt altına almak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dayanıklı taşınırları ilgililere zimmetle teslim etmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dayanıklı taşınırları yılda bir kez yerinde saymak ve kontrol etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taşınır Kayıt ve Kullanım Esasları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kayıt işlemleri",
+   "tam_metin": "(1) Ayniyat Birimi tarafından taşınır eşyalar belgeye dayalı olarak Üniversitenin Taşınır Yönetim Sistemine kaydedilir.\n(2) Dayanıklı taşınırların marka, model, seri numarası Taşınır Yönetim Sistemine işlenir.\n(3) Uygun dayanıklı taşınırlar barkodlu etiket ile etiketlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ayniyat Birimi tarafından taşınır eşyalar belgeye dayalı olarak Üniversitenin Taşınır Yönetim Sistemine kaydedilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Dayanıklı taşınırların marka, model, seri numarası Taşınır Yönetim Sistemine işlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Uygun dayanıklı taşınırlar barkodlu etiket ile etiketlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taşınır Kayıt ve Kullanım Esasları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Kayıt değeri",
+   "tam_metin": "(1) Taşınır eşyaların kayıt değeri;\na) Satın alınanlarda maliyet bedeli (KDV hariç),\nb) Bağış yoluyla alınanlarda 1 TL iz bedel, esas alınarak belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taşınır eşyaların kayıt değeri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Satın alınanlarda maliyet bedeli (KDV hariç),"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bağış yoluyla alınanlarda 1 TL iz bedel, esas alınarak belirlenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taşınır Kayıt ve Kullanım Esasları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Zimmet işlemleri",
+   "tam_metin": "(1) Dayanıklı taşınırlar kullanıcıya elektronik ortamda veya belge ile teslim edilir.\n(2) Ortak kullanım alanlarındaki dayanıklı taşınırlar birim amirlerince belirlenen sorumlulara zimmetlenir.\n(3) Görev değişikliğinde zimmetli dayanıklı taşınır Ayniyat Birimine iade edilmeden ilgili personelin görev değişikliği işlemi tamamlanmaz. Görevden ayrılmada ise görevden ayrılan personelin zimmetli dayanıklı taşınırı Ayniyat Birimine teslim etmeden ilişik kesme işlemi tamamlanmaz. Elektronik cihazların devri ve iadesinde Bilgi Yönetim Daire Başkanlığından bu cihazlara ilişkin teknik uygunluk onayı alınır.\n(4) Dizüstü bilgisayarlar ile işin gereği ihtiyaç duyulan dayanıklı taşınırlar hariç zimmetli dayanıklı taşınırlar Ayniyat Biriminin onayı olmadan yerleri değiştirilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Dayanıklı taşınırlar kullanıcıya elektronik ortamda veya belge ile teslim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ortak kullanım alanlarındaki dayanıklı taşınırlar birim amirlerince belirlenen sorumlulara zimmetlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Görev değişikliğinde zimmetli dayanıklı taşınır Ayniyat Birimine iade edilmeden ilgili personelin görev değişikliği işlemi tamamlanmaz. Görevden ayrılmada ise görevden ayrılan personelin zimmetli dayanıklı taşınırı Ayniyat Birimine teslim etmeden ilişik kesme işlemi tamamlanmaz. Elektronik cihazların devri ve iadesinde Bilgi Yönetim Daire Başkanlığından bu cihazlara ilişkin teknik uygunluk onayı alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Dizüstü bilgisayarlar ile işin gereği ihtiyaç duyulan dayanıklı taşınırlar hariç zimmetli dayanıklı taşınırlar Ayniyat Biriminin onayı olmadan yerleri değiştirilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taşınır Kayıt ve Kullanım Esasları",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Kullanım esasları",
+   "tam_metin": "(1) Dayanıklı taşınırlar amacına uygun olarak kullanılır.\n(2) Zimmetli dayanıklı taşınırlar kullanıcı tarafından korunur, bakım ve onarımı zamanında ilgili birimlere yaptırılır.\n(3) Dayanıklı taşınırlara ait belgeler Ayniyat Birimi ile ilgili birimlerde muhafaza edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Dayanıklı taşınırlar amacına uygun olarak kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Zimmetli dayanıklı taşınırlar kullanıcı tarafından korunur, bakım ve onarımı zamanında ilgili birimlere yaptırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Dayanıklı taşınırlara ait belgeler Ayniyat Birimi ile ilgili birimlerde muhafaza edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taşınır Kayıt ve Kullanım Esasları",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Dayanıksız Taşınırlar",
+   "tam_metin": "(1) Dayanıksız taşınırların çıkış kayıtları depolara girişlerindeki öncelik sırası dikkate alınarak “ilk giren-ilk çıkar” esasına göre ve giriş bedelleri üzerinden yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Dayanıksız taşınırların çıkış kayıtları depolara girişlerindeki öncelik sırası dikkate alınarak “ilk giren-ilk çıkar” esasına göre ve giriş bedelleri üzerinden yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Dayanıklı Taşınırların Üniversite Dışına Çıkarılması",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Genel esaslar",
+   "tam_metin": "(1) Dizüstü bilgisayar, tablet ve görev gereği kullanımına ihtiyaç duyulan diğer dayanıklı taşınırlar hariç, dayanıklı taşınırlar Genel Sekreterlik onayı olmaksızın Üniversite dışına çıkarılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Dizüstü bilgisayar, tablet ve görev gereği kullanımına ihtiyaç duyulan diğer dayanıklı taşınırlar hariç, dayanıklı taşınırlar Genel Sekreterlik onayı olmaksızın Üniversite dışına çıkarılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Dayanıklı Taşınırların Üniversite Dışına Çıkarılması",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Dayanıklı Taşınırların tamir ve bakımı",
+   "tam_metin": "(1) Taşınır mallar bakım, onarım, kalibrasyon veya teknik servis ve benzeri amaçlar ile ilgili birimin talebi ve/veya Ayniyat Birimin kayıtları üzerine Üniversite dışına çıkarılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taşınır mallar bakım, onarım, kalibrasyon veya teknik servis ve benzeri amaçlar ile ilgili birimin talebi ve/veya Ayniyat Birimin kayıtları üzerine Üniversite dışına çıkarılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m14",
+   "bolum": "BEŞİNCİ BÖLÜM - Kullanılamaz veya Kayıp Taşınır Eşya İşlemleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Kullanılamaz veya kayıp eşya",
+   "tam_metin": "(1) Ayniyat Birimince; hurda, eskimiş veya kullanılmaz hale gelen taşınır eşyalar her yıl Genel Sekreterlikçe oluşturulan bir komisyon tarafından tespit edilerek Mütevelli Heyet Başkan onay alınır ve taşınır envanterinden düşülür.\n(2) Kayıttan düşülen dayanıklı taşınırlar, Mütevelli Heyet onayı ile:\na) Ekonomik değeri varsa satılabilir,\nb) Ekonomik değeri yok ise yedek parça olarak kullanılabilir,\nc) Kamu kurum ve kuruluşlarına, kamuya yararlı vakıflara veya derneklere bedelsiz devredilebilir.\n(3) Dayanıklı taşınırlara ilişkin sayım noksanı veya kayıp tespiti halinde bunların sebeplerini içeren tutanak düzenlenir ve sorumluluk görülmesi halinde düzenlenen tutanak Hukuk Müşavirliğine iletilir.\n(4) Taşınır eşyaların kaybolması veya çalınması halinde, ilgili personel tarafından bu durum tutanak ile tespit edilerek derhal yazılı olarak birim amirine, Ayniyat Birimine ve Hukuk Müşavirliğine bildirilir. Kusur veya ihmal tespiti edilen sorumlular hakkında ilgili mevzuat hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ayniyat Birimince; hurda, eskimiş veya kullanılmaz hale gelen taşınır eşyalar her yıl Genel Sekreterlikçe oluşturulan bir komisyon tarafından tespit edilerek Mütevelli Heyet Başkan onay alınır ve taşınır envanterinden düşülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kayıttan düşülen dayanıklı taşınırlar, Mütevelli Heyet onayı ile:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ekonomik değeri varsa satılabilir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ekonomik değeri yok ise yedek parça olarak kullanılabilir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kamu kurum ve kuruluşlarına, kamuya yararlı vakıflara veya derneklere bedelsiz devredilebilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Dayanıklı taşınırlara ilişkin sayım noksanı veya kayıp tespiti halinde bunların sebeplerini içeren tutanak düzenlenir ve sorumluluk görülmesi halinde düzenlenen tutanak Hukuk Müşavirliğine iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Taşınır eşyaların kaybolması veya çalınması halinde, ilgili personel tarafından bu durum tutanak ile tespit edilerek derhal yazılı olarak birim amirine, Ayniyat Birimine ve Hukuk Müşavirliğine bildirilir. Kusur veya ihmal tespiti edilen sorumlular hakkında ilgili mevzuat hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m15",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönergede hüküm bulunmayan hallerde ilgili mevzuat hükümleri ve Mütevelli Heyet kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede hüküm bulunmayan hallerde ilgili mevzuat hükümleri ve Mütevelli Heyet kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m16",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, Mütevelli Heyet tarafından kabul edildiği tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Mütevelli Heyet tarafından kabul edildiği tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:tasinir_mal_yonergesi_m17",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümleri Rektör tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümleri Rektör tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 07.10.2021 61 Kabul Edildiği Mütevelli Heyeti Toplantısının Tarihi Sayısı 04.11.2021 58 Değişiklik Yapıldığı Mütevelli Heyeti Toplantısının Tarihi Sayısı 1 14.11.2024 79 2 20.08.2026 94"
+}

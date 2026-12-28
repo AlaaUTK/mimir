@@ -1,0 +1,57 @@
+{
+ "mevzuat_id": "mevzuat:odtu_uzaktan_egitim_politikasi",
+ "ad": "ODTÜ Uzaktan Eğitim Politikası",
+ "kisa_ad": "Uzaktan Eğitim Politikası",
+ "madde_prefix": "odtu_uzaktan_egitim_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "113 Uzaktan Eğitim Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_uzaktan_egitim_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Uzaktan Eğitim Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ UZAKTAN…",
+   "tam_metin": "(1) Uzaktan Eğitim Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ UZAKTAN EĞİTİM POLİTİKASI ODTÜ, uzaktan eğitim faaliyetlerini yerine getirirken aşağıdaki ilkeleri benimser:\n(2) • Eğitimde öğretim teknolojilerinin, özellikle de e-öğrenimin kullanımına destek vermek,\n(3) • Farklı öğretim teknolojilerinin uygulanması ve kullanılmasını bir toplumsal sorumluluk olarak algılayarak, özellikle e-öğrenimin kullanımını yaygınlaştırmak,\n(4) • Öğretim teknolojisi ve bilgi teknolojilerinin öğretim ortamlarında kullanımı konusunda destek vermek,\n(5) • Ulusal ve uluslararası projeler başlatmak ve koordine etmek,\n(6) • Yurt dışı üniversiteler ve araştırma kurumları ile iş birliği yaparak bilgi ve tecrübe paylaşımını sağlamak,\n(7) • Uzaktan eğitim alanında yasal düzenlemelere uymak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Uzaktan Eğitim Politikası ORTA DOĞU TEKNİK ÜNİVERSİTESİ UZAKTAN EĞİTİM POLİTİKASI ODTÜ, uzaktan eğitim faaliyetlerini yerine getirirken aşağıdaki ilkeleri benimser:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Eğitimde öğretim teknolojilerinin, özellikle de e-öğrenimin kullanımına destek vermek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Farklı öğretim teknolojilerinin uygulanması ve kullanılmasını bir toplumsal sorumluluk olarak algılayarak, özellikle e-öğrenimin kullanımını yaygınlaştırmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Öğretim teknolojisi ve bilgi teknolojilerinin öğretim ortamlarında kullanımı konusunda destek vermek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Ulusal ve uluslararası projeler başlatmak ve koordine etmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Yurt dışı üniversiteler ve araştırma kurumları ile iş birliği yaparak bilgi ve tecrübe paylaşımını sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Uzaktan eğitim alanında yasal düzenlemelere uymak.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

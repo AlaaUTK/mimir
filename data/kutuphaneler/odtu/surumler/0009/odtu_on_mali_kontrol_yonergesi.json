@@ -1,0 +1,652 @@
+{
+ "mevzuat_id": "mevzuat:odtu_on_mali_kontrol_yonergesi",
+ "ad": "ODTÜ Ön Mali Kontrol Yönergesi",
+ "kisa_ad": "Ön Mali Kontrol Yönergesi",
+ "madde_prefix": "odtu_on_mali_kontrol_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "065 Ön Mali Kontrol Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı, Orta Doğu Teknik Üniversitesi harcama birimlerinin mali karar ve işlemlerinin yürütülmesine ilişkin ön mali kontrol işlem ve süreçlerini belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı, Orta Doğu Teknik Üniversitesi harcama birimlerinin mali karar ve işlemlerinin yürütülmesine ilişkin ön mali kontrol işlem ve süreçlerini belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, fakültelerin, yüksekokulların, enstitülerin, genel sekreterliğin, hukuk müşavirliğinin, daire başkanlıklarının, merkezler ile rektörlüğe bağlı bölümlerin ön mali kontrole tabi mali karar ve işlemlerinin usul ve esaslarını kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, fakültelerin, yüksekokulların, enstitülerin, genel sekreterliğin, hukuk müşavirliğinin, daire başkanlıklarının, merkezler ile rektörlüğe bağlı bölümlerin ön mali kontrole tabi mali karar ve işlemlerinin usul ve esaslarını kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 55, 56, 57 ve 58 nci maddelerine, 31.12.2005 tarih ve 26040 sayılı mükerrer Resmi Gazetede yayımlanan İç Kontrol ve Ön Mali Kontrole İlişkin Usul ve Esasların 27 nci maddesi ile 2006/9972 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konularak 18.02.2006 tarih ve 26084 sayılı Resmi Gazetede yayımlanan Strateji Geliştirme Birimlerinin Çalışma Esas ve Usulleri Hakkında Yönetmeliğin 28 nci maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 55, 56, 57 ve 58 nci maddelerine, 31.12.2005 tarih ve 26040 sayılı mükerrer Resmi Gazetede yayımlanan İç Kontrol ve Ön Mali Kontrole İlişkin Usul ve Esasların 27 nci maddesi ile 2006/9972 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konularak 18.02.2006 tarih ve 26084 sayılı Resmi Gazetede yayımlanan Strateji Geliştirme Birimlerinin Çalışma Esas ve Usulleri Hakkında Yönetmeliğin 28 nci maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\n(2) Kanun: 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu ve 5436 sayılı Kamu Malî Yönetimi Ve Kontrol Kanunu İle Bazı Kanun Ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun, İdare: Orta Doğu Teknik Üniversitesini, Üst Yönetici: Orta Doğu Teknik Üniversitesi Rektörünü, Strateji Geliştirme Daire Başkanlığı: Orta Doğu Teknik Üniversitesinde 5018 sayılı Kanunun 60 ıncı maddesinde belirtilen görevleri yürüten birimi, Harcama Birimi: Merkezi Yönetim Bütçe Kanunu ile Orta Doğu Teknik Üniversitesi bütçesinden ödenek tahsis edilen ve harcama yetkisi bulunan birimi, Harcama Yetkilisi: Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi veya harcama yetkilisinin belirlenmesinde güçlük bulunan durumlarda üst yönetici tarafından belirlenen yetkiliyi, Muhasebe Yetkilisi: Orta Doğu Teknik Üniversitesi Strateji Geliştirme Daire Başkanlığı Muhasebe Kesin Hesap ve Raporlama Şube Müdürünü, Ön Mali Kontrol: Orta Doğu Teknik Üniversitesinin gelir, gider, varlık ve yükümlülüklerine ilişkin mali karar ve işlemlerinin; Üniversitenin bütçesi, bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı harcama programı, finansman programı, Merkezi Yönetim Bütçe Kanunu ve diğer mali mevzuat hükümlerine uygunluğu ve kaynakların etkili, ekonomik ve verimli bir şekilde kullanılması yönlerinden yapılan kontrolü, 2 Görüş Yazısı: Ön mali kontrol sonucunda mali karar ve işlemlerin uygun bulunup bulunmadığı yönünde Strateji Geliştirme Daire Başkanlığı’nca verilen yazılı görüşü veya dayanak belge üzerine yazılan şerhi, İhale Onay Belgesi: İhale usulü ile yapılacak alımlarda, kamu ihale mevzuatında standart form olarak belirlenen ve harcama yetkilisi tarafından imzalanan ihale onay belgesini, Harcama Talimatı: Kamu ihale mevzuatına tabi olmayan bir giderin ödenebilmesi için giderin konusu, gerekçesi, yapılacak iş veya hizmet süresi, hukuki dayanakları, tutarı, kullanılabilir bütçe ödeneği, bütçe tertibi gerçekleştirme usulü ile gerçekleştirmeyle görevli olanlara ilişkin bilgileri gösteren ve harcama yetkilisinin imzasını taşıyan belgeyi, Bütçe Tertibi: Kurumsal, fonksiyonel ve finansman tipi kodların bütün düzeyleri ile ekonomik sınıflandırmanın ilk iki düzeyini, Ancak; harcama birimleri tarafından tahakkuk ettirilerek düzenlenecek ödeme emirlerinde bütçe tertibi ekonomik sınıflandırmanın dördüncü düzeyini de kapsayacak şekilde gösterilir ve muhasebe kayıtları bu düzeyde tutulur.\n(3) Yönerge: Orta Doğu Teknik Üniversitesi Ön Mali Kontrol İşlemlerine ilişkin Yönergeyi, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kanun: 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu ve 5436 sayılı Kamu Malî Yönetimi Ve Kontrol Kanunu İle Bazı Kanun Ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun, İdare: Orta Doğu Teknik Üniversitesini, Üst Yönetici: Orta Doğu Teknik Üniversitesi Rektörünü, Strateji Geliştirme Daire Başkanlığı: Orta Doğu Teknik Üniversitesinde 5018 sayılı Kanunun 60 ıncı maddesinde belirtilen görevleri yürüten birimi, Harcama Birimi: Merkezi Yönetim Bütçe Kanunu ile Orta Doğu Teknik Üniversitesi bütçesinden ödenek tahsis edilen ve harcama yetkisi bulunan birimi, Harcama Yetkilisi: Bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi veya harcama yetkilisinin belirlenmesinde güçlük bulunan durumlarda üst yönetici tarafından belirlenen yetkiliyi, Muhasebe Yetkilisi: Orta Doğu Teknik Üniversitesi Strateji Geliştirme Daire Başkanlığı Muhasebe Kesin Hesap ve Raporlama Şube Müdürünü, Ön Mali Kontrol: Orta Doğu Teknik Üniversitesinin gelir, gider, varlık ve yükümlülüklerine ilişkin mali karar ve işlemlerinin; Üniversitenin bütçesi, bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı harcama programı, finansman programı, Merkezi Yönetim Bütçe Kanunu ve diğer mali mevzuat hükümlerine uygunluğu ve kaynakların etkili, ekonomik ve verimli bir şekilde kullanılması yönlerinden yapılan kontrolü, 2 Görüş Yazısı: Ön mali kontrol sonucunda mali karar ve işlemlerin uygun bulunup bulunmadığı yönünde Strateji Geliştirme Daire Başkanlığı’nca verilen yazılı görüşü veya dayanak belge üzerine yazılan şerhi, İhale Onay Belgesi: İhale usulü ile yapılacak alımlarda, kamu ihale mevzuatında standart form olarak belirlenen ve harcama yetkilisi tarafından imzalanan ihale onay belgesini, Harcama Talimatı: Kamu ihale mevzuatına tabi olmayan bir giderin ödenebilmesi için giderin konusu, gerekçesi, yapılacak iş veya hizmet süresi, hukuki dayanakları, tutarı, kullanılabilir bütçe ödeneği, bütçe tertibi gerçekleştirme usulü ile gerçekleştirmeyle görevli olanlara ilişkin bilgileri gösteren ve harcama yetkilisinin imzasını taşıyan belgeyi, Bütçe Tertibi: Kurumsal, fonksiyonel ve finansman tipi kodların bütün düzeyleri ile ekonomik sınıflandırmanın ilk iki düzeyini, Ancak; harcama birimleri tarafından tahakkuk ettirilerek düzenlenecek ödeme emirlerinde bütçe tertibi ekonomik sınıflandırmanın dördüncü düzeyini de kapsayacak şekilde gösterilir ve muhasebe kayıtları bu düzeyde tutulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yönerge: Orta Doğu Teknik Üniversitesi Ön Mali Kontrol İşlemlerine ilişkin Yönergeyi, ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Ön Mali Kontrol",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Ön Mali Kontrolün Kapsamı",
+   "tam_metin": "(1) Ön mali kontrol, harcama birimleri tarafından yapılan kontroller ile Strateji Geliştirme Daire Başkanlığı tarafından yapılan kontrollerden oluşur.\n(2) Strateji Geliştirme Daire Başkanlığı ve harcama birimleri tarafından yapılacak ön mali kontrol, idarenin bütçesi, bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı harcama ve finansman programı, merkezi yönetim bütçe kanunu ve diğer mali mevzuat hükümlerine uygunluk yönlerinden kontrol edilir.\n(3) Ayrıca; Harcama birimleri tarafından yapılacak ön mali kontrol, idare bütçesi ve bütçe tertibine uygunluk yönünden yapılacak kontrolün yanı sıra ödeneğin bütçeye konulma amacına uygun olarak harcamanın yerinde yapılıp yapılmadığı, ihtiyaçların karşılanmasında idarenin önceliklerine uyum, etkinlik değerlendirmesi ile harcamalarda verimlilik ve tutumluluğun sağlanması hususlarını da kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön mali kontrol, harcama birimleri tarafından yapılan kontroller ile Strateji Geliştirme Daire Başkanlığı tarafından yapılan kontrollerden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Strateji Geliştirme Daire Başkanlığı ve harcama birimleri tarafından yapılacak ön mali kontrol, idarenin bütçesi, bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı harcama ve finansman programı, merkezi yönetim bütçe kanunu ve diğer mali mevzuat hükümlerine uygunluk yönlerinden kontrol edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ayrıca; Harcama birimleri tarafından yapılacak ön mali kontrol, idare bütçesi ve bütçe tertibine uygunluk yönünden yapılacak kontrolün yanı sıra ödeneğin bütçeye konulma amacına uygun olarak harcamanın yerinde yapılıp yapılmadığı, ihtiyaçların karşılanmasında idarenin önceliklerine uyum, etkinlik değerlendirmesi ile harcamalarda verimlilik ve tutumluluğun sağlanması hususlarını da kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Ön Mali Kontrol",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Ön Mali Kontrol Süreci",
+   "tam_metin": "(1) Strateji Geliştirme Daire Başkanlığının ön mali kontrolüne tabi mali karar ve işlemler, kontrol edilmek üzere Başkanlığa gönderilir. Başkanlıkça kontrol edilen işlemler hakkında görüş yazısı düzenlenir ve ilgili harcama birimine gönderilir.\n(2) Ön mali kontrol sonucunda yazılı görüş düzenlenmesi halinde bu yazılı görüşler ayrıntılı, açık ve gerekçeli olmak zorundadır. Başkanlığın görüş yazısı ilgili işlem dosyasında saklanır ve bir örneği de ödeme emri belgesine eklenir.\n(3) Harcama birimlerinde süreç kontrolü yapılır. Süreç kontrolünde, her bir işlem daha önceki işlemlerin kontrolünü içerecek şekilde yapılır. 3",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji Geliştirme Daire Başkanlığının ön mali kontrolüne tabi mali karar ve işlemler, kontrol edilmek üzere Başkanlığa gönderilir. Başkanlıkça kontrol edilen işlemler hakkında görüş yazısı düzenlenir ve ilgili harcama birimine gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ön mali kontrol sonucunda yazılı görüş düzenlenmesi halinde bu yazılı görüşler ayrıntılı, açık ve gerekçeli olmak zorundadır. Başkanlığın görüş yazısı ilgili işlem dosyasında saklanır ve bir örneği de ödeme emri belgesine eklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Harcama birimlerinde süreç kontrolü yapılır. Süreç kontrolünde, her bir işlem daha önceki işlemlerin kontrolünü içerecek şekilde yapılır. 3",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Ön Mali Kontrol",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kontrol Usulü",
+   "tam_metin": "(1) Harcama birimlerinde ve Strateji Geliştirme Daire Başkanlığı’nda yapılan kontrol sonucunda, mali karar ve işlemin uygun görülmesi halinde, dayanak belgenin üzerine “Kontrol edilmiş ve uygun görülmüştür” şerhi düşülür veya yazılı görüş düzenlenir.\n(2) Strateji Geliştirme Daire Başkanlığı’nca mali karar ve işlemin uygun görülmemesi halinde ise nedenleri açıkça belirtilen bir görüş yazısı yazılarak kontrole tâbi mali karar ve işlem belgeleri eklenmek suretiyle ilgili birimine gönderilir.\n(3) Taahhüt evrakı ve sözleşme tasarılarının ön mali kontrolünde yazılı görüş düzenlenmesi zorunludur. Bu yazıda, yapılan kontrol sonucunda mali karar ve işlemin uygun görülüp görülmediği, uygun görülmemişse nedenleri açıkça belirtilir.\n(4) Strateji Geliştirme Daire Başkanlığı’nın görüş yazısı ilgili işlem dosyasında saklanır ve bir örneği ödeme emri belgesine eklenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Harcama birimlerinde ve Strateji Geliştirme Daire Başkanlığı’nda yapılan kontrol sonucunda, mali karar ve işlemin uygun görülmesi halinde, dayanak belgenin üzerine “Kontrol edilmiş ve uygun görülmüştür” şerhi düşülür veya yazılı görüş düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Strateji Geliştirme Daire Başkanlığı’nca mali karar ve işlemin uygun görülmemesi halinde ise nedenleri açıkça belirtilen bir görüş yazısı yazılarak kontrole tâbi mali karar ve işlem belgeleri eklenmek suretiyle ilgili birimine gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Taahhüt evrakı ve sözleşme tasarılarının ön mali kontrolünde yazılı görüş düzenlenmesi zorunludur. Bu yazıda, yapılan kontrol sonucunda mali karar ve işlemin uygun görülüp görülmediği, uygun görülmemişse nedenleri açıkça belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Strateji Geliştirme Daire Başkanlığı’nın görüş yazısı ilgili işlem dosyasında saklanır ve bir örneği ödeme emri belgesine eklenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Ön Mali Kontrol",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Kontrol Yetkisi",
+   "tam_metin": "(1) Strateji Geliştirme Daire Başkanlığı’nda ön mali kontrol yetkisi Daire Başkanına aittir. Kontrol sonucunda düzenlenen yazılı görüş ve kontrol şerhleri Daire Başkanı tarafından imzalanır. Başkan bu yetkisini yönergenin 23. maddesinde belirlenen mali karar ve işlemlerde sınırlarını açıkça belirtmek şartıyla yazılı olarak İç Kontrol ve Ön Mali Kontrol Birim Yetkilisine devredebilir.\n(2) Harcama birimlerinde ödeme emri belgesi ve eki belgeler üzerinde ön mali kontrol görevi, ödeme emri belgesi düzenlemekle görevlendirilen gerçekleştirme görevlisi tarafından yerine getirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji Geliştirme Daire Başkanlığı’nda ön mali kontrol yetkisi Daire Başkanına aittir. Kontrol sonucunda düzenlenen yazılı görüş ve kontrol şerhleri Daire Başkanı tarafından imzalanır. Başkan bu yetkisini yönergenin 23. maddesinde belirlenen mali karar ve işlemlerde sınırlarını açıkça belirtmek şartıyla yazılı olarak İç Kontrol ve Ön Mali Kontrol Birim Yetkilisine devredebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Harcama birimlerinde ödeme emri belgesi ve eki belgeler üzerinde ön mali kontrol görevi, ödeme emri belgesi düzenlemekle görevlendirilen gerçekleştirme görevlisi tarafından yerine getirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Ön Mali Kontrol",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Kontrol Süresi",
+   "tam_metin": "(1) Kontrol süresinin başlangıç tarihinin belirlenmesinde, Başkanlığın evrak giriş tarihini izleyen iş günü esas alınır. Strateji Geliştirme Daire Başkanlığı, kontrol ve uygun görüş işlemlerini on iş günü içerisinde sonuçlandırmak zorundadır. Strateji Geliştirme Daire Başkanının gerekçeli talebi ve üst yöneticinin onayı ile bu süre bir katına kadar arttırılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kontrol süresinin başlangıç tarihinin belirlenmesinde, Başkanlığın evrak giriş tarihini izleyen iş günü esas alınır. Strateji Geliştirme Daire Başkanlığı, kontrol ve uygun görüş işlemlerini on iş günü içerisinde sonuçlandırmak zorundadır. Strateji Geliştirme Daire Başkanının gerekçeli talebi ve üst yöneticinin onayı ile bu süre bir katına kadar arttırılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Ön Mali Kontrol",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Görevler Ayrılığı İlkesi",
+   "tam_metin": "(1) Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez. Strateji Geliştirme Daire Başkanlığında ön mali kontrol görevini yürütenler; onay belgesi ve ekleri ile şartname ve sözleşme tasarılarının hazırlanması, mali karar ve işlemlerin belgelendirilmesi, mal ve hizmetlerin teslim alınması gibi mali karar ve işlemlerin hazırlanması ve uygulanması aşamalarında görevlendirilemezler ve ihale komisyonu ile muayene ve kabul komisyonunda başkan ve üye olamazlar. 4",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez. Strateji Geliştirme Daire Başkanlığında ön mali kontrol görevini yürütenler; onay belgesi ve ekleri ile şartname ve sözleşme tasarılarının hazırlanması, mali karar ve işlemlerin belgelendirilmesi, mal ve hizmetlerin teslim alınması gibi mali karar ve işlemlerin hazırlanması ve uygulanması aşamalarında görevlendirilemezler ve ihale komisyonu ile muayene ve kabul komisyonunda başkan ve üye olamazlar. 4",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Daire Başkanlığı’nın",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Ön Mali Kontrolüne Tabi Mali Karar ve İşlemler",
+   "tam_metin": "(1) Ön Mali Kontrole Tabi Mali Karar ve İşlemler\na) Taahhüt evrakı ve sözleşme tasarıları Harcama birimlerinin ihale kanunlarına tâbi harcamayı gerektirecek taahhüt evrakı ve sözleşme tasarılarından; mal ve hizmet alımları için tutarı 700.000 TL’yi, yapım işleri için ise tutarı 1.300.000 TL’yi aşanlar kontrole tâbidir. Bu tutarlara katma değer vergisi dahil değildir.\n(2) Bu nedenle; harcama yetkilisi tarafından verilecek ihale onay belgesi üzerine alınacak mal, hizmet ve yapım işi ile ilgili onaylanan ihale kararına istinaden sözleşme yapılmadan önce kontrole tâbi taahhüt evrakı ve sözleşme tasarıları, bunlara ilişkin tüm bilgi ve belgeleri içerecek şekilde ve dizi pusulası yapılarak oluşturulacak ihale işlem dosyası; bir asıl dosya ile onaylı suretlerini ihtiva eden bir suret dosya halinde düzenlenerek ön mali kontrole tabi tutulmak üzere harcama yetkilisi tarafından bir yazı ekinde Strateji Geliştirme Daire Başkanlığına gönderilir. Suret dosyadaki belgeler harcama birim kaşesi ile tasdik edildikten sonra, düzenleyen tarafından imzalanacak ve her sayfaya bir sıra numarası verilecektir. İlanın aslı harcama biriminde muhafaza edilecek, ilan metninin yayımlanma tarihi ve sayısını da gösteren onaylı bir örneği ise asıl ve suret dosyalara konulacaktır. Yabancı dildeki şartname, ilan ve teklifler ile diğer belgelerin aslına uygunluğu onaylanmış Türkçe metinleri de ihale işlem dosyalarına konulacaktır. 4734 sayılı Kamu İhale Kanunun 5 inci maddesi gereğince, ödeneği bulunmayan işler için ihaleye çıkılması mümkün olmadığından, harcama yetkililerinin ihale onay belgesi ve harcama talimatı verirken 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunun ödenek üstü harcamayı düzenleyen 70 inci maddesini göz önünde bulundurmaları gerekmektedir. Harcama birimlerinin ihale şartnamelerinde, ilanlarında ve sözleşme tasarılarında, 4734 Kamu İhale Kanunu ve 4735 sayılı Kamu İhale Sözleşmeleri Kanunun hükümleri çerçevesinde bulunması zorunlu hususlara açıkça yer vermeleri gerekmektedir.\n(3) Taahhüt evrakı ve sözleşme tasarıları, en geç on işgünü içinde Strateji Geliştirme Daire Başkanlığı’nca kontrol edilerek düzenlenen görüş yazısı, ihale işlem dosyasının aslı ile birlikte ilgili harcama yetkilisine gönderilir.\nb) Devlet Malzeme Ofisinden Yapılacak Alımlar 4734 sayılı Kanunun 3 üncü maddesinin (e ) bendi ile bu kanun kapsamındaki kuruluşların, Devlet Malzeme Ofisi Genel Müdürlüğünün ana statüsünde yer alan mal ve malzemeler ile ilgili olarak anılan Genel Müdürlükten yapacakları alımlar söz konusu kanun hükümlerinden istisna tutulmuştur.\n(4) 1 (1) ( 06-01-2017 tarihinde üst yönetici onayı ile rakamlar güncellenmiştir.) 5 Harcama birimlerince; Devlet Malzeme Ofisi tarafından her yıl yayımlanan “Malzeme Listesi”nde yer alan mal ve malzemelerden her bir alımda tutarı KDV hariç 750.000.- TL’yi aşanlar için onay alındıktan sonra (Devlet Malzeme Ofisine sipariş verilmeden önce) bütçe tertipleri itibariyle yapılacak ihtiyaç listesi ve onay belgesini de kapsayan bilgi ve belgeler Strateji Geliştirme Daire Başkanlığına, bir asıl ve onaylı suret olarak gönderilecektir. Yapılacak kontrol sonucunda; verilecek uygun görüşe istinaden mal ve malzemeler adı geçen Genel Müdürlükten temin edilebilecektir.\nc) Bilimsel Araştırma-Geliştirme Projeleri 4734 sayılı Kanunun 3 üncü maddesinin (f) bendi uyarınca yürütülen ve desteklenen araştırma-geliştirme projeleri için gerekli mal ve hizmet alımlarında; 01.12.2003 tarih ve 2003/6554 sayılı Bakanlar Kurulu Kararı ile belirlenen esaslar dikkate alınacaktır.\n(5) Bu esaslara göre yapılacak mal ve hizmet alımlarında tutarı KDV hariç 900.000 TL’yi aşanlar için harcama yetkilisi tarafından verilecek ihale onay belgesi üzerine sözleşme yapılmadan önce; tüm bilgi ve belgeleri içerecek şekilde hazırlanacak ihale işlem dosyası; bir asıl ve onaylı suret dosya halinde düzenlenerek ön mali kontrole tabi tutulmak üzere bir yazı ekinde Strateji Geliştirme Daire Başkanlığına gönderilecektir. Yapılacak kontrol sonucunda; verilecek uygun görüşe istinaden mal ve hizmet alımı gerçekleştirilecektir.\n(6) Yukarıda belirtilen (a), (b) ve (c) bentlerine göre yapılacak giderlerin gerçekleştirilmesi için, düzenlenecek ödeme emri belgesi ve eki belgeler üzerinde kontrol yapılır, ödeme emri belgesi üzerine “kontrol edilmiş ve uygun görülmüştür” şerhi düşülerek gerçekleştirme görevlisi tarafından imzalanır.\n(7) Düzenlenen ödeme emri belgesi ve ekleri blokeden düşülerek kesin gidere dönüştürülmek üzere Bütçe ve Performans Şube Müdürlüğüne teslim edilir. Ödenek kontrolünden sonra, 5018 sayılı Kanunun 61 nci maddesinde belirtilen kontroller için ödeme yapmak üzere ödeme emri belgesi ve ekleri, Muhasebe Kesin Hesap ve Raporlama Şube Müdürlüğüne gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön Mali Kontrole Tabi Mali Karar ve İşlemler",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Taahhüt evrakı ve sözleşme tasarıları Harcama birimlerinin ihale kanunlarına tâbi harcamayı gerektirecek taahhüt evrakı ve sözleşme tasarılarından; mal ve hizmet alımları için tutarı 700.000 TL’yi, yapım işleri için ise tutarı 1.300.000 TL’yi aşanlar kontrole tâbidir. Bu tutarlara katma değer vergisi dahil değildir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu nedenle; harcama yetkilisi tarafından verilecek ihale onay belgesi üzerine alınacak mal, hizmet ve yapım işi ile ilgili onaylanan ihale kararına istinaden sözleşme yapılmadan önce kontrole tâbi taahhüt evrakı ve sözleşme tasarıları, bunlara ilişkin tüm bilgi ve belgeleri içerecek şekilde ve dizi pusulası yapılarak oluşturulacak ihale işlem dosyası; bir asıl dosya ile onaylı suretlerini ihtiva eden bir suret dosya halinde düzenlenerek ön mali kontrole tabi tutulmak üzere harcama yetkilisi tarafından bir yazı ekinde Strateji Geliştirme Daire Başkanlığına gönderilir. Suret dosyadaki belgeler harcama birim kaşesi ile tasdik edildikten sonra, düzenleyen tarafından imzalanacak ve her sayfaya bir sıra numarası verilecektir. İlanın aslı harcama biriminde muhafaza edilecek, ilan metninin yayımlanma tarihi ve sayısını da gösteren onaylı bir örneği ise asıl ve suret dosyalara konulacaktır. Yabancı dildeki şartname, ilan ve teklifler ile diğer belgelerin aslına uygunluğu onaylanmış Türkçe metinleri de ihale işlem dosyalarına konulacaktır. 4734 sayılı Kamu İhale Kanunun 5 inci maddesi gereğince, ödeneği bulunmayan işler için ihaleye çıkılması mümkün olmadığından, harcama yetkililerinin ihale onay belgesi ve harcama talimatı verirken 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunun ödenek üstü harcamayı düzenleyen 70 inci maddesini göz önünde bulundurmaları gerekmektedir. Harcama birimlerinin ihale şartnamelerinde, ilanlarında ve sözleşme tasarılarında, 4734 Kamu İhale Kanunu ve 4735 sayılı Kamu İhale Sözleşmeleri Kanunun hükümleri çerçevesinde bulunması zorunlu hususlara açıkça yer vermeleri gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Taahhüt evrakı ve sözleşme tasarıları, en geç on işgünü içinde Strateji Geliştirme Daire Başkanlığı’nca kontrol edilerek düzenlenen görüş yazısı, ihale işlem dosyasının aslı ile birlikte ilgili harcama yetkilisine gönderilir.",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Devlet Malzeme Ofisinden Yapılacak Alımlar 4734 sayılı Kanunun 3 üncü maddesinin (e ) bendi ile bu kanun kapsamındaki kuruluşların, Devlet Malzeme Ofisi Genel Müdürlüğünün ana statüsünde yer alan mal ve malzemeler ile ilgili olarak anılan Genel Müdürlükten yapacakları alımlar söz konusu kanun hükümlerinden istisna tutulmuştur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "1 (1) ( 06-01-2017 tarihinde üst yönetici onayı ile rakamlar güncellenmiştir.) 5 Harcama birimlerince; Devlet Malzeme Ofisi tarafından her yıl yayımlanan “Malzeme Listesi”nde yer alan mal ve malzemelerden her bir alımda tutarı KDV hariç 750.000.- TL’yi aşanlar için onay alındıktan sonra (Devlet Malzeme Ofisine sipariş verilmeden önce) bütçe tertipleri itibariyle yapılacak ihtiyaç listesi ve onay belgesini de kapsayan bilgi ve belgeler Strateji Geliştirme Daire Başkanlığına, bir asıl ve onaylı suret olarak gönderilecektir. Yapılacak kontrol sonucunda; verilecek uygun görüşe istinaden mal ve malzemeler adı geçen Genel Müdürlükten temin edilebilecektir.",
+     "bentler": [
+      {
+       "bent_no": "c",
+       "metin": "Bilimsel Araştırma-Geliştirme Projeleri 4734 sayılı Kanunun 3 üncü maddesinin (f) bendi uyarınca yürütülen ve desteklenen araştırma-geliştirme projeleri için gerekli mal ve hizmet alımlarında; 01.12.2003 tarih ve 2003/6554 sayılı Bakanlar Kurulu Kararı ile belirlenen esaslar dikkate alınacaktır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu esaslara göre yapılacak mal ve hizmet alımlarında tutarı KDV hariç 900.000 TL’yi aşanlar için harcama yetkilisi tarafından verilecek ihale onay belgesi üzerine sözleşme yapılmadan önce; tüm bilgi ve belgeleri içerecek şekilde hazırlanacak ihale işlem dosyası; bir asıl ve onaylı suret dosya halinde düzenlenerek ön mali kontrole tabi tutulmak üzere bir yazı ekinde Strateji Geliştirme Daire Başkanlığına gönderilecektir. Yapılacak kontrol sonucunda; verilecek uygun görüşe istinaden mal ve hizmet alımı gerçekleştirilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yukarıda belirtilen (a), (b) ve (c) bentlerine göre yapılacak giderlerin gerçekleştirilmesi için, düzenlenecek ödeme emri belgesi ve eki belgeler üzerinde kontrol yapılır, ödeme emri belgesi üzerine “kontrol edilmiş ve uygun görülmüştür” şerhi düşülerek gerçekleştirme görevlisi tarafından imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Düzenlenen ödeme emri belgesi ve ekleri blokeden düşülerek kesin gidere dönüştürülmek üzere Bütçe ve Performans Şube Müdürlüğüne teslim edilir. Ödenek kontrolünden sonra, 5018 sayılı Kanunun 61 nci maddesinde belirtilen kontroller için ödeme yapmak üzere ödeme emri belgesi ve ekleri, Muhasebe Kesin Hesap ve Raporlama Şube Müdürlüğüne gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Daire Başkanlığı’nın",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Ödenek Aktarma İşlemleri",
+   "tam_metin": "(1) Ödenek aktarma işlemleri: -5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 20. ve 21. maddesi, -Yılı Bütçe Kanunu, -Yılı Bütçe Uygulama Tebliğleri dikkate alınarak yapılır.\n(2) 2 06-01-2017 tarihinde Üst Yönetici onayı ile rakamlar güncellenmiştir.\n(3) 3 06-01-2017 tarihinde Üst Yönetici onayı ile rakamlar güncellenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ödenek aktarma işlemleri: -5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 20. ve 21. maddesi, -Yılı Bütçe Kanunu, -Yılı Bütçe Uygulama Tebliğleri dikkate alınarak yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2 06-01-2017 tarihinde Üst Yönetici onayı ile rakamlar güncellenmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "3 06-01-2017 tarihinde Üst Yönetici onayı ile rakamlar güncellenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Daire Başkanlığı’nın",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Kadro Dağılım Cetvelleri",
+   "tam_metin": "(1) “Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesi (Kararname numarası:2)”.\na) 657 sayılı Kanuna tabi memur kadroları ekli (I) sayılı cetvelde,\nb) Öğretim elemanı kadroları (III) sayılı cetvelde,\nc) Sözleşmeli personel pozisyonları (IV) sayılı cetvelde,\nd) İşçi kadroları (V) sayılı cetvelde yer almaktadır.\n(2) Yukarıdaki cetvellere göre yapılan kadro dağılımı, Devlet Personel Başkanlığı tarafından incelenerek onaylanıp, Kuruma bildirilir. Dağılım cetvelleri Kurumca onaylandığı tarihten itibaren geçerli olmak üzere kullanılır.\n(3) Cumhurbaşkanlığı Kararnamesine eklenen (III) sayılı (Öğretim elemanı kadroları cetveli) cetveldeki kadroların, eklendikleri tarihten itibaren bir ay içinde derece, unvan ve adet itibariyle, bir üniversite içinde ilgili anabilim dalları arasında dağılımı, yükseköğretim kurumlarının görüşü alınarak Yükseköğretim Kurulu tarafından yapılır. Bu dağılım Devlet Personel Başkanlığına bildirilir. Bu dağılımda sonradan yapılacak değişiklikler de aynı usule tabidir.\n(4) İhdas edilen veya değiştirilen kadrolar, bunlara ilişkin dağılım cetvelleri ilgili kurumlarca onaylandığı tarihten itibaren geçerli olmak üzere kullanılır.\n(5) Üst kademe kamu yöneticilerinin atanmasında, “Üst Kademe Kamu Yöneticileri İle Kamu Kurum Ve Kuruluşlarında Atama Usüllerine Dair Cumhurbaşkanlığı Kararnamesi(Kararname numarası:3)” uygulanmaktadır.\n(6) Kadro dağılım cetvelleri en geç beş iş günü içinde kontrol edilir ve ödemeler bu onaylı kadro cetvellerine göre yapılır. Bu cetvellerde yapılacak değişiklikler de aynı şekilde kontrol edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "“Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesi (Kararname numarası:2)”.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "657 sayılı Kanuna tabi memur kadroları ekli (I) sayılı cetvelde,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğretim elemanı kadroları (III) sayılı cetvelde,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sözleşmeli personel pozisyonları (IV) sayılı cetvelde,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşçi kadroları (V) sayılı cetvelde yer almaktadır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yukarıdaki cetvellere göre yapılan kadro dağılımı, Devlet Personel Başkanlığı tarafından incelenerek onaylanıp, Kuruma bildirilir. Dağılım cetvelleri Kurumca onaylandığı tarihten itibaren geçerli olmak üzere kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Cumhurbaşkanlığı Kararnamesine eklenen (III) sayılı (Öğretim elemanı kadroları cetveli) cetveldeki kadroların, eklendikleri tarihten itibaren bir ay içinde derece, unvan ve adet itibariyle, bir üniversite içinde ilgili anabilim dalları arasında dağılımı, yükseköğretim kurumlarının görüşü alınarak Yükseköğretim Kurulu tarafından yapılır. Bu dağılım Devlet Personel Başkanlığına bildirilir. Bu dağılımda sonradan yapılacak değişiklikler de aynı usule tabidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İhdas edilen veya değiştirilen kadrolar, bunlara ilişkin dağılım cetvelleri ilgili kurumlarca onaylandığı tarihten itibaren geçerli olmak üzere kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Üst kademe kamu yöneticilerinin atanmasında, “Üst Kademe Kamu Yöneticileri İle Kamu Kurum Ve Kuruluşlarında Atama Usüllerine Dair Cumhurbaşkanlığı Kararnamesi(Kararname numarası:3)” uygulanmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kadro dağılım cetvelleri en geç beş iş günü içinde kontrol edilir ve ödemeler bu onaylı kadro cetvellerine göre yapılır. Bu cetvellerde yapılacak değişiklikler de aynı şekilde kontrol edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Daire Başkanlığı’nın",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Seyahat Kartı Listeleri",
+   "tam_metin": "(1) 6245 sayılı Harcırah Kanununun 48 inci maddesi uyarınca İçişleri, Hazine ve Maliye, Ulaştırma ve Alt Yapı Bakanlıkları tarafından müştereken belirlenen esaslar çerçevesinde; seyahat kartı verilecek personel listesi Hazine ve Maliye Bakanlığı tarafından her yıl yapılan düzenlemeyi müteakip, harcama birimlerinin teklifleri Strateji Geliştirme Daire Başkanlığı’na gönderilir. Yapılan düzenlemelere uygunluk ve bütçe ödeneğinin yeterliliği yönünden en geç üç işgünü içinde kontrol edilir. Uygun görülmeyen talepler gerekçeli bir yazıyla ilgili birime gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "6245 sayılı Harcırah Kanununun 48 inci maddesi uyarınca İçişleri, Hazine ve Maliye, Ulaştırma ve Alt Yapı Bakanlıkları tarafından müştereken belirlenen esaslar çerçevesinde; seyahat kartı verilecek personel listesi Hazine ve Maliye Bakanlığı tarafından her yıl yapılan düzenlemeyi müteakip, harcama birimlerinin teklifleri Strateji Geliştirme Daire Başkanlığı’na gönderilir. Yapılan düzenlemelere uygunluk ve bütçe ödeneğinin yeterliliği yönünden en geç üç işgünü içinde kontrol edilir. Uygun görülmeyen talepler gerekçeli bir yazıyla ilgili birime gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Daire Başkanlığı’nın",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Geçici işçi pozisyonları",
+   "tam_metin": "(1) Harcama birimlerinde çalıştırılacak geçici işçi pozisyon (adam/ay) sayılarını aylar ve birimler itibariyle gösteren dağılım cetvelleri; Hazine ve Maliye Bakanlığı vizesini müteakip ön mali kontrole tabi tutulmak üzere Strateji Geliştirme Daire Başkanlığı’na gönderilir.\n(2) Geçici işçi pozisyonları Daire Başkanlığı’nca en geç beş işgünü içinde kontrol edilir. Kontrol sonucunda uygun görülmeyen cetveller gerekçeli bir yazıyla ilgili birime gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Harcama birimlerinde çalıştırılacak geçici işçi pozisyon (adam/ay) sayılarını aylar ve birimler itibariyle gösteren dağılım cetvelleri; Hazine ve Maliye Bakanlığı vizesini müteakip ön mali kontrole tabi tutulmak üzere Strateji Geliştirme Daire Başkanlığı’na gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Geçici işçi pozisyonları Daire Başkanlığı’nca en geç beş işgünü içinde kontrol edilir. Kontrol sonucunda uygun görülmeyen cetveller gerekçeli bir yazıyla ilgili birime gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Daire Başkanlığı’nın",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yan ödeme cetvelleri",
+   "tam_metin": "(1) 657 sayılı Devlet Memurları Kanunun 152 nci maddesine dayanılarak yürürlüğe konulan Cumhurbaşkanınca belirlenen zam ve tazminat ödemesi yapılacak personelin kadro veya görev unvanları, sınıfları, dereceleri, sayıları ve hizmet yerleri ile bunlara uygun olarak ödenecek zam ve tazminatın miktarlarını gösteren ve serbest kadro üzerinden hazırlanan cetvel ile bunların birimler itibarıyla dağılımını gösteren cetveller Personel Daire Başkanlığınca ön mali kontrole tabi tutulmak üzere Strateji Geliştirme Daire Başkanlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "657 sayılı Devlet Memurları Kanunun 152 nci maddesine dayanılarak yürürlüğe konulan Cumhurbaşkanınca belirlenen zam ve tazminat ödemesi yapılacak personelin kadro veya görev unvanları, sınıfları, dereceleri, sayıları ve hizmet yerleri ile bunlara uygun olarak ödenecek zam ve tazminatın miktarlarını gösteren ve serbest kadro üzerinden hazırlanan cetvel ile bunların birimler itibarıyla dağılımını gösteren cetveller Personel Daire Başkanlığınca ön mali kontrole tabi tutulmak üzere Strateji Geliştirme Daire Başkanlığına gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Daire Başkanlığı’nın",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Sözleşmeli personel sayı ve sözleşmeleri",
+   "tam_metin": "(1) Sözleşmeli personel işlemleri, “Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesi”nde yer alan (No:2) “Sürekli işçi kadroları ve sözleşmeli personel pozisyonları” başlıklı 8. Maddenin 2. fıkrasına göre yerine getirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sözleşmeli personel işlemleri, “Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesi”nde yer alan (No:2) “Sürekli işçi kadroları ve sözleşmeli personel pozisyonları” başlıklı 8. Maddenin 2. fıkrasına göre yerine getirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ön Mali Kontrole İlişkin Diğer Belgeler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Gönderilecek Bilgi ve Belgeler",
+   "tam_metin": "(1) Ön mali kontrol için Strateji Geliştirme Daire Başkanlığına gönderilecek taahhüt dosyalarında aranacak bilgi ve belgeler (Ek:1)’de, kontrole tabi tutulacak işler ile parasal limitler (Ek:2)’de belirtilmiştir.\n(2) Ön mali kontrol limitlerinin altında kalmak için yasal düzenlemelere aykırı olarak işlemlerin kısımlara bölünerek ihale edilmemesi esastır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön mali kontrol için Strateji Geliştirme Daire Başkanlığına gönderilecek taahhüt dosyalarında aranacak bilgi ve belgeler (Ek:1)’de, kontrole tabi tutulacak işler ile parasal limitler (Ek:2)’de belirtilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ön mali kontrol limitlerinin altında kalmak için yasal düzenlemelere aykırı olarak işlemlerin kısımlara bölünerek ihale edilmemesi esastır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ön Mali Kontrole İlişkin Diğer Belgeler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Ertesi Yıla Geçen Yüklenmeler",
+   "tam_metin": "(1) Ertesi yıla geçen yüklenme “5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu”nun 27 nci maddesinde sayılan ve idareyi ilgilendiren “yiyecek, yakacak, akaryakıt, temini ve korunması güç olan ilaç, aşı serum ve tıbbi sarf malzemaleri süreli yayın alımı, taşıma, ve taşıtların mali sorumluluk sigortası, Makine –teçhizat , bilgisayar ve haberleşme sistemlerinin bakım işleri; her türlü onarım işleri ile elektronik bilgi erişim hizmetleri” gibi iş ve hizmetler için; her iş itibari ile harcama birimlerinin bütçelerinde öngörülen ödeneklerin yüzde ellisini, izleyen yılın Haziran ayını geçmemek ve yüklenme süresi on iki ayı aşmamak üzere, önceden üst yöneticinin onayı alınarak ertesi yıla geçen yüklenmelere girişilebilir.\n(2) 4734 sayılı kanunun değişik 62 nci maddesinin (b) bendi ile ( 4964 sayılı Kanun değişik 38 maddesi) , ertesi mali yılda gerçekleştirilecek süreklilik arz eden mal ve hizmet alımları için bir önceki mali yıl sona ermeden ihaleye çıkılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ertesi yıla geçen yüklenme “5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu”nun 27 nci maddesinde sayılan ve idareyi ilgilendiren “yiyecek, yakacak, akaryakıt, temini ve korunması güç olan ilaç, aşı serum ve tıbbi sarf malzemaleri süreli yayın alımı, taşıma, ve taşıtların mali sorumluluk sigortası, Makine –teçhizat , bilgisayar ve haberleşme sistemlerinin bakım işleri; her türlü onarım işleri ile elektronik bilgi erişim hizmetleri” gibi iş ve hizmetler için; her iş itibari ile harcama birimlerinin bütçelerinde öngörülen ödeneklerin yüzde ellisini, izleyen yılın Haziran ayını geçmemek ve yüklenme süresi on iki ayı aşmamak üzere, önceden üst yöneticinin onayı alınarak ertesi yıla geçen yüklenmelere girişilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "4734 sayılı kanunun değişik 62 nci maddesinin (b) bendi ile ( 4964 sayılı Kanun değişik 38 maddesi) , ertesi mali yılda gerçekleştirilecek süreklilik arz eden mal ve hizmet alımları için bir önceki mali yıl sona ermeden ihaleye çıkılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ön Mali Kontrole İlişkin Diğer Belgeler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Gelecek Yıllara Yaygın Yüklenmeler",
+   "tam_metin": "(1) 703 Sayılı KHK’nın 213 üncü maddesindeki düzenlemeye uygun şekilde Cumhurbaşkanlığının onayıyla 5018 sayılı Kanunun 28 inci maddesi kapsamındaki işler için, süresi üç yılı geçmemek üzere üst yöneticinin onayı ile gelecek yıllara yaygın yüklenmeye girişilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "703 Sayılı KHK’nın 213 üncü maddesindeki düzenlemeye uygun şekilde Cumhurbaşkanlığının onayıyla 5018 sayılı Kanunun 28 inci maddesi kapsamındaki işler için, süresi üç yılı geçmemek üzere üst yöneticinin onayı ile gelecek yıllara yaygın yüklenmeye girişilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ön Mali Kontrole İlişkin Diğer Belgeler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Uygun görüş verilmeyen mali karar ve işlemler",
+   "tam_metin": "(1) Ön mali kontrol sonucunda uygun görüş verilmediği halde harcama yetkilileri tarafından gerçekleştirilen işlemlerin Strateji Geliştirme Daire Başkanlığınca kayıtları tutulur ve aylık dönemler itibariyle üst yöneticiye bildirilir. Söz konusu kayıtlar iç ve dış denetim sırasında denetçilere de sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön mali kontrol sonucunda uygun görüş verilmediği halde harcama yetkilileri tarafından gerçekleştirilen işlemlerin Strateji Geliştirme Daire Başkanlığınca kayıtları tutulur ve aylık dönemler itibariyle üst yöneticiye bildirilir. Söz konusu kayıtlar iç ve dış denetim sırasında denetçilere de sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m22",
+   "bolum": "BEŞİNCİ BÖLÜM - Ön Mali Kontrole Tabi Olup Uygun Görüş Verilmesi Gerekmeyen Mali",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Karar ve İşlemler",
+   "tam_metin": "(1) Ön Mali Kontrole Tabi Limit Altı İşlemler\na) Personel giderleri,\nb) Tedavi ve cenaze giderleri,\nc) Yolluklar, (Tedavi Yolluğu dahil) d)Görev giderleri (Mahkeme Harç ve Giderleri, İlama Bağlı Borçlar, Ödenecek Vergi, Resim, Harçlar ve Benzeri Giderler, Kültür Varlıkları Alımı ve Korunması Giderleri (TACDAM), İşletme Ruhsatı Ödemeleri ve Benzeri Giderler) e)Tarifeye bağlı ödemeler ( İlan giderleri, Sigorta giderleri vb.)\nf) Kurs ve toplantılara katılım giderleri,\ng) Telif ve tercüme ücretleri,\nh) Avukatlık hizmet bedelleri,\nı) Öğrenci bursları ve harçlıkları,\ni) Kısmi zamanlı öğrenci ücretleri,\nj) Cari transfer ödemeleri,\nk) Ulaştırma ve haberleşme giderleri,\nl) Elektrik, su, doğalgaz ve benzeri tüketim giderleri,\nm) İlama bağlı borçlar,\nn) Proje yarışma ödülleri ile proje teşvik ve destekleme giderleri,\no) 4734 sayılı Kanuna göre ihale edilen ve mal ve hizmet alımları için tutarı 700.000 TL’yi, yapım işleri için ise tutarı 1.300.000 TL’yi aşmayan giderler,\nö) Döner sermayeden yapılacak alımlar,\np) Temsil ve Tanıtma giderleri,\nr) Yukarıda sayılan harcamalara ilişkin avans veya kredi suretiyle yapılacak ön ödemeler.\n(2) Ancak bu harcamalar ödeme aşamasında mali yönden Strateji Geliştirme Daire Başkanlığınca 5018 sayılı kanunun 57, 58, 60 ve 61 nci maddesinde sayılan kontrollere tabi tutulacaktır.\n(3) Yukarıda sayılan giderlerin bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı harcama ve finansman programı, merkezi yönetim bütçe kanunu ve diğer mali mevzuat hükümlerine uygunluk yönlerinden harcama biriminde süreç kontrolü yapılır. Süreç kontrolünde, her bir işlem daha önceki işlemlerin kontrolünü içerecek şekilde tasarlanır ve uygulanır.\n(4) Harcama birimlerinde mali işlemlerin yürütülmesinde görev alanlar, yapacakları işlemden önceki işlemleri de kontrol ederler. Kontrol için gerekli tedbirler gerçekleştirme görevlileri tarafından alınarak, birimi ile ilgili mali karar ve işlemler kaynakların etkili, ekonomik ve verimli şekilde kullanılması açısından da kontrol edilir. Bu hususlar harcama yetkilisi tarafından gözetilir.\n(5) Bu harcamalara ilişkin olarak düzenlenecek ödeme emri belgesi, üzerine “kontrol edilmiş ve uygun görülmüştür” şerhi düşülerek gerçekleştirme görevlisi tarafından imzalanacak ve harcama yetkilisinin imzasını müteakiben bütçe tertibi ve ayrıntılı finansman programına uygunluğu yönünden kontrol edilmek ve ödeme emrinin onaylanması için Strateji Geliştirme Daire Başkanlığına gönderilecektir.\n(6) Muhasebe yetkilileri, 5018 sayılı Kanununun 34 üncü maddesinin birinci fıkrasındaki ödemeye ilişkin hükümler ile anılan kanunun 61 inci maddesinin üçüncü fıkrasında belirtilen ödemeye ilişkin kontrol yükümlülüklerinden dolayı sorumludur. Muhasebe yetkililerinin 5018 sayılı Kanuna göre yapacakları kontrollere ilişkin sorumlulukları, görevleri gereği incelemeleri gereken belgelerle sınırlı bulunmaktadır.\n(7) Bu nedenle; mali yönden sorumluluk esas itibari ile gerçekleştirme görevlileri ve harcama yetkililerine ait olacağından, giderlerin gerçekleştirilmesinde görevli olanların gereken hassasiyeti göstermeleri önemli görülmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön Mali Kontrole Tabi Limit Altı İşlemler",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Personel giderleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tedavi ve cenaze giderleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yolluklar, (Tedavi Yolluğu dahil) d)Görev giderleri (Mahkeme Harç ve Giderleri, İlama Bağlı Borçlar, Ödenecek Vergi, Resim, Harçlar ve Benzeri Giderler, Kültür Varlıkları Alımı ve Korunması Giderleri (TACDAM), İşletme Ruhsatı Ödemeleri ve Benzeri Giderler) e)Tarifeye bağlı ödemeler ( İlan giderleri, Sigorta giderleri vb.)"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kurs ve toplantılara katılım giderleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Telif ve tercüme ücretleri,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Avukatlık hizmet bedelleri,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Öğrenci bursları ve harçlıkları,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Kısmi zamanlı öğrenci ücretleri,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Cari transfer ödemeleri,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Ulaştırma ve haberleşme giderleri,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Elektrik, su, doğalgaz ve benzeri tüketim giderleri,"
+      },
+      {
+       "bent_no": "m",
+       "metin": "İlama bağlı borçlar,"
+      },
+      {
+       "bent_no": "n",
+       "metin": "Proje yarışma ödülleri ile proje teşvik ve destekleme giderleri,"
+      },
+      {
+       "bent_no": "o",
+       "metin": "4734 sayılı Kanuna göre ihale edilen ve mal ve hizmet alımları için tutarı 700.000 TL’yi, yapım işleri için ise tutarı 1.300.000 TL’yi aşmayan giderler,"
+      },
+      {
+       "bent_no": "ö",
+       "metin": "Döner sermayeden yapılacak alımlar,"
+      },
+      {
+       "bent_no": "p",
+       "metin": "Temsil ve Tanıtma giderleri,"
+      },
+      {
+       "bent_no": "r",
+       "metin": "Yukarıda sayılan harcamalara ilişkin avans veya kredi suretiyle yapılacak ön ödemeler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ancak bu harcamalar ödeme aşamasında mali yönden Strateji Geliştirme Daire Başkanlığınca 5018 sayılı kanunun 57, 58, 60 ve 61 nci maddesinde sayılan kontrollere tabi tutulacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yukarıda sayılan giderlerin bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı harcama ve finansman programı, merkezi yönetim bütçe kanunu ve diğer mali mevzuat hükümlerine uygunluk yönlerinden harcama biriminde süreç kontrolü yapılır. Süreç kontrolünde, her bir işlem daha önceki işlemlerin kontrolünü içerecek şekilde tasarlanır ve uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Harcama birimlerinde mali işlemlerin yürütülmesinde görev alanlar, yapacakları işlemden önceki işlemleri de kontrol ederler. Kontrol için gerekli tedbirler gerçekleştirme görevlileri tarafından alınarak, birimi ile ilgili mali karar ve işlemler kaynakların etkili, ekonomik ve verimli şekilde kullanılması açısından da kontrol edilir. Bu hususlar harcama yetkilisi tarafından gözetilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu harcamalara ilişkin olarak düzenlenecek ödeme emri belgesi, üzerine “kontrol edilmiş ve uygun görülmüştür” şerhi düşülerek gerçekleştirme görevlisi tarafından imzalanacak ve harcama yetkilisinin imzasını müteakiben bütçe tertibi ve ayrıntılı finansman programına uygunluğu yönünden kontrol edilmek ve ödeme emrinin onaylanması için Strateji Geliştirme Daire Başkanlığına gönderilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Muhasebe yetkilileri, 5018 sayılı Kanununun 34 üncü maddesinin birinci fıkrasındaki ödemeye ilişkin hükümler ile anılan kanunun 61 inci maddesinin üçüncü fıkrasında belirtilen ödemeye ilişkin kontrol yükümlülüklerinden dolayı sorumludur. Muhasebe yetkililerinin 5018 sayılı Kanuna göre yapacakları kontrollere ilişkin sorumlulukları, görevleri gereği incelemeleri gereken belgelerle sınırlı bulunmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Bu nedenle; mali yönden sorumluluk esas itibari ile gerçekleştirme görevlileri ve harcama yetkililerine ait olacağından, giderlerin gerçekleştirilmesinde görevli olanların gereken hassasiyeti göstermeleri önemli görülmektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m23",
+   "bolum": "BEŞİNCİ BÖLÜM - Ön Mali Kontrole Tabi Olup Uygun Görüş Verilmesi Gerekmeyen Mali",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Tereddütlerin giderilmesi",
+   "tam_metin": "(1) Bu Yönergenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye idare yetkilidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye idare yetkilidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m24",
+   "bolum": "BEŞİNCİ BÖLÜM - Ön Mali Kontrole Tabi Olup Uygun Görüş Verilmesi Gerekmeyen Mali",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge ………….. tarihinden geçerli olmak üzere üst yöneticinin onayını müteakip yürürlüğe girer ve yeni bir düzenleme yapılıncaya kadar yürürlükte kalır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge ………….. tarihinden geçerli olmak üzere üst yöneticinin onayını müteakip yürürlüğe girer ve yeni bir düzenleme yapılıncaya kadar yürürlükte kalır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_m25",
+   "bolum": "BEŞİNCİ BÖLÜM - Ön Mali Kontrole Tabi Olup Uygun Görüş Verilmesi Gerekmeyen Mali",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönergeyi Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeyi Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "Strateji Geliştirme Daire Başkanlığına Ön Mali Kontrole Tabi Tutulmak Üzere",
+   "tam_metin": "Gönderilecek İhale İşlem Dosyasında Bulunması Gereken Dizi Pusulası",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Gönderilecek İhale İşlem Dosyasında Bulunması Gereken Dizi Pusulası",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_on_mali_kontrol_yonergesi_ek2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2",
+   "madde_basligi": "Strateji Geliştirme Daire Başkanlığınca Yapılacak Ön Mali Kontrol İşlemlerinde",
+   "tam_metin": "Esas Alınacak İşler ve Parasal Limitler\n10",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Esas Alınacak İşler ve Parasal Limitler\n10",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

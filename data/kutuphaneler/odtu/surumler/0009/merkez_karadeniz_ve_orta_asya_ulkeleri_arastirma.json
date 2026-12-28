@@ -1,0 +1,334 @@
+{
+ "mevzuat_id": "mevzuat:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma",
+ "ad": "ODTÜ Karadeniz ve Orta Asya Ülkeleri Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Karadeniz ve Orta Asya Ülkeleri Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "1992-07-13",
+ "kaynak_dosya": "017 KARADENİZ VE ORTA ASYA ÜLKELERİ ARAŞTIRMA MERKEZİ YÖNETMELİĞİ (RG 13.07.1992).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönetmelikle 2547 sayılı Kanun’un 2880 sayılı Kanunla değişik 3-j maddesindeki tanıma dayanılarak “Orta Doğu Teknik Üniversitesi Karadeniz ve Orta Asya Ülkeleri Araştırma Merkezi” kurulmuştur. Bu yönetmelikte Orta Doğu Teknik Üniversitesi “ODTÜ”, Karadeniz ve Orta Asya Ülkeleri Araştırma Merkezi “Merkez” olarak anılacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönetmelikle 2547 sayılı Kanun’un 2880 sayılı Kanunla değişik 3-j maddesindeki tanıma dayanılarak “Orta Doğu Teknik Üniversitesi Karadeniz ve Orta Asya Ülkeleri Araştırma Merkezi” kurulmuştur. Bu yönetmelikte Orta Doğu Teknik Üniversitesi “ODTÜ”, Karadeniz ve Orta Asya Ülkeleri Araştırma Merkezi “Merkez” olarak anılacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Merkezin Amacı:\na) Karadeniz ve Orta Asya Ülkelerine yönelik araştırmaları koordine etmek ve yürütmek, bu ülkelerle Türkiye arasında karşılıklı olarak bilimsel, teknik ve sosyal açılardan gelişmelerini sağlayacak ortak çalışmaları özendirmek, organize etmek ve yapmak veya yaptırmak, bilimsel toplantılar düzenlemek, bu kapsamda kamu ve özel kuruluşlara danışmanlık hizmeti vermek,\nb) ODTÜ ile bu ülkelerin üniversiteleri ve diğer bilimsel kuruluşları arasında lisans ve lisansüstü seviyelerde öğrenci ve öğretim elemanı değişimi ile ilgili koordinasyonu ve eğitim faaliyetlerinin örgütlenmesini sağlamak için önerilerde bulunmak,\nc) Söz konusu ülkelerin sosyokültürel, ekonomik ve teknolojik potansiyellerini inceleyerek projeksiyonlarda bulunmak ve elde edilen sonuçları ilgili kuruluşların kullanımına sunmaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin Amacı:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Karadeniz ve Orta Asya Ülkelerine yönelik araştırmaları koordine etmek ve yürütmek, bu ülkelerle Türkiye arasında karşılıklı olarak bilimsel, teknik ve sosyal açılardan gelişmelerini sağlayacak ortak çalışmaları özendirmek, organize etmek ve yapmak veya yaptırmak, bilimsel toplantılar düzenlemek, bu kapsamda kamu ve özel kuruluşlara danışmanlık hizmeti vermek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ ile bu ülkelerin üniversiteleri ve diğer bilimsel kuruluşları arasında lisans ve lisansüstü seviyelerde öğrenci ve öğretim elemanı değişimi ile ilgili koordinasyonu ve eğitim faaliyetlerinin örgütlenmesini sağlamak için önerilerde bulunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Söz konusu ülkelerin sosyokültürel, ekonomik ve teknolojik potansiyellerini inceleyerek projeksiyonlarda bulunmak ve elde edilen sonuçları ilgili kuruluşların kullanımına sunmaktır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Çalışma Alanı",
+   "tam_metin": "(1) Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yapar.\na) Bölgeye yönelik disiplinlerarası nitelikteki araştırmaları koordine etmek ve yürütmek,\nb) Bölge ile ilgili yayın yapmak ve bölge hakkındaki yayınları üniversite bünyesinde bulundurarak kullanıma uygun hale getirmek,\nc) Bu ülkelerdeki üniversite ve araştırma kuruluşları ile işbirliği yapmak,\nd) Yurt içinde bu ülkelere yönelik bilgi edinmek isteyen kuruluşlara danışmanlık sağlamak,\ne) Amacına uygun konularda Sürekli Eğitim Merkezi (SEM) ile işbirliği yaparak eğitim programları yürütmek,\nf) Ülkemiz ile bu ülkeler arasındaki işbirliğini geliştirmek üzere konferans, kongre, sempozyum vb. düzenlemek,\ng) Söz konusu ülkeler ile işbirliği çerçevesinde öğrenci değişim programları düzenlemek, öğrenciler için staj olanakları sağlamak,\nh) Amacı doğrultusunda ulusal ve uluslararası kuruluşlarla işbirliği yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yapar.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bölgeye yönelik disiplinlerarası nitelikteki araştırmaları koordine etmek ve yürütmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bölge ile ilgili yayın yapmak ve bölge hakkındaki yayınları üniversite bünyesinde bulundurarak kullanıma uygun hale getirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bu ülkelerdeki üniversite ve araştırma kuruluşları ile işbirliği yapmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yurt içinde bu ülkelere yönelik bilgi edinmek isteyen kuruluşlara danışmanlık sağlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Amacına uygun konularda Sürekli Eğitim Merkezi (SEM) ile işbirliği yaparak eğitim programları yürütmek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Ülkemiz ile bu ülkeler arasındaki işbirliğini geliştirmek üzere konferans, kongre, sempozyum vb. düzenlemek,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Söz konusu ülkeler ile işbirliği çerçevesinde öğrenci değişim programları düzenlemek, öğrenciler için staj olanakları sağlamak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Amacı doğrultusunda ulusal ve uluslararası kuruluşlarla işbirliği yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Örgütlenme ve Yönetim",
+   "tam_metin": "(1) Merkezin organları şunlardır:\na) Başkan\nb) Yönetim Kurulu\nc) Danışma Kurulu\nd) Proje Grupları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başkan"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Proje Grupları"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başkan",
+   "tam_metin": "(1) Başkan Rektör tarafından üniversite öğretim elemanları arasından üç yıl için atanır. Süresi sona eren başkan tekrar görevlendirilebilir.\n(2) Başkan, Yönetim Kurulu üyeleri arasından en çok iki öğretim elemanını Başkan Yardımcısı seçer.\n(3) Başkan görevi başında olmadığı zaman yardımcılarından birini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir başkan görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başkan Rektör tarafından üniversite öğretim elemanları arasından üç yıl için atanır. Süresi sona eren başkan tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başkan, Yönetim Kurulu üyeleri arasından en çok iki öğretim elemanını Başkan Yardımcısı seçer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başkan görevi başında olmadığı zaman yardımcılarından birini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir başkan görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Başkanın Görevleri",
+   "tam_metin": "(1) Başkanın görevleri şunlardır:\na) Yönetim ve Danışma Kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek,\nb) Merkezin, Merkeze bağlı proje gruplarının ve idari personelin düzenli ve etkin çalışmasını sağlamak,\nc) Her faaliyet dönemi sonunda, Merkezin yıllık çalışma raporunu, bir sonraki yılın çalışma programı taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başkanın görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim ve Danışma Kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkezin, Merkeze bağlı proje gruplarının ve idari personelin düzenli ve etkin çalışmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Her faaliyet dönemi sonunda, Merkezin yıllık çalışma raporunu, bir sonraki yılın çalışma programı taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yönetim Kurulunun Oluşumu",
+   "tam_metin": "(1) (Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Başkan ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan, tüm Fakülte Dekanları ve Enstitü Müdürleri tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.\n(2) Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Başkan ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan, tüm Fakülte Dekanları ve Enstitü Müdürleri tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yönetim Kurulunun Görevleri",
+   "tam_metin": "(1) Yönetim Kurulu, Başkanın çağrısı üzerine en az ayda bir defa üyelerin salt çoğunluğu ile toplanır. Yönetim Kurulu’nun görevleri şunlardır:\na) Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,\nb) Proje gruplarının kuruluş ve çalışma ilkelerini belirleyen yönergeler hazırlamak\nc) ODTÜ’de disiplinlerarası işbirliğini gerektiren çalışmaların yürütülmesini sağlamak amacıyla protokoller düzenlemek,\nd) Başkanın hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kuruluna sunmak,\ne) Başkan ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,\nf) Yurtiçi ve yurtdışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak,\ng) Merkezin bütçe önerisini hazırlamak Başkan tarafından hazırlanan bütçe önerisini incelemek ve onaylamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Başkanın çağrısı üzerine en az ayda bir defa üyelerin salt çoğunluğu ile toplanır. Yönetim Kurulu’nun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Proje gruplarının kuruluş ve çalışma ilkelerini belirleyen yönergeler hazırlamak"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ’de disiplinlerarası işbirliğini gerektiren çalışmaların yürütülmesini sağlamak amacıyla protokoller düzenlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Başkanın hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kuruluna sunmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Başkan ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtiçi ve yurtdışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkezin bütçe önerisini hazırlamak Başkan tarafından hazırlanan bütçe önerisini incelemek ve onaylamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Danışma Kurulu ve Görevleri",
+   "tam_metin": "(1) a) Danışma Kurulu, tercihen aşağıdaki kurum ve alanlardan Yönetim Kurulunca önerilen ve Rektör tarafından onaylanan temsilcilerden oluşur. - ODTÜ Rektörü, Fakülte Dekanları ve Merkez bünyesinde yürütülen projelerin koordinatörleri - TÜBİTAK’tan bir temsilci - Türkiye Atom Enerjisi Kurumundan bir temsilci - MPM’den bir temsilci - TÜSİAD’dan bir temsilci - Dışişleri Bakanlığı temsilcisi - DPT’den bir temsilci - TBMM Dış İlişkiler Komisyonu’ndan bir temsilci - Maliye ve Gümrük Bakanlığı’ndan bir temsilci - Milli Eğitim Bakanlığı’ndan bir temsilci - Kültür Bakanlığı’ndan bir temsilci - TÜTAV - Turizm Bakanlığı - Sanayi ve Teknoloji Bakanlığı’ndan bir temsilci - TRT’den bir temsilci - DİE’den bir temsilci - TODAIE’den bir temsilci - Ticaret ve Sanayi Odaları Birliği’nden bir temsilci - YÖK’ten bir temsilci - Bankalar Birliği’nden bir temsilci - Yönetim Kurulunca önerilecek diğer üyeler. - (Ek:RG-26/10/1992-21387) Başbakanlık Hazine ve Dış Ticaret Müsteşarlığı - (Ek:RG-26/10/1992-21387) Türk Standartları Ensitüsü Başkanlığı\nb) Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir. Danışma Kurulu toplantılarında çoğunluk aranmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "a) Danışma Kurulu, tercihen aşağıdaki kurum ve alanlardan Yönetim Kurulunca önerilen ve Rektör tarafından onaylanan temsilcilerden oluşur. - ODTÜ Rektörü, Fakülte Dekanları ve Merkez bünyesinde yürütülen projelerin koordinatörleri - TÜBİTAK’tan bir temsilci - Türkiye Atom Enerjisi Kurumundan bir temsilci - MPM’den bir temsilci - TÜSİAD’dan bir temsilci - Dışişleri Bakanlığı temsilcisi - DPT’den bir temsilci - TBMM Dış İlişkiler Komisyonu’ndan bir temsilci - Maliye ve Gümrük Bakanlığı’ndan bir temsilci - Milli Eğitim Bakanlığı’ndan bir temsilci - Kültür Bakanlığı’ndan bir temsilci - TÜTAV - Turizm Bakanlığı - Sanayi ve Teknoloji Bakanlığı’ndan bir temsilci - TRT’den bir temsilci - DİE’den bir temsilci - TODAIE’den bir temsilci - Ticaret ve Sanayi Odaları Birliği’nden bir temsilci - YÖK’ten bir temsilci - Bankalar Birliği’nden bir temsilci - Yönetim Kurulunca önerilecek diğer üyeler. - (Ek:RG-26/10/1992-21387) Başbakanlık Hazine ve Dış Ticaret Müsteşarlığı - (Ek:RG-26/10/1992-21387) Türk Standartları Ensitüsü Başkanlığı",
+     "bentler": [
+      {
+       "bent_no": "b",
+       "metin": "Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir. Danışma Kurulu toplantılarında çoğunluk aranmaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Proje Grupları",
+   "tam_metin": "(1) Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkan’ın önerisi ve Yönetim Kurulu kararı ile Merkez’in çalışma alanlarında Proje grupları kurulabilir. Proje gruplarının kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkan’ın önerisi ve Yönetim Kurulu kararı ile Merkez’in çalışma alanlarında Proje grupları kurulabilir. Proje gruplarının kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Mali Konular",
+   "tam_metin": "(1) Merkezin gelir ve giderleri Üniversitenin bağlı olduğu mevzuat hükümlerine göre işlem görür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin gelir ve giderleri Üniversitenin bağlı olduğu mevzuat hükümlerine göre işlem görür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "İta Amirliği",
+   "tam_metin": "(1) Merkezin ita amiri Rektördür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin ita amiri Rektördür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_karadeniz_ve_orta_asya_ulkeleri_arastirma_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönetmeliği ODTÜ Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönetmeliği ODTÜ Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

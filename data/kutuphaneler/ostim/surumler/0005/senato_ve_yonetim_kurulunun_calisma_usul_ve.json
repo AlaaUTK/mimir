@@ -1,0 +1,828 @@
+{
+ "mevzuat_id": "mevzuat:senato_ve_yonetim_kurulunun_calisma_usul_ve",
+ "ad": "OSTİM Teknik Üniversitesi Senato ve Yönetim Kurulunun Çalışma Usul ve Esasları",
+ "kisa_ad": "Senato ve Yönetim Kurulunun Çalışma Usul ve Esasları",
+ "madde_prefix": "senato_ve_yonetim_kurulunun_calisma_usul_ve",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "098 SENATO VE YÖNETİM KURULUNUN ÇALIŞMA USUL VE ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu usul ve esasların amacı, OSTİM Teknik Üniversitesi Senatosu ve Üniversite Yönetim Kurulunun çalışma usul ve esaslarını düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esasların amacı, OSTİM Teknik Üniversitesi Senatosu ve Üniversite Yönetim Kurulunun çalışma usul ve esaslarını düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu usul ve esaslar, OSTİM Teknik Üniversitesi Senatosu ve Üniversite Yönetim Kurulunun çalışma usul ve esaslarına dair hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu usul ve esaslar, OSTİM Teknik Üniversitesi Senatosu ve Üniversite Yönetim Kurulunun çalışma usul ve esaslarına dair hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, 2547 sayılı Yükseköğretim Kanunu ve Üniversitelerde Akademik Teşkilat Yönetmeliği, OSTİM Teknik Üniversitesi Ana Yönetmeliğine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, 2547 sayılı Yükseköğretim Kanunu ve Üniversitelerde Akademik Teşkilat Yönetmeliği, OSTİM Teknik Üniversitesi Ana Yönetmeliğine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen;\na) Akademik Birimler: OSTİM Teknik Üniversitesi akademik birimlerini,\nb) Birim Amiri: İdari ve akademik birimlerin amirlerini,\nc) EBYS: Elektronik Belge Yönetim Sistemini,\nç) Genel Sekreterlik: OSTİM Teknik Üniversitesi Genel Sekreterliğini,\nd) İdari Birimler: OSTİM Teknik artın Üniversitesi idari birimlerini,\ne) Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,\nf) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\ng) Senato: OSTİM Teknik Üniversitesi Senatosunu,\nğ) Üniversite: OSTİM Teknik Üniversitesini,\nh) Üniversite Yönetim Kurulu: OSTİM Teknik Üniversitesi Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Akademik Birimler: OSTİM Teknik Üniversitesi akademik birimlerini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Birim Amiri: İdari ve akademik birimlerin amirlerini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "EBYS: Elektronik Belge Yönetim Sistemini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Genel Sekreterlik: OSTİM Teknik Üniversitesi Genel Sekreterliğini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İdari Birimler: OSTİM Teknik artın Üniversitesi idari birimlerini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Senato: OSTİM Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Üniversite Yönetim Kurulu: OSTİM Teknik Üniversitesi Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m5",
+   "bolum": "İKİNCİ BÖLÜM - Senato ve Yönetim Kurulunun Yapısı, İşleyişi ve Görevleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Senatonun ve Yönetim Kurulunun yapısı, işleyişi",
+   "tam_metin": "(1) Senatonun yapısı ve işleyişi aşağıda belirtilmiştir.\na) Rektörün başkanlığında rektör yardımcıları, dekanlar, enstitü, yüksekokul ve meslek yüksekokulu müdürleri ile her fakülteden fakülte kurullarınca üç yıl için seçilecek birer öğretim üyesinden oluşur.\nb) Görev süresi sona eren seçilmiş üyeler yeniden seçilebilir ve seçilmedeki usule uygun olarak görevden alınabilir. Bir üyenin süresi bitmeden herhangi bir nedenle görevinden ayrılması halinde, yeni üye, eski üyenin kalan süresini tamamlamak üzere seçilir.\nc) Senato, her öğretim yılı başında ve sonunda olmak üzere yılda en az iki defa toplanır. Rektör, gerekli gördüğü hallerde Senatoyu toplantıya çağırır.\nç) Rektörün bulunmadığı hallerde Senatoya, Rektör Vekili başkanlık eder. Ancak yapılan oylamalarda vekilin oyu tek oy olarak sayılır.\n(2) Üniversite Yönetim Kurulunun yapısı ve işleyişi aşağıda belirtilmiştir.\na) Üniversite Yönetim Kurulu, Rektörün başkanlığında dekanlar ile üniversiteye bağlı farklı eğitim-öğretim birimlerini ve alanlarını temsil edecek şekilde senato tarafından dört yıl için öğretim üyeleri arasından seçilecek üç profesörden oluşur.\nb) Süresi biten üye tekrar seçilebilir ve seçilmedeki usule uygun olarak görevden alınabilir. Bir üyenin süresi bitmeden herhangi bir nedenle görevinden ayrılması halinde, yeni üye, eski üyenin kalan süresini tamamlamak üzere seçilir.\nc) Rektör, gerek gördüğünde Üniversite Yönetim Kurulunu toplantıya çağırır.\nç) Rektör yardımcıları, oy hakkı olmaksızın, Yönetim Kurulu toplantılarına katılabilirler.\n(3) Öğrencilerle ilgili konuların görüşülmesi sırasında Öğrenci Konseyi başkanı toplantıya katılır. Öğrenci Konseyi başkanının katılamadığı durumlarda, Öğrenci Konseyi başkan yardımcısı veya Öğrenci Konseyi başkanının belirleyeceği bir yönetim kurulu üyesi toplantılara katılır.\n(4) Lüzum görülen hallerde ilgili görevliler veya yetkili uzmanlar, açıklamalarda bulunmak için toplantılara davet edilebilir. Bu suretle davet edilenlerin oy hakları yoktur ve bu görev dolayısıyla öğrendikleri hususların gizliliğine uymakla yükümlüdürler\n(5) Senato ve Üniversite Yönetim Kurulunun raportörü Üniversitenin Genel Sekreteridir.\n(6) Toplantıya Senato/Üniversite Yönetim Kurulu üyeleri, raportör ve görevlendireceği personel ile davet edilenler katılır. Bunun dışında hiç kimse toplantıya alınmaz.\n(7) Senato ve Üniversite Yönetim Kurulunun yapısı Ek-1 çizelgededir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Senatonun yapısı ve işleyişi aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Rektörün başkanlığında rektör yardımcıları, dekanlar, enstitü, yüksekokul ve meslek yüksekokulu müdürleri ile her fakülteden fakülte kurullarınca üç yıl için seçilecek birer öğretim üyesinden oluşur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Görev süresi sona eren seçilmiş üyeler yeniden seçilebilir ve seçilmedeki usule uygun olarak görevden alınabilir. Bir üyenin süresi bitmeden herhangi bir nedenle görevinden ayrılması halinde, yeni üye, eski üyenin kalan süresini tamamlamak üzere seçilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Senato, her öğretim yılı başında ve sonunda olmak üzere yılda en az iki defa toplanır. Rektör, gerekli gördüğü hallerde Senatoyu toplantıya çağırır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektörün bulunmadığı hallerde Senatoya, Rektör Vekili başkanlık eder. Ancak yapılan oylamalarda vekilin oyu tek oy olarak sayılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversite Yönetim Kurulunun yapısı ve işleyişi aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite Yönetim Kurulu, Rektörün başkanlığında dekanlar ile üniversiteye bağlı farklı eğitim-öğretim birimlerini ve alanlarını temsil edecek şekilde senato tarafından dört yıl için öğretim üyeleri arasından seçilecek üç profesörden oluşur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Süresi biten üye tekrar seçilebilir ve seçilmedeki usule uygun olarak görevden alınabilir. Bir üyenin süresi bitmeden herhangi bir nedenle görevinden ayrılması halinde, yeni üye, eski üyenin kalan süresini tamamlamak üzere seçilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör, gerek gördüğünde Üniversite Yönetim Kurulunu toplantıya çağırır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör yardımcıları, oy hakkı olmaksızın, Yönetim Kurulu toplantılarına katılabilirler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencilerle ilgili konuların görüşülmesi sırasında Öğrenci Konseyi başkanı toplantıya katılır. Öğrenci Konseyi başkanının katılamadığı durumlarda, Öğrenci Konseyi başkan yardımcısı veya Öğrenci Konseyi başkanının belirleyeceği bir yönetim kurulu üyesi toplantılara katılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Lüzum görülen hallerde ilgili görevliler veya yetkili uzmanlar, açıklamalarda bulunmak için toplantılara davet edilebilir. Bu suretle davet edilenlerin oy hakları yoktur ve bu görev dolayısıyla öğrendikleri hususların gizliliğine uymakla yükümlüdürler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Senato ve Üniversite Yönetim Kurulunun raportörü Üniversitenin Genel Sekreteridir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Toplantıya Senato/Üniversite Yönetim Kurulu üyeleri, raportör ve görevlendireceği personel ile davet edilenler katılır. Bunun dışında hiç kimse toplantıya alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Senato ve Üniversite Yönetim Kurulunun yapısı Ek-1 çizelgededir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m6",
+   "bolum": "İKİNCİ BÖLÜM - Senato ve Yönetim Kurulunun Yapısı, İşleyişi ve Görevleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Senatonun görevleri",
+   "tam_metin": "(1) Senato, üniversitenin akademik organıdır ve 2547 sayılı Yükseköğretim Kanununun 14’üncü maddesi ile 44’üncü maddesinin (b) fıkrasında sayılan görevleri yapar.\n(2) Üniversitenin eğitim-öğretim, bilimsel araştırma ve yayın faaliyetlerinin esasları hakkında kararlar alır.\n(3) Üniversitenin ön lisans, lisans, lisansüstü eğitim programlarına hangi yöntemle ve hangi sayıda öğrenci alınacağını, burs ve indirimli öğrenci kontenjanları ile bursun ve indirim miktarını belirler ve Mütevelli Heyete sunar.\n(4) Üniversitenin tüm diploma programlarının müfredatları ile Türkiye’nin ulusal yeterlilik veri tabanında yer alacak diğer yeterliliklerin müfredatlarını, çerçevelerini belirler ve Mütevelli Heyete sunar.\n(5) Üniversitenin bütününü ilgilendiren yönetmelik, yönerge, usul ve esaslar ile diğer düzenleme taslaklarını hazırlar ve bu konularda görüş bildirir.\n(6) Üniversitenin yıllık eğitim-öğretim programlarını ve akademik takvimini inceleyerek karara bağlar.\n(7) Üniversitede Türkçe dışında bir yabancı dilin veya Türkçenin kısmen ya da tamamen bir bölüm ya da programda eğitim lisanı olarak kullanılmasına ilişkin olarak Yükseköğretim Kuruluna sunulacak önerileri hazırlar.\n(8) Bir yıl içinde eğitimin yapılacağı dönem sayısı, eğitim-öğretim programlarının örgün ve yaygın eğitim olarak verilme biçimleri ve bileşimleri, eğitim-öğretim programlarının sanayi-üniversite iş birliği konsepti içinde ortaklaşa yürütülmesi ve eğitim-öğretim programlarının içerikleri, süreleri ve diğer şartlarını belirleyerek Mütevelli Heyete sunar.\n(9) Türkiye Yeterlilikler Çerçevesinde ve ulusal yeterlilikler veri tabanında yer alacak yeterlilikler için ulusal düzenlemeler doğrultusunda Üniversite düzeyinde gerekli çalışmaları yaparak Mütevelli Heyete sunar.\n(10) Öğretim üyeliğine ve öğretim üyeliği dışındaki akademik kadrolara atama ve yükseltme koşullarını belirler.\n(11) Fahri akademik unvanlar verilmesi konusunda fakülte kurullarının önerilerini değerlendirerek karar alır.\n(12) Üniversite Yönetim Kuruluna ve Üniversitelerarası Kurula üye seçer.\n(13) Fakülte kurulları ile Rektörlüğe bağlı enstitü ve yüksekokul kurullarının kararlarına yapılacak itirazları inceleyerek karara bağlar.\n(14) Üniversitenin akademik faaliyetleri ile ilgili konularda karar verir ve Mütevelli Heyet tarafından intikal ettirilen konularda görüş bildirir.\n(15) Üniversiteyi ilgilendiren düzenleyici işlemlere ilişkin taslakları hazırlar veya ilgili birimlerce hazırlanmış olanlar hakkındaki görüşlerini Rektöre bildirir.\n(16) Organizasyon şemasında yapılacak değişikliklere, Genel Sekreterliğe ve Rektörlüğe bağlı birimlerden yeri değişecek olanlara ve kurulacak yeni birimler hakkında görüş bildirir.\n(17) İlgili çerçeve mevzuat ile kendisine verilen diğer görevleri yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Senato, üniversitenin akademik organıdır ve 2547 sayılı Yükseköğretim Kanununun 14’üncü maddesi ile 44’üncü maddesinin (b) fıkrasında sayılan görevleri yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversitenin eğitim-öğretim, bilimsel araştırma ve yayın faaliyetlerinin esasları hakkında kararlar alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversitenin ön lisans, lisans, lisansüstü eğitim programlarına hangi yöntemle ve hangi sayıda öğrenci alınacağını, burs ve indirimli öğrenci kontenjanları ile bursun ve indirim miktarını belirler ve Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üniversitenin tüm diploma programlarının müfredatları ile Türkiye’nin ulusal yeterlilik veri tabanında yer alacak diğer yeterliliklerin müfredatlarını, çerçevelerini belirler ve Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Üniversitenin bütününü ilgilendiren yönetmelik, yönerge, usul ve esaslar ile diğer düzenleme taslaklarını hazırlar ve bu konularda görüş bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Üniversitenin yıllık eğitim-öğretim programlarını ve akademik takvimini inceleyerek karara bağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Üniversitede Türkçe dışında bir yabancı dilin veya Türkçenin kısmen ya da tamamen bir bölüm ya da programda eğitim lisanı olarak kullanılmasına ilişkin olarak Yükseköğretim Kuruluna sunulacak önerileri hazırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bir yıl içinde eğitimin yapılacağı dönem sayısı, eğitim-öğretim programlarının örgün ve yaygın eğitim olarak verilme biçimleri ve bileşimleri, eğitim-öğretim programlarının sanayi-üniversite iş birliği konsepti içinde ortaklaşa yürütülmesi ve eğitim-öğretim programlarının içerikleri, süreleri ve diğer şartlarını belirleyerek Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Türkiye Yeterlilikler Çerçevesinde ve ulusal yeterlilikler veri tabanında yer alacak yeterlilikler için ulusal düzenlemeler doğrultusunda Üniversite düzeyinde gerekli çalışmaları yaparak Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Öğretim üyeliğine ve öğretim üyeliği dışındaki akademik kadrolara atama ve yükseltme koşullarını belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Fahri akademik unvanlar verilmesi konusunda fakülte kurullarının önerilerini değerlendirerek karar alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Üniversite Yönetim Kuruluna ve Üniversitelerarası Kurula üye seçer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Fakülte kurulları ile Rektörlüğe bağlı enstitü ve yüksekokul kurullarının kararlarına yapılacak itirazları inceleyerek karara bağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Üniversitenin akademik faaliyetleri ile ilgili konularda karar verir ve Mütevelli Heyet tarafından intikal ettirilen konularda görüş bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Üniversiteyi ilgilendiren düzenleyici işlemlere ilişkin taslakları hazırlar veya ilgili birimlerce hazırlanmış olanlar hakkındaki görüşlerini Rektöre bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Organizasyon şemasında yapılacak değişikliklere, Genel Sekreterliğe ve Rektörlüğe bağlı birimlerden yeri değişecek olanlara ve kurulacak yeni birimler hakkında görüş bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "İlgili çerçeve mevzuat ile kendisine verilen diğer görevleri yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m7",
+   "bolum": "İKİNCİ BÖLÜM - Senato ve Yönetim Kurulunun Yapısı, İşleyişi ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Üniversite Yönetim Kurulunun Görevleri",
+   "tam_metin": "(1) Üniversite Yönetim Kurulu, üniversitenin idari faaliyetlerde Rektöre yardımcı bir organ olup, Yükseköğretim üst kuruluşlarının, Mütevelli Heyetin ve Senatonun kararlarının uygulanmasında, belirlenen plan ve programlar doğrultusunda Rektöre yardım eder.\n(2) Üniversitenin yönetimiyle ilgili olarak Rektörün getireceği konularda kararlar alır, önerilerde bulunur.\n(3) Faaliyet plan ve programlarının uygulanmasını sağlar, Üniversiteye bağlı birimlerin önerilerini dikkate alarak yatırım programlarını, bütçe taslağını inceler ve kendi önerileriyle birlikte Mütevelli Heyete sunar.\n(4) Rektörün önerisi üzerine, bütçe fasılları arasında aktarma önerisini Mütevelli Heyete sunar.\n(5) İlgili birimlerin görüşlerini ve gerektiğinde Senato onayını alarak Üniversiteye bağlı tüm birim ve merkezler tarafından yürütülecek kurs, seminer, proje ve danışmanlık ve benzeri hizmetlere ilişkin ücretlerle bu ücretlerin alınma şekil ve zamanlarını belirler, Mütevelli Heyete sunar.\n(6) Yurt dışı ve yurt içinde görevlendirilecek akademik ve idari personelin yolluk ve harcırahlarını belirler ve Mütevelli Heyete sunar.\n(7) Üniversitenin disiplin kurulu olarak görev yapar.\n(8) Fakülte, enstitü, yüksekokul ve meslek yüksekokulu yönetim kurullarının kararlarına yapılacak itirazları inceleyerek kesin karara bağlar.\n(9) Üniversite yönetimiyle ilgili olarak Rektörün getireceği diğer konularda karar alır.\n(10) Kanun ve yönetmeliklerle Üniversite Yönetim Kuruluna verilen diğer görevleri yapar.\n(11) Senato ve Üniversite Yönetim Kurulunun mevzuatla belirlenen görevleri Ek- 2’dedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Yönetim Kurulu, üniversitenin idari faaliyetlerde Rektöre yardımcı bir organ olup, Yükseköğretim üst kuruluşlarının, Mütevelli Heyetin ve Senatonun kararlarının uygulanmasında, belirlenen plan ve programlar doğrultusunda Rektöre yardım eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversitenin yönetimiyle ilgili olarak Rektörün getireceği konularda kararlar alır, önerilerde bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Faaliyet plan ve programlarının uygulanmasını sağlar, Üniversiteye bağlı birimlerin önerilerini dikkate alarak yatırım programlarını, bütçe taslağını inceler ve kendi önerileriyle birlikte Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Rektörün önerisi üzerine, bütçe fasılları arasında aktarma önerisini Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İlgili birimlerin görüşlerini ve gerektiğinde Senato onayını alarak Üniversiteye bağlı tüm birim ve merkezler tarafından yürütülecek kurs, seminer, proje ve danışmanlık ve benzeri hizmetlere ilişkin ücretlerle bu ücretlerin alınma şekil ve zamanlarını belirler, Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yurt dışı ve yurt içinde görevlendirilecek akademik ve idari personelin yolluk ve harcırahlarını belirler ve Mütevelli Heyete sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Üniversitenin disiplin kurulu olarak görev yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Fakülte, enstitü, yüksekokul ve meslek yüksekokulu yönetim kurullarının kararlarına yapılacak itirazları inceleyerek kesin karara bağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Üniversite yönetimiyle ilgili olarak Rektörün getireceği diğer konularda karar alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Kanun ve yönetmeliklerle Üniversite Yönetim Kuruluna verilen diğer görevleri yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Senato ve Üniversite Yönetim Kurulunun mevzuatla belirlenen görevleri Ek- 2’dedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çalışma Usul ve Esasları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Genel",
+   "tam_metin": "(1) Senato ve Üniversite Yönetim Kurulunun sekretarya hizmetlerini Genel Sekreter yürütür.\n(2) Mazeretsiz olarak üst üste 3 (üç) kez toplantılara katılmayanların üyeliği sona erer.\n(3) Senato ve Üniversite Yönetim Kurulunun olağan toplanma takvimi her yılın Ocak ayının ilk haftasında belirlenerek tüm birimlere yazıyla bildirilir.\n(4) Senato ve Üniversite Yönetim Kurulunda görüşülmek üzere birimlerden gelen teklif yazılarının, konuların ve eklerinin standardı belirlenerek birimlere duyurulur.\n(5) Senato ve Üniversite Yönetim Kurulunda görüşülecek birim teklif yazıları ve eklerinin ilgili birimlerce mutlaka onaylanmış (sayfalar paraflı son sayfa imzalı ve kaşeli) olmalıdır.\n(6) Senato veya Üniversite Yönetim Kurulunda görüşülmek üzere gönderilen tekliflerde akademik ve idari birimler üst yazılarında, konuyla ilgili mevzuat (kanun, yönetmelik, yönerge, senato kararı, usul ve esas vb.) bilgisini ve birim görüşünü bildirir.\n(7) Dijital ortamda yapılan toplantılar kayıt altına alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Senato ve Üniversite Yönetim Kurulunun sekretarya hizmetlerini Genel Sekreter yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mazeretsiz olarak üst üste 3 (üç) kez toplantılara katılmayanların üyeliği sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Senato ve Üniversite Yönetim Kurulunun olağan toplanma takvimi her yılın Ocak ayının ilk haftasında belirlenerek tüm birimlere yazıyla bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Senato ve Üniversite Yönetim Kurulunda görüşülmek üzere birimlerden gelen teklif yazılarının, konuların ve eklerinin standardı belirlenerek birimlere duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Senato ve Üniversite Yönetim Kurulunda görüşülecek birim teklif yazıları ve eklerinin ilgili birimlerce mutlaka onaylanmış (sayfalar paraflı son sayfa imzalı ve kaşeli) olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Senato veya Üniversite Yönetim Kurulunda görüşülmek üzere gönderilen tekliflerde akademik ve idari birimler üst yazılarında, konuyla ilgili mevzuat (kanun, yönetmelik, yönerge, senato kararı, usul ve esas vb.) bilgisini ve birim görüşünü bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Dijital ortamda yapılan toplantılar kayıt altına alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çalışma Usul ve Esasları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Senato ve Üniversite Yönetim Kurulu gündemin oluşturulması ve duyurulması",
+   "tam_metin": "(1) Birimler gündeme alınmasını istediği hususları, konuların dayanakları ile gerekçeleriyle birlikte eksiksiz olarak, toplantının yapılacağı günden (3) iş günü öncesi mesai bitimine kadar Genel Sekreterliğe ulaştırır.\n(2) Gündem tekliflerinde konu ile ilgili mevzuatın ilgili bölümleri, teklifi yapan birim tarafından resmi yazı ekinde gönderilir.\n(3) Gündem tekliflerinde ilgili kurul ve komisyonlarda karara bağlanan konuların karar örneği resmi yazı ekinde gönderilir.\n(4) Toplantıda görüşülmek üzere gönderilen tekliflerde akademik ve idari birimler üst yazılarında, konuyla ilgili mevzuat (kanun, yönetmelik, yönerge, senato kararı, usul ve esas vb.) bilgisini ve birim görüşünü bildirir.\n(5) Gündeme alınacak teklifler, mevzuata uygunluk açısından Rektör tarafından incelettirilebilir. İlgili birimlerden bilgi ve/veya belge alınması gerektiğinde, yazılı veya sözlü olarak görüş alınabilir.\n(6) Gündem maddeleri, Üniversitenin akademik ve idari birimlerinden resmi yazı ile gelen teklifler doğrultusunda Genel Sekreterlik tarafından hazırlanır. Hazırlanan taslak Rektör tarafından değerlendirilerek gündeme alınacak konular ve bunların sırası belirlenir.\n(7) Toplantının gündemi, yeri ve zamanı Rektör (yokluğunda vekili) tarafından belirlenir. Gündem toplantıdan (2) iş günü önce üyelere duyurulur. Duyurular elektronik ortamda yapılır.\n(8) Gündem üyelere bildirildikten sonra birimler tarafından, mücbir, acil ve olağan dışı hallerde de gecikme ve gündeme alınma gerekçelerini de belirterek gündeme teklif gönderilebilir. Yapılan teklifler, başkanın uygun görmesi halinde ek gündem maddesi olarak eklenir.\n(9) Rektör, üniversite yöneticileri ile akademik ve idari personelini, görüş almak veya açıklamada bulunmasını istemek üzere, toplantıya davet edebilir. Bu şekilde toplantıya katılanların oy hakları yoktur.\n(10) Katılımcıların toplantının adabına uygun davranmaları esastır. Başkandan izin ve onay alınmaksızın toplantıya hiçbir şekilde müdahalede bulunulmaz, söz almadan fikir beyan edilmez, toplantı terkedilemez. Toplantıda başka bir işle (telefonla görüşme, sohbet etme, bilgisayarla ve benzeri diğer işlerle ilgilenme) uğraşılmaz",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Birimler gündeme alınmasını istediği hususları, konuların dayanakları ile gerekçeleriyle birlikte eksiksiz olarak, toplantının yapılacağı günden (3) iş günü öncesi mesai bitimine kadar Genel Sekreterliğe ulaştırır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Gündem tekliflerinde konu ile ilgili mevzuatın ilgili bölümleri, teklifi yapan birim tarafından resmi yazı ekinde gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Gündem tekliflerinde ilgili kurul ve komisyonlarda karara bağlanan konuların karar örneği resmi yazı ekinde gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Toplantıda görüşülmek üzere gönderilen tekliflerde akademik ve idari birimler üst yazılarında, konuyla ilgili mevzuat (kanun, yönetmelik, yönerge, senato kararı, usul ve esas vb.) bilgisini ve birim görüşünü bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Gündeme alınacak teklifler, mevzuata uygunluk açısından Rektör tarafından incelettirilebilir. İlgili birimlerden bilgi ve/veya belge alınması gerektiğinde, yazılı veya sözlü olarak görüş alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Gündem maddeleri, Üniversitenin akademik ve idari birimlerinden resmi yazı ile gelen teklifler doğrultusunda Genel Sekreterlik tarafından hazırlanır. Hazırlanan taslak Rektör tarafından değerlendirilerek gündeme alınacak konular ve bunların sırası belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Toplantının gündemi, yeri ve zamanı Rektör (yokluğunda vekili) tarafından belirlenir. Gündem toplantıdan (2) iş günü önce üyelere duyurulur. Duyurular elektronik ortamda yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Gündem üyelere bildirildikten sonra birimler tarafından, mücbir, acil ve olağan dışı hallerde de gecikme ve gündeme alınma gerekçelerini de belirterek gündeme teklif gönderilebilir. Yapılan teklifler, başkanın uygun görmesi halinde ek gündem maddesi olarak eklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Rektör, üniversite yöneticileri ile akademik ve idari personelini, görüş almak veya açıklamada bulunmasını istemek üzere, toplantıya davet edebilir. Bu şekilde toplantıya katılanların oy hakları yoktur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Katılımcıların toplantının adabına uygun davranmaları esastır. Başkandan izin ve onay alınmaksızın toplantıya hiçbir şekilde müdahalede bulunulmaz, söz almadan fikir beyan edilmez, toplantı terkedilemez. Toplantıda başka bir işle (telefonla görüşme, sohbet etme, bilgisayarla ve benzeri diğer işlerle ilgilenme) uğraşılmaz",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çalışma Usul ve Esasları",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Senato ve Üniversite Yönetim Kurulu gündem maddelerinin görüşülmesi",
+   "tam_metin": "(1) Senato ve Üniversite Yönetim Kurulu toplantı nisabı kurul üye tam sayısının yarısından fazlasıdır. Toplantı yeter sayısı, kurul üye tamsayısının yarısından fazlasıdır. Kararlar toplantıya katılanların salt çoğunluğu ile alınır.\n(2) Toplantı açılmadan önce, Genel Sekreterlik tarafından hazırlanmış olan imza cetveli, Rektör ve üyeler tarafından imzalanır. İmza cetveline göre, toplantı yeter sayısının varlığı halinde Rektör toplantıyı açar. Toplantı yeter sayısının bulunmadığının anlaşılması halinde ise Rektör, durumu katılan üyelerin de imzasının bulunduğu bir tutanakla tespit eder ve toplantıyı kapatır.\n(3) Toplantı gündemi Genel Sekreter tarafından okunur.\n(4) Gündemin görüşülmesine başlanmadan önce maddeler, üyelerin onayına sunulur. Gündemde yer almayan ancak, konusunun önemi veya aciliyeti bulunan teklifler, Başkanın önerisi ve üyelerin salt çoğunluğunun uygun görmesi halinde ek gündem maddesi olarak görüşülebilir. Üyelerden birisinin toplantı başlamadan önce veya toplantı sırasında yapacağı sözlü ya da yazılı ek gündem önerisi de aynı hükme tabidir.\n(5) Bazı maddelerin gündemden çıkartılması, değişik yapılması, sıralarının değiştirilmesi v.b. önerileri toplantıda hazır bulunan üyelerin salt çoğunluğu ile kabul edilirse gündem buna göre değiştirilir.\n(6) Maddelerin görüşülmesine, başkanın konuşması ile başlanır. Bu konuşmada konunun özeti verilir. Gerekli hallerde başkan, görüşülecek gündem maddesi ile ilgili konuda ve bunların ilgili olduğu kanun, yönetmelik ve yönerge maddeleri hakkında üyelere bilgi sunulmasını sağlar.\n(7) Görüşmeler esnasındaki konuşma sırası, başkandan alınan söz sırasıdır. Ancak, usul hakkında söz isteyenlere öncelikle söz verilir. Ayrıca görüşülmekte olan konunun ilgili bulunduğu üyeye, sıraya bakılmaksızın söz verilebilir. Konuşmalarda konu dışına çıkılmaz ve usul hakkında söz alanlar esasa ilişkin görüş belirtemezler.\n(8) Gündem üzerinde bir değişiklik önergesi yoksa maddeler, gündem sırasıyla görüşülür. Her gündem maddesi hakkında ilgili rektör yardımcısının veya birim yöneticisinin açıklama yapması ve kurul üyelerinin görüşlerini belirtmesinin ardından oylamaya geçilir.\n(9) Toplantılarda görüşmeler esnasında ortaya çıkan eksiklikler, teklif yapan birim tarafından toplantıda belirlenen süre içinde tamamlanır.\n(10) Sunulacak yeni belge ve ekler ilgili birimlerce mutlaka onaylanmış olmalıdır.\n(11) Geri çekilen maddeler birimler tarafından gerekirse ilgili komisyonlarda görüşüldükten sonra yeniden aynı usul ile gündeme alınmak üzere teklif edilir.\n(12) Gündem dışı olarak görüşülmesi istenilen öneriler, yazılı gündemin tamamlanmasından sonra değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Senato ve Üniversite Yönetim Kurulu toplantı nisabı kurul üye tam sayısının yarısından fazlasıdır. Toplantı yeter sayısı, kurul üye tamsayısının yarısından fazlasıdır. Kararlar toplantıya katılanların salt çoğunluğu ile alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Toplantı açılmadan önce, Genel Sekreterlik tarafından hazırlanmış olan imza cetveli, Rektör ve üyeler tarafından imzalanır. İmza cetveline göre, toplantı yeter sayısının varlığı halinde Rektör toplantıyı açar. Toplantı yeter sayısının bulunmadığının anlaşılması halinde ise Rektör, durumu katılan üyelerin de imzasının bulunduğu bir tutanakla tespit eder ve toplantıyı kapatır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Toplantı gündemi Genel Sekreter tarafından okunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Gündemin görüşülmesine başlanmadan önce maddeler, üyelerin onayına sunulur. Gündemde yer almayan ancak, konusunun önemi veya aciliyeti bulunan teklifler, Başkanın önerisi ve üyelerin salt çoğunluğunun uygun görmesi halinde ek gündem maddesi olarak görüşülebilir. Üyelerden birisinin toplantı başlamadan önce veya toplantı sırasında yapacağı sözlü ya da yazılı ek gündem önerisi de aynı hükme tabidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bazı maddelerin gündemden çıkartılması, değişik yapılması, sıralarının değiştirilmesi v.b. önerileri toplantıda hazır bulunan üyelerin salt çoğunluğu ile kabul edilirse gündem buna göre değiştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Maddelerin görüşülmesine, başkanın konuşması ile başlanır. Bu konuşmada konunun özeti verilir. Gerekli hallerde başkan, görüşülecek gündem maddesi ile ilgili konuda ve bunların ilgili olduğu kanun, yönetmelik ve yönerge maddeleri hakkında üyelere bilgi sunulmasını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Görüşmeler esnasındaki konuşma sırası, başkandan alınan söz sırasıdır. Ancak, usul hakkında söz isteyenlere öncelikle söz verilir. Ayrıca görüşülmekte olan konunun ilgili bulunduğu üyeye, sıraya bakılmaksızın söz verilebilir. Konuşmalarda konu dışına çıkılmaz ve usul hakkında söz alanlar esasa ilişkin görüş belirtemezler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Gündem üzerinde bir değişiklik önergesi yoksa maddeler, gündem sırasıyla görüşülür. Her gündem maddesi hakkında ilgili rektör yardımcısının veya birim yöneticisinin açıklama yapması ve kurul üyelerinin görüşlerini belirtmesinin ardından oylamaya geçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Toplantılarda görüşmeler esnasında ortaya çıkan eksiklikler, teklif yapan birim tarafından toplantıda belirlenen süre içinde tamamlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Sunulacak yeni belge ve ekler ilgili birimlerce mutlaka onaylanmış olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Geri çekilen maddeler birimler tarafından gerekirse ilgili komisyonlarda görüşüldükten sonra yeniden aynı usul ile gündeme alınmak üzere teklif edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Gündem dışı olarak görüşülmesi istenilen öneriler, yazılı gündemin tamamlanmasından sonra değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çalışma Usul ve Esasları",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Senato ve Üniversite Yönetim Kurulu kararların alınması ve duyurulması",
+   "tam_metin": "(1) Kararlar toplantıya katılanların salt çoğunluğu ile alınır.\n(2) Görüşmeleri tamamlanan her bir gündem maddesi ayrı ayrı oylanır. Her üyenin bir oyu vardır ancak birden fazla idari görevi olan üyenin, her görevi için birer oy hakkı vardır. Üyeler, oylarını kabul veya ret şeklinde vermekle görevlidir. Çekimser oy kullanılamaz. Oylamada kabul ve ret oylarının sayısının eşit olması durumunda sonucu Rektörün oyu belirler.\n(3) Senato ve Üniversite Yönetim Kurulu, görüşülen gündem maddeleri hakkında kabul veya ret yönünde karar verebileceği gibi uygun gördüğü şekilde değiştirerek kabul edebilir veya yeniden düzenlenerek teklif edilmesine karar verebilir.\n(4) Oylama açık olarak yapılır. Oy sayımı başkan tarafından yapılır. En az 3 üye tarafından gizli oylama istenmesi halinde bu hususta görüşme yapılmaksızın bu istem oylanır ve salt çoğunlukla karara bağlanır. Bu karardaki oylama da gizli oyla yapılır.\n(5) Tek öneri bulunan gündem maddelerinde bu önerinin kabulü oya sunulur. Birden çok öneri bulunan gündem maddelerinde ise her biri ayrı ayrı oylanır.\n(6) Kararlara, kimlerin ret oy kullandığı yazılır. Ret oy kullanan üyeler, ret gerekçelerini üç iş günü içerisinde resmi yazı ile sekreteryaya gönderirler.\n(7) Ret gerekçeleri, ilgili kararın altına eklenir. Üyelerinin ret yazıları, toplantıda ortaya koydukları görüşlerden ve yaptıkları açıklamalardan farklı ve çelişkili olamaz.\n(8) Toplantıya katılmayan Başkan ve üyeler, yazılı olarak oy kullanamayacakları gibi, oyunu kullanmak üzere üyelerden birini de görevlendiremezler.\n(9) Üye olmadıkları halde toplantıya katılmış olanların oy hakları yoktur.\n(10) Alınan kararlar, raportör tarafından karar tutanağı haline getirilir ve başkan ve üyeler tarafından imzalanır. Üyeler, imza sayfası dışındaki bütün sayfaları parafe ederler. Kararlar karar defterine yapıştırılarak dosyalanır.\n(11) Karar Tutanağı ve Ekleri A4 sayfa boyutunda, sayfanın kenarlarından 2,5 cm boşluk bırakılarak, tüm yazılar Times New Roman yazı tipi ile 12 boyutta, normal ve iki yana yaslı olarak yazılır. Karar Numaraları, Toplantı Numarası-Karar Numarası (Örneğin; 153-1, 153-2,…) şeklinde yazılır.\n(12) Karar tutanağı başlık (Üst Bilgi) kısmında solda logo, T.C. OSTİM TEKNİK ÜNİVERSİTESİ SENATO/YÖNETİM KURULU KARARI(LARI) başlığı ortalı olacak şekilde alt alta yazılır. Toplantı Tarihi: Gün/Ay/Yıl ve alt satırda Toplantı No.:Yıl/Toplantı sayısı yazılır. Kararın ekleri, ek numarası sağda, başlık kısmında karar tutanağı ile aynı başlıkları içerecek şekilde ayrı belge olarak yazılır. Sayfa sayısı birden fazla olması durumundan numaralandırılır. Numaralandırma sayfanın Alt Bilgi kısmında, ortalı ve Sayfa Nu / Toplam Sayfa Sayısı şeklindedir.\n(13) Tüm üyeler tarafından imzalar tamamlandıktan ve ekler dahil imza sayfası dışındaki sayfalar paraflandıktan sonra başkana imzaya sunulur.\n(14) Kararlar imzalandıktan sonra en kısa sürede uygulayıcı kurumlara, birimlere ve ilgililerine bir örneği gönderilir. Karşı oy gerekçeleri gönderilmez.\n(15) Alınan kararların karar suretleri yine EBYS ortamında Genel Sekreter imzasıyla ilgili kurumlara/birimlere/kişilere resmî yazıyla gönderilir. Genel Sekreter gerektiğinde ilgili birim amirinin “Koordinasyon” parafını isteyebilir.\n(16) Üst kurumlara (YÖK, ÜAK, vb.) gönderilmesi gereken kararlar, ilgili daire başkanlığınca yazılarak üst yazı ekinde gecikmeksizin gönderilir.\n(17) Senato kararları üniversite web sayfasında KVKK esaslarına uygun olarak yayımlanır.\n(18) Kararlar, aksi belirtilmedikçe alındıkları tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kararlar toplantıya katılanların salt çoğunluğu ile alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Görüşmeleri tamamlanan her bir gündem maddesi ayrı ayrı oylanır. Her üyenin bir oyu vardır ancak birden fazla idari görevi olan üyenin, her görevi için birer oy hakkı vardır. Üyeler, oylarını kabul veya ret şeklinde vermekle görevlidir. Çekimser oy kullanılamaz. Oylamada kabul ve ret oylarının sayısının eşit olması durumunda sonucu Rektörün oyu belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Senato ve Üniversite Yönetim Kurulu, görüşülen gündem maddeleri hakkında kabul veya ret yönünde karar verebileceği gibi uygun gördüğü şekilde değiştirerek kabul edebilir veya yeniden düzenlenerek teklif edilmesine karar verebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Oylama açık olarak yapılır. Oy sayımı başkan tarafından yapılır. En az 3 üye tarafından gizli oylama istenmesi halinde bu hususta görüşme yapılmaksızın bu istem oylanır ve salt çoğunlukla karara bağlanır. Bu karardaki oylama da gizli oyla yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Tek öneri bulunan gündem maddelerinde bu önerinin kabulü oya sunulur. Birden çok öneri bulunan gündem maddelerinde ise her biri ayrı ayrı oylanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kararlara, kimlerin ret oy kullandığı yazılır. Ret oy kullanan üyeler, ret gerekçelerini üç iş günü içerisinde resmi yazı ile sekreteryaya gönderirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Ret gerekçeleri, ilgili kararın altına eklenir. Üyelerinin ret yazıları, toplantıda ortaya koydukları görüşlerden ve yaptıkları açıklamalardan farklı ve çelişkili olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Toplantıya katılmayan Başkan ve üyeler, yazılı olarak oy kullanamayacakları gibi, oyunu kullanmak üzere üyelerden birini de görevlendiremezler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Üye olmadıkları halde toplantıya katılmış olanların oy hakları yoktur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Alınan kararlar, raportör tarafından karar tutanağı haline getirilir ve başkan ve üyeler tarafından imzalanır. Üyeler, imza sayfası dışındaki bütün sayfaları parafe ederler. Kararlar karar defterine yapıştırılarak dosyalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Karar Tutanağı ve Ekleri A4 sayfa boyutunda, sayfanın kenarlarından 2,5 cm boşluk bırakılarak, tüm yazılar Times New Roman yazı tipi ile 12 boyutta, normal ve iki yana yaslı olarak yazılır. Karar Numaraları, Toplantı Numarası-Karar Numarası (Örneğin; 153-1, 153-2,…) şeklinde yazılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Karar tutanağı başlık (Üst Bilgi) kısmında solda logo, T.C. OSTİM TEKNİK ÜNİVERSİTESİ SENATO/YÖNETİM KURULU KARARI(LARI) başlığı ortalı olacak şekilde alt alta yazılır. Toplantı Tarihi: Gün/Ay/Yıl ve alt satırda Toplantı No.:Yıl/Toplantı sayısı yazılır. Kararın ekleri, ek numarası sağda, başlık kısmında karar tutanağı ile aynı başlıkları içerecek şekilde ayrı belge olarak yazılır. Sayfa sayısı birden fazla olması durumundan numaralandırılır. Numaralandırma sayfanın Alt Bilgi kısmında, ortalı ve Sayfa Nu / Toplam Sayfa Sayısı şeklindedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Tüm üyeler tarafından imzalar tamamlandıktan ve ekler dahil imza sayfası dışındaki sayfalar paraflandıktan sonra başkana imzaya sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Kararlar imzalandıktan sonra en kısa sürede uygulayıcı kurumlara, birimlere ve ilgililerine bir örneği gönderilir. Karşı oy gerekçeleri gönderilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Alınan kararların karar suretleri yine EBYS ortamında Genel Sekreter imzasıyla ilgili kurumlara/birimlere/kişilere resmî yazıyla gönderilir. Genel Sekreter gerektiğinde ilgili birim amirinin “Koordinasyon” parafını isteyebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Üst kurumlara (YÖK, ÜAK, vb.) gönderilmesi gereken kararlar, ilgili daire başkanlığınca yazılarak üst yazı ekinde gecikmeksizin gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "Senato kararları üniversite web sayfasında KVKK esaslarına uygun olarak yayımlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "Kararlar, aksi belirtilmedikçe alındıkları tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar Mütevelli Heyetin onayından sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esasların hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasların hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "Senato ve Üniversite Yönetim Kurulunun Yapısı",
+   "tam_metin": "Senato ve Üniversite Yönetim Kurulunun Yapısı\nSENATO | Yapısı | Görevi | Atama Usulü | Üyelik Süresi\nSenato, rektörün başkanlığında, rektör yardımcıları, dekanlar ve her fakülteden fakülte kurullarınca üç yıl için seçilecek birer öğretim üyesi ile rektörlüğe bağlı enstitü ve yüksekokul müdürlerinden teşekkül eder. | Rektör | Mütevelli heyetinin teklifi üzerine Cumhurbaşkanınca atanır. Görev süresi (4) yıldır. | 4\nRektör Yardımcısı | Üniversitenin aylıklı profesörleri arasından en çok (3) kişiyi kendi rektörlük görev süresiyle sınırlı olmak kaydıyla Rektör tarafından seçilir. | Görevi süresince\nDekan | Rektörün önereceği üniversite içinden veya dışından (3) profesör arasından Yükseköğretim Kurulunca (3) yıl süre ile seçilir. Süresi biten dekan yeniden atanabilir. | 3\nEnstitü Müdürü | İlgili fakülte dekanının önerisi üzerine (3) yıl için rektör tarafından atanır. Rektörlüğe bağlı enstitülerde bu atama doğrudan rektör tarafından yapılır. Süresi biten müdür tekrar atanabilir. | 3\nYüksekokul Müdürü | İlgili fakülte dekanının önerisi üzerine (3) yıl için rektör tarafından atanır. Rektörlüğe bağlı yüksekokullarda bu atama doğrudan rektör tarafından yapılır. Süresi biten müdür tekrar atanabilir. | 3\nFakülte Temsilcisi | Her fakülte kurullarınca öğretim üyeleri arasından (3) yıl için seçilir. | 3\nYÖNETİM KURULU | Rektörün başkanlığında dekanlardan, üniversiteye bağlı değişik öğretim birim ve alanlarını temsil edecek şekilde senatoca dört yıl için seçilecek üç profesörden oluşur. | Rektör | Mütevelli heyetinin teklifi üzerine Cumhurbaşkanınca atanır. Görev süresi (4) yıldır. | 4\nDekan | Üniversitenin aylıklı profesörleri arasından en çok (3) kişiyi kendi rektörlük görev süresiyle sınırlı olmak kaydıyla Rektör tarafından seçilir. | 3\nÖğretim Birimi Temsilcisi (Prof.. Dr.) | Üniversiteye bağlı değişik öğretim birim ve alanlarını temsil profesörlerden (3)'ünü (4) yıl için Senato tarafından seçilir. | 4",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Senato ve Üniversite Yönetim Kurulunun Yapısı\nSENATO | Yapısı | Görevi | Atama Usulü | Üyelik Süresi\nSenato, rektörün başkanlığında, rektör yardımcıları, dekanlar ve her fakülteden fakülte kurullarınca üç yıl için seçilecek birer öğretim üyesi ile rektörlüğe bağlı enstitü ve yüksekokul müdürlerinden teşekkül eder. | Rektör | Mütevelli heyetinin teklifi üzerine Cumhurbaşkanınca atanır. Görev süresi (4) yıldır. | 4\nRektör Yardımcısı | Üniversitenin aylıklı profesörleri arasından en çok (3) kişiyi kendi rektörlük görev süresiyle sınırlı olmak kaydıyla Rektör tarafından seçilir. | Görevi süresince\nDekan | Rektörün önereceği üniversite içinden veya dışından (3) profesör arasından Yükseköğretim Kurulunca (3) yıl süre ile seçilir. Süresi biten dekan yeniden atanabilir. | 3\nEnstitü Müdürü | İlgili fakülte dekanının önerisi üzerine (3) yıl için rektör tarafından atanır. Rektörlüğe bağlı enstitülerde bu atama doğrudan rektör tarafından yapılır. Süresi biten müdür tekrar atanabilir. | 3\nYüksekokul Müdürü | İlgili fakülte dekanının önerisi üzerine (3) yıl için rektör tarafından atanır. Rektörlüğe bağlı yüksekokullarda bu atama doğrudan rektör tarafından yapılır. Süresi biten müdür tekrar atanabilir. | 3\nFakülte Temsilcisi | Her fakülte kurullarınca öğretim üyeleri arasından (3) yıl için seçilir. | 3\nYÖNETİM KURULU | Rektörün başkanlığında dekanlardan, üniversiteye bağlı değişik öğretim birim ve alanlarını temsil edecek şekilde senatoca dört yıl için seçilecek üç profesörden oluşur. | Rektör | Mütevelli heyetinin teklifi üzerine Cumhurbaşkanınca atanır. Görev süresi (4) yıldır. | 4\nDekan | Üniversitenin aylıklı profesörleri arasından en çok (3) kişiyi kendi rektörlük görev süresiyle sınırlı olmak kaydıyla Rektör tarafından seçilir. | 3\nÖğretim Birimi Temsilcisi (Prof.. Dr.) | Üniversiteye bağlı değişik öğretim birim ve alanlarını temsil profesörlerden (3)'ünü (4) yıl için Senato tarafından seçilir. | 4",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "SENATONUN GÖREVLERİ\nEğitim-öğretim ile ilgili karar konuları:\n1. Üniversitenin eğitim-öğretim, bilimsel araştırma ve yayım faaliyetlerinin esasları\nhakkında karar alır. (Yükseköğretim Kanunu)\n2. Üniversitenin yıllık eğitim-öğretim programını ve takvimini inceleyerek karara bağlar.\n(Yükseköğretim Kanunu)\n3. Ders kredilerini, ilgili programın yer aldığı diploma düzeyini ve alan için\nyükseköğretim yeterlilikler çerçevesine göre belirlenen kredi aralığını belirler.\n(Yükseköğretim Kanunu)\n4. İlgili diploma programını bitiren öğrencinin kazanacağı bilgi, beceri ve yetkinliklere o\ndersin katkısını ifade eden öğrenim kazanımlarını belirler. (Yükseköğretim Kanunu)\n5. Teorik veya uygulamalı ders saatleri ve öğrenciler için öngörülen diğer faaliyetler için\ngerekli çalışma saatleri de göz önünde bulundurularak derslerin kredilerinin tespit edilmesi\nilkeleri belirler. (Yükseköğretim Kanunu)\n6. Yükseköğretim kurumlarında, öğretim faaliyetlerinin üç dönemi aşmamak üzere yıl\niçinde kaç döneme ayrılarak sürdürüleceğini; her bir dönemde alınması gereken asgari ve\nazami kredi miktarlarını; her bir diploma programının diplomayı almayı hak eden kişiye\nkazandıracağı bilgi, beceri ve yetkinliklerin neler olacağı ve bunların ölçme ve\ndeğerlendirmelerinin nasıl yapılacağını; hazırlık sınıfı veya başka yollarla yabancı dil\nyeterliliğinin nasıl kazandırılacağını ve yabancı dil bilgi düzeyinin nasıl ölçüleceğini; kayıt,\ndevam, uygulama, tez ve teorik ders içerikleri, ön şartlı dersler, sınav çeşitleri ve bunların ders\nbaşarı notuna katkısını; öğrencilerin mezuniyet sonrası istihdamına ilişkin olarak bilgi, görüş\nve tecrübelerine ihtiyaç duyulan kişileri ifade eden dış paydaşların diploma programlarına\nilişkin değerlendirmelerinin alınmasını; diğer yurt içi ve yurt dışı yükseköğretim\nkurumlarından alınan derslerin kredilerinin intibakının sağlanması; ilgili programın\ntamamlanmasına yönelik önceden kazanılmış yeterliliklerin tanınması; farklı diploma\nprogramlarından bazı derslerin alınmasıyla yandal veya çift anadal yapılmasını; diploma\nalınabilmesi için, uygulama, teorik, uzaktan veya açıköğretim özellikleri ile eğitim-öğretimin\ndevamına ilişkin diğer hususları, Yükseköğretim Kurulunun bu konularda belirlediği temel\nilkelere uygun olarak belirler. (Yükseköğretim Kanunu)\n7. Sadece uzaktan öğretim yoluyla verilecek birinci ve ikinci öğretim programlarındaki\ndersleri belirler. (Yükseköğretim Kanunu)\n8. Merkezi açıköğretim yapan fakültelere bağlı olarak örgün öğretim yapan bölümün\nmüstakil örgün eğitim yapan yüksekokul haline dönüştürülmesi ya da örgün öğretim yapan\nfakülte, yüksekokul ve meslek yüksekokullarında örgün öğretim yapan bölümlerin yanı sıra,\naçıköğretim yapan bölümler kurulmasını Yükseköğretim Kurulunun onayı için teklif eder.\n(Yükseköğretim Kanunu)\n9. Hangi programlarında ikinci öğretim yapılacağına karar verir, her yıl en geç Şubat\nayında Yükseköğretim Kuruluna sunar. (Yükseköğretim Kurumlarında İkili Öğretim\nYapılması, 2547 Sayılı Yükseköğretim Kanununun Bazı Maddelerinin Değiştirilmesi ve Bu\nKanuna Bir Ek Madde Eklenmesi Hakkında Kanun)\n10. İlgili enstitü yönetim kurulunun ikinci lisansüstü öğretim yapılması önerisini\nkararlaştırır, Yükseköğretim Kurulunun onayına sunar. (Yükseköğretim Kurumlarında İkili\nÖğretim Yapılması, 2547 Sayılı Yükseköğretim Kanununun Bazı Maddelerinin Değiştirilmesi\nve Bu Kanuna Bir Ek Madde Eklenmesi Hakkında Kanun)\n11. Üniversitenin eğitim-öğretim, bilimsel araştırma ve yayın faaliyetlerinin esasları\nhakkında kararlar alır. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n12. Mütevelli Heyete sunmak üzere Üniversitenin tüm diploma programlarının müfredatları\nile Türkiye’nin ulusal yeterlilik veri tabanında yer alacak diğer yeterliliklerin müfredatlarını,\nçerçevelerini belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n13. Örgün eğitim ve yaygın eğitim ile bunlara dayalı olarak verilen yeterliliklere ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "SENATONUN GÖREVLERİ\nEğitim-öğretim ile ilgili karar konuları:\n1. Üniversitenin eğitim-öğretim, bilimsel araştırma ve yayım faaliyetlerinin esasları\nhakkında karar alır. (Yükseköğretim Kanunu)\n2. Üniversitenin yıllık eğitim-öğretim programını ve takvimini inceleyerek karara bağlar.\n(Yükseköğretim Kanunu)\n3. Ders kredilerini, ilgili programın yer aldığı diploma düzeyini ve alan için\nyükseköğretim yeterlilikler çerçevesine göre belirlenen kredi aralığını belirler.\n(Yükseköğretim Kanunu)\n4. İlgili diploma programını bitiren öğrencinin kazanacağı bilgi, beceri ve yetkinliklere o\ndersin katkısını ifade eden öğrenim kazanımlarını belirler. (Yükseköğretim Kanunu)\n5. Teorik veya uygulamalı ders saatleri ve öğrenciler için öngörülen diğer faaliyetler için\ngerekli çalışma saatleri de göz önünde bulundurularak derslerin kredilerinin tespit edilmesi\nilkeleri belirler. (Yükseköğretim Kanunu)\n6. Yükseköğretim kurumlarında, öğretim faaliyetlerinin üç dönemi aşmamak üzere yıl\niçinde kaç döneme ayrılarak sürdürüleceğini; her bir dönemde alınması gereken asgari ve\nazami kredi miktarlarını; her bir diploma programının diplomayı almayı hak eden kişiye\nkazandıracağı bilgi, beceri ve yetkinliklerin neler olacağı ve bunların ölçme ve\ndeğerlendirmelerinin nasıl yapılacağını; hazırlık sınıfı veya başka yollarla yabancı dil\nyeterliliğinin nasıl kazandırılacağını ve yabancı dil bilgi düzeyinin nasıl ölçüleceğini; kayıt,\ndevam, uygulama, tez ve teorik ders içerikleri, ön şartlı dersler, sınav çeşitleri ve bunların ders\nbaşarı notuna katkısını; öğrencilerin mezuniyet sonrası istihdamına ilişkin olarak bilgi, görüş\nve tecrübelerine ihtiyaç duyulan kişileri ifade eden dış paydaşların diploma programlarına\nilişkin değerlendirmelerinin alınmasını; diğer yurt içi ve yurt dışı yükseköğretim\nkurumlarından alınan derslerin kredilerinin intibakının sağlanması; ilgili programın\ntamamlanmasına yönelik önceden kazanılmış yeterliliklerin tanınması; farklı diploma\nprogramlarından bazı derslerin alınmasıyla yandal veya çift anadal yapılmasını; diploma\nalınabilmesi için, uygulama, teorik, uzaktan veya açıköğretim özellikleri ile eğitim-öğretimin\ndevamına ilişkin diğer hususları, Yükseköğretim Kurulunun bu konularda belirlediği temel\nilkelere uygun olarak belirler. (Yükseköğretim Kanunu)\n7. Sadece uzaktan öğretim yoluyla verilecek birinci ve ikinci öğretim programlarındaki\ndersleri belirler. (Yükseköğretim Kanunu)\n8. Merkezi açıköğretim yapan fakültelere bağlı olarak örgün öğretim yapan bölümün\nmüstakil örgün eğitim yapan yüksekokul haline dönüştürülmesi ya da örgün öğretim yapan\nfakülte, yüksekokul ve meslek yüksekokullarında örgün öğretim yapan bölümlerin yanı sıra,\naçıköğretim yapan bölümler kurulmasını Yükseköğretim Kurulunun onayı için teklif eder.\n(Yükseköğretim Kanunu)\n9. Hangi programlarında ikinci öğretim yapılacağına karar verir, her yıl en geç Şubat\nayında Yükseköğretim Kuruluna sunar. (Yükseköğretim Kurumlarında İkili Öğretim\nYapılması, 2547 Sayılı Yükseköğretim Kanununun Bazı Maddelerinin Değiştirilmesi ve Bu\nKanuna Bir Ek Madde Eklenmesi Hakkında Kanun)\n10. İlgili enstitü yönetim kurulunun ikinci lisansüstü öğretim yapılması önerisini\nkararlaştırır, Yükseköğretim Kurulunun onayına sunar. (Yükseköğretim Kurumlarında İkili\nÖğretim Yapılması, 2547 Sayılı Yükseköğretim Kanununun Bazı Maddelerinin Değiştirilmesi\nve Bu Kanuna Bir Ek Madde Eklenmesi Hakkında Kanun)\n11. Üniversitenin eğitim-öğretim, bilimsel araştırma ve yayın faaliyetlerinin esasları\nhakkında kararlar alır. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n12. Mütevelli Heyete sunmak üzere Üniversitenin tüm diploma programlarının müfredatları\nile Türkiye’nin ulusal yeterlilik veri tabanında yer alacak diğer yeterliliklerin müfredatlarını,\nçerçevelerini belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n13. Örgün eğitim ve yaygın eğitim ile bunlara dayalı olarak verilen yeterliliklere ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (2. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "14. Üniversitenin yıllık eğitim-öğretim programlarını ve akademik takvimini inceleyerek\nkarara bağlar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n15. Üniversitede Türkçe dışında bir yabancı dilin veya Türkçenin kısmen ya da tamamen bir\nbölüm ya da programda eğitim lisanı olarak kullanılmasına ilişkin olarak Yükseköğretim\nKuruluna sunulacak önerileri hazırlar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n16. Üniversitede yürütülen tüm programların eğitim-öğretim dilini belirler. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n17. Yaz okulunda ders açılması, derslere kayıt, derslerin başlangıç ve bitişi, sınavlar ve\ndiğer ilgili esasları belirler. (OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\nÖn lisans ve lisans eğitimi ile ilgili karar konuları:\n18. Kayıtlı olduğu programa ilişkin derslerin verildiği yarıyıldan başlamak üzere, her yarıyıl\niçin kayıt yaptırıp yaptırmadığına bakılmadan azami süre içinde mezun olamayan öğrenciler\nuzatmalı öğrenci statüsüne geçerler. Bu durumdaki öğrencilerin Üniversitedeki kayıt ve\nöğrenimlerine devam hakları ile Üniversiteden ilişik kesilme işlemlerine yönelik esasları\nbelirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav\nYönetmeliği)\n19. Akademik takvimi belirler, gerekli gördüğü hallerde yarıyıl sürelerini uzatabilir.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n20. Yaz öğretimi açılmasına karar verir, yaz öğretimi ile ilgili esasları belirler. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n21. İlgili bölüm(ler) tarafından hazırlanan ve ilgili kurulun bir programın adı ve eğitim\nöğretim süresine ilişkin değişiklik önerilerini karara bağlanır. (OSTİM Teknik Üniversitesi\nÖn Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n22. İlgili bölüm(ler) tarafından hazırlanan ve ilgili kurulun bir programın müfredatındaki\ndeğişiklikler ve öğrencilerin bu değişikliklere intibak ilkeleri önerisini karara bağlar. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n23. Çift anadal programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n24. Yandal programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans\nve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n25. Uluslararası ortak lisans programının işleyişine ilişkin usul ve esasları belirler. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n26. Üniversitede eğitim-öğretim dili, derslerin ve yeni açılacak programların hangi dille\nyürütüleceğini ilgili mevzuat hükümleri çerçevesinde belirler. (OSTİM Teknik Üniversitesi\nÖn Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n27. Not dönüşüm tablosunu belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans\nEğitim-Öğretim ve Sınav Yönetmeliği)\n28. Sertifika programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans\nve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n29. Engelli-kısıtlı öğrenciler için derslerde ve sınavlarda özel düzenlemeler yapılabilir. Bu\nkonudaki usul ve esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-\nÖğretim ve Sınav Yönetmeliği)\n30. Derslerin adı, kodu, içeriği, kredi değerleri, kategorisi, ön koşulları, eş koşulları, ara\nsınav ve yarıyıl sonu sınavları ve benzeri özellikleri ile bu özelliklerde yapılacak değişiklikler\nilgili bölümün ve ilgili kurulun önerisini karara bağlar. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n31. Not ortalamalarına katılmayacak dersleri belirler. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n32. Bir dersteki başarı değerlendirmesi; yapılması zorunlu olan ara sınav ve yarıyıl sonu\nsınavının yanı sıra, dersin türüne göre laboratuvar/atölye/stüdyo çalışması, ödev, küçük sınav,\nmakale çalışması, vaka takdimi, proje rapor ve sunumu, ders ve uygulamalara katılım gibi",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "14. Üniversitenin yıllık eğitim-öğretim programlarını ve akademik takvimini inceleyerek\nkarara bağlar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n15. Üniversitede Türkçe dışında bir yabancı dilin veya Türkçenin kısmen ya da tamamen bir\nbölüm ya da programda eğitim lisanı olarak kullanılmasına ilişkin olarak Yükseköğretim\nKuruluna sunulacak önerileri hazırlar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n16. Üniversitede yürütülen tüm programların eğitim-öğretim dilini belirler. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n17. Yaz okulunda ders açılması, derslere kayıt, derslerin başlangıç ve bitişi, sınavlar ve\ndiğer ilgili esasları belirler. (OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\nÖn lisans ve lisans eğitimi ile ilgili karar konuları:\n18. Kayıtlı olduğu programa ilişkin derslerin verildiği yarıyıldan başlamak üzere, her yarıyıl\niçin kayıt yaptırıp yaptırmadığına bakılmadan azami süre içinde mezun olamayan öğrenciler\nuzatmalı öğrenci statüsüne geçerler. Bu durumdaki öğrencilerin Üniversitedeki kayıt ve\nöğrenimlerine devam hakları ile Üniversiteden ilişik kesilme işlemlerine yönelik esasları\nbelirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav\nYönetmeliği)\n19. Akademik takvimi belirler, gerekli gördüğü hallerde yarıyıl sürelerini uzatabilir.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n20. Yaz öğretimi açılmasına karar verir, yaz öğretimi ile ilgili esasları belirler. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n21. İlgili bölüm(ler) tarafından hazırlanan ve ilgili kurulun bir programın adı ve eğitim\nöğretim süresine ilişkin değişiklik önerilerini karara bağlanır. (OSTİM Teknik Üniversitesi\nÖn Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n22. İlgili bölüm(ler) tarafından hazırlanan ve ilgili kurulun bir programın müfredatındaki\ndeğişiklikler ve öğrencilerin bu değişikliklere intibak ilkeleri önerisini karara bağlar. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n23. Çift anadal programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n24. Yandal programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans\nve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n25. Uluslararası ortak lisans programının işleyişine ilişkin usul ve esasları belirler. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n26. Üniversitede eğitim-öğretim dili, derslerin ve yeni açılacak programların hangi dille\nyürütüleceğini ilgili mevzuat hükümleri çerçevesinde belirler. (OSTİM Teknik Üniversitesi\nÖn Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n27. Not dönüşüm tablosunu belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans\nEğitim-Öğretim ve Sınav Yönetmeliği)\n28. Sertifika programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans\nve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n29. Engelli-kısıtlı öğrenciler için derslerde ve sınavlarda özel düzenlemeler yapılabilir. Bu\nkonudaki usul ve esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-\nÖğretim ve Sınav Yönetmeliği)\n30. Derslerin adı, kodu, içeriği, kredi değerleri, kategorisi, ön koşulları, eş koşulları, ara\nsınav ve yarıyıl sonu sınavları ve benzeri özellikleri ile bu özelliklerde yapılacak değişiklikler\nilgili bölümün ve ilgili kurulun önerisini karara bağlar. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n31. Not ortalamalarına katılmayacak dersleri belirler. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n32. Bir dersteki başarı değerlendirmesi; yapılması zorunlu olan ara sınav ve yarıyıl sonu\nsınavının yanı sıra, dersin türüne göre laboratuvar/atölye/stüdyo çalışması, ödev, küçük sınav,\nmakale çalışması, vaka takdimi, proje rapor ve sunumu, ders ve uygulamalara katılım gibi",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b3",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (3. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "ölçütler üzerinden yapılır. Ölçmenin her ders için nasıl yapılacağı, ilan edilen ders tanıtım\nformlarında belirlenir. İlgili kurulun tarafından önerilen ders tanıtım formlarını onaylar.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n33. Sınavların kurallara uygun yapılmasından ilgili öğretim elemanları ve sınav\ngözetmenleri sorumludur. Sınavlarla ilgili esasları belirler. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n34. İlgili akademik kurulun önerisi ile muafiyet sınavı verilecek dersler, muafiyet için\ngerekli koşullar ve uygulama esaslarını belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve\nLisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n35. Hangi derslerin bağıl değerlendirmeye tabi olacağı ilgili dersin öğretim elemanının\ntalebi ve kurul kararı ile belirlenir. Bağıl değerlendirme esaslarını belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n36. Her öğretim yılı ikinci yarıyıl final sınavları sonucu Üniversitenin ön lisans ve lisans\nprogramlarından mezun olan öğrenciler arasından program ve bölüm bazında genel not\nortalaması en yüksek olan öğrencilerin sıralaması yapılarak dereceye girenler tespit edilir.\nDereceye giren mezunların başarı sıralamalarına ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n37. Bir program ilgili bölüm(ler) tarafından hazırlanır, ilgili kurulun önerisi, Senatonun\nkararı ve Yükseköğretim Kurulunun onayı ile açılır. İlgili bölüm(ler) tarafından hazırlanan,\nilgili kurulun programın açılması yönünde önerisini karara bağlar. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n38. Ön lisans ve lisans programlarına öğrenci kabulüne ilişkin esasları belirler. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n39. Yabancı uyruklu öğrenciler ile yurt dışından başvuran öğrencilerin Üniversite yurt dışı\nöğrenci kabul kontenjanlarına başvurusuna ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n40. Üniversite dışından veya içinden yatay geçiş başvuru ve kabul işlemlerine ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav\nYönetmeliği)\n41. Kayıtlarını yenilemeyen öğrenciler, kayıtsız öğrenci statüsüne geçerler. Bu durumdaki\nöğrenciler kayıtsız kaldıkları süreler içinde derslere ve sınavlara giremezler ve öğrencilik\nhaklarından yararlanamazlar. Bu durumdaki öğrencilerin Üniversitedeki kayıtlarının devamı\nile Üniversiteden ilişik kesme işlemlerine ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n42. Hastalık sebebi ile alınmış sağlık raporları ve geçerli bir nedenle yarıyıl ara sınavına\nveya yarıyıl sonu sınavına giremeyen öğrenci için mazeret sınavı yapılır. Sağlık raporlarına\nilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve\nSınav Yönetmeliği)\n43. Diploma ve sertifikaların şekli, ölçüleri ve üzerine yazılacak diğer bilgileri belirler.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n44. Öğrencilere çeşitli kaynaklardan sağlanan bursların ve yardımların dağıtımına ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav\nYönetmeliği)\n45. Öğrencilere verilecek sağlık hizmetlerine ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\nLisansüstü eğitim ile ilgili kararkonuları:\n46. Yabancı uyruklu adaylarla lisans eğitiminin tamamını yurt dışında tamamlayan Türkiye\nCumhuriyeti vatandaşı adayların lisansüstü programlara kabulüne ilişkin usul ve esasları\nbelirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n47. Mütevelli Heyet kararı ve YÖK’ün onayı ile açılacak bir lisansüstü programı açılması",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "ölçütler üzerinden yapılır. Ölçmenin her ders için nasıl yapılacağı, ilan edilen ders tanıtım\nformlarında belirlenir. İlgili kurulun tarafından önerilen ders tanıtım formlarını onaylar.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n33. Sınavların kurallara uygun yapılmasından ilgili öğretim elemanları ve sınav\ngözetmenleri sorumludur. Sınavlarla ilgili esasları belirler. (OSTİM Teknik Üniversitesi Ön\nLisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n34. İlgili akademik kurulun önerisi ile muafiyet sınavı verilecek dersler, muafiyet için\ngerekli koşullar ve uygulama esaslarını belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve\nLisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n35. Hangi derslerin bağıl değerlendirmeye tabi olacağı ilgili dersin öğretim elemanının\ntalebi ve kurul kararı ile belirlenir. Bağıl değerlendirme esaslarını belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n36. Her öğretim yılı ikinci yarıyıl final sınavları sonucu Üniversitenin ön lisans ve lisans\nprogramlarından mezun olan öğrenciler arasından program ve bölüm bazında genel not\nortalaması en yüksek olan öğrencilerin sıralaması yapılarak dereceye girenler tespit edilir.\nDereceye giren mezunların başarı sıralamalarına ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n37. Bir program ilgili bölüm(ler) tarafından hazırlanır, ilgili kurulun önerisi, Senatonun\nkararı ve Yükseköğretim Kurulunun onayı ile açılır. İlgili bölüm(ler) tarafından hazırlanan,\nilgili kurulun programın açılması yönünde önerisini karara bağlar. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n38. Ön lisans ve lisans programlarına öğrenci kabulüne ilişkin esasları belirler. (OSTİM\nTeknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n39. Yabancı uyruklu öğrenciler ile yurt dışından başvuran öğrencilerin Üniversite yurt dışı\nöğrenci kabul kontenjanlarına başvurusuna ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n40. Üniversite dışından veya içinden yatay geçiş başvuru ve kabul işlemlerine ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav\nYönetmeliği)\n41. Kayıtlarını yenilemeyen öğrenciler, kayıtsız öğrenci statüsüne geçerler. Bu durumdaki\nöğrenciler kayıtsız kaldıkları süreler içinde derslere ve sınavlara giremezler ve öğrencilik\nhaklarından yararlanamazlar. Bu durumdaki öğrencilerin Üniversitedeki kayıtlarının devamı\nile Üniversiteden ilişik kesme işlemlerine ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n42. Hastalık sebebi ile alınmış sağlık raporları ve geçerli bir nedenle yarıyıl ara sınavına\nveya yarıyıl sonu sınavına giremeyen öğrenci için mazeret sınavı yapılır. Sağlık raporlarına\nilişkin esasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve\nSınav Yönetmeliği)\n43. Diploma ve sertifikaların şekli, ölçüleri ve üzerine yazılacak diğer bilgileri belirler.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n44. Öğrencilere çeşitli kaynaklardan sağlanan bursların ve yardımların dağıtımına ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav\nYönetmeliği)\n45. Öğrencilere verilecek sağlık hizmetlerine ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\nLisansüstü eğitim ile ilgili kararkonuları:\n46. Yabancı uyruklu adaylarla lisans eğitiminin tamamını yurt dışında tamamlayan Türkiye\nCumhuriyeti vatandaşı adayların lisansüstü programlara kabulüne ilişkin usul ve esasları\nbelirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n47. Mütevelli Heyet kararı ve YÖK’ün onayı ile açılacak bir lisansüstü programı açılması",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b4",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (4. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "yönünde ilgili enstitü kurulunun önerisini değerlendirir. (OSTİM Teknik Üniversitesi\nLisansüstü Eğitim-Öğretim Yönetmeliği)\n48. Karşılıklı anlaşmalar çerçevesinde yurt içi veya yurt dışı yükseköğretim kurumları ile\nöğrenci değişim programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi\nLisansüstü Eğitim-Öğretim Yönetmeliği)\n49. Lisansüstü programda tez danışmanı öğretim üyelerinin niteliklerini belirler. (OSTİM\nTeknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n50. Öğrencilere verilecek bursların içeriği ve dağıtımına ilişkin esaslar Senato ve Mütevelli\nHeyeti tarafından belirlenir. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim\nYönetmeliği)\n51. Öğrencilere verilecek sağlık hizmetlerine ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n52. Lisansüstü programlara başvuru kabul şartlarını, yüksek lisans için lisans doktora için\nyüksek lisans diploma başarı düzeylerini, ALES puanı ve ALES muadili kabul edilen\nuluslararası sınavlar ve puanı, yabancı dil bilgi düzeylerini, değerlendirme kriterlerini belirler.\n(OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n53. İlgili enstitü kurulu tarafından önerilen bir lisansüstü programın müfredatındaki\ndeğişiklikleri ve öğrencilerin bu değişikliklere intibak ilkelerini karara bağlar. (OSTİM\nTeknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n54. Lisansüstü eğitimde kayıt, ders, sınav ve benzeri faaliyetlere ilişkin süre ve tarihlerin\nyer aldığı akademik takvimi belirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim\nYönetmeliği)\n55. Lisansüstü eğitimlerde not ortalamalarına katılmayacak dersleri belirler. (OSTİM\nTeknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n56. Enstitü anabilim/anasanat dallarındaki lisansüstü öğretim planları, lisansüstü\nprogramdan mezun olunabilmesi için alınması gereken zorunlu/seçmeli dersler, tez, seminer\nve benzeri çalışmaları ile kredi toplamlarıdır. Bu öğretim planlarını belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n57. Lisansüstü programların kredi veya Yükseköğretim Kurulu tarafından ilgili programın\nyer aldığı diploma düzeyi ve alan için Türkiye Yükseköğretim Yeterlilikler Çerçevesine\n(TYYÇ) göre belirlenen kredi aralığı ve öğrencilerin çalışma saati göz önünde tutularak\nAKTS kredisini belirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim\nYönetmeliği)\n58. Lisansüstü programının sonunda yeterlik sınavının esaslarını belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n59. Tez ve sanatsal çalışmasını açıklayan yazım kurallarını belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n60. İlgili mevzuat ve karşılıklı mutabakatlar çerçevesinde yurt içi veya yurt dışı yüksek\nöğretim kurumları ile öğrenci değişim programları düzenlenebilir. Bu programlara ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n61. Uzaktan öğretim programlarının açılabileceği alanları, uzaktan öğretim yoluyla\nverilecek dersleri ve kredi ile AKTS kredi miktarları, ders materyallerinin hazırlanması,\nsınavlarının yapılma şekli, diğer yükseköğretim kurumları ile bu amaçla yapılacak protokoller\nile uzaktan öğretime ilişkin diğer hususları belirler. (OSTİM Teknik Üniversitesi Lisansüstü\nEğitim-Öğretim Yönetmeliği)\nDiğer karar konuları:\n62. Üniversitenin bütününü ilgilendiren kanun ve yönetmelik taslaklarını hazırlamak veya\ngörüş bildirir. (Yükseköğretim Kanunu)\n63. Rektörün onayından sonra Resmi Gazete'de yayınlanarak yürürlüğe girecek olan\nüniversite veya üniversitenin birimleri ile ilgili yönetmelikleri hazırlar. (Yükseköğretim\nKanunu)\n64. Üniversite yönetim kuruluna üye seçer. (Yükseköğretim Kanunu)\n65. Üniversitelerarası Kurula dört yıl için bir profesör üye seçer. (Yükseköğretim Kanunu)\n66. Bir sınava bağlı olmayan fahri akademik unvanlar vermek ve fakülte kurullarının bu\nkonudaki önerilerini karara bağlar. (Yükseköğretim Kanunu)",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "yönünde ilgili enstitü kurulunun önerisini değerlendirir. (OSTİM Teknik Üniversitesi\nLisansüstü Eğitim-Öğretim Yönetmeliği)\n48. Karşılıklı anlaşmalar çerçevesinde yurt içi veya yurt dışı yükseköğretim kurumları ile\nöğrenci değişim programlarına ilişkin esasları belirler. (OSTİM Teknik Üniversitesi\nLisansüstü Eğitim-Öğretim Yönetmeliği)\n49. Lisansüstü programda tez danışmanı öğretim üyelerinin niteliklerini belirler. (OSTİM\nTeknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n50. Öğrencilere verilecek bursların içeriği ve dağıtımına ilişkin esaslar Senato ve Mütevelli\nHeyeti tarafından belirlenir. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim\nYönetmeliği)\n51. Öğrencilere verilecek sağlık hizmetlerine ilişkin esasları belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n52. Lisansüstü programlara başvuru kabul şartlarını, yüksek lisans için lisans doktora için\nyüksek lisans diploma başarı düzeylerini, ALES puanı ve ALES muadili kabul edilen\nuluslararası sınavlar ve puanı, yabancı dil bilgi düzeylerini, değerlendirme kriterlerini belirler.\n(OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n53. İlgili enstitü kurulu tarafından önerilen bir lisansüstü programın müfredatındaki\ndeğişiklikleri ve öğrencilerin bu değişikliklere intibak ilkelerini karara bağlar. (OSTİM\nTeknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n54. Lisansüstü eğitimde kayıt, ders, sınav ve benzeri faaliyetlere ilişkin süre ve tarihlerin\nyer aldığı akademik takvimi belirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim\nYönetmeliği)\n55. Lisansüstü eğitimlerde not ortalamalarına katılmayacak dersleri belirler. (OSTİM\nTeknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n56. Enstitü anabilim/anasanat dallarındaki lisansüstü öğretim planları, lisansüstü\nprogramdan mezun olunabilmesi için alınması gereken zorunlu/seçmeli dersler, tez, seminer\nve benzeri çalışmaları ile kredi toplamlarıdır. Bu öğretim planlarını belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n57. Lisansüstü programların kredi veya Yükseköğretim Kurulu tarafından ilgili programın\nyer aldığı diploma düzeyi ve alan için Türkiye Yükseköğretim Yeterlilikler Çerçevesine\n(TYYÇ) göre belirlenen kredi aralığı ve öğrencilerin çalışma saati göz önünde tutularak\nAKTS kredisini belirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim\nYönetmeliği)\n58. Lisansüstü programının sonunda yeterlik sınavının esaslarını belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n59. Tez ve sanatsal çalışmasını açıklayan yazım kurallarını belirler. (OSTİM Teknik\nÜniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n60. İlgili mevzuat ve karşılıklı mutabakatlar çerçevesinde yurt içi veya yurt dışı yüksek\nöğretim kurumları ile öğrenci değişim programları düzenlenebilir. Bu programlara ilişkin\nesasları belirler. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n61. Uzaktan öğretim programlarının açılabileceği alanları, uzaktan öğretim yoluyla\nverilecek dersleri ve kredi ile AKTS kredi miktarları, ders materyallerinin hazırlanması,\nsınavlarının yapılma şekli, diğer yükseköğretim kurumları ile bu amaçla yapılacak protokoller\nile uzaktan öğretime ilişkin diğer hususları belirler. (OSTİM Teknik Üniversitesi Lisansüstü\nEğitim-Öğretim Yönetmeliği)\nDiğer karar konuları:\n62. Üniversitenin bütününü ilgilendiren kanun ve yönetmelik taslaklarını hazırlamak veya\ngörüş bildirir. (Yükseköğretim Kanunu)\n63. Rektörün onayından sonra Resmi Gazete'de yayınlanarak yürürlüğe girecek olan\nüniversite veya üniversitenin birimleri ile ilgili yönetmelikleri hazırlar. (Yükseköğretim\nKanunu)\n64. Üniversite yönetim kuruluna üye seçer. (Yükseköğretim Kanunu)\n65. Üniversitelerarası Kurula dört yıl için bir profesör üye seçer. (Yükseköğretim Kanunu)\n66. Bir sınava bağlı olmayan fahri akademik unvanlar vermek ve fakülte kurullarının bu\nkonudaki önerilerini karara bağlar. (Yükseköğretim Kanunu)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b5",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (5. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "67. Fakülte kurulları ile rektörlüğe bağlı enstitü ve yüksekokul kurullarının kararlarına\nyapılacak itirazları inceleyerek karara bağlar. (Yükseköğretim Kanunu)\n68. Herhangi bir sebeple disiplin kurullarının teşekkül edememesi halinde eksik üyelikler\niçin eşdeğer unvana sahip öğretim üyeleri arasından üye belirler. (Yükseköğretim Kanunu)\n69. Üniversite kampüsünde sigara içme alanları belirler. (Yükseköğretim Kanunu)\n70. Yükseköğretim kurumları araştırma görevlisi kadrolarına atananlardan doktor öğretim\nüyesi kadrolarına atanabilmeleri için performansa dayalı kriterler belirler ve Yükseköğretim\nKurulunca onay için gönderir. (Yükseköğretim Kanunu)\n71. Mütevelli Heyet Başkanının onayına sunulacak yerli ve yabancı üniversite ve diğer\nkurumlarla yapılacak iş birliğinin ilkelerini belirler. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n72. Danışma kurulları, onur kurulu, komite, komisyon ve çalışma grupları oluşturulmasını\nMütevelli Heyetine teklif eder. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n73. Akademik çalışmaların üst düzeyde yürütülmesi için akademik yönden en üst düzeyde\nöğretim elemanlarının atanmasında, Devlet yükseköğretim kurumlarındaki atamalarda aranan\nasgari koşullara ek olarak, Üniversitenin akademik yönden gerekli gördüğü diğer şartlara\nilişkin görüş bildirir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n74. Mütevelli Heyetin onayından sonra Yükseköğretim Kuruluna sunulacak olan Üniversite\nbünyesinde fakülte, enstitü, yüksekokul, konservatuar, meslek yüksekokulu, dil eğitim\nmerkezi, hazırlık okulu kurulması; bölüm, program, anabilim ve ana sanat dalı, uygulama ve\naraştırma merkezi, sürekli eğitim merkezi ve teknoparklar açılması, birleştirilmesi veya\nkapatılması konularında karar verir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n75. 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesi ile 44 üncü maddesinin (b)\nfıkrasında sayılan görevleri yapar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n76. Mütevelli Heyete sunmak üzere Üniversitenin ön lisans, lisans, yüksek lisans ve doktora\ngibi tüm eğitim programlarına hangi yöntemle ve hangi sayıda öğrenci alınacağını, burs\nkontenjanları ile bursun şeklini ve miktarını belirler. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n77. Üniversitenin bütününü ilgilendiren yönetmelik, yönerge, usul ve esaslar ile diğer\ndüzenleme taslaklarını hazırlamak ve bu konularda görüş bildirir. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n78. Mütevelli Heyete sunmak üzere bir yıl içinde eğitimin yapılacağı dönem sayısı, eğitim-\nöğretim programlarının örgün ve yaygın eğitim olarak verilme biçimleri ve bileşimleri,\neğitim-öğretim programlarının sanayi-üniversite iş birliği konsepti içinde ortaklaşa\nyürütülmesi ve eğitim-öğretim programlarının içerikleri, süreleri ve diğer şartlarını belirler.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n79. Mütevelli Heyete sunmak üzere Türkiye Yeterlilikler Çerçevesinde ve ulusal\nyeterlilikler veri tabanında yer alacak yeterlilikler için ulusal düzenlemeler doğrultusunda\nÜniversite düzeyinde gerekli çalışmaları yapar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n80. Öğretim üyeliğine ve öğretim üyeliği dışındaki akademik kadrolara atama ve yükseltme\nkoşullarını belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n81. Fahri akademik unvanlar verilmesi konusunda fakülte kurullarının önerilerini\ndeğerlendirerek karar alır. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n82. Üniversite Yönetim Kuruluna ve Üniversitelerarası Kurula üye seçer. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n83. Fakülte kurulları ile Rektörlüğe bağlı enstitü ve yüksekokul kurullarının kararlarına\nyapılacak itirazları inceleyerek karara bağlar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n84. Üniversitenin akademik faaliyetleri ile ilgili konularda karar verir ve Mütevelli Heyet\ntarafından intikal ettirilen konularda görüş bildirir. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n85. Üniversiteyi ilgilendiren düzenleyici işlemlere ilişkin taslakları hazırlar veya ilgili",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "67. Fakülte kurulları ile rektörlüğe bağlı enstitü ve yüksekokul kurullarının kararlarına\nyapılacak itirazları inceleyerek karara bağlar. (Yükseköğretim Kanunu)\n68. Herhangi bir sebeple disiplin kurullarının teşekkül edememesi halinde eksik üyelikler\niçin eşdeğer unvana sahip öğretim üyeleri arasından üye belirler. (Yükseköğretim Kanunu)\n69. Üniversite kampüsünde sigara içme alanları belirler. (Yükseköğretim Kanunu)\n70. Yükseköğretim kurumları araştırma görevlisi kadrolarına atananlardan doktor öğretim\nüyesi kadrolarına atanabilmeleri için performansa dayalı kriterler belirler ve Yükseköğretim\nKurulunca onay için gönderir. (Yükseköğretim Kanunu)\n71. Mütevelli Heyet Başkanının onayına sunulacak yerli ve yabancı üniversite ve diğer\nkurumlarla yapılacak iş birliğinin ilkelerini belirler. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n72. Danışma kurulları, onur kurulu, komite, komisyon ve çalışma grupları oluşturulmasını\nMütevelli Heyetine teklif eder. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n73. Akademik çalışmaların üst düzeyde yürütülmesi için akademik yönden en üst düzeyde\nöğretim elemanlarının atanmasında, Devlet yükseköğretim kurumlarındaki atamalarda aranan\nasgari koşullara ek olarak, Üniversitenin akademik yönden gerekli gördüğü diğer şartlara\nilişkin görüş bildirir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n74. Mütevelli Heyetin onayından sonra Yükseköğretim Kuruluna sunulacak olan Üniversite\nbünyesinde fakülte, enstitü, yüksekokul, konservatuar, meslek yüksekokulu, dil eğitim\nmerkezi, hazırlık okulu kurulması; bölüm, program, anabilim ve ana sanat dalı, uygulama ve\naraştırma merkezi, sürekli eğitim merkezi ve teknoparklar açılması, birleştirilmesi veya\nkapatılması konularında karar verir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n75. 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesi ile 44 üncü maddesinin (b)\nfıkrasında sayılan görevleri yapar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n76. Mütevelli Heyete sunmak üzere Üniversitenin ön lisans, lisans, yüksek lisans ve doktora\ngibi tüm eğitim programlarına hangi yöntemle ve hangi sayıda öğrenci alınacağını, burs\nkontenjanları ile bursun şeklini ve miktarını belirler. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n77. Üniversitenin bütününü ilgilendiren yönetmelik, yönerge, usul ve esaslar ile diğer\ndüzenleme taslaklarını hazırlamak ve bu konularda görüş bildirir. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n78. Mütevelli Heyete sunmak üzere bir yıl içinde eğitimin yapılacağı dönem sayısı, eğitim-\nöğretim programlarının örgün ve yaygın eğitim olarak verilme biçimleri ve bileşimleri,\neğitim-öğretim programlarının sanayi-üniversite iş birliği konsepti içinde ortaklaşa\nyürütülmesi ve eğitim-öğretim programlarının içerikleri, süreleri ve diğer şartlarını belirler.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n79. Mütevelli Heyete sunmak üzere Türkiye Yeterlilikler Çerçevesinde ve ulusal\nyeterlilikler veri tabanında yer alacak yeterlilikler için ulusal düzenlemeler doğrultusunda\nÜniversite düzeyinde gerekli çalışmaları yapar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n80. Öğretim üyeliğine ve öğretim üyeliği dışındaki akademik kadrolara atama ve yükseltme\nkoşullarını belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n81. Fahri akademik unvanlar verilmesi konusunda fakülte kurullarının önerilerini\ndeğerlendirerek karar alır. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n82. Üniversite Yönetim Kuruluna ve Üniversitelerarası Kurula üye seçer. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n83. Fakülte kurulları ile Rektörlüğe bağlı enstitü ve yüksekokul kurullarının kararlarına\nyapılacak itirazları inceleyerek karara bağlar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n84. Üniversitenin akademik faaliyetleri ile ilgili konularda karar verir ve Mütevelli Heyet\ntarafından intikal ettirilen konularda görüş bildirir. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n85. Üniversiteyi ilgilendiren düzenleyici işlemlere ilişkin taslakları hazırlar veya ilgili",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b6",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (6. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "birimlerce hazırlanmış olanlar hakkındaki görüşlerini Rektöre bildirir. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n86. Organizasyon şemasında yapılacak değişikliklere, Genel Sekreterliğe ve Rektörlüğe\nbağlı birimlerden yeri değişecek olanlara ve kurulacak yeni birimlere karar verir. (OSTİM\nTeknik Üniversitesi Ana Yönetmeliği)\n87. Mütevelli Heyeti Başkanının onayına sunulmak üzere Rektörün yeni akademik ve idari\nofis kurulması teklifini değerlendirir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n88. Mütevelli Heyeti Başkanının onayına sunulmak üzere idari birimlerin ve politika\ngeliştirme ve uygulama ofislerinin görevleri ve çalışma esaslarını belirler. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n89. Rektörün yeni kurul, komisyon, komite, konsey ve kulüp kurulması ve idari birimlerin\nalt teşkilatlanması veya alt teşkilatlarda değişiklik yapılması teklifini değerlendirir. (OSTİM\nTeknik Üniversitesi Ana Yönetmeliği)\n90. Kurul, komisyon, komite, konsey ve kulüplerin kuruluş, görev ve çalışma esaslarını\nbelirlenir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n91. Akademik personelin performans değerlendirmesine yönelik kriterlerini belirler.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n92. Diploma programlarının dışında kalan ve bir belgelendirme ile sonuçlanan eğitim-\nöğretim etkinliklerinin, yeterlilikler çerçevesi, kalite güvencesi ve tanınma koşullarını\ntaşıması ve ulusal yeterlilikler veri tabanında yer alması konularında usul ve esasları belirler.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n93. Mezunların bilgi, beceri ve yetkinliklerini geliştirme ve güncellemelerine imkân vermek\niçin yaşam boyu öğrenme yaklaşımı çerçevesinde usul ve esasları belirler. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n94. Ar-Ge Odaklı Teknolojik Girişimcilik Programlarına yönelik başvurularını\ndeğerlendirecek üyelerin oluşturduğu Değerlendirme Komisyonu Rektörlük makamı\ntarafından belirlenen Rektör Yardımcısı Başkanlığında oluşturulur. Görev, yetki ve\nsorumluluklarını yerine getirmediklerinin tespit edilen komisyon üyelerinin görev süreleri\ndolmadan Rektör tarafından görevden alınmasına yönelik öneri sunar. (OSTİM Teknik\nÜniversitesi Ar-Ge Odaklı Teknolojik Girişimcilik Programları Destek Komisyonu\nYönergesi)\n95. Bilimsel Araştırma Projeleri Komisyonu, Rektör veya görevlendireceği bir Rektör\nYardımcısının başkanlığında Rektör tarafından görevlendirilmesi için Bilimsel Araştırma\nProjeleri Koordinasyon Birimi Koordinatörü ile diğer üyeleri önerir. (OSTİM Teknik\nÜniversitesi Bilimsel Araştırma Projeleri Yönergesi)\n96. DİLMER’de hangi kursların açılacağı gelen istekler dikkate alınarak her dönem başında\nDİLMER Yönetim Kurulu kararıyla belirlenir. Başvuru sayısı 5’in altında olan kurslar\naçılmaz, ancak, DİLMER Yönetim Kurulunun önerisi ile başvuru sayısı 5’in altında olan\nkursların açılmasına yönelik karar alır. (OSTİM Teknik Üniversitesi Dil Öğretim Uygulama\nve Araştırma Merkezi Kurs (Öğretim ve Sınav) Yönergesi)\n97. Türkçe Yeterlilik Sınavı (TYS)’ndan 60 puan ve üzeri alan adaylar bölüme başlayabilir.\nBu değerlendirme yapılırken 4 alandaki becerinin (Dinleme, Okuma, Konuşma, Yazma)\ntoplamı alınır. Her bir beceri 25 tam puan üzerinden değerlendirilir. Adaylar her beceri için 25\npuan üzerinden en az 15 puan almalıdır. 60 puanın altında kalan adaylar belirtilen seviyeden\nTürkçe Hazırlık eğitimine başlar. Geçme barajı puanı değiştirilmesine yönelik karar alabilir.\n(OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Kurs (Öğretim ve\nSınav) Yönergesi)\n98. Akademik yılsonunda, başarısız olan öğrenciler için, yeterli sayıda öğrencinin (en az 10\nkişi) başvurusu olması hâlinde DİLMER Müdürlüğün kararı ile yaz öğrenimi programı\ndüzenlenmesine yönelik karar alır, yaz öğrenimi ilgili hususları belirler. (OSTİM Teknik\nÜniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Kurs (Öğretim ve Sınav)\nYönergesi)\n99. Fahri Doktora unvanının verilecekleri ve koşulları belirler. (OSTİM Teknik Üniversitesi",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "birimlerce hazırlanmış olanlar hakkındaki görüşlerini Rektöre bildirir. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n86. Organizasyon şemasında yapılacak değişikliklere, Genel Sekreterliğe ve Rektörlüğe\nbağlı birimlerden yeri değişecek olanlara ve kurulacak yeni birimlere karar verir. (OSTİM\nTeknik Üniversitesi Ana Yönetmeliği)\n87. Mütevelli Heyeti Başkanının onayına sunulmak üzere Rektörün yeni akademik ve idari\nofis kurulması teklifini değerlendirir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n88. Mütevelli Heyeti Başkanının onayına sunulmak üzere idari birimlerin ve politika\ngeliştirme ve uygulama ofislerinin görevleri ve çalışma esaslarını belirler. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n89. Rektörün yeni kurul, komisyon, komite, konsey ve kulüp kurulması ve idari birimlerin\nalt teşkilatlanması veya alt teşkilatlarda değişiklik yapılması teklifini değerlendirir. (OSTİM\nTeknik Üniversitesi Ana Yönetmeliği)\n90. Kurul, komisyon, komite, konsey ve kulüplerin kuruluş, görev ve çalışma esaslarını\nbelirlenir. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n91. Akademik personelin performans değerlendirmesine yönelik kriterlerini belirler.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n92. Diploma programlarının dışında kalan ve bir belgelendirme ile sonuçlanan eğitim-\nöğretim etkinliklerinin, yeterlilikler çerçevesi, kalite güvencesi ve tanınma koşullarını\ntaşıması ve ulusal yeterlilikler veri tabanında yer alması konularında usul ve esasları belirler.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n93. Mezunların bilgi, beceri ve yetkinliklerini geliştirme ve güncellemelerine imkân vermek\niçin yaşam boyu öğrenme yaklaşımı çerçevesinde usul ve esasları belirler. (OSTİM Teknik\nÜniversitesi Ana Yönetmeliği)\n94. Ar-Ge Odaklı Teknolojik Girişimcilik Programlarına yönelik başvurularını\ndeğerlendirecek üyelerin oluşturduğu Değerlendirme Komisyonu Rektörlük makamı\ntarafından belirlenen Rektör Yardımcısı Başkanlığında oluşturulur. Görev, yetki ve\nsorumluluklarını yerine getirmediklerinin tespit edilen komisyon üyelerinin görev süreleri\ndolmadan Rektör tarafından görevden alınmasına yönelik öneri sunar. (OSTİM Teknik\nÜniversitesi Ar-Ge Odaklı Teknolojik Girişimcilik Programları Destek Komisyonu\nYönergesi)\n95. Bilimsel Araştırma Projeleri Komisyonu, Rektör veya görevlendireceği bir Rektör\nYardımcısının başkanlığında Rektör tarafından görevlendirilmesi için Bilimsel Araştırma\nProjeleri Koordinasyon Birimi Koordinatörü ile diğer üyeleri önerir. (OSTİM Teknik\nÜniversitesi Bilimsel Araştırma Projeleri Yönergesi)\n96. DİLMER’de hangi kursların açılacağı gelen istekler dikkate alınarak her dönem başında\nDİLMER Yönetim Kurulu kararıyla belirlenir. Başvuru sayısı 5’in altında olan kurslar\naçılmaz, ancak, DİLMER Yönetim Kurulunun önerisi ile başvuru sayısı 5’in altında olan\nkursların açılmasına yönelik karar alır. (OSTİM Teknik Üniversitesi Dil Öğretim Uygulama\nve Araştırma Merkezi Kurs (Öğretim ve Sınav) Yönergesi)\n97. Türkçe Yeterlilik Sınavı (TYS)’ndan 60 puan ve üzeri alan adaylar bölüme başlayabilir.\nBu değerlendirme yapılırken 4 alandaki becerinin (Dinleme, Okuma, Konuşma, Yazma)\ntoplamı alınır. Her bir beceri 25 tam puan üzerinden değerlendirilir. Adaylar her beceri için 25\npuan üzerinden en az 15 puan almalıdır. 60 puanın altında kalan adaylar belirtilen seviyeden\nTürkçe Hazırlık eğitimine başlar. Geçme barajı puanı değiştirilmesine yönelik karar alabilir.\n(OSTİM Teknik Üniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Kurs (Öğretim ve\nSınav) Yönergesi)\n98. Akademik yılsonunda, başarısız olan öğrenciler için, yeterli sayıda öğrencinin (en az 10\nkişi) başvurusu olması hâlinde DİLMER Müdürlüğün kararı ile yaz öğrenimi programı\ndüzenlenmesine yönelik karar alır, yaz öğrenimi ilgili hususları belirler. (OSTİM Teknik\nÜniversitesi Dil Öğretim Uygulama ve Araştırma Merkezi Kurs (Öğretim ve Sınav)\nYönergesi)\n99. Fahri Doktora unvanının verilecekleri ve koşulları belirler. (OSTİM Teknik Üniversitesi",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b7",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (7. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "Diploma, Diploma Eki ve Diğer Belgelerin Düzenlenmesine İlişkin Yönerge)\n100. Geçici mezuniyet belgesi örneğini belirler. (OSTİM Teknik Üniversitesi Diploma,\nDiploma Eki ve Diğer Belgelerin Düzenlenmesine İlişkin Yönerge)\n101. Diplomalarda ve Diploma Eki’nde kullanılacak kâğıdın türü, boyutu, şekli ve diğer\nözellikleri ile örneğini belirler. (OSTİM Teknik Üniversitesi Diploma, Diploma Eki ve Diğer\nBelgelerin Düzenlenmesine İlişkin Yönerge)\n102. Eğitim komisyonu; eğitim öğretimden sorumlu rektör yardımcısı başkanlığında Meslek\nYüksekokulu’ndan dört akademik personel, fakültelerden bir akademik personel, Kariyer\nPlanlama ve İşbaşı Eğitim Ofisi’nden bir personel, Hayat Boyu Öğrenme Uygulama ve\nAraştırma Merkezi Müdürlüğü’nden bir personel ve öğrenci işlerinden sorumlu genel sekreter\nyardımcısı ile öğrenci işleri daire başkanından oluşur. Öğrenci işleri daire başkanı raportörlük\ngörevi yapar. Komisyonda görev alacak akademik ve idari personeli, Rektör tarafından iki (2)\nyıllığına görevlendirilmek üzere önerir. (OSTİM Teknik Üniversitesi Eğitim Komisyonu\nYönergesi)\n103. Senatonun danışma organı olarak görev yapan Eğitim Komisyonunun tekliflerini\ninceleyerek karar alır. (OSTİM Teknik Üniversitesi Eğitim Komisyonu Yönergesi)\n104. Üniversitenin uyguladığı uygulamalı eğitim modelinin esaslarını belirler. (OSTİM\nTeknik Üniversitesi Eğitim Komisyonu Yönergesi)\n105. Uluslararası öğrenci kontenjanlarını belirler. (OSTİM Teknik Üniversitesi Uluslararası\nÖğrenci Kabulü Yönergesi)\n106. Akademik takvimde belirlenen süreler dahilinde başvuruda bulunan uluslararası\nöğrencilerin değerlendirilmeleri ve kabulleri için ön lisans, lisans, lisansüstü uluslararası\nöğrenci değerlendirme komisyonunu oluşturur. (OSTİM Teknik Üniversitesi Uluslararası\nÖğrenci Kabulü Yönergesi)\n107. Uygulamalı eğitim yapılan program veya bölümlerinde; planlanan uygulamalı eğitim\nfaaliyetlerinin yürütülmesi için Rektörün Uygulamalı Eğitimler Komisyonunun oluşturulması\nteklifini değerlendirir. (OSTİM Teknik Üniversitesi Uygulamalı Dersler Yönergesi)\n108. Üniversite Yayın Komisyonu yayınlar açısından esasları belirler, komisyon kararlarını\ninceleyerek onaylar. (OSTİM Teknik Üniversitesi Yayın Yönergesi)\n109. İlgili yönetim kurullarının teklifini değerlendirerek kurum İçi, kurumlararası, yurtdışı\nyükseköğretim kurumlarından ve merkezi yerleştirme puanı ile yatay geçiş kontenjanlarını,\nbaşvuru ve değerlendirme takvimini belirler. (OSTİM Teknik Üniversitesi Yatay Geçiş Esas\nve Usulleri)\n110. Kalite Komisyonu; aynı birimden birden fazla olmamak üzere Senato tarafından seçilen\nüyelerden oluşur. Komisyon üyeleri arasında Genel Sekreter, Strateji Geliştirme Daire\nBaşkanı ile Öğrenci Temsilcisi de bulunur. Kalite Komisyonunun başkanlığını Rektör,\nRektörün bulunmadığı zamanlarda ise Rektörün görevlendireceği Rektör Yardımcısı yapar.\n(OSTİM Teknik Üniversitesi Kalite Güvence Yönergesi)\n111. Kalite Komisyonu tarafından hazırlanan kurumsal değerlendirme ve iyileştirme\nçalışmalarının sonuçlarını içeren yıllık Kurumsal İç Değerlendirme Raporunu onaylar.\n(OSTİM Teknik Üniversitesi Kalite Güvence Yönergesi)\nYÖNETİM KURULUNUN GÖREVLERİ\n1. Üniversite Yönetim Kurulu idari faaliyetlerde rektöre yardımcı olur. (Yükseköğretim\nKanunu)\n2. Yükseköğretim üst kuruluşları ile senato kararlarının uygulanmasında, belirlenen plan\nve programlar doğrultusunda rektöre yardım eder. (Yükseköğretim Kanunu)\n3. Faaliyet plan ve programlarının uygulanmasını sağlar, üniversiteye bağlı birimlerin\nönerilerini dikkate alarak yatırım programını, bütçe tasarısı taslağını inceler ve kendi önerileri\nile birlikte rektörlüğe ve mütevelli heyetine sunar. (Yükseköğretim Kanunu)\n4. Üniversite yönetimi ile ilgili rektörün getireceği konularda karar alır. (Yükseköğretim\nKanunu)\n5. Fakülte, enstitü ve yüksekokul yönetim kurullarının kararlarına yapılacak itirazları\ninceleyerek kesin karar alır. (Yükseköğretim Kanunu)\n6. Doçentlik unvanına sahip olanlar yükseköğretim kurumları tarafından ilan edilen doçent",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Diploma, Diploma Eki ve Diğer Belgelerin Düzenlenmesine İlişkin Yönerge)\n100. Geçici mezuniyet belgesi örneğini belirler. (OSTİM Teknik Üniversitesi Diploma,\nDiploma Eki ve Diğer Belgelerin Düzenlenmesine İlişkin Yönerge)\n101. Diplomalarda ve Diploma Eki’nde kullanılacak kâğıdın türü, boyutu, şekli ve diğer\nözellikleri ile örneğini belirler. (OSTİM Teknik Üniversitesi Diploma, Diploma Eki ve Diğer\nBelgelerin Düzenlenmesine İlişkin Yönerge)\n102. Eğitim komisyonu; eğitim öğretimden sorumlu rektör yardımcısı başkanlığında Meslek\nYüksekokulu’ndan dört akademik personel, fakültelerden bir akademik personel, Kariyer\nPlanlama ve İşbaşı Eğitim Ofisi’nden bir personel, Hayat Boyu Öğrenme Uygulama ve\nAraştırma Merkezi Müdürlüğü’nden bir personel ve öğrenci işlerinden sorumlu genel sekreter\nyardımcısı ile öğrenci işleri daire başkanından oluşur. Öğrenci işleri daire başkanı raportörlük\ngörevi yapar. Komisyonda görev alacak akademik ve idari personeli, Rektör tarafından iki (2)\nyıllığına görevlendirilmek üzere önerir. (OSTİM Teknik Üniversitesi Eğitim Komisyonu\nYönergesi)\n103. Senatonun danışma organı olarak görev yapan Eğitim Komisyonunun tekliflerini\ninceleyerek karar alır. (OSTİM Teknik Üniversitesi Eğitim Komisyonu Yönergesi)\n104. Üniversitenin uyguladığı uygulamalı eğitim modelinin esaslarını belirler. (OSTİM\nTeknik Üniversitesi Eğitim Komisyonu Yönergesi)\n105. Uluslararası öğrenci kontenjanlarını belirler. (OSTİM Teknik Üniversitesi Uluslararası\nÖğrenci Kabulü Yönergesi)\n106. Akademik takvimde belirlenen süreler dahilinde başvuruda bulunan uluslararası\nöğrencilerin değerlendirilmeleri ve kabulleri için ön lisans, lisans, lisansüstü uluslararası\nöğrenci değerlendirme komisyonunu oluşturur. (OSTİM Teknik Üniversitesi Uluslararası\nÖğrenci Kabulü Yönergesi)\n107. Uygulamalı eğitim yapılan program veya bölümlerinde; planlanan uygulamalı eğitim\nfaaliyetlerinin yürütülmesi için Rektörün Uygulamalı Eğitimler Komisyonunun oluşturulması\nteklifini değerlendirir. (OSTİM Teknik Üniversitesi Uygulamalı Dersler Yönergesi)\n108. Üniversite Yayın Komisyonu yayınlar açısından esasları belirler, komisyon kararlarını\ninceleyerek onaylar. (OSTİM Teknik Üniversitesi Yayın Yönergesi)\n109. İlgili yönetim kurullarının teklifini değerlendirerek kurum İçi, kurumlararası, yurtdışı\nyükseköğretim kurumlarından ve merkezi yerleştirme puanı ile yatay geçiş kontenjanlarını,\nbaşvuru ve değerlendirme takvimini belirler. (OSTİM Teknik Üniversitesi Yatay Geçiş Esas\nve Usulleri)\n110. Kalite Komisyonu; aynı birimden birden fazla olmamak üzere Senato tarafından seçilen\nüyelerden oluşur. Komisyon üyeleri arasında Genel Sekreter, Strateji Geliştirme Daire\nBaşkanı ile Öğrenci Temsilcisi de bulunur. Kalite Komisyonunun başkanlığını Rektör,\nRektörün bulunmadığı zamanlarda ise Rektörün görevlendireceği Rektör Yardımcısı yapar.\n(OSTİM Teknik Üniversitesi Kalite Güvence Yönergesi)\n111. Kalite Komisyonu tarafından hazırlanan kurumsal değerlendirme ve iyileştirme\nçalışmalarının sonuçlarını içeren yıllık Kurumsal İç Değerlendirme Raporunu onaylar.\n(OSTİM Teknik Üniversitesi Kalite Güvence Yönergesi)\nYÖNETİM KURULUNUN GÖREVLERİ\n1. Üniversite Yönetim Kurulu idari faaliyetlerde rektöre yardımcı olur. (Yükseköğretim\nKanunu)\n2. Yükseköğretim üst kuruluşları ile senato kararlarının uygulanmasında, belirlenen plan\nve programlar doğrultusunda rektöre yardım eder. (Yükseköğretim Kanunu)\n3. Faaliyet plan ve programlarının uygulanmasını sağlar, üniversiteye bağlı birimlerin\nönerilerini dikkate alarak yatırım programını, bütçe tasarısı taslağını inceler ve kendi önerileri\nile birlikte rektörlüğe ve mütevelli heyetine sunar. (Yükseköğretim Kanunu)\n4. Üniversite yönetimi ile ilgili rektörün getireceği konularda karar alır. (Yükseköğretim\nKanunu)\n5. Fakülte, enstitü ve yüksekokul yönetim kurullarının kararlarına yapılacak itirazları\ninceleyerek kesin karar alır. (Yükseköğretim Kanunu)\n6. Doçentlik unvanına sahip olanlar yükseköğretim kurumları tarafından ilan edilen doçent",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b8",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (8. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "kadrolarına başvuran adayların durumları rektör tespit edilen varsa biri ilgili birim yöneticisi,\nen az biri de o üniversite dışından olmak üzere üç profesör tarafından düzenlenen raporları\ninceleyerek karar alır. (Yükseköğretim Kanunu)\n7. Profesörlük kadrosuna başvuran adayların durumlarını ve bilimsel niteliklerini tespit\netmek için en az üçü başka üniversitelerden veya yüksek teknoloji enstitülerinden olmak\nüzere ilan edilen kadronun bilim alanıyla ilgili beş profesör seçer. Bu profesörler her aday için\nayrı ayrı olmak üzere birer rapor yazarlar ve kadroya atanacak birden fazla aday varsa\ntercihlerini bildirirler. Bu raporları inceleyerek karar alır. (Yükseköğretim Kanunu)\n8. Yükseköğretim kurumlarında, sözleşme ile görevlendirilecek yabancı uyruklu öğretim\nelemanları, ilgili fakülte, enstitü veya yüksekokul yönetim kurulunun önerisini değerlendirir.\nUygun görüşü üzerine rektör tarafından atanırlar. (Yükseköğretim Kanunu)\n9. Yükseköğretim kurumlarının sözleşmeli öğretim üyesi olarak istihdam edilebilir.\nSözleşmeler, aylık çalışma süresi seksen saati geçmemek üzere bir yıla kadar yapılabilir.\nSözleşmeli öğretim üyesi olarak istihdam edilecekler hakkında karar verir. (Yükseköğretim\nKanunu)\n10. Yükseköğretim kurumları dışındaki kuruluş veya kişilerce, üniversite içinde veya\nhizmetin gerektirdiği yerde, üniversiteler ve bağlı birimlerden istenecek, bilimsel görüş proje,\naraştırma ve benzeri hizmetlere ilişkin esasları ve ücretleri belirler. (Yükseköğretim Kanunu)\n11. Öğretim elemanları; ilgili kurumların talebi ve kendisinin muvafakati, ihtiyaç duyulan\nkonularda, özlük işlemleri kendi kurumlarınca yürütülmek kaydıyla, diğer kamu kurum ve\nkuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarında geçici olarak\ngörevlendirilmesine ilişkin karar alır.  Rektörün onayı ile görevlendirilebilir. (Yükseköğretim\nKanunu)\n12. Öğretim elemanları yurt dışına gönderilme halleri dışında mesleklerine ait hizmetlerde\nyetiştirilmek, eğitilmek, bilgilerini artırmak veya staj yapmak için Cumhurbaşkanınca\nüniversiteler itibariyle bir yılı geçmeyecek şekilde her yıl belirlenecek kontenjan ve süreler\ndahilinde yurt dışına gönderilebilecekleri gibi aynı amaçlarla dış burslara dayanılarak da\ngönderilebilirler. Yurt dışına gönderileceklerin kontenjanları belirler. (Yükseköğretim\nKanunu)\n13. Öğretim elemanlarından kendilerine yurt dışı kuruluşlarınca burs veya ücret sağlananlar,\ngörev yapacakları sürece Yükseköğretim Kurulunun belirleyeceği esaslara göre aylıklı veya\naylıksız izinli de sayılabilmelerine karar verir. (Yükseköğretim Kanunu)\n14. Ek ders ücretini belirler. (Yükseköğretim Kanunu)\n15. Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından burs verilenler veya burs alma\nşartlarını taşıyanlara öncelik verilmek suretiyle hizmetlerine ihtiyaç duyulan öğrenciler,\nöğrenim gördükleri yükseköğretim kurumlarındaki geçici işlerde kısmi zamanlı olarak\nçalıştırılabilir. Kısmi zamanlı olarak çalıştırılan öğrencilere ödenecek ücreti belirler.\n(Yükseköğretim Kanunu)\n16. Ders aracı olarak kullanılan kitap ve her türlü materyali öğretim elemanları kendi\nhesaplarına bastıramaz ve çoğaltamazlar, bunlar üniversite tarafından basılır, bastırılır veya\nçoğaltılır. Eğitim-öğretim yılı içinde bastırılacak kitapları belirler. (Yükseköğretim Kanunu)\n17. Soruşturma açılan öğretim elemanları, fakülte, enstitü ve yüksekokul sekreterleri\nhakkında kurulda (3) üye görev alır. (Yükseköğretim Kanunu)\n18. Üniversite disiplin kurulu üniversite yönetim kuruludur. (Yükseköğretim Kanunu)\n19. Disiplin amirleri ve kurullarınca verilen disiplin cezalarına itirazları değerlendirir.\n(Yükseköğretim Kanunu)\n20. Yükseköğretim kurumları, Ar-Ge ve yenilikçilikle ilgili olarak kamu ve özel sektör ile\niş birliği yapmak, üretilen bilgi ve yapılan buluşları fikri mülkiyet kapsamında koruma altına\nalmak ve uygulamaya aktarmak üzere, Yükseköğretim Kurulundan önceden izin almak\nkaydıyla, sermaye şirketi statüsünde teknoloji transfer ofisi kurulması kararını alır.\n(Yükseköğretim Kanunu)",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "kadrolarına başvuran adayların durumları rektör tespit edilen varsa biri ilgili birim yöneticisi,\nen az biri de o üniversite dışından olmak üzere üç profesör tarafından düzenlenen raporları\ninceleyerek karar alır. (Yükseköğretim Kanunu)\n7. Profesörlük kadrosuna başvuran adayların durumlarını ve bilimsel niteliklerini tespit\netmek için en az üçü başka üniversitelerden veya yüksek teknoloji enstitülerinden olmak\nüzere ilan edilen kadronun bilim alanıyla ilgili beş profesör seçer. Bu profesörler her aday için\nayrı ayrı olmak üzere birer rapor yazarlar ve kadroya atanacak birden fazla aday varsa\ntercihlerini bildirirler. Bu raporları inceleyerek karar alır. (Yükseköğretim Kanunu)\n8. Yükseköğretim kurumlarında, sözleşme ile görevlendirilecek yabancı uyruklu öğretim\nelemanları, ilgili fakülte, enstitü veya yüksekokul yönetim kurulunun önerisini değerlendirir.\nUygun görüşü üzerine rektör tarafından atanırlar. (Yükseköğretim Kanunu)\n9. Yükseköğretim kurumlarının sözleşmeli öğretim üyesi olarak istihdam edilebilir.\nSözleşmeler, aylık çalışma süresi seksen saati geçmemek üzere bir yıla kadar yapılabilir.\nSözleşmeli öğretim üyesi olarak istihdam edilecekler hakkında karar verir. (Yükseköğretim\nKanunu)\n10. Yükseköğretim kurumları dışındaki kuruluş veya kişilerce, üniversite içinde veya\nhizmetin gerektirdiği yerde, üniversiteler ve bağlı birimlerden istenecek, bilimsel görüş proje,\naraştırma ve benzeri hizmetlere ilişkin esasları ve ücretleri belirler. (Yükseköğretim Kanunu)\n11. Öğretim elemanları; ilgili kurumların talebi ve kendisinin muvafakati, ihtiyaç duyulan\nkonularda, özlük işlemleri kendi kurumlarınca yürütülmek kaydıyla, diğer kamu kurum ve\nkuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarında geçici olarak\ngörevlendirilmesine ilişkin karar alır.  Rektörün onayı ile görevlendirilebilir. (Yükseköğretim\nKanunu)\n12. Öğretim elemanları yurt dışına gönderilme halleri dışında mesleklerine ait hizmetlerde\nyetiştirilmek, eğitilmek, bilgilerini artırmak veya staj yapmak için Cumhurbaşkanınca\nüniversiteler itibariyle bir yılı geçmeyecek şekilde her yıl belirlenecek kontenjan ve süreler\ndahilinde yurt dışına gönderilebilecekleri gibi aynı amaçlarla dış burslara dayanılarak da\ngönderilebilirler. Yurt dışına gönderileceklerin kontenjanları belirler. (Yükseköğretim\nKanunu)\n13. Öğretim elemanlarından kendilerine yurt dışı kuruluşlarınca burs veya ücret sağlananlar,\ngörev yapacakları sürece Yükseköğretim Kurulunun belirleyeceği esaslara göre aylıklı veya\naylıksız izinli de sayılabilmelerine karar verir. (Yükseköğretim Kanunu)\n14. Ek ders ücretini belirler. (Yükseköğretim Kanunu)\n15. Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından burs verilenler veya burs alma\nşartlarını taşıyanlara öncelik verilmek suretiyle hizmetlerine ihtiyaç duyulan öğrenciler,\nöğrenim gördükleri yükseköğretim kurumlarındaki geçici işlerde kısmi zamanlı olarak\nçalıştırılabilir. Kısmi zamanlı olarak çalıştırılan öğrencilere ödenecek ücreti belirler.\n(Yükseköğretim Kanunu)\n16. Ders aracı olarak kullanılan kitap ve her türlü materyali öğretim elemanları kendi\nhesaplarına bastıramaz ve çoğaltamazlar, bunlar üniversite tarafından basılır, bastırılır veya\nçoğaltılır. Eğitim-öğretim yılı içinde bastırılacak kitapları belirler. (Yükseköğretim Kanunu)\n17. Soruşturma açılan öğretim elemanları, fakülte, enstitü ve yüksekokul sekreterleri\nhakkında kurulda (3) üye görev alır. (Yükseköğretim Kanunu)\n18. Üniversite disiplin kurulu üniversite yönetim kuruludur. (Yükseköğretim Kanunu)\n19. Disiplin amirleri ve kurullarınca verilen disiplin cezalarına itirazları değerlendirir.\n(Yükseköğretim Kanunu)\n20. Yükseköğretim kurumları, Ar-Ge ve yenilikçilikle ilgili olarak kamu ve özel sektör ile\niş birliği yapmak, üretilen bilgi ve yapılan buluşları fikri mülkiyet kapsamında koruma altına\nalmak ve uygulamaya aktarmak üzere, Yükseköğretim Kurulundan önceden izin almak\nkaydıyla, sermaye şirketi statüsünde teknoloji transfer ofisi kurulması kararını alır.\n(Yükseköğretim Kanunu)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b9",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (9. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "21. Kendi kurumlarında yapılmakta olan normal örgün öğretimde zorunlu ders yükünün en\naz yarısını doldurmuş olanlara öncelik verilmek üzere ikinci öğretimde hangi öğretim\nelemanlarının görevlendirileceğine, bölüm kurulunun görüşünü dikkate alarak karar verir.\n(Yükseköğretim Kurumlarında İkili Öğretim Yapılması, 2547 Sayılı Yükseköğretim\nKanununun Bazı Maddelerinin Değiştirilmesi ve Bu Kanuna Bir Ek Madde Eklenmesi\nHakkında Kanun)\n22. İkinci lisansüstü öğretime kabul edilecek öğrencilerin ödeyecekleri öğrenim ücretini,\nmaliyetleri dikkate alarak Yükseköğretim Kurulunca belirlenecek üst limiti aşmamak şartıyla\ntespit eder. (Yükseköğretim Kurumlarında İkili Öğretim Yapılması, 2547 Sayılı\nYükseköğretim Kanununun Bazı Maddelerinin Değiştirilmesi ve Bu Kanuna Bir Ek Madde\nEklenmesi Hakkında Kanun)\n23. Üniversitenin stratejik planını, ayrıntılı bütçesini, akademik ve idari personel ihtiyacı ile\nyatırım ihtiyaç ve programlarını, ilgili birimlerin ve Üniversite Yönetim Kurulunun görüş ve\nönerilerini aldıktan sonra Mütevelli Heyete sunar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n24. Üniversitenin örgün ve yaygın eğitim-öğretim programları ile diğer eğitim ve uygulama\nbirimlerinin müfredatlarını transfere imkân verecek tasarımda, ilgili birimlerin ve Üniversite\nYönetim Kurulunun önerilerini aldıktan sonra hazırlayıp Üniversite Senatosuna sunar.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n25. Üniversiteye alınacak Türk ve yabancı uyruklu öğrenci sayılarını, burslu öğrenci\nkontenjanlarını ve verilecek burs miktarlarını, Üniversite Yönetim Kurulunun görüşünü alarak\nbelirlemek ve Mütevelli Heyet Başkanının onayına sunar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n26. Yükseköğretim üst kuruluşlarının, Mütevelli Heyetin ve Senatonun kararlarının\nuygulanmasında, belirlenen plan ve programlar doğrultusunda Rektöre yardım eder. (OSTİM\nTeknik Üniversitesi Ana Yönetmeliği)\n27. Üniversitenin yönetimiyle ilgili olarak Rektörün getireceği konularda kararlar alır,\nönerilerde bulunur. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n28. Faaliyet plan ve programlarının uygulanmasını sağlar, Üniversiteye bağlı birimlerin\nönerilerini dikkate alarak yatırım programlarını, bütçe taslağını inceler ve önerilerini\nMütevelli Heyete sunar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n29. Rektörün önerisi üzerine, bütçe fasılları arasında aktarma önerilerini Mütevelli Heyete\nsunar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n30. İlgili birimlerin görüşlerini ve gerektiğinde Senato onayını alarak Üniversiteye bağlı\ntüm birim ve merkezler tarafından yürütülecek kurs, seminer, proje ve danışmanlık ve benzeri\nhizmetlere ilişkin ücretlerle bu ücretlerin alınma şekil ve zamanlarını belirler, Mütevelli\nHeyete sunar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n31. Yurt dışı ve yurt içinde görevlendirilecek akademik ve idari personelin yolluk ve\nharcırahlarını belirler ve Mütevelli Heyete sunar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n32. Üniversitenin disiplin kurulu olarak görev yapar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n33. Fakülte, enstitü, yüksekokul ve meslek yüksekokulu yönetim kurullarının kararlarına\nyapılan itirazları inceleyerek kesin karara bağlar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n34. Üniversite yönetimiyle ilgili olarak Rektörün getireceği diğer konularda karar alır.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n35. Öğretim elemanlarının bilimsel yönden denetlenmeleri, eğitim-öğretim, bilimsel\naraştırma, yayın, seminer ve OSTİM Teknik Üniversitesi Ana Yönetmeliği öngörülen\nfaaliyetler üzerinden yapılır. Her akademik yıl sonunda bölümünün geçmiş yıldaki eğitim-\nöğretim ve araştırma faaliyetleriyle, gelecek yıldaki çalışma planını belirten raporu ve\ngörüşleri, yetersizlik ile ilgili durumları inceler. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n36. Akademik yönetici ve akademik personelin haftalık asgari ders yükü 2547 sayılı\nKanunda öngörüldüğü gibidir. Asgari ders yüklerinin arttırılmasına yönelik teklifi verir.",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "21. Kendi kurumlarında yapılmakta olan normal örgün öğretimde zorunlu ders yükünün en\naz yarısını doldurmuş olanlara öncelik verilmek üzere ikinci öğretimde hangi öğretim\nelemanlarının görevlendirileceğine, bölüm kurulunun görüşünü dikkate alarak karar verir.\n(Yükseköğretim Kurumlarında İkili Öğretim Yapılması, 2547 Sayılı Yükseköğretim\nKanununun Bazı Maddelerinin Değiştirilmesi ve Bu Kanuna Bir Ek Madde Eklenmesi\nHakkında Kanun)\n22. İkinci lisansüstü öğretime kabul edilecek öğrencilerin ödeyecekleri öğrenim ücretini,\nmaliyetleri dikkate alarak Yükseköğretim Kurulunca belirlenecek üst limiti aşmamak şartıyla\ntespit eder. (Yükseköğretim Kurumlarında İkili Öğretim Yapılması, 2547 Sayılı\nYükseköğretim Kanununun Bazı Maddelerinin Değiştirilmesi ve Bu Kanuna Bir Ek Madde\nEklenmesi Hakkında Kanun)\n23. Üniversitenin stratejik planını, ayrıntılı bütçesini, akademik ve idari personel ihtiyacı ile\nyatırım ihtiyaç ve programlarını, ilgili birimlerin ve Üniversite Yönetim Kurulunun görüş ve\nönerilerini aldıktan sonra Mütevelli Heyete sunar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n24. Üniversitenin örgün ve yaygın eğitim-öğretim programları ile diğer eğitim ve uygulama\nbirimlerinin müfredatlarını transfere imkân verecek tasarımda, ilgili birimlerin ve Üniversite\nYönetim Kurulunun önerilerini aldıktan sonra hazırlayıp Üniversite Senatosuna sunar.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n25. Üniversiteye alınacak Türk ve yabancı uyruklu öğrenci sayılarını, burslu öğrenci\nkontenjanlarını ve verilecek burs miktarlarını, Üniversite Yönetim Kurulunun görüşünü alarak\nbelirlemek ve Mütevelli Heyet Başkanının onayına sunar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n26. Yükseköğretim üst kuruluşlarının, Mütevelli Heyetin ve Senatonun kararlarının\nuygulanmasında, belirlenen plan ve programlar doğrultusunda Rektöre yardım eder. (OSTİM\nTeknik Üniversitesi Ana Yönetmeliği)\n27. Üniversitenin yönetimiyle ilgili olarak Rektörün getireceği konularda kararlar alır,\nönerilerde bulunur. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n28. Faaliyet plan ve programlarının uygulanmasını sağlar, Üniversiteye bağlı birimlerin\nönerilerini dikkate alarak yatırım programlarını, bütçe taslağını inceler ve önerilerini\nMütevelli Heyete sunar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n29. Rektörün önerisi üzerine, bütçe fasılları arasında aktarma önerilerini Mütevelli Heyete\nsunar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n30. İlgili birimlerin görüşlerini ve gerektiğinde Senato onayını alarak Üniversiteye bağlı\ntüm birim ve merkezler tarafından yürütülecek kurs, seminer, proje ve danışmanlık ve benzeri\nhizmetlere ilişkin ücretlerle bu ücretlerin alınma şekil ve zamanlarını belirler, Mütevelli\nHeyete sunar. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n31. Yurt dışı ve yurt içinde görevlendirilecek akademik ve idari personelin yolluk ve\nharcırahlarını belirler ve Mütevelli Heyete sunar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n32. Üniversitenin disiplin kurulu olarak görev yapar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n33. Fakülte, enstitü, yüksekokul ve meslek yüksekokulu yönetim kurullarının kararlarına\nyapılan itirazları inceleyerek kesin karara bağlar. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n34. Üniversite yönetimiyle ilgili olarak Rektörün getireceği diğer konularda karar alır.\n(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n35. Öğretim elemanlarının bilimsel yönden denetlenmeleri, eğitim-öğretim, bilimsel\naraştırma, yayın, seminer ve OSTİM Teknik Üniversitesi Ana Yönetmeliği öngörülen\nfaaliyetler üzerinden yapılır. Her akademik yıl sonunda bölümünün geçmiş yıldaki eğitim-\nöğretim ve araştırma faaliyetleriyle, gelecek yıldaki çalışma planını belirten raporu ve\ngörüşleri, yetersizlik ile ilgili durumları inceler. (OSTİM Teknik Üniversitesi Ana\nYönetmeliği)\n36. Akademik yönetici ve akademik personelin haftalık asgari ders yükü 2547 sayılı\nKanunda öngörüldüğü gibidir. Asgari ders yüklerinin arttırılmasına yönelik teklifi verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b10",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (10. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n37. Üniversite bünyesinde lokanta, kafeterya, kantin ve benzeri olarak hizmet verebilecek\nyerler ile Üniversiteyi geliştirmek amacıyla kurulabilecek sağlık tesisleri ve diğer tesisler\nişletilmek üzere, işletmecilere kiraya verilmesi için karar verir. Bu tesislerin işletilmesinde\nuyulması gereken esasları belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n38. DİLMER Yönetim Kurulunun açılan yeni şubelere ve onların işleyişine ilişkin esasları\ninceler. (OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezi\nYönetmeliği)\n39. Lisansüstü programlara kaydolan öğrencilerin öğrenim ücretleri ve öğrenim burslarına\nilişkin hususlar Üniversite Yönetim Kurulunun önerisi üzerine Mütevelli Heyeti tarafından\nbelirlenir. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n40. Öğrenciye, sağlık, askerlik, yurt içi veya yurt dışı yükseköğretim kurumlarında eğitim,\nmaddi ve ailevi nedenlerle, ilgili yönetim kurulu kararıyla bir defada en çok iki yarıyıl olmak\nüzere, toplamda en fazla dört yarıyıl için izin verilebilir. Zorunlu hallerde bu süreleri uzatır.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n41. İlgili yönetim kurulunun gerekçeli teklifi ile yaz öğretimi programlarında yer alan\nderslerin açılmasına karar verir. (OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\n42. Yabancı Diller Yüksekokulu Yönetim kurulunun gerekçeli teklifi ile İngilizce hazırlık\nprogramı için yaz öğretimi açılmasına karar verir. (OSTİM Teknik Üniversitesi Yaz Öğretimi\nYönetmeliği)\n43. Yaz öğretiminde görev alacak öğretim elemanları sadece bir ders verebilir. Ancak ilgili\nyönetim kurulunun gerekçeli teklifi ve ders sayısının ikiye yükseltilmesine karar verir.\n(OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\n44. Yaz öğretimi öğrenim ücretleri ve öğretim elemanlarına ödenecek ders ücreti belirler,\nmütevelli Heyetine sunar. (OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\n45. Akademik Danışmanlara verdikleri hizmet için düzenleme yapar, Mütevelli Heyetine\nsunar. (OSTİM Teknik Üniversitesi Akademik ve Proje Yazım Merkezi Yönergesi)\n46. Ar-Ge Odaklı Teknolojik Girişimcilik Programları Destek Komisyonu tarafından\nprojeler Hakem Raporu, TTO/PGYO Raporu ve başvuru sahibinin yapacağı sunum ile birlikte\ndeğerlendirme yapar. Uygun bulunanlar hakkında karar verir. (OSTİM Teknik Üniversitesi\nAr-Ge Odaklı Teknolojik Girişimcilik Programları Destek Komisyonu Yönergesi)\n47. Birden çok katılımcının katılımını gerektiren durumlarda Fakülte, Enstitü veya\nMYO’nun müracaatı üzerine finansal destek verilmesine karar verir. (OSTİM Teknik\nÜniversitesi Bilimsel ve Sanatsal Faaliyetlere Katılım ve Finansal Destek Yönergesi)\n48. Lisansüstü tezler ile sanatta yeterlik çalışmalarının sunumunda da Tez Danışmanı ve\nlisansüstü öğrencisi söz konusu faaliyete katılım için finansal destek almalarına karar verir.(\nOSTİM Teknik Üniversitesi Bilimsel ve Sanatsal Faaliyetlere Katılım ve Finansal Destek\nYönergesi)\n49. Mimarlık ve Tasarım Fakülte akademik personelinin sergiye katılımlarında, ürünlerin\nsergiye taşınması ve hazır hale getirilmesi faaliyeti için Fakülte Yönetim Kurulu Kararı ile\nfinansal destek talebini değerlendirir. (OSTİM Teknik Üniversitesi Bilimsel ve Sanatsal\nFaaliyetlere Katılım ve Finansal Destek Yönergesi)\n50. Bilimsel Yayınlar Teşvik Kuruluna yapılan bilimsel teşvik başvurularını\ndeğerlendirmek üzere, Rektörün önerisiyle, 3 yıl için bir Bilimsel Yayınları Teşvik Kurulu\nbelirler. (OSTİM Teknik Üniversitesi Bilimsel Yayınları Teşvik Yönergesi)\n51. Bilimsel yayınlar için teşvik miktarları hesaplanırken başvuru yapılan teşvik türü\ndikkate alınır. Teşvik türleri kapsamında başvuru yapan personele verilebilecek teşvik\nmiktarlarına ilişkin ilgili formüllerde yer alan sabit tutarı, her akademik yıl başında belirler,\nMütevelli Heyet Başkanlığının onayından sonra kesinleşir. (OSTİM Teknik Üniversitesi\nBilimsel Yayınları Teşvik Yönergesi)",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "(OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n37. Üniversite bünyesinde lokanta, kafeterya, kantin ve benzeri olarak hizmet verebilecek\nyerler ile Üniversiteyi geliştirmek amacıyla kurulabilecek sağlık tesisleri ve diğer tesisler\nişletilmek üzere, işletmecilere kiraya verilmesi için karar verir. Bu tesislerin işletilmesinde\nuyulması gereken esasları belirler. (OSTİM Teknik Üniversitesi Ana Yönetmeliği)\n38. DİLMER Yönetim Kurulunun açılan yeni şubelere ve onların işleyişine ilişkin esasları\ninceler. (OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezi\nYönetmeliği)\n39. Lisansüstü programlara kaydolan öğrencilerin öğrenim ücretleri ve öğrenim burslarına\nilişkin hususlar Üniversite Yönetim Kurulunun önerisi üzerine Mütevelli Heyeti tarafından\nbelirlenir. (OSTİM Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği)\n40. Öğrenciye, sağlık, askerlik, yurt içi veya yurt dışı yükseköğretim kurumlarında eğitim,\nmaddi ve ailevi nedenlerle, ilgili yönetim kurulu kararıyla bir defada en çok iki yarıyıl olmak\nüzere, toplamda en fazla dört yarıyıl için izin verilebilir. Zorunlu hallerde bu süreleri uzatır.\n(OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği)\n41. İlgili yönetim kurulunun gerekçeli teklifi ile yaz öğretimi programlarında yer alan\nderslerin açılmasına karar verir. (OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\n42. Yabancı Diller Yüksekokulu Yönetim kurulunun gerekçeli teklifi ile İngilizce hazırlık\nprogramı için yaz öğretimi açılmasına karar verir. (OSTİM Teknik Üniversitesi Yaz Öğretimi\nYönetmeliği)\n43. Yaz öğretiminde görev alacak öğretim elemanları sadece bir ders verebilir. Ancak ilgili\nyönetim kurulunun gerekçeli teklifi ve ders sayısının ikiye yükseltilmesine karar verir.\n(OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\n44. Yaz öğretimi öğrenim ücretleri ve öğretim elemanlarına ödenecek ders ücreti belirler,\nmütevelli Heyetine sunar. (OSTİM Teknik Üniversitesi Yaz Öğretimi Yönetmeliği)\n45. Akademik Danışmanlara verdikleri hizmet için düzenleme yapar, Mütevelli Heyetine\nsunar. (OSTİM Teknik Üniversitesi Akademik ve Proje Yazım Merkezi Yönergesi)\n46. Ar-Ge Odaklı Teknolojik Girişimcilik Programları Destek Komisyonu tarafından\nprojeler Hakem Raporu, TTO/PGYO Raporu ve başvuru sahibinin yapacağı sunum ile birlikte\ndeğerlendirme yapar. Uygun bulunanlar hakkında karar verir. (OSTİM Teknik Üniversitesi\nAr-Ge Odaklı Teknolojik Girişimcilik Programları Destek Komisyonu Yönergesi)\n47. Birden çok katılımcının katılımını gerektiren durumlarda Fakülte, Enstitü veya\nMYO’nun müracaatı üzerine finansal destek verilmesine karar verir. (OSTİM Teknik\nÜniversitesi Bilimsel ve Sanatsal Faaliyetlere Katılım ve Finansal Destek Yönergesi)\n48. Lisansüstü tezler ile sanatta yeterlik çalışmalarının sunumunda da Tez Danışmanı ve\nlisansüstü öğrencisi söz konusu faaliyete katılım için finansal destek almalarına karar verir.(\nOSTİM Teknik Üniversitesi Bilimsel ve Sanatsal Faaliyetlere Katılım ve Finansal Destek\nYönergesi)\n49. Mimarlık ve Tasarım Fakülte akademik personelinin sergiye katılımlarında, ürünlerin\nsergiye taşınması ve hazır hale getirilmesi faaliyeti için Fakülte Yönetim Kurulu Kararı ile\nfinansal destek talebini değerlendirir. (OSTİM Teknik Üniversitesi Bilimsel ve Sanatsal\nFaaliyetlere Katılım ve Finansal Destek Yönergesi)\n50. Bilimsel Yayınlar Teşvik Kuruluna yapılan bilimsel teşvik başvurularını\ndeğerlendirmek üzere, Rektörün önerisiyle, 3 yıl için bir Bilimsel Yayınları Teşvik Kurulu\nbelirler. (OSTİM Teknik Üniversitesi Bilimsel Yayınları Teşvik Yönergesi)\n51. Bilimsel yayınlar için teşvik miktarları hesaplanırken başvuru yapılan teşvik türü\ndikkate alınır. Teşvik türleri kapsamında başvuru yapan personele verilebilecek teşvik\nmiktarlarına ilişkin ilgili formüllerde yer alan sabit tutarı, her akademik yıl başında belirler,\nMütevelli Heyet Başkanlığının onayından sonra kesinleşir. (OSTİM Teknik Üniversitesi\nBilimsel Yayınları Teşvik Yönergesi)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b11",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (11. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "52. Burs ve indirim oranlarını belirler, Mütevelli Heyetin onayına sunar. (OSTİM Teknik\nÜniversitesi Burs ve İndirim Yönergesi)\n53. Rektörün yönlendirmesi ile Genel Sekreterlik tarafından hazırlanan ve Rektör tarafından\nsunulan Bütçe tasarısını kabul eder, kabul edilen tasarı, Rektör tarafından Mütevelli Heyetin\nonayına sunulur. (OSTİM Teknik Üniversitesi Bütçe Yönergesi)\n54. Ostim Teknik Üniversitesi Rektörü tarafından önerilen engelli öğrenci birimine\nbaşkanlık edecek rektör yardımcısını görevlendirir. (OSTİM Teknik Üniversitesi Engelli\nÖğrenci Birimi Yönergesi)\n55. Erasmus Programına katılacak öğrenciler faaliyetin her bir dönemi için 30 (+/-3) AKTS\nders alır. Kalan hibe ödemesi, öğrencinin başarılı olduğu toplam kredi sayısı üzerinden\nyapılacaktır. Bir dönem için, en az 20 AKTS ile başarılı olarak dönen öğrenciye tam ödeme\nyapılacak olup 11-19 AKTS ile dönen öğrenciler kalan hibelerini alıp alamayacakları, 0-11\nAKTS ile dönen öğrencinin gitmeden önce aldığı hibeyi geri iade edip etmeyeceği yönelik\nErasmus Komisyonunun teklifini değerlendirir. (OSTİM Teknik Üniversitesi Erasmus\nProgramı Yönergesi)\n56. Rektörün teklifi ile 3 yıl süre ile görev yapacak Fikri ve Sınai Haklar Komisyonu\nüyelerini belirler, Mütevelli Heyet Başkanına arz edilir. (OSTİM Teknik Üniversitesi Fikri ve\nSınai Mülkiyet Hakları Yönergesi)\n57. Fikri ve Sınai Haklar Komisyonu Başkanı tarafından sunulan Fikri ve Sınai Haklar\nkonusundaki yıllık bütçeleri değerlendirir. (OSTİM Teknik Üniversitesi Fikri ve Sınai\nMülkiyet Hakları Yönergesi)\n58. Fikri ve Sınai Haklar Komisyonu, bildirilen buluşun başvurusunun Üniversite adına\nyapılıp yapılmayacağına ilişkin önerisini Üniversite Yönetim Kuruluna sunar. Buluş\nbaşvurusunun yapılıp yapılmayacağına karar verir. (OSTİM Teknik Üniversitesi Fikri ve\nSınai Mülkiyet Hakları Yönergesi)\n59. Üniversite’nin hak sahibi olduğu fikri ve sınai haklara ilişkin olarak yapılan\nticarileştirme, projelendirme, know-how transferi gibi faaliyetler sonucunda elde edilen\ngelirin buluş sahibine aktarılacak tutarı, Sınai Mülkiyet Kanunu, Çalışan Buluşlarına,\nYükseköğretim Kurumlarında Gerçekleştirilen Buluşlara Ve Kamu Destekli Projelerde Ortaya\nÇıkan Buluşlara Dair Yönetmelik ile ilgili mevzuattaki sınırlardan daha düşük veya yüksek\nolmamak kaydıyla Fikri ve Sınai Haklar Komisyonunun önerisi ve Rektörlük makamının\nteklifine ilişkin görüş bildirir, Mütevelli Heyet tarafından karar verilir. (OSTİM Teknik\nÜniversitesi Fikri ve Sınai Mülkiyet Hakları Yönergesi)\n60. OSTİM Teknik Üniversitesi İktisadi İşletme Yönetim Kurulu, Rektör, ilgili Rektör\nYardımcısı, Üniversite Yönetim Kurulu tarafından üç yıl için atanacak dört üye ve İktisadi\nİşletme Müdürü olmak üzere 7 kişiden oluşur. Yönetim Kuruluna 4 üye atar. (OSTİM Teknik\nÜniversitesi İktisadi İşletme Çalışma Yönergesi)\n61. En az 1 yıllık çalışma süresini doldurmuş olan akademik personelin, kütüphane, tez,\naraştırma, yüksek lisans, doktora çalışmaları vb. akademik faaliyetleriyle ilgili olarak\nbölüm/program/anabilim dalı başkanının önerisi ve dekanın/müdürün teklifi üzerine haftada 1\ngün üniversite dışında bulunabilmesi için izin verilmesi hususunu inceleyerek ve karar verir.\n(OSTİM Teknik Üniversitesi İzin Yönergesi)\n62. Akademik personel için, bilimsel ve akademik çalışmalarda bulunmak, mesleki\ngelişimlerine katkıda bulunmak amacıyla yurt içi veya dışında bulunan üniversitelerde\ngörevlendirilmek üzere ilgili Yönetim Kurulu Kararı üzerine ücretsiz izin verilmesine ilişkin\nkarar verir. (OSTİM Teknik Üniversitesi İzin Yönergesi)\n63. Öğretim üyeliği kadrolarına yükseltme ve atanma süreçleri, bir Rektör Yardımcısı\nbaşkanlığında Üniversite Yönetim Kurulu tarafından seçilen en az üç (3) Profesörden oluşan\nÖğretim Üyesi Atama-Yükseltme Değerlendirme Kurulu tarafından yürütülür. Öğretim Üyesi\nAtama-Yükseltme Değerlendirme Kurulunun görev süresi 1 Ocak-31 Aralık olmak üzere bir\ntakvim yılıdır. Öğretim Üyesi Atama-Yükseltme Değerlendirme Kuruluna en az (3) profesör",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "52. Burs ve indirim oranlarını belirler, Mütevelli Heyetin onayına sunar. (OSTİM Teknik\nÜniversitesi Burs ve İndirim Yönergesi)\n53. Rektörün yönlendirmesi ile Genel Sekreterlik tarafından hazırlanan ve Rektör tarafından\nsunulan Bütçe tasarısını kabul eder, kabul edilen tasarı, Rektör tarafından Mütevelli Heyetin\nonayına sunulur. (OSTİM Teknik Üniversitesi Bütçe Yönergesi)\n54. Ostim Teknik Üniversitesi Rektörü tarafından önerilen engelli öğrenci birimine\nbaşkanlık edecek rektör yardımcısını görevlendirir. (OSTİM Teknik Üniversitesi Engelli\nÖğrenci Birimi Yönergesi)\n55. Erasmus Programına katılacak öğrenciler faaliyetin her bir dönemi için 30 (+/-3) AKTS\nders alır. Kalan hibe ödemesi, öğrencinin başarılı olduğu toplam kredi sayısı üzerinden\nyapılacaktır. Bir dönem için, en az 20 AKTS ile başarılı olarak dönen öğrenciye tam ödeme\nyapılacak olup 11-19 AKTS ile dönen öğrenciler kalan hibelerini alıp alamayacakları, 0-11\nAKTS ile dönen öğrencinin gitmeden önce aldığı hibeyi geri iade edip etmeyeceği yönelik\nErasmus Komisyonunun teklifini değerlendirir. (OSTİM Teknik Üniversitesi Erasmus\nProgramı Yönergesi)\n56. Rektörün teklifi ile 3 yıl süre ile görev yapacak Fikri ve Sınai Haklar Komisyonu\nüyelerini belirler, Mütevelli Heyet Başkanına arz edilir. (OSTİM Teknik Üniversitesi Fikri ve\nSınai Mülkiyet Hakları Yönergesi)\n57. Fikri ve Sınai Haklar Komisyonu Başkanı tarafından sunulan Fikri ve Sınai Haklar\nkonusundaki yıllık bütçeleri değerlendirir. (OSTİM Teknik Üniversitesi Fikri ve Sınai\nMülkiyet Hakları Yönergesi)\n58. Fikri ve Sınai Haklar Komisyonu, bildirilen buluşun başvurusunun Üniversite adına\nyapılıp yapılmayacağına ilişkin önerisini Üniversite Yönetim Kuruluna sunar. Buluş\nbaşvurusunun yapılıp yapılmayacağına karar verir. (OSTİM Teknik Üniversitesi Fikri ve\nSınai Mülkiyet Hakları Yönergesi)\n59. Üniversite’nin hak sahibi olduğu fikri ve sınai haklara ilişkin olarak yapılan\nticarileştirme, projelendirme, know-how transferi gibi faaliyetler sonucunda elde edilen\ngelirin buluş sahibine aktarılacak tutarı, Sınai Mülkiyet Kanunu, Çalışan Buluşlarına,\nYükseköğretim Kurumlarında Gerçekleştirilen Buluşlara Ve Kamu Destekli Projelerde Ortaya\nÇıkan Buluşlara Dair Yönetmelik ile ilgili mevzuattaki sınırlardan daha düşük veya yüksek\nolmamak kaydıyla Fikri ve Sınai Haklar Komisyonunun önerisi ve Rektörlük makamının\nteklifine ilişkin görüş bildirir, Mütevelli Heyet tarafından karar verilir. (OSTİM Teknik\nÜniversitesi Fikri ve Sınai Mülkiyet Hakları Yönergesi)\n60. OSTİM Teknik Üniversitesi İktisadi İşletme Yönetim Kurulu, Rektör, ilgili Rektör\nYardımcısı, Üniversite Yönetim Kurulu tarafından üç yıl için atanacak dört üye ve İktisadi\nİşletme Müdürü olmak üzere 7 kişiden oluşur. Yönetim Kuruluna 4 üye atar. (OSTİM Teknik\nÜniversitesi İktisadi İşletme Çalışma Yönergesi)\n61. En az 1 yıllık çalışma süresini doldurmuş olan akademik personelin, kütüphane, tez,\naraştırma, yüksek lisans, doktora çalışmaları vb. akademik faaliyetleriyle ilgili olarak\nbölüm/program/anabilim dalı başkanının önerisi ve dekanın/müdürün teklifi üzerine haftada 1\ngün üniversite dışında bulunabilmesi için izin verilmesi hususunu inceleyerek ve karar verir.\n(OSTİM Teknik Üniversitesi İzin Yönergesi)\n62. Akademik personel için, bilimsel ve akademik çalışmalarda bulunmak, mesleki\ngelişimlerine katkıda bulunmak amacıyla yurt içi veya dışında bulunan üniversitelerde\ngörevlendirilmek üzere ilgili Yönetim Kurulu Kararı üzerine ücretsiz izin verilmesine ilişkin\nkarar verir. (OSTİM Teknik Üniversitesi İzin Yönergesi)\n63. Öğretim üyeliği kadrolarına yükseltme ve atanma süreçleri, bir Rektör Yardımcısı\nbaşkanlığında Üniversite Yönetim Kurulu tarafından seçilen en az üç (3) Profesörden oluşan\nÖğretim Üyesi Atama-Yükseltme Değerlendirme Kurulu tarafından yürütülür. Öğretim Üyesi\nAtama-Yükseltme Değerlendirme Kurulunun görev süresi 1 Ocak-31 Aralık olmak üzere bir\ntakvim yılıdır. Öğretim Üyesi Atama-Yükseltme Değerlendirme Kuruluna en az (3) profesör",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:senato_ve_yonetim_kurulunun_calisma_usul_ve_ek2b12",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2 (12. bölüm)",
+   "madde_basligi": "SENATONUN GÖREVLERİ",
+   "tam_metin": "seçer. (OSTİM Teknik üniversitesi Öğretim Üyesi Atama ve Yükseltme Yönergesi)\n64. Uluslararası öğrenci eğitim ücretlerini her yıl belirler, Mütevelli Heyeti onayına sunar.\n(OSTİM Teknik Üniversitesi Uluslararası Öğrenci Kabulü Yönergesi)\n65. Rektörlük tarafından belirlenen harcırah limitlerine ilişkin karar verir. (OSTİM Teknik\nÜniversitesi Seyahat Yönergesi)\n66. Üniversite Yayın Komisyonu, bir Rektör Yardımcısının başkanlığında, Üniversite\nYönetim Kurulunun kendi içinden seçeceği iki üyeden oluşur. Seçilen üyelerin görev süreleri,\nyönetim kurulu üyeliklerinin süresiyle sınırlıdır. Yayın Komisyonuna kendi içinden (2) üye\nseçer. Komisyon kararlarını onaylar. (OSTİM Teknik Üniversitesi Yayın Yönergesi)\n67. Basılması ya da elektronik ortamda yayımlanması uygun bulunan eserin hükümler\nçerçevesinde yazar(lar)a telif ücreti hesaplanır ve ödenir. Hesaplama Üniversite Yayın\nKomisyonu tarafından yapılır. Ödeme Üniversite Yönetim Kurulu kararı ile Üniversite\ntarafından yapılır. (OSTİM Teknik Üniversitesi Yayın Yönergesi)\n68. Çeviri yayın(lar) için çevirmen(ler)in yayın hakkına sahip kişi ve/veya\nkurum/kuruluştan izin alması gerekir. Telif ücretinin Üniversite bütçesinden ödenip\nödenmemesine Yayın Komisyonunun önerisi ile Üniversite Yönetim Kurulu karar verir.(\nOSTİM Teknik Üniversitesi Yayın Yönergesi)\n69. Ostim Teknik Üniversitesi Yayınları kural olarak Üniversite veya Üniversitenin iktisadi\nişletmesi aracılığı ile satılır. Üniversite yayınlarının başka bir dağıtım şirketi, yayınevi ya da\nşahıs tarafından satılmasına Üniversite Yayın Komisyonunun önerisi ile karar verir.( OSTİM\nTeknik Üniversitesi Yayın Yönergesi)\n70. SKS Müdürlüğüne Eylül ayını sonuna kadar tüm birimler tarafından bildirilen kısmi\nzamanlı çalıştırabilecekleri öğrenci sayılarını akademik yıl başında belirler. (OSTİM Teknik\nÜniversitesi Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları)",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "seçer. (OSTİM Teknik üniversitesi Öğretim Üyesi Atama ve Yükseltme Yönergesi)\n64. Uluslararası öğrenci eğitim ücretlerini her yıl belirler, Mütevelli Heyeti onayına sunar.\n(OSTİM Teknik Üniversitesi Uluslararası Öğrenci Kabulü Yönergesi)\n65. Rektörlük tarafından belirlenen harcırah limitlerine ilişkin karar verir. (OSTİM Teknik\nÜniversitesi Seyahat Yönergesi)\n66. Üniversite Yayın Komisyonu, bir Rektör Yardımcısının başkanlığında, Üniversite\nYönetim Kurulunun kendi içinden seçeceği iki üyeden oluşur. Seçilen üyelerin görev süreleri,\nyönetim kurulu üyeliklerinin süresiyle sınırlıdır. Yayın Komisyonuna kendi içinden (2) üye\nseçer. Komisyon kararlarını onaylar. (OSTİM Teknik Üniversitesi Yayın Yönergesi)\n67. Basılması ya da elektronik ortamda yayımlanması uygun bulunan eserin hükümler\nçerçevesinde yazar(lar)a telif ücreti hesaplanır ve ödenir. Hesaplama Üniversite Yayın\nKomisyonu tarafından yapılır. Ödeme Üniversite Yönetim Kurulu kararı ile Üniversite\ntarafından yapılır. (OSTİM Teknik Üniversitesi Yayın Yönergesi)\n68. Çeviri yayın(lar) için çevirmen(ler)in yayın hakkına sahip kişi ve/veya\nkurum/kuruluştan izin alması gerekir. Telif ücretinin Üniversite bütçesinden ödenip\nödenmemesine Yayın Komisyonunun önerisi ile Üniversite Yönetim Kurulu karar verir.(\nOSTİM Teknik Üniversitesi Yayın Yönergesi)\n69. Ostim Teknik Üniversitesi Yayınları kural olarak Üniversite veya Üniversitenin iktisadi\nişletmesi aracılığı ile satılır. Üniversite yayınlarının başka bir dağıtım şirketi, yayınevi ya da\nşahıs tarafından satılmasına Üniversite Yayın Komisyonunun önerisi ile karar verir.( OSTİM\nTeknik Üniversitesi Yayın Yönergesi)\n70. SKS Müdürlüğüne Eylül ayını sonuna kadar tüm birimler tarafından bildirilen kısmi\nzamanlı çalıştırabilecekleri öğrenci sayılarını akademik yıl başında belirler. (OSTİM Teknik\nÜniversitesi Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları)",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 30.06.2025 153 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 28.08.2025 89"
+}

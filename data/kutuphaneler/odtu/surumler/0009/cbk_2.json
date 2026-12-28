@@ -1,0 +1,481 @@
+{
+ "mevzuat_id": "mevzuat:cbk_2",
+ "ad": "2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesi",
+ "kisa_ad": "2 s. CBK Genel Kadro ve Usulü",
+ "madde_prefix": "cbk_2",
+ "norm_turu": "Cumhurbaşkanlığı Kararnamesi",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "2 sayılı CBK Genel Kadro ve Usulü.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:cbk_2_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesinin amacı, kapsamında bulunan kamu kurum ve kuruluşlarına ait kadro ve pozisyonların ihdası, iptali ve kullanılmasına dair esas ve usulleri düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesinin amacı, kapsamında bulunan kamu kurum ve kuruluşlarına ait kadro ve pozisyonların ihdası, iptali ve kullanılmasına dair esas ve usulleri düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununa ekli (I), (II) ve (IV) sayılı cetvellerde yer alan idareler ile bunlara bağlı döner sermayeli kuruluşlar, kanunlarla veya Cumhurbaşkanlığı Kararnameleriyle kurulan diğer idareler, fonlar ve kefalet sandıkları hakkında uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununa ekli (I), (II) ve (IV) sayılı cetvellerde yer alan idareler ile bunlara bağlı döner sermayeli kuruluşlar, kanunlarla veya Cumhurbaşkanlığı Kararnameleriyle kurulan diğer idareler, fonlar ve kefalet sandıkları hakkında uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "İstisnalar",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi hükümleri, Cumhurbaşkanlığı Genel Sekreterliği, Türkiye Büyük Millet Meclisi Başkanlığı İdari Teşkilatı personelinin kadro ve pozisyonları ile milli güvenlik sebebiyle gizli kalması gereken kadro ve pozisyonlar hakkında uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi hükümleri, Cumhurbaşkanlığı Genel Sekreterliği, Türkiye Büyük Millet Meclisi Başkanlığı İdari Teşkilatı personelinin kadro ve pozisyonları ile milli güvenlik sebebiyle gizli kalması gereken kadro ve pozisyonlar hakkında uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Kadro ve pozisyon cetveli",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşların;\na) 657 sayılı Kanuna tabi memur kadroları ekli (I) sayılı cetvelde,\nb) Hâkimlik ve savcılık mesleklerinde bulunanlara ve bu mesleklerden sayılan görevlere ait kadroları (II) sayılı cetvelde,\nc) Öğretim elemanı kadroları (III) sayılı cetvelde,\nç) Sözleşmeli personel pozisyonları (IV) sayılı cetvelde,\nd) İşçi kadroları (V) sayılı cetvelde, düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşların;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "657 sayılı Kanuna tabi memur kadroları ekli (I) sayılı cetvelde,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Hâkimlik ve savcılık mesleklerinde bulunanlara ve bu mesleklerden sayılan görevlere ait kadroları (II) sayılı cetvelde,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğretim elemanı kadroları (III) sayılı cetvelde,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sözleşmeli personel pozisyonları (IV) sayılı cetvelde,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşçi kadroları (V) sayılı cetvelde, düzenlenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Kadro ihdası",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşların kadroları Cumhurbaşkanlığı Kararnamesiyle ihdas edilir.\n(2) (Mülga:RG-21/4/2021-31461-CK-73/41 md.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşların kadroları Cumhurbaşkanlığı Kararnamesiyle ihdas edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Mülga:RG-21/4/2021-31461-CK-73/41 md.)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kadroların dağılımı",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesine eklenen kadroların, eklendikleri tarihten itibaren bir ay içinde ilgili kurum ve kuruluşlarca unvan, sınıf, derece ve adet belirtilmek suretiyle, yurtiçinde merkez, taşra ve döner sermaye teşkilatlarında birimler itibariyle, yurtdışında ise toplam sayı olarak dağılımı yapılır.\n(2) (Değişik:RG-21/4/2021-31461-CK-73/42 md.) Birinci fıkraya göre yapılan kadro dağılımı incelenmek üzere kamu personeli bilgi sisteminin ilgili alanına kaydedilir. Kadrolar, bu dağılımların Cumhurbaşkanlığınca onaylanmasını müteakip kullanılabilir. Bu dağılımdan sonra kadrolarda yapılacak birim değişikliklerinde de aynı usule uyulur.\n(3) Bu Cumhurbaşkanlığı Kararnamesine eklenen (III) sayılı cetveldeki kadroların, eklendikleri tarihten itibaren bir ay içinde derece, unvan ve adet itibariyle, bir üniversite içinde ilgili anabilim dalları arasında dağılımı, yükseköğretim kurumlarının görüşü alınarak Yükseköğretim Kurulu tarafından yapılır. Bu dağılım kamu personeli bilgi sisteminin bulunduğu kuruma bildirilir. Bu dağılımda sonradan yapılacak değişiklikler de aynı usule tabidir.\n(4) İhdas edilen veya değiştirilen kadrolar, bunlara ilişkin dağılım cetvellerinin (…) onaylandığı tarihten itibaren geçerli olmak üzere kullanılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesine eklenen kadroların, eklendikleri tarihten itibaren bir ay içinde ilgili kurum ve kuruluşlarca unvan, sınıf, derece ve adet belirtilmek suretiyle, yurtiçinde merkez, taşra ve döner sermaye teşkilatlarında birimler itibariyle, yurtdışında ise toplam sayı olarak dağılımı yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-21/4/2021-31461-CK-73/42 md.) Birinci fıkraya göre yapılan kadro dağılımı incelenmek üzere kamu personeli bilgi sisteminin ilgili alanına kaydedilir. Kadrolar, bu dağılımların Cumhurbaşkanlığınca onaylanmasını müteakip kullanılabilir. Bu dağılımdan sonra kadrolarda yapılacak birim değişikliklerinde de aynı usule uyulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesine eklenen (III) sayılı cetveldeki kadroların, eklendikleri tarihten itibaren bir ay içinde derece, unvan ve adet itibariyle, bir üniversite içinde ilgili anabilim dalları arasında dağılımı, yükseköğretim kurumlarının görüşü alınarak Yükseköğretim Kurulu tarafından yapılır. Bu dağılım kamu personeli bilgi sisteminin bulunduğu kuruma bildirilir. Bu dağılımda sonradan yapılacak değişiklikler de aynı usule tabidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İhdas edilen veya değiştirilen kadrolar, bunlara ilişkin dağılım cetvellerinin (…) onaylandığı tarihten itibaren geçerli olmak üzere kullanılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kadro değişikliği",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşlara verilmiş bulunan ve ekli cetvellerde gösterilen dolu kadrolarda derece değişikliği Cumhurbaşkanlığınca yapılır.\n(2) Kurum ve kuruluşlara verilmiş bulunan ve ekli cetvellerde gösterilen kadrolardan boş olanların;\na) Hizmetlerin ifası için ihtiyaç duyulan kadroların karşılanması amacıyla sınıf, unvan ve derecelerinin değiştirilmesi,\nb) İptali, Cumhurbaşkanlığına bağlı, ilgili veya ilişkili kurum ve kuruluşun veya bakanlığın talepleri üzerine Cumhurbaşkanınca yapılır.\n(3) Bu değişiklik işlemleri her kurum için yılda en fazla iki defa yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşlara verilmiş bulunan ve ekli cetvellerde gösterilen dolu kadrolarda derece değişikliği Cumhurbaşkanlığınca yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurum ve kuruluşlara verilmiş bulunan ve ekli cetvellerde gösterilen kadrolardan boş olanların;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hizmetlerin ifası için ihtiyaç duyulan kadroların karşılanması amacıyla sınıf, unvan ve derecelerinin değiştirilmesi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İptali, Cumhurbaşkanlığına bağlı, ilgili veya ilişkili kurum ve kuruluşun veya bakanlığın talepleri üzerine Cumhurbaşkanınca yapılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu değişiklik işlemleri her kurum için yılda en fazla iki defa yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Sürekli işçi kadroları ve sözleşmeli personel pozisyonları",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kuruluşların,\na) Atölye, şantiye, fabrika ve çiftlik gibi işçi istihdamı zorunlu olan hizmet birimleri ile temizlik, koruma ve güvenlik, bakım ve onarım gibi destek hizmetleri için Cumhurbaşkanınca sürekli işçi kadrosu ihdas edilebilir.\nb) (Değişik:RG-21/4/2021-31461-CK-73/43 md.) Sürekli işçi kadrolarına ilişkin birimler arası aktarmalar Cumhurbaşkanlığınca yapılır.\nc) Sürekli işçi kadrolarından boş olanların açıktan atama amacıyla kullanılması, ilgili mevzuatı uyarınca yükümlü oldukları engelli ve eski hükümlü işçi atamaları ile sürekli işçiyken askerlik görevi sebebiyle kurumlarından ayrılanlardan muvazzaf askerlik hizmeti dönüşü göreve başlayacaklar hariç Cumhurbaşkanlığının iznine tâbidir.\n(2) Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kuruluşların,\na) Sözleşmeli personel pozisyonları; sayı, unvan, nitelik, sözleşme ücreti ve sürelerinin belirlenmesi suretiyle merkezde toplam sayı olarak, taşrada ise bölge veya il bazında Cumhurbaşkanınca ihdas edilebilir.\nb) (Değişik:RG-21/4/2021-31461-CK-73/43 md.) Sözleşmeli personel pozisyonlarına ilişkin birimler arası aktarmalar Cumhurbaşkanlığınca yapılır.\nc) Sözleşmeli personel pozisyonlarından boş olanların açıktan alım amacıyla kullanılması, Cumhurbaşkanlığının iznine tâbidir. (Ek cümle: RG-6/2/2019-30678 - CK-31/1 md.) Yükseköğretim kurumlarının araştırma-geliştirme proje hizmetlerine ilişkin pozisyonlarda çalıştırılacaklar için açıktan alım izni aranmaz.\n(3) İhdas ve izin işlemleri tamamlanmaksızın sürekli işçi ve sözleşmeli personel çalıştırılamaz.\n(4) Boş kadro ve pozisyonlara yapılacak atamalar, atamanın yapıldığı tarihten itibaren bir ay içerisinde Strateji ve Bütçe Başkanlığına bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kuruluşların,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Atölye, şantiye, fabrika ve çiftlik gibi işçi istihdamı zorunlu olan hizmet birimleri ile temizlik, koruma ve güvenlik, bakım ve onarım gibi destek hizmetleri için Cumhurbaşkanınca sürekli işçi kadrosu ihdas edilebilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik:RG-21/4/2021-31461-CK-73/43 md.) Sürekli işçi kadrolarına ilişkin birimler arası aktarmalar Cumhurbaşkanlığınca yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sürekli işçi kadrolarından boş olanların açıktan atama amacıyla kullanılması, ilgili mevzuatı uyarınca yükümlü oldukları engelli ve eski hükümlü işçi atamaları ile sürekli işçiyken askerlik görevi sebebiyle kurumlarından ayrılanlardan muvazzaf askerlik hizmeti dönüşü göreve başlayacaklar hariç Cumhurbaşkanlığının iznine tâbidir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kuruluşların,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sözleşmeli personel pozisyonları; sayı, unvan, nitelik, sözleşme ücreti ve sürelerinin belirlenmesi suretiyle merkezde toplam sayı olarak, taşrada ise bölge veya il bazında Cumhurbaşkanınca ihdas edilebilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik:RG-21/4/2021-31461-CK-73/43 md.) Sözleşmeli personel pozisyonlarına ilişkin birimler arası aktarmalar Cumhurbaşkanlığınca yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sözleşmeli personel pozisyonlarından boş olanların açıktan alım amacıyla kullanılması, Cumhurbaşkanlığının iznine tâbidir. (Ek cümle: RG-6/2/2019-30678 - CK-31/1 md.) Yükseköğretim kurumlarının araştırma-geliştirme proje hizmetlerine ilişkin pozisyonlarda çalıştırılacaklar için açıktan alım izni aranmaz."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İhdas ve izin işlemleri tamamlanmaksızın sürekli işçi ve sözleşmeli personel çalıştırılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Boş kadro ve pozisyonlara yapılacak atamalar, atamanın yapıldığı tarihten itibaren bir ay içerisinde Strateji ve Bütçe Başkanlığına bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Kadro ve pozisyon unvanları",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesine ekli cetvellerde yer almayan kadro ve pozisyon unvanları kullanılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesine ekli cetvellerde yer almayan kadro ve pozisyon unvanları kullanılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Kadro araştırmaları",
+   "tam_metin": "(1) (Değişik:RG-21/4/2021-31461-CK-73/44 md.) Cumhurbaşkanlığı, bu Cumhurbaşkanlığı Kararnamesinin kapsamındaki kurumların kadro, pozisyon ve iş analizlerini yapar ve gerekli standartları belirler.\n(2) (Ek:RG-9/8/2026-33335-CK-200/1 md.) Cumhurbaşkanlığı, bu Cumhurbaşkanlığı Kararnamesine ekli cetvellerde yer alan her bir kadro ve pozisyon için ayrı bir kod belirleyebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-21/4/2021-31461-CK-73/44 md.) Cumhurbaşkanlığı, bu Cumhurbaşkanlığı Kararnamesinin kapsamındaki kurumların kadro, pozisyon ve iş analizlerini yapar ve gerekli standartları belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek:RG-9/8/2026-33335-CK-200/1 md.) Cumhurbaşkanlığı, bu Cumhurbaşkanlığı Kararnamesine ekli cetvellerde yer alan her bir kadro ve pozisyon için ayrı bir kod belirleyebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Açıktan ve nakil suretiyle atama sayıları",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşlarının; memur ve öğretim elemanı kadrolarına açıktan veya diğer kurum ve kuruluşlardan nakil suretiyle yapabilecekleri yıllık atama sayısı, bu sayı sınırlamasına tabi tutulmayacak atamalar ile uygulamaya ilişkin hususlar, öğretim elemanları için Yükseköğretim Kurulunun görüşü alınmak suretiyle (…) Cumhurbaşkanınca belirlenir.\n(2) Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşlarca 657 sayılı Kanunun 59 uncu ve 92 nci maddeleri uyarınca yapılabilecek açıktan atamalar için Cumhurbaşkanlığından izin alınması zorunludur.\n(3) (Mülga:RG-21/4/2021-31461-CK-73/45 md.)\n(4) (Ek:RG-13/9/2018-30534-CK-17/2 md.) Öğretim elemanı kadrolarına, devlet yükseköğretim kurumları bünyesindeki birimler, önlisans, lisans ve lisansüstü programların sayısı, niteliği ve öğrenci sayıları ile yükseköğretim kurumunun eğitim-öğretim dışında yürüttüğü hizmetler dikkate alınarak Yükseköğretim Kurulunca çıkarılan norm kadro yönetmeliğine göre ilgili devlet yükseköğretim kurumunca atama yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşlarının; memur ve öğretim elemanı kadrolarına açıktan veya diğer kurum ve kuruluşlardan nakil suretiyle yapabilecekleri yıllık atama sayısı, bu sayı sınırlamasına tabi tutulmayacak atamalar ile uygulamaya ilişkin hususlar, öğretim elemanları için Yükseköğretim Kurulunun görüşü alınmak suretiyle (…) Cumhurbaşkanınca belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşlarca 657 sayılı Kanunun 59 uncu ve 92 nci maddeleri uyarınca yapılabilecek açıktan atamalar için Cumhurbaşkanlığından izin alınması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Mülga:RG-21/4/2021-31461-CK-73/45 md.)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Ek:RG-13/9/2018-30534-CK-17/2 md.) Öğretim elemanı kadrolarına, devlet yükseköğretim kurumları bünyesindeki birimler, önlisans, lisans ve lisansüstü programların sayısı, niteliği ve öğrenci sayıları ile yükseköğretim kurumunun eğitim-öğretim dışında yürüttüğü hizmetler dikkate alınarak Yükseköğretim Kurulunca çıkarılan norm kadro yönetmeliğine göre ilgili devlet yükseköğretim kurumunca atama yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Bildirim",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesinin kapsamına giren kurum ve kuruluşlar ile 5018 sayılı Kanuna ekli cetvellerde yer alan diğer kamu idareleri kadro ve pozisyonlarının dolu- boş durumları ile bunlarda meydana gelen değişikliklere ilişkin bilgileri mart, haziran, eylül ve aralık aylarının son günleri itibarıyla düzenleyerek, anılan ayları izleyen ayın yirmisine kadar kamu personeli bilgi sistemine işlerler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesinin kapsamına giren kurum ve kuruluşlar ile 5018 sayılı Kanuna ekli cetvellerde yer alan diğer kamu idareleri kadro ve pozisyonlarının dolu- boş durumları ile bunlarda meydana gelen değişikliklere ilişkin bilgileri mart, haziran, eylül ve aralık aylarının son günleri itibarıyla düzenleyerek, anılan ayları izleyen ayın yirmisine kadar kamu personeli bilgi sistemine işlerler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yönetmelik ve tereddütlerin giderilmesi",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesinin uygulanmasına, kadro ve pozisyon işlemlerinin elektronik ortamda yürütülmesine ilişkin usul ve esaslar ile diğer hususlar (…) Cumhurbaşkanı tarafından çıkarılacak yönetmelikle belirlenir.\n(2) (Değişik:RG-21/4/2021-31461-CK-73/47 md.) Cumhurbaşkanlığı, bu Cumhurbaşkanlığı Kararnamesinin uygulanmasını yönlendirir ve ortaya çıkan tereddütleri giderir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesinin uygulanmasına, kadro ve pozisyon işlemlerinin elektronik ortamda yürütülmesine ilişkin usul ve esaslar ile diğer hususlar (…) Cumhurbaşkanı tarafından çıkarılacak yönetmelikle belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-21/4/2021-31461-CK-73/47 md.) Cumhurbaşkanlığı, bu Cumhurbaşkanlığı Kararnamesinin uygulanmasını yönlendirir ve ortaya çıkan tereddütleri giderir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Bazı kurum kadro ve pozisyonları",
+   "tam_metin": "(1) Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ile Jandarma ve Sahil Güvenlik Akademisinin ekli (I), (IV) ve (V) sayılı cetvellerde düzenlenenler haricindeki personeli ile Jandarma Hizmetleri Sınıfı ve Sahil Güvenlik Hizmetleri sınıfında yer alan personelinin gelecek yıla ilişkin kadro ve pozisyonları, bu Kararname hükümlerine tabi olmaksızın içinde bulunulan mali yılın kasım ayı sonuna kadar Cumhurbaşkanınca onaylanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ile Jandarma ve Sahil Güvenlik Akademisinin ekli (I), (IV) ve (V) sayılı cetvellerde düzenlenenler haricindeki personeli ile Jandarma Hizmetleri Sınıfı ve Sahil Güvenlik Hizmetleri sınıfında yer alan personelinin gelecek yıla ilişkin kadro ve pozisyonları, bu Kararname hükümlerine tabi olmaksızın içinde bulunulan mali yılın kasım ayı sonuna kadar Cumhurbaşkanınca onaylanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Atıflar",
+   "tam_metin": "(1) Diğer mevzuatta 13/12/1983 tarihli ve 190 sayılı Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararname, 2/9/1983 tarihli ve 78 sayılı Yükseköğretim Kurumları Öğretim Elemanlarının Kadroları Hakkında Kanun Hükmünde Kararname ve 18/5/1929 tarihli ve 1453 sayılı Zabitan ve Askeri Memurların Maaşatı Hakkında Kanuna yapılmış olan atıflar bu Cumhurbaşkanlığı Kararnamesine yapılmış sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diğer mevzuatta 13/12/1983 tarihli ve 190 sayılı Genel Kadro ve Usulü Hakkında Kanun Hükmünde Kararname, 2/9/1983 tarihli ve 78 sayılı Yükseköğretim Kurumları Öğretim Elemanlarının Kadroları Hakkında Kanun Hükmünde Kararname ve 18/5/1929 tarihli ve 1453 sayılı Zabitan ve Askeri Memurların Maaşatı Hakkında Kanuna yapılmış olan atıflar bu Cumhurbaşkanlığı Kararnamesine yapılmış sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_em2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 2",
+   "madde_basligi": "Düzenleyici ve denetleyici kurumların sürekli işçi kadroları",
+   "tam_metin": "(1) (Ek:26/6/2019-41/1 md.) 5018 sayılı Kanuna ekli (III) sayılı cetvelde yer alan kurum ve kuruluşların temizlik ile koruma ve güvenlik işlerini yürütmek için gerekli sürekli işçi kadrolarının ihdası, iptali ve kullanılmasına dair hususlar Cumhurbaşkanı kararıyla düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:26/6/2019-41/1 md.) 5018 sayılı Kanuna ekli (III) sayılı cetvelde yer alan kurum ve kuruluşların temizlik ile koruma ve güvenlik işlerini yürütmek için gerekli sürekli işçi kadrolarının ihdası, iptali ve kullanılmasına dair hususlar Cumhurbaşkanı kararıyla düzenlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_em3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 3",
+   "madde_basligi": "(İptal birinci ve ikinci cümle: Anayasa Mahkemesinin 13/12/2022…",
+   "tam_metin": "(1) (Ek:RG-26/12/2019-30990-CK-54/2 md.) (İptal birinci ve ikinci cümle: Anayasa Mahkemesinin 13/12/2022 Tarihli ve E: 2020/28, K: 2022/156 Sayılı Kararı ile.)\n(2) (İptal fıkra: Anayasa Mahkemesinin 13/12/2022 Tarihli ve E: 2020/28, K: 2022/156",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-26/12/2019-30990-CK-54/2 md.) (İptal birinci ve ikinci cümle: Anayasa Mahkemesinin 13/12/2022 Tarihli ve E: 2020/28, K: 2022/156 Sayılı Kararı ile.)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(İptal fıkra: Anayasa Mahkemesinin 13/12/2022 Tarihli ve E: 2020/28, K: 2022/156",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_em4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Ek Madde 4",
+   "madde_basligi": "Sayılı Kararı ile.)",
+   "tam_metin": "(1) (Ek:RG-9/8/2026-33335-CK-200/2 md.) Cumhurbaşkanlığı, kamu kurum ve kuruluşlarının bu Cumhurbaşkanlığı Kararnamesine ekli (I) sayılı cetvelde düzenlenen boş kadrolarını tutulu hale getirebilir ve serbest bırakabilir. Tutulan kadrolar, serbest bırakma işlemleri tamamlanıncaya kadar kullanılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-9/8/2026-33335-CK-200/2 md.) Cumhurbaşkanlığı, kamu kurum ve kuruluşlarının bu Cumhurbaşkanlığı Kararnamesine ekli (I) sayılı cetvelde düzenlenen boş kadrolarını tutulu hale getirebilir ve serbest bırakabilir. Tutulan kadrolar, serbest bırakma işlemleri tamamlanıncaya kadar kullanılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_gm1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Bu Cumhurbaşkanlığı Kararnamesine eklenmesi öngörülen cetveller ile cetvellerde…",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesine eklenmesi öngörülen cetveller ile cetvellerde yer alacak kadro ve pozisyonlar, bu Cumhurbaşkanlığı Kararnamesi esas ve usullerine uygun olarak en geç altı ay içerisinde hazırlanır ve Cumhurbaşkanınca onaylanan kadro ve pozisyonlar bu Cumhurbaşkanlığı Kararnamesinin eki sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesine eklenmesi öngörülen cetveller ile cetvellerde yer alacak kadro ve pozisyonlar, bu Cumhurbaşkanlığı Kararnamesi esas ve usullerine uygun olarak en geç altı ay içerisinde hazırlanır ve Cumhurbaşkanınca onaylanan kadro ve pozisyonlar bu Cumhurbaşkanlığı Kararnamesinin eki sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_gm2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "Yükseköğretim Kurulunca 11 inci maddenin dördüncü fıkrasına göre…",
+   "tam_metin": "(1) (Ek: RG-13/9/2018-30534 - CK-17/2 md.) Yükseköğretim Kurulunca 11 inci maddenin dördüncü fıkrasına göre hazırlanacak norm kadro yönetmeliği bu maddenin yürürlüğe girdiği tarihten itibaren altmış gün içerisinde yürürlüğe konulur. Yönetmelik yürürlüğe girinceye kadar yükseköğretim kurumları atama yetkisini yönetmeliğin yürürlüğe girmesini beklemeksizin kullanabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: RG-13/9/2018-30534 - CK-17/2 md.) Yükseköğretim Kurulunca 11 inci maddenin dördüncü fıkrasına göre hazırlanacak norm kadro yönetmeliği bu maddenin yürürlüğe girdiği tarihten itibaren altmış gün içerisinde yürürlüğe konulur. Yönetmelik yürürlüğe girinceye kadar yükseköğretim kurumları atama yetkisini yönetmeliğin yürürlüğe girmesini beklemeksizin kullanabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_gm3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 3",
+   "madde_basligi": "Bu maddenin yayımı tarihi itibarıyla bu Cumhurbaşkanlığı Kararnamesi…",
+   "tam_metin": "(1) (Ek: RG-9/1/2019-30650 Mükerrer - CK-26/1 md.) Bu maddenin yayımı tarihi itibarıyla bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşların ilgili mevzuat uyarınca yürürlükte olan kadro ve pozisyonlarından ekli (I), (II), (III), (IV) ve (V) sayılı cetvellerin kapsamına girenler bu cetvellerin ilgili bölümlerine eklenmiştir.\n(2) 2/7/2018 tarihli ve 703 sayılı Anayasada Yapılan Değişikliklere Uyum Sağlanması Amacıyla Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun Hükmünde Kararnamenin 45 inci maddesinde belirtilen kadro ve pozisyonlardan 14 üncü madde kapsamına girmeyenler, 1/1/2019 tarihinden itibaren geçerli olmak üzere bu Cumhurbaşkanlığı Kararnamesinin eki cetvellerin ilgili bölümlerine eklenmiş sayılır.\n(3) (Ek:RG-30/10/2024-32707-CK-166/1 md.) (İptal: Anayasa Mahkemesinin 26/11/2025",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: RG-9/1/2019-30650 Mükerrer - CK-26/1 md.) Bu maddenin yayımı tarihi itibarıyla bu Cumhurbaşkanlığı Kararnamesi kapsamına giren kurum ve kuruluşların ilgili mevzuat uyarınca yürürlükte olan kadro ve pozisyonlarından ekli (I), (II), (III), (IV) ve (V) sayılı cetvellerin kapsamına girenler bu cetvellerin ilgili bölümlerine eklenmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2/7/2018 tarihli ve 703 sayılı Anayasada Yapılan Değişikliklere Uyum Sağlanması Amacıyla Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun Hükmünde Kararnamenin 45 inci maddesinde belirtilen kadro ve pozisyonlardan 14 üncü madde kapsamına girmeyenler, 1/1/2019 tarihinden itibaren geçerli olmak üzere bu Cumhurbaşkanlığı Kararnamesinin eki cetvellerin ilgili bölümlerine eklenmiş sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Ek:RG-30/10/2024-32707-CK-166/1 md.) (İptal: Anayasa Mahkemesinin 26/11/2025",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:cbk_2_m17",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür. 2 SAYILI CUMHURBAŞKANLIĞI KARARNAMESİNE İŞLENEMEYEN HÜKÜMLER 1- 4/8/2018 tarihli ve 30499 sayılı Resmî Gazete’de yayımlanan 15 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesinin ikinci fıkrası:\n(2) Çalışma, Sosyal Hizmetler ve Aile Bakanlığına yapılan atamalar ile tahsis edilen kadrolar Aile, Çalışma ve Sosyal Hizmetler Bakanlığına yapılmış ve tahsis edilmiş sayılır. 2- 13/9/2018 tarihli ve 30534 sayılı Resmî Gazete’de yayımlanan 17 sayılı Cumhurbaşkanlığı",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür. 2 SAYILI CUMHURBAŞKANLIĞI KARARNAMESİNE İŞLENEMEYEN HÜKÜMLER 1- 4/8/2018 tarihli ve 30499 sayılı Resmî Gazete’de yayımlanan 15 sayılı Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesinin ikinci fıkrası:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çalışma, Sosyal Hizmetler ve Aile Bakanlığına yapılan atamalar ile tahsis edilen kadrolar Aile, Çalışma ve Sosyal Hizmetler Bakanlığına yapılmış ve tahsis edilmiş sayılır. 2- 13/9/2018 tarihli ve 30534 sayılı Resmî Gazete’de yayımlanan 17 sayılı Cumhurbaşkanlığı",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

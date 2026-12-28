@@ -1,0 +1,328 @@
+{
+ "mevzuat_id": "mevzuat:odtu_lisans_yurtdisi_ogrenci_yonergesi",
+ "ad": "Orta Doğu Teknik Üniversitesi Lisans Programlarına Yurt Dışından Öğrenci Başvuru, Kabul ve Kayıt Yönergesi",
+ "kisa_ad": "Lisans Yurt Dışı Öğrenci Yön.",
+ "madde_prefix": "odtu_lisans_yurtdisi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2019-12-17",
+ "kaynak_dosya": "23_odtu_lisans_yurtdisi_ogrenci_yonergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı, Orta Doğu Teknik Üniversitesi lisans programlarına yurt dışından öğrenci başvuru, kabul ve kayıt süreçleri ile ilgili esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı, Orta Doğu Teknik Üniversitesi lisans programlarına yurt dışından öğrenci başvuru, kabul ve kayıt süreçleri ile ilgili esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, Orta Doğu Teknik Üniversitesi lisans programlarına yurt dışından öğrenci başvuru, kabul ve kayıt süreçlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Orta Doğu Teknik Üniversitesi lisans programlarına yurt dışından öğrenci başvuru, kabul ve kayıt süreçlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Yurt dışından öğrenci başvuru, kabul ve kayıt işlemleri, Yükseköğretim Genel Kurulu tarafından düzenlenen “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar” ile Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliği ve ilgili yönergeler çerçevesinde yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt dışından öğrenci başvuru, kabul ve kayıt işlemleri, Yükseköğretim Genel Kurulu tarafından düzenlenen “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar” ile Orta Doğu Teknik Üniversitesi Lisans Eğitim Öğretim Yönetmeliği ve ilgili yönergeler çerçevesinde yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen,\na) GCE: “General Certificate of Education” belgesini\nb) IB-Diploma: “International Baccalaureate Diploma” (Uluslararası Bakalorya Diploması) belgesini\nc) KKTC: Kuzey Kıbrıs Türk Cumhuriyetini\nd) ODTÜ: Orta Doğu Teknik Üniversitesini\ne) SAT: “Scholastic Aptitude Test” belgesini\nf) TC: Türkiye Cumhuriyetini\ng) UÖO: Uluslararası Öğrenciler Ofisi\nh) ÜEK: Öğrenci İşlerinden sorumlu Rektör Danışmanı ile Dekan Yardımcılarından oluşan Üniversite Eğitim Komisyonunu\ni) YÖK: Yükseköğretim Kurulunu ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "GCE: “General Certificate of Education” belgesini"
+      },
+      {
+       "bent_no": "b",
+       "metin": "IB-Diploma: “International Baccalaureate Diploma” (Uluslararası Bakalorya Diploması) belgesini"
+      },
+      {
+       "bent_no": "c",
+       "metin": "KKTC: Kuzey Kıbrıs Türk Cumhuriyetini"
+      },
+      {
+       "bent_no": "d",
+       "metin": "ODTÜ: Orta Doğu Teknik Üniversitesini"
+      },
+      {
+       "bent_no": "e",
+       "metin": "SAT: “Scholastic Aptitude Test” belgesini"
+      },
+      {
+       "bent_no": "f",
+       "metin": "TC: Türkiye Cumhuriyetini"
+      },
+      {
+       "bent_no": "g",
+       "metin": "UÖO: Uluslararası Öğrenciler Ofisi"
+      },
+      {
+       "bent_no": "h",
+       "metin": "ÜEK: Öğrenci İşlerinden sorumlu Rektör Danışmanı ile Dekan Yardımcılarından oluşan Üniversite Eğitim Komisyonunu"
+      },
+      {
+       "bent_no": "i",
+       "metin": "YÖK: Yükseköğretim Kurulunu ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Kontenjanlar, Başvuru ve Değerlendirme",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Kontenjanlar",
+   "tam_metin": "(1) Yurtdışından kabul edilecek öğrenci kontenjanları, Bölüm Başkanlıklarının önerisi üzerine Fakülte Yönetim Kurulu kararı ile belirlenir.\n(2) Kontenjanlar, ODTÜ Senatosu tarafından onaylandıktan sonra YÖK Başkanlığına bildirilir.\n(3) ODTÜ ilan edilen kontenjanları doldurup doldurmamakta serbesttir. Gerekli durumlarda programlar arasında kontenjan aktarımı yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtdışından kabul edilecek öğrenci kontenjanları, Bölüm Başkanlıklarının önerisi üzerine Fakülte Yönetim Kurulu kararı ile belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kontenjanlar, ODTÜ Senatosu tarafından onaylandıktan sonra YÖK Başkanlığına bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ODTÜ ilan edilen kontenjanları doldurup doldurmamakta serbesttir. Gerekli durumlarda programlar arasında kontenjan aktarımı yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Kontenjanlar, Başvuru ve Değerlendirme",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Başvuru koşulları",
+   "tam_metin": "(1) İlan edilen kontenjanlara ancak YÖK Yurtdışından Öğrenci Kabulüne İlişkin Esaslar’da belirtilen koşulları sağlayan adaylar başvurabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlan edilen kontenjanlara ancak YÖK Yurtdışından Öğrenci Kabulüne İlişkin Esaslar’da belirtilen koşulları sağlayan adaylar başvurabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Kontenjanlar, Başvuru ve Değerlendirme",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Başvuru süreci",
+   "tam_metin": "(1) Başvurular akademik takvimde ilan edilen tarihler arasında yapılır.\n(2) Başvuru duyurusunda belirtilen belgeler, eksiksiz bir biçimde ve duyuruda belirtilen yöntemle sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurular akademik takvimde ilan edilen tarihler arasında yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvuru duyurusunda belirtilen belgeler, eksiksiz bir biçimde ve duyuruda belirtilen yöntemle sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Kontenjanlar, Başvuru ve Değerlendirme",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Değerlendirme ölçütleri",
+   "tam_metin": "(1) Değerlendirmede göz önüne alınacak üniversite giriş sınavı niteliğindeki sınavlar ve diplomalar ile başvuruların değerlendirmeye alınması için bu sınav veya diploma notlarından alınması gereken minimum puanlar, her yıl Üniversite Senatosu tarafından belirlenerek YÖK’e bildirilir ve Üniversite web sayfasında duyurulur.\n(2) Başvuru koşullarını sağlamış olmak programa kabul edilmeyi gerektirmez.\n(3) Başvuruların değerlendirilmesinde göz önüne alınan üniversite giriş sınavı niteliğindeki sınavların (SAT ve benzeri) geçerlik süresi iki yıldır. Lise bitirme sınavları statüsünde olan GCE-AL, IB Diploma, Baccalaureate ve benzeri sınavların ve lise bitirme derecelerinin/diploma notlarının geçerlik sürelerinde herhangi bir sınırlama yoktur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Değerlendirmede göz önüne alınacak üniversite giriş sınavı niteliğindeki sınavlar ve diplomalar ile başvuruların değerlendirmeye alınması için bu sınav veya diploma notlarından alınması gereken minimum puanlar, her yıl Üniversite Senatosu tarafından belirlenerek YÖK’e bildirilir ve Üniversite web sayfasında duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvuru koşullarını sağlamış olmak programa kabul edilmeyi gerektirmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başvuruların değerlendirilmesinde göz önüne alınan üniversite giriş sınavı niteliğindeki sınavların (SAT ve benzeri) geçerlik süresi iki yıldır. Lise bitirme sınavları statüsünde olan GCE-AL, IB Diploma, Baccalaureate ve benzeri sınavların ve lise bitirme derecelerinin/diploma notlarının geçerlik sürelerinde herhangi bir sınırlama yoktur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Kontenjanlar, Başvuru ve Değerlendirme",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Ön değerlendirme",
+   "tam_metin": "(1) Başvurular ilan edilen koşullar çerçevesinde UÖO tarafından ön değerlendirmeye tabi tutulur. Başvuru koşullarını sağlamayan adayların başvuruları değerlendirmeye alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvurular ilan edilen koşullar çerçevesinde UÖO tarafından ön değerlendirmeye tabi tutulur. Başvuru koşullarını sağlamayan adayların başvuruları değerlendirmeye alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Kontenjanlar, Başvuru ve Değerlendirme",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Değerlendirme",
+   "tam_metin": "(1) Başvuruların değerlendirilmesinde, adayın ulusal/ uluslararası sınavlardaki başarısı, diploma notu, mezun olduğu ortaöğretim kurumunun ulusal ve uluslararası sıralamalardaki yeri gibi ölçütleri dikkate alınabilir.\n(2) Başvuru koşullarını sağlayan ve ön değerlendirmeyi başarıyla geçen adayların başvuruları ÜEK tarafından değerlendirilir. Komisyon, adayların başvurularını ‘Kabul’ veya ‘Ret’ şeklinde karara bağlar.\n(3) Kabul edilen adaylara UÖO tarafından e-posta ve çevrimiçi başvuru sistemi aracılığıyla kabul yazısı gönderilerek, ilgili öğrencinin kayda gelip gelmeyeceğini beyan etmesi istenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuruların değerlendirilmesinde, adayın ulusal/ uluslararası sınavlardaki başarısı, diploma notu, mezun olduğu ortaöğretim kurumunun ulusal ve uluslararası sıralamalardaki yeri gibi ölçütleri dikkate alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvuru koşullarını sağlayan ve ön değerlendirmeyi başarıyla geçen adayların başvuruları ÜEK tarafından değerlendirilir. Komisyon, adayların başvurularını ‘Kabul’ veya ‘Ret’ şeklinde karara bağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kabul edilen adaylara UÖO tarafından e-posta ve çevrimiçi başvuru sistemi aracılığıyla kabul yazısı gönderilerek, ilgili öğrencinin kayda gelip gelmeyeceğini beyan etmesi istenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Kayıtlar",
+   "tam_metin": "(1) Lisans programlarına yurt dışından kabul edilen öğrencilerin, programa kabul edildikleri ilk dönemde kayıt yaptırmaları zorunludur.\n(2) Kayıt sırasında, kayıt için ilan edilen tüm belgelerin eksiksiz olarak sunulması zorunludur. Kayıt için istenen belgelerin ilan edilen kayıt tarihleri içerisinde eksiksiz sunulamaması durumunda, aday kabul almış olsa bile, öğrencinin üniversite kayıt işlemi gerçekleştirilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisans programlarına yurt dışından kabul edilen öğrencilerin, programa kabul edildikleri ilk dönemde kayıt yaptırmaları zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kayıt sırasında, kayıt için ilan edilen tüm belgelerin eksiksiz olarak sunulması zorunludur. Kayıt için istenen belgelerin ilan edilen kayıt tarihleri içerisinde eksiksiz sunulamaması durumunda, aday kabul almış olsa bile, öğrencinin üniversite kayıt işlemi gerçekleştirilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Burs olanakları",
+   "tam_metin": "(1) Yurt dışından kabul edilen öğrencilerin öğrenim ücretinden muafiyet veya indirim koşullarına ilişkin esaslar Üniversite Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt dışından kabul edilen öğrencilerin öğrenim ücretinden muafiyet veya indirim koşullarına ilişkin esaslar Üniversite Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Sağlık sigortası",
+   "tam_metin": "(1) ODTÜ Ankara Kampusuna kabul edilen öğrencilerin, Türkiye’de geçerli bir sosyal güvenceleri bulunmuyorsa sağlık sigortası yaptırmaları, 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu gereğince oturum izni alabilmeleri için zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ Ankara Kampusuna kabul edilen öğrencilerin, Türkiye’de geçerli bir sosyal güvenceleri bulunmuyorsa sağlık sigortası yaptırmaları, 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu gereğince oturum izni alabilmeleri için zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Kuzey Kıbrıs Kampusu",
+   "tam_metin": "(1) Bu Yönergenin, Kuzey Kıbrıs Kampusunda yürütülen lisans programlarına uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin, Kuzey Kıbrıs Kampusunda yürütülen lisans programlarına uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yönergede hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönergede hüküm bulunmayan hallerde üniversitenin diğer yönetmeliklerinin hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede hüküm bulunmayan hallerde üniversitenin diğer yönetmeliklerinin hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosu tarafından onaylandığı 17 Aralık 2019 tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosu tarafından onaylandığı 17 Aralık 2019 tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lisans_yurtdisi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

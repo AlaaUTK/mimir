@@ -1,0 +1,115 @@
+{
+ "mevzuat_id": "mevzuat:kanun_4735",
+ "ad": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+ "kisa_ad": "4735 s. Kamu İhale Sözleşmeleri Kanunu",
+ "madde_prefix": "kanun_4735",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "4735 Kamu İhale Sözleşmeleri Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_4735_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar ve İlkeler",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı, Kamu İhale Kanununa göre yapılan ihalelere ilişkin sözleşmelerin düzenlenmesi ve uygulanması ile ilgili esas ve usulleri belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı, Kamu İhale Kanununa göre yapılan ihalelere ilişkin sözleşmelerin düzenlenmesi ve uygulanması ile ilgili esas ve usulleri belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4735_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar ve İlkeler",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun, Kamu İhale Kanununa tabi kurum ve kuruluşlar tarafından söz konusu Kanun hükümlerine göre yapılan ihaleler sonucunda düzenlenen sözleşmeleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun, Kamu İhale Kanununa tabi kurum ve kuruluşlar tarafından söz konusu Kanun hükümlerine göre yapılan ihaleler sonucunda düzenlenen sözleşmeleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4735_m10",
+   "bolum": "BİRİNCİ BÖLÜM - Fiyat Farkı, Sigorta, Mücbir Sebepler, Denetim, Muayene ve Kabul İşlemleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Mücbir sebepler",
+   "tam_metin": "(1) Mücbir sebep olarak kabul edilebilecek haller aşağıda belirtilmiştir:\na) Doğal afetler.\nb) Kanuni grev.\nc) Genel salgın hastalık.\nd) Kısmî veya genel seferberlik ilânı.\ne) Gerektiğinde Kurum tarafından belirlenecek benzeri diğer haller.\n(2) Süre uzatımı verilmesi, sözleşmenin feshi gibi durumlar da dahil olmak üzere, idare tarafından yukarıda belirtilen hallerin mücbir sebep olarak kabul edilebilmesi için; yükleniciden kaynaklanan bir kusurdan ileri gelmemiş olması, taahhüdün yerine getirilmesine engel nitelikte olması, yüklenicinin bu engeli ortadan kaldırmaya gücünün yetmemiş bulunması, mücbir sebebin meydana geldiği tarihi izleyen yirmi gün içinde yüklenicinin idareye yazılı olarak bildirimde bulunması ve yetkili merciler tarafından belgelendirilmesi zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mücbir sebep olarak kabul edilebilecek haller aşağıda belirtilmiştir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Doğal afetler."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kanuni grev."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Genel salgın hastalık."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kısmî veya genel seferberlik ilânı."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Gerektiğinde Kurum tarafından belirlenecek benzeri diğer haller."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Süre uzatımı verilmesi, sözleşmenin feshi gibi durumlar da dahil olmak üzere, idare tarafından yukarıda belirtilen hallerin mücbir sebep olarak kabul edilebilmesi için; yükleniciden kaynaklanan bir kusurdan ileri gelmemiş olması, taahhüdün yerine getirilmesine engel nitelikte olması, yüklenicinin bu engeli ortadan kaldırmaya gücünün yetmemiş bulunması, mücbir sebebin meydana geldiği tarihi izleyen yirmi gün içinde yüklenicinin idareye yazılı olarak bildirimde bulunması ve yetkili merciler tarafından belgelendirilmesi zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_4735_m26",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sözleşmede Değişiklik, Sözleşmenin Devri ve Feshi",
+   "madde_no": "Madde 26",
+   "madde_basligi": "İhalelere katılmaktan yasaklama",
+   "tam_metin": "(1) (Değişik birinci fıkra: 30/7/2003-4964/47 md.) 25 inci maddede belirtilen fiil veya davranışlarda bulundukları tespit edilenler hakkında fiil veya davranışlarının özelliğine göre, bir yıldan az olmamak üzere iki yıla kadar, 4734 sayılı Kanunun 2 nci ve 3 üncü maddeleri ile istisna edilenler dahil bütün kamu kurum ve kuruluşlarının ihalelerine katılmaktan yasaklama kararı verilir. Katılma yasakları, sözleşmeyi uygulayan bakanlık veya ilgili veya bağlı bulunulan bakanlık, herhangi bir bakanlığın ilgili veya bağlı kuruluşu sayılmayan idarelerde bu idarelerin ihale yetkilileri, il özel idareleri ve bunlara bağlı birlik, müessese ve işletmelerde İçişleri Bakanlığı; belediyeler ve bunlara bağlı birlik, müessese ve işletmelerde ise Çevre ve Şehircilik Bakanlığı tarafından verilir.\n(2) Haklarında yasaklama kararı verilen tüzel kişilerin şahıs şirketi olması halinde şirket ortaklarının tamamı hakkında, sermaye şirketi olması halinde ise sermayesinin yarısından fazlasına sahip olan gerçek veya tüzel kişi ortaklar hakkında birinci fıkra hükmüne göre yasaklama kararı verilir. Haklarında yasaklama kararı verilenlerin gerçek veya tüzel kişi olması durumuna göre; ayrıca bir şahıs şirketinde ortak olmaları halinde bu şahıs şirketi hakkında da, sermaye şirketinde ortak olmaları halinde ise sermayesinin yarısından fazlasına sahip olmaları kaydıyla bu sermaye şirketi hakkında da aynı şekilde yasaklama kararı verilir.\n(3) Bu fiil veya davranışlarda bulundukları tespit edilenler, yasaklama kararının yürürlüğe girdiği tarihe kadar aynı idare tarafından yapılacak ihalelere de iştirak ettirilmezler.\n(4) Yasaklama kararları, yasaklamayı gerektiren fiil veya davranışın tespit edildiği tarihi izleyen en geç kırkbeş gün içinde verilir. Verilen bu karar Resmi Gazetede yayımlanmak üzere en geç onbeş gün içinde gönderilir ve yayımı tarihinde yürürlüğe girer. Bu kararlar Kamu İhale Kurumunca izlenerek, kamu ihalelerine katılmaktan yasaklı olanlara ilişkin siciller tutulur.\n(5) İdareler, 25 inci maddede belirtilen yasaklamayı gerektirir bir durumla karşılaştıkları takdirde, gereğinin yapılması için bu durumu ilgili veya bağlı bulunulan bakanlığa bildirmekle yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik birinci fıkra: 30/7/2003-4964/47 md.) 25 inci maddede belirtilen fiil veya davranışlarda bulundukları tespit edilenler hakkında fiil veya davranışlarının özelliğine göre, bir yıldan az olmamak üzere iki yıla kadar, 4734 sayılı Kanunun 2 nci ve 3 üncü maddeleri ile istisna edilenler dahil bütün kamu kurum ve kuruluşlarının ihalelerine katılmaktan yasaklama kararı verilir. Katılma yasakları, sözleşmeyi uygulayan bakanlık veya ilgili veya bağlı bulunulan bakanlık, herhangi bir bakanlığın ilgili veya bağlı kuruluşu sayılmayan idarelerde bu idarelerin ihale yetkilileri, il özel idareleri ve bunlara bağlı birlik, müessese ve işletmelerde İçişleri Bakanlığı; belediyeler ve bunlara bağlı birlik, müessese ve işletmelerde ise Çevre ve Şehircilik Bakanlığı tarafından verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Haklarında yasaklama kararı verilen tüzel kişilerin şahıs şirketi olması halinde şirket ortaklarının tamamı hakkında, sermaye şirketi olması halinde ise sermayesinin yarısından fazlasına sahip olan gerçek veya tüzel kişi ortaklar hakkında birinci fıkra hükmüne göre yasaklama kararı verilir. Haklarında yasaklama kararı verilenlerin gerçek veya tüzel kişi olması durumuna göre; ayrıca bir şahıs şirketinde ortak olmaları halinde bu şahıs şirketi hakkında da, sermaye şirketinde ortak olmaları halinde ise sermayesinin yarısından fazlasına sahip olmaları kaydıyla bu sermaye şirketi hakkında da aynı şekilde yasaklama kararı verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu fiil veya davranışlarda bulundukları tespit edilenler, yasaklama kararının yürürlüğe girdiği tarihe kadar aynı idare tarafından yapılacak ihalelere de iştirak ettirilmezler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yasaklama kararları, yasaklamayı gerektiren fiil veya davranışın tespit edildiği tarihi izleyen en geç kırkbeş gün içinde verilir. Verilen bu karar Resmi Gazetede yayımlanmak üzere en geç onbeş gün içinde gönderilir ve yayımı tarihinde yürürlüğe girer. Bu kararlar Kamu İhale Kurumunca izlenerek, kamu ihalelerine katılmaktan yasaklı olanlara ilişkin siciller tutulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İdareler, 25 inci maddede belirtilen yasaklamayı gerektirir bir durumla karşılaştıkları takdirde, gereğinin yapılması için bu durumu ilgili veya bağlı bulunulan bakanlığa bildirmekle yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

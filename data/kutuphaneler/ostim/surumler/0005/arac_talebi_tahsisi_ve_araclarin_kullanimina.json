@@ -1,0 +1,256 @@
+{
+ "mevzuat_id": "mevzuat:arac_talebi_tahsisi_ve_araclarin_kullanimina",
+ "ad": "OSTİM Teknik Üniversitesi Araç Talebi, Tahsisi ve Araçların Kullanımına İlişkin Usul ve Esaslar",
+ "kisa_ad": "Araç Talebi, Tahsisi ve Araçların Kullanımına İlişkin Usul ve Esaslar",
+ "madde_prefix": "arac_talebi_tahsisi_ve_araclarin_kullanimina",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "082 ARAÇ TALEBİ TAHSİSİ VE ARAÇLARIN KULLANIMINA İLİŞKİN USUL VE ESASLAR.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Usul ve Esasların amacı, OSTİM Teknik Üniversitesi’ne ait hizmet araçlarının talebi, tahsisi ve tahsis sonrası kullanımı sırasında doğabilecek trafik cezalarının sorumluluğu, ödenmesi ve takibine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasların amacı, OSTİM Teknik Üniversitesi’ne ait hizmet araçlarının talebi, tahsisi ve tahsis sonrası kullanımı sırasında doğabilecek trafik cezalarının sorumluluğu, ödenmesi ve takibine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Usul ve Esaslar, OSTİM Teknik Üniversitesi’ne ait hizmet araçları ile Üniversitemiz tarafından tahsis edilen diğer araçların kullanımlarına tahsis edilen tüm personeli kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, OSTİM Teknik Üniversitesi’ne ait hizmet araçları ile Üniversitemiz tarafından tahsis edilen diğer araçların kullanımlarına tahsis edilen tüm personeli kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda geçen:\na) Üniversite: OSTİM Teknik Üniversitesi’ni,\nb) Trafik Cezası: Üniversiteye ait araçların kullanımı sırasında 2918 sayılı Karayolları Trafik Kanunu’na ve Karayolları Trafik Yönetmeliğine aykırı davranışlardan kaynaklanan ve resmi merciler tarafından uygulanan idari para cezalarını,\nc) Sürücü: Üniversiteye ait veya tahsisli aracı fiilen kullanan görevli personeli,\nç) Yapı İşleri Teknik ve Destek Hizmetleri Daire Başkanlığı: Hizmet aracının bağlı olduğu idari birimi,\nd) Mali İşler Daire Başkanlığı: Trafik cezalarının muhasebe işlemlerinden sorumlu birimi,\ne) İnsan Kaynakları Daire Başkanlığı: Personel disiplin süreci ve bildirim takibini yürüten birimi, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda geçen:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesi’ni,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Trafik Cezası: Üniversiteye ait araçların kullanımı sırasında 2918 sayılı Karayolları Trafik Kanunu’na ve Karayolları Trafik Yönetmeliğine aykırı davranışlardan kaynaklanan ve resmi merciler tarafından uygulanan idari para cezalarını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sürücü: Üniversiteye ait veya tahsisli aracı fiilen kullanan görevli personeli,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yapı İşleri Teknik ve Destek Hizmetleri Daire Başkanlığı: Hizmet aracının bağlı olduğu idari birimi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Mali İşler Daire Başkanlığı: Trafik cezalarının muhasebe işlemlerinden sorumlu birimi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İnsan Kaynakları Daire Başkanlığı: Personel disiplin süreci ve bildirim takibini yürüten birimi, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m4",
+   "bolum": "İKİNCİ BÖLÜM - Kullanım Yerleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Kullanım Yerleri",
+   "tam_metin": "(1) Sadece hizmet ihtiyaçlarında kullanılmak üzere Ostim Teknik Üniversitesinin bulunduğu il sınırları içerisinde ve dışında yürütülecek görevleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sadece hizmet ihtiyaçlarında kullanılmak üzere Ostim Teknik Üniversitesinin bulunduğu il sınırları içerisinde ve dışında yürütülecek görevleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m5",
+   "bolum": "İKİNCİ BÖLÜM - Kullanım Yerleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Araç Talebi",
+   "tam_metin": "(1) Üniversitemizin akademik ve idari birimleri tarafından şehir içi ve şehir dışı hizmetlerinde taşıta ihtiyaç duyulması halinde şehir içi görevlerde en az (4) saat şehirler arası görevlerde en az (2) gün önceden, ekte yer alan Taşıt Talep Formunun eksiksiz olarak doldurularak taşıt talebinde bulunulacaktır.\n(2) Birimler tarafından Taşıt Talep Formu Yapı İşleri Teknik ve Destek Hizmetleri Daire Başkanlığına iletilecektir.\n(3) Talep edilen taşıt ve sürücü mevcut taşıt filomuzda var ise tahsis yapılır, şayet uygun taşıt ve sürücü yok ise talep karşılanmaz.\n(4) Görevlendirilen araçlara ait görev kayıtları Yapı İşleri Teknik ve Destek Hizmetleri Daire Başkanlığı tarafından tutulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitemizin akademik ve idari birimleri tarafından şehir içi ve şehir dışı hizmetlerinde taşıta ihtiyaç duyulması halinde şehir içi görevlerde en az (4) saat şehirler arası görevlerde en az (2) gün önceden, ekte yer alan Taşıt Talep Formunun eksiksiz olarak doldurularak taşıt talebinde bulunulacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birimler tarafından Taşıt Talep Formu Yapı İşleri Teknik ve Destek Hizmetleri Daire Başkanlığına iletilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Talep edilen taşıt ve sürücü mevcut taşıt filomuzda var ise tahsis yapılır, şayet uygun taşıt ve sürücü yok ise talep karşılanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Görevlendirilen araçlara ait görev kayıtları Yapı İşleri Teknik ve Destek Hizmetleri Daire Başkanlığı tarafından tutulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m6",
+   "bolum": "İKİNCİ BÖLÜM - Kullanım Yerleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Sürücü Görevlendirme",
+   "tam_metin": "(1) Üniversitemiz hizmet taşıtlarını kullanmak üzere (3) adet Destek Personeli görevlendirilmiştir. Bu personellerin dışında hiçbir şekilde başkasına taşıt tahsisi yapılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitemiz hizmet taşıtlarını kullanmak üzere (3) adet Destek Personeli görevlendirilmiştir. Bu personellerin dışında hiçbir şekilde başkasına taşıt tahsisi yapılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m7",
+   "bolum": "İKİNCİ BÖLÜM - Kullanım Yerleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Trafik Cezalarının Bildirimi ve Ödenmesine İlişkin Süreçler (Değişiklik:MHK/94)",
+   "tam_metin": "(1) Üniversiteye ait veya Üniversitenin kullanımında taşıtlara ait trafik cezaları Mali Hizmetler Daire Başkanlığına tebliğ edilir. Mali Hizmetler Daire Başkanlığı tarafından bu cezalar tebliğ tarihinden itibaren 15 gün içerisinde ödenir. Ayrıca Mali Hizmetler Daire Başkanlığı tarafından tebliğ edilen cezanın hangi araç ve hangi sürücü ile ilgili olduğunun tespiti için trafik cezası tebliğ yazısı ve eki belgeler Yapı İşleri Daire Başkanlığına gönderilir. Yapı İşleri Daire Başkanlığı tarafından trafik cezalarının hangi araç ve hangi sürücü tarafından ihlal edildiği tespit edilir ve gereği için 15 gün içerisinde Mali Hizmetler Daire Başkanlığına bildirilir. Yapı İşleri Daire Başkanlığı tarafından trafik cezasının hangi araç ve hangi sürücüye ait olduğu tespit edilemediği durumda, ödenen trafik cezasına ilişkin talep ve rücu bu madde hükümlerine göre Yapı İşleri Daire Başkanı ile diğer ilgili personele yapılır.\n(2) Mali Hizmetler Daire Başkanlığı tarafından ödenen trafik cezaları ödendiği tarihten itibaren 15 gün içerisinde trafik kurallarını ihlal ederek trafik cezasına neden olan personele 30 gün içerisinde trafik cezasını Üniversite hesabına yatırması veya ücretinden bir seferde veya taksitler halinde mahsup edilerek ödenmesine izin veren dilekçeyi vermesi istenilir. Trafik cezasına neden olan personel 30 gün içerisinde cezayı ödemediği veya ücretinden mahsup edilmesine kabul etmediği takdirde, Mali Hizmetler Daire Başkanlığı tarafından trafik ceza dosyası bütün yazışmalar eklenerek dava yoluyla kusurlu personele rücu edilmek üzere Hukuk Müşavirliğine intikal ettirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversiteye ait veya Üniversitenin kullanımında taşıtlara ait trafik cezaları Mali Hizmetler Daire Başkanlığına tebliğ edilir. Mali Hizmetler Daire Başkanlığı tarafından bu cezalar tebliğ tarihinden itibaren 15 gün içerisinde ödenir. Ayrıca Mali Hizmetler Daire Başkanlığı tarafından tebliğ edilen cezanın hangi araç ve hangi sürücü ile ilgili olduğunun tespiti için trafik cezası tebliğ yazısı ve eki belgeler Yapı İşleri Daire Başkanlığına gönderilir. Yapı İşleri Daire Başkanlığı tarafından trafik cezalarının hangi araç ve hangi sürücü tarafından ihlal edildiği tespit edilir ve gereği için 15 gün içerisinde Mali Hizmetler Daire Başkanlığına bildirilir. Yapı İşleri Daire Başkanlığı tarafından trafik cezasının hangi araç ve hangi sürücüye ait olduğu tespit edilemediği durumda, ödenen trafik cezasına ilişkin talep ve rücu bu madde hükümlerine göre Yapı İşleri Daire Başkanı ile diğer ilgili personele yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mali Hizmetler Daire Başkanlığı tarafından ödenen trafik cezaları ödendiği tarihten itibaren 15 gün içerisinde trafik kurallarını ihlal ederek trafik cezasına neden olan personele 30 gün içerisinde trafik cezasını Üniversite hesabına yatırması veya ücretinden bir seferde veya taksitler halinde mahsup edilerek ödenmesine izin veren dilekçeyi vermesi istenilir. Trafik cezasına neden olan personel 30 gün içerisinde cezayı ödemediği veya ücretinden mahsup edilmesine kabul etmediği takdirde, Mali Hizmetler Daire Başkanlığı tarafından trafik ceza dosyası bütün yazışmalar eklenerek dava yoluyla kusurlu personele rücu edilmek üzere Hukuk Müşavirliğine intikal ettirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m8",
+   "bolum": "İKİNCİ BÖLÜM - Kullanım Yerleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Sorumluluk",
+   "tam_metin": "(1) Trafik cezası, ilgili mevzuat kapsamında aracın fiilen kullanıcısı olan personelin kusurundan kaynaklanıyorsa, ceza bedelinin tamamı sorumlu personele rücu edilir.\n(2) Aracın kullanımı sırasında meydana gelen trafik cezası, görev gereği ve zorunlu haller dışında oluşmuşsa veya trafik kural ihlali sürücüden kaynaklanmıyorsa, durum Rektörlükçe değerlendirilerek karar verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Trafik cezası, ilgili mevzuat kapsamında aracın fiilen kullanıcısı olan personelin kusurundan kaynaklanıyorsa, ceza bedelinin tamamı sorumlu personele rücu edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Aracın kullanımı sırasında meydana gelen trafik cezası, görev gereği ve zorunlu haller dışında oluşmuşsa veya trafik kural ihlali sürücüden kaynaklanmıyorsa, durum Rektörlükçe değerlendirilerek karar verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m9",
+   "bolum": "İKİNCİ BÖLÜM - Kullanım Yerleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Ödeme ve Tahsil",
+   "tam_metin": "(1) Sorumlu personel, trafik cezası tutarını bildirimin yapıldığı tarihten itibaren en geç 15 (on beş) gün içinde Üniversite hesabına yatırmakla yükümlüdür.\n(2) Ödeme yapılmaması halinde ilgili tutar, personele yapılacak ilk maaş ödemesinden mahsup edilir.\n(3) Trafik cezası bedelinin erken ödeme indirimiyle ödenmesi teşvik edilir. Bu durumda, bildirimde erken ödeme son tarihi ayrıca belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sorumlu personel, trafik cezası tutarını bildirimin yapıldığı tarihten itibaren en geç 15 (on beş) gün içinde Üniversite hesabına yatırmakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ödeme yapılmaması halinde ilgili tutar, personele yapılacak ilk maaş ödemesinden mahsup edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Trafik cezası bedelinin erken ödeme indirimiyle ödenmesi teşvik edilir. Bu durumda, bildirimde erken ödeme son tarihi ayrıca belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esasları OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasları OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ | BELGE NO",
+   "tam_metin": "OSTİM TEKNİK ÜNİVERSİTESİ | BELGE NO\nARAÇ GÖREV FORMU\nPLAKA :\nÇIKIŞ TARİHİ | ÇIKIŞ SAATİ | ÇIKIŞ KM | GÖREVE GİDİLEN KİŞİ- KURULUŞ- YER | GÖREVİN KONUSU | GÖREVE GİDEN KİŞİ-KİŞİLER | İMZALAR | DÖNÜŞ TARİHİ | DÖNÜŞ SAATİ | DÖNÜŞ KM | TESLİM EDEN İSİM-İMZA\nKontrol Eden: | Açıklama:",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ | BELGE NO\nARAÇ GÖREV FORMU\nPLAKA :\nÇIKIŞ TARİHİ | ÇIKIŞ SAATİ | ÇIKIŞ KM | GÖREVE GİDİLEN KİŞİ- KURULUŞ- YER | GÖREVİN KONUSU | GÖREVE GİDEN KİŞİ-KİŞİLER | İMZALAR | DÖNÜŞ TARİHİ | DÖNÜŞ SAATİ | DÖNÜŞ KM | TESLİM EDEN İSİM-İMZA\nKontrol Eden: | Açıklama:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:arac_talebi_tahsisi_ve_araclarin_kullanimina_ek2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2",
+   "madde_basligi": "TAŞIT TALEP - ONAY FORMU",
+   "tam_metin": "T.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nTAŞIT TALEP - ONAY FORMU\nTARİH\nTAŞITI TALEP EDENİN (*)\nADI SOYADI ÜNVANI TELEFON NO:\nGİDİLECEK YER\nTALEP NEDENİ\nAracın Görevlendirme Tarihi Çıkış saati Dönüş Saati\nTAŞITI TALEP EDEN BİRİM AMİRİNİN (**)\nADI SOYADI, ÜNVANI İMZASI\nULAŞIM HİZMETLERİ ŞUBE MÜDÜRLÜĞÜ\nADI SOYADI, ÜNVANI İMZASI\nVERİLEN TAŞITIN (***)\nPLAKASI ŞOFÖR ADI SOYADI\nÇIKIŞ SAATİ DÖNÜŞ SAATİ ÇIKIŞ KM DÖNÜŞ KM\n(*) Bu bölüm taşıtı talep eden personel tarafından doldurulur.\n(**) Bu bölüm Taşıtı talep eden Birimin Amiri (Daire Başkanı, Birim Amiri) tarafından onaylanır.\n(***) Bu bölüm Başşöförlük tarafından doldurularak taşıt görevlendirmesi yapılır.\n(***) Tarafımdan sevk ve idaresini yaptığım taşıt ile görev saatleri arasında meydana gelecek her türlü trafik\ncezasını ödemeyi taahhüt ederim.",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "T.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nTAŞIT TALEP - ONAY FORMU\nTARİH\nTAŞITI TALEP EDENİN (*)\nADI SOYADI ÜNVANI TELEFON NO:\nGİDİLECEK YER\nTALEP NEDENİ\nAracın Görevlendirme Tarihi Çıkış saati Dönüş Saati\nTAŞITI TALEP EDEN BİRİM AMİRİNİN (**)\nADI SOYADI, ÜNVANI İMZASI\nULAŞIM HİZMETLERİ ŞUBE MÜDÜRLÜĞÜ\nADI SOYADI, ÜNVANI İMZASI\nVERİLEN TAŞITIN (***)\nPLAKASI ŞOFÖR ADI SOYADI\nÇIKIŞ SAATİ DÖNÜŞ SAATİ ÇIKIŞ KM DÖNÜŞ KM\n(*) Bu bölüm taşıtı talep eden personel tarafından doldurulur.\n(**) Bu bölüm Taşıtı talep eden Birimin Amiri (Daire Başkanı, Birim Amiri) tarafından onaylanır.\n(***) Bu bölüm Başşöförlük tarafından doldurularak taşıt görevlendirmesi yapılır.\n(***) Tarafımdan sevk ve idaresini yaptığım taşıt ile görev saatleri arasında meydana gelecek her türlü trafik\ncezasını ödemeyi taahhüt ederim.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 13.05.2025 151 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 28.08.2025 89 Değişiklik Yapıldığı Mütevelli Heyeti Toplantısının Tarihi Sayısı 1. 20.08.2026 94"
+}

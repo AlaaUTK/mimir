@@ -1,0 +1,250 @@
+{
+ "mevzuat_id": "mevzuat:ogrenci_saglik_isleri_ve_saglik_raporlari",
+ "ad": "OSTİM Teknik Üniversitesi Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi",
+ "kisa_ad": "Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi",
+ "madde_prefix": "ogrenci_saglik_isleri_ve_saglik_raporlari",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "061 ÖĞRENCİ SAĞLIK İŞLERİ VE SAĞLIK RAPORLARI YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, öğrencilerin, sağlık hizmeti almak üzere ilgili birimlere başvuruları ile sağlık raporu almaları halinde izlenilecek usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, öğrencilerin, sağlık hizmeti almak üzere ilgili birimlere başvuruları ile sağlık raporu almaları halinde izlenilecek usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesine kayıtlı bütün öğrencileri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesine kayıtlı bütün öğrencileri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen; a. İlgili birim yöneticiliği: Öğrencinin kayıtlı olduğu fakülte, dekanlık, bölüm başkanlığı, enstitü, meslek yüksekokulu müdürlüğünü, b. İlgili yönetim kurulu: OSTİM Teknik Üniversitesinin üniversite, fakülte, enstitü veya yüksekokul yönetim kurullarını, c. Sağlık Sunucu: OSTİM Teknik Üniversitesi Sağlık Hizmeti sağlayan kurum doktoru ve PDR Danışmanını, d. Üniversite: OSTİM Teknik Üniversitesini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen; a. İlgili birim yöneticiliği: Öğrencinin kayıtlı olduğu fakülte, dekanlık, bölüm başkanlığı, enstitü, meslek yüksekokulu müdürlüğünü, b. İlgili yönetim kurulu: OSTİM Teknik Üniversitesinin üniversite, fakülte, enstitü veya yüksekokul yönetim kurullarını, c. Sağlık Sunucu: OSTİM Teknik Üniversitesi Sağlık Hizmeti sağlayan kurum doktoru ve PDR Danışmanını, d. Üniversite: OSTİM Teknik Üniversitesini, ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m4",
+   "bolum": "İKİNCİ BÖLÜM - Sağlık Hizmeti Sunucularına Başvuru",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Başvuru Yöntemi",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi öğrencilerinin bedensel ve ruhsal sağlık sorunları ile ilgili olarak başvuracakları ilk yer Sağlık Sunuculardır. Sağlık Sunucularına başvuran öğrencinin ilk muayenesi burada yapılır.\n(2) Sağlık Sunucular gerekli gördüğü hallerde öğrencileri ilgili sağlık kuruluşlarına yönlendirebilir.\n(3) Sağlık Sunucu, toplum sağlığının korunması amacıyla, gerekli gördüğü tedbirleri alabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi öğrencilerinin bedensel ve ruhsal sağlık sorunları ile ilgili olarak başvuracakları ilk yer Sağlık Sunuculardır. Sağlık Sunucularına başvuran öğrencinin ilk muayenesi burada yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sağlık Sunucular gerekli gördüğü hallerde öğrencileri ilgili sağlık kuruluşlarına yönlendirebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sağlık Sunucu, toplum sağlığının korunması amacıyla, gerekli gördüğü tedbirleri alabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m5",
+   "bolum": "İKİNCİ BÖLÜM - Sağlık Hizmeti Sunucularına Başvuru",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Sağlık Kuruluşlarına Başvuru",
+   "tam_metin": "(1) Üniversitenin eğitim-öğretime açık olduğu süreler içinde, öğrencinin tıbbi bir sorun yaşaması halinde Sağlık Sunucuya başvurması esastır. Ancak acil müdahale veya ikamet yeri uzaklığı nedeniyle ve/veya tatil günlerinde Ankara içindeki Sosyal Güvenlik Kurumu tarafından tanınan hastane ve sağlık kuruluşları ile aile hekimlerine başvurabilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin eğitim-öğretime açık olduğu süreler içinde, öğrencinin tıbbi bir sorun yaşaması halinde Sağlık Sunucuya başvurması esastır. Ancak acil müdahale veya ikamet yeri uzaklığı nedeniyle ve/veya tatil günlerinde Ankara içindeki Sosyal Güvenlik Kurumu tarafından tanınan hastane ve sağlık kuruluşları ile aile hekimlerine başvurabilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m6",
+   "bolum": "İKİNCİ BÖLÜM - Sağlık Hizmeti Sunucularına Başvuru",
+   "madde_no": "Madde 6",
+   "madde_basligi": "İl Dışındaki Sağlık Kuruluşlarına Başvuru",
+   "tam_metin": "(1) Öğrenciler, yarıyıl, yaz veya resmi tatillerinde bulundukları yere en yakın resmi sağlık kuruluşlarına başvurabilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler, yarıyıl, yaz veya resmi tatillerinde bulundukları yere en yakın resmi sağlık kuruluşlarına başvurabilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sağlık Raporları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Raporların Teslimi",
+   "tam_metin": "(1) Öğrenciler, aldıkları raporları olağanüstü durumlar (raporun daha uzun süreli olması, ameliyat vb.) hariç raporun alındığı tarihten itibaren en geç üç iş günü içerisinde bir dilekçe ekinde OSTİM Teknik Üniversitesi ilgili Dekanlığa/Müdürlüğe teslim etmeleri gerekir. Raporun bir örneği elektronik ortamda arşivlenir. Bu süre içerisinde teslim edilmeyen raporlar işleme alınmaz.\n(2) Rapor süresi içerisinde öğrencinin daha önceden duyurulmuş bir ders değerlendirmesi (haftalık sınav, ara sınav, final sınav, sözlü, proje teslimi, jüri, teknik gezi vb.) varsa, söz konusu değerlendirme tarihinden itibaren en geç 24 saat içerisinde raporun aslını veya elektronik ortamda bir örneğini kayıtlı olduğu ilgili birim yöneticiliğine ulaştırmalıdır. Raporlar hakkında Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim Öğretim ve Sınav Yönetmeliği hükümleri saklıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler, aldıkları raporları olağanüstü durumlar (raporun daha uzun süreli olması, ameliyat vb.) hariç raporun alındığı tarihten itibaren en geç üç iş günü içerisinde bir dilekçe ekinde OSTİM Teknik Üniversitesi ilgili Dekanlığa/Müdürlüğe teslim etmeleri gerekir. Raporun bir örneği elektronik ortamda arşivlenir. Bu süre içerisinde teslim edilmeyen raporlar işleme alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Rapor süresi içerisinde öğrencinin daha önceden duyurulmuş bir ders değerlendirmesi (haftalık sınav, ara sınav, final sınav, sözlü, proje teslimi, jüri, teknik gezi vb.) varsa, söz konusu değerlendirme tarihinden itibaren en geç 24 saat içerisinde raporun aslını veya elektronik ortamda bir örneğini kayıtlı olduğu ilgili birim yöneticiliğine ulaştırmalıdır. Raporlar hakkında Ostim Teknik Üniversitesi Ön Lisans ve Lisans Eğitim Öğretim ve Sınav Yönetmeliği hükümleri saklıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sağlık Raporları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Raporların Geçerliliği",
+   "tam_metin": "(1) Diş rahatsızlığı sebebiyle alınacak raporlar hariç aile hekimi, poliklinik ve Sosyal Güvenlik Kurumu tarafından tanınan tam teşekküllü hastane ve sağlık kuruluşlarından alınan ve onaylanmış raporlar geçerlidir.\n(2) Özel muayenehanelerden ve özel polikliniklerden alınan sağlık raporları kabul edilmez.\n(3) Diş rahatsızlığı sebebiyle alınacak raporlar sadece tam teşekküllü hastaneden alınması halinde kabul edilir. Muayenehane veya özel polikliniklerden alınan raporlar kabul edilmez.\n(4) Dekanlığın/müdürlüğün gerekli görmesi halinde raporun doğruluğunu tevsik etmek amacıyla rapor sahibi öğrenci, genel sekreterliğin belirleyeceği hakem hastaneye veya Sağlık Sunucusuna sevk edilir.\n(5) Sağlık raporunun işleme alınabilmesi için “istirahat” içerikli olması gerekir. Durum bildirir belge veya refakatçı raporu işleme alınmaz.\n(6) On günü aşan raporların heyet raporu olması zorunludur.\n(7) Tek hekimli sağlık raporları sadece ara sınavlara katılamama halinde geçerli olup derslere yapılan devamsızlık nedeniyle kullanılamaz. Ancak trafik kazası, ameliyat vb. durumlar nedeniyle düzenlenen tek hekimli raporlar ile heyet raporları öğrencinin derse devamsızlığında geçerli neden olarak kabul edilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diş rahatsızlığı sebebiyle alınacak raporlar hariç aile hekimi, poliklinik ve Sosyal Güvenlik Kurumu tarafından tanınan tam teşekküllü hastane ve sağlık kuruluşlarından alınan ve onaylanmış raporlar geçerlidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Özel muayenehanelerden ve özel polikliniklerden alınan sağlık raporları kabul edilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diş rahatsızlığı sebebiyle alınacak raporlar sadece tam teşekküllü hastaneden alınması halinde kabul edilir. Muayenehane veya özel polikliniklerden alınan raporlar kabul edilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Dekanlığın/müdürlüğün gerekli görmesi halinde raporun doğruluğunu tevsik etmek amacıyla rapor sahibi öğrenci, genel sekreterliğin belirleyeceği hakem hastaneye veya Sağlık Sunucusuna sevk edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Sağlık raporunun işleme alınabilmesi için “istirahat” içerikli olması gerekir. Durum bildirir belge veya refakatçı raporu işleme alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "On günü aşan raporların heyet raporu olması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Tek hekimli sağlık raporları sadece ara sınavlara katılamama halinde geçerli olup derslere yapılan devamsızlık nedeniyle kullanılamaz. Ancak trafik kazası, ameliyat vb. durumlar nedeniyle düzenlenen tek hekimli raporlar ile heyet raporları öğrencinin derse devamsızlığında geçerli neden olarak kabul edilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sağlık Raporları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Raporlar Üzerinde Yapılacak İşlemler",
+   "tam_metin": "(1) Sağlık Sunucusu tarafından onaylandıktan sonra birim yöneticiliğine iletilen raporlar ilgili öğretim elemanlarına duyurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sağlık Sunucusu tarafından onaylandıktan sonra birim yöneticiliğine iletilen raporlar ilgili öğretim elemanlarına duyurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Raporlu Öğrencilerin Hak ve Görevleri",
+   "tam_metin": "(1) Usule uygun olarak sağlık raporlu olan öğrencilerle ilgili işlemler, dersin öğretim elemanı tarafından dönem başında ilan edilen kurallara göre yürütülür.\n(2) OSTİM Teknik Üniversitesi ilgili Dekanlığı/Müdürlüğü tarafından onaylanmayan sağlık raporları hakkında öğrenci; kayıtlı olduğu ilgili birim yöneticiliğine tebliğ tarihinden itibaren en geç üç iş günü içinde itiraz edebilir.\n(3) İtirazlar ilgili fakülte/meslek yüksekokulu/enstitü yönetim kurulu tarafından değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Usule uygun olarak sağlık raporlu olan öğrencilerle ilgili işlemler, dersin öğretim elemanı tarafından dönem başında ilan edilen kurallara göre yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİM Teknik Üniversitesi ilgili Dekanlığı/Müdürlüğü tarafından onaylanmayan sağlık raporları hakkında öğrenci; kayıtlı olduğu ilgili birim yöneticiliğine tebliğ tarihinden itibaren en geç üç iş günü içinde itiraz edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İtirazlar ilgili fakülte/meslek yüksekokulu/enstitü yönetim kurulu tarafından değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Sağlık Sebebiyle Mazeret Hali",
+   "tam_metin": "(1) Olağanüstü hallerde ortaya çıkan mazeret durumunda; a. Öğrenci, üniversitedeki faaliyete yetişmesini engelleyecek bir trafik kazasına uğramışsa kaza tutanağını veya ilgili trafik biriminden alacağı o mahalde bulunduğunu belirten bir belgeyi, b. Birinci derece yakınlarının kaza geçirmesi sonucu acilen hastaneye kaldırılması durumunda veya vefatlarında ilgili belgeleri, c. Ulaşımı olanaksız kılan bir doğal afet söz konusu ise, öğrencinin sınav tarihinde bulunduğu yerleşim biriminin mülki amirliğinden alacağı, orada bulunduğuna dair bir belgeyi, kayıtlı olduğu ilgili birim yöneticiliğine vaka tarihinden itibaren en geç üç iş günü içinde ulaştırması halinde mazeretin geçerliliği ilgili birim yöneticiliği tarafından değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Olağanüstü hallerde ortaya çıkan mazeret durumunda; a. Öğrenci, üniversitedeki faaliyete yetişmesini engelleyecek bir trafik kazasına uğramışsa kaza tutanağını veya ilgili trafik biriminden alacağı o mahalde bulunduğunu belirten bir belgeyi, b. Birinci derece yakınlarının kaza geçirmesi sonucu acilen hastaneye kaldırılması durumunda veya vefatlarında ilgili belgeleri, c. Ulaşımı olanaksız kılan bir doğal afet söz konusu ise, öğrencinin sınav tarihinde bulunduğu yerleşim biriminin mülki amirliğinden alacağı, orada bulunduğuna dair bir belgeyi, kayıtlı olduğu ilgili birim yöneticiliğine vaka tarihinden itibaren en geç üç iş günü içinde ulaştırması halinde mazeretin geçerliliği ilgili birim yöneticiliği tarafından değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Senatonun kabulü ve Mütevelli Heyetin onay tarihinden itibaren yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Senatonun kabulü ve Mütevelli Heyetin onay tarihinden itibaren yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:ogrenci_saglik_isleri_ve_saglik_raporlari_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge OSTİM Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge OSTİM Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

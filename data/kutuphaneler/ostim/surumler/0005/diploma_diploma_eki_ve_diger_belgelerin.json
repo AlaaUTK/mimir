@@ -1,0 +1,494 @@
+{
+ "mevzuat_id": "mevzuat:diploma_diploma_eki_ve_diger_belgelerin",
+ "ad": "OSTİM Teknik Üniversitesi Diploma, Diploma Eki ve Diğer Belgelerin Düzenlenmesine İlişkin Yönerge",
+ "kisa_ad": "Diploma, Diploma Eki ve Diğer Belgelerin Düzenlenmesine İlişkin…",
+ "madde_prefix": "diploma_diploma_eki_ve_diger_belgelerin",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "033 DİPLOMA, DİPLOMA EKİ VE DİĞER BELGELERİN DÜZENLENMESİNE İLİŞKİN YÖNERGE.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönerge; Ostim Teknik Üniversitesi’nde ön lisans, lisans ve lisansüstü eğitim programlarında, yan dal ve çift ana dal programlarında öğrenimini tamamlayan öğrenciler için hazırlanacak olan diploma, yan dal sertifikası, diploma eki ve diğer belgelerin düzenlenmesine ilişkin esasları belirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge; Ostim Teknik Üniversitesi’nde ön lisans, lisans ve lisansüstü eğitim programlarında, yan dal ve çift ana dal programlarında öğrenimini tamamlayan öğrenciler için hazırlanacak olan diploma, yan dal sertifikası, diploma eki ve diğer belgelerin düzenlenmesine ilişkin esasları belirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge; OSTİM Teknik Üniversitesinde öğrenim gören öğrencileri ve eğitim-öğretim sonunda verilecek belgeleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge; OSTİM Teknik Üniversitesinde öğrenim gören öğrencileri ve eğitim-öğretim sonunda verilecek belgeleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge, OSTİM Teknik Üniversitesinin ilgili Yönetmelikleri ile 2547 sayılı Yükseköğretim Kanunu’nun ilgili hükümlerine dayanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, OSTİM Teknik Üniversitesinin ilgili Yönetmelikleri ile 2547 sayılı Yükseköğretim Kanunu’nun ilgili hükümlerine dayanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen;\na) Dekan: OSTİM Teknik Üniversitesine bağlı fakülte dekanlarını,\nb) Müdür: OSTİM Teknik Üniversitesi bağlı Meslek Yüksekokulu ve Enstitü Müdürünü,\nc) Rektör: OSTİM Teknik Üniversitesi Rektörünü̈,\nç) Senato: OSTİM Teknik Üniversitesi Senatosunu,\nd) Üniversite: OSTİM Teknik Üniversitesini,\ne) Mütevelli Heyeti: OSTİM Teknik Üniversitesi Mütevelli Heyetini ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Dekan: OSTİM Teknik Üniversitesine bağlı fakülte dekanlarını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdür: OSTİM Teknik Üniversitesi bağlı Meslek Yüksekokulu ve Enstitü Müdürünü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü̈,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Senato: OSTİM Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Mütevelli Heyeti: OSTİM Teknik Üniversitesi Mütevelli Heyetini ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m5",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Diplomalar",
+   "tam_metin": "(1) Öğrenim gördükleri programların bütün koşullarını yerine getirerek mezuniyet hakkı kazanan öğrencilere, Öğrenci İşleri Daire Başkanlığı tarafından;\na) Dört yarıyıl (iki yıl) süreli eğitim-öğretim yapılan meslek yüksekokullarından mezun olmak için gerekli koşulları sağlayan öğrencilere “Ön Lisans Diploması”,\nb) Sekiz yarıyıl (dört yıl) eğitim-öğretim yapılan Fakülte, eğitim- öğretim programlarının ilk dört yarıyılındaki bütün derslerinden başarılı olan ve gerekli akademik ortalamayı sağlayan ancak öğrenim gördükleri programları tamamlayamayan veya tamamlamayan öğrencilere “Ön Lisans Diploması”,\nc) Sekiz yarıyıl (dört yıl) süreli eğitim-öğretim yapılan fakültelerin lisans veya çift anadal programlarını tamamlayanlara “Lisans Diploması”,\nç) Lisansüstü̈ öğrenimin tezli yüksek lisans programlarını tamamlayanlar için “Tezli Yüksek Lisans Diploması”, tezsiz yüksek lisans programlarını tamamlayanlar için “Tezsiz Yüksek Lisans Diploması”, doktora programlarını tamamlayanlar için ise “Doktora Diploması” düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenim gördükleri programların bütün koşullarını yerine getirerek mezuniyet hakkı kazanan öğrencilere, Öğrenci İşleri Daire Başkanlığı tarafından;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Dört yarıyıl (iki yıl) süreli eğitim-öğretim yapılan meslek yüksekokullarından mezun olmak için gerekli koşulları sağlayan öğrencilere “Ön Lisans Diploması”,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sekiz yarıyıl (dört yıl) eğitim-öğretim yapılan Fakülte, eğitim- öğretim programlarının ilk dört yarıyılındaki bütün derslerinden başarılı olan ve gerekli akademik ortalamayı sağlayan ancak öğrenim gördükleri programları tamamlayamayan veya tamamlamayan öğrencilere “Ön Lisans Diploması”,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sekiz yarıyıl (dört yıl) süreli eğitim-öğretim yapılan fakültelerin lisans veya çift anadal programlarını tamamlayanlara “Lisans Diploması”,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Lisansüstü̈ öğrenimin tezli yüksek lisans programlarını tamamlayanlar için “Tezli Yüksek Lisans Diploması”, tezsiz yüksek lisans programlarını tamamlayanlar için “Tezsiz Yüksek Lisans Diploması”, doktora programlarını tamamlayanlar için ise “Doktora Diploması” düzenlenir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m6",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Sertifika/Belgeler",
+   "tam_metin": "(1) Öğrenim gördükleri programların bütün koşullarını yerine getirerek mezuniyet hakkı kazananlara ilgili birim tarafından aşağıda tanımlanan sertifikalar/belgeler;\na) Kayıtlı olduğu yan dal programındaki bütün dersleri tamamlayan öğrenciler ile kayıtlı olduğu çift anadal programını tamamlayamayan veya tamamlamadan ilişiğini kestirmek isteyen öğrencilere, başarmış oldukları çift ana dal programındaki derslerin, yan dal programındaki asgari krediyi sağlaması hâlinde, “Yan dal Sertifikası”,\nb) Üniversiteye bağlı Fakülte/Enstitü̈/Yüksekokul/Meslek Yüksekokulu ve diğer Merkezler ile birlikte veya onun eşgüdümü̈ ile kurs ve benzeri çalışmalara katılanlara ilgili birim tarafından ortak “Sertifika”, “Kurs Bitirme Belgesi” ya da “Katılım Belgesi”,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenim gördükleri programların bütün koşullarını yerine getirerek mezuniyet hakkı kazananlara ilgili birim tarafından aşağıda tanımlanan sertifikalar/belgeler;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kayıtlı olduğu yan dal programındaki bütün dersleri tamamlayan öğrenciler ile kayıtlı olduğu çift anadal programını tamamlayamayan veya tamamlamadan ilişiğini kestirmek isteyen öğrencilere, başarmış oldukları çift ana dal programındaki derslerin, yan dal programındaki asgari krediyi sağlaması hâlinde, “Yan dal Sertifikası”,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversiteye bağlı Fakülte/Enstitü̈/Yüksekokul/Meslek Yüksekokulu ve diğer Merkezler ile birlikte veya onun eşgüdümü̈ ile kurs ve benzeri çalışmalara katılanlara ilgili birim tarafından ortak “Sertifika”, “Kurs Bitirme Belgesi” ya da “Katılım Belgesi”,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m7",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Mezuniyet Belgesi",
+   "tam_metin": "(1) Diploması henüz düzenlenmemiş olan mezun öğrenciye, başvurusu üzerine mezun olduğu program bilgilerini içeren mezuniyet belgesi Öğrenci İşleri Daire Başkanlığı tarafından verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diploması henüz düzenlenmemiş olan mezun öğrenciye, başvurusu üzerine mezun olduğu program bilgilerini içeren mezuniyet belgesi Öğrenci İşleri Daire Başkanlığı tarafından verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m8",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Diplomada Yer Alan Bilgiler",
+   "tam_metin": "(1) Diplomanın ön yüzünde;\na) Fakülte/Enstitü̈/Meslek Yüksekokul adı, (Türkçe ve İngilizce olarak)\nb) Öğrencinin adı, soyadı (TC uyruklu öğrenciler için Nüfus Vatandaşlık İşleri Genel Müdürlüğü bilgi sisteminde yer alan bilgiler; Uluslararası Öğrenciler için ise öğrencinin pasaportu ve Nüfus Vatandaşlık İşleri Genel Müdürlüğü bilgi sisteminde yer alan bilgiler dikkate alınır.)\nc) Bitirilen bölüm ve/veya anabilim dalı/program adı,\nç) Mezuniyet tarihi,\nd) Dekan/Enstitü Müdürü/Meslek Yüksekokulu Müdürü ve Rektör imzası,\ne) Diploma numarası ve Türkiye Cumhuriyeti Kimlik Numarası/Yabancı Uyruklular İçin Vatandaşlık Numarası,\nf) Derece (Ön Lisans, Lisans, Yüksek Lisans, Tezsiz Yüksek Lisans ve Doktora), (Türkçe ve İngilizce olarak)\ng) Üniversitenin adı (Türkçe ve İngilizce olarak),\nğ) Üniversitenin logosu bulunur.\n(2) Diplomanın sağ̆ üst köşesine, Rektörlüğün soğuk damgası vurulur.\n(3) Diploma ve mezuniyet belgesindeki bilgiler, mezuniyet tarihi esas alınarak yazılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diplomanın ön yüzünde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Fakülte/Enstitü̈/Meslek Yüksekokul adı, (Türkçe ve İngilizce olarak)"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin adı, soyadı (TC uyruklu öğrenciler için Nüfus Vatandaşlık İşleri Genel Müdürlüğü bilgi sisteminde yer alan bilgiler; Uluslararası Öğrenciler için ise öğrencinin pasaportu ve Nüfus Vatandaşlık İşleri Genel Müdürlüğü bilgi sisteminde yer alan bilgiler dikkate alınır.)"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bitirilen bölüm ve/veya anabilim dalı/program adı,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mezuniyet tarihi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dekan/Enstitü Müdürü/Meslek Yüksekokulu Müdürü ve Rektör imzası,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Diploma numarası ve Türkiye Cumhuriyeti Kimlik Numarası/Yabancı Uyruklular İçin Vatandaşlık Numarası,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Derece (Ön Lisans, Lisans, Yüksek Lisans, Tezsiz Yüksek Lisans ve Doktora), (Türkçe ve İngilizce olarak)"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversitenin adı (Türkçe ve İngilizce olarak),"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Üniversitenin logosu bulunur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diplomanın sağ̆ üst köşesine, Rektörlüğün soğuk damgası vurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diploma ve mezuniyet belgesindeki bilgiler, mezuniyet tarihi esas alınarak yazılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m9",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Diplomada Yer Almayacak Bilgiler",
+   "tam_metin": "(1) Çift ana dal programından mezun olanların diplomalarında çift anadal programlarından mezun oldukları belirtilmez.\n(2) Diplomada, ilgili mevzuat hükümleri gereği, unvan yazılması zorunlu olan programların dışında unvan yer almaz.\n(3) Diplomalarda fotoğraf, mezuniyet kredisi ve ortalaması yer almaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çift ana dal programından mezun olanların diplomalarında çift anadal programlarından mezun oldukları belirtilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diplomada, ilgili mevzuat hükümleri gereği, unvan yazılması zorunlu olan programların dışında unvan yer almaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diplomalarda fotoğraf, mezuniyet kredisi ve ortalaması yer almaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m10",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Diploma Şekli ve Basımı",
+   "tam_metin": "(1) Diplomalar, Öğrenci İşleri Bilgi Sistemi çerçevesinde toplu ve/veya tek tek bilgisayar ortamında her türlü güvenlik önlemleri alınarak hazırlanır.\n(2) Diplomalar, OSTİM Teknik Üniversitesinin logosu üstte bulunmak üzere düzenlenerek Öğrenci İşleri Daire Başkanlığı tarafından bastırılır.\n(3) Diplomanın sol alt köşesinde ilgili Dekan/Enstitü/Meslek Yüksekokulu Müdürü’nün adı, soyadı, sağ alt köşesinde ise OSTİM Teknik Üniversitesi Rektörü̈'nün adı, soyadı ve sağ üst köşesinde Rektörlüğün soğuk damgası yer alır.\n(4) Diplomalar, düzenleme tarihinde görevde bulunan Rektör ile Dekan/Enstitü̈ Müdürü̈/ Meslek Yüksekokulu Müdürü̈ tarafından imzalanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diplomalar, Öğrenci İşleri Bilgi Sistemi çerçevesinde toplu ve/veya tek tek bilgisayar ortamında her türlü güvenlik önlemleri alınarak hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diplomalar, OSTİM Teknik Üniversitesinin logosu üstte bulunmak üzere düzenlenerek Öğrenci İşleri Daire Başkanlığı tarafından bastırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diplomanın sol alt köşesinde ilgili Dekan/Enstitü/Meslek Yüksekokulu Müdürü’nün adı, soyadı, sağ alt köşesinde ise OSTİM Teknik Üniversitesi Rektörü̈'nün adı, soyadı ve sağ üst köşesinde Rektörlüğün soğuk damgası yer alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Diplomalar, düzenleme tarihinde görevde bulunan Rektör ile Dekan/Enstitü̈ Müdürü̈/ Meslek Yüksekokulu Müdürü̈ tarafından imzalanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m11",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Diploma Dili",
+   "tam_metin": "(1) Diplomalar, Türkçe ve İngilizce olarak hazırlanır.\n(2) Diplomalarda ve Diploma Eki’nde kullanılacak kâğıdın türü̈, boyutu, şekli ve diğer özellikleri Üniversite Senatosu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diplomalar, Türkçe ve İngilizce olarak hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diplomalarda ve Diploma Eki’nde kullanılacak kâğıdın türü̈, boyutu, şekli ve diğer özellikleri Üniversite Senatosu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m12",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Diploma Numarası",
+   "tam_metin": "(1) Diploma numaraları, öğrenci otomasyon sistemi tarafından otomatik olarak verilir ve kaydedilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diploma numaraları, öğrenci otomasyon sistemi tarafından otomatik olarak verilir ve kaydedilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m13",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Diploma Defteri",
+   "tam_metin": "(1) Diplomalar, sıra numarasına göre diploma defterine işlenir.\n(2) Diploma defterinde mezunun diplomasındaki bilgiler ile nüfus bilgileri yer alır.\n(3) Diploma defterleri her bir diploma düzeyi (ön lisans, lisans, lisansüstü̈, doktora) için yıl bazında olmak üzere ayrı ayrı düzenlenir. Diploma defterinin tüm sayfaları tek tek mühürlenir, defterin son sayfasında kaç sayfadan ibaret olduğu notu ile Öğrenci İşleri Daire Başkanının imzası bulunur.\n(4) Diploma defterleri, Öğrenci İşleri Daire Başkanlığı tarafından düzenlenir ve muhafaza edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diplomalar, sıra numarasına göre diploma defterine işlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diploma defterinde mezunun diplomasındaki bilgiler ile nüfus bilgileri yer alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diploma defterleri her bir diploma düzeyi (ön lisans, lisans, lisansüstü̈, doktora) için yıl bazında olmak üzere ayrı ayrı düzenlenir. Diploma defterinin tüm sayfaları tek tek mühürlenir, defterin son sayfasında kaç sayfadan ibaret olduğu notu ile Öğrenci İşleri Daire Başkanının imzası bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Diploma defterleri, Öğrenci İşleri Daire Başkanlığı tarafından düzenlenir ve muhafaza edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m14",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Diploma Eki",
+   "tam_metin": "(1) Kayıtlı oldukları programları başarıyla tamamlayarak diploma almaya hak kazanan öğrencilere diploma ile birlikte Diploma Eki verilir.\n(2) Diploma eki, diplomayla verilen bir belge olup, diplomanın akademik ve profesyonel anlamda tanınmasını kolaylaştırır. Diploma Eki, diploma veya not çizelgesi (transcript) yerine geçmez. Akademik veya mesleki tanınmayı garantileyen bir belge değildir.\n(3) Diploma eki formatı Avrupa Komisyonu, Avrupa Konseyi ve UNESCO/CEPES tarafından geliştirilen bir modeli temel alır. Diploma eki, Senato tarafından belirlenen örneklere uygun biçimde, Öğrenci İşleri Daire Başkanlığı tarafından hazırlanır.\n(4) Diploma eki İngilizce düzenlenir ve Öğrenci İşleri Daire Başkanı tarafından imzalanır. Diploma eki, Üniversitenin mührünü̈ taşır. Diploma ekinde, öğrencinin mezuniyet tarihindeki bilgileri esas alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kayıtlı oldukları programları başarıyla tamamlayarak diploma almaya hak kazanan öğrencilere diploma ile birlikte Diploma Eki verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diploma eki, diplomayla verilen bir belge olup, diplomanın akademik ve profesyonel anlamda tanınmasını kolaylaştırır. Diploma Eki, diploma veya not çizelgesi (transcript) yerine geçmez. Akademik veya mesleki tanınmayı garantileyen bir belge değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diploma eki formatı Avrupa Komisyonu, Avrupa Konseyi ve UNESCO/CEPES tarafından geliştirilen bir modeli temel alır. Diploma eki, Senato tarafından belirlenen örneklere uygun biçimde, Öğrenci İşleri Daire Başkanlığı tarafından hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Diploma eki İngilizce düzenlenir ve Öğrenci İşleri Daire Başkanı tarafından imzalanır. Diploma eki, Üniversitenin mührünü̈ taşır. Diploma ekinde, öğrencinin mezuniyet tarihindeki bilgileri esas alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m15",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yan dal Sertifikası ve Diğer Sertifikalar",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği ile Çift Ana dal ve Yan dal Yönergeleri hükümleri gereği; yan dal programını başarıyla tamamlayan öğrenciye “Yan dal Sertifikası\", OSTİM Teknik Üniversitesine bağlı diğer birimlerin programlarını başarı ile tamamlayanlara ilgili sertifikalar verilir. İş bu sertifikalar, Dekan, Müdür, Rektör Yardımcısı, Rektör tarafından imzalanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim ve Sınav Yönetmeliği ile Çift Ana dal ve Yan dal Yönergeleri hükümleri gereği; yan dal programını başarıyla tamamlayan öğrenciye “Yan dal Sertifikası\", OSTİM Teknik Üniversitesine bağlı diğer birimlerin programlarını başarı ile tamamlayanlara ilgili sertifikalar verilir. İş bu sertifikalar, Dekan, Müdür, Rektör Yardımcısı, Rektör tarafından imzalanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m16",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Diploma, Diploma Eki, Mezuniyet Belgesi ve Sertifikaların Verilişi",
+   "tam_metin": "(1) Diploma, diploma eki, mezuniyet belgesi ve sertifikalar yalnızca hak sahiplerinin kendilerine ya da noter onaylı vekâletnamelerini ibraz eden vekillerine imza karşılığı teslim edilir. Posta ile diploma gönderilmez, telefon ya da faksla yapılan talepler dikkate alınmaz. Bu belgeler, Öğrenci İşleri Daire Başkanlığı tarafından kayıt altına alınarak ilgiliye diploma defteri imzalatılarak teslim edilir. Çift Ana Dal ve Yan Dal programlarından mezuniyet durumunda her bir program için ayrı diploma ve sertifika düzenlenir. Diploma sahibinin yurt dışında bulunması hâlinde, vereceği vekâletnamenin Türkiye Cumhuriyeti Konsolosluklarından alınmış olması gerekir. Vefat eden kişinin diploması, istekleri hâlinde kanuni mirasçılarına verilir.\n(2) Diploma ve diploma ekinin dağıtılması, diploma defterlerinin tutulması Öğrenci İşleri Daire Başkanlığı tarafından yapılır.\n(3) Diplomalar, düzenleme tarihinde görevde bulunan Rektör /Dekan / Müdür veya vekilleri tarafından elektronik ortamda imzalanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diploma, diploma eki, mezuniyet belgesi ve sertifikalar yalnızca hak sahiplerinin kendilerine ya da noter onaylı vekâletnamelerini ibraz eden vekillerine imza karşılığı teslim edilir. Posta ile diploma gönderilmez, telefon ya da faksla yapılan talepler dikkate alınmaz. Bu belgeler, Öğrenci İşleri Daire Başkanlığı tarafından kayıt altına alınarak ilgiliye diploma defteri imzalatılarak teslim edilir. Çift Ana Dal ve Yan Dal programlarından mezuniyet durumunda her bir program için ayrı diploma ve sertifika düzenlenir. Diploma sahibinin yurt dışında bulunması hâlinde, vereceği vekâletnamenin Türkiye Cumhuriyeti Konsolosluklarından alınmış olması gerekir. Vefat eden kişinin diploması, istekleri hâlinde kanuni mirasçılarına verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diploma ve diploma ekinin dağıtılması, diploma defterlerinin tutulması Öğrenci İşleri Daire Başkanlığı tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diplomalar, düzenleme tarihinde görevde bulunan Rektör /Dekan / Müdür veya vekilleri tarafından elektronik ortamda imzalanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m17",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Diploma, Sertifika ve Diğer Belgelerin Kaybı ve Yeniden Düzenlenmesi",
+   "tam_metin": "(1) Diploma ve sertifikaların kaybedilmesi veya yeniden düzenlenmesi durumunda diploma/sertifika sahibi veya yasal temsilcisi tarafından,\na) Başvuru Dilekçesi\nb) Gazete ilanı (Ulusal gazete)\nc) Ücret dekontu ile talepte bulunulur.\n1) Üniversite tarafından düzenlenen diploma ve sertifikasını kaybedenlere, orijinal belgedeki bilgiler esas alınarak yeniden belge düzenlenir. Yeniden düzenlenen belgenin ön yüzüne “İkinci Nüsha (Duplicate)” şeklinde şerh düşülür. İkinci nüsha belge düzenleme tarihinde görevde bulunan Rektör/Dekan/Müdür tarafından imzalanır.\n2) Aldığı belgenin ikinci nüshasını kaybedenlere başka nüsha verilmez. Ancak kayıp belgesi verilir. Kayıp belgesinin düzenlenmesinde ikinci nüsha verilmesi usulü uygulanır.\n3) Mezuniyetten sonra öğrencinin evlilik nedeniyle veya mahkeme kararıyla adı-soyadı gibi kimlik bilgilerinde, cinsiyetinde ya da nüfus kaydını ilgilendiren diğer bilgilerinde değişiklik olması durumunda talebini resmi belgelerle bildirmesi doğrultusunda, diploması henüz hazırlanmamışsa yeni bilgilerle düzenlenir. Diploma hazırlanmışsa kimlik bilgilerinde değişiklik, diplomasının arkasına gerekli açıklama ile şerh düşülüp tarih konularak Öğrenci İşleri Daire Başkanlığı tarafından imzalanıp mühürlenir.\n4) Kimlik ve mezuniyet bilgilerinin korunmuş olması kaydıyla, yırtılan, herhangi bir nedenle tahrip olan veya zorunlu nedenlerle tümüyle yeniden düzenlenmesi gereken diploma/belge sahiplerinin başvuru dilekçesi ve ücret dekontunun yanında eski diploma/belgelerini ibraz etmesi zorunludur. İbraz edilen diploma/belgeler Öğrenci İşleri Daire Başkanlığı tarafından mezun dosyasında muhafaza edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diploma ve sertifikaların kaybedilmesi veya yeniden düzenlenmesi durumunda diploma/sertifika sahibi veya yasal temsilcisi tarafından,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başvuru Dilekçesi"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Gazete ilanı (Ulusal gazete)"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ücret dekontu ile talepte bulunulur.",
+       "alt_bentler": [
+        "Üniversite tarafından düzenlenen diploma ve sertifikasını kaybedenlere, orijinal belgedeki bilgiler esas alınarak yeniden belge düzenlenir. Yeniden düzenlenen belgenin ön yüzüne “İkinci Nüsha (Duplicate)” şeklinde şerh düşülür. İkinci nüsha belge düzenleme tarihinde görevde bulunan Rektör/Dekan/Müdür tarafından imzalanır.",
+        "Aldığı belgenin ikinci nüshasını kaybedenlere başka nüsha verilmez. Ancak kayıp belgesi verilir. Kayıp belgesinin düzenlenmesinde ikinci nüsha verilmesi usulü uygulanır.",
+        "Mezuniyetten sonra öğrencinin evlilik nedeniyle veya mahkeme kararıyla adı-soyadı gibi kimlik bilgilerinde, cinsiyetinde ya da nüfus kaydını ilgilendiren diğer bilgilerinde değişiklik olması durumunda talebini resmi belgelerle bildirmesi doğrultusunda, diploması henüz hazırlanmamışsa yeni bilgilerle düzenlenir. Diploma hazırlanmışsa kimlik bilgilerinde değişiklik, diplomasının arkasına gerekli açıklama ile şerh düşülüp tarih konularak Öğrenci İşleri Daire Başkanlığı tarafından imzalanıp mühürlenir.",
+        "Kimlik ve mezuniyet bilgilerinin korunmuş olması kaydıyla, yırtılan, herhangi bir nedenle tahrip olan veya zorunlu nedenlerle tümüyle yeniden düzenlenmesi gereken diploma/belge sahiplerinin başvuru dilekçesi ve ücret dekontunun yanında eski diploma/belgelerini ibraz etmesi zorunludur. İbraz edilen diploma/belgeler Öğrenci İşleri Daire Başkanlığı tarafından mezun dosyasında muhafaza edilir."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m18",
+   "bolum": "İKİNCİ BÖLÜM - Diplomalar ve Sertifikalar",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Unvan Bilgisi",
+   "tam_metin": "(1) Diploma, diploma eki ve geçici mezuniyet belgesi gibi öğrencilere mezuniyetlerine ilişkin düzenlenen belgelerde unvan bilgisi bulunmaz; mezuna ayrıca bir unvan belgesi düzenlenmez. Ancak, mezun olunan diploma programına ait YÖK tarafından onaylanmış meslek unvanı varsa, bu bilgi, mezunun isteği üzerine kendisine yazılı olarak Öğrenci İşleri Daire Başkanlığı tarafından bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diploma, diploma eki ve geçici mezuniyet belgesi gibi öğrencilere mezuniyetlerine ilişkin düzenlenen belgelerde unvan bilgisi bulunmaz; mezuna ayrıca bir unvan belgesi düzenlenmez. Ancak, mezun olunan diploma programına ait YÖK tarafından onaylanmış meslek unvanı varsa, bu bilgi, mezunun isteği üzerine kendisine yazılı olarak Öğrenci İşleri Daire Başkanlığı tarafından bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Hüküm Bulunmayan Haller, Yürürlük, Yürütme",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Hüküm Bulunmayan Haller",
+   "tam_metin": "(1) Bu yönergede hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri, Senato ve ilgili kurul kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri, Senato ve ilgili kurul kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Hüküm Bulunmayan Haller, Yürürlük, Yürütme",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge, OSTİM Teknik Üniversitesi Senatosu tarafından kabul edilip Mütevelli Heyeti’nce onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, OSTİM Teknik Üniversitesi Senatosu tarafından kabul edilip Mütevelli Heyeti’nce onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:diploma_diploma_eki_ve_diger_belgelerin_m21",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Hüküm Bulunmayan Haller, Yürürlük, Yürütme",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini, OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

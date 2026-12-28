@@ -1,0 +1,427 @@
+{
+ "mevzuat_id": "mevzuat:butce_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Bütçe Yönergesi",
+ "kisa_ad": "Bütçe Yönergesi",
+ "madde_prefix": "butce_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "028 BÜTÇE YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:butce_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı OSTİM Teknik Üniversitesi’nin bütçe hazırlama ve uygulama faaliyetlerine ilişkin ilke, iş, işlem ve süreçleri belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı OSTİM Teknik Üniversitesi’nin bütçe hazırlama ve uygulama faaliyetlerine ilişkin ilke, iş, işlem ve süreçleri belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge; OSTİM Teknik Üniversitesi bütçe faaliyetlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; OSTİM Teknik Üniversitesi bütçe faaliyetlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) İşbu Yönerge 04.11.1981 tarih ve 2547 sayılı Yükseköğretim Kanunu ve 31.12.2005 tarih ve 26040 sayılı Resmi Gazetede yayınlanan Vakıf Yükseköğrenim Kurumları Yönetmeliği hükümlerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşbu Yönerge 04.11.1981 tarih ve 2547 sayılı Yükseköğretim Kanunu ve 31.12.2005 tarih ve 26040 sayılı Resmi Gazetede yayınlanan Vakıf Yükseköğrenim Kurumları Yönetmeliği hükümlerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Bütçe :Belirli bir dönemdeki gelir ve gider tahminleri ile bunların uygulanmasına ilişkin hususları gösteren ve usulüne uygun olarak yürürlüğe konulan belgeyi,\nb) Bütçe Gider Alt Kalemleri :Alt Bütçe kalemlerini\nc) Bütçe Gider Kalemleri :Ana Bütçe kalemlerini\nd) Dekan :OSTİM Teknik Üniversitesi Fakülte Dekanlarını,\ne) Genel Sekreter :OSTİM Teknik Üniversitesi Genel Sekreteri’ni,\nf) Harcama Yetkilisi :Bütçeyle tahsis edilen ödeneği harcamaya yetkili kişiyi,\ng) Mütevelli Heyet :OSTİM Teknik Üniversitesi Mütevelli Heyeti’ni,\nh) Rektör :OSTİM Teknik Üniversitesi Rektörü’nü,\ni) Rektör Yardımcısı :OSTİM Teknik Üniversitesi Rektör Yardımcılarını,\nj) Üniversite :OSTİM Teknik Üniversitesi,\nk) Senato :OSTİM Teknik Üniversitesi Senatosunu,\nl) Yönerge :Bu Yönergeyi ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bütçe :Belirli bir dönemdeki gelir ve gider tahminleri ile bunların uygulanmasına ilişkin hususları gösteren ve usulüne uygun olarak yürürlüğe konulan belgeyi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bütçe Gider Alt Kalemleri :Alt Bütçe kalemlerini"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bütçe Gider Kalemleri :Ana Bütçe kalemlerini"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dekan :OSTİM Teknik Üniversitesi Fakülte Dekanlarını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Genel Sekreter :OSTİM Teknik Üniversitesi Genel Sekreteri’ni,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Harcama Yetkilisi :Bütçeyle tahsis edilen ödeneği harcamaya yetkili kişiyi,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Mütevelli Heyet :OSTİM Teknik Üniversitesi Mütevelli Heyeti’ni,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Rektör :OSTİM Teknik Üniversitesi Rektörü’nü,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Rektör Yardımcısı :OSTİM Teknik Üniversitesi Rektör Yardımcılarını,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Üniversite :OSTİM Teknik Üniversitesi,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Senato :OSTİM Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Yönerge :Bu Yönergeyi ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Temel Kavramlar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Temel Kavramlar",
+   "tam_metin": "(1) Bütçe’nin hazırlanmasında yapılacak çalışmalar ve muhasebe esaslarının belirlenmesindeki kavramlar aşağıda açıklanmıştır. Üniversitenin bütçe ve muhasebe işlemleri bu esaslara göre yürütülür:\na) Amaçlar: Bütçe ve muhasebe sisteminin kurulmasında, muhasebe işlemlerinin yürütülmesinde, mali tabloların düzenlenmesinde ve sunulmasında ve bilgi üretiminde gerçeğe uygun, mevzuat hükümlerini esas alan, tarafsız ve üniversitenin yararını ön planda tutan bir yaklaşımın benimsenmesi esastır.\nb) Tüzel kişilik: Bütçe ve muhasebe işlemleri, üniversitenin Mali Hizmetler Daire Başkanlığı tarafından üniversite tüzel kişiliği adına yürütülür.\nc) Süreklilik: Faaliyetlerin bütçe yılı itibarıyla herhangi bir zaman sınırlamasına tabi olmaksızın sürdürüleceğini ifade eder.\nd) Mali tablolar; tahakkuk esasına göre hazırlanır. Bu esasa göre tahsilat veya ödeme yapılıp yapılmadığına bakılmaksızın gelir ve giderler gerçekleştiğinde muhasebe kayıtlarına alınır ve ilgili oldukları dönemin mali tablolarına yansıtılır.\ne) Ölçme birimi: Ekonomik olaylar ve işlemler muhasebe kayıtlarına ortak bir ölçü olarak ulusal para birimi ile yansıtılır.\nf) Maliyet esası: Para mevcudu, alacaklar ve maliyetinin belirlenmesi mümkün veya uygun olmayan kalemler hariç, edinilen varlık ve hizmetlerin muhasebeleştirilmesinde bunların maliyet bedelleri esas alınır.\ng) Belgelendirme: Muhasebe kayıtlarının gerçek durumu yansıtan ve usulüne uygun olarak düzenlenmiş belgelere dayandırılması ve bu kayıtların oluşturulmasında esas alınacak yöntemin belirlenmesinde rakamsal ölçütlerin kullanılması esastır.\nh) Tutarlılık: Muhasebe uygulamaları için seçilen muhasebe politikalarının, bütçe ve mali tabloların birbiri ile uyumlu ve karşılaştırılabilir olması açısından, birbirini izleyen dönemlerde değiştirilmeden uygulanması gereğini ifade eder ve mali tablolarda biçim ve içerik yönünden tekdüzeni öngörür.\ni) İhtiyatlılık: Muhasebede, muhtemel risklere ve olaylara karşı ihtiyatlı olunur ve gerekli durumlarda karşılık ayrılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçe’nin hazırlanmasında yapılacak çalışmalar ve muhasebe esaslarının belirlenmesindeki kavramlar aşağıda açıklanmıştır. Üniversitenin bütçe ve muhasebe işlemleri bu esaslara göre yürütülür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Amaçlar: Bütçe ve muhasebe sisteminin kurulmasında, muhasebe işlemlerinin yürütülmesinde, mali tabloların düzenlenmesinde ve sunulmasında ve bilgi üretiminde gerçeğe uygun, mevzuat hükümlerini esas alan, tarafsız ve üniversitenin yararını ön planda tutan bir yaklaşımın benimsenmesi esastır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tüzel kişilik: Bütçe ve muhasebe işlemleri, üniversitenin Mali Hizmetler Daire Başkanlığı tarafından üniversite tüzel kişiliği adına yürütülür."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Süreklilik: Faaliyetlerin bütçe yılı itibarıyla herhangi bir zaman sınırlamasına tabi olmaksızın sürdürüleceğini ifade eder."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Mali tablolar; tahakkuk esasına göre hazırlanır. Bu esasa göre tahsilat veya ödeme yapılıp yapılmadığına bakılmaksızın gelir ve giderler gerçekleştiğinde muhasebe kayıtlarına alınır ve ilgili oldukları dönemin mali tablolarına yansıtılır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ölçme birimi: Ekonomik olaylar ve işlemler muhasebe kayıtlarına ortak bir ölçü olarak ulusal para birimi ile yansıtılır."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Maliyet esası: Para mevcudu, alacaklar ve maliyetinin belirlenmesi mümkün veya uygun olmayan kalemler hariç, edinilen varlık ve hizmetlerin muhasebeleştirilmesinde bunların maliyet bedelleri esas alınır."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Belgelendirme: Muhasebe kayıtlarının gerçek durumu yansıtan ve usulüne uygun olarak düzenlenmiş belgelere dayandırılması ve bu kayıtların oluşturulmasında esas alınacak yöntemin belirlenmesinde rakamsal ölçütlerin kullanılması esastır."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Tutarlılık: Muhasebe uygulamaları için seçilen muhasebe politikalarının, bütçe ve mali tabloların birbiri ile uyumlu ve karşılaştırılabilir olması açısından, birbirini izleyen dönemlerde değiştirilmeden uygulanması gereğini ifade eder ve mali tablolarda biçim ve içerik yönünden tekdüzeni öngörür."
+      },
+      {
+       "bent_no": "i",
+       "metin": "İhtiyatlılık: Muhasebede, muhtemel risklere ve olaylara karşı ihtiyatlı olunur ve gerekli durumlarda karşılık ayrılır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Temel Kavramlar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Görevler",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Mali İşler D.Bşk.lığı Bütçe Ş.Md.lüğü aşağıda belirtilen görevleri yerine getirir. - Üniversite bütçesini hazırlamak, - Üniversitenin bütçesine ilişkin ayrıntılı harcama programı hazırlamak, - Üniversitenin bütçe işlerini yürütmek ve bu iş ve işlemlere ilişkin kayıtları tutmak, -Usul ve esaslara göre karar verilen ödenek harcanmasına ilişkin konularda gerekli ödeneği ilgili birime gönderilmesini sağlamak, -Bütçe hazırlıklarının koordinasyonunu sağlamak, uygulama sonuçlarını izlemek ve bütçe konusunda rektöre her üç ayda bir yazılı rapor vermek ve öneriler sunmak, - Gerektiğinde mütevelli heyetine üniversite bütçesi konusundaki gelişmeleri sunmak, - Bütçe uygulama sonuçlarını raporlamak, -Üniversitenin bütçe tahminini yapmak için gelir ve gider tahmini yapmak ile ilgili birimlerden gerekli verileri almak ve değerlendirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Mali İşler D.Bşk.lığı Bütçe Ş.Md.lüğü aşağıda belirtilen görevleri yerine getirir. - Üniversite bütçesini hazırlamak, - Üniversitenin bütçesine ilişkin ayrıntılı harcama programı hazırlamak, - Üniversitenin bütçe işlerini yürütmek ve bu iş ve işlemlere ilişkin kayıtları tutmak, -Usul ve esaslara göre karar verilen ödenek harcanmasına ilişkin konularda gerekli ödeneği ilgili birime gönderilmesini sağlamak, -Bütçe hazırlıklarının koordinasyonunu sağlamak, uygulama sonuçlarını izlemek ve bütçe konusunda rektöre her üç ayda bir yazılı rapor vermek ve öneriler sunmak, - Gerektiğinde mütevelli heyetine üniversite bütçesi konusundaki gelişmeleri sunmak, - Bütçe uygulama sonuçlarını raporlamak, -Üniversitenin bütçe tahminini yapmak için gelir ve gider tahmini yapmak ile ilgili birimlerden gerekli verileri almak ve değerlendirmek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bütçe Hazırlanması, Görüşülmesi, Kabulü ve Ödenek Aktarımı",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Bütçe",
+   "tam_metin": "(1) Üniversitenin yıllık bütçesi, 01 Eylül tarihinden başlayarak bir sonraki yılın 31 Ağustos tarihinde sona erecek şekilde hesaplanan 12 aylık mali yıla ait, gelir ve gider tahminlerini gösteren, gelirlerin toplanmasına, hizmetlerin yürütülmesine ve harcamaların yapılmasına izin veren ve 2547 Sayılı Yükseköğretim Kanunu hükümleri ile bu çerçevede çıkarılan Vakıf Yükseköğretim Kurumları Yönetmeliği’nin 20. maddesi uyarınca alınan Mütevelli Heyet Kararı ile kabul edilir. Bütçe; Üniversitenin plan ve programlarının gerekleri ile fayda ve maliyet unsurları göz önünde tutularak verimlilik, tutumluluk ilkelerine ve hesap dönemine göre hazırlanır bu bütçeye göre gerçekleşen giderler ve gelirler Türkiye Muhasebe Standartları ilkelerine göre uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin yıllık bütçesi, 01 Eylül tarihinden başlayarak bir sonraki yılın 31 Ağustos tarihinde sona erecek şekilde hesaplanan 12 aylık mali yıla ait, gelir ve gider tahminlerini gösteren, gelirlerin toplanmasına, hizmetlerin yürütülmesine ve harcamaların yapılmasına izin veren ve 2547 Sayılı Yükseköğretim Kanunu hükümleri ile bu çerçevede çıkarılan Vakıf Yükseköğretim Kurumları Yönetmeliği’nin 20. maddesi uyarınca alınan Mütevelli Heyet Kararı ile kabul edilir. Bütçe; Üniversitenin plan ve programlarının gerekleri ile fayda ve maliyet unsurları göz önünde tutularak verimlilik, tutumluluk ilkelerine ve hesap dönemine göre hazırlanır bu bütçeye göre gerçekleşen giderler ve gelirler Türkiye Muhasebe Standartları ilkelerine göre uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bütçe Hazırlanması, Görüşülmesi, Kabulü ve Ödenek Aktarımı",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Bütçe, gelir ve gider olmak üzere iki kısımdan…",
+   "tam_metin": "(1) Bütçe, gelir ve gider olmak üzere iki kısımdan oluşur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçe, gelir ve gider olmak üzere iki kısımdan oluşur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bütçe Hazırlanması, Görüşülmesi, Kabulü ve Ödenek Aktarımı",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Gider Bütçesi",
+   "tam_metin": "(1) Üniversitenin gider bütçesi aşağıdaki ana hesap kalemlerinden meydana gelir. 1) Personel Giderleri 2) Araştırma Giderleri 3) Eğitim Hizmet Giderleri 4) Sosyal ve Kültürel Etkinlik Giderleri 5) Yazılım, Donanım, Ekipman ve Malzeme Giderleri 6) Seyahat, Toplantı, Konaklama ve Eğitim Giderleri 7) Sözleşme Giderleri 8) Genel Yönetim Giderleri 9) Yatırım Giderleri.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin gider bütçesi aşağıdaki ana hesap kalemlerinden meydana gelir. 1) Personel Giderleri 2) Araştırma Giderleri 3) Eğitim Hizmet Giderleri 4) Sosyal ve Kültürel Etkinlik Giderleri 5) Yazılım, Donanım, Ekipman ve Malzeme Giderleri 6) Seyahat, Toplantı, Konaklama ve Eğitim Giderleri 7) Sözleşme Giderleri 8) Genel Yönetim Giderleri 9) Yatırım Giderleri.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bütçe Hazırlanması, Görüşülmesi, Kabulü ve Ödenek Aktarımı",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Gelir Bütçesi",
+   "tam_metin": "(1) Üniversitenin gelir bütçesi aşağıdaki ana hesap kalemlerinden meydana gelir. 1) Öğrenim Gelirleri 2) Danışmanlık ve Proje Gelirleri 3) Bağış ve Yardım Gelirleri 4) İktisadi İşletme Gelirleri Bütçe Gelir ve Gider Bütçe Kodları Ek: 1’de yer aldığı şekildedir. Bütçe Kodlarının gereken hallerde Mütevelli Heyet tarafından ait olduğu mali yıl için Bütçenin kabul edildiği tarihte Kod değişiklikleri için de ayrı bir karar alınarak bu yönergenin 5. Maddesinin h fıkrasında belirtilen Tutarlılık ilkesine uygun olarak değişiklik yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin gelir bütçesi aşağıdaki ana hesap kalemlerinden meydana gelir. 1) Öğrenim Gelirleri 2) Danışmanlık ve Proje Gelirleri 3) Bağış ve Yardım Gelirleri 4) İktisadi İşletme Gelirleri Bütçe Gelir ve Gider Bütçe Kodları Ek: 1’de yer aldığı şekildedir. Bütçe Kodlarının gereken hallerde Mütevelli Heyet tarafından ait olduğu mali yıl için Bütçenin kabul edildiği tarihte Kod değişiklikleri için de ayrı bir karar alınarak bu yönergenin 5. Maddesinin h fıkrasında belirtilen Tutarlılık ilkesine uygun olarak değişiklik yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bütçe Hazırlanması, Görüşülmesi, Kabulü ve Ödenek Aktarımı",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Bütçenin hazırlanması",
+   "tam_metin": "(1) Üniversite Bütçe Tasarısı Üniversite’nin Mali Hizmetler Daire Başkanlığı tarafından her mali yılın en geç Temmuz ayında Mütevelli Heyetine sunulmak üzere hazırlanır.\n(2) Bütçe tasarısının hazırlık çalışmaları Genel Sekreterlik tarafından yürütülür.\n(3) Bütçe hazırlık çalışmaları takvimi her yılın Mayıs ayında Genel Sekreterlik tarafından hazırlanarak Rektörün onayına sunulur. Rektörlük bu takvimi Üniversite birimlerine duyurur.\n(4) Bütçe tasarısı ve ön hazırlık çalışmaları her mali yılın Haziran ayında Fakülteler ve diğer akademik birimler tarafından tamamlanarak Genel Sekreterliğe gönderilir. Talep edilen ödenekler Genel Sekreterliğe iletilir. Akademik ve idari birimlerin yapacakları hazırlıkların sonuçları Bütçe tasarısı olarak Rektöre sunulur.\n(5) Bütçe tasarısı metninde;\na) Gelir tahminleri toplamı,\nb) Gider tahminleri toplamı,\nc) Yatırım toplamı; Bütçe hazırlanırken bir yıldan daha fazla sürecek yatırımlar hakkında yıllık dilimlerde yer alacak tutarlar ve bunların ayrıntılı gerekçelerine yer verilmelidir.\nd) Bütçe yılına ait ve o yılın gelir ve giderlerini ilgilendiren diğer hükümler, yer alır.\n(6) Bütçe tasarısına mevzuata aykırı hükümler konulamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Bütçe Tasarısı Üniversite’nin Mali Hizmetler Daire Başkanlığı tarafından her mali yılın en geç Temmuz ayında Mütevelli Heyetine sunulmak üzere hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bütçe tasarısının hazırlık çalışmaları Genel Sekreterlik tarafından yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bütçe hazırlık çalışmaları takvimi her yılın Mayıs ayında Genel Sekreterlik tarafından hazırlanarak Rektörün onayına sunulur. Rektörlük bu takvimi Üniversite birimlerine duyurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bütçe tasarısı ve ön hazırlık çalışmaları her mali yılın Haziran ayında Fakülteler ve diğer akademik birimler tarafından tamamlanarak Genel Sekreterliğe gönderilir. Talep edilen ödenekler Genel Sekreterliğe iletilir. Akademik ve idari birimlerin yapacakları hazırlıkların sonuçları Bütçe tasarısı olarak Rektöre sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bütçe tasarısı metninde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Gelir tahminleri toplamı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Gider tahminleri toplamı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yatırım toplamı; Bütçe hazırlanırken bir yıldan daha fazla sürecek yatırımlar hakkında yıllık dilimlerde yer alacak tutarlar ve bunların ayrıntılı gerekçelerine yer verilmelidir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bütçe yılına ait ve o yılın gelir ve giderlerini ilgilendiren diğer hükümler, yer alır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bütçe tasarısına mevzuata aykırı hükümler konulamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bütçe Hazırlanması, Görüşülmesi, Kabulü ve Ödenek Aktarımı",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Bütçenin görüşülmesi ve kabulü",
+   "tam_metin": "(1) Rektörün yönlendirmesi ile Genel Sekreterlik tarafından hazırlanan Bütçe tasarısı Rektör tarafından Üniversite Yönetim Kurulunun onayına sunulur. Kabul edilen Tasarı, Rektör tarafından Mütevelli Heyet gündemine alınmak üzere teklif edilir.\n(2) Gündeme alınan Bütçe tasarısının, Mütevelli Heyet tarafından görüşülerek kabul edilmesi ile Üniversite bütçesi, ilgili mali yıl boyunca geçerli olmak üzere yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektörün yönlendirmesi ile Genel Sekreterlik tarafından hazırlanan Bütçe tasarısı Rektör tarafından Üniversite Yönetim Kurulunun onayına sunulur. Kabul edilen Tasarı, Rektör tarafından Mütevelli Heyet gündemine alınmak üzere teklif edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Gündeme alınan Bütçe tasarısının, Mütevelli Heyet tarafından görüşülerek kabul edilmesi ile Üniversite bütçesi, ilgili mali yıl boyunca geçerli olmak üzere yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bütçe Hazırlanması, Görüşülmesi, Kabulü ve Ödenek Aktarımı",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Bütçe revize ve ödenek aktarma işlemleri",
+   "tam_metin": "(1) İlgili mali yıla ait genel bütçe revizyonu veya ek ödenek aktarımı zorunluluğu ortaya çıkması halinde, bu işlem, bütçe tasarısının onaya sunulması sürecindeki yöntemle konunun gündeme alınması talebiyle teklif edilir ve bu talep Mütevelli Heyet tarafından Karara bağlanır.\n(2) İlgili mali yıla ait bütçe gider fasılları arasındaki ödenek aktarımı zorunluluğu veya ihtiyacı ortaya çıkması halinde ilgili bütçe sorumlusunun yazılı önerisi, Genel Sekreterin talebi, Rektörün uygun görüşü ve Mütevelli Heyet Başkanı veya Mütevelli Heyet Başkan Vekilinin onayı ile Bütçe kalemleri arasında aktarım yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili mali yıla ait genel bütçe revizyonu veya ek ödenek aktarımı zorunluluğu ortaya çıkması halinde, bu işlem, bütçe tasarısının onaya sunulması sürecindeki yöntemle konunun gündeme alınması talebiyle teklif edilir ve bu talep Mütevelli Heyet tarafından Karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İlgili mali yıla ait bütçe gider fasılları arasındaki ödenek aktarımı zorunluluğu veya ihtiyacı ortaya çıkması halinde ilgili bütçe sorumlusunun yazılı önerisi, Genel Sekreterin talebi, Rektörün uygun görüşü ve Mütevelli Heyet Başkanı veya Mütevelli Heyet Başkan Vekilinin onayı ile Bütçe kalemleri arasında aktarım yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Bütçenin Uygulanması ve Raporlanması",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Bütçe uygulamaları sonuçlarının ve Bütçe Performansının raporlanması",
+   "tam_metin": "(1) Bütçenin uygulanmasına ilişkin esaslar Üniversite iç mevzuatı ile belirlenir. Bu uygulama esasları, gerek görülmesi halinde Bütçe Tasarısının onayı sırasında Mütevelli Heyete Rektör tarafından teklif edilerek değiştirilebilir veya güncellenebilir.\n(2) Mali yıl Bütçesinin bütçe uygulama sonuçlarına ilişkin her türlü rapor, cetvel ve belge, yıl içerisinde gerçekleştirilen bütçe işlemleri ve bütçe uygulama sonuçlarındaki veriler göz önünde bulundurularak Genel Sekreterlik tarafından hazırlanır.\n(3) Her mali yıl itibarıyla üç ayda bir çeyrek dönem raporları hazırlanır. Talep edilmesi ve gerekli görülmesi halinde aylık raporlamalar hazırlanarak, bütçe uygulamasının öngörülen hedeflerle uyumluğu ve bütçe performansı belgelenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçenin uygulanmasına ilişkin esaslar Üniversite iç mevzuatı ile belirlenir. Bu uygulama esasları, gerek görülmesi halinde Bütçe Tasarısının onayı sırasında Mütevelli Heyete Rektör tarafından teklif edilerek değiştirilebilir veya güncellenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mali yıl Bütçesinin bütçe uygulama sonuçlarına ilişkin her türlü rapor, cetvel ve belge, yıl içerisinde gerçekleştirilen bütçe işlemleri ve bütçe uygulama sonuçlarındaki veriler göz önünde bulundurularak Genel Sekreterlik tarafından hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Her mali yıl itibarıyla üç ayda bir çeyrek dönem raporları hazırlanır. Talep edilmesi ve gerekli görülmesi halinde aylık raporlamalar hazırlanarak, bütçe uygulamasının öngörülen hedeflerle uyumluğu ve bütçe performansı belgelenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m15",
+   "bolum": "BEŞİNCİ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Diğer Hükümler",
+   "tam_metin": "(1) Bu yönergenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Mütevelli Heyeti yetkilidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Mütevelli Heyeti yetkilidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m16",
+   "bolum": "BEŞİNCİ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge, Mütevelli Heyeti tarafından onaylandığı tarihten itibaren yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Mütevelli Heyeti tarafından onaylandığı tarihten itibaren yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_m17",
+   "bolum": "BEŞİNCİ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "BÜTÇE HESAP KODLARI",
+   "tam_metin": "Bütçe Ana ve Alt Hesap Kalemleri\n1 GELİRLER\n1 ÖĞRENİM GELİRLERİ\n10 MESLEK YÜKSEKOKULU\n11 FAKÜLTELER\n12 ENSTİTÜLER\n13 OTÜSEM\n14 YAZ OKULU VE KURS GELİRLERİ\n15 YABANCI ÖĞRENCİ GELİRLERİ\n2 DANIŞMANLIK ve PROJE GELİRLERİ\n20 DANIŞMANLIK GELİRLERİ\n21 PROJE GELİRLERİ\n3. BAĞIŞ VE YARDIM GELİRLERİ\n30 KURUCU VAKIF KATKISI\n31 ŞİRKET BAĞIŞLARI\n4. OSTİM TEKNİK ÜNİVERSİTESİ İKTİSADİ İŞLETME GELİRLERİ\nTOPLAM GELİRLER\n2 GİDERLER\n1PERSONEL GİDERLERİ\n10 AKADEMİK PERSONEL GİDERLERİ\n100 Kadrolu Tam Zamanlı Akademik Pers.Ücret\n101 Akademik Personel Görev ve Ek Ödenek Maliyetleri\n102 Saat Ücretli Akademik Pers.Ücret\n103 Misafir Akademik personel Ücret Maliyeti\n104 Akademik Pers.Kıdem Tazminatı\n105 Akademik Pers. İhbar Tazminatı\n11 OKUTMAN GİDERLERİ\n110 Okutman Ücret Maliyetleri\n111 Okutman Ek Ödenek Maliyetleri\n112 Okutman Kıdem Tazminatı\n113 Okutman İhbar Tazminatı\n12 İDARİ PERSONEL GİDERLERİ\n120 İdari Personel Ücret Maliyetleri\n121 İdari Personel Ek Ödenek Maliyetleri\n122 İdari Pers. Kıdem Tazminatı Maliyetleri\n123 İdari Personel İhbar Tazminatı\n13 MÜTEVELLİ HEYET HUZUR HAKLARI\n14 DİĞER PERSONEL GİDERLERİ\n2 ARAŞTIRMA GİDERLERİ\n20 BİLİMSEL ARAŞTIRMA PROJELERİ (BAP)\n21 OSTİMTECH FABRİKA\n22 AKA -PİL TABANLI FOTOV. PROJE\n22 LİSANS ÖĞRENCİLERİ BİLİMSEL ARAŞTIRMA DESTEĞİ\n23 YAYIN ÖDÜLÜ\n24 EŞLEŞTİRME FONU GİDERLERİ\n25 BİLİMSEL TOPLANTI DÜZENLEME GİDERLERİ\n26 DIŞ FONLU ARAŞTIRMA GİDERLERİ\n260 Dış Fonlu Araştırma Ön Ödeme Giderleri\n261 Dış Fonlu Araştırma Giderleri\n27 ARAŞTIRMA MERKEZLERİ\n270 Araştırma Sarf\n271 Araştırma Teçhizat\n28 DİĞER ARAŞTIRMA DESTEK GİDERLERİ\n3 EĞİTİM HİZMET GİDERLERİ\n30 EĞİTİM HİZMET GİDERLERİ\n31 EĞİTİM LABORATUVARLARI\n310 Bilgisayar ve Yazıcı Sarf Malzeme Gideri\n32 TEKNİK SARF MALZEME GİDERLERİ\n33 DİĞER SARF MALZEME GİDERLERİ\n34 ERASMUS GİDERLERİ\n35 YURT DIŞI ÖĞRENCİ KOMİSYON GİDERLERİ\n4 SOSYAL KÜLTÜREL ETKİNLİK GİDERLERİ\n40 ÖĞRENCİ GİDERLERİ (KULÜPLER VE ÖĞR. ETKİNLİKLERİ)\n41 ÖĞRENCİ GİDERLERİ (BURSLAR)\n42 KURUMSAL KÜLTÜREL-SOSYAL ETKİNLİKLER\n43 SPORTİF FAALİYET GİDERLERİ\n44 DİĞER ETKİNLİK GİDERLERİ\n5 YAZILIM, DONANIM, EKİPMAN, MALZEME GİDERLERİ\n51 KÜÇÜK DEMİRBAŞ- EKİPMAN ALIMLARI\n52 YAZILIM LİSANS\n53 MASA, İSKEMLE, DOLAP .. KÜÇÜK MOBİLYA GİDERLERİ\n54 DİĞER (MALZ.,TEÇH.,EKİPM.) GİDERLERİ\n6 SEYAHAT, TOPLANTI, KONAKLAMA, EĞİTİM GİDERLERİ\n61 SEYAHAT- ULAŞIM- KONAKLAMA\n610 Yurt içi Seyahat-Ulaşım - Konaklama Giderleri\n6100 Akademik Personel\n6101 İdari Personel\n611 Yurt dışı Seyahat-Ulaşım - Konaklama Giderleri\n6110 Akademik Personel\n6111 İdari Personel\n62 TOPLANTI\n620 Kampüste düzenlenen Toplantı Eğitim Maliyetleri\n63 EĞİTİM\n630 Kurumsal Gelişme Kursları\n631 Kütüphane\n64 DİĞER (SEY., TOPL., KONAKL., EĞT.) GİDERLERİ\n7 SÖZLEŞME GİDERLERİ\n71 GÜVENLİK HİZMETLERİ\n710 Personel ve Güvenlik Hizmet Alım ve Aidat Giderleri\n72 TEMİZLİK, ÇEVRE BAKIM HİZMETLERİ\n73 DANIŞMANLIK HİZMET GİDERLERİ\n730 YMM Hizmet Gideri\n731 Hukuk Giderleri\n732 YBS\n733 Diğer Danışmanlık\n74 YEMEK, TEMİZLİK VE ÇAY- KAH. GİDERLERİ\n740 Yemek Giderleri\n741 Temizlik Giderleri\n742 Çay-Kahv. Giderleri\n75 HABERLEŞME GİDERLERİ\n750 Haberleşme Gideri (8 Dış Hat Sabit Telefon)\n751 Haberleşme Gideri (Cep Telefon)\n76 SU, ELEKTRİK, DOĞALGAZ, İNTERNET GİDERLERİ\n760 Su\n761 Elektrik\n762 Doğalgaz\n763 İnternet Bağlantı Gideri\n77 KİRA, LİSANS VE ABONELİK GİDERLERİ\n770 Bina Kira Giderleri - Demirbaş Kira\n771 Kızılay Ofis Giderleri\n78 KURUMSAL İŞBİRLİĞİ SÖZLEŞMELERİ\n79 İŞ YERİ HEKİMİ VE İŞ GÜVENLİĞİ SAĞLIK GİDERLERİ\n79 DİĞER SÖZLEŞMEYE BAĞLI GİDERLERİ\n8 GENEL YÖNETİM GİDERLERİ\n81 KIRTASİYE, BASILI MATERYAL, GAZETE, DERGİ, YAYIN GİDERLERİ | İ\n810 Kırtasiye\n811 Basılı Materyal\n812 Yayın, Matbaa Giderleri\n813 Öğrenci Kitap ve Yayın Giderleri (Kütüphane)\n814 Gazete Dergi ve Kitap Gideri\n815 Abonelik Giderleri\n82 BAKIM ONARIM GİDERLERİ\n820 Bilgi İşlem Hizmet Yazılım Bakım Gideri\n83 YAKIT VE YOL GİDERLERİ\n84 SİGORTA GİDERLERİ\n85 DAVA İCRA NOTER, VERGİ RESİM HARÇ GİDERLERİ\n850 Noter Giderleri\n86 TEMSİL AĞIRLAMA GİDERLERİ\n87 POSTA KARGO GİDERLERİ\n88 ÜNİVERSİTE REKLAM, TANITIM, İLAN GİDERLERİ",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Bütçe Ana ve Alt Hesap Kalemleri\n1 GELİRLER\n1 ÖĞRENİM GELİRLERİ\n10 MESLEK YÜKSEKOKULU\n11 FAKÜLTELER\n12 ENSTİTÜLER\n13 OTÜSEM\n14 YAZ OKULU VE KURS GELİRLERİ\n15 YABANCI ÖĞRENCİ GELİRLERİ\n2 DANIŞMANLIK ve PROJE GELİRLERİ\n20 DANIŞMANLIK GELİRLERİ\n21 PROJE GELİRLERİ\n3. BAĞIŞ VE YARDIM GELİRLERİ\n30 KURUCU VAKIF KATKISI\n31 ŞİRKET BAĞIŞLARI\n4. OSTİM TEKNİK ÜNİVERSİTESİ İKTİSADİ İŞLETME GELİRLERİ\nTOPLAM GELİRLER\n2 GİDERLER\n1PERSONEL GİDERLERİ\n10 AKADEMİK PERSONEL GİDERLERİ\n100 Kadrolu Tam Zamanlı Akademik Pers.Ücret\n101 Akademik Personel Görev ve Ek Ödenek Maliyetleri\n102 Saat Ücretli Akademik Pers.Ücret\n103 Misafir Akademik personel Ücret Maliyeti\n104 Akademik Pers.Kıdem Tazminatı\n105 Akademik Pers. İhbar Tazminatı\n11 OKUTMAN GİDERLERİ\n110 Okutman Ücret Maliyetleri\n111 Okutman Ek Ödenek Maliyetleri\n112 Okutman Kıdem Tazminatı\n113 Okutman İhbar Tazminatı\n12 İDARİ PERSONEL GİDERLERİ\n120 İdari Personel Ücret Maliyetleri\n121 İdari Personel Ek Ödenek Maliyetleri\n122 İdari Pers. Kıdem Tazminatı Maliyetleri\n123 İdari Personel İhbar Tazminatı\n13 MÜTEVELLİ HEYET HUZUR HAKLARI\n14 DİĞER PERSONEL GİDERLERİ\n2 ARAŞTIRMA GİDERLERİ\n20 BİLİMSEL ARAŞTIRMA PROJELERİ (BAP)\n21 OSTİMTECH FABRİKA\n22 AKA -PİL TABANLI FOTOV. PROJE\n22 LİSANS ÖĞRENCİLERİ BİLİMSEL ARAŞTIRMA DESTEĞİ\n23 YAYIN ÖDÜLÜ\n24 EŞLEŞTİRME FONU GİDERLERİ\n25 BİLİMSEL TOPLANTI DÜZENLEME GİDERLERİ\n26 DIŞ FONLU ARAŞTIRMA GİDERLERİ\n260 Dış Fonlu Araştırma Ön Ödeme Giderleri\n261 Dış Fonlu Araştırma Giderleri\n27 ARAŞTIRMA MERKEZLERİ\n270 Araştırma Sarf\n271 Araştırma Teçhizat\n28 DİĞER ARAŞTIRMA DESTEK GİDERLERİ\n3 EĞİTİM HİZMET GİDERLERİ\n30 EĞİTİM HİZMET GİDERLERİ\n31 EĞİTİM LABORATUVARLARI\n310 Bilgisayar ve Yazıcı Sarf Malzeme Gideri\n32 TEKNİK SARF MALZEME GİDERLERİ\n33 DİĞER SARF MALZEME GİDERLERİ\n34 ERASMUS GİDERLERİ\n35 YURT DIŞI ÖĞRENCİ KOMİSYON GİDERLERİ\n4 SOSYAL KÜLTÜREL ETKİNLİK GİDERLERİ\n40 ÖĞRENCİ GİDERLERİ (KULÜPLER VE ÖĞR. ETKİNLİKLERİ)\n41 ÖĞRENCİ GİDERLERİ (BURSLAR)\n42 KURUMSAL KÜLTÜREL-SOSYAL ETKİNLİKLER\n43 SPORTİF FAALİYET GİDERLERİ\n44 DİĞER ETKİNLİK GİDERLERİ\n5 YAZILIM, DONANIM, EKİPMAN, MALZEME GİDERLERİ\n51 KÜÇÜK DEMİRBAŞ- EKİPMAN ALIMLARI\n52 YAZILIM LİSANS\n53 MASA, İSKEMLE, DOLAP .. KÜÇÜK MOBİLYA GİDERLERİ\n54 DİĞER (MALZ.,TEÇH.,EKİPM.) GİDERLERİ\n6 SEYAHAT, TOPLANTI, KONAKLAMA, EĞİTİM GİDERLERİ\n61 SEYAHAT- ULAŞIM- KONAKLAMA\n610 Yurt içi Seyahat-Ulaşım - Konaklama Giderleri\n6100 Akademik Personel\n6101 İdari Personel\n611 Yurt dışı Seyahat-Ulaşım - Konaklama Giderleri\n6110 Akademik Personel\n6111 İdari Personel\n62 TOPLANTI\n620 Kampüste düzenlenen Toplantı Eğitim Maliyetleri\n63 EĞİTİM\n630 Kurumsal Gelişme Kursları\n631 Kütüphane\n64 DİĞER (SEY., TOPL., KONAKL., EĞT.) GİDERLERİ\n7 SÖZLEŞME GİDERLERİ\n71 GÜVENLİK HİZMETLERİ\n710 Personel ve Güvenlik Hizmet Alım ve Aidat Giderleri\n72 TEMİZLİK, ÇEVRE BAKIM HİZMETLERİ\n73 DANIŞMANLIK HİZMET GİDERLERİ\n730 YMM Hizmet Gideri\n731 Hukuk Giderleri\n732 YBS\n733 Diğer Danışmanlık\n74 YEMEK, TEMİZLİK VE ÇAY- KAH. GİDERLERİ\n740 Yemek Giderleri\n741 Temizlik Giderleri\n742 Çay-Kahv. Giderleri\n75 HABERLEŞME GİDERLERİ\n750 Haberleşme Gideri (8 Dış Hat Sabit Telefon)\n751 Haberleşme Gideri (Cep Telefon)\n76 SU, ELEKTRİK, DOĞALGAZ, İNTERNET GİDERLERİ\n760 Su\n761 Elektrik\n762 Doğalgaz\n763 İnternet Bağlantı Gideri\n77 KİRA, LİSANS VE ABONELİK GİDERLERİ\n770 Bina Kira Giderleri - Demirbaş Kira\n771 Kızılay Ofis Giderleri\n78 KURUMSAL İŞBİRLİĞİ SÖZLEŞMELERİ\n79 İŞ YERİ HEKİMİ VE İŞ GÜVENLİĞİ SAĞLIK GİDERLERİ\n79 DİĞER SÖZLEŞMEYE BAĞLI GİDERLERİ\n8 GENEL YÖNETİM GİDERLERİ\n81 KIRTASİYE, BASILI MATERYAL, GAZETE, DERGİ, YAYIN GİDERLERİ | İ\n810 Kırtasiye\n811 Basılı Materyal\n812 Yayın, Matbaa Giderleri\n813 Öğrenci Kitap ve Yayın Giderleri (Kütüphane)\n814 Gazete Dergi ve Kitap Gideri\n815 Abonelik Giderleri\n82 BAKIM ONARIM GİDERLERİ\n820 Bilgi İşlem Hizmet Yazılım Bakım Gideri\n83 YAKIT VE YOL GİDERLERİ\n84 SİGORTA GİDERLERİ\n85 DAVA İCRA NOTER, VERGİ RESİM HARÇ GİDERLERİ\n850 Noter Giderleri\n86 TEMSİL AĞIRLAMA GİDERLERİ\n87 POSTA KARGO GİDERLERİ\n88 ÜNİVERSİTE REKLAM, TANITIM, İLAN GİDERLERİ",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:butce_yonergesi_ek1b2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1 (2. bölüm)",
+   "madde_basligi": "BÜTÇE HESAP KODLARI",
+   "tam_metin": "880 Reklam Giderleri\n881 Tanıtım Giderleri\n882 İlan Giderleri\n89 DİĞER GENEL YÖNETİM GİDERLERİ\n9 YATIRIM\n91 LABORATUVAR, ATÖLYE, DONANIM, YAZILIM\n92 DONANIM\n93 YAZILIM\n94 MOBİLYA TEFRİŞ MALİYETLERİ\n95 İNŞAAT YATIRIM\n96 MEKANİK -ISI YATIRIM\n96 TAŞIT-OTOMOBİL\n97 BİNA TAMİR BAKIM GİDERLERİ\n98 FİTNES CENTER DEMİRBAŞ GİDERLERİ\n99 DİĞER YATIRIM GİDERLERİ\nTOPLAM GİDERLER\nDÖNEM NAKİT FAZLASI /  AÇIĞI\nOSTİM VAKIF KARŞILANMASI\nDÖNEM NET KÜMÜLATİF NAKİT BAKİYESİ",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "880 Reklam Giderleri\n881 Tanıtım Giderleri\n882 İlan Giderleri\n89 DİĞER GENEL YÖNETİM GİDERLERİ\n9 YATIRIM\n91 LABORATUVAR, ATÖLYE, DONANIM, YAZILIM\n92 DONANIM\n93 YAZILIM\n94 MOBİLYA TEFRİŞ MALİYETLERİ\n95 İNŞAAT YATIRIM\n96 MEKANİK -ISI YATIRIM\n96 TAŞIT-OTOMOBİL\n97 BİNA TAMİR BAKIM GİDERLERİ\n98 FİTNES CENTER DEMİRBAŞ GİDERLERİ\n99 DİĞER YATIRIM GİDERLERİ\nTOPLAM GİDERLER\nDÖNEM NAKİT FAZLASI /  AÇIĞI\nOSTİM VAKIF KARŞILANMASI\nDÖNEM NET KÜMÜLATİF NAKİT BAKİYESİ",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

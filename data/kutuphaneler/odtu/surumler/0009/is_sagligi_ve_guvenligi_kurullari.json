@@ -1,0 +1,499 @@
+{
+ "mevzuat_id": "mevzuat:is_sagligi_ve_guvenligi_kurullari",
+ "ad": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği",
+ "kisa_ad": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği",
+ "madde_prefix": "is_sagligi_ve_guvenligi_kurullari",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, iş sağlığı ve güvenliği ile ilgili çalışmalarda bulunmak üzere iş sağlığı ve güvenliği kurullarının hangi işyerlerinde kurulacağı ve bu kurulların oluşumu, görev ve yetkileri, çalışma usul ve esasları ile birden çok kurul bulunması halinde kurullar arasında koordinasyon ve işbirliği yöntemlerini belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, iş sağlığı ve güvenliği ile ilgili çalışmalarda bulunmak üzere iş sağlığı ve güvenliği kurullarının hangi işyerlerinde kurulacağı ve bu kurulların oluşumu, görev ve yetkileri, çalışma usul ve esasları ile birden çok kurul bulunması halinde kurullar arasında koordinasyon ve işbirliği yöntemlerini belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamına giren, elli ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren sürekli işlerin yapıldığı işyerlerini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamına giren, elli ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren sürekli işlerin yapıldığı işyerlerini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak ve tanımlar",
+   "tam_metin": "(1) Bu Yönetmelik, 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 22 ve 30 uncu maddelerine göre düzenlenmiştir.\n(2) Bu Yönetmeliğin uygulanması bakımından çalışan, işveren, kurul ve çalışan temsilcisi ve benzeri kavramlar 6331 sayılı İş Sağlığı ve Güvenliği Kanununda tanımlandığı gibidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 22 ve 30 uncu maddelerine göre düzenlenmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmeliğin uygulanması bakımından çalışan, işveren, kurul ve çalışan temsilcisi ve benzeri kavramlar 6331 sayılı İş Sağlığı ve Güvenliği Kanununda tanımlandığı gibidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m4",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 4",
+   "madde_basligi": "İşverenin yükümlülüğü",
+   "tam_metin": "(1) Elli ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren sürekli işlerin yapıldığı işyerlerinde işveren, iş sağlığı ve güvenliği ile ilgili çalışmalarda bulunmak üzere kurul oluşturur.\n(2) Altı aydan fazla süren asıl işveren-alt işveren ilişkisinin bulunduğu hallerde;\na) Asıl işveren alt işverenin çalışan sayıları ayrı ayrı elli ve daha fazla ise asıl işveren ve alt işveren ayrı ayrı kurul kurar. İş sağlığı ve güvenliği faaliyetlerinin yürütülmesi ve kurullarca alınan kararların uygulanması konusunda işbirliği ve koordinasyon asıl işverence sağlanır.\nb) Bir işyerinde sadece asıl işverenin çalışan sayısı elli ve daha fazla ise bu durumda kurul asıl işverence kurulur. Kurul oluşturma yükümlülüğü bulunmayan alt işveren, kurul tarafından alınan kararların uygulanması ile ilgili olarak koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar.\nc) Alt işverenin çalışan sayısı elli ve daha fazla, asıl işverenin çalışan sayısı ellinin altında ise işyerinde kurul alt işverence oluşturulur. Asıl işveren alt işverenin oluşturduğu kurula işbirliği ve koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar.\nç) Asıl işveren ve alt işverenin çalışan sayıları ayrı ayrı ellinin altında ve toplam çalışan sayısı elliden fazla bulunduğu durumlarda ise koordinasyon asıl işverence yapılmak kaydıyla, asıl işveren ve alt işveren tarafından birlikte bir kurul oluşturulur. Kurulun oluşumunda üyeler 6 ncı maddeye göre her iki işverenin ortak kararı ile atanır.\n(3) Asıl işveren alt işveren ilişkisi bulunmayan ve aynı çalışma alanında birden fazla işverenin bulunması ve bu işverenlerce birden fazla kurulun oluşturulması hâlinde işverenler, birbirlerinin çalışmalarını etkileyebilecek kurul kararları hakkında diğer işverenleri bilgilendirir.\n(4) İşverenler, iş sağlığı ve güvenliği mevzuatına uygun kurul kararlarını uygular.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elli ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren sürekli işlerin yapıldığı işyerlerinde işveren, iş sağlığı ve güvenliği ile ilgili çalışmalarda bulunmak üzere kurul oluşturur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Altı aydan fazla süren asıl işveren-alt işveren ilişkisinin bulunduğu hallerde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Asıl işveren alt işverenin çalışan sayıları ayrı ayrı elli ve daha fazla ise asıl işveren ve alt işveren ayrı ayrı kurul kurar. İş sağlığı ve güvenliği faaliyetlerinin yürütülmesi ve kurullarca alınan kararların uygulanması konusunda işbirliği ve koordinasyon asıl işverence sağlanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bir işyerinde sadece asıl işverenin çalışan sayısı elli ve daha fazla ise bu durumda kurul asıl işverence kurulur. Kurul oluşturma yükümlülüğü bulunmayan alt işveren, kurul tarafından alınan kararların uygulanması ile ilgili olarak koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Alt işverenin çalışan sayısı elli ve daha fazla, asıl işverenin çalışan sayısı ellinin altında ise işyerinde kurul alt işverence oluşturulur. Asıl işveren alt işverenin oluşturduğu kurula işbirliği ve koordinasyonu sağlamak üzere vekâleten yetkili bir temsilci atar."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Asıl işveren ve alt işverenin çalışan sayıları ayrı ayrı ellinin altında ve toplam çalışan sayısı elliden fazla bulunduğu durumlarda ise koordinasyon asıl işverence yapılmak kaydıyla, asıl işveren ve alt işveren tarafından birlikte bir kurul oluşturulur. Kurulun oluşumunda üyeler 6 ncı maddeye göre her iki işverenin ortak kararı ile atanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Asıl işveren alt işveren ilişkisi bulunmayan ve aynı çalışma alanında birden fazla işverenin bulunması ve bu işverenlerce birden fazla kurulun oluşturulması hâlinde işverenler, birbirlerinin çalışmalarını etkileyebilecek kurul kararları hakkında diğer işverenleri bilgilendirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşverenler, iş sağlığı ve güvenliği mevzuatına uygun kurul kararlarını uygular.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m5",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Kurulun kurulacağı diğer işyerleri",
+   "tam_metin": "(1) İşverene bağlı, fabrika, müessese, işletme veya işletmeler grubu gibi birden çok işyeri bulunduğu hallerde elli ve daha fazla çalışanın bulunduğu her bir işyerinde ayrı ayrı kurul kurulur.\n(2) Birinci fıkrada belirtilen durumlarda ihtiyaç duyulması halinde kurullar arasında koordinasyon ve bilgi alış verişi işverence sağlanır. İşveren, birden çok işyerinin her birinde kurulacak kurulların çalışma usullerini düzenlemek, iş ve görüş birliğini sağlamak amacıyla bu işyerlerine ait iş sağlığı ve güvenliği ile ilgili raporların, en az üç ayda bir, ilgili teknik eleman ve uzmanlarca incelenmesini sağlar. Ayrıca bu raporları göz önünde tutarak alınması gereken tedbirleri tespit eder ve uygulanmasını sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşverene bağlı, fabrika, müessese, işletme veya işletmeler grubu gibi birden çok işyeri bulunduğu hallerde elli ve daha fazla çalışanın bulunduğu her bir işyerinde ayrı ayrı kurul kurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birinci fıkrada belirtilen durumlarda ihtiyaç duyulması halinde kurullar arasında koordinasyon ve bilgi alış verişi işverence sağlanır. İşveren, birden çok işyerinin her birinde kurulacak kurulların çalışma usullerini düzenlemek, iş ve görüş birliğini sağlamak amacıyla bu işyerlerine ait iş sağlığı ve güvenliği ile ilgili raporların, en az üç ayda bir, ilgili teknik eleman ve uzmanlarca incelenmesini sağlar. Ayrıca bu raporları göz önünde tutarak alınması gereken tedbirleri tespit eder ve uygulanmasını sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m6",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kurulun oluşumu",
+   "tam_metin": "(1) Kurul aşağıda belirtilen kişilerden oluşur:\na) İşveren veya işveren vekili,\nb) İş güvenliği uzmanı,\nc) İşyeri hekimi,\nç) İnsan kaynakları, personel, sosyal işler veya idari ve mali işleri yürütmekle görevli bir kişi,\nd) Bulunması halinde sivil savunma uzmanı,\ne) Bulunması halinde formen, ustabaşı veya usta,\nf) Çalışan temsilcisi, işyerinde birden çok çalışan temsilcisi olması halinde baş temsilci.\n(2) Kurulun başkanı işveren veya işveren vekili, kurulun sekreteri ise iş güvenliği uzmanıdır. İş güvenliği uzmanının tam zamanlı çalışma zorunluluğu olmayan işyerlerinde ise kurul sekretaryası; insan kaynakları, personel, sosyal işler veya idari ve mali işleri yürütmekle görevli bir kişi tarafından yürütülür.\n(3) Bu maddenin birinci fıkrasının (b), (c), (ç) ve (d) bentlerinde gösterilen üyeler işveren veya işveren vekili tarafından atanırlar.\n(4) Birden fazla iş güvenliği uzmanı ve işyeri hekiminin bulunduğu işyerlerinde işveren tarafından görevlendirme yapılır . İş güvenliği uzmanının görevlendirilmesinde o işyerinin tehlike sınıfına uygun uzmanlar arasından birisi görevlendirilir.\n(5) Bu maddenin birinci fıkrasının (e) bendinde belirtilen üye o işyerindeki formen, ustabaşı veya ustaların yarıdan fazlasının katılacağı toplantıda açık oyla seçilir. Seçimle belirlenememesi halinde işveren tarafından atanır.\n(6) Bu maddenin birinci fıkrasının (e) ve (f) bentlerinde sözü geçen kurul üyelerinin aynı usullerle yedekleri seçilir.\n(7) 4 üncü maddenin ikinci fıkrasının (ç) bendine göre kurulacak kurullarda üyeler ve kurul sekreteri asıl işveren ve alt işveren tarafından ortak kararla atanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurul aşağıda belirtilen kişilerden oluşur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İşveren veya işveren vekili,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İş güvenliği uzmanı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşyeri hekimi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İnsan kaynakları, personel, sosyal işler veya idari ve mali işleri yürütmekle görevli bir kişi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bulunması halinde sivil savunma uzmanı,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bulunması halinde formen, ustabaşı veya usta,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Çalışan temsilcisi, işyerinde birden çok çalışan temsilcisi olması halinde baş temsilci."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurulun başkanı işveren veya işveren vekili, kurulun sekreteri ise iş güvenliği uzmanıdır. İş güvenliği uzmanının tam zamanlı çalışma zorunluluğu olmayan işyerlerinde ise kurul sekretaryası; insan kaynakları, personel, sosyal işler veya idari ve mali işleri yürütmekle görevli bir kişi tarafından yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu maddenin birinci fıkrasının (b), (c), (ç) ve (d) bentlerinde gösterilen üyeler işveren veya işveren vekili tarafından atanırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Birden fazla iş güvenliği uzmanı ve işyeri hekiminin bulunduğu işyerlerinde işveren tarafından görevlendirme yapılır . İş güvenliği uzmanının görevlendirilmesinde o işyerinin tehlike sınıfına uygun uzmanlar arasından birisi görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu maddenin birinci fıkrasının (e) bendinde belirtilen üye o işyerindeki formen, ustabaşı veya ustaların yarıdan fazlasının katılacağı toplantıda açık oyla seçilir. Seçimle belirlenememesi halinde işveren tarafından atanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bu maddenin birinci fıkrasının (e) ve (f) bentlerinde sözü geçen kurul üyelerinin aynı usullerle yedekleri seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "4 üncü maddenin ikinci fıkrasının (ç) bendine göre kurulacak kurullarda üyeler ve kurul sekreteri asıl işveren ve alt işveren tarafından ortak kararla atanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m7",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Eğitim",
+   "tam_metin": "(1) İşveren tarafından, kurulun üyelerine ve yedeklerine iş sağlığı ve güvenliği konularında eğitim verilmesi sağlanır. Kurul üyelerinin ve yedeklerinin eğitimleri asgari aşağıdaki konuları kapsar;\na) Kurulun görev ve yetkileri,\nb) İş sağlığı ve güvenliği konularında ulusal mevzuat ve standartlar,\nc) Sıkça rastlanan iş kazaları ve tehlikeli vakaların nedenleri,\nç) İş hijyeninin temel ilkeleri,\nd) İletişim teknikleri,\ne) Acil durum önlemleri,\nf) Meslek hastalıkları,\ng) İşyerlerine ait özel riskler,\nğ) Risk değerlendirmesi.\n(2) Asıl işveren alt işveren ilişkilerinde ortak kurul oluşumunda eğitimden her iki işveren birlikte sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren tarafından, kurulun üyelerine ve yedeklerine iş sağlığı ve güvenliği konularında eğitim verilmesi sağlanır. Kurul üyelerinin ve yedeklerinin eğitimleri asgari aşağıdaki konuları kapsar;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kurulun görev ve yetkileri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İş sağlığı ve güvenliği konularında ulusal mevzuat ve standartlar,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sıkça rastlanan iş kazaları ve tehlikeli vakaların nedenleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İş hijyeninin temel ilkeleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İletişim teknikleri,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Acil durum önlemleri,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Meslek hastalıkları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İşyerlerine ait özel riskler,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Risk değerlendirmesi."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Asıl işveren alt işveren ilişkilerinde ortak kurul oluşumunda eğitimden her iki işveren birlikte sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m8",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Görev ve yetkiler",
+   "tam_metin": "(1) Kurulun görev ve yetkileri şunlardır;\na) İşyerinin niteliğine uygun bir iş sağlığı ve güvenliği iç yönerge taslağı hazırlamak, işverenin veya işveren vekilinin onayına sunmak ve yönergenin uygulanmasını izlemek, izleme sonuçlarını rapor haline getirip alınması gereken tedbirleri belirlemek ve kurul gündemine almak,\nb) İş sağlığı ve güvenliği konularında o işyerinde çalışanlara yol göstermek,\nc) İşyerinde iş sağlığı ve güvenliğine ilişkin tehlikeleri ve önlemleri değerlendirmek, tedbirleri belirlemek, işveren veya işveren vekiline bildirimde bulunmak,\nç) İşyerinde meydana gelen her iş kazası ve işyerinde meydana gelen ancak iş kazası olarak değerlendirilmeyen işyeri ya da iş ekipmanının zarara uğratma potansiyeli olan olayları veya meslek hastalığında yahut iş sağlığı ve güvenliği ile ilgili bir tehlike halinde gerekli araştırma ve incelemeyi yapmak, alınması gereken tedbirleri bir raporla tespit ederek işveren veya işveren vekiline vermek,\nd) İşyerinde iş sağlığı ve güvenliği eğitim ve öğretimini planlamak, bu konu ve kurallarla ilgili programları hazırlamak, işveren veya işveren vekilinin onayına sunmak ve bu programların uygulanmasını izlemek ve eksiklik görülmesi halinde geri bildirimde bulunmak,\ne) İşyerinde yapılacak bakım ve onarım çalışmalarında gerekli güvenlik tedbirlerini planlamak ve bu tedbirlerin uygulamalarını kontrol etmek,\nf) İşyerinde yangın, doğal afet, sabotaj ve benzeri tehlikeler için alınan tedbirlerin yeterliliğini ve ekiplerin çalışmalarını izlemek,\ng) İşyerinin iş sağlığı ve güvenliği durumuyla ilgili yıllık bir rapor hazırlamak, o yılki çalışmaları değerlendirmek, elde edilen tecrübeye göre ertesi yılın çalışma programında yer alacak hususları değerlendirerek belirlemek ve işverene teklifte bulunmak,\nğ) 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 13 üncü maddesinde belirtilen çalışmaktan kaçınma hakkı talepleri ile ilgili acilen toplanarak karar vermek,\nh) İşyerinde teknoloji, iş organizasyonu, çalışma şartları, sosyal ilişkiler ve çalışma ortamı ile ilgili faktörlerin etkilerini kapsayan tutarlı ve genel bir önleme politikası geliştirmeye yönelik çalışmalar yapmak.\n(2) Kurul üyeleri bu Yönetmelikle kendilerine verilen görevleri yapmalarından dolayı hakları kısıtlanamaz, kötü davranış ve muameleye maruz kalamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurulun görev ve yetkileri şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İşyerinin niteliğine uygun bir iş sağlığı ve güvenliği iç yönerge taslağı hazırlamak, işverenin veya işveren vekilinin onayına sunmak ve yönergenin uygulanmasını izlemek, izleme sonuçlarını rapor haline getirip alınması gereken tedbirleri belirlemek ve kurul gündemine almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İş sağlığı ve güvenliği konularında o işyerinde çalışanlara yol göstermek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşyerinde iş sağlığı ve güvenliğine ilişkin tehlikeleri ve önlemleri değerlendirmek, tedbirleri belirlemek, işveren veya işveren vekiline bildirimde bulunmak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İşyerinde meydana gelen her iş kazası ve işyerinde meydana gelen ancak iş kazası olarak değerlendirilmeyen işyeri ya da iş ekipmanının zarara uğratma potansiyeli olan olayları veya meslek hastalığında yahut iş sağlığı ve güvenliği ile ilgili bir tehlike halinde gerekli araştırma ve incelemeyi yapmak, alınması gereken tedbirleri bir raporla tespit ederek işveren veya işveren vekiline vermek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşyerinde iş sağlığı ve güvenliği eğitim ve öğretimini planlamak, bu konu ve kurallarla ilgili programları hazırlamak, işveren veya işveren vekilinin onayına sunmak ve bu programların uygulanmasını izlemek ve eksiklik görülmesi halinde geri bildirimde bulunmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İşyerinde yapılacak bakım ve onarım çalışmalarında gerekli güvenlik tedbirlerini planlamak ve bu tedbirlerin uygulamalarını kontrol etmek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İşyerinde yangın, doğal afet, sabotaj ve benzeri tehlikeler için alınan tedbirlerin yeterliliğini ve ekiplerin çalışmalarını izlemek,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İşyerinin iş sağlığı ve güvenliği durumuyla ilgili yıllık bir rapor hazırlamak, o yılki çalışmaları değerlendirmek, elde edilen tecrübeye göre ertesi yılın çalışma programında yer alacak hususları değerlendirerek belirlemek ve işverene teklifte bulunmak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "6331 sayılı İş Sağlığı ve Güvenliği Kanununun 13 üncü maddesinde belirtilen çalışmaktan kaçınma hakkı talepleri ile ilgili acilen toplanarak karar vermek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İşyerinde teknoloji, iş organizasyonu, çalışma şartları, sosyal ilişkiler ve çalışma ortamı ile ilgili faktörlerin etkilerini kapsayan tutarlı ve genel bir önleme politikası geliştirmeye yönelik çalışmalar yapmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurul üyeleri bu Yönetmelikle kendilerine verilen görevleri yapmalarından dolayı hakları kısıtlanamaz, kötü davranış ve muameleye maruz kalamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Çalışma usulleri",
+   "tam_metin": "(1) Kurul inceleme, izleme ve uyarmayı öngören bir düzen içinde ve aşağıdaki esasları göz önünde bulundurarak çalışır.\na) Kurullar ayda en az bir kere toplanır. Ancak kurul, işyerinin tehlike sınıfını dikkate alarak, tehlikeli işyerlerinde bu sürenin iki ay, az tehlikeli işyerlerinde ise üç ay olarak belirlenmesine karar verebilir.\nb) Toplantının gündemi, yeri, günü ve saati toplantıdan en az kırk sekiz saat önce kurul üyelerine bildirilir. Gündem, sorunların ve varsa iş sağlığı ve güvenliğine ilişkin projelerin önem sırasına göre belirlenir. Kurul üyeleri gündemde değişiklik isteyebilirler. Bu istek kurulca uygun görüldüğünde gündem buna göre değiştirilir.\nc) Ölümlü, uzuv kayıplı veya ağır iş kazası halleri veya özel bir tedbiri gerektiren önemli hallerde kurul üyelerinden herhangi biri kurulu olağanüstü toplantıya çağırabilir. Bu konudaki tekliflerin kurul başkanına veya sekreterine yapılması gerekir. Toplantı zamanı, konunun ivedilik ve önemine göre tespit olunur.\nç) Kurul toplantılarının günlük çalışma saatleri içinde yapılması asıldır. Kurulun toplantılarında geçecek süreler günlük çalışma süresinden sayılır.\nd) Kurul, üye tam sayısının salt çoğunluğu ile işveren veya işveren vekili başkanlığında toplanır ve katılanların salt çoğunluğu ile karar alır. Çekimser oy kullanılamaz. Oyların eşitliği halinde başkanın oyu kararı belirler. Çoğunluğun sağlanamadığı veya başka bir nedenle toplantının yapılmadığı hallerde durumu belirten bir tutanak düzenlenir.\ne) Her toplantıda, görüşülen konularla ilgili alınan kararları içeren bir tutanak düzenlenir. Tutanak, toplantıya katılan başkan ve üyeler tarafından imzalanır. İmza altına alınan kararlar herhangi bir işleme gerek kalmaksızın işverene bildirilmiş sayılır. İmzalı tutanak ve kararlar sırasıyla özel dosyasında saklanır.\nf) Toplantıda alınan kararlar gereği yapılmak üzere ilgililere duyurulur. Ayrıca çalışanlara duyurulması faydalı görülen konular işyerinde ilân edilir.\ng) Her toplantıda, önceki toplantıya ilişkin kararlar ve bunlarla ilgili uygulamalar hakkında başkan veya kurulun sekreteri tarafından kurula gerekli bilgi verilir ve gündeme geçilir.\n(2) Kurulca işyerinde ilân edilen kararlar işverenleri ve çalışanları bağlar.\n(3) Kurul, 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 13 üncü maddesinde belirtilen çalışmaktan kaçınma hakkı taleplerinde birinci fıkranın (a) bendine göre belirlenen süre dikkate alınmaksızın acilen toplanır. Toplantıda alınan karar çalışan ve çalışan temsilcisine yazılı olarak tebliğ edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurul inceleme, izleme ve uyarmayı öngören bir düzen içinde ve aşağıdaki esasları göz önünde bulundurarak çalışır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kurullar ayda en az bir kere toplanır. Ancak kurul, işyerinin tehlike sınıfını dikkate alarak, tehlikeli işyerlerinde bu sürenin iki ay, az tehlikeli işyerlerinde ise üç ay olarak belirlenmesine karar verebilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Toplantının gündemi, yeri, günü ve saati toplantıdan en az kırk sekiz saat önce kurul üyelerine bildirilir. Gündem, sorunların ve varsa iş sağlığı ve güvenliğine ilişkin projelerin önem sırasına göre belirlenir. Kurul üyeleri gündemde değişiklik isteyebilirler. Bu istek kurulca uygun görüldüğünde gündem buna göre değiştirilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ölümlü, uzuv kayıplı veya ağır iş kazası halleri veya özel bir tedbiri gerektiren önemli hallerde kurul üyelerinden herhangi biri kurulu olağanüstü toplantıya çağırabilir. Bu konudaki tekliflerin kurul başkanına veya sekreterine yapılması gerekir. Toplantı zamanı, konunun ivedilik ve önemine göre tespit olunur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kurul toplantılarının günlük çalışma saatleri içinde yapılması asıldır. Kurulun toplantılarında geçecek süreler günlük çalışma süresinden sayılır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kurul, üye tam sayısının salt çoğunluğu ile işveren veya işveren vekili başkanlığında toplanır ve katılanların salt çoğunluğu ile karar alır. Çekimser oy kullanılamaz. Oyların eşitliği halinde başkanın oyu kararı belirler. Çoğunluğun sağlanamadığı veya başka bir nedenle toplantının yapılmadığı hallerde durumu belirten bir tutanak düzenlenir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Her toplantıda, görüşülen konularla ilgili alınan kararları içeren bir tutanak düzenlenir. Tutanak, toplantıya katılan başkan ve üyeler tarafından imzalanır. İmza altına alınan kararlar herhangi bir işleme gerek kalmaksızın işverene bildirilmiş sayılır. İmzalı tutanak ve kararlar sırasıyla özel dosyasında saklanır."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Toplantıda alınan kararlar gereği yapılmak üzere ilgililere duyurulur. Ayrıca çalışanlara duyurulması faydalı görülen konular işyerinde ilân edilir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Her toplantıda, önceki toplantıya ilişkin kararlar ve bunlarla ilgili uygulamalar hakkında başkan veya kurulun sekreteri tarafından kurula gerekli bilgi verilir ve gündeme geçilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurulca işyerinde ilân edilen kararlar işverenleri ve çalışanları bağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurul, 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 13 üncü maddesinde belirtilen çalışmaktan kaçınma hakkı taleplerinde birinci fıkranın (a) bendine göre belirlenen süre dikkate alınmaksızın acilen toplanır. Toplantıda alınan karar çalışan ve çalışan temsilcisine yazılı olarak tebliğ edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m10",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İşverenin veya işveren vekilinin kurula ilişkin genel yükümlülüğü",
+   "tam_metin": "(1) İşveren veya işveren vekili, kurul için gerekli toplantı yeri, araç ve gereçleri sağlar.\n(2) İşveren veya işveren vekili, kurulca hazırlanan toplantı tutanaklarını, kaza ve diğer vakaların inceleme raporlarını ve kurulca işyerinde yapılan denetim sonuçlarına ait kurul raporlarını, iş müfettişlerinin incelemesini sağlamak amacıyla, işyerinde bulundurur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren veya işveren vekili, kurul için gerekli toplantı yeri, araç ve gereçleri sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşveren veya işveren vekili, kurulca hazırlanan toplantı tutanaklarını, kaza ve diğer vakaların inceleme raporlarını ve kurulca işyerinde yapılan denetim sonuçlarına ait kurul raporlarını, iş müfettişlerinin incelemesini sağlamak amacıyla, işyerinde bulundurur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m11",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Kurulun yükümlülüğü",
+   "tam_metin": "(1) Kurullar, yapacakları tekliflerde, bulunacakları tavsiyelerde ve verecekleri kararlarda işyerinin durumunu ve işverenin olanaklarını göz önünde bulundururlar.\n(2) Kurul üyeleri, görevleri nedeniyle işyerlerinin yapım ve üretim teknikleri, ticari sırları ve ekonomik durumları hakkında gördükleri ve öğrendiklerini gizli tutmak zorundadırlar.\n(3) Kurullar, iş sağlığı ve güvenliği yönünden teftiş yapmaya yetkili Bakanlık iş müfettişlerine işyerlerinde yapacakları teftiş ve incelemelerde kolaylık sağlamak ve yardımcı olmakla yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurullar, yapacakları tekliflerde, bulunacakları tavsiyelerde ve verecekleri kararlarda işyerinin durumunu ve işverenin olanaklarını göz önünde bulundururlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurul üyeleri, görevleri nedeniyle işyerlerinin yapım ve üretim teknikleri, ticari sırları ve ekonomik durumları hakkında gördükleri ve öğrendiklerini gizli tutmak zorundadırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurullar, iş sağlığı ve güvenliği yönünden teftiş yapmaya yetkili Bakanlık iş müfettişlerine işyerlerinde yapacakları teftiş ve incelemelerde kolaylık sağlamak ve yardımcı olmakla yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m12",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Çalışanların yükümlülüğü",
+   "tam_metin": "(1) Çalışanlar sağlık ve güvenliğin korunması ve geliştirilmesi amacıyla iş sağlığı ve güvenliği kurullarınca konulan kurallar, yasaklar ile alınan karar ve tedbirlere uymak zorundadırlar.\n(2) İşyerinde iş sağlığı ve güvenliği tedbirlerinin belirlenmesi, uygulanması ve alınan tedbirlere uyulması hususunda çalışanlar kurullarla işbirliği yaparlar.\n(3) Kurullar tarafından alınan kararlar veya uygulamada karşılaştıkları güçlükler hakkında çalışanlar çalışan temsilcileri aracılığı ile kurula bilgi verirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çalışanlar sağlık ve güvenliğin korunması ve geliştirilmesi amacıyla iş sağlığı ve güvenliği kurullarınca konulan kurallar, yasaklar ile alınan karar ve tedbirlere uymak zorundadırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşyerinde iş sağlığı ve güvenliği tedbirlerinin belirlenmesi, uygulanması ve alınan tedbirlere uyulması hususunda çalışanlar kurullarla işbirliği yaparlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurullar tarafından alınan kararlar veya uygulamada karşılaştıkları güçlükler hakkında çalışanlar çalışan temsilcileri aracılığı ile kurula bilgi verirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlükten kaldırılan mevzuat",
+   "tam_metin": "(1) 7/4/2004 tarihli ve 25426 sayılı Resmî Gazete’de yayımlanan İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "7/4/2004 tarihli ve 25426 sayılı Resmî Gazete’de yayımlanan İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_gm1",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Geçiş hükmü",
+   "tam_metin": "(1) 6 ncı madde uyarınca oluşturulacak kurulda, mezkûr maddenin birinci fıkrasının (b) ve (c) bentlerinde sayılanların bulundurulma zorunluluğu Kanunun 38 inci maddesinde belirtilen sürelere uygun olarak aranır.\n(2) Bu Yönetmeliğin yayımı tarihinden önce işyerlerinde oluşturulmuş olan iş sağlığı ve güvenliği kurullarınca alınan kararların geçerliliği devam eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "6 ncı madde uyarınca oluşturulacak kurulda, mezkûr maddenin birinci fıkrasının (b) ve (c) bentlerinde sayılanların bulundurulma zorunluluğu Kanunun 38 inci maddesinde belirtilen sürelere uygun olarak aranır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmeliğin yayımı tarihinden önce işyerlerinde oluşturulmuş olan iş sağlığı ve güvenliği kurullarınca alınan kararların geçerliliği devam eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:is_sagligi_ve_guvenligi_kurullari_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

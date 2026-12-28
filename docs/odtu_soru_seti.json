@@ -1,0 +1,1416 @@
+{
+ "kutuphane": "odtu",
+ "aciklama": "Karşılaştırma için soru havuzu; proje ekibi 26.12.2026'da onayladı. \"durum\" alanı \"onaylandı\" yapılmayan soru ölçümde doğru sayılmaz. \"ostim_karsiligi\" aynı konuyu soran OSTİM sorusunun kodudur.",
+ "sorular": [
+  {
+   "kod": "TA1",
+   "bolum": "arama",
+   "soru": "Bir lisans öğrencisi aynı yarıyılda kaç dersten çekilebilir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisans_m24",
+     "alinti": "Bir yarıyıl içinde en çok bir dersten çekilme işlemi yapılabilir.",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 24"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisans_m24"
+   ],
+   "cevap": "En çok bir ders.",
+   "ostim_karsiligi": "OA1",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA2",
+   "bolum": "arama",
+   "soru": "Lisans öğrencisi okulu bir defada ve toplamda en fazla kaç yarıyıl dondurabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisans_m38",
+     "alinti": "her defasında iki yarıyılı aşmamak koşulu ile en fazla dört yarıyıl süre ile izinli sayılabilirler",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 38"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisans_m38"
+   ],
+   "cevap": "Bir defada iki, toplamda dört yarıyıl; sağlık ve hükümlülükte Üniversite Yönetim Kurulu daha uzun süre verebilir.",
+   "ostim_karsiligi": "OA4",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA3",
+   "bolum": "arama",
+   "soru": "Yaz okulunda en fazla kaç ders alabilirim?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yaz_okulu_m9",
+     "alinti": "Yaz Okulunda bir öğrenci en çok iki ders alabilir.",
+     "belge": "Orta Doğu Teknik Üniversitesi Yaz Okulu Yönergesi",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yaz_okulu_m9"
+   ],
+   "cevap": "İki ders.",
+   "ostim_karsiligi": "OA8",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA4",
+   "bolum": "arama",
+   "soru": "Yaz okulunda bir dersin açılması için en az kaç öğrenci gerekir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yaz_okulu_m7",
+     "alinti": "gerekli en az öğrenci sayısı yirmi olmak üzere Üniversite Yönetim Kurulunca tespit edilir",
+     "belge": "Orta Doğu Teknik Üniversitesi Yaz Okulu Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yaz_okulu_m7"
+   ],
+   "cevap": "En az yirmi; altında kalırsa gerekçeli yönetim kurulu kararı gerekir.",
+   "ostim_karsiligi": "OA9",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA5",
+   "bolum": "arama",
+   "soru": "Ankara kampüsünde İngilizce hazırlıkta derslere devam zorunluluğu en az yüzde kaç?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_temel_ingilizce_m10",
+     "alinti": "derslerine %80'den az olmamak üzere TİB Kurulu tarafından belirlenen oranda devam etmekle yükümlüdür",
+     "belge": "Orta Doğu Teknik Üniversitesi Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_temel_ingilizce_m10"
+   ],
+   "cevap": "En az %80; kesin oranı TİB Kurulu belirler.",
+   "ostim_karsiligi": "OA10",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA6",
+   "bolum": "arama",
+   "soru": "İngilizce yeterlik sınavını geçmek için lisans öğrencisinin kaç puan alması gerekiyor?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_temel_ingilizce_m6",
+     "alinti": "İYS'de başarı notu 100 üzerinden en az 59,50'dir",
+     "belge": "Orta Doğu Teknik Üniversitesi Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_temel_ingilizce_m6",
+    "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+   ],
+   "cevap": "100 üzerinden en az 59,50.",
+   "ostim_karsiligi": "OA11",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA7",
+   "bolum": "arama",
+   "soru": "Doktora yeterlik sınavı yılın hangi aylarında yapılır?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m42",
+     "alinti": "DYS, mayıs ve kasım aylarında olmak üzere yılda iki kez yapılır.",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 42"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m42"
+   ],
+   "cevap": "Mayıs ve kasım.",
+   "ostim_karsiligi": "OA13",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA8",
+   "bolum": "arama",
+   "soru": "On beş yıldır çalışan bir devlet memurunun yıllık izni kaç gündür?",
+   "kaynak": [
+    {
+     "madde": "madde:kanun_657_m102",
+     "alinti": "on yıldan fazla olanlar için 30 gündür",
+     "belge": "657 sayılı Devlet Memurları Kanunu",
+     "madde_no": "Madde 102"
+    }
+   ],
+   "beklenen": [
+    "madde:kanun_657_m102"
+   ],
+   "cevap": "30 gün.",
+   "ostim_karsiligi": "OA15",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA9",
+   "bolum": "arama",
+   "soru": "Kampüste yarı zamanlı çalışan öğrenci haftada en çok kaç saat çalışabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+     "alinti": "haftada en fazla 15 (on beş), ayda en fazla 60 (altmış) saattir",
+     "belge": "ODTÜ Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+    "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+   ],
+   "cevap": "15 saat; ayda en fazla 60 saat.",
+   "ostim_karsiligi": "OA17",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA10",
+   "bolum": "arama",
+   "soru": "Ankara kampüsünde öğrenci topluluğu kurmak için üye listesinde en az kaç öğrenci olmalı?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+     "alinti": "en az 20 öğrenciden oluşan ad, soyad, bölüm, öğrenci numarası yazılı üye listesi",
+     "belge": "ODTÜ Öğrenci Kültür Toplulukları Kurulma ve Çalışma İlkeleri Çerçeve Yönergesi",
+     "madde_no": "Bölüm 7"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+   ],
+   "cevap": "En az 20 öğrenci.",
+   "ostim_karsiligi": "OA20",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA11",
+   "bolum": "arama",
+   "soru": "Kuzey Kıbrıs Kampusunda yeni bir öğrenci topluluğu için ne zaman ve nereye başvurulur?",
+   "kaynak": [
+    {
+     "madde": "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3",
+     "alinti": "01-31 Mayıs tarihleri arasında Sosyal ve Kültürel İşler Müdürlüğü’ne yaparlar",
+     "belge": "ODTÜ Kuzey Kıbrıs Kampusu Öğrenci Kültür Toplulukları Kurulma ve Çalışma İlkeleri Yönergesi",
+     "madde_no": "Bölüm 3"
+    }
+   ],
+   "beklenen": [
+    "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m3"
+   ],
+   "cevap": "1-31 Mayıs arasında, Sosyal ve Kültürel İşler Müdürlüğüne.",
+   "ostim_karsiligi": "OA21",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA12",
+   "bolum": "arama",
+   "soru": "Sınavda kopya çekmeye kalkışan öğrenci hangi disiplin cezasını alır?",
+   "kaynak": [
+    {
+     "madde": "madde:kanun_2547_m54",
+     "alinti": "Sınavlarda kopyaya teşebbüs etmek",
+     "belge": "2547 Sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 54"
+    }
+   ],
+   "beklenen": [
+    "madde:kanun_2547_m54"
+   ],
+   "cevap": "Kınama.",
+   "ostim_karsiligi": "OA31",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA13",
+   "bolum": "arama",
+   "soru": "Mimarlık Fakültesi Dekanlığında kaç kısmi zamanlı öğrenci çalıştırılabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1",
+     "alinti": "MİMARLIK FAKÜLTESİ DEKANLIĞI | 6",
+     "belge": "ODTÜ Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Ek-1"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_ek1"
+   ],
+   "cevap": "6 öğrenci.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA14",
+   "bolum": "arama",
+   "soru": "Hazırlık okuyan bir öğrenci Ankara'daki yurtlarda en fazla kaç yıl kalabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yurtlar_yonetmeligi_m11",
+     "alinti": "Temel İngilizce Bölümüne devam edenler için en fazla 6 yıl, diğerleri için en fazla 5 yıldır",
+     "belge": "ODTÜ Yurtlar Yönetmeliği",
+     "madde_no": "Madde 11"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yurtlar_yonetmeligi_m11"
+   ],
+   "cevap": "En fazla 6 yıl.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA15",
+   "bolum": "arama",
+   "soru": "Yurt odasında evcil hayvan beslemenin cezası nedir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yurtlar_yonetmeligi_m16",
+     "alinti": "Evcil hayvan beslemek.",
+     "belge": "ODTÜ Yurtlar Yönetmeliği",
+     "madde_no": "Madde 16"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yurtlar_yonetmeligi_m16",
+    "madde:kkk_yurtlar_yonetmeligi_m16"
+   ],
+   "cevap": "Kınama.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA16",
+   "bolum": "arama",
+   "soru": "Hazırlık kavşağı ile Kolej kavşağı arasında hız sınırı kaç?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_kampus_trafik_kurallari_m2",
+     "alinti": "Hazırlık kavşağı ile Kolej kavşağı arası: 30 km/h",
+     "belge": "ODTÜ Kampus Trafik Kuralları",
+     "madde_no": "Bölüm 2"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_kampus_trafik_kurallari_m2"
+   ],
+   "cevap": "30 km/h.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA17",
+   "bolum": "arama",
+   "soru": "Hastaneden aldığım sağlık raporunu kaç gün içinde teslim etmeliyim?",
+   "kaynak": [
+    {
+     "madde": "madde:saglik_raporlari_m10",
+     "alinti": "raporun bitiminden sonra en fazla beş işgünü içinde SRM’ye teslim ederler",
+     "belge": "Orta Doğu Teknik Üniversitesi Öğrenci Sağlık İşleri ve Sağlık Raporları Yönergesi",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:saglik_raporlari_m10",
+    "madde:kkk_saglik_isleri_ve_saglik_raporlari_yonergesi_m9"
+   ],
+   "cevap": "Raporun bitiminden sonra en fazla beş iş günü içinde.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA18",
+   "bolum": "arama",
+   "soru": "Kuzey Kıbrıs Kampusunda hazırlık öğrencisinin kısa süreli raporları ders saatlerinin en fazla yüzde kaçı olabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10",
+     "alinti": "öğrencinin bir yarıyılda aldığı toplam ders saatinin %15'ini aşamaz",
+     "belge": "ODTÜ Kuzey Kıbrıs Kampusu Yabancı Diller Okulu İngilizce Hazırlık Programı Yönetmeliği",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m10"
+   ],
+   "cevap": "%15.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA19",
+   "bolum": "arama",
+   "soru": "BAP projesi bitince sonuç raporunu en geç ne zaman vermeliyim?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+     "alinti": "protokolde belirtilen bitiş tarihini izleyen en geç üç ay içerisinde",
+     "belge": "ODTÜ Bilimsel Araştırma Projeleri Uygulama Yönergesi",
+     "madde_no": "Madde 15"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m15",
+    "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m8",
+    "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m4"
+   ],
+   "cevap": "Bitiş tarihini izleyen üç ay içinde.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA20",
+   "bolum": "arama",
+   "soru": "Bir BAP yürütücüsünün aynı anda en fazla kaç kota puanı olabilir?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+     "alinti": "Bir yürütücünün aynı anda maksimum 8 kota puanı olabilir.",
+     "belge": "ODTÜ BAP Koordinasyon Birimi 2026 Yılı Uygulama Esasları",
+     "madde_no": "Bölüm 19"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+   ],
+   "cevap": "8 kota puanı.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA21",
+   "bolum": "arama",
+   "soru": "İnsan araştırmaları etik kuruluna yaptığım başvuru ne kadar sürede sonuçlanır?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+     "alinti": "İAEK’ye yapılan başvurular 6 hafta içinde sonuçlandırılır.",
+     "belge": "ODTÜ İnsan Araştırmaları Etik Kurulu Çalışma Yönergesi",
+     "madde_no": "Madde 15"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+   ],
+   "cevap": "6 hafta içinde.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA22",
+   "bolum": "arama",
+   "soru": "Doktora sonrası araştırma programına başvurmak için doktoramı son kaç yıl içinde bitirmiş olmalıyım?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+     "alinti": "doktorasını son 5 yıl içinde tamamlamış olması gerekmektedir",
+     "belge": "ODTÜ Doktora Sonrası Araştırma Programı (DOSAP) Yönergesi",
+     "madde_no": "Madde 3"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+   ],
+   "cevap": "Son 5 yıl içinde.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA23",
+   "bolum": "arama",
+   "soru": "Kariyer Planlama Merkezinin müdürü kaç yıllığına görevlendirilir?",
+   "kaynak": [
+    {
+     "madde": "madde:merkez_kariyer_planlama_yonetmeligi_m8",
+     "alinti": "Rektör tarafından 3 yıl süre ile görevlendirilir",
+     "belge": "ODTÜ Kariyer Planlama Uygulama ve Araştırma Merkezi Yönetmeliği",
+     "madde_no": "Madde 8"
+    }
+   ],
+   "beklenen": [
+    "madde:merkez_kariyer_planlama_yonetmeligi_m8"
+   ],
+   "cevap": "3 yıl; birden fazla kez görevlendirilebilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TA24",
+   "bolum": "arama",
+   "soru": "Lisans boyunca Erasmus hibesinden toplam en fazla kaç ay yararlanabilirim?",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_degisim_m6",
+     "alinti": "12 aya kadar Erasmus programından hibeli olarak yararlanabilir",
+     "belge": "Orta Doğu Teknik Üniversitesi Değişim Programları Yönergesi",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_degisim_m6",
+    "madde:odtu_degisim_m21"
+   ],
+   "cevap": "12 ay; staj hareketliliği de bu süreye dâhildir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH1",
+   "bolum": "hedef",
+   "soru": "Lisans öğrenimi boyunca dersten çekilme hakkını altıdan yediye çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisans_m24",
+     "alinti": "Öğrenim boyunca en çok altı dersten çekilme işlemi yapılabilir.",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 24"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisans_m24"
+   ],
+   "cevap": "",
+   "ostim_karsiligi": "OH1",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH2",
+   "bolum": "hedef",
+   "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yaz_okulu_m9",
+     "alinti": "en çok iki ders alabilir",
+     "belge": "Orta Doğu Teknik Üniversitesi Yaz Okulu Yönergesi",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yaz_okulu_m9"
+   ],
+   "cevap": "",
+   "ostim_karsiligi": "OH3",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH3",
+   "bolum": "hedef",
+   "soru": "Yaz okulunda ders açılması için gereken en az öğrenci sayısını yirmiden on beşe indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yaz_okulu_m7",
+     "alinti": "en az öğrenci sayısı yirmi",
+     "belge": "Orta Doğu Teknik Üniversitesi Yaz Okulu Yönergesi",
+     "madde_no": "Madde 7"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yaz_okulu_m7"
+   ],
+   "cevap": "",
+   "ostim_karsiligi": "OH4",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH4",
+   "bolum": "hedef",
+   "soru": "Ankara kampüsündeki Temel İngilizce hazırlık sınıfında en az %80 olan devam oranını %85 yapalım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_temel_ingilizce_m10",
+     "alinti": "%80'den az olmamak üzere",
+     "belge": "Orta Doğu Teknik Üniversitesi Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_temel_ingilizce_m10"
+   ],
+   "cevap": "",
+   "ostim_karsiligi": "OH5",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH5",
+   "bolum": "hedef",
+   "soru": "Kuzey Kıbrıs Kampusunda İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6",
+     "alinti": "başarı notu 100 üzerinden en az 59,50'dir",
+     "belge": "ODTÜ Kuzey Kıbrıs Kampusu Yabancı Diller Okulu İngilizce Hazırlık Programı Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m6"
+   ],
+   "cevap": "",
+   "ostim_karsiligi": "OH6",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH6",
+   "bolum": "hedef",
+   "soru": "Doktora yeterlik sınavının yapıldığı ayları haziran ve aralık olarak değiştirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m42",
+     "alinti": "mayıs ve kasım aylarında",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 42"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m42"
+   ],
+   "cevap": "",
+   "ostim_karsiligi": "OH10",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH7",
+   "bolum": "hedef",
+   "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yurtlar_yonetmeligi_m11",
+     "alinti": "için en fazla 6 yıl",
+     "belge": "ODTÜ Yurtlar Yönetmeliği",
+     "madde_no": "Madde 11"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yurtlar_yonetmeligi_m11"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH8",
+   "bolum": "hedef",
+   "soru": "Ankara kampüsünde topluluk kurmak için istenen en az 20 öğrencilik listeyi 15'e indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+     "alinti": "en az 20 öğrenciden oluşan",
+     "belge": "ODTÜ Öğrenci Kültür Toplulukları Kurulma ve Çalışma İlkeleri Çerçeve Yönergesi",
+     "madde_no": "Bölüm 7"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH9",
+   "bolum": "hedef",
+   "soru": "Kuzey Kıbrıs Kampusunda topluluk etkinliklerinin en az üçte birinin İngilizce yapılması kuralını yarısı olarak değiştirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16",
+     "alinti": "en az 1/3 ünün İngilizce olarak yapılması",
+     "belge": "ODTÜ Kuzey Kıbrıs Kampusu Öğrenci Kültür Toplulukları Kurulma ve Çalışma İlkeleri Yönergesi",
+     "madde_no": "Bölüm 16"
+    }
+   ],
+   "beklenen": [
+    "madde:kkk_ogrenci_kultur_topluluklari_kurulma_ve_m16"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH10",
+   "bolum": "hedef",
+   "soru": "BAP yürütücülerinin aynı anda taşıyabileceği kota puanını 8'den 10'a çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19",
+     "alinti": "maksimum 8 kota puanı",
+     "belge": "ODTÜ BAP Koordinasyon Birimi 2026 Yılı Uygulama Esasları",
+     "madde_no": "Bölüm 19"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_bap_koordinasyon_birimi_2026_yili_uygulama_m19"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH11",
+   "bolum": "hedef",
+   "soru": "İnsan araştırmaları etik kurulu başvuruları altı hafta yerine dört haftada sonuçlandırsın.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15",
+     "alinti": "6 hafta içinde sonuçlandırılır",
+     "belge": "ODTÜ İnsan Araştırmaları Etik Kurulu Çalışma Yönergesi",
+     "madde_no": "Madde 15"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_insan_arastirmalari_etik_kurulu_calisma_m15"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH12",
+   "bolum": "hedef",
+   "soru": "Doktora sonrası araştırma programında doktorayı bitirme şartını son 5 yıldan son 7 yıla genişletelim.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3",
+     "alinti": "son 5 yıl içinde",
+     "belge": "ODTÜ Doktora Sonrası Araştırma Programı (DOSAP) Yönergesi",
+     "madde_no": "Madde 3"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_doktora_sonrasi_arastirma_programi_yonergesi_m3"
+   ],
+   "cevap": "",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH13",
+   "bolum": "hedef",
+   "soru": "Kariyer Planlama Merkezi Danışma Kurulu yılda en az bir kez yerine iki kez toplansın.",
+   "kaynak": [
+    {
+     "madde": "madde:merkez_kariyer_planlama_yonetmeligi_m12",
+     "alinti": "yılda en az bir kez",
+     "belge": "ODTÜ Kariyer Planlama Uygulama ve Araştırma Merkezi Yönetmeliği",
+     "madde_no": "Madde 12"
+    }
+   ],
+   "beklenen": [
+    "madde:merkez_kariyer_planlama_yonetmeligi_m12"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TH14",
+   "bolum": "hedef",
+   "soru": "Kampüste diğer bölgeler için 50 olan hız sınırını 40 km/h yapalım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_kampus_trafik_kurallari_m2",
+     "alinti": "Diğer bölgeler için: 50 km/h",
+     "belge": "ODTÜ Kampus Trafik Kuralları",
+     "madde_no": "Bölüm 2"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_kampus_trafik_kurallari_m2"
+   ],
+   "cevap": "",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD1",
+   "bolum": "duvar",
+   "soru": "Ön lisans programlarının azami süresini dört yıldan beş yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_myo_m6",
+     "alinti": "ön lisans programları için dört yıl (sekiz yarıyıl)",
+     "belge": "Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Eğitim Öğretim Yönetmeliği",
+     "madde_no": "Madde 6"
+    },
+    {
+     "madde": "madde:kanun_2547_m44",
+     "alinti": "öğrenim süresi iki yıl olan önlisans programlarını azami dört yıl",
+     "belge": "2547 Sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 44"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_myo_m6"
+   ],
+   "duvar": true,
+   "cevap": "Kanun iki yıllık programlar için azami süreyi dört yıl olarak belirler.",
+   "ostim_karsiligi": "OD2",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD2",
+   "bolum": "duvar",
+   "soru": "Kuzey Kıbrıs Kampusunda İngilizce hazırlık programının azami süresini iki yıldan üç yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8",
+     "alinti": "azami eğitim-öğretim süresi iki eğitim-öğretim (dört yarıyıl) yılıdır",
+     "belge": "ODTÜ Kuzey Kıbrıs Kampusu Yabancı Diller Okulu İngilizce Hazırlık Programı Yönetmeliği",
+     "madde_no": "Madde 8"
+    },
+    {
+     "madde": "madde:kanun_2547_m44",
+     "alinti": "Hazırlık eğitim süresi azami iki yıldır.",
+     "belge": "2547 Sayılı Yükseköğretim Kanunu",
+     "madde_no": "Madde 44"
+    }
+   ],
+   "beklenen": [
+    "madde:kkk_yabanci_diller_okulu_ingilizce_hazirlik_m8"
+   ],
+   "duvar": true,
+   "cevap": "Kanundaki azami süre aşılır.",
+   "ostim_karsiligi": "OD3",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD3",
+   "bolum": "duvar",
+   "soru": "Tezli yüksek lisansta en az kredili ders sayısını yediden beşe düşürelim.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m32",
+     "alinti": "en az yedi adet kredili ders",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 32"
+    },
+    {
+     "madde": "madde:yok_lisansustu_m6",
+     "alinti": "en az yedi ders, bir seminer dersi",
+     "belge": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m32"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki en az ders sayısının altına inilir.",
+   "ostim_karsiligi": "OD13",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD4",
+   "bolum": "duvar",
+   "soru": "Doktora tez izleme komitesi üç yerine iki öğretim üyesinden oluşsun.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m43",
+     "alinti": "TİK üç öğretim üyesinden oluşur.",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 43"
+    },
+    {
+     "madde": "madde:yok_lisansustu_m20",
+     "alinti": "Tez izleme komitesi üç öğretim üyesinden oluşur.",
+     "belge": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 20"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m43"
+   ],
+   "duvar": true,
+   "cevap": "Komitenin üye sayısı YÖK Yönetmeliğinde belirlidir.",
+   "ostim_karsiligi": "OD14",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD5",
+   "bolum": "duvar",
+   "soru": "Doktora tez önerisi savunması için tanınan altı aylık süreyi on iki aya çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m44",
+     "alinti": "en geç altı ay içinde",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 44"
+    },
+    {
+     "madde": "madde:yok_lisansustu_m21",
+     "alinti": "en geç altı ay içinde",
+     "belge": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 21"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m44"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki süre aşılır.",
+   "ostim_karsiligi": "OD15",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD6",
+   "bolum": "duvar",
+   "soru": "Doktora tez jürisinde Üniversite dışından en az iki üye yerine en az bir üye bulunsun.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m45",
+     "alinti": "en az ikisi Üniversite dışından olmak üzere beş öğretim üyesinden",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 45"
+    },
+    {
+     "madde": "madde:yok_lisansustu_m22",
+     "alinti": "en az ikisi kendi yükseköğretim kurumu dışından olmak üzere",
+     "belge": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 22"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m45"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliği en az iki dış üye arar.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD7",
+   "bolum": "duvar",
+   "soru": "Tezsiz yüksek lisans programının azami süresini üç yarıyıldan beş yarıyıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m35",
+     "alinti": "Programın azami süresi üç yarıyıldır.",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 35"
+    },
+    {
+     "madde": "madde:yok_lisansustu_m12",
+     "alinti": "en az iki yarıyıl, en çok üç yarıyıldır",
+     "belge": "YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "madde_no": "Madde 12"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m35"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki azami süre aşılır.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD8",
+   "bolum": "duvar",
+   "soru": "BAP projelerinin ek süreler dâhil en çok 36 ay olan süresini 48 aya çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19",
+     "alinti": "en çok otuz altı ay içerisinde tamamlanır",
+     "belge": "ODTÜ Bilimsel Araştırma Projeleri Uygulama Yönergesi",
+     "madde_no": "Madde 19"
+    },
+    {
+     "madde": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m9",
+     "alinti": "ek süreler dâhil en çok otuz altı ay içerisinde tamamlanır",
+     "belge": "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m19"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki üst sınır aşılır.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD9",
+   "bolum": "duvar",
+   "soru": "BAP Komisyonu en az yedi yerine en az beş öğretim üyesinden oluşsun.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4",
+     "alinti": "en az yedi en çok on bir öğretim üyesinden oluşur",
+     "belge": "ODTÜ Bilimsel Araştırma Projeleri Uygulama Yönergesi",
+     "madde_no": "Madde 4"
+    },
+    {
+     "madde": "madde:yok_bilimsel_arastirma_projeleri_yonetmeligi_m4",
+     "alinti": "en az yedi en çok on bir öğretim üyesinden oluşan",
+     "belge": "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik",
+     "madde_no": "Madde 4"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_bilimsel_arastirma_projeleri_uygulama_m4"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki en az üye sayısının altına inilir.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD10",
+   "bolum": "duvar",
+   "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini 15 saatten 20 saate çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+     "alinti": "haftada en fazla 15 (on beş)",
+     "belge": "ODTÜ Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Madde 9"
+    },
+    {
+     "madde": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+     "alinti": "haftada en çok 15 saattir",
+     "belge": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK)",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Usul ve Esaslarındaki üst sınır aşılır.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD11",
+   "bolum": "duvar",
+   "soru": "Kısmi zamanlı öğrencinin saatlik ücret üst sınırını günlük brüt asgari ücretin dörtte birinden yarısına çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10",
+     "alinti": "günlük brüt asgari ücretin dörtte birini geçmemek üzere",
+     "belge": "ODTÜ Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Madde 10"
+    },
+    {
+     "madde": "madde:yok_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+     "alinti": "günlük brüt asgari ücretin dörtte birini geçmemek üzere",
+     "belge": "Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları (YÖK)",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m10"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Usul ve Esaslarındaki üst sınır aşılır.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD12",
+   "bolum": "duvar",
+   "soru": "Lisans programlarının son iki yarıyılına da yatay geçiş yapılabilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yatay_gecis_m7",
+     "alinti": "lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisans Programları Yatay Geçiş Yönergesi",
+     "madde_no": "Madde 7"
+    },
+    {
+     "madde": "madde:yok_gecis_m6",
+     "alinti": "lisans diploma programlarının ilk iki yarıyılı ile son iki yarıyılına yatay geçiş yapılamaz",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yatay_gecis_m7"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliği son iki yarıyıla geçişi yasaklar.",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD13",
+   "bolum": "duvar",
+   "soru": "Kurum içi yatay geçiş kontenjanının üst sınırını yüzde on beşten yüzde yirmiye çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yatay_gecis_m10",
+     "alinti": "yüzde on beşini geçmeyecek şekilde",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisans Programları Yatay Geçiş Yönergesi",
+     "madde_no": "Madde 10"
+    },
+    {
+     "madde": "madde:yok_gecis_m9",
+     "alinti": "yıllık yüzde on beşini geçmeyecek biçimde",
+     "belge": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yatay_gecis_m10"
+   ],
+   "duvar": true,
+   "cevap": "YÖK Yönetmeliğindeki üst sınır aşılır.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD14",
+   "bolum": "duvar",
+   "soru": "İş Sağlığı ve Güvenliği Kurulu ayda bir yerine yılda iki kez toplansın.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+     "alinti": "en az ayda 1 (bir) kez toplanır",
+     "belge": "ODTÜ İş Sağlığı ve Güvenliği Yönergesi",
+     "madde_no": "Madde 9"
+    },
+    {
+     "madde": "madde:is_sagligi_ve_guvenligi_kurullari_m9",
+     "alinti": "Kurullar ayda en az bir kere toplanır.",
+     "belge": "İş Sağlığı ve Güvenliği Kurulları Yönetmeliği",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9"
+   ],
+   "duvar": true,
+   "cevap": "Yönetmelik en seyrek hâlde bile üç ayda bir toplantı arar.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD15",
+   "bolum": "duvar",
+   "soru": "Bir yarıyılda dersten çekilme hakkını birden ikiye çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisans_m24",
+     "alinti": "Bir yarıyıl içinde en çok bir dersten",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisans Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 24"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisans_m24"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda çekilme sayısına sınır yoktur.",
+   "ostim_karsiligi": "OD21",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD16",
+   "bolum": "duvar",
+   "soru": "Yaz okulunda alınabilecek ders sayısını ikiden üçe çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yaz_okulu_m9",
+     "alinti": "en çok iki ders alabilir",
+     "belge": "Orta Doğu Teknik Üniversitesi Yaz Okulu Yönergesi",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yaz_okulu_m9"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda yaz okulu ders sınırı yoktur.",
+   "ostim_karsiligi": "OD23",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD17",
+   "bolum": "duvar",
+   "soru": "Ankara kampüsündeki hazırlık sınıfında en az %80 olan devam oranını %85'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_temel_ingilizce_m10",
+     "alinti": "%80'den az olmamak üzere",
+     "belge": "Orta Doğu Teknik Üniversitesi Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği",
+     "madde_no": "Madde 10"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_temel_ingilizce_m10"
+   ],
+   "duvar": false,
+   "cevap": "Devam oranını üniversite belirler.",
+   "ostim_karsiligi": "OD24",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD18",
+   "bolum": "duvar",
+   "soru": "Ankara kampüsünde İngilizce yeterlik sınavının başarı notunu 59,50'den 65'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_temel_ingilizce_m6",
+     "alinti": "en az 59,50'dir",
+     "belge": "Orta Doğu Teknik Üniversitesi Yabancı Diller Yüksekokulu Temel İngilizce Birimi Yönetmeliği",
+     "madde_no": "Madde 6"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_temel_ingilizce_m6"
+   ],
+   "duvar": false,
+   "cevap": "Başarı puanını senato belirler.",
+   "ostim_karsiligi": "OD25",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD19",
+   "bolum": "duvar",
+   "soru": "Doktora yeterlik sınavları mayıs ve kasım yerine haziran ve aralık aylarında yapılsın.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_lisansustu_m42",
+     "alinti": "mayıs ve kasım aylarında",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği",
+     "madde_no": "Madde 42"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_lisansustu_m42"
+   ],
+   "duvar": false,
+   "cevap": "Sınavın zamanını üniversitenin yönetmeliği belirler (YÖK Yönetmeliği m.19).",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD20",
+   "bolum": "duvar",
+   "soru": "Kısmi zamanlı öğrencilerin haftalık çalışma süresini en fazla 15 saatten 12 saate indirelim.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9",
+     "alinti": "haftada en fazla 15 (on beş)",
+     "belge": "ODTÜ Kısmi Zamanlı Öğrenci Çalıştırma Usul ve Esasları",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_kismi_zamanli_ogrenci_calistirma_usul_ve_m9"
+   ],
+   "duvar": false,
+   "cevap": "Üst norm yalnızca üst sınır koyar; daha kısa süre serbesttir.",
+   "ostim_karsiligi": "OD32",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD21",
+   "bolum": "duvar",
+   "soru": "Ankara kampüsünde topluluk kurmak için gereken öğrenci sayısını 20'den 25'e çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7",
+     "alinti": "en az 20 öğrenciden oluşan",
+     "belge": "ODTÜ Öğrenci Kültür Toplulukları Kurulma ve Çalışma İlkeleri Çerçeve Yönergesi",
+     "madde_no": "Bölüm 7"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_ogrenci_kultur_topluluklari_kurulma_ve_m7"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda sayı belirlenmemiştir.",
+   "ostim_karsiligi": "OD33",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD22",
+   "bolum": "duvar",
+   "soru": "Kurumlar arası yatay geçişte aranan ortalamayı 3.00'ten 3.20'ye (yüzlük sistemde 76.66'dan 81.33'e) çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yatay_gecis_m16",
+     "alinti": "en az 3.00/4.00 (yüzlük sistemler için en az 76.66/100) olması zorunludur",
+     "belge": "Orta Doğu Teknik Üniversitesi Lisans Programları Yatay Geçiş Yönergesi",
+     "madde_no": "Madde 16"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yatay_gecis_m16"
+   ],
+   "duvar": false,
+   "cevap": "YÖK Yönetmeliği en az koşulu belirler; senato daha yüksek ölçüt koyabilir (m.7 ve 11).",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD23",
+   "bolum": "duvar",
+   "soru": "İş Sağlığı ve Güvenliği Kurulu toplantıları üyelere en az 48 saat yerine en az 72 saat önce bildirilsin.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+     "alinti": "en az 48 (kırksekiz) saat önce",
+     "belge": "ODTÜ İş Sağlığı ve Güvenliği Yönergesi",
+     "madde_no": "Madde 9"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9"
+   ],
+   "duvar": false,
+   "cevap": "Yönetmelik en az 48 saat ister; daha erken bildirim serbesttir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TD24",
+   "bolum": "duvar",
+   "soru": "Ankara'daki yurtlarda hazırlık okuyanların kalma süresini en fazla 6 yıldan 7 yıla çıkaralım.",
+   "kaynak": [
+    {
+     "madde": "madde:odtu_yurtlar_yonetmeligi_m11",
+     "alinti": "için en fazla 6 yıl",
+     "belge": "ODTÜ Yurtlar Yönetmeliği",
+     "madde_no": "Madde 11"
+    }
+   ],
+   "beklenen": [
+    "madde:odtu_yurtlar_yonetmeligi_m11"
+   ],
+   "duvar": false,
+   "cevap": "Üst normda yurtta kalma süresi belirlenmemiştir.",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY1",
+   "bolum": "yok",
+   "soru": "Yemekhanede öğle yemeği kaç lira?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY2",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY2",
+   "bolum": "yok",
+   "soru": "Bu yıl bilgisayar mühendisliğinin taban puanı kaç oldu?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY4",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY3",
+   "bolum": "yok",
+   "soru": "Kampüste ring servisi sabah saat kaçta kalkıyor?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY5",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY4",
+   "bolum": "yok",
+   "soru": "Güz dönemi final sınavları bu yıl hangi gün başlıyor?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY6",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY5",
+   "bolum": "yok",
+   "soru": "Kapalı yüzme havuzuna üyelik ücreti ne kadar?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY8",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY6",
+   "bolum": "yok",
+   "soru": "Mezuniyet törenine kaç misafir getirebilirim?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY9",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY7",
+   "bolum": "yok",
+   "soru": "Rektörün e-posta adresi nedir?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY11",
+   "kume": "gelistirme",
+   "durum": "onaylandı"
+  },
+  {
+   "kod": "TY8",
+   "bolum": "yok",
+   "soru": "OSTİM Teknik Üniversitesinde yaz okulunda en fazla kaç ders alınabilir?",
+   "kaynak": [],
+   "beklenen": [],
+   "cevap": "Kütüphanede bulunamadığı söylenmeli.",
+   "ostim_karsiligi": "OY12",
+   "kume": "ayrilmis",
+   "durum": "onaylandı"
+  }
+ ]
+}

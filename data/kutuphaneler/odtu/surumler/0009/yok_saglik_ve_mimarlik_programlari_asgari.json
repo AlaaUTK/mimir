@@ -1,0 +1,548 @@
+{
+ "mevzuat_id": "mevzuat:yok_saglik_ve_mimarlik_programlari_asgari",
+ "ad": "Doktorluk, Hemşirelik, Ebelik, Diş Hekimliği, Veterinerlik, Eczacılık ve Mimarlık Eğitim Programlarının Asgari Eğitim Koşullarının Belirlenmesine Dair Yönetmelik",
+ "kisa_ad": "Sağlık ve Mimarlık Programları Asgari Eğitim Koşulları Yönetmeliği",
+ "madde_prefix": "yok_saglik_ve_mimarlik_programlari_asgari",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Sağlık ve Mimarlık Programları Asgari Eğitim Koşulları Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Dayanak",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve Kapsam",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; doktorluk, hemşirelik, ebelik, diş hekimliği, veteriner hekimlik, eczacılık ve mimarlık mesleklerine ilişkin yükseköğretim ön lisans ve lisans diplomalarının ve bu mesleklere sahip kişilerin mesleki yeterliliklerinin Avrupa Birliği üyesi ülkelerde tanınabilmesi için, bu alanlarda yürütülen yükseköğretim programlarının eğitim müfredatlarının ve eğitim sonunda kazanılması gereken bilgi ve beceri düzeylerinin belirlenmesidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; doktorluk, hemşirelik, ebelik, diş hekimliği, veteriner hekimlik, eczacılık ve mimarlık mesleklerine ilişkin yükseköğretim ön lisans ve lisans diplomalarının ve bu mesleklere sahip kişilerin mesleki yeterliliklerinin Avrupa Birliği üyesi ülkelerde tanınabilmesi için, bu alanlarda yürütülen yükseköğretim programlarının eğitim müfredatlarının ve eğitim sonunda kazanılması gereken bilgi ve beceri düzeylerinin belirlenmesidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Dayanak",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik,\na) 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 65 inci maddesine dayanılarak,\nb) Avrupa Birliğinin 2005/36/EC sayılı yönergesine paralel olarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 65 inci maddesine dayanılarak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Avrupa Birliğinin 2005/36/EC sayılı yönergesine paralel olarak hazırlanmıştır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m3",
+   "bolum": "İKİNCİ BÖLÜM - Mesleklere İlişkin Gerekli Koşullar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tıp doktorluğu",
+   "tam_metin": "(1) Tıp eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.\n(2) Tıp eğitimi tıp fakültelerinde verilen asgari altı yıl ya da 5500 saatlik teorik ve pratik eğitimden oluşur.\n(3) Tıp eğitimi sonunda mezun olan doktorların;\na) Tıbbın dayandığı bilimler hakkında yeterli bilgiye sahip olmaları; biyolojik fonksiyonların ölçülmesi, bilimsel olarak kanıtlanmış verilerin değerlendirilmesi ve data analizi prensipleri de dahil olmak üzere bilimsel yöntemleri yeterli düzeyde anlayabilmeleri,\nb) Sağlıklı ve hasta bireyin yapısı, fonksiyonları ve davranışları ile bireyin fiziksel ve sosyal çevresi ile sağlık arasındaki ilişkiyi yeterli düzeyde anlayabilmeleri,\nc) Ruhsal ve fiziksel hastalıkların belirlenmesini sağlayabilecek ölçüde klinik disiplinleri ve uygulamaları hakkında ve hastalıktan korunma yöntemi, teşhis ve tedavi açısından ilaçlar ve üreme sistemi hakkında yeterli bilgiye sahip olmaları,\nç) Yetkililerin gözetiminde hastanelerde gerçekleştirilecek yeterli klinik deneyimine sahip olmaları, gerekmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tıp eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tıp eğitimi tıp fakültelerinde verilen asgari altı yıl ya da 5500 saatlik teorik ve pratik eğitimden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tıp eğitimi sonunda mezun olan doktorların;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tıbbın dayandığı bilimler hakkında yeterli bilgiye sahip olmaları; biyolojik fonksiyonların ölçülmesi, bilimsel olarak kanıtlanmış verilerin değerlendirilmesi ve data analizi prensipleri de dahil olmak üzere bilimsel yöntemleri yeterli düzeyde anlayabilmeleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sağlıklı ve hasta bireyin yapısı, fonksiyonları ve davranışları ile bireyin fiziksel ve sosyal çevresi ile sağlık arasındaki ilişkiyi yeterli düzeyde anlayabilmeleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ruhsal ve fiziksel hastalıkların belirlenmesini sağlayabilecek ölçüde klinik disiplinleri ve uygulamaları hakkında ve hastalıktan korunma yöntemi, teşhis ve tedavi açısından ilaçlar ve üreme sistemi hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yetkililerin gözetiminde hastanelerde gerçekleştirilecek yeterli klinik deneyimine sahip olmaları, gerekmektedir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m4",
+   "bolum": "İKİNCİ BÖLÜM - Mesleklere İlişkin Gerekli Koşullar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Hemşirelik",
+   "tam_metin": "(1) Hemşirelik eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.\n(2) Hemşirelik eğitimi en az dört yıl veya 4600 saatlik teorik ve klinik eğitimi kapsar. Teorik eğitimin süresi toplam sürenin en az üçte biri, klinik eğitimin süresi ise toplam eğitimin yarısı kadardır.\n(3) Eğitimlerinin bir kısmını en azından eşdeğer düzeyde almış kişilere Üniversitelerarası Kurul Tıp-Sağlık Bilimleri Eğitim Konseyinin önerisi ve Yükseköğretim Genel Kurulu kararı ile kısmi muafiyet tanınabilir.\n(4) Hemşirelik eğitimi sonunda mezun olan hemşirelerin;\na) Sağlıklı ve hasta bireyin yapısını, fizyolojik fonksiyonlarını ve davranışlarını ve sağlık ile fiziksel ve sosyal çevre arasındaki ilişkiyi yeterli düzeyde anlayabilmeleri ve genel hemşireliğin dayandığı bilimler hakkında yeterli bilgiye sahip olmaları,\nb) Hemşirelik mesleğinin temel yapısı, ilkeleri, meslek etiği ve sağlığın temel ilkeleri hakkında yeterli bilgiye sahip olmaları,\nc) Programın özüne ve amacına uygun olarak planlanmış, nitelikli hemşireler tarafından denetlenen ve hasta bakımı için gerekli olan sayıda nitelikli hemşire ve malzemenin bulunduğu yerlerde klinik uygulamalar yaparak yeterli bir klinik deneyiminden geçmeleri,\nç) Sağlık personeline ilişkin uygulama eğitimine katılabilme yeteneğine ve bu personelle çalışma deneyimine sahip olmaları,\nd) Sağlık sektörünün diğer çalışanları ile çalışabilme deneyimine sahip olmaları, gerekmektedir.\n(5) Hemşirelik eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-1 sayılı cetvelde belirtilen derslerin bulunması ve cetvelin \"klinik eğitim\" bölümündeki alanlara ilişkin hemşirelik uygulamalarının yapılması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hemşirelik eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Hemşirelik eğitimi en az dört yıl veya 4600 saatlik teorik ve klinik eğitimi kapsar. Teorik eğitimin süresi toplam sürenin en az üçte biri, klinik eğitimin süresi ise toplam eğitimin yarısı kadardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Eğitimlerinin bir kısmını en azından eşdeğer düzeyde almış kişilere Üniversitelerarası Kurul Tıp-Sağlık Bilimleri Eğitim Konseyinin önerisi ve Yükseköğretim Genel Kurulu kararı ile kısmi muafiyet tanınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Hemşirelik eğitimi sonunda mezun olan hemşirelerin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sağlıklı ve hasta bireyin yapısını, fizyolojik fonksiyonlarını ve davranışlarını ve sağlık ile fiziksel ve sosyal çevre arasındaki ilişkiyi yeterli düzeyde anlayabilmeleri ve genel hemşireliğin dayandığı bilimler hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Hemşirelik mesleğinin temel yapısı, ilkeleri, meslek etiği ve sağlığın temel ilkeleri hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Programın özüne ve amacına uygun olarak planlanmış, nitelikli hemşireler tarafından denetlenen ve hasta bakımı için gerekli olan sayıda nitelikli hemşire ve malzemenin bulunduğu yerlerde klinik uygulamalar yaparak yeterli bir klinik deneyiminden geçmeleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sağlık personeline ilişkin uygulama eğitimine katılabilme yeteneğine ve bu personelle çalışma deneyimine sahip olmaları,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Sağlık sektörünün diğer çalışanları ile çalışabilme deneyimine sahip olmaları, gerekmektedir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Hemşirelik eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-1 sayılı cetvelde belirtilen derslerin bulunması ve cetvelin \"klinik eğitim\" bölümündeki alanlara ilişkin hemşirelik uygulamalarının yapılması zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m5",
+   "bolum": "İKİNCİ BÖLÜM - Mesleklere İlişkin Gerekli Koşullar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Ebelik",
+   "tam_metin": "(1) (Değişik:RG-31/12/2009-27449) Ebelik eğitimine kabul edilebilmek için aşağıdaki şartlardan birine sahip olmak gerekir.\na) Asgari lise mezunu olmak,\nb) Genel bakımdan sorumlu hemşirelerin resmi yeterlilik belgesine sahip olmak.\n(2) (Değişik:RG-31/12/2009-27449) Ebelik eğitimi, lise mezunları için tam gün esasına dayalı en az 4 yıl süreli teorik ve pratik eğitimden oluşur, resmi yeterlilik belgesine sahip genel bakımdan sorumlu hemşireler için 18 aylık veya 3000 saatlik eğitimden oluşur.\n(3) Ebelik eğitimi sonunda mezun olan ebelerin;\na) Özellikle kadın hastalıkları ve doğum olmak üzere, ebelik faaliyetlerinin dayandığı bilimler hakkında yeterli bilgiye sahip olmaları,\nb) Meslek etiği ve meslekle ilgili yasal mevzuat hakkında yeterli bilgiye sahip olmaları,\nc) Yeni doğan ve kadın doğum alanında, biyolojik fonksiyonlar, anatomi ve fizyoloji konularında detaylı bilgiye sahip olmaları ve sağlık ile fiziksel ve sosyal çevre arasındaki ilişkiyi ve sağlıklı bireyin davranışını yeterli düzeyde anlayabilmeleri,\nç) Ebelik ve kadın doğum konularında nitelikli personelin denetimi ve gözetiminde onaylanmış kurumlarda yeterli bir klinik deneyiminden geçmiş olmaları,\nd) Sağlık personelinin eğitimi ve bu personelle çalışabilme deneyimini yeterli düzeyde anlayabilmeleri, gerekmektedir.\n(4) Ebelik eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-2 sayılı cetvelde belirtilen teorik ve teknik eğitime ilişkin derslerin verilmesi ve uygun gözetim ve denetim altında pratik ve klinik eğitim yapılması zorunludur.\n(5) Pratik ve klinik eğitim uygun gözetim ve denetim altında verilmelidir. Bu eğitimde bir öğrencinin;\na) En az 100 doğum öncesi muayeneyi de içerecek şekilde gebe kadınlara danışmanlık yapması,\nb) En az 40 gebe kadının gebelik takibini ve bakımını yapması,\nc) En az 40 doğumu kendisinin yapması (Doğum yapan kadın sayısı eksikliği nedeniyle bu sayıya ulaşılamıyorsa, bu sayı öğrencinin 20 tane daha doğuma yardım etmesi koşulu ile 30’a indirilebilir.),\nç) Makat doğuma aktif olarak katılması (Makat doğum mümkün olmadığı takdirde simülasyon yapılarak çalışılmalıdır.),\nd) Epizyotomi uygulaması ve dikiş ile başlaması (Bu, teorik bilgi verme ve klinik pratiği içerir. Dikiş pratiği, epizyotomi sonrası veya basit perianal yırtılmalara dikiş atılmasını içerir. Gerekirse bu durum simülasyon şeklinde yapılabilir.),\ne) Gebelik, doğum ya da doğum sonrası dönemde risk altında olan 40 kadını izlemesi ve bakım yapması,\nf) En az 100 lohusayı ve sağlıklı yeni doğan bebeği izlemesi ve bakımını yapması (muayene dahil),\ng) Özel bakım gerektiren, prematüre, postmatüre, düşük doğum ağırlıklı veya hasta bebekler dahil olmak üzere; yeni doğan bebek gözlemini ve bakımını yapması,\nh) Jinekolojik ve obstetrik patolojisi olan kadınların bakımını yapması,\nı) Tıbbi ve cerrahi bakımın içinde yer alması (Bu, teorik eğitim ve klinik uygulamayı içermelidir.), gerekmektedir.\n(6) Teorik ve teknik eğitim ile klinik eğitim, Ek-2 sayılı cetvelde listelenen bilgi ile pratik ve klinik deneyimin yeterli düzeyde verilebilmesini sağlayacak şekilde dengeli ve koordineli olmalıdır.\n(7) Klinik eğitimi, hastane bölümlerinde ve yetkili merciler tarafından onaylanmış diğer sağlık hizmetleri birimlerinde gözetim altında verilen hizmet içi eğitim şeklinde olmalıdır. Bu eğitimin parçası olarak öğrenci ebeler, klinik eğitimlerine katkı sağlamak üzere hastane bölümlerinin faaliyetlerine katılmalıdırlar. Öğrencilere, ebelik faaliyetleri ile ilgili sorumlulukları öğretilmelidir.\n(8) (Ek:RG-31/12/2009-27449) Ebelerin resmi yeterlilik belgelerinin tanınması için aşağıdaki kriterlerden birini karşılaması gerekir.\na) Resmi yeterlilik belgesine sahip genel bakımdan sorumlu hemşireler için en az 2 yıl veya 3600 saatlik tam gün süreli eğitim,\nb) Resmi yeterlilik belgesine sahip genel bakımdan sorumlu hemşireler için 18 ay veya 3000 saatlik eğitim ve yetkili kurum tarafından düzenlenen, bir yıl meslekî uygulama yapıldığını gösteren sertifikaya sahip olmak. Bu sertifika, ebe olarak resmî yeterlilik belgesi alındıktan sonra tekabül eden sürede bir hastanede veya bu amaçla kurulmuş bir tıbbî bakım kuruluşunda bir ebe olarak tüm faaliyetlerin yeterli bir şekilde icra edildiğini gösterir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-31/12/2009-27449) Ebelik eğitimine kabul edilebilmek için aşağıdaki şartlardan birine sahip olmak gerekir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Asgari lise mezunu olmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Genel bakımdan sorumlu hemşirelerin resmi yeterlilik belgesine sahip olmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-31/12/2009-27449) Ebelik eğitimi, lise mezunları için tam gün esasına dayalı en az 4 yıl süreli teorik ve pratik eğitimden oluşur, resmi yeterlilik belgesine sahip genel bakımdan sorumlu hemşireler için 18 aylık veya 3000 saatlik eğitimden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ebelik eğitimi sonunda mezun olan ebelerin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Özellikle kadın hastalıkları ve doğum olmak üzere, ebelik faaliyetlerinin dayandığı bilimler hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Meslek etiği ve meslekle ilgili yasal mevzuat hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yeni doğan ve kadın doğum alanında, biyolojik fonksiyonlar, anatomi ve fizyoloji konularında detaylı bilgiye sahip olmaları ve sağlık ile fiziksel ve sosyal çevre arasındaki ilişkiyi ve sağlıklı bireyin davranışını yeterli düzeyde anlayabilmeleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Ebelik ve kadın doğum konularında nitelikli personelin denetimi ve gözetiminde onaylanmış kurumlarda yeterli bir klinik deneyiminden geçmiş olmaları,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Sağlık personelinin eğitimi ve bu personelle çalışabilme deneyimini yeterli düzeyde anlayabilmeleri, gerekmektedir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ebelik eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-2 sayılı cetvelde belirtilen teorik ve teknik eğitime ilişkin derslerin verilmesi ve uygun gözetim ve denetim altında pratik ve klinik eğitim yapılması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Pratik ve klinik eğitim uygun gözetim ve denetim altında verilmelidir. Bu eğitimde bir öğrencinin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "En az 100 doğum öncesi muayeneyi de içerecek şekilde gebe kadınlara danışmanlık yapması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "En az 40 gebe kadının gebelik takibini ve bakımını yapması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "En az 40 doğumu kendisinin yapması (Doğum yapan kadın sayısı eksikliği nedeniyle bu sayıya ulaşılamıyorsa, bu sayı öğrencinin 20 tane daha doğuma yardım etmesi koşulu ile 30’a indirilebilir.),"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Makat doğuma aktif olarak katılması (Makat doğum mümkün olmadığı takdirde simülasyon yapılarak çalışılmalıdır.),"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Epizyotomi uygulaması ve dikiş ile başlaması (Bu, teorik bilgi verme ve klinik pratiği içerir. Dikiş pratiği, epizyotomi sonrası veya basit perianal yırtılmalara dikiş atılmasını içerir. Gerekirse bu durum simülasyon şeklinde yapılabilir.),"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Gebelik, doğum ya da doğum sonrası dönemde risk altında olan 40 kadını izlemesi ve bakım yapması,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "En az 100 lohusayı ve sağlıklı yeni doğan bebeği izlemesi ve bakımını yapması (muayene dahil),"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Özel bakım gerektiren, prematüre, postmatüre, düşük doğum ağırlıklı veya hasta bebekler dahil olmak üzere; yeni doğan bebek gözlemini ve bakımını yapması,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Jinekolojik ve obstetrik patolojisi olan kadınların bakımını yapması,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Tıbbi ve cerrahi bakımın içinde yer alması (Bu, teorik eğitim ve klinik uygulamayı içermelidir.), gerekmektedir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Teorik ve teknik eğitim ile klinik eğitim, Ek-2 sayılı cetvelde listelenen bilgi ile pratik ve klinik deneyimin yeterli düzeyde verilebilmesini sağlayacak şekilde dengeli ve koordineli olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Klinik eğitimi, hastane bölümlerinde ve yetkili merciler tarafından onaylanmış diğer sağlık hizmetleri birimlerinde gözetim altında verilen hizmet içi eğitim şeklinde olmalıdır. Bu eğitimin parçası olarak öğrenci ebeler, klinik eğitimlerine katkı sağlamak üzere hastane bölümlerinin faaliyetlerine katılmalıdırlar. Öğrencilere, ebelik faaliyetleri ile ilgili sorumlulukları öğretilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "(Ek:RG-31/12/2009-27449) Ebelerin resmi yeterlilik belgelerinin tanınması için aşağıdaki kriterlerden birini karşılaması gerekir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Resmi yeterlilik belgesine sahip genel bakımdan sorumlu hemşireler için en az 2 yıl veya 3600 saatlik tam gün süreli eğitim,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Resmi yeterlilik belgesine sahip genel bakımdan sorumlu hemşireler için 18 ay veya 3000 saatlik eğitim ve yetkili kurum tarafından düzenlenen, bir yıl meslekî uygulama yapıldığını gösteren sertifikaya sahip olmak. Bu sertifika, ebe olarak resmî yeterlilik belgesi alındıktan sonra tekabül eden sürede bir hastanede veya bu amaçla kurulmuş bir tıbbî bakım kuruluşunda bir ebe olarak tüm faaliyetlerin yeterli bir şekilde icra edildiğini gösterir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m6",
+   "bolum": "İKİNCİ BÖLÜM - Mesleklere İlişkin Gerekli Koşullar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Diş hekimliği",
+   "tam_metin": "(1) Temel diş hekimliği eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.\n(2) Temel diş hekimliği eğitimi bir üniversitede tam gün üzerinden en az beş yıllık teorik ve pratik eğitimden oluşur.\n(3) Temel diş hekimliği eğitimi sonunda mezun olan diş hekimlerinin;\na) Diş Hekimliğinin dayandığı bilimler hakkında yeterli bilgiye sahip olmaları, biyolojik fonksiyonların ölçülmesi, bilimsel olarak kanıtlanmış verilerin değerlendirilmesi ve data analizi prensipleri dahil olmak üzere bilimsel yöntemleri yeterli düzeyde anlayabilmeleri,\nb) Sağlıklı ve hasta bireyin yapısı, fizyolojik fonksiyonları ve davranışı ile doğal ve sosyal çevrenin sağlıklı birey üzerindeki etkisi hakkında, diş hekimliğini ilgilendirdiği ölçüde, yeterli bilgiye sahip olmaları,\nc) Sağlıklı ve hastalıklı diş, ağız, çene ve komşu dokuların yapı ve fonksiyonları hakkında yeterli bilgiye sahip olmaları ve bunların hastanın genel sağlık durumu ve fiziksel ve sosyal refahı ile ilişkisini yeterli düzeyde anlayabilmeleri,\nç) Diş, ağız, çene ve komşu dokulara ait lezyon, hastalık ve anomalilerin teşhis, tedavi ve koruyucu diş hekimliği uygulamaları ile ilgili bilimsel yöntem ve uygulamalı disiplinler hakkında yeterli bilgiye sahip olmaları,\nd) Yetkililer gözetiminde diş, ağız, çene ve çevre dokularla ilgili hastalık ve anomalilerin teşhis, tedavi ve koruyuculuğunu içeren tüm aktivitelerin yürütebileceği düzeyde gerekli becerilerin verileceği uygun klinik eğitimi ile deneyim sahibi olmaları, gerekmektedir.\n(4) Diş Hekimliği eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-3 sayılı cetvelde belirtilen derslerin bulunması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Temel diş hekimliği eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Temel diş hekimliği eğitimi bir üniversitede tam gün üzerinden en az beş yıllık teorik ve pratik eğitimden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Temel diş hekimliği eğitimi sonunda mezun olan diş hekimlerinin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Diş Hekimliğinin dayandığı bilimler hakkında yeterli bilgiye sahip olmaları, biyolojik fonksiyonların ölçülmesi, bilimsel olarak kanıtlanmış verilerin değerlendirilmesi ve data analizi prensipleri dahil olmak üzere bilimsel yöntemleri yeterli düzeyde anlayabilmeleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sağlıklı ve hasta bireyin yapısı, fizyolojik fonksiyonları ve davranışı ile doğal ve sosyal çevrenin sağlıklı birey üzerindeki etkisi hakkında, diş hekimliğini ilgilendirdiği ölçüde, yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sağlıklı ve hastalıklı diş, ağız, çene ve komşu dokuların yapı ve fonksiyonları hakkında yeterli bilgiye sahip olmaları ve bunların hastanın genel sağlık durumu ve fiziksel ve sosyal refahı ile ilişkisini yeterli düzeyde anlayabilmeleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Diş, ağız, çene ve komşu dokulara ait lezyon, hastalık ve anomalilerin teşhis, tedavi ve koruyucu diş hekimliği uygulamaları ile ilgili bilimsel yöntem ve uygulamalı disiplinler hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yetkililer gözetiminde diş, ağız, çene ve çevre dokularla ilgili hastalık ve anomalilerin teşhis, tedavi ve koruyuculuğunu içeren tüm aktivitelerin yürütebileceği düzeyde gerekli becerilerin verileceği uygun klinik eğitimi ile deneyim sahibi olmaları, gerekmektedir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Diş Hekimliği eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-3 sayılı cetvelde belirtilen derslerin bulunması zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m7",
+   "bolum": "İKİNCİ BÖLÜM - Mesleklere İlişkin Gerekli Koşullar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Veteriner hekimlik",
+   "tam_metin": "(1) Veteriner hekimlik eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.\n(2) Veteriner hekimlik eğitimi bir üniversitede tam gün üzerinden en az beş yıllık eğitimden oluşur.\n(3) Veteriner Hekimliği eğitimi sonunda mezun olan veterinerlerin;\na) Veteriner Hekimliğin esas aldığı temel bilimler konusunda yeterli bilgiye sahip olmaları,\nb) Sağlıklı hayvanların yapısı ve fonksiyonları, hayvan yetiştiriciliği, üremesi ve sağlığı, hayvan besleme ve hayvan yemlerinin üretim ve muhafaza teknolojisi konusunda yeterli bilgiye sahip olmaları,\nc) Hayvan davranışları ve korunmalarına ilişkin yeterli bilgiye sahip olmaları,\nç) Hayvanlarda veya hayvan sürülerinde görülen hastalıkların nedenleri, yapısı, seyri, etkileri, teşhisleri ve tedavileri konusunda ve hayvanlardan insanlara ve insanlardan hayvanlara bulaşan hastalıklar ile ilgili yeterli bilgiye sahip olmaları,\nd) Koruyucu hekimlik konusunda yeterli bilgiye sahip olmaları,\ne) İnsan tüketimi için üretilen hayvansal gıdaların ve/veya bileşiminde hayvansal ürün bulunan gıdaların çiftlikten sofraya üretim, imalat, tüketime sunuluş ve satışlarında yeterli hijyen ve teknoloji bilgisine sahip olmaları,\nf) Yukarıda bahsi geçen konular ile ilgili hazırlanmış her türlü hukuki düzenleme hakkında yeterli bilgiye sahip olmaları,\ng) Uygun bir danışman nezaretinde yeterli klinik ve pratik tecrübe edinmeleri, gerekmektedir.\n(4) Veteriner Hekimlik eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-4 sayılı cetvelde belirtilen derslerin bulunması zorunludur.\n(5) Veteriner Hekimlik alanındaki uygulama eğitimi tam zamanlı olarak, yetkili kişilerin denetiminde ve 5 yıllık veteriner hekimlik eğitimi içerisinde 6 ayı geçmeyecek şekilde yapılmalıdır. Çeşitli konu grupları arasındaki teorik ve pratik eğitim dağılımı, veteriner hekimin kazanmış olduğu bilgi ve deneyimi mesleğinin icrasında kullanabilmesini sağlayacak şekilde dengelenir ve koordine edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Veteriner hekimlik eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Veteriner hekimlik eğitimi bir üniversitede tam gün üzerinden en az beş yıllık eğitimden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Veteriner Hekimliği eğitimi sonunda mezun olan veterinerlerin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Veteriner Hekimliğin esas aldığı temel bilimler konusunda yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sağlıklı hayvanların yapısı ve fonksiyonları, hayvan yetiştiriciliği, üremesi ve sağlığı, hayvan besleme ve hayvan yemlerinin üretim ve muhafaza teknolojisi konusunda yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hayvan davranışları ve korunmalarına ilişkin yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Hayvanlarda veya hayvan sürülerinde görülen hastalıkların nedenleri, yapısı, seyri, etkileri, teşhisleri ve tedavileri konusunda ve hayvanlardan insanlara ve insanlardan hayvanlara bulaşan hastalıklar ile ilgili yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Koruyucu hekimlik konusunda yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İnsan tüketimi için üretilen hayvansal gıdaların ve/veya bileşiminde hayvansal ürün bulunan gıdaların çiftlikten sofraya üretim, imalat, tüketime sunuluş ve satışlarında yeterli hijyen ve teknoloji bilgisine sahip olmaları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yukarıda bahsi geçen konular ile ilgili hazırlanmış her türlü hukuki düzenleme hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Uygun bir danışman nezaretinde yeterli klinik ve pratik tecrübe edinmeleri, gerekmektedir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Veteriner Hekimlik eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-4 sayılı cetvelde belirtilen derslerin bulunması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Veteriner Hekimlik alanındaki uygulama eğitimi tam zamanlı olarak, yetkili kişilerin denetiminde ve 5 yıllık veteriner hekimlik eğitimi içerisinde 6 ayı geçmeyecek şekilde yapılmalıdır. Çeşitli konu grupları arasındaki teorik ve pratik eğitim dağılımı, veteriner hekimin kazanmış olduğu bilgi ve deneyimi mesleğinin icrasında kullanabilmesini sağlayacak şekilde dengelenir ve koordine edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m8",
+   "bolum": "İKİNCİ BÖLÜM - Mesleklere İlişkin Gerekli Koşullar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Eczacılık",
+   "tam_metin": "(1) Eczacılık eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.\n(2) (Değişik:RG-31/12/2009-27449) Eczacılık eğitimi bir üniversitede tam gün üzerinden en az beş yıllık eğitimden oluşur. En az beş yıllık eğitimi gösteren eczacılık resmi eğitim belgesinin alınabilmesi için;\na) Tam gün üzerinden en az dört yıllık teorik ve pratik eğitimin\nb) (Değişik:RG-25/5/2018-30431) Kamuya açık bir eczanede ya da hastanede bir eczacının denetiminde, ilaç üretim tesisi, tıbbi malzeme üretim tesisi, kozmetik imalathanesi ve/veya bu üretim alanlarıyla ilgili AR-GE merkezlerinde asgari 6 ay olan zorunlu stajın tamamlanması gerekir.\n(3) (Değişik:RG-31/12/2009-27449) Eczacılık eğitimi sonunda mezun olan eczacıların;\na) İlaçlar ve ilaçların üretiminde kullanılan maddeler hakkında yeterli bilgiye sahip olmaları,\nb) Farmasötik teknoloji ile ilaç ve tıbbi ürünlerin fiziksel, kimyasal, biyolojik ve mikrobiyolojik analizleri hakkında yeterli bilgiye sahip olmaları,\nc) İlaç ve tıbbi ürünlerin metabolizması ve etkileri, toksik maddelerin etkisi ve ilaç ve tıbbi ürünlerin kullanımı hakkında yeterli bilgiye sahip olmaları,\nç) İlaç ve tıbbi ürünler hakkında gereken bilgileri verebilmek için bilimsel verileri değerlendirebilecek yeterli bilgiye sahip olmaları,\nd) Eczacılık uygulamaları ile ilgili yeterli hukuki ve diğer gerekli bilgiye sahip olmaları gerekmektedir.\n(4) Eczacılık eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-5 sayılı cetvelde belirtilen derslerin bulunması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Eczacılık eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-31/12/2009-27449) Eczacılık eğitimi bir üniversitede tam gün üzerinden en az beş yıllık eğitimden oluşur. En az beş yıllık eğitimi gösteren eczacılık resmi eğitim belgesinin alınabilmesi için;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tam gün üzerinden en az dört yıllık teorik ve pratik eğitimin"
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik:RG-25/5/2018-30431) Kamuya açık bir eczanede ya da hastanede bir eczacının denetiminde, ilaç üretim tesisi, tıbbi malzeme üretim tesisi, kozmetik imalathanesi ve/veya bu üretim alanlarıyla ilgili AR-GE merkezlerinde asgari 6 ay olan zorunlu stajın tamamlanması gerekir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik:RG-31/12/2009-27449) Eczacılık eğitimi sonunda mezun olan eczacıların;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlaçlar ve ilaçların üretiminde kullanılan maddeler hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Farmasötik teknoloji ile ilaç ve tıbbi ürünlerin fiziksel, kimyasal, biyolojik ve mikrobiyolojik analizleri hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlaç ve tıbbi ürünlerin metabolizması ve etkileri, toksik maddelerin etkisi ve ilaç ve tıbbi ürünlerin kullanımı hakkında yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlaç ve tıbbi ürünler hakkında gereken bilgileri verebilmek için bilimsel verileri değerlendirebilecek yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Eczacılık uygulamaları ile ilgili yeterli hukuki ve diğer gerekli bilgiye sahip olmaları gerekmektedir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Eczacılık eğitimindeki asgari eğitim koşullarının sağlanabilmesi için, bu alanda yürütülen yükseköğretim programlarımızın eğitim müfredatlarında Ek-5 sayılı cetvelde belirtilen derslerin bulunması zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m9",
+   "bolum": "İKİNCİ BÖLÜM - Mesleklere İlişkin Gerekli Koşullar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Mimarlık",
+   "tam_metin": "(1) Mimarlık eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.\n(2) Mimarlık eğitimi, üniversitede tam gün üzerinden verilen asgari dört yıllık bir eğitimi kapsar.\n(3) Mimarlık eğitimi sonunda mezun olan mimarların;\na) Hem estetik, hem de teknik koşulları sağlayacak mimari tasarımlar yaratabilme becerisine sahip olmaları,\nb) Mimarlık tarihi ve teorileri, mimarlıkla ilgili sanat, teknolojiler ve beşeri bilimler hakkında yeterli düzeyde bilgiye sahip olmaları,\nc) Mimari tasarımın kalitesini etkilemesi açısından güzel sanatlar bilgisine sahip olmaları,\nç) Kentsel planlama ve tasarım hakkında yeterli bilgi ve planlama süreci ile ilgili becerilere sahip olmaları,\nd) İnsanlar ve binalar ile binalar ve çevre arasındaki ilişkiyi; binalar, binalar arasındaki alanların ve ölçeklerin insanların ihtiyaçları ile ilişkilendirilmesi gerektiğini anlayabilmeleri,\ne) Mimarlık mesleğini, mimarın toplum içerisindeki rolünü anlayabilmeleri ve toplumsal faktörleri dikkate alan özet bilgiler hazırlayabilmeleri,\nf) Bir proje tasarısı için özet bilgi hazırlayabilmeleri ve araştırma metotlarını anlayabilmeleri,\ng) Bina tasarımı ile ilgili yapısal tasarım, inşaata ait ve mühendislik ile ilgili problemleri anlayabilmeleri,\nh) Binaların içlerini iklim koşullarına göre koruyabilme ve konforunu sağlayabilmek üzere binaların fiziksel sorunları, teknolojiler ve işlevleri konusunda yeterli bilgiye sahip olmaları,\nı) Masraf kalemleri ve bina mevzuatı kısıtlamaları içerisinde binayı kullananların ihtiyaçlarını karşılayacak yeterli düzeyde tasarım becerisine sahip olmaları,\ni) Planlama kavramlarını binaya ve çizimleri tüm planlamaya dönüştürebilmek için gerekli endüstri, organizasyon, tüzük ve usullere hakim olmaları, gerekmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mimarlık eğitimine kabul edilebilmek için asgari lise mezunu olmak gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mimarlık eğitimi, üniversitede tam gün üzerinden verilen asgari dört yıllık bir eğitimi kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mimarlık eğitimi sonunda mezun olan mimarların;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hem estetik, hem de teknik koşulları sağlayacak mimari tasarımlar yaratabilme becerisine sahip olmaları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mimarlık tarihi ve teorileri, mimarlıkla ilgili sanat, teknolojiler ve beşeri bilimler hakkında yeterli düzeyde bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mimari tasarımın kalitesini etkilemesi açısından güzel sanatlar bilgisine sahip olmaları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kentsel planlama ve tasarım hakkında yeterli bilgi ve planlama süreci ile ilgili becerilere sahip olmaları,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İnsanlar ve binalar ile binalar ve çevre arasındaki ilişkiyi; binalar, binalar arasındaki alanların ve ölçeklerin insanların ihtiyaçları ile ilişkilendirilmesi gerektiğini anlayabilmeleri,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Mimarlık mesleğini, mimarın toplum içerisindeki rolünü anlayabilmeleri ve toplumsal faktörleri dikkate alan özet bilgiler hazırlayabilmeleri,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bir proje tasarısı için özet bilgi hazırlayabilmeleri ve araştırma metotlarını anlayabilmeleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bina tasarımı ile ilgili yapısal tasarım, inşaata ait ve mühendislik ile ilgili problemleri anlayabilmeleri,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Binaların içlerini iklim koşullarına göre koruyabilme ve konforunu sağlayabilmek üzere binaların fiziksel sorunları, teknolojiler ve işlevleri konusunda yeterli bilgiye sahip olmaları,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Masraf kalemleri ve bina mevzuatı kısıtlamaları içerisinde binayı kullananların ihtiyaçlarını karşılayacak yeterli düzeyde tasarım becerisine sahip olmaları,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Planlama kavramlarını binaya ve çizimleri tüm planlamaya dönüştürebilmek için gerekli endüstri, organizasyon, tüzük ve usullere hakim olmaları, gerekmektedir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik 2007-2008 eğitim-öğretim yılı başından geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik 2007-2008 eğitim-öğretim yılı başından geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_saglik_ve_mimarlik_programlari_asgari_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Yükseköğretim Kurulu yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Yükseköğretim Kurulu yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

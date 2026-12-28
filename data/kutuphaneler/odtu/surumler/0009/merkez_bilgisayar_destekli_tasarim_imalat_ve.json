@@ -1,0 +1,355 @@
+{
+ "mevzuat_id": "mevzuat:merkez_bilgisayar_destekli_tasarim_imalat_ve",
+ "ad": "ODTÜ Bilgisayar Destekli Tasarım, İmalat ve Robotik Araştırma ve Uygulama Merkezi Yönetmeliği",
+ "kisa_ad": "Bilgisayar Destekli Tasarım, İmalat ve Robotik Araştırma ve…",
+ "madde_prefix": "merkez_bilgisayar_destekli_tasarim_imalat_ve",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "1992-03-27",
+ "kaynak_dosya": "005 BİLGİSAYAR DESTEKLİ TASARIM, İMALAT VE ROBOTİK ARAŞTIRMA VE UYGULAMA MERKEZİ YÖNETMELİĞİ (RG 27.03.1992).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Tanım",
+   "tam_metin": "(1) Bu Yönetmelikle 2547 sayılı Kanunun 2880 sayılı Kanunla değişik 3/j maddesindeki tanıma dayanılarak “ Orta Doğu Teknik Üniversitesi-Bilgisayar Destekli Tasarım, İmalat ve Robotik Araştırma ve Uygulama Merkezi” (ODTÜ-BİLTİR Merkezi-METU CAD/CAM/ROBOTICS Center) kurulmuştur. Bu Yönetmelikte Orta Doğu Teknik Üniversitesi “ODTÜ”, Bilgisayar Destekli Tasarım, İmalat Robotik Araştırma ve Uygulama Merkezi “Merkez” olarak anılacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikle 2547 sayılı Kanunun 2880 sayılı Kanunla değişik 3/j maddesindeki tanıma dayanılarak “ Orta Doğu Teknik Üniversitesi-Bilgisayar Destekli Tasarım, İmalat ve Robotik Araştırma ve Uygulama Merkezi” (ODTÜ-BİLTİR Merkezi-METU CAD/CAM/ROBOTICS Center) kurulmuştur. Bu Yönetmelikte Orta Doğu Teknik Üniversitesi “ODTÜ”, Bilgisayar Destekli Tasarım, İmalat Robotik Araştırma ve Uygulama Merkezi “Merkez” olarak anılacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Merkezin amacı:\n(2) Bilgisayar destekli tasarım-imalat, robotik, esnek imalat sistemleri ve bilgisayarla bütünleşik (tümleşik) imalat konularında;\na) Bilimsel ve teknolojik araştırma yapmak ve yaptırmak,\nb) Uluslararası teknolojik ve endüstriyel gelişmeleri izlemek ve ülkemize aktarmak,\nc) Mevcut teknolojileri geliştirici, özgün bilimsel araştırma ortamı oluşturarak yaratıcılığı özendirmek,\nd) Kamu ve özel sektörde görev alan elemanları eğitmek,\ne) Amacına uygun konularda (SEM) ve diğer birimlerle işbirliği yapmaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amacı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilgisayar destekli tasarım-imalat, robotik, esnek imalat sistemleri ve bilgisayarla bütünleşik (tümleşik) imalat konularında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bilimsel ve teknolojik araştırma yapmak ve yaptırmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Uluslararası teknolojik ve endüstriyel gelişmeleri izlemek ve ülkemize aktarmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mevcut teknolojileri geliştirici, özgün bilimsel araştırma ortamı oluşturarak yaratıcılığı özendirmek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kamu ve özel sektörde görev alan elemanları eğitmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Amacına uygun konularda (SEM) ve diğer birimlerle işbirliği yapmaktır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Çalışma Alanı",
+   "tam_metin": "(1) Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yürütür.\na) Araştırma, inceleme, geliştirme ve uygulama projesi yapmak, yaptırmak, bu konulardaki çalışmalara katılmak ve çalışmaları desteklemek,\nb) ODTÜ’de yapılan yüksek lisans, doktora tez çalışmaları ve diğer bilimsel araştırmalarda araştırmacıların merkezin olanaklarından yararlanmasını sağlamak,\nc) (SEM) ile işbirliği içinde eğitim ve öğretim programları düzenlemek,\nd) Bilimsel ve teknik çalışmalar çerçevesinde kongre, konferans ve bilimsel toplantılar düzenlemek ve yayın yapmak,\ne) Ulusal ve uluslararası kuruluşlarla işbirliği yapmak,\nf) Üniversitece verilecek diğer görevleri yapmak,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yürütür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırma, inceleme, geliştirme ve uygulama projesi yapmak, yaptırmak, bu konulardaki çalışmalara katılmak ve çalışmaları desteklemek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ’de yapılan yüksek lisans, doktora tez çalışmaları ve diğer bilimsel araştırmalarda araştırmacıların merkezin olanaklarından yararlanmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "(SEM) ile işbirliği içinde eğitim ve öğretim programları düzenlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bilimsel ve teknik çalışmalar çerçevesinde kongre, konferans ve bilimsel toplantılar düzenlemek ve yayın yapmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ulusal ve uluslararası kuruluşlarla işbirliği yapmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversitece verilecek diğer görevleri yapmak,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Örgütlenme ve Yönetim",
+   "tam_metin": "(1) ODTÜ- Bilgisayar Destekli Tasarım, İmalat ve Robotik Araştırma ve Uygulama Merkezi’nin organları şunlardır:\na) Başkan\nb) Yönetim Kurulu\nc) Danışma Kurulu\nd) Merkez Birimleri\ne) Proje Grupları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ- Bilgisayar Destekli Tasarım, İmalat ve Robotik Araştırma ve Uygulama Merkezi’nin organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başkan"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez Birimleri"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Proje Grupları"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başkan",
+   "tam_metin": "(1) (Değişik:RG-26/6/2023-32233) Başkan; Merkezin faaliyet alanı ile ilgili konularda çalışma yapan ve Mühendislik Fakültesi Dekanı tarafından önerilen beş öğretim elemanı arasından Rektör tarafından üç yıl için görevlendirilir. Başkan aynı zamanda Yönetim Kurulu üyesidir. Görev süresi sona eren Başkan tekrar görevlendirilebilir.\n(2) Başkanın önerisi üzerine Üniversite öğretim elemanları arasından en fazla iki kişi Rektör tarafından Başkan Yardımcısı olarak görevlendirilir. Başkanın görevi sona erdiğinde Başkan Yardımcılarının görevi de sona erer. Başkan, görevi başında olmadığı durumlarda Başkan Yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Başkan görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-26/6/2023-32233) Başkan; Merkezin faaliyet alanı ile ilgili konularda çalışma yapan ve Mühendislik Fakültesi Dekanı tarafından önerilen beş öğretim elemanı arasından Rektör tarafından üç yıl için görevlendirilir. Başkan aynı zamanda Yönetim Kurulu üyesidir. Görev süresi sona eren Başkan tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başkanın önerisi üzerine Üniversite öğretim elemanları arasından en fazla iki kişi Rektör tarafından Başkan Yardımcısı olarak görevlendirilir. Başkanın görevi sona erdiğinde Başkan Yardımcılarının görevi de sona erer. Başkan, görevi başında olmadığı durumlarda Başkan Yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Başkan görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Başkanın Görevleri",
+   "tam_metin": "(1) Başkanın görevleri şunlardır:\na) Yönetim ve Danışma Kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek,\nb) Merkeze bağlı Merkez Birimlerinin, Proje Gruplarının ve İdari Personelin düzenli ve etkin çalışmasını sağlamak,\nc) Merkezin yıllık çalışma raporunu, bir sonraki yılın çalışma programı taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başkanın görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim ve Danışma Kurullarını toplantıya çağırmak ve bu kurullara başkanlık etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkeze bağlı Merkez Birimlerinin, Proje Gruplarının ve İdari Personelin düzenli ve etkin çalışmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin yıllık çalışma raporunu, bir sonraki yılın çalışma programı taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) (Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Başkan ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan ve Mühendislik Fakültesi Dekanı tarafından önerilen on iki öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.\n(2) Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Başkan ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan ve Mühendislik Fakültesi Dekanı tarafından önerilen on iki öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yönetim Kurulunun Görevleri",
+   "tam_metin": "(1) Yönetim Kurulu, Başkanın çağrısı üzerine en az ayda bir defa toplanarak aşağıdaki görevleri yürütmekle yükümlüdür.\na) Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,\nb) Proje Gruplarının kuruluş ve çalışma ilkelerini belirleyen yönergeler hazırlamak,\nc) ODTÜ’de Fakülte bölümleri arasında işbirliğini gerektiren çalışmaların yürütülmesini sağlamak amacıyla protokoller düzenlemek,\nd) Başkanın hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kuruluna sunmak,\ne) Başkanın ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,\nf) Yurtiçi ve yurtdışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak,\ng) Başkan tarafından hazırlanan bütçe önerisini incelemek ve onaylamak,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu, Başkanın çağrısı üzerine en az ayda bir defa toplanarak aşağıdaki görevleri yürütmekle yükümlüdür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Proje Gruplarının kuruluş ve çalışma ilkelerini belirleyen yönergeler hazırlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ’de Fakülte bölümleri arasında işbirliğini gerektiren çalışmaların yürütülmesini sağlamak amacıyla protokoller düzenlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Başkanın hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kuruluna sunmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Başkanın ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtiçi ve yurtdışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Başkan tarafından hazırlanan bütçe önerisini incelemek ve onaylamak,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Danışma Kurulu ve Görevleri",
+   "tam_metin": "(1) Danışma Kurulu, Yönetim Kurulunca önerilen ve Rektör tarafından davet edilen\na) Sanayi ve Ticaret Bakanlığından bir,\nb) Devlet Planlama Teşkilatından bir,\nc) TÜBİTAK’tan bir,\nd) İlgili kamu ve özel kuruluşlardan, meslek odalarından ve birliklerden birer, olmak üzere en çok 10 temsilciden oluşur.\n(2) Danışma Kurulu üyelerinin görev süresi iki yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Yönetim Kurulunca önerilen ve Rektör tarafından davet edilen",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sanayi ve Ticaret Bakanlığından bir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Devlet Planlama Teşkilatından bir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "TÜBİTAK’tan bir,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İlgili kamu ve özel kuruluşlardan, meslek odalarından ve birliklerden birer, olmak üzere en çok 10 temsilciden oluşur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Danışma Kurulu üyelerinin görev süresi iki yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Merkez Birimleri",
+   "tam_metin": "(1) Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkanın önerisi ve Yönetim Kurulu kararıyla tasarım, imalat ve robotik alanlarında araştırma ve uygulama merkez birimleri kurulabilir. Merkez birimlerinin kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütme Merkez birimlerinde görevlendirilecek her türlü personelin görevlendirilmeleri veya atanmaları Merkez Başkanı’nın önerisi ve Rektör’ün onayı ile yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkanın önerisi ve Yönetim Kurulu kararıyla tasarım, imalat ve robotik alanlarında araştırma ve uygulama merkez birimleri kurulabilir. Merkez birimlerinin kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütme Merkez birimlerinde görevlendirilecek her türlü personelin görevlendirilmeleri veya atanmaları Merkez Başkanı’nın önerisi ve Rektör’ün onayı ile yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Proje Grupları",
+   "tam_metin": "(1) Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkanının önerisi ve Yönetim Kurulu kararıyla tasarım, imalat ve robotik alanlarında proje grupları kurulabilir. Proje gruplarının kuruluş ve çalışmaları Yönetim Kurulu’nca hazırlanan yönergeler uyarınca yürütülür. Proje gruplarında görevlendirilecek her türlü personelin görevlendirilmeleri veya atanmaları Merkez Başkanı’nın önerisi ve Rektör’ün onayı ile yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkanının önerisi ve Yönetim Kurulu kararıyla tasarım, imalat ve robotik alanlarında proje grupları kurulabilir. Proje gruplarının kuruluş ve çalışmaları Yönetim Kurulu’nca hazırlanan yönergeler uyarınca yürütülür. Proje gruplarında görevlendirilecek her türlü personelin görevlendirilmeleri veya atanmaları Merkez Başkanı’nın önerisi ve Rektör’ün onayı ile yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "İta Amiri",
+   "tam_metin": "(1) Merkezin ita amiri Rektördür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin ita amiri Rektördür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_bilgisayar_destekli_tasarim_imalat_ve_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

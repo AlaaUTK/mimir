@@ -1,0 +1,135 @@
+{
+ "mevzuat_id": "mevzuat:odtu_ibe_laboratuvari_kullanim_yonetmeligi",
+ "ad": "ODTÜ İBE Laboratuvarı Kullanım Yönetmeliği",
+ "kisa_ad": "İBE Laboratuvarı Kullanım Yönetmeliği",
+ "madde_prefix": "odtu_ibe_laboratuvari_kullanim_yonetmeligi",
+ "norm_turu": "Kurallar",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "128 İBE Laboratuvarı Kullanım Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_ibe_laboratuvari_kullanim_yonetmeligi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "İNSAN BİLGİSAYAR ETKİLEŞİMİ ARAŞTIRMA VE UYGULAMA LABORATUVARI KULLANIM",
+   "tam_metin": "(1) İNSAN BİLGİSAYAR ETKİLEŞİMİ ARAŞTIRMA VE UYGULAMA LABORATUVARI KULLANIM YÖNETMELİĞİ Tanım: İnsan Bilgisayar Etkileşimi Araştırma ve Uygulama Laboratuvarı, etkileşimli teknolojilerin (web siteleri ve diğer bilgisayar yazılımları gibi) tasarımı, uygulanması ve değerlendirilmesi için geliştirilmiş , test ve kontrol odasından oluşan bir laboratuvar ortamıdır. Test sırasında kullanıcının görüntüsünü, ekranının görüntüsünü ve göz hareketlerini kaydetme imkanı sağlayarak elde edilen bu verilerle programın kullanılabilirliği hakkında bilgi sahibi olmak mümkün olmaktadır.\n(2) Yer: İnsan Bilgisayar Etkileşimi Araştırma ve Uygulama Laboratuvarı, Bilgi İşlem Dairesi Başkanlığı 1.\n(3) Kat (Oda no : 109-110) İşletim: Bilgi İşlem Daire Başkanlığı'na bağlı olup İnsan Bilgisayar Etkileşimi Laboratuvarı Yönetimi tarafından işletilmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İNSAN BİLGİSAYAR ETKİLEŞİMİ ARAŞTIRMA VE UYGULAMA LABORATUVARI KULLANIM YÖNETMELİĞİ Tanım: İnsan Bilgisayar Etkileşimi Araştırma ve Uygulama Laboratuvarı, etkileşimli teknolojilerin (web siteleri ve diğer bilgisayar yazılımları gibi) tasarımı, uygulanması ve değerlendirilmesi için geliştirilmiş , test ve kontrol odasından oluşan bir laboratuvar ortamıdır. Test sırasında kullanıcının görüntüsünü, ekranının görüntüsünü ve göz hareketlerini kaydetme imkanı sağlayarak elde edilen bu verilerle programın kullanılabilirliği hakkında bilgi sahibi olmak mümkün olmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yer: İnsan Bilgisayar Etkileşimi Araştırma ve Uygulama Laboratuvarı, Bilgi İşlem Dairesi Başkanlığı 1.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kat (Oda no : 109-110) İşletim: Bilgi İşlem Daire Başkanlığı'na bağlı olup İnsan Bilgisayar Etkileşimi Laboratuvarı Yönetimi tarafından işletilmektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ibe_laboratuvari_kullanim_yonetmeligi_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "Hizmet türleri",
+   "tam_metin": "(1) Hizmet türleri:\n(2) Donanım Alt yapısı Kullanılabilirlik Çalışması Ücretlendirme: İnsan Bilgisayar Etkileşimi Araştırma ve Uygulama Laboratuvarı, Vakıf Üniversiteleri, Kamu Kurumları ve Özel Sektör için ücret karşılığında hizmet vermektedir. Bu konu ile ilgili olarak, ilgili talep formunu doldurduktan sonra Laboratuvar sorumlusu ile 210 33 57 no'lu telefondan iletişime geçilebilmektedir.\n(3) Başvuru ve Kullanım Prosedürü: İBE Labının kullanım olanaklarından yararlanmak isteyenler,sol menüde yer alan Başvuru ve Kayıtlar başlığı altından erişilen ilgili formu doldurarak talepte bulunabilirler . Başvuru oluşturulduktan sonra, Laboratuar Yönetimi, başvuruyu değerlendirir, programı düzenler ve sonucu başvuru sahibine e-posta ile geri bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hizmet türleri:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Donanım Alt yapısı Kullanılabilirlik Çalışması Ücretlendirme: İnsan Bilgisayar Etkileşimi Araştırma ve Uygulama Laboratuvarı, Vakıf Üniversiteleri, Kamu Kurumları ve Özel Sektör için ücret karşılığında hizmet vermektedir. Bu konu ile ilgili olarak, ilgili talep formunu doldurduktan sonra Laboratuvar sorumlusu ile 210 33 57 no'lu telefondan iletişime geçilebilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başvuru ve Kullanım Prosedürü: İBE Labının kullanım olanaklarından yararlanmak isteyenler,sol menüde yer alan Başvuru ve Kayıtlar başlığı altından erişilen ilgili formu doldurarak talepte bulunabilirler . Başvuru oluşturulduktan sonra, Laboratuar Yönetimi, başvuruyu değerlendirir, programı düzenler ve sonucu başvuru sahibine e-posta ile geri bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ibe_laboratuvari_kullanim_yonetmeligi_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "İBE Labının kullanım öncelikleri aşağıda sıralanmıştır",
+   "tam_metin": "(1) İBE Labının kullanım öncelikleri aşağıda sıralanmıştır:\n(2) 1) Bilimsel Araştırma (ODTÜ bünyesindeki bölüm ve birimler)\n(3) 2) Bilimsel Araştırma (ODTÜ dışı)\n(4) 3) Kamu ve Özel Sektör Çalışmaları Hizmet Şartları:\n(5) Çalışmalar sırasında, araştırmacıların laboratuvarı olduğu gibi kullanması, sorun olsa dahi herhangi bir cihaza müdahele etmemesi ve sorun halinde durumu Laboratuvar Sorumlusuna iletmesi beklenmektedir. Aksi takdirde, araştırmacı, müdahale sonucunda oluşacak zararın tanzimini yapmakla yükümlüdür.\n(6) Laboratuvar anahtarının araştırmacıya teslim edilişinden, geri alınışına kadar laboratuvarda bulunan demirbaş malzemelerinden ve laboratuvarın fiziksel güvenliğinden, araştırmacı sorumludur. Bu süre içerisinde oluşan maddi hasarlar, araştırmacı tarafından tanzim edilir.\n(7) Laboratuvar Yönetimi akademik önceliklendirme ve teknik sebeplerden ötürü rezervasyonları iptal etme hakkını saklı tutmaktadır.\n(8) Laboratuvar kullanım ücretinin, kullanım gününden en az iki gün önce ilgili hesaba yatırılmış olması gerekmektedir. Aksi takdirde, Laboratuvar Yönetimi rezervasyonları iptal etme hakkını saklı tutar.\n(9) Gecikmiş ödeme durumunda, bir sonraki çalışma bedeline %10 gecikme bedeli eklenecektir.\n(10) Ticari kapsamda BİDB tarafından gerçekleştirilen kullanılabilirlik çalışmalarında, teminat bedeli olarak, teklif bedelinin %10'u firma tarafından çalışma başlamadan önce ilgili hesaba yatırılır.\n(11) Çalışmanın firma tarafından iptali halinde bu meblağ geri ödenmez.\n(12) Çalışma Saatleri: İnsan Bilgisayar Etkileşimi Labı hafta içi saat 09:00-12:30 ve 13:30-17:00 saatleri arasında kullanıma açıktır. Ayrıca her dönem için değişken olan bir yarım gün, temizlik ve bakım için ayrılmaktadır. Mesai saatleri dışı kullanımlar Laboratuar Yönetiminin onayı ile gerçekleşebilmektedir.\n(13) İletişim Tel : 0 (312) 210 33 57 E-posta : ibe[at]metu.edu.tr Web: hci.cc.metu.edu.tr/tr hci.cc.metu.edu.tr",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İBE Labının kullanım öncelikleri aşağıda sıralanmıştır:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1) Bilimsel Araştırma (ODTÜ bünyesindeki bölüm ve birimler)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2) Bilimsel Araştırma (ODTÜ dışı)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "3) Kamu ve Özel Sektör Çalışmaları Hizmet Şartları:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Çalışmalar sırasında, araştırmacıların laboratuvarı olduğu gibi kullanması, sorun olsa dahi herhangi bir cihaza müdahele etmemesi ve sorun halinde durumu Laboratuvar Sorumlusuna iletmesi beklenmektedir. Aksi takdirde, araştırmacı, müdahale sonucunda oluşacak zararın tanzimini yapmakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Laboratuvar anahtarının araştırmacıya teslim edilişinden, geri alınışına kadar laboratuvarda bulunan demirbaş malzemelerinden ve laboratuvarın fiziksel güvenliğinden, araştırmacı sorumludur. Bu süre içerisinde oluşan maddi hasarlar, araştırmacı tarafından tanzim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Laboratuvar Yönetimi akademik önceliklendirme ve teknik sebeplerden ötürü rezervasyonları iptal etme hakkını saklı tutmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Laboratuvar kullanım ücretinin, kullanım gününden en az iki gün önce ilgili hesaba yatırılmış olması gerekmektedir. Aksi takdirde, Laboratuvar Yönetimi rezervasyonları iptal etme hakkını saklı tutar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Gecikmiş ödeme durumunda, bir sonraki çalışma bedeline %10 gecikme bedeli eklenecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Ticari kapsamda BİDB tarafından gerçekleştirilen kullanılabilirlik çalışmalarında, teminat bedeli olarak, teklif bedelinin %10'u firma tarafından çalışma başlamadan önce ilgili hesaba yatırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Çalışmanın firma tarafından iptali halinde bu meblağ geri ödenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Çalışma Saatleri: İnsan Bilgisayar Etkileşimi Labı hafta içi saat 09:00-12:30 ve 13:30-17:00 saatleri arasında kullanıma açıktır. Ayrıca her dönem için değişken olan bir yarım gün, temizlik ve bakım için ayrılmaktadır. Mesai saatleri dışı kullanımlar Laboratuar Yönetiminin onayı ile gerçekleşebilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "İletişim Tel : 0 (312) 210 33 57 E-posta : ibe[at]metu.edu.tr Web: hci.cc.metu.edu.tr/tr hci.cc.metu.edu.tr",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

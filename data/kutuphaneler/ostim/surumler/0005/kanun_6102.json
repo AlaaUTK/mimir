@@ -1,0 +1,56 @@
+{
+ "mevzuat_id": "mevzuat:kanun_6102",
+ "ad": "6102 sayılı Türk Ticaret Kanunu",
+ "kisa_ad": "6102 s. Türk Ticaret Kanunu",
+ "madde_prefix": "kanun_6102",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "6102 Türk Ticaret Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_6102_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "I - Ticari hükümler",
+   "tam_metin": "(1) Türk Ticaret Kanunu, 22/11/2001 tarihli ve 4721 sayılı Türk Medenî Kanununun ayrılmaz bir parçasıdır. Bu Kanundaki hükümlerle, bir ticari işletmeyi ilgilendiren işlem ve fiillere ilişkin diğer kanunlarda yazılı özel hükümler, ticari hükümlerdir.\n(2) Mahkeme, hakkında ticari bir hüküm bulunmayan ticari işlerde, ticari örf ve âdete, bu da yoksa genel hükümlere göre karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk Ticaret Kanunu, 22/11/2001 tarihli ve 4721 sayılı Türk Medenî Kanununun ayrılmaz bir parçasıdır. Bu Kanundaki hükümlerle, bir ticari işletmeyi ilgilendiren işlem ve fiillere ilişkin diğer kanunlarda yazılı özel hükümler, ticari hükümlerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mahkeme, hakkında ticari bir hüküm bulunmayan ticari işlerde, ticari örf ve âdete, bu da yoksa genel hükümlere göre karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_6102_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "II - Ticari örf ve âdet",
+   "tam_metin": "(1) Kanunda aksine bir hüküm yoksa, ticari örf ve âdet olarak kabul edildiği belirlenmedikçe, teamül, mahkemenin yargısına esas olamaz. Ancak, irade açıklamalarının yorumunda teamüller de dikkate alınır.\n(2) Bir bölgeye veya bir ticaret dalına özgü ticari örf ve âdetler genel olanlara üstün tutulur. İlgililer aynı bölgede değillerse, kanunda veya sözleşmede aksi öngörülmedikçe, ifa yerindeki ticari örf ve âdet uygulanır.\n(3) Ticari örf ve âdet, tacir sıfatını haiz bulunmayanlar hakkında ancak onlar tarafından bilindiği veya bilinmesi gerektiği takdirde uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanunda aksine bir hüküm yoksa, ticari örf ve âdet olarak kabul edildiği belirlenmedikçe, teamül, mahkemenin yargısına esas olamaz. Ancak, irade açıklamalarının yorumunda teamüller de dikkate alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir bölgeye veya bir ticaret dalına özgü ticari örf ve âdetler genel olanlara üstün tutulur. İlgililer aynı bölgede değillerse, kanunda veya sözleşmede aksi öngörülmedikçe, ifa yerindeki ticari örf ve âdet uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ticari örf ve âdet, tacir sıfatını haiz bulunmayanlar hakkında ancak onlar tarafından bilindiği veya bilinmesi gerektiği takdirde uygulanır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "mevzuat_id": "mevzuat:dil_ogretimi_uygulama_ve_arastirma_merkezi",
+ "ad": "Dil Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Dil Öğretimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "dil_ogretimi_uygulama_ve_arastirma_merkezi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "002 DİL ÖĞRETİMİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik; OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Birim sorumluları: Merkez çalışmalarının programlanması ve uygulanmasını gerçekleştiren öğretim elemanlarını,\nb) Danışma Kurulu: Merkezin Danışma Kurulunu,\nc) İdari Koordinatör: Merkezin idari işlerini yürütmekle görevli personelini,\nç) Merkez: OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezini,\nd) Müdür: Merkezin Müdürünü,\ne) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nf) Senato: OSTİM Teknik Üniversitesi Senatosunu,\ng) Üniversite: OSTİM Teknik Üniversitesini,\nğ) Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Birim sorumluları: Merkez çalışmalarının programlanması ve uygulanmasını gerçekleştiren öğretim elemanlarını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Danışma Kurulu: Merkezin Danışma Kurulunu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İdari Koordinatör: Merkezin idari işlerini yürütmekle görevli personelini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkez: OSTİM Teknik Üniversitesi Dil Öğretimi Uygulama ve Araştırma Merkezini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Senato: OSTİM Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amaçları",
+   "tam_metin": "(1) Merkezin amaçları şunlardır:\na) Üniversitenin uluslararası öğrencilerine, yükseköğretim kurumlarında öğrenim görmek için yurt dışından gelecek yabancı uyruklu öğrencilere, ülkemize gelen misafirlere ve Türkçe öğrenmek isteyen herkese Türkçe’yi güzel, etkili, akademik bir şekilde öğretmek.\nb) Türkiye’yi, Türk tarihini ve Türk kültürünü tanıtmak.\nc) Merkezin amaçları kapsamında gerekli dokümantasyon ve materyal çalışmaları yapmak.\nç) Yabancılara Türkçe öğretmek amacıyla Türkiye’den yurt dışına gidecek öğretim elemanlarını yetiştirmek.\nd) Uluslararası programlarla Türkiye’ye ve Üniversiteye gelen misafirlere Türkçe dersleri vermek, gelen yabancı misafirleri Türk kültürü ve Türk tarihiyle tanıştırmak.\ne) Eğitimcilerin donanımlarının artırılması, mesleki becerilerinin geliştirilmesi için Yabancılara Türkçe Öğretimi kursları düzenlemek.\nf) İlgili mevzuat hükümleri kapsamında ilgili ulusal ve uluslararası kurum ve kuruluşlarla işbirliği yaparak ortak proje faaliyetleri yürütmek.\ng) Türk dilini öğretmek ile kalmayıp aynı zamanda Türk dili ve diğer yabancı diller ile ilgili akademik çalışmalarda bulunmak.\nğ) Üniversite içi öğrenci ve öğretim elemanlarına ve Üniversitenin imkanları dahilinde dışarıdan müracaat eden vatandaşlara yabancı dil eğitimi vermek ve yurt dışı tecrübeleri sunmak.\nh) Çeşitli geziler, uluslararası programlar düzenleyerek öğrencilere Avrupa ve diğer ülkelerin ekonomisini ve kültürünü tanıtmak, yetenek ve becerilerini geliştirmek, sosyal çevre edinmesine yardımcı olmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitenin uluslararası öğrencilerine, yükseköğretim kurumlarında öğrenim görmek için yurt dışından gelecek yabancı uyruklu öğrencilere, ülkemize gelen misafirlere ve Türkçe öğrenmek isteyen herkese Türkçe’yi güzel, etkili, akademik bir şekilde öğretmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Türkiye’yi, Türk tarihini ve Türk kültürünü tanıtmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin amaçları kapsamında gerekli dokümantasyon ve materyal çalışmaları yapmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yabancılara Türkçe öğretmek amacıyla Türkiye’den yurt dışına gidecek öğretim elemanlarını yetiştirmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Uluslararası programlarla Türkiye’ye ve Üniversiteye gelen misafirlere Türkçe dersleri vermek, gelen yabancı misafirleri Türk kültürü ve Türk tarihiyle tanıştırmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Eğitimcilerin donanımlarının artırılması, mesleki becerilerinin geliştirilmesi için Yabancılara Türkçe Öğretimi kursları düzenlemek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "İlgili mevzuat hükümleri kapsamında ilgili ulusal ve uluslararası kurum ve kuruluşlarla işbirliği yaparak ortak proje faaliyetleri yürütmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Türk dilini öğretmek ile kalmayıp aynı zamanda Türk dili ve diğer yabancı diller ile ilgili akademik çalışmalarda bulunmak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Üniversite içi öğrenci ve öğretim elemanlarına ve Üniversitenin imkanları dahilinde dışarıdan müracaat eden vatandaşlara yabancı dil eğitimi vermek ve yurt dışı tecrübeleri sunmak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Çeşitli geziler, uluslararası programlar düzenleyerek öğrencilere Avrupa ve diğer ülkelerin ekonomisini ve kültürünü tanıtmak, yetenek ve becerilerini geliştirmek, sosyal çevre edinmesine yardımcı olmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Merkezin faaliyet alanları",
+   "tam_metin": "(1) Merkezin faaliyet alanları şunlardır:\na) Yurt içinde ve yurt dışında Türkçe’yi ve yabancı dilleri öğretmek, dil öğretme faaliyetlerine destek olmak üzere Türkiye’yi ve Türk kültürünü, aynı zamanda öğretilen dilin kültür ve tarihini tanıtmak, bu amaçla yurt içinde ve yurt dışında birimler oluşturmak.\nb) İlgili kamu kurum ve kuruluşları tarafından yurt içinde ve yurt dışında Türkçe’yi öğretmek için görevlendirilen öğretim elemanları ve öğretmenler için kurslar açmak, staj yaptırmak, görev yapacağı ülke ile ilgili tanıtıcı rehber yayınlar hazırlamak.\nc) Üniversitenin düzenlediği uluslararası programlarda öğrencilerin Avrupa ülkelerinde tecrübe edinmesi ve staj yapması için yabancı dil eğitimleri vermek.\nç) Üniversitelerdeki Türkçe ve yabancı dillerin öğretimi bölümlerinde uygulanan dil öğretimi yöntemlerini geliştirmek için çalışmalarda bulunmak, dil öğretimi yöntemleri ile ilgili araştırma ve uygulamalar yapmak, yapılan çalışmaları duyurmak için kurs ve seminerler düzenlemek.\nd) Türkçe ve yabancı dillerin öğretiminin daha verimli hale getirilmesi için Türkçe ile yabancı diller arasında karşılaştırmalı çalışmalar yapmak, ilgili materyal ve ölçme-değerlendirme araçları geliştirmek.\ne) Yurt dışında yaşayan Türk çocuklarına Türkçe kursları düzenlemek.\nf) Yurt dışında Türkçe öğretimi yapan veya bünyesinde ilgili bölümler bulunan üniversiteler ve diğer akademik kuruluşlarla işbirliği yapmak.\ng) Üniversitelerarası işbirliği protokolleri kapsamında gelen öğrenci ve akademisyenlere Türkçe öğretmek.\nğ) Türkiye’nin yaptığı ikili anlaşmalar çerçevesinde üniversitelerin ilgili birimleri ve diğer kamu kurum ve kuruluşları ile ortak öğretim, araştırma, uygulama ve yayın faaliyetlerinde bulunmak.\nh) Dil öğretimi konusunda programlar hazırlayıp yöntemler geliştirmek, bu konu ile ilgili yurt içindeki ve yurt dışındaki çeşitli kurum ve kuruluşlarla işbirliği yapmak.\nı) Avrupa Ortak Dil Kriterlerine (AODK) uygun sertifika vermek.\ni) Avrupa Birliği projeleri kapsamında gelen yabancı uyruklu öğrencilere Türkçe öğretmek.\nj) Üniversitede öğrenim görmek isteyen yabancı uyruklu öğrencilere, akademisyen ve çalışanlara Türkçe ve yabancı dil öğrenme imkânı sunmak.\nk) Üniversitelerdeki Türkçe öğretimi ve Türk Dili ve Edebiyatı bölümleri son sınıf öğrencilerine ve mezunlarına dil öğretimine yönelik uygulama programları düzenlemek.\nl) Kurumlarla yapılan protokoller çerçevesinde gruplara ve kişilere Türkçe ve yabancı dil eğitimi vermek.\nm) Merkezde Türkçe öğrenen yabancı uyruklu öğrencilerin ve aynı zamanda yabancı dil eğitimi alan Türk öğrencilerin birbirileri ile tanışıp kaynaşmalarını sağlamak amacıyla sosyal ve kültürel etkinlikler düzenlemek, koro, konuşma kulübü, gösteri gibi çeşitli çalışma grupları oluşturmak.\nn) Türkçe öğretimini yaygınlaştırmak için uzaktan eğitim programlarını ve sınavlarını hazırlamak, bunları yurt içinde ve yurt dışında uygulamak, yurt dışındaki çeşitli üniversite ve dil merkeziyle işbirliği yaparak öğrenci ve öğretim elemanı değişimini ve eğitim araçlarının paylaşımını sağlamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet alanları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yurt içinde ve yurt dışında Türkçe’yi ve yabancı dilleri öğretmek, dil öğretme faaliyetlerine destek olmak üzere Türkiye’yi ve Türk kültürünü, aynı zamanda öğretilen dilin kültür ve tarihini tanıtmak, bu amaçla yurt içinde ve yurt dışında birimler oluşturmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili kamu kurum ve kuruluşları tarafından yurt içinde ve yurt dışında Türkçe’yi öğretmek için görevlendirilen öğretim elemanları ve öğretmenler için kurslar açmak, staj yaptırmak, görev yapacağı ülke ile ilgili tanıtıcı rehber yayınlar hazırlamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversitenin düzenlediği uluslararası programlarda öğrencilerin Avrupa ülkelerinde tecrübe edinmesi ve staj yapması için yabancı dil eğitimleri vermek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversitelerdeki Türkçe ve yabancı dillerin öğretimi bölümlerinde uygulanan dil öğretimi yöntemlerini geliştirmek için çalışmalarda bulunmak, dil öğretimi yöntemleri ile ilgili araştırma ve uygulamalar yapmak, yapılan çalışmaları duyurmak için kurs ve seminerler düzenlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Türkçe ve yabancı dillerin öğretiminin daha verimli hale getirilmesi için Türkçe ile yabancı diller arasında karşılaştırmalı çalışmalar yapmak, ilgili materyal ve ölçme-değerlendirme araçları geliştirmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yurt dışında yaşayan Türk çocuklarına Türkçe kursları düzenlemek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurt dışında Türkçe öğretimi yapan veya bünyesinde ilgili bölümler bulunan üniversiteler ve diğer akademik kuruluşlarla işbirliği yapmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversitelerarası işbirliği protokolleri kapsamında gelen öğrenci ve akademisyenlere Türkçe öğretmek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Türkiye’nin yaptığı ikili anlaşmalar çerçevesinde üniversitelerin ilgili birimleri ve diğer kamu kurum ve kuruluşları ile ortak öğretim, araştırma, uygulama ve yayın faaliyetlerinde bulunmak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Dil öğretimi konusunda programlar hazırlayıp yöntemler geliştirmek, bu konu ile ilgili yurt içindeki ve yurt dışındaki çeşitli kurum ve kuruluşlarla işbirliği yapmak."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Avrupa Ortak Dil Kriterlerine (AODK) uygun sertifika vermek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Avrupa Birliği projeleri kapsamında gelen yabancı uyruklu öğrencilere Türkçe öğretmek."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Üniversitede öğrenim görmek isteyen yabancı uyruklu öğrencilere, akademisyen ve çalışanlara Türkçe ve yabancı dil öğrenme imkânı sunmak."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Üniversitelerdeki Türkçe öğretimi ve Türk Dili ve Edebiyatı bölümleri son sınıf öğrencilerine ve mezunlarına dil öğretimine yönelik uygulama programları düzenlemek."
+      },
+      {
+       "bent_no": "l",
+       "metin": "Kurumlarla yapılan protokoller çerçevesinde gruplara ve kişilere Türkçe ve yabancı dil eğitimi vermek."
+      },
+      {
+       "bent_no": "m",
+       "metin": "Merkezde Türkçe öğrenen yabancı uyruklu öğrencilerin ve aynı zamanda yabancı dil eğitimi alan Türk öğrencilerin birbirileri ile tanışıp kaynaşmalarını sağlamak amacıyla sosyal ve kültürel etkinlikler düzenlemek, koro, konuşma kulübü, gösteri gibi çeşitli çalışma grupları oluşturmak."
+      },
+      {
+       "bent_no": "n",
+       "metin": "Türkçe öğretimini yaygınlaştırmak için uzaktan eğitim programlarını ve sınavlarını hazırlamak, bunları yurt içinde ve yurt dışında uygulamak, yurt dışındaki çeşitli üniversite ve dil merkeziyle işbirliği yaparak öğrenci ve öğretim elemanı değişimini ve eğitim araçlarının paylaşımını sağlamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür.\nb) Yönetim Kurulu.\nc) Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Rektör tarafından Üniversitenin akademik veya idari kadrosunda yer alan kişiler arasından üç yıl süre ile görevlendirilir. Süresi biten Müdür, yeniden görevlendirilebilir. Müdürün görevi başında bulunmaması durumunda, müdür yardımcılarından biri vekâlet eder. Müdürün altı aydan fazla görevinin başında bulunmaması durumunda Müdürün görevi kendiliğinden sona erer.\n(2) Müdüre çalışmalarında yardımcı olmak üzere, Müdürün teklifi üzerine Rektör tarafından en fazla iki müdür yardımcısı görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının da görevi sona erer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Rektör tarafından Üniversitenin akademik veya idari kadrosunda yer alan kişiler arasından üç yıl süre ile görevlendirilir. Süresi biten Müdür, yeniden görevlendirilebilir. Müdürün görevi başında bulunmaması durumunda, müdür yardımcılarından biri vekâlet eder. Müdürün altı aydan fazla görevinin başında bulunmaması durumunda Müdürün görevi kendiliğinden sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdüre çalışmalarında yardımcı olmak üzere, Müdürün teklifi üzerine Rektör tarafından en fazla iki müdür yardımcısı görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının da görevi sona erer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkezi temsil etmek.\nb) Yönetim Kuruluna başkanlık etmek ve alınan kararları uygulamak.\nc) Merkez faaliyetlerinin düzenli olarak yürütülmesini sağlamak, gözetim ve denetimini yapmak.\nç) Yönetim Kurulunun aldığı kararları Rektörün onayına sunmak.\nd) Merkez çalışmalarının gerektirdiği görev dağılımını yapmak.\ne) Merkezin araştırma ve uygulama faaliyetleri için ortaya çıkan ihtiyaçları ve bunlarla ilgili önerileri Rektöre iletmek.\nf) Her öğretim yılı sonunda Merkezin genel durumu ve işleyişi hakkındaki raporunu, Yönetim Kurulunun görüşünü aldıktan sonra Rektöre sunmak.\ng) Oluşturulan çalışma gruplarının faaliyetleri, plan, program ve projeleriyle ilgili olarak Yönetim Kurulunu bilgilendirmek.\nğ) Eğitim, kurs, çalıştay, kongre, sertifika programı, sempozyum, seminer ve benzeri program ve projelerin düzenlenmesini, yürütülmesini, yönlendirilmesini ve denetimini sağlamak.\nh) Personel alımı ve görevlendirilmesiyle ilgili teklifleri Rektöre sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kuruluna başkanlık etmek ve alınan kararları uygulamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkez faaliyetlerinin düzenli olarak yürütülmesini sağlamak, gözetim ve denetimini yapmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yönetim Kurulunun aldığı kararları Rektörün onayına sunmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez çalışmalarının gerektirdiği görev dağılımını yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkezin araştırma ve uygulama faaliyetleri için ortaya çıkan ihtiyaçları ve bunlarla ilgili önerileri Rektöre iletmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Her öğretim yılı sonunda Merkezin genel durumu ve işleyişi hakkındaki raporunu, Yönetim Kurulunun görüşünü aldıktan sonra Rektöre sunmak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Oluşturulan çalışma gruplarının faaliyetleri, plan, program ve projeleriyle ilgili olarak Yönetim Kurulunu bilgilendirmek."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Eğitim, kurs, çalıştay, kongre, sertifika programı, sempozyum, seminer ve benzeri program ve projelerin düzenlenmesini, yürütülmesini, yönlendirilmesini ve denetimini sağlamak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Personel alımı ve görevlendirilmesiyle ilgili teklifleri Rektöre sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu; Müdür, müdür yardımcıları ve konuyla ilgili Üniversite öğretim üyeleri arasından Rektörün görevlendireceği dört üye olmak üzere en çok yedi üyeden oluşur. Yönetim Kurulu, üye tam sayısının salt çoğunluğu ile toplanır ve üye tam sayısının salt çoğunluğu ile karar alır. Oyların eşit olması halinde Müdürün kararı belirleyicidir.\n(2) Yönetim Kurulu üyelerinin görev süreleri üç yıldır. Süresi biten üyeler tekrar görevlendirilebilir. Süresi dolmadan ayrılan veya üç aydan fazla Üniversite dışında görevlendirilen üyelerin yerine kalan süreyi tamamlamak üzere yenileri görevlendirilir. Yönetim Kurulu, Müdürün daveti üzerine ayda en az bir defa toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu; Müdür, müdür yardımcıları ve konuyla ilgili Üniversite öğretim üyeleri arasından Rektörün görevlendireceği dört üye olmak üzere en çok yedi üyeden oluşur. Yönetim Kurulu, üye tam sayısının salt çoğunluğu ile toplanır ve üye tam sayısının salt çoğunluğu ile karar alır. Oyların eşit olması halinde Müdürün kararı belirleyicidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu üyelerinin görev süreleri üç yıldır. Süresi biten üyeler tekrar görevlendirilebilir. Süresi dolmadan ayrılan veya üç aydan fazla Üniversite dışında görevlendirilen üyelerin yerine kalan süreyi tamamlamak üzere yenileri görevlendirilir. Yönetim Kurulu, Müdürün daveti üzerine ayda en az bir defa toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun görevleri",
+   "tam_metin": "(1) Yönetim Kurulunun görevleri şunlardır:\na) Merkezin faaliyeti ve yönetimi ile ilgili konularda karar almak.\nb) Merkezin yıllık eğitim-öğretim programını ve takvimini inceleyerek karara bağlamak.\nc) Merkezde görevlendirilecek personelin tespiti ve tayini ile ilgili konularda Müdürün tekliflerini incelemek ve Rektörlüğe önerilmesine karar vermek.\nç) Merkezde görev yapan öğretim elemanlarının hizmet içi eğitim programlarını düzenlemek.\nd) Merkeze alınacak öğrenci sayısını her yıl belirlemek.\ne) Araştırma, yayın ve öğretimle ilgili konularda görüş bildirmek.\nf) Müdürün her faaliyet yılı sonunda hazırlayacağı raporu görüşmek ve bir sonraki yıla ait çalışma programını hazırlamak.\ng) Merkez şubelerinde uygulanacak ücretlere ilişkin Rektöre önerilerde bulunmak.\nğ) Yeni şubelerin açılması veya mevcut şubelerden gerekli görünenlerin kapatılması konusunda Rektöre önerilerde bulunmak.\nh) Açılan yeni şubelere ve onların işleyişine ilişkin esasları belirlemek, hazırlamak ve hazırlanan esasları Üniversite Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin faaliyeti ve yönetimi ile ilgili konularda karar almak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkezin yıllık eğitim-öğretim programını ve takvimini inceleyerek karara bağlamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezde görevlendirilecek personelin tespiti ve tayini ile ilgili konularda Müdürün tekliflerini incelemek ve Rektörlüğe önerilmesine karar vermek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkezde görev yapan öğretim elemanlarının hizmet içi eğitim programlarını düzenlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkeze alınacak öğrenci sayısını her yıl belirlemek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Araştırma, yayın ve öğretimle ilgili konularda görüş bildirmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Müdürün her faaliyet yılı sonunda hazırlayacağı raporu görüşmek ve bir sonraki yıla ait çalışma programını hazırlamak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkez şubelerinde uygulanacak ücretlere ilişkin Rektöre önerilerde bulunmak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yeni şubelerin açılması veya mevcut şubelerden gerekli görünenlerin kapatılması konusunda Rektöre önerilerde bulunmak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Açılan yeni şubelere ve onların işleyişine ilişkin esasları belirlemek, hazırlamak ve hazırlanan esasları Üniversite Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışma Kurulu ve görevleri",
+   "tam_metin": "(1) Danışma Kurulu; Müdürün başkanlığında, ilgili konularda çalışmalar yapmış ya da yapmakta olan en fazla on kişiden oluşur. Danışma Kurulu üyeleri, Müdürün teklifi üzerine Rektör tarafından üç yıl süre ile görevlendirilir. Danışma Kurulu üyeliğine Üniversite dışından ve içinden üye seçilebilir.\n(2) Danışma Kurulu, Yönetim Kurulunun gerekli gördüğü hallerde Müdür tarafından belirlenen bir tarihte toplanır.\n(3) Danışma Kurulunun görevi, Merkezin çalışmaları hakkında önerilerde ve katkılarda bulunmaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu; Müdürün başkanlığında, ilgili konularda çalışmalar yapmış ya da yapmakta olan en fazla on kişiden oluşur. Danışma Kurulu üyeleri, Müdürün teklifi üzerine Rektör tarafından üç yıl süre ile görevlendirilir. Danışma Kurulu üyeliğine Üniversite dışından ve içinden üye seçilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Danışma Kurulu, Yönetim Kurulunun gerekli gördüğü hallerde Müdür tarafından belirlenen bir tarihte toplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Danışma Kurulunun görevi, Merkezin çalışmaları hakkında önerilerde ve katkılarda bulunmaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönetmelikte hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri ile Senato ve Yönetim Kurulu kararları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri ile Senato ve Yönetim Kurulu kararları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Personel ihtiyacı",
+   "tam_metin": "(1) Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesine göre Rektör tarafından görevlendirilecek personelce karşılanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesine göre Rektör tarafından görevlendirilecek personelce karşılanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:dil_ogretimi_uygulama_ve_arastirma_merkezi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

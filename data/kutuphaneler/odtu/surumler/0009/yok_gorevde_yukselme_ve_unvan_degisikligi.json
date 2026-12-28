@@ -1,0 +1,946 @@
+{
+ "mevzuat_id": "mevzuat:yok_gorevde_yukselme_ve_unvan_degisikligi",
+ "ad": "Görevde Yükselme ve Unvan Değişikliği Yönetmeliği",
+ "kisa_ad": "Görevde Yükselme ve Unvan Değişikliği Yönetmeliği",
+ "madde_prefix": "yok_gorevde_yukselme_ve_unvan_degisikligi",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Görevde Yükselme ve Unvan Değişikliği Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, liyakat ve kariyer ilkeleri çerçevesinde, hizmet gerekleri ve personel planlaması esas alınarak yükseköğretim üst kuruluşları ile yükseköğretim kurumları memurlarının görevde yükselme ve unvan değişikliğine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, liyakat ve kariyer ilkeleri çerçevesinde, hizmet gerekleri ve personel planlaması esas alınarak yükseköğretim üst kuruluşları ile yükseköğretim kurumları memurlarının görevde yükselme ve unvan değişikliğine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, Yükseköğretim Kurulu Başkanlığı, Üniversitelerarası Kurul Başkanlığı ile yükseköğretim kurumlarında görev yapan memurlardan 5 inci maddede belirtilen kadrolara görevde yükselme ve unvan değişikliği suretiyle atanacakları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, Yükseköğretim Kurulu Başkanlığı, Üniversitelerarası Kurul Başkanlığı ile yükseköğretim kurumlarında görev yapan memurlardan 5 inci maddede belirtilen kadrolara görevde yükselme ve unvan değişikliği suretiyle atanacakları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 51 ve 52 nci maddeleri, 7/10/1983 tarihli ve 124 sayılı Yükseköğretim Üst Kuruluşları ile Yükseköğretim Kurumlarının İdari Teşkilatı Hakkında Kanun Hükmünde Kararname, 15/3/1999 tarihli ve 99/12647 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Kamu Kurum ve Kuruluşlarında Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Genel Yönetmelik hükümlerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 14/7/1965 tarihli ve 657 sayılı Devlet Memurları Kanunu, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 51 ve 52 nci maddeleri, 7/10/1983 tarihli ve 124 sayılı Yükseköğretim Üst Kuruluşları ile Yükseköğretim Kurumlarının İdari Teşkilatı Hakkında Kanun Hükmünde Kararname, 15/3/1999 tarihli ve 99/12647 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Kamu Kurum ve Kuruluşlarında Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Genel Yönetmelik hükümlerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Alt görev: 27/9/1984 tarihli ve 3046 sayılı Kanunda belirtilen hiyerarşik kademeler çerçevesinde daha alt hiyerarşi içindeki görevleri,\nb) Alt görev grubu: Aynı düzeydeki unvanların gruplandırılmasını,\nc) Aynı düzey görev: Hiyerarşi, görev, yetki ve sorumluluk açısından aynı görev grubunda ya da grup içinde alt gruplar olması halinde aynı alt grupta yer alan görevleri,\nç) Başkan: Yükseköğretim Kurulu Başkanı ile Üniversitelerarası Kurul Başkanını,\nd) Başkanlık: Yükseköğretim Kurulu Başkanlığını,\ne) Görev grubu: Benzer veya aynı düzeydeki unvanların yer aldığı grupları,\nf) Görev unvanı: 5 inci maddede belirtilen kadrolara ilişkin unvanları,\ng) Görevde yükselme: Bu Yönetmelikte belirtilen aynı veya başka hizmet sınıflarındaki alt görevlerden üst görevlere yapılacak atamaları,\nğ) (Değişik:RG-11/3/2017-30004) Görevde yükselme sınavı: 5 inci maddede belirtilen görevlere atanacaklar için yapılacak yazılı ve sözlü sınavı,\nh) Hizmet süresi: 657 sayılı Devlet Memurları Kanununun 68 inci maddesinin (B) bendi çerçevesinde hesaplanan süreleri,\nı) İş günü: Ulusal bayram ile genel ve hafta sonu tatil günleri hariç, diğer günleri,\ni) (Değişik:RG-11/3/2017-30004) Kurum: Yükseköğretim üst kuruluşları ile yükseköğretim kurumlarının her birini ayrı ayrı olarak,\nj) ÖSYM: Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını,\nk) Rektör: Üniversite ve yüksek teknoloji enstitüsü rektörlerini,\nl) Sınav kurulu: Yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında 5 kişiden oluşan kurulu,\nm) (Değişik:RG-11/3/2017-30004) Sözlü sınav: Görevde yükselme veya unvan değişikliği suretiyle atanacakların yazılı sınavdan sonra tabi tutulacakları sözlü sınavı,\nn) Unvan değişikliği: En az orta öğretim düzeyinde mesleki veya teknik eğitim sonucu ihraz edilen unvanlara ilişkin görevlere yapılacak atamaları,\no) (Değişik:RG-11/3/2017-30004) Unvan değişikliği sınavı: En az orta öğretim düzeyinde mesleki veya teknik eğitim sonucu ihraz edilen unvanlara ilişkin görevlere atanabilmek için yapılacak yazılı ve sözlü sınavı,\nö) Üst görev: 3046 sayılı Kanunda belirtilen hiyerarşik kademeler çerçevesinde daha üst hiyerarşi içindeki görevleri,\np) Yazılı sınav: Görevde yükselme suretiyle atanacakların konu başlıklarına duyuruda yer verilmek suretiyle tabi tutulacakları yazılı sınavı,\nr) Yükseköğretim kurumları: Üniversite ve yüksek teknoloji enstitülerini ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Alt görev: 27/9/1984 tarihli ve 3046 sayılı Kanunda belirtilen hiyerarşik kademeler çerçevesinde daha alt hiyerarşi içindeki görevleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Alt görev grubu: Aynı düzeydeki unvanların gruplandırılmasını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Aynı düzey görev: Hiyerarşi, görev, yetki ve sorumluluk açısından aynı görev grubunda ya da grup içinde alt gruplar olması halinde aynı alt grupta yer alan görevleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Başkan: Yükseköğretim Kurulu Başkanı ile Üniversitelerarası Kurul Başkanını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Başkanlık: Yükseköğretim Kurulu Başkanlığını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Görev grubu: Benzer veya aynı düzeydeki unvanların yer aldığı grupları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Görev unvanı: 5 inci maddede belirtilen kadrolara ilişkin unvanları,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Görevde yükselme: Bu Yönetmelikte belirtilen aynı veya başka hizmet sınıflarındaki alt görevlerden üst görevlere yapılacak atamaları,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "(Değişik:RG-11/3/2017-30004) Görevde yükselme sınavı: 5 inci maddede belirtilen görevlere atanacaklar için yapılacak yazılı ve sözlü sınavı,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Hizmet süresi: 657 sayılı Devlet Memurları Kanununun 68 inci maddesinin (B) bendi çerçevesinde hesaplanan süreleri,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "İş günü: Ulusal bayram ile genel ve hafta sonu tatil günleri hariç, diğer günleri,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "(Değişik:RG-11/3/2017-30004) Kurum: Yükseköğretim üst kuruluşları ile yükseköğretim kurumlarının her birini ayrı ayrı olarak,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "ÖSYM: Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Rektör: Üniversite ve yüksek teknoloji enstitüsü rektörlerini,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Sınav kurulu: Yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında 5 kişiden oluşan kurulu,"
+      },
+      {
+       "bent_no": "m",
+       "metin": "(Değişik:RG-11/3/2017-30004) Sözlü sınav: Görevde yükselme veya unvan değişikliği suretiyle atanacakların yazılı sınavdan sonra tabi tutulacakları sözlü sınavı,"
+      },
+      {
+       "bent_no": "n",
+       "metin": "Unvan değişikliği: En az orta öğretim düzeyinde mesleki veya teknik eğitim sonucu ihraz edilen unvanlara ilişkin görevlere yapılacak atamaları,"
+      },
+      {
+       "bent_no": "o",
+       "metin": "(Değişik:RG-11/3/2017-30004) Unvan değişikliği sınavı: En az orta öğretim düzeyinde mesleki veya teknik eğitim sonucu ihraz edilen unvanlara ilişkin görevlere atanabilmek için yapılacak yazılı ve sözlü sınavı,"
+      },
+      {
+       "bent_no": "ö",
+       "metin": "Üst görev: 3046 sayılı Kanunda belirtilen hiyerarşik kademeler çerçevesinde daha üst hiyerarşi içindeki görevleri,"
+      },
+      {
+       "bent_no": "p",
+       "metin": "Yazılı sınav: Görevde yükselme suretiyle atanacakların konu başlıklarına duyuruda yer verilmek suretiyle tabi tutulacakları yazılı sınavı,"
+      },
+      {
+       "bent_no": "r",
+       "metin": "Yükseköğretim kurumları: Üniversite ve yüksek teknoloji enstitülerini ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Görevde Yükselme ve Unvan Değişikliğine İlişkin Esaslar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Görev grupları",
+   "tam_metin": "(1) (Değişik:RG-4/2/2015-29257) Bu Yönetmelik kapsamında görevde yükselme ve unvan değişikliğine tabi kadro unvanları aşağıda gösterilmiştir.\n(2) Görevde yükselmeye tabi kadrolar:\na) Yönetim Hizmetleri Grubu;\n1) Çiftlik müdürü, yurt müdürü, hastane müdürü, müze müdürü, şube müdürü,\n2) Müdür yardımcısı,\n3) Şef, koruma ve güvenlik şefi,\nb) Araştırma ve Planlama Hizmetleri Grubu;\n1) Basın ve halkla ilişkiler müşaviri, sivil savunma uzmanı, uzman, araştırmacı, müze araştırmacısı.\nc) Sağlık Hizmetleri Grubu;\n1) Başhemşire,\nç) Bilgi İşlem Hizmetleri Grubu;\n1) Çözümleyici.\nd) İdari Hizmetleri Grubu;\n1) (Değişik:RG-11/3/2017-30004) Ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci,\n2) Memur, bilgisayar işletmeni, veri hazırlama ve kontrol işletmeni, programcı yardımcısı, anbar memuru, santral memuru, daktilograf, sekreter, veznedar, satınalma memuru, ayniyat memuru, yurt yönetim memuru, tahsildar, mutemet, raportör, şoför, koruma ve güvenlik görevlisi,\ne) Yardımcı Hizmetler Grubu;\n1) Aşçı, bahçıvan, bekçi, berber, dağıtıcı, garson, gassal, hademe, hastabakıcı, hayvan bakıcısı, hizmetli, itfaiyeci, kaloriferci, laborant yardımcısı, sağlık teknisyen yardımcısı, teknisyen yardımcısı, terzi.\n(3) Unvan değişikliğine tabi kadrolar: a ) (Değişik:RG-11/3/2017-30004) Mühendis, mimar, şehir plancısı, bölge plancısı, avukat, jeolog, hidrobiyolog, hidrolog, jeomorfolog, fizikçi, jeofizikçi, matematikçi, istatistikçi, uçak kontrol makinisti, ekonomist, kimyager, heykeltıraş, arkeolog, astronom, kaptan, veteriner hekim, sosyal çalışmacı, biolog, psikolog, sosyolog, bakteriolog, fizyoterapist, diyetisyen, odyolog, pedagog, çocuk gelişimcisi, çocuk eğitimcisi, çocuk eğiticisi, sağlık fizikçisi, kütüphaneci, programcı, mütercim, antrenör, öğretmen, kameraman, sinema tv uygulayıcısı, sağlık teknikeri, veteriner sağlık teknikeri, odyometrist, tıbbi teknolog, iş ve uğraşı terapisti, tekniker, teknik ressam, grafiker, restoratör, teknisyen, rasatcı, ressam, makinist, matbaacı, gemi adamı, fotoğrafçı, dekoratör, desinatör, imam, hemşire, hemşire yardımcısı, sağlık memuru, ebe, laborant, hayvan sağlık memuru, sağlık teknisyeni, laboratuvar teknisyeni, perfüzyonist, tıbbi sekreter, veteriner sağlık teknisyeni.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-4/2/2015-29257) Bu Yönetmelik kapsamında görevde yükselme ve unvan değişikliğine tabi kadro unvanları aşağıda gösterilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Görevde yükselmeye tabi kadrolar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Hizmetleri Grubu;",
+       "alt_bentler": [
+        "Çiftlik müdürü, yurt müdürü, hastane müdürü, müze müdürü, şube müdürü,",
+        "Müdür yardımcısı,",
+        "Şef, koruma ve güvenlik şefi,"
+       ]
+      },
+      {
+       "bent_no": "b",
+       "metin": "Araştırma ve Planlama Hizmetleri Grubu;",
+       "alt_bentler": [
+        "Basın ve halkla ilişkiler müşaviri, sivil savunma uzmanı, uzman, araştırmacı, müze araştırmacısı."
+       ]
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sağlık Hizmetleri Grubu;",
+       "alt_bentler": [
+        "Başhemşire,"
+       ]
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bilgi İşlem Hizmetleri Grubu;",
+       "alt_bentler": [
+        "Çözümleyici."
+       ]
+      },
+      {
+       "bent_no": "d",
+       "metin": "İdari Hizmetleri Grubu;",
+       "alt_bentler": [
+        "(Değişik:RG-11/3/2017-30004) Ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci,",
+        "Memur, bilgisayar işletmeni, veri hazırlama ve kontrol işletmeni, programcı yardımcısı, anbar memuru, santral memuru, daktilograf, sekreter, veznedar, satınalma memuru, ayniyat memuru, yurt yönetim memuru, tahsildar, mutemet, raportör, şoför, koruma ve güvenlik görevlisi,"
+       ]
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yardımcı Hizmetler Grubu;",
+       "alt_bentler": [
+        "Aşçı, bahçıvan, bekçi, berber, dağıtıcı, garson, gassal, hademe, hastabakıcı, hayvan bakıcısı, hizmetli, itfaiyeci, kaloriferci, laborant yardımcısı, sağlık teknisyen yardımcısı, teknisyen yardımcısı, terzi."
+       ]
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Unvan değişikliğine tabi kadrolar: a ) (Değişik:RG-11/3/2017-30004) Mühendis, mimar, şehir plancısı, bölge plancısı, avukat, jeolog, hidrobiyolog, hidrolog, jeomorfolog, fizikçi, jeofizikçi, matematikçi, istatistikçi, uçak kontrol makinisti, ekonomist, kimyager, heykeltıraş, arkeolog, astronom, kaptan, veteriner hekim, sosyal çalışmacı, biolog, psikolog, sosyolog, bakteriolog, fizyoterapist, diyetisyen, odyolog, pedagog, çocuk gelişimcisi, çocuk eğitimcisi, çocuk eğiticisi, sağlık fizikçisi, kütüphaneci, programcı, mütercim, antrenör, öğretmen, kameraman, sinema tv uygulayıcısı, sağlık teknikeri, veteriner sağlık teknikeri, odyometrist, tıbbi teknolog, iş ve uğraşı terapisti, tekniker, teknik ressam, grafiker, restoratör, teknisyen, rasatcı, ressam, makinist, matbaacı, gemi adamı, fotoğrafçı, dekoratör, desinatör, imam, hemşire, hemşire yardımcısı, sağlık memuru, ebe, laborant, hayvan sağlık memuru, sağlık teknisyeni, laboratuvar teknisyeni, perfüzyonist, tıbbi sekreter, veteriner sağlık teknisyeni.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Görevde Yükselme ve Unvan Değişikliğine İlişkin Esaslar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Görevde yükselme suretiyle atanacaklarda aranacak genel şartlar",
+   "tam_metin": "(1) Bu Yönetmelikte belirtilen kadrolara görevde yükselme suretiyle atanabilmek için;\na) (Değişik:RG-11/3/2017-30004) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla 657 sayılı Devlet Memurları Kanununun 68 inci maddesinin (B) bendinde belirtilen hizmet şartlarını taşımak,\nb) (Değişik:RG-11/3/2017-30004) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, ilgilinin başvurulan kadroya ilişkin 7 nci maddede belirtilen alt görevlerde toplam en az üç yıl hizmeti bulunmak, ilan edilen kadro için bu şartı sağlayan personel bulunmaması durumu hariç olmak üzere, bu hizmet süresinin en az bir yılını kurumda geçirmiş olmak,\nc) (Ek:RG-4/2/2015-29257) (Mülga:RG-11/3/2017-30004)\nç) (Ek:RG-4/2/2015-29257) Görevde yükselme sınavında başarılı olmak, gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte belirtilen kadrolara görevde yükselme suretiyle atanabilmek için;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "(Değişik:RG-11/3/2017-30004) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla 657 sayılı Devlet Memurları Kanununun 68 inci maddesinin (B) bendinde belirtilen hizmet şartlarını taşımak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik:RG-11/3/2017-30004) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, ilgilinin başvurulan kadroya ilişkin 7 nci maddede belirtilen alt görevlerde toplam en az üç yıl hizmeti bulunmak, ilan edilen kadro için bu şartı sağlayan personel bulunmaması durumu hariç olmak üzere, bu hizmet süresinin en az bir yılını kurumda geçirmiş olmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "(Ek:RG-4/2/2015-29257) (Mülga:RG-11/3/2017-30004)"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "(Ek:RG-4/2/2015-29257) Görevde yükselme sınavında başarılı olmak, gerekir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Görevde Yükselme ve Unvan Değişikliğine İlişkin Esaslar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Görevde yükselme sınavı sonucu atanacaklarda aranacak özel şartlar",
+   "tam_metin": "(1) (Değişik:RG-11/3/2017-30004) Bu Yönetmeliğe tabi kadrolara görevde yükselme suretiyle yapılacak atamalarda aranacak özel şartlar aşağıda belirtilmiştir.\na) Çiftlik müdürü, yurt müdürü, hastane müdürü, müze müdürü, şube müdürü kadrolarına atanabilmek için;\n1) En az dört yıllık yüksek öğrenim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında şef, koruma ve güvenlik şefi, uzman, sivil savunma uzmanı, araştırmacı, basın ve halkla ilişkiler müşaviri, müze araştırmacısı, çözümleyici, başhemşire, müdür yardımcısı kadrolarından birinde veya en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,\nb) Müdür yardımcısı kadrosuna atanabilmek için;\n1) En az dört yıllık yüksek öğrenim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci, şef, koruma ve güvenlik şefi, başhemşire, uzman, sivil savunma uzmanı, araştırmacı, basın ve halkla ilişkiler müşaviri, müze araştırmacısı, çözümleyici veya en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,\nc) Şef kadrosuna atanabilmek için;\n1) En az iki yıllık yüksek öğrenim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (d) bendinde sayılan kadrolardan birinde veya mühendis hariç olmak üzere unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,\nç) Koruma ve güvenlik şefi kadrosuna atanabilmek için;\n1) En az iki yıllık yüksek öğrenim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, koruma ve güvenlik görevlisi kadrosunda çalışıyor olmak,\n3) 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunda belirtilen diğer şartları taşımak,\nd) Araştırmacı, (Mülga ibare:RG-23/7/2026-33318) basın ve halkla ilişkiler müşaviri ve müze araştırmacısı kadrolarına atanabilmek için;\n1) En az dört yıllık yüksek öğrenim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci, koruma ve güvenlik şefi, şef ve 5 inci maddenin ikinci fıkrasının (d) bendinde sayılan kadrolar ile en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,\ne) Sivil savunma uzmanı kadrosuna atanabilmek için;\n1) En az dört yıllık yüksek öğrenim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında şef, koruma ve güvenlik şefi, çözümleyici, başhemşire kadrolarından birinde veya en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,\nf) Başhemşire kadrosuna atanabilmek için;\n1) Fakülte veya dört yıllık yüksekokulların hemşirelik bölümünden mezun olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, hemşire kadrosunda çalışıyor olmak,\ng) Çözümleyici kadrosuna atanabilmek için;\n1) Dört yıllık yüksek öğrenim mezunu olup Milli Eğitim Bakanlığından onaylı programcı sertifikasına sahip olmak,\n2) En az iki programlama dilini ve işletim sisteminin uygulanmasını bildiğini belgelemek,\n3) ÖSYM Başkanlığı tarafından yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavından (YDS) en az (D) düzeyinde başarılı olmak veya Yükseköğretim Kurulu Başkanlığınca bu düzeye denk kabul edilen bir belgeye sahip olmak,\nğ) Ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci kadrolarına atanabilmek için;\n1) En az iki yıllık yüksek öğrenim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (d) bendinin (2) numaralı alt bendinde sayılan kadrolardan birinde çalışıyor olmak,\nh) Memur, bilgisayar işletmeni, veri hazırlama ve kontrol işletmeni, programcı yardımcısı, anbar memuru, santral memuru, daktilograf, sekreter, veznedar, satınalma memuru, ayniyat memuru, yurt yönetim memuru, tahsildar, mutemet, raportör kadrolarına atanabilmek için;\n1) En az orta öğretim mezunu olmak,\n2) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (e) bendinde sayılan kadrolardan birinde çalışıyor olmak,\nı) Koruma ve güvenlik görevlisi kadrosuna atanabilmek için;\n1) En az orta öğretim mezunu olmak,\n2) 10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunda belirlenen şartları haiz olmak,\n3) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (e) bendinin bir numaralı alt bendinde sayılan kadrolardan birinde çalışıyor olmak,\ni) Şoför kadrosuna atanabilmek için;\n1) En az orta öğretim mezunu olmak,\n2) En az 3 yıllık (B) sınıfı sürücü belgesine sahip olmak,\n3) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (e) bendinin bir numaralı alt bendinde sayılan kadrolardan birinde çalışıyor olmak, gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-11/3/2017-30004) Bu Yönetmeliğe tabi kadrolara görevde yükselme suretiyle yapılacak atamalarda aranacak özel şartlar aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çiftlik müdürü, yurt müdürü, hastane müdürü, müze müdürü, şube müdürü kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "En az dört yıllık yüksek öğrenim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında şef, koruma ve güvenlik şefi, uzman, sivil savunma uzmanı, araştırmacı, basın ve halkla ilişkiler müşaviri, müze araştırmacısı, çözümleyici, başhemşire, müdür yardımcısı kadrolarından birinde veya en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdür yardımcısı kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "En az dört yıllık yüksek öğrenim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci, şef, koruma ve güvenlik şefi, başhemşire, uzman, sivil savunma uzmanı, araştırmacı, basın ve halkla ilişkiler müşaviri, müze araştırmacısı, çözümleyici veya en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "c",
+       "metin": "Şef kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "En az iki yıllık yüksek öğrenim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (d) bendinde sayılan kadrolardan birinde veya mühendis hariç olmak üzere unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Koruma ve güvenlik şefi kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "En az iki yıllık yüksek öğrenim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, koruma ve güvenlik görevlisi kadrosunda çalışıyor olmak,",
+        "10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunda belirtilen diğer şartları taşımak,"
+       ]
+      },
+      {
+       "bent_no": "d",
+       "metin": "Araştırmacı, (Mülga ibare:RG-23/7/2026-33318) basın ve halkla ilişkiler müşaviri ve müze araştırmacısı kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "En az dört yıllık yüksek öğrenim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci, koruma ve güvenlik şefi, şef ve 5 inci maddenin ikinci fıkrasının (d) bendinde sayılan kadrolar ile en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "e",
+       "metin": "Sivil savunma uzmanı kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "En az dört yıllık yüksek öğrenim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, yükseköğretim üst kuruluşları ile yükseköğretim kurumlarında şef, koruma ve güvenlik şefi, çözümleyici, başhemşire kadrolarından birinde veya en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "f",
+       "metin": "Başhemşire kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Fakülte veya dört yıllık yüksekokulların hemşirelik bölümünden mezun olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, hemşire kadrosunda çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "g",
+       "metin": "Çözümleyici kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Dört yıllık yüksek öğrenim mezunu olup Milli Eğitim Bakanlığından onaylı programcı sertifikasına sahip olmak,",
+        "En az iki programlama dilini ve işletim sisteminin uygulanmasını bildiğini belgelemek,",
+        "ÖSYM Başkanlığı tarafından yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavından (YDS) en az (D) düzeyinde başarılı olmak veya Yükseköğretim Kurulu Başkanlığınca bu düzeye denk kabul edilen bir belgeye sahip olmak,"
+       ]
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Ayniyat saymanı, sıhhi malzeme saymanı, fon saymanı, sayman, muhasebeci kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "En az iki yıllık yüksek öğrenim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (d) bendinin (2) numaralı alt bendinde sayılan kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "h",
+       "metin": "Memur, bilgisayar işletmeni, veri hazırlama ve kontrol işletmeni, programcı yardımcısı, anbar memuru, santral memuru, daktilograf, sekreter, veznedar, satınalma memuru, ayniyat memuru, yurt yönetim memuru, tahsildar, mutemet, raportör kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "En az orta öğretim mezunu olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (e) bendinde sayılan kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Koruma ve güvenlik görevlisi kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "En az orta öğretim mezunu olmak,",
+        "10/6/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunda belirlenen şartları haiz olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (e) bendinin bir numaralı alt bendinde sayılan kadrolardan birinde çalışıyor olmak,"
+       ]
+      },
+      {
+       "bent_no": "i",
+       "metin": "Şoför kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "En az orta öğretim mezunu olmak,",
+        "En az 3 yıllık (B) sınıfı sürücü belgesine sahip olmak,",
+        "İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla, 5 inci maddenin ikinci fıkrasının (e) bendinin bir numaralı alt bendinde sayılan kadrolardan birinde çalışıyor olmak, gerekir."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Görevde Yükselme ve Unvan Değişikliğine İlişkin Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Unvan değişikliği suretiyle atanacaklarda aranacak genel şartlar",
+   "tam_metin": "(1) (Değişik:RG-4/2/2015-29257) Bu Yönetmelikte belirtilen unvan değişikliğine tabi kadrolara atanabilmek için;\na) 657 sayılı Devlet Memurları Kanununun 68 inci maddesinin (B) bendinde belirtilen hizmet şartlarını taşımak,\nb) Unvan değişikliği sınavında başarılı olmak, gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-4/2/2015-29257) Bu Yönetmelikte belirtilen unvan değişikliğine tabi kadrolara atanabilmek için;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "657 sayılı Devlet Memurları Kanununun 68 inci maddesinin (B) bendinde belirtilen hizmet şartlarını taşımak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Unvan değişikliği sınavında başarılı olmak, gerekir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Görevde Yükselme ve Unvan Değişikliğine İlişkin Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Unvan değişikliğine tabi kadrolara yapılacak atamalarda aranacak özel şartlar",
+   "tam_metin": "(1) Unvan değişikliği sınavı sonucu yapılacak atamalarda aranacak şartlar unvanlar itibarıyla aşağıda belirtilmiştir.\na) Avukat kadrosuna atanabilmek için;\n1) Hukuk Fakültesi mezunu olmak,\n2) Avukatlık stajını tamamlamış olmak,\nb) (Değişik:RG-11/3/2017-30004) Mühendis, mimar, şehir plancısı, bölge plancısı, jeolog, hidrobiyolog, hidrolog, jeomorfolog, fizikçi, jeofizikçi, matematikçi, istatistikçi, uçak kontrol makinisti, ekonomist, kimyager, heykeltıraş, arkeolog, astronom, kaptan, veteriner hekim, sosyal çalışmacı, biolog, psikolog, sosyolog, bakteriolog, odyolog, fizyoterapist, diyetisyen, pedagog, çocuk gelişimcisi, çocuk eğitimcisi, çocuk eğiticisi, sağlık fizikçisi kadrolarına atanabilmek için;\n1) Fakülte veya yüksekokulların ilgili bölümlerinden mezun olmak,\nc) Mütercim kadrosuna atanabilmek için;\n1) Fakülte ve yüksekokulların mütercim ve tercümanlık bölümü mezunu olmak,\n2) ÖSYM Başkanlığı tarafından yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavından (YDS) en az (B) düzeyinde başarılı olmak veya Yükseköğretim Kurulu Başkanlığınca bu düzeye denk kabul edilen bir belgeye sahip olmak,\nç) Öğretmen kadrosuna atanabilmek için;\n1) Eğitim fakültelerinin ilgili bölümlerinden mezun olmak,\nd) Kameraman, Sinema TV Uygulayıcısı kadrolarına atanabilmek için;\n1) Güzel sanatlar veya iletişim fakültelerinin sinema tv bölümü veya eşdeğeri diğer bölümlerden mezun olmak,\ne) Antrenör kadrosuna atanabilmek için;\n1) Beden Eğitimi ve Spor Yüksekokullarının Antrenörlük eğitimi veren bölümlerinden mezun olmak,\nf) Kütüphaneci kadrosuna atanabilmek için;\n1) Fakülte veya dört yıllık yüksekokulların bilgi ve belge yönetimi bölümü, kütüphanecilik bölümü veya eşdeğeri diğer bölümlerinden mezun olmak,\ng) (Değişik:RG-11/3/2017-30004) Programcı kadrosuna atanabilmek için;\n1) En az iki yıllık yüksekokulların bilgisayar programcılığı bölümünden mezun olmak veya dört yıl süreli yüksek öğrenim mezunu olmak kaydıyla Milli Eğitim Bakanlığından onaylı programcı sertifikasına sahip olmak ve en az iki programlama dilini ve işletim sisteminin uygulanmasını bildiğini belgelemek,\nğ) (Değişik:RG-11/3/2017-30004) Sağlık teknikeri, veteriner sağlık teknikeri, odyometrist, tıbbi teknolog, perfüzyonist, iş ve uğraşı terapisti, tekniker, teknik ressam, grafiker, restoratör kadrolarına atanabilmek için;\n1) İki veya üç yıl süreli mesleki veya teknik yüksek öğrenim mezunu olmak,\nh) İmam kadrosuna atanabilmek için;\n1) İlahiyat fakültesi, ilahiyat meslek yüksekokulu veya imam hatip lisesi mezunu olmak,\nı) Hemşire kadrosuna atanabilmek için;\n1) Fakülte, yüksekokul veya sağlık meslek liselerinin hemşirelik bölümü mezunu olmak,\ni) (Değişik:RG-11/3/2017-30004) Teknisyen, rasatcı, ressam, makinist, matbaacı, gemi adamı, fotoğrafçı, dekoratör, desinatör, çocuk eğiticisi, sağlık memuru, ebe, laborant, hayvan sağlık memuru, sağlık teknisyeni, laboratuvar teknisyeni, hemşire yardımcısı, tıbbi sekreter, veteriner sağlık teknisyeni kadrolarına atanabilmek için;\n1) Lise dengi mesleki veya teknik eğitim öğretim veren okullardan mezun olmak, şarttır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Unvan değişikliği sınavı sonucu yapılacak atamalarda aranacak şartlar unvanlar itibarıyla aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Avukat kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Hukuk Fakültesi mezunu olmak,",
+        "Avukatlık stajını tamamlamış olmak,"
+       ]
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik:RG-11/3/2017-30004) Mühendis, mimar, şehir plancısı, bölge plancısı, jeolog, hidrobiyolog, hidrolog, jeomorfolog, fizikçi, jeofizikçi, matematikçi, istatistikçi, uçak kontrol makinisti, ekonomist, kimyager, heykeltıraş, arkeolog, astronom, kaptan, veteriner hekim, sosyal çalışmacı, biolog, psikolog, sosyolog, bakteriolog, odyolog, fizyoterapist, diyetisyen, pedagog, çocuk gelişimcisi, çocuk eğitimcisi, çocuk eğiticisi, sağlık fizikçisi kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "Fakülte veya yüksekokulların ilgili bölümlerinden mezun olmak,"
+       ]
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mütercim kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Fakülte ve yüksekokulların mütercim ve tercümanlık bölümü mezunu olmak,",
+        "ÖSYM Başkanlığı tarafından yapılan Yabancı Dil Bilgisi Seviye Tespit Sınavından (YDS) en az (B) düzeyinde başarılı olmak veya Yükseköğretim Kurulu Başkanlığınca bu düzeye denk kabul edilen bir belgeye sahip olmak,"
+       ]
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğretmen kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Eğitim fakültelerinin ilgili bölümlerinden mezun olmak,"
+       ]
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kameraman, Sinema TV Uygulayıcısı kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "Güzel sanatlar veya iletişim fakültelerinin sinema tv bölümü veya eşdeğeri diğer bölümlerden mezun olmak,"
+       ]
+      },
+      {
+       "bent_no": "e",
+       "metin": "Antrenör kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Beden Eğitimi ve Spor Yüksekokullarının Antrenörlük eğitimi veren bölümlerinden mezun olmak,"
+       ]
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kütüphaneci kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Fakülte veya dört yıllık yüksekokulların bilgi ve belge yönetimi bölümü, kütüphanecilik bölümü veya eşdeğeri diğer bölümlerinden mezun olmak,"
+       ]
+      },
+      {
+       "bent_no": "g",
+       "metin": "(Değişik:RG-11/3/2017-30004) Programcı kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "En az iki yıllık yüksekokulların bilgisayar programcılığı bölümünden mezun olmak veya dört yıl süreli yüksek öğrenim mezunu olmak kaydıyla Milli Eğitim Bakanlığından onaylı programcı sertifikasına sahip olmak ve en az iki programlama dilini ve işletim sisteminin uygulanmasını bildiğini belgelemek,"
+       ]
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "(Değişik:RG-11/3/2017-30004) Sağlık teknikeri, veteriner sağlık teknikeri, odyometrist, tıbbi teknolog, perfüzyonist, iş ve uğraşı terapisti, tekniker, teknik ressam, grafiker, restoratör kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "İki veya üç yıl süreli mesleki veya teknik yüksek öğrenim mezunu olmak,"
+       ]
+      },
+      {
+       "bent_no": "h",
+       "metin": "İmam kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "İlahiyat fakültesi, ilahiyat meslek yüksekokulu veya imam hatip lisesi mezunu olmak,"
+       ]
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Hemşire kadrosuna atanabilmek için;",
+       "alt_bentler": [
+        "Fakülte, yüksekokul veya sağlık meslek liselerinin hemşirelik bölümü mezunu olmak,"
+       ]
+      },
+      {
+       "bent_no": "i",
+       "metin": "(Değişik:RG-11/3/2017-30004) Teknisyen, rasatcı, ressam, makinist, matbaacı, gemi adamı, fotoğrafçı, dekoratör, desinatör, çocuk eğiticisi, sağlık memuru, ebe, laborant, hayvan sağlık memuru, sağlık teknisyeni, laboratuvar teknisyeni, hemşire yardımcısı, tıbbi sekreter, veteriner sağlık teknisyeni kadrolarına atanabilmek için;",
+       "alt_bentler": [
+        "Lise dengi mesleki veya teknik eğitim öğretim veren okullardan mezun olmak, şarttır."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Görevde Yükselmeye İlişkin Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Sınav şartı",
+   "tam_metin": "(1) (Değişik:RG-11/3/2017-30004) Görevde yükselme suretiyle atanacakların yazılı ve sözlü sınavda başarılı olmaları gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-11/3/2017-30004) Görevde yükselme suretiyle atanacakların yazılı ve sözlü sınavda başarılı olmaları gerekir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Görevde Yükselmeye İlişkin Esaslar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Duyuru ve başvuru",
+   "tam_metin": "(1) Yazılı sınava ilişkin duyurularda, atama yapılacak boş kadroların sınıfı, unvanı, derecesi, birimi, sayısı, son başvuru tarihi, başvuracak personelde aranan nitelikler, sınavlara ilişkin konu başlıkları ve yazılı sınava ilişkin diğer hususlara yer verilir.\n(2) (Değişik:RG-11/3/2017-30004) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla aranan nitelikleri taşıyan personel, başvuru şartlarını taşıdığı farklı unvanlı kadrolardan sadece biri için duyuruda belirtilen şekilde başvuruda bulunabilir. Başvuruda bulunulan unvanlı kadroya ilişkin birim ve derece belirtilmez. Aylıksız izinde bulunanlar dâhil olmak üzere, ilgili mevzuatı uyarınca verilen izinleri kullanmakta olanların da başvuruda bulunarak sınava katılmaları mümkündür. İlan edilen kadrolara diğer kurumların personeli ve aday memur statüsünde bulunanlar başvuruda bulunamazlar.\n(3) Kurumlar, yazılı sınavın merkezi olarak yaptırılması amacıyla her yılın Şubat ayı sonuna kadar görevde yükselme suretiyle atama yapacakları boş kadrolarına ilişkin bilgilere de yer vererek Başkanlığa talepte bulunabilir. Başkanlık, talepler çerçevesinde resmi internet sitesinden birinci fıkra hükümlerine göre yazılı sınav duyurusuna çıkar.\n(4) (Değişik:RG-11/3/2017-30004) Yazılı sınavlara ilişkin başvurular, kapalı zarf içinde bir dilekçe ile ilgili personelin görev yaptığı kurumun personel işlerinden sorumlu birimine yapılır. Başvurular, söz konusu birimlerce başvuru süresinin sona ermesine müteakip açılarak incelenir. Aranan şartları taşıyanlara ilişkin aday listesi kurumların resmî internet sitesinde ilan edilir. Söz konusu aday listesine ilişkin olarak ilan tarihinden itibaren beş iş günü içinde başvuru yapılan kurumun sınav kuruluna itiraz edilebilir ve itirazlar aynı kurul tarafından değerlendirilerek on iş günü içinde karara bağlanır.\n(5) Kesinleşen aday listelerinin, beş iş günü içinde Başkanlığa gönderilmesi esastır. Başkanlık, aday listelerinin intikal etmesini müteakip yazılı sınava ilişkin protokolü tesis etmek amacıyla sınavı yapacak olan kuruma müracaat eder.\n(6) Yazılı sınavın kurumlar tarafından müstakil olarak yapılması durumunda, duyuru birinci fıkra hükümlerine göre kurumların resmi internet sitesinden ve yazılı sınavlardan en az iki ay önce yapılır. Başvurular ve itirazlara ilişkin hususlarda ikinci ve dördüncü fıkra hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yazılı sınava ilişkin duyurularda, atama yapılacak boş kadroların sınıfı, unvanı, derecesi, birimi, sayısı, son başvuru tarihi, başvuracak personelde aranan nitelikler, sınavlara ilişkin konu başlıkları ve yazılı sınava ilişkin diğer hususlara yer verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-11/3/2017-30004) İlan edilen kadrolar için belirlenen başvuru süresinin son günü itibarıyla aranan nitelikleri taşıyan personel, başvuru şartlarını taşıdığı farklı unvanlı kadrolardan sadece biri için duyuruda belirtilen şekilde başvuruda bulunabilir. Başvuruda bulunulan unvanlı kadroya ilişkin birim ve derece belirtilmez. Aylıksız izinde bulunanlar dâhil olmak üzere, ilgili mevzuatı uyarınca verilen izinleri kullanmakta olanların da başvuruda bulunarak sınava katılmaları mümkündür. İlan edilen kadrolara diğer kurumların personeli ve aday memur statüsünde bulunanlar başvuruda bulunamazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurumlar, yazılı sınavın merkezi olarak yaptırılması amacıyla her yılın Şubat ayı sonuna kadar görevde yükselme suretiyle atama yapacakları boş kadrolarına ilişkin bilgilere de yer vererek Başkanlığa talepte bulunabilir. Başkanlık, talepler çerçevesinde resmi internet sitesinden birinci fıkra hükümlerine göre yazılı sınav duyurusuna çıkar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Değişik:RG-11/3/2017-30004) Yazılı sınavlara ilişkin başvurular, kapalı zarf içinde bir dilekçe ile ilgili personelin görev yaptığı kurumun personel işlerinden sorumlu birimine yapılır. Başvurular, söz konusu birimlerce başvuru süresinin sona ermesine müteakip açılarak incelenir. Aranan şartları taşıyanlara ilişkin aday listesi kurumların resmî internet sitesinde ilan edilir. Söz konusu aday listesine ilişkin olarak ilan tarihinden itibaren beş iş günü içinde başvuru yapılan kurumun sınav kuruluna itiraz edilebilir ve itirazlar aynı kurul tarafından değerlendirilerek on iş günü içinde karara bağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kesinleşen aday listelerinin, beş iş günü içinde Başkanlığa gönderilmesi esastır. Başkanlık, aday listelerinin intikal etmesini müteakip yazılı sınava ilişkin protokolü tesis etmek amacıyla sınavı yapacak olan kuruma müracaat eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Yazılı sınavın kurumlar tarafından müstakil olarak yapılması durumunda, duyuru birinci fıkra hükümlerine göre kurumların resmi internet sitesinden ve yazılı sınavlardan en az iki ay önce yapılır. Başvurular ve itirazlara ilişkin hususlarda ikinci ve dördüncü fıkra hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Görevde Yükselmeye İlişkin Esaslar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yazılı sınav",
+   "tam_metin": "(1) Yazılı sınav, kurumlarca yapılabileceği gibi, yükseköğretim kurumlarından birine de yaptırılabilir. (Değişik cümle:RG- 4/2/2015-29257) Ayrıca, kurumlardan talep edilmesi halinde kurumların yazılı sınavı, Başkanlıkça Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığına veya Anadolu Üniversitesine merkezi olarak yaptırılır. Sınavın, Başkanlıkça merkezi olarak yaptırılması halinde, yazılı sınav Başkanlıkça belirlenecek konularda ve 11 inci madde çerçevesinde, talebin yapıldığı yıl içinde gerçekleştirilir. Sınavın şekli, yürütülmesi ve itirazlara ilişkin hususlar, Başkanlıkla sınavı yapacak kurum arasında düzenlenecek protokol çerçevesinde yürütülür. Yazılı sınavın kurumlarca müstakil olarak yapılması durumunda ise yazılı sınav konuları kurumlarca belirlenir.\n(2) (Değişik:RG-11/3/2017-30004) Yazılı sınavda yüz üzerinden en az altmış puan alanlar başarılı sayılırlar.\n(3) Yazılı sınavın Başkanlıkça merkezi olarak yapılması durumunda, sınav sonuçlarının, sınavı yapan kurum tarafından Başkanlığa intikal ettirilmesini müteakip beş iş günü içinde Başkanlığın resmî internet sitesinde ilan edilmesi esastır.\n(4) Yazılı sınavın kurumlarca müstakil olarak yapılması durumunda, sınavların sınav kurulunca değerlendirilmesini müteakip sınav sonuçlarının beş iş günü içinde kurumların resmi internet sitesinde ilan edilmesi esastır. Sınav sonuçlarına ilişkin olarak beş iş günü içinde sınav kuruluna itiraz edilebilir. İtirazlar on iş günü içinde sınav kurulunca karara bağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yazılı sınav, kurumlarca yapılabileceği gibi, yükseköğretim kurumlarından birine de yaptırılabilir. (Değişik cümle:RG- 4/2/2015-29257) Ayrıca, kurumlardan talep edilmesi halinde kurumların yazılı sınavı, Başkanlıkça Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığına veya Anadolu Üniversitesine merkezi olarak yaptırılır. Sınavın, Başkanlıkça merkezi olarak yaptırılması halinde, yazılı sınav Başkanlıkça belirlenecek konularda ve 11 inci madde çerçevesinde, talebin yapıldığı yıl içinde gerçekleştirilir. Sınavın şekli, yürütülmesi ve itirazlara ilişkin hususlar, Başkanlıkla sınavı yapacak kurum arasında düzenlenecek protokol çerçevesinde yürütülür. Yazılı sınavın kurumlarca müstakil olarak yapılması durumunda ise yazılı sınav konuları kurumlarca belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-11/3/2017-30004) Yazılı sınavda yüz üzerinden en az altmış puan alanlar başarılı sayılırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yazılı sınavın Başkanlıkça merkezi olarak yapılması durumunda, sınav sonuçlarının, sınavı yapan kurum tarafından Başkanlığa intikal ettirilmesini müteakip beş iş günü içinde Başkanlığın resmî internet sitesinde ilan edilmesi esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yazılı sınavın kurumlarca müstakil olarak yapılması durumunda, sınavların sınav kurulunca değerlendirilmesini müteakip sınav sonuçlarının beş iş günü içinde kurumların resmi internet sitesinde ilan edilmesi esastır. Sınav sonuçlarına ilişkin olarak beş iş günü içinde sınav kuruluna itiraz edilebilir. İtirazlar on iş günü içinde sınav kurulunca karara bağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Görevde Yükselmeye İlişkin Esaslar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Sözlü sınav",
+   "tam_metin": "(1) (Değişik:RG-11/3/2017-30004) Yazılı sınavda en yüksek puan alan adaydan başlamak üzere ilan edilen kadro sayısının beş katına kadar aday, yazılı sınavın Başkanlıkça merkezi olarak veya kurumlarca müstakil olarak yapılmasına bakılmaksızın, ilgili kurumlarca sözlü sınava alınır. Son adayla aynı puana sahip olan personelin tamamı sözlü sınava alınır.\n(2) İlgili personel, sınav kurulunun her bir üyesi tarafından;\na) Sınav konularına ilişkin bilgi düzeyi,\nb) Bir konuyu kavrayıp özetleme, ifade yeteneği ve muhakeme gücü,\nc) Liyakati, temsil kabiliyeti, tutum ve davranışlarının göreve uygunluğu,\nç) Özgüveni, ikna kabiliyeti ve inandırıcılığı,\nd) Genel kültürü ve genel yeteneği,\ne) Bilimsel ve teknolojik gelişmelere açıklığı, esas alınarak yüz tam puan üzerinden değerlendirilir. Her üyenin vermiş olduğu puanların aritmetik ortalaması alınarak personelin sözlü sınav puanı tespit edilir. Sözlü sınavda yüz üzerinden en az yetmiş puan alanlar başarılı sayılırlar.\n(3) Sözlü sınav puanlarının sınav kurulunca tespit edilmesini müteakip sınav sonuçlarının beş iş günü içinde kurumların resmî internet sitesinde ilan edilmesi esastır. Sınav sonuçlarına ilişkin olarak beş iş günü içinde sınav kuruluna itiraz edilebilir. İtirazlar on iş günü içinde sınav kurulunca karara bağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-11/3/2017-30004) Yazılı sınavda en yüksek puan alan adaydan başlamak üzere ilan edilen kadro sayısının beş katına kadar aday, yazılı sınavın Başkanlıkça merkezi olarak veya kurumlarca müstakil olarak yapılmasına bakılmaksızın, ilgili kurumlarca sözlü sınava alınır. Son adayla aynı puana sahip olan personelin tamamı sözlü sınava alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İlgili personel, sınav kurulunun her bir üyesi tarafından;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sınav konularına ilişkin bilgi düzeyi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bir konuyu kavrayıp özetleme, ifade yeteneği ve muhakeme gücü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Liyakati, temsil kabiliyeti, tutum ve davranışlarının göreve uygunluğu,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Özgüveni, ikna kabiliyeti ve inandırıcılığı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Genel kültürü ve genel yeteneği,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bilimsel ve teknolojik gelişmelere açıklığı, esas alınarak yüz tam puan üzerinden değerlendirilir. Her üyenin vermiş olduğu puanların aritmetik ortalaması alınarak personelin sözlü sınav puanı tespit edilir. Sözlü sınavda yüz üzerinden en az yetmiş puan alanlar başarılı sayılırlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sözlü sınav puanlarının sınav kurulunca tespit edilmesini müteakip sınav sonuçlarının beş iş günü içinde kurumların resmî internet sitesinde ilan edilmesi esastır. Sınav sonuçlarına ilişkin olarak beş iş günü içinde sınav kuruluna itiraz edilebilir. İtirazlar on iş günü içinde sınav kurulunca karara bağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Görevde Yükselmeye İlişkin Esaslar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Başarı sıralaması",
+   "tam_metin": "(1) (Değişik:RG-4/2/2015-29257) Görevde yükselme suretiyle ilan edilen boş kadro sayısı kadar atama yapılmasında başarı puanı esas alınır. (Değişik cümle:RG-11/3/2017-30004) Başarı puanı, yazılı ve sözlü sınav puanlarının aritmetik ortalaması esas alınmak suretiyle tespit edilir ve kurumların resmi internet sitesinde ilan edilir. Başarı puanlarının eşit olması hâlinde, sırasıyla;\na) Hizmet süresi fazla olanlara,\nb) Daha üst öğrenimi bitirmiş olanlara,\nc) Üst öğrenim mezuniyet notu yüksek olanlara, öncelik verilmek suretiyle, en yüksek puandan başlamak üzere başarı sıralaması belirlenir.\n(2) Görevde yükselme sınavında başarılı olmalarına rağmen, ilan edilen kadro sayısı nedeniyle ataması yapılamayacak personelden en fazla asıl aday sayısı kadar personel, başarı sıralaması listesinde yedek olarak belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-4/2/2015-29257) Görevde yükselme suretiyle ilan edilen boş kadro sayısı kadar atama yapılmasında başarı puanı esas alınır. (Değişik cümle:RG-11/3/2017-30004) Başarı puanı, yazılı ve sözlü sınav puanlarının aritmetik ortalaması esas alınmak suretiyle tespit edilir ve kurumların resmi internet sitesinde ilan edilir. Başarı puanlarının eşit olması hâlinde, sırasıyla;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hizmet süresi fazla olanlara,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Daha üst öğrenimi bitirmiş olanlara,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üst öğrenim mezuniyet notu yüksek olanlara, öncelik verilmek suretiyle, en yüksek puandan başlamak üzere başarı sıralaması belirlenir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Görevde yükselme sınavında başarılı olmalarına rağmen, ilan edilen kadro sayısı nedeniyle ataması yapılamayacak personelden en fazla asıl aday sayısı kadar personel, başarı sıralaması listesinde yedek olarak belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Görevde Yükselmeye İlişkin Esaslar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Görevde yükselme suretiyle atanma",
+   "tam_metin": "(1) Atanmaya hak kazanan personel, başarı sıralaması listesinin kesinleşmesini müteakip üç ay içinde (Ek ibare:RG- 4/2/2015-29257) en yüksek puandan başlamak üzere belirlenen başarı sıralamasındaki başarı puanlarına göre atanır.\n(2) Duyurulan kadrolardan;\na) Atanma şartlarını taşımadıkları için sınavların geçersiz sayılması veya bu sebeple atamaların iptal edilmesi, atanılan göreve geçerli bir mazeret olmaksızın süresi içinde başlanmaması ya da atanma hakkından vazgeçilmesi,\nb) Emeklilik, ölüm, memurluktan çekilme veya çıkarılma, başka unvanlı kadrolara ya da başka bir kuruma naklen atanma, sebepleriyle boş kalan veya boşalanlara, başarı sıralaması listesinin kesinleştiği tarihten itibaren altı aylık süreyi aşmamak üzere aynı unvanlı kadrolar için yapılacak müteakip sınava ilişkin duyuruya kadar, 14 üncü maddeye göre yedekler arasından başarı sıralamasına göre atama yapılır.\n(3) Görevde yükselme sınavına herhangi bir sebeple katılmayanlar ile başarısız olan veya yedeklerden altı ay içindeki müteakip sınava ilişkin duyuruya kadar atanmamış olanlar ya da atanma haklarından herhangi bir sebeple feragat edenler, aynı unvanlı kadrolara yapılacak atamalar için bu Yönetmelikte öngörülen bütün usul ve esaslara tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Atanmaya hak kazanan personel, başarı sıralaması listesinin kesinleşmesini müteakip üç ay içinde (Ek ibare:RG- 4/2/2015-29257) en yüksek puandan başlamak üzere belirlenen başarı sıralamasındaki başarı puanlarına göre atanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Duyurulan kadrolardan;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Atanma şartlarını taşımadıkları için sınavların geçersiz sayılması veya bu sebeple atamaların iptal edilmesi, atanılan göreve geçerli bir mazeret olmaksızın süresi içinde başlanmaması ya da atanma hakkından vazgeçilmesi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Emeklilik, ölüm, memurluktan çekilme veya çıkarılma, başka unvanlı kadrolara ya da başka bir kuruma naklen atanma, sebepleriyle boş kalan veya boşalanlara, başarı sıralaması listesinin kesinleştiği tarihten itibaren altı aylık süreyi aşmamak üzere aynı unvanlı kadrolar için yapılacak müteakip sınava ilişkin duyuruya kadar, 14 üncü maddeye göre yedekler arasından başarı sıralamasına göre atama yapılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Görevde yükselme sınavına herhangi bir sebeple katılmayanlar ile başarısız olan veya yedeklerden altı ay içindeki müteakip sınava ilişkin duyuruya kadar atanmamış olanlar ya da atanma haklarından herhangi bir sebeple feragat edenler, aynı unvanlı kadrolara yapılacak atamalar için bu Yönetmelikte öngörülen bütün usul ve esaslara tabidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Görevde Yükselmeye İlişkin Esaslar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Sınav kurulu ve görevleri",
+   "tam_metin": "(1) (Değişik:RG-11/3/2017-30004) Sınav kurulu, atamaya yetkili amir veya görevlendireceği kişinin başkanlığında, atamaya yetkili amirce belirlenecek personel birimi temsilcisi ile diğer üyelerden teşekkül etmek üzere beş kişiden oluşur ve aynı usulle birer yedek üye belirlenir. İhtiyaç duyulması halinde kurum dışından kamu görevlileri arasından kurula üye veya üyeler görevlendirilebilir. Sınav kurulunu teşkil eden üyeler sınava alınacak personelden, lisansüstü öğrenim hariç öğrenim ve ihraz ettikleri unvanlar itibarıyla daha düşük seviyede olamazlar.\n(2) Sınav kurulunun başkan ve üyelerinin sınava eşlerinin, ikinci dereceye kadar (bu derece dâhil) kan ve kayın hısımlarının katıldığının tespit edilmesi halinde, bu üye veya üyeler sınav kurulu üyeliğinden çıkartılır ve bunların yerine yedek üye veya üyeler görevlendirilir.\n(3) (Değişik:RG-11/3/2017-30004) Sınav kurulu üye tam sayısı ile toplanır. Kararlar oy çokluğuyla alınır.\n(4) (Değişik:RG-11/3/2017-30004) Görevde yükselme ve unvan değişikliği yazılı sınavının;\na) Kurumlarca müstakil olarak yapılması halinde, ilana çıkan kurumda sınavlara ilişkin sınav kurulu teşkil edilir. Sınav kurulu, sınavların yapılması, itirazların sonuçlandırılması, sınav sonuçlarının ilanı ve sınavlara ilişkin diğer işleri yürütür.\nb) Kurumlarca yükseköğretim kurumlarından birine yaptırılması halinde, ilana çıkan kurumda sınav kurulu teşkil edilir. Başvuruda aranan şartları taşıyanlara ilişkin aday listesine yapılan itirazların sonuçlandırılması, sözlü sınavların yapılması ve sözlü sınav sonuçlarına ilişkin itirazların sonuçlandırılması ve sınav sonuçlarının ilanı sınav kurulunca yerine getirilir. Yazılı sınava ilişkin itirazların sonuçlandırılması ve sınava ilişkin diğer işler, sınavı gerçekleştirecek kurumla yapılacak protokol çerçevesinde yürütülür.\nc) Kurumlarca merkezi olarak Başkanlığa yaptırılması halinde, ilgili kurumda ve Başkanlıkta sınav kurulu teşkil edilir. Yazılı sınava ilişkin itirazların sonuçlandırılması ve sınava ilişkin diğer işler, Başkanlık ile sınavı gerçekleştirecek kurum arasında yapılacak protokol çerçevesinde yürütülür. Başvuruda aranan şartları taşıyanlara ilişkin aday listesine yapılan itirazların sonuçlandırılması, sınav sonuçlarının ilanı, sözlü sınavların yapılması ve sözlü sınav sonuçlarına ilişkin itirazların sonuçlandırılması, ilgili kurumda oluşturulan sınav kurulunca yerine getirilir.\n(5) (Mülga:RG-11/3/2017-30004)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-11/3/2017-30004) Sınav kurulu, atamaya yetkili amir veya görevlendireceği kişinin başkanlığında, atamaya yetkili amirce belirlenecek personel birimi temsilcisi ile diğer üyelerden teşekkül etmek üzere beş kişiden oluşur ve aynı usulle birer yedek üye belirlenir. İhtiyaç duyulması halinde kurum dışından kamu görevlileri arasından kurula üye veya üyeler görevlendirilebilir. Sınav kurulunu teşkil eden üyeler sınava alınacak personelden, lisansüstü öğrenim hariç öğrenim ve ihraz ettikleri unvanlar itibarıyla daha düşük seviyede olamazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sınav kurulunun başkan ve üyelerinin sınava eşlerinin, ikinci dereceye kadar (bu derece dâhil) kan ve kayın hısımlarının katıldığının tespit edilmesi halinde, bu üye veya üyeler sınav kurulu üyeliğinden çıkartılır ve bunların yerine yedek üye veya üyeler görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik:RG-11/3/2017-30004) Sınav kurulu üye tam sayısı ile toplanır. Kararlar oy çokluğuyla alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Değişik:RG-11/3/2017-30004) Görevde yükselme ve unvan değişikliği yazılı sınavının;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kurumlarca müstakil olarak yapılması halinde, ilana çıkan kurumda sınavlara ilişkin sınav kurulu teşkil edilir. Sınav kurulu, sınavların yapılması, itirazların sonuçlandırılması, sınav sonuçlarının ilanı ve sınavlara ilişkin diğer işleri yürütür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kurumlarca yükseköğretim kurumlarından birine yaptırılması halinde, ilana çıkan kurumda sınav kurulu teşkil edilir. Başvuruda aranan şartları taşıyanlara ilişkin aday listesine yapılan itirazların sonuçlandırılması, sözlü sınavların yapılması ve sözlü sınav sonuçlarına ilişkin itirazların sonuçlandırılması ve sınav sonuçlarının ilanı sınav kurulunca yerine getirilir. Yazılı sınava ilişkin itirazların sonuçlandırılması ve sınava ilişkin diğer işler, sınavı gerçekleştirecek kurumla yapılacak protokol çerçevesinde yürütülür."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kurumlarca merkezi olarak Başkanlığa yaptırılması halinde, ilgili kurumda ve Başkanlıkta sınav kurulu teşkil edilir. Yazılı sınava ilişkin itirazların sonuçlandırılması ve sınava ilişkin diğer işler, Başkanlık ile sınavı gerçekleştirecek kurum arasında yapılacak protokol çerçevesinde yürütülür. Başvuruda aranan şartları taşıyanlara ilişkin aday listesine yapılan itirazların sonuçlandırılması, sınav sonuçlarının ilanı, sözlü sınavların yapılması ve sözlü sınav sonuçlarına ilişkin itirazların sonuçlandırılması, ilgili kurumda oluşturulan sınav kurulunca yerine getirilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Mülga:RG-11/3/2017-30004)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Engellilerin sınavları",
+   "tam_metin": "(1) Kurumlar, gerekli şartları taşıyan ve atama yapılacak görevi yapabilecek durumda bulunan engellilerin sınavlarının yapılabilmesi için gerekli tedbirleri alırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurumlar, gerekli şartları taşıyan ve atama yapılacak görevi yapabilecek durumda bulunan engellilerin sınavlarının yapılabilmesi için gerekli tedbirleri alırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Sınav sonuçlarının geçerliliği",
+   "tam_metin": "(1) Yapılan sınavlarda hatalı soru sorulduğunun tespit edilmesi halinde hatalı sorulara tekabül eden puanlar eşit şekilde diğer sorulara dağıtılır.\n(2) Sınavlarda kopya çekenlerin, kopya verenlerin veya bunlara teşebbüs edenlerin, sınav kâğıtlarına belirtici işaret koyanların, başvuru belgesinde gerçeğe aykırı bildirimde bulunduğu anlaşılanların veya gerekli şartları taşımadığı daha sonra saptananların sınavları geçersiz sayılarak atamaları yapılmaz, atamaları yapılmış olanların atamaları iptal edilir.\n(3) Sınava girecek aday yerine başka bir kişinin sınava girdiğinin anlaşılması halinde ilgililerin sınavı bir tutanakla saptanarak geçersiz sayılır. Her iki kişi hakkında da yasal işlem yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yapılan sınavlarda hatalı soru sorulduğunun tespit edilmesi halinde hatalı sorulara tekabül eden puanlar eşit şekilde diğer sorulara dağıtılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sınavlarda kopya çekenlerin, kopya verenlerin veya bunlara teşebbüs edenlerin, sınav kâğıtlarına belirtici işaret koyanların, başvuru belgesinde gerçeğe aykırı bildirimde bulunduğu anlaşılanların veya gerekli şartları taşımadığı daha sonra saptananların sınavları geçersiz sayılarak atamaları yapılmaz, atamaları yapılmış olanların atamaları iptal edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sınava girecek aday yerine başka bir kişinin sınava girdiğinin anlaşılması halinde ilgililerin sınavı bir tutanakla saptanarak geçersiz sayılır. Her iki kişi hakkında da yasal işlem yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Unvan değişikliği sınavına ilişkin esaslar",
+   "tam_metin": "(1) (Değişik:RG-11/3/2017-30004) Bu Yönetmelik kapsamındaki personelin 5 inci maddede belirtilen unvan değişikliğine tabi kadrolara atanması, bu Yönetmelikte belirtilen usul ve esaslar çerçevesinde yapılacak unvan değişikliği sınavı sonundaki başarısına göre gerçekleştirilir.\n(2) (Değişik:RG-11/3/2017-30004) Unvan değişikliği sınavları, görev alanları ve atama yapılacak görevin niteliğine ilişkin konularda yaptırılır ve bu sınavlara katılacaklarda, kurumda veya öğrenim durumları ile ilgisi bulunmayan görevlerde belirli süre hizmet yapmış olma şartı aranmaz. Unvan değişikliği sınavı kapsamındaki görevlere, sadece kurumun kendi personeli başvurabilir.\n(3) (Değişik:RG-23/7/2026-33318) Unvan değişikliği sınavı sonucunda adayın başarılı sayılması için, görevde yükselme sınavına ilişkin esaslar uygulanır.\n(4) Unvan değişikliği sınavlarıyla ilgili iş ve işlemleri sınav kurulu yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-11/3/2017-30004) Bu Yönetmelik kapsamındaki personelin 5 inci maddede belirtilen unvan değişikliğine tabi kadrolara atanması, bu Yönetmelikte belirtilen usul ve esaslar çerçevesinde yapılacak unvan değişikliği sınavı sonundaki başarısına göre gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-11/3/2017-30004) Unvan değişikliği sınavları, görev alanları ve atama yapılacak görevin niteliğine ilişkin konularda yaptırılır ve bu sınavlara katılacaklarda, kurumda veya öğrenim durumları ile ilgisi bulunmayan görevlerde belirli süre hizmet yapmış olma şartı aranmaz. Unvan değişikliği sınavı kapsamındaki görevlere, sadece kurumun kendi personeli başvurabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Değişik:RG-23/7/2026-33318) Unvan değişikliği sınavı sonucunda adayın başarılı sayılması için, görevde yükselme sınavına ilişkin esaslar uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Unvan değişikliği sınavlarıyla ilgili iş ve işlemleri sınav kurulu yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Görev grupları arasındaki geçişler ve sınavsız atanma",
+   "tam_metin": "(1) 5 inci maddede belirtilen görev grupları arasındaki atamalar aşağıdaki esaslara göre yapılır.\na) Aynı görev grubu içinde kalmak kaydıyla, ilgili personelin isteği ve atanılacak kadronun gerektirdiği özellikleri taşıyanlar sınav yapılmaksızın alt görevlere atanabilirler.\nb) Gruplar arasındaki görevde yükselme ve unvan değişikliği niteliğindeki atamalar görevde yükselme sınavı veya unvan değişikliği sınavına tabidir. Ancak, Kurumda veya diğer kamu kurum ve kuruluşlarında daha önce bulunulan görevler ile bu görevlerle aynı düzey görevlere veya alt görevlere, görevde yükselme sınavı veya unvan değişikliği sınavına tabi tutulmadan atama yapılabilir.\nc) Unvan değişikliğine tabi kadrolar ile bu kadrolar arasındaki atamalar, ilgili kadro için düzenlenen unvan değişikliği sınavı sonucuna göre yapılır. 5 inci maddede sayılan ve en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan, aynı maddenin ikinci fıkrasının (Değişik ibare:RG-6/2/2015-29259) (d) bendinde sayılan kadrolara; unvan değişikliğine tabi diğer kadrolardan ise aynı maddenin ikinci fıkrasının (Değişik ibare:RG-6/2/2015-29259) (d) bendinin (2) numaralı alt bendinde sayılan kadrolara sınavsız atama yapılabilir.\nç) Doktora öğrenimini bitiren kurum personelinin, atanılacak görev için aranan hizmet süresine sahip olmaları ve mevzuatla aranan öğrenim şartını taşımaları kaydıyla uzman veya aynı düzeydeki görevler ya da daha alt görevlere sınavsız ataması yapılabilir.\nd) Şube müdüründen daha üst görevlere, en az dört yıllık yüksek öğrenim mezunu olmak kaydıyla, genel hükümlere göre sınavsız atama yapılır.\ne) (Ek:RG-11/3/2017-30004) Bu Yönetmelik kapsamındaki personelden doktora öğrenimini bitirmiş olanlar, unvan değişikliği sınavına katılmaksızın öğrenimle ihraz edilen görevlere atanabilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5 inci maddede belirtilen görev grupları arasındaki atamalar aşağıdaki esaslara göre yapılır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Aynı görev grubu içinde kalmak kaydıyla, ilgili personelin isteği ve atanılacak kadronun gerektirdiği özellikleri taşıyanlar sınav yapılmaksızın alt görevlere atanabilirler."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Gruplar arasındaki görevde yükselme ve unvan değişikliği niteliğindeki atamalar görevde yükselme sınavı veya unvan değişikliği sınavına tabidir. Ancak, Kurumda veya diğer kamu kurum ve kuruluşlarında daha önce bulunulan görevler ile bu görevlerle aynı düzey görevlere veya alt görevlere, görevde yükselme sınavı veya unvan değişikliği sınavına tabi tutulmadan atama yapılabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Unvan değişikliğine tabi kadrolar ile bu kadrolar arasındaki atamalar, ilgili kadro için düzenlenen unvan değişikliği sınavı sonucuna göre yapılır. 5 inci maddede sayılan ve en az lisans düzeyinde öğrenim gerektiren unvan değişikliğine tabi kadrolardan, aynı maddenin ikinci fıkrasının (Değişik ibare:RG-6/2/2015-29259) (d) bendinde sayılan kadrolara; unvan değişikliğine tabi diğer kadrolardan ise aynı maddenin ikinci fıkrasının (Değişik ibare:RG-6/2/2015-29259) (d) bendinin (2) numaralı alt bendinde sayılan kadrolara sınavsız atama yapılabilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Doktora öğrenimini bitiren kurum personelinin, atanılacak görev için aranan hizmet süresine sahip olmaları ve mevzuatla aranan öğrenim şartını taşımaları kaydıyla uzman veya aynı düzeydeki görevler ya da daha alt görevlere sınavsız ataması yapılabilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Şube müdüründen daha üst görevlere, en az dört yıllık yüksek öğrenim mezunu olmak kaydıyla, genel hükümlere göre sınavsız atama yapılır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "(Ek:RG-11/3/2017-30004) Bu Yönetmelik kapsamındaki personelden doktora öğrenimini bitirmiş olanlar, unvan değişikliği sınavına katılmaksızın öğrenimle ihraz edilen görevlere atanabilirler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Kurum dışından yapılacak atamalar",
+   "tam_metin": "(1) Diğer personel kanunlarına tabi olan personel, öğrenim durumları ve ihraz ettikleri unvanlar dikkate alınarak bu Yönetmelik kapsamındaki kadrolara görevde yükselme veya unvan değişikliği sınavına tabi tutulmaksızın genel hükümlere göre atanabilirler. Emsali kadroların belirlenmesi ve benzeri konularda tereddüt olması halinde Devlet Personel Başkanlığının görüşü dikkate alınır.\n(2) Diğer kamu kurum ve kuruluşlarından kuruma naklen atanacaklar için, aynı düzeyde unvanlı kadrolarda görev yapmış olmak şarttır. Bunların atanmış oldukları unvanlardan daha üst unvanlara yükselebilmeleri bu Yönetmelik hükümlerine tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Diğer personel kanunlarına tabi olan personel, öğrenim durumları ve ihraz ettikleri unvanlar dikkate alınarak bu Yönetmelik kapsamındaki kadrolara görevde yükselme veya unvan değişikliği sınavına tabi tutulmaksızın genel hükümlere göre atanabilirler. Emsali kadroların belirlenmesi ve benzeri konularda tereddüt olması halinde Devlet Personel Başkanlığının görüşü dikkate alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diğer kamu kurum ve kuruluşlarından kuruma naklen atanacaklar için, aynı düzeyde unvanlı kadrolarda görev yapmış olmak şarttır. Bunların atanmış oldukları unvanlardan daha üst unvanlara yükselebilmeleri bu Yönetmelik hükümlerine tabidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m22",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Özelleştirilen kuruluşlardan yapılacak atamalar",
+   "tam_metin": "(1) 24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanunun 22 nci maddesi hükümlerine göre ilk defa kuruma atanacaklar hakkında bu Yönetmelik hükümleri uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanunun 22 nci maddesi hükümlerine göre ilk defa kuruma atanacaklar hakkında bu Yönetmelik hükümleri uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m23",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Yönetmelikte hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönetmelikte hüküm bulunmayan hallerde, 15/3/1999 tarihli ve 99/12647 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Kamu Kurum ve Kuruluşlarında Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Genel Yönetmelik hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte hüküm bulunmayan hallerde, 15/3/1999 tarihli ve 99/12647 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Kamu Kurum ve Kuruluşlarında Görevde Yükselme ve Unvan Değişikliği Esaslarına Dair Genel Yönetmelik hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m24",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 12/11/2005 tarihli ve 25991 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Üst Kuruluşları ile Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "12/11/2005 tarihli ve 25991 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Üst Kuruluşları ile Yükseköğretim Kurumları Personeli Görevde Yükselme ve Unvan Değişikliği Yönetmeliği yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_gm1",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Öğrenim düzeyi şartının istisnası",
+   "tam_metin": "(1) 18/4/1999 tarihinde görevde bulunan ve aynı tarih itibarıyla iki veya üç yıllık yüksek öğrenim mezunu olanlar, diğer koşullara sahip oldukları takdirde 7 nci maddenin uygulanması bakımından dört yıllık yüksek öğrenim mezunu kabul edilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "18/4/1999 tarihinde görevde bulunan ve aynı tarih itibarıyla iki veya üç yıllık yüksek öğrenim mezunu olanlar, diğer koşullara sahip oldukları takdirde 7 nci maddenin uygulanması bakımından dört yıllık yüksek öğrenim mezunu kabul edilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m25",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_gorevde_yukselme_ve_unvan_degisikligi_m26",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

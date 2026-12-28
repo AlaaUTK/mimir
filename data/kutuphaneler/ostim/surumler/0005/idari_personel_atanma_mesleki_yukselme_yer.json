@@ -1,0 +1,422 @@
+{
+ "mevzuat_id": "mevzuat:idari_personel_atanma_mesleki_yukselme_yer",
+ "ad": "OSTİM Teknik Üniversitesi İdari Personel Atanma, Mesleki Yükselme, Yer Değiştirme ve Kariyer Gelişimi Yönergesi",
+ "kisa_ad": "İdari Personel Atanma, Mesleki Yükselme, Yer Değiştirme ve Kariyer…",
+ "madde_prefix": "idari_personel_atanma_mesleki_yukselme_yer",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "043 İDARİ PERSOENEL ATANMA, MESLEKİ YÜKSELME, YER DEĞİŞTİRME VE KARİYER GELİŞİMİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, OSTİM Teknik Üniversitesi idari personelinin liyakat ve kariyer ilkeleri ile hizmet gerekleri ve personel planlaması esas alınarak atama, mesleki yükselme, yer değiştirme ve kariyer gelişimine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, OSTİM Teknik Üniversitesi idari personelinin liyakat ve kariyer ilkeleri ile hizmet gerekleri ve personel planlaması esas alınarak atama, mesleki yükselme, yer değiştirme ve kariyer gelişimine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi idari personelini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi idari personelini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, Vakıf Yükseköğretim Kurumları Yönetmeliği’nin 23’üncü ve OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 11’inci maddesine dayanarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Vakıf Yükseköğretim Kurumları Yönetmeliği’nin 23’üncü ve OSTİM Teknik Üniversitesi Ana Yönetmeliği’nin 11’inci maddesine dayanarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede yazılı bulunan,\na) Üniversite: OSTİM Teknik Üniversitesini,\nb) Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,\nc) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nç) Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,\nd) İnsan Kaynakları Daire Başkanlığı: OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını,\ne) Komisyon: İdari Personel Atanma, Yükselme, Yer Değiştirme ve Kariyer Gelişimi Komisyonunu,\nf) Personel: OSTİM Teknik Üniversitesi idari personelini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede yazılı bulunan,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İnsan Kaynakları Daire Başkanlığı: OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Komisyon: İdari Personel Atanma, Yükselme, Yer Değiştirme ve Kariyer Gelişimi Komisyonunu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Personel: OSTİM Teknik Üniversitesi idari personelini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m5",
+   "bolum": "İKİNCİ BÖLÜM - Personel İşe Alma",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İşe Alınma Şartları",
+   "tam_metin": "(1) Personelin işe alınması için aşağıda belirtilen genel şartlara sahip olması gerekir;\na) Altı aydan fazla hapis ya da affa uğramış olsa bile yüz kızartıcı bir suçtan ötürü hürriyeti bağlayıcı bir cezadan hükümlü bulunmamak.\nb) 18 yaşından küçük olmamak.\nc) İşin gerektirdiği eğitim, bilgi, yetenek ve deneyime sahip olmak.\nç) İşe alınacağı kadrodaki görevini sürekli olarak yapabilecek sağlık şartlarına sahip olmak. (Aile Hekiminden alınacak rapor)\n(2) İşe alınan personelin ayrıca bu Yönergenin Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterlerine göre işe alınacağı kadro için aranılan şartları taşıması gerekir. Üniversite bu şartların dışında başka özel şartlar da arayabilir.\n(3) Özürlü ve eski hükümlülerin çalıştırılmasında İş Kanunu ve ilgili mevzuatta belirtilen hükümler uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Personelin işe alınması için aşağıda belirtilen genel şartlara sahip olması gerekir;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Altı aydan fazla hapis ya da affa uğramış olsa bile yüz kızartıcı bir suçtan ötürü hürriyeti bağlayıcı bir cezadan hükümlü bulunmamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "18 yaşından küçük olmamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşin gerektirdiği eğitim, bilgi, yetenek ve deneyime sahip olmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İşe alınacağı kadrodaki görevini sürekli olarak yapabilecek sağlık şartlarına sahip olmak. (Aile Hekiminden alınacak rapor)"
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşe alınan personelin ayrıca bu Yönergenin Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterlerine göre işe alınacağı kadro için aranılan şartları taşıması gerekir. Üniversite bu şartların dışında başka özel şartlar da arayabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Özürlü ve eski hükümlülerin çalıştırılmasında İş Kanunu ve ilgili mevzuatta belirtilen hükümler uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m6",
+   "bolum": "İKİNCİ BÖLÜM - Personel İşe Alma",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Personel İhtiyacının Belirlenmesi",
+   "tam_metin": "(1) Genel Sekreter tarafından ilgili birim yöneticileri ve İnsan Kaynakları Daire Başkanlığı ile birlikte her birim için stratejik planlar sonucunda öngörülen hedefler dikkate alınarak Üniversitenin insan kaynağı ihtiyacı belirlenerek Rektöre sunulur.\n(2) Rektör tarafından Üniversitenin insan kaynağı ihtiyacı değerlendirilerek Mütevelli Heyete sunulur. Mütevelli Heyetin onayladığı kadro sayısı kadar personel alımı yapılabilir. Yıl içinde mevcut kadro dışında personel ihtiyacının ortaya çıkması halinde yeni kadro talepleri aynı şekilde Mütevelli Heyetin onayına sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel Sekreter tarafından ilgili birim yöneticileri ve İnsan Kaynakları Daire Başkanlığı ile birlikte her birim için stratejik planlar sonucunda öngörülen hedefler dikkate alınarak Üniversitenin insan kaynağı ihtiyacı belirlenerek Rektöre sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Rektör tarafından Üniversitenin insan kaynağı ihtiyacı değerlendirilerek Mütevelli Heyete sunulur. Mütevelli Heyetin onayladığı kadro sayısı kadar personel alımı yapılabilir. Yıl içinde mevcut kadro dışında personel ihtiyacının ortaya çıkması halinde yeni kadro talepleri aynı şekilde Mütevelli Heyetin onayına sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m7",
+   "bolum": "İKİNCİ BÖLÜM - Personel İşe Alma",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Personel Seçme ve İşe Alma",
+   "tam_metin": "(1) Açık pozisyonlara başvurular, OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığı İş Başvuru Sistemi üzerinden veya kariyer portalları aracılığıyla yapılabilir.\n(2) Personel değerlendirme ve seçme işlemi; Komisyonu tarafından yapılır.\n(3) Komisyonunun belirlediği isimler Rektör tarafından değerlendirilir ve uygun görülenler Mütevelli Heyet Başkanının onayı ile işe alınır.\n(4) İşe alınan personel ile işe başlamadan önce iş sözleşmesi imzalanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Açık pozisyonlara başvurular, OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığı İş Başvuru Sistemi üzerinden veya kariyer portalları aracılığıyla yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Personel değerlendirme ve seçme işlemi; Komisyonu tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Komisyonunun belirlediği isimler Rektör tarafından değerlendirilir ve uygun görülenler Mütevelli Heyet Başkanının onayı ile işe alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşe alınan personel ile işe başlamadan önce iş sözleşmesi imzalanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m8",
+   "bolum": "İKİNCİ BÖLÜM - Personel İşe Alma",
+   "madde_no": "Madde 8",
+   "madde_basligi": "İşe Almada İstenecek Belgeler",
+   "tam_metin": "(1) İşe alınan personel, sözleşme imzalamadan önce aşağıdaki belgeleri tamamlar ve İnsan Kaynakları Başkanlığına eksiksiz teslim eder.\na) Nüfus Kayıt Örneği (e-Devlet)\nb) Mezuniyet Belgesi (e-Devlet)\nc) Sağlık Raporu (Aile Hekiminden veya İşyeri Hekiminden veya Hastaneden alınmış)\nç) Adli sicil belgesi (e-Devlet)\nd) İkametgâh (e-Devlet)\ne) Fotoğraf (2 Adet Renkli Vesikalık Fotoğraf)\nf) Varsa çalıştığı işlere ilişkin hizmet çizelgesi (e-Devlet)\ng) Gerekli görülen diğer belgeler",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşe alınan personel, sözleşme imzalamadan önce aşağıdaki belgeleri tamamlar ve İnsan Kaynakları Başkanlığına eksiksiz teslim eder.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Nüfus Kayıt Örneği (e-Devlet)"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mezuniyet Belgesi (e-Devlet)"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sağlık Raporu (Aile Hekiminden veya İşyeri Hekiminden veya Hastaneden alınmış)"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Adli sicil belgesi (e-Devlet)"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İkametgâh (e-Devlet)"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Fotoğraf (2 Adet Renkli Vesikalık Fotoğraf)"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Varsa çalıştığı işlere ilişkin hizmet çizelgesi (e-Devlet)"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Gerekli görülen diğer belgeler"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m9",
+   "bolum": "İKİNCİ BÖLÜM - Personel İşe Alma",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Özlük Dosyası",
+   "tam_metin": "(1) Her personel için İnsan Kaynakları Daire Başkanlığında bir özlük dosyası tutulur.\n(2) Özlük dosyasına; personelin işe başlarken vermekle yükümlü olduğu belgeler, işe alınma onayı, sözleşme, performans değerlendirme formu, terfi, ödül, izin, sağlık raporu, disiplin cezaları, icra takip işlemleri, iş sözleşmesinin sona ermesi ile ilgili belgeler, ibraname ve diğer ilgili yazışma evrakları konulur.\n(3) Özlük dosyalarının gizliliği esastır. Bu dosyalar İnsan Kaynakları Daire Başkanlığında saklanır. Özlük dosyaları, yetkili olanlar dışında kimseye verilmez ve gösterilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Her personel için İnsan Kaynakları Daire Başkanlığında bir özlük dosyası tutulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Özlük dosyasına; personelin işe başlarken vermekle yükümlü olduğu belgeler, işe alınma onayı, sözleşme, performans değerlendirme formu, terfi, ödül, izin, sağlık raporu, disiplin cezaları, icra takip işlemleri, iş sözleşmesinin sona ermesi ile ilgili belgeler, ibraname ve diğer ilgili yazışma evrakları konulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Özlük dosyalarının gizliliği esastır. Bu dosyalar İnsan Kaynakları Daire Başkanlığında saklanır. Özlük dosyaları, yetkili olanlar dışında kimseye verilmez ve gösterilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Personel Yükselme",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Personel Yükselme",
+   "tam_metin": "(1) Personelin yükselmesi; bu Yönergenin Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterleri taşıyan personelin İnsan Kaynakları Daire Başkanlığınca yapılacak duyuru üzerine usulüne uygun yazılı başvuru yapılması üzerine Komisyonunca kadro durumu ve ihtiyaçları ile bütçe imkanları değerlendirilerek kriterleri taşıyanlardan uygun görülenler Rektörün uygun görüşü ve Mütevelli Heyet Başkanının onayı ile yükseltilir. İdari Personel Mesleki Yükselme Yönergesi Kriterlerinde bir kadroya veya unvan için gerekli şartları taşımak bu kadroya veya unvana atama hakkı vermez. Üniversite bu kadrolara veya unvanlara yükselme için İdari Personel Mesleki Yükselme Yönergesindeki şartların dışında başka özel şartlar da arayabilir.\n(2) Komisyon; Genel Sekreterin başkanlığında, İnsan Kaynakları Daire Başkanı ve Mütevelli Heyet Temsilcisinden oluşur. Ayrıca gerekli görüldüğü takdirde ilgili birim amirleri de Komisyona dahil edilebilir.\n(3) Boş kadrolara atanmak ve yükselmek için gerekli şartları sağlayan personelin bulunamaması halinde boş kadrolara Genel Sekreterin teklifi, Rektörün uygun görüşü ve Mütevelli Heyet Başkanının onayı ile tedviren görevlendirme yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Personelin yükselmesi; bu Yönergenin Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterleri taşıyan personelin İnsan Kaynakları Daire Başkanlığınca yapılacak duyuru üzerine usulüne uygun yazılı başvuru yapılması üzerine Komisyonunca kadro durumu ve ihtiyaçları ile bütçe imkanları değerlendirilerek kriterleri taşıyanlardan uygun görülenler Rektörün uygun görüşü ve Mütevelli Heyet Başkanının onayı ile yükseltilir. İdari Personel Mesleki Yükselme Yönergesi Kriterlerinde bir kadroya veya unvan için gerekli şartları taşımak bu kadroya veya unvana atama hakkı vermez. Üniversite bu kadrolara veya unvanlara yükselme için İdari Personel Mesleki Yükselme Yönergesindeki şartların dışında başka özel şartlar da arayabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Komisyon; Genel Sekreterin başkanlığında, İnsan Kaynakları Daire Başkanı ve Mütevelli Heyet Temsilcisinden oluşur. Ayrıca gerekli görüldüğü takdirde ilgili birim amirleri de Komisyona dahil edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Boş kadrolara atanmak ve yükselmek için gerekli şartları sağlayan personelin bulunamaması halinde boş kadrolara Genel Sekreterin teklifi, Rektörün uygun görüşü ve Mütevelli Heyet Başkanının onayı ile tedviren görevlendirme yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Personel Yer Değiştirme, Görevlendirme ve Kariyer Gelişimi",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Personel yer değiştirme, görevlendirme ve kariyer gelişimi",
+   "tam_metin": "(1) Personel, İnsan Kaynakları Daire Başkanlığına başvurarak yer değişikliği talebinde bulunabilir. Komisyonca, personelin yer değişikliği talebi Üniversitenin personel ihtiyacı değerlendirilerek karara bağlanır. Komisyonun yer değişikliği başvurularına ilişkin verdiği kararlar kesindir.\n(2) Personel, ihtiyaç olması halinde İnsan Kaynakları Daire Başkanlığının teklifi ve Genel Sekreterin uygun görüşü ve Rektörün onayı ile Üniversitenin birimlerinde görevlendirilebilir.\n(3) Uzman yardımcıları ve diğer personel kariyer gelişimi için çalıştıkları birimler dışında Üniversite iş ve işleyişini öğrenmek amacıyla İnsan Kaynakları Daire Başkanlığının teklifi, Genel Sekreterin uygun görüşü ve Rektörün onayı ile başka birimlerde tam zamanlı veya yarı zamanlı olarak görevlendirilebilir. Bu fıkra kapsamında görevlendirme, staj ve eğitime ilişkin usul ve esaslar İnsan Kaynakları Daire Başkanlığınca belirlenir ve ilgili birimler ve personel tarafından İnsan Kaynakları Daire Başkanlığınca belirlenen usul ve esaslara uyulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Personel, İnsan Kaynakları Daire Başkanlığına başvurarak yer değişikliği talebinde bulunabilir. Komisyonca, personelin yer değişikliği talebi Üniversitenin personel ihtiyacı değerlendirilerek karara bağlanır. Komisyonun yer değişikliği başvurularına ilişkin verdiği kararlar kesindir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Personel, ihtiyaç olması halinde İnsan Kaynakları Daire Başkanlığının teklifi ve Genel Sekreterin uygun görüşü ve Rektörün onayı ile Üniversitenin birimlerinde görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Uzman yardımcıları ve diğer personel kariyer gelişimi için çalıştıkları birimler dışında Üniversite iş ve işleyişini öğrenmek amacıyla İnsan Kaynakları Daire Başkanlığının teklifi, Genel Sekreterin uygun görüşü ve Rektörün onayı ile başka birimlerde tam zamanlı veya yarı zamanlı olarak görevlendirilebilir. Bu fıkra kapsamında görevlendirme, staj ve eğitime ilişkin usul ve esaslar İnsan Kaynakları Daire Başkanlığınca belirlenir ve ilgili birimler ve personel tarafından İnsan Kaynakları Daire Başkanlığınca belirlenen usul ve esaslara uyulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m12",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Uygulama",
+   "tam_metin": "(1) Bu Yönergeye göre idari personelin çalıştığı süreler Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterlerinde yer alan hükümlere göre belirlenir.\n(2) Bu Yönergede düzenlenmeyen kadrolara ilişkin işe alma ve yükselme usul ve esasları Mütevelli Heyet Başkanlığından alınacak onay ile belirlenir.\n(3) Bu yönergede düzenlenmeyen ve bu Yönergede düzenlenen ve 4857 sayılı Kanun veya ilgili mevzuat hükümleri ile çatışan hususlarda 4857 sayılı İş Kanunu hükümleri ve ilgili mevzuat hükümleri uygulanır.\n(4) Yönerge şartlarını taşıyan personelin yükselme değerlendirmeleri her yıl Ocak ayı içerisinde yapılır.\n(5) Lisans, Yüksek lisans (Tezli / Tezsiz), doktora, sahip olunan sertifikalar ile yabancı dil puanı gibi nedenlerle sağlanan hizmet süresi indirimlerinin her biri sadece unvan yükselme ve atamalarda yalnızca bir kez kullanılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeye göre idari personelin çalıştığı süreler Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterlerinde yer alan hükümlere göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönergede düzenlenmeyen kadrolara ilişkin işe alma ve yükselme usul ve esasları Mütevelli Heyet Başkanlığından alınacak onay ile belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu yönergede düzenlenmeyen ve bu Yönergede düzenlenen ve 4857 sayılı Kanun veya ilgili mevzuat hükümleri ile çatışan hususlarda 4857 sayılı İş Kanunu hükümleri ve ilgili mevzuat hükümleri uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yönerge şartlarını taşıyan personelin yükselme değerlendirmeleri her yıl Ocak ayı içerisinde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Lisans, Yüksek lisans (Tezli / Tezsiz), doktora, sahip olunan sertifikalar ile yabancı dil puanı gibi nedenlerle sağlanan hizmet süresi indirimlerinin her biri sadece unvan yükselme ve atamalarda yalnızca bir kez kullanılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_gm1",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Üniversitenin mevcut kadrolarında bulunan personelin ücret ve mali…",
+   "tam_metin": "(1) Üniversitenin mevcut kadrolarında bulunan personelin ücret ve mali hakları korunur.\n(2) 31.12.2026 tarihine kadar yapılacak Uzman Yardımcılığı mülakatına 1 yıl süre ile Üniversitede fiilen çalışmış olan lisans ve lisans üstü mezunları Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterlerinde Uzman Yardımcılığına yükselmede süre şartı aranmaksızın katılabilirler.\n(3) 31.12.2026 tarihine kadar unvanlara yapılacak atamalar veya görevlendirmeler Genel Sekreterlik tarafından resen yapılır.\n(4) Sekreter kadrosunda görev yapan personelin unvan yükseltme süreçleri, Büro Görevlisi unvanı için belirlenmiş olan kriterlere göre yapılır.\n(5) Lisans mezunu, mesleki alanda toplam 15 (on beş) yıl fiili kurum içi ve kurum dışı çalışma süresine sahip olan personel, Değerlendirme Komisyonunun uygun görüşü üzerine Uzman unvanına yükseltilebilir.\n(6) Bu Yönerge yürürlüğe girdiği tarihte Memur, Büro Memuru, Büro Elemanı kadrolarında bulunanlar Büro Görevlisi olarak atanmış sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin mevcut kadrolarında bulunan personelin ücret ve mali hakları korunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "31.12.2026 tarihine kadar yapılacak Uzman Yardımcılığı mülakatına 1 yıl süre ile Üniversitede fiilen çalışmış olan lisans ve lisans üstü mezunları Ek-1 OSTİM Teknik Üniversitesi İdari Personel Mesleki Yükselme Yönergesi Kriterlerinde Uzman Yardımcılığına yükselmede süre şartı aranmaksızın katılabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "31.12.2026 tarihine kadar unvanlara yapılacak atamalar veya görevlendirmeler Genel Sekreterlik tarafından resen yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Sekreter kadrosunda görev yapan personelin unvan yükseltme süreçleri, Büro Görevlisi unvanı için belirlenmiş olan kriterlere göre yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Lisans mezunu, mesleki alanda toplam 15 (on beş) yıl fiili kurum içi ve kurum dışı çalışma süresine sahip olan personel, Değerlendirme Komisyonunun uygun görüşü üzerine Uzman unvanına yükseltilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bu Yönerge yürürlüğe girdiği tarihte Memur, Büro Memuru, Büro Elemanı kadrolarında bulunanlar Büro Görevlisi olarak atanmış sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m13",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_m14",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:idari_personel_atanma_mesleki_yukselme_yer_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ – İDARİ PERSONEL MESLEKİ ATAMA VE YÜKSELME TABLOSU",
+   "tam_metin": "OSTİM TEKNİK ÜNİVERSİTESİ – İDARİ PERSONEL MESLEKİ ATAMA VE YÜKSELME TABLOSU\nUNVAN | İLK İŞE GİRİŞ | YÜKSELEBİLECEĞİ UNVAN(lar) | YÜKSELME | ATANACAK KADROLAR\nMİNİMUM EĞİTİM | MİNİMUM DENEYİM | YÜKSELME ŞARTLARI | SÜRE ŞARTI | SÜRE ŞARTINI AZALTAN HALLER\nBüro Görevlisi | Lise | 0 yıl | Uzman Yardımcısı | Büro Görevlisi unvanından Uzman Yardımcılığı unvanına yükselebilmek için en az ön lisans diplomasına sahip olmak ve fiilen 5 yıl çalışmak olmak ve bu sürenin en az 2 yılını Üniversitede çalışması şarttır. | 5 yıl Veya | - Ön Lisans+5yıl -Lisans + 4 Yıl - Yüksek Lisans (Tezli +2 Yıl, Tezsiz + 3 Yıl) - İlgili Alanda Geçerli Sertifika ve Eğitim (komisyon tarafından değerlendirilir) + 1 Yıl **\nUzman Yardımcısı | Ön Lisans | 5 yıl | Uzman | Uzman Yardımcılığı unvanından Uzmanlık unvanına yükselebilmek için lisans ve üstü mezunu olmak, en az 5 yıl Üniversitede fiilen uzman yardımcısı olarak çalışmak şarttır. | 5 yıl Veya | - Yüksek Lisans(Tezli) + 3 Yıl - Doktora + 1 Yıl - İlgili Alanda Geçerli Sertifika ve Eğitim (komisyon tarafından değerlendirilir) + 1 Yıl** | Uzman yardımcısı unvanını alanlar Bölüm Sekreteri, Yönetici Asistanı, Sekreter kadrolarına atanabilirler veya görevlendirilebilirler.\nUzman | 🎓 Lisans | ⏳ 5 yıl | Baş uzman | Uzman unvanından Başuzmanlık unvanına yükselebilmek ve atanabilmek için lisans ve üstü mezunu olmak ve 7 yıl sigortalı olarak çalışmış olmak ve çalışılan bu sürenin en az 5 yılını Üniversitede fiilen uzman olarak çalışmak şarttır. | 5 yıl Veya | - Yüksek Lisans(Tezli) + 3 Yıl - Doktora + 1 Yıl - İlgili Alanda Geçerli Sertifika ve Eğitim (komisyon tarafından değerlendirilir) + 1 Yıl** | Uzman unvanını alanlar Bölüm Sekreteri, Fakülte / Yüksekokul / Enstitü Sekreteri kadrolarına atanabilirler veya görevlendirilebilirler.\nBaş Uzman | Lisans | 7yıl | Fakülte / YO Sekreteri / Enstitü Sekreteri, Diğer Yöneticilik Kadroları | Baş Uzman unvanını alanlar Fakülte / Yüksekokul / Enstitü Sekreteri kadrolarına atanabilirler veya görevlendirilebilirler.\n* Son beş yılda YDS, YÖKDİL, YKSDİL, TOEFL, IELTS vb. sınavlardan en az 40 puan (YDS eşdeğeri olarak) ve üzeri almış olanlar yükselme değerlendirmesinde kurumiçi süresini\n1 yıl tamamlamış sayılır.\n**İlgili alanda geçerli sertifika ile ilgili olarak, sertifika vermeye yetkili kurumlardan alınan belgelerin; ilgili eğitim süreçlerine katılım sağlanmış olmak, bu kapsamda yapılan\nsınavlardan başarılı olmak ve bu durumları belgelendirmek şartlarını sağlamak kaydıyla değerlendirmeye alınması esastır. Söz konusu sertifikalar komisyon tarafından değerlendirilerek\nuygun görülen süre bu kapsamda yükseltmeye esas çalışmadan sayılır.\n*** Uzman yardımcısı, uzman ve baş uzman unvanlarına yapılacak yükseltme ve atamalarda kurum içinde veya dışında geçen hizmetlerinden önlisans/lisans diplomasını aldığı tarihten\nsonra çalıştığı sürelerden sadece Üniversitede çalışabileceği alanı ile ilgili olduğu belgeleriyle tevsik edilen süreler bu yönergede belirtilen sürelerden sayılır.\n**** Bölüm Sekreteri, Fakülte/Yüksekokul/ Enstitü Sekreteri, kadrolarında bulunanlar Uzman Yrd., Uzman, Baş Uzman unvanlarından taşıdıkları şartlara göre unvanı hakederler.\n***** Müdür, Müdür Yardımcısı, Daire Başkanı ve diğer yönetici kadrolarında bulunan personelden gerektiği takdirde Uzman veya Baş Uzman unvanlı kadrolara atanabilirler.\n****** Yabancı Dil Puan sonuçları sınav tarihinden itibaren 5 yıl geçerlidir. 5 yıl süreyi geçen puanlar dikkate alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ – İDARİ PERSONEL MESLEKİ ATAMA VE YÜKSELME TABLOSU\nUNVAN | İLK İŞE GİRİŞ | YÜKSELEBİLECEĞİ UNVAN(lar) | YÜKSELME | ATANACAK KADROLAR\nMİNİMUM EĞİTİM | MİNİMUM DENEYİM | YÜKSELME ŞARTLARI | SÜRE ŞARTI | SÜRE ŞARTINI AZALTAN HALLER\nBüro Görevlisi | Lise | 0 yıl | Uzman Yardımcısı | Büro Görevlisi unvanından Uzman Yardımcılığı unvanına yükselebilmek için en az ön lisans diplomasına sahip olmak ve fiilen 5 yıl çalışmak olmak ve bu sürenin en az 2 yılını Üniversitede çalışması şarttır. | 5 yıl Veya | - Ön Lisans+5yıl -Lisans + 4 Yıl - Yüksek Lisans (Tezli +2 Yıl, Tezsiz + 3 Yıl) - İlgili Alanda Geçerli Sertifika ve Eğitim (komisyon tarafından değerlendirilir) + 1 Yıl **\nUzman Yardımcısı | Ön Lisans | 5 yıl | Uzman | Uzman Yardımcılığı unvanından Uzmanlık unvanına yükselebilmek için lisans ve üstü mezunu olmak, en az 5 yıl Üniversitede fiilen uzman yardımcısı olarak çalışmak şarttır. | 5 yıl Veya | - Yüksek Lisans(Tezli) + 3 Yıl - Doktora + 1 Yıl - İlgili Alanda Geçerli Sertifika ve Eğitim (komisyon tarafından değerlendirilir) + 1 Yıl** | Uzman yardımcısı unvanını alanlar Bölüm Sekreteri, Yönetici Asistanı, Sekreter kadrolarına atanabilirler veya görevlendirilebilirler.\nUzman | 🎓 Lisans | ⏳ 5 yıl | Baş uzman | Uzman unvanından Başuzmanlık unvanına yükselebilmek ve atanabilmek için lisans ve üstü mezunu olmak ve 7 yıl sigortalı olarak çalışmış olmak ve çalışılan bu sürenin en az 5 yılını Üniversitede fiilen uzman olarak çalışmak şarttır. | 5 yıl Veya | - Yüksek Lisans(Tezli) + 3 Yıl - Doktora + 1 Yıl - İlgili Alanda Geçerli Sertifika ve Eğitim (komisyon tarafından değerlendirilir) + 1 Yıl** | Uzman unvanını alanlar Bölüm Sekreteri, Fakülte / Yüksekokul / Enstitü Sekreteri kadrolarına atanabilirler veya görevlendirilebilirler.\nBaş Uzman | Lisans | 7yıl | Fakülte / YO Sekreteri / Enstitü Sekreteri, Diğer Yöneticilik Kadroları | Baş Uzman unvanını alanlar Fakülte / Yüksekokul / Enstitü Sekreteri kadrolarına atanabilirler veya görevlendirilebilirler.\n* Son beş yılda YDS, YÖKDİL, YKSDİL, TOEFL, IELTS vb. sınavlardan en az 40 puan (YDS eşdeğeri olarak) ve üzeri almış olanlar yükselme değerlendirmesinde kurumiçi süresini\n1 yıl tamamlamış sayılır.\n**İlgili alanda geçerli sertifika ile ilgili olarak, sertifika vermeye yetkili kurumlardan alınan belgelerin; ilgili eğitim süreçlerine katılım sağlanmış olmak, bu kapsamda yapılan\nsınavlardan başarılı olmak ve bu durumları belgelendirmek şartlarını sağlamak kaydıyla değerlendirmeye alınması esastır. Söz konusu sertifikalar komisyon tarafından değerlendirilerek\nuygun görülen süre bu kapsamda yükseltmeye esas çalışmadan sayılır.\n*** Uzman yardımcısı, uzman ve baş uzman unvanlarına yapılacak yükseltme ve atamalarda kurum içinde veya dışında geçen hizmetlerinden önlisans/lisans diplomasını aldığı tarihten\nsonra çalıştığı sürelerden sadece Üniversitede çalışabileceği alanı ile ilgili olduğu belgeleriyle tevsik edilen süreler bu yönergede belirtilen sürelerden sayılır.\n**** Bölüm Sekreteri, Fakülte/Yüksekokul/ Enstitü Sekreteri, kadrolarında bulunanlar Uzman Yrd., Uzman, Baş Uzman unvanlarından taşıdıkları şartlara göre unvanı hakederler.\n***** Müdür, Müdür Yardımcısı, Daire Başkanı ve diğer yönetici kadrolarında bulunan personelden gerektiği takdirde Uzman veya Baş Uzman unvanlı kadrolara atanabilirler.\n****** Yabancı Dil Puan sonuçları sınav tarihinden itibaren 5 yıl geçerlidir. 5 yıl süreyi geçen puanlar dikkate alınmaz.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 16.03.2026 166 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 22.04.2026 92 Değişiklik Yapıldığı Mütevelli Heyeti Toplantısının Tarihi Sayısı 1. 20.08.2026 94"
+}

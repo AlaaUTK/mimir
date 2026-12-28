@@ -1,0 +1,5 @@
+# Geliştirme ve test bağımlılıkları (çalışan sistem için gerekmez).
+# Kurulum:  pip install -r requirements-dev.txt
+# Tarayıcı testleri bilgisayarda kurulu Google Chrome'u kullanır; ayrıca tarayıcı indirmek gerekmez.
+playwright==1.65.3
+greenlet==3.5.6

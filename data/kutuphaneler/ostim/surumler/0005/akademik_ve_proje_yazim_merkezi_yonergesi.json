@@ -1,0 +1,402 @@
+{
+ "mevzuat_id": "mevzuat:akademik_ve_proje_yazim_merkezi_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Akademik ve Proje Yazım Merkezi Yönergesi",
+ "kisa_ad": "Akademik ve Proje Yazım Merkezi Yönergesi",
+ "madde_prefix": "akademik_ve_proje_yazim_merkezi_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "018 AKADEMİK VE PROJE YAZIM MERKEZİ YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesinde çalışan akademisyenlerin yabancı (İngilizce) ve Türkçe dillerinde daha kaliteli makale, bildiri, rapor vb. yayınları yapabilmeleri ve ilgili fon kuruluşları tarafından onaylanması daha muhtemel projeler için gerekli akademik yazım ve proje yazım becerilerini geliştirme konusunda akademik destek vermek amacıyla kurulmuş olan Merkez’in tüm faaliyetlerin yürütülmesine ilişkin hususları düzenlemektir. Bununla birlikte, Üniversitemiz; gerek başvuru sahibi konumunda sunduğu projeler ile gerekse kamu kurumları, diğer üniversiteler, yerel yönetimler, meslek kuruluşları ve sivil toplum kuruluşları ile iş birliği içinde yürüteceği ortak projeler çerçevesinde proje kültürünün yaygınlaşmasını hedeflemektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesinde çalışan akademisyenlerin yabancı (İngilizce) ve Türkçe dillerinde daha kaliteli makale, bildiri, rapor vb. yayınları yapabilmeleri ve ilgili fon kuruluşları tarafından onaylanması daha muhtemel projeler için gerekli akademik yazım ve proje yazım becerilerini geliştirme konusunda akademik destek vermek amacıyla kurulmuş olan Merkez’in tüm faaliyetlerin yürütülmesine ilişkin hususları düzenlemektir. Bununla birlikte, Üniversitemiz; gerek başvuru sahibi konumunda sunduğu projeler ile gerekse kamu kurumları, diğer üniversiteler, yerel yönetimler, meslek kuruluşları ve sivil toplum kuruluşları ile iş birliği içinde yürüteceği ortak projeler çerçevesinde proje kültürünün yaygınlaşmasını hedeflemektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge; OSTİM Teknik Üniversitesi Akademik ve Proje Yazım Merkezi’nin amaçlarına, faaliyet alanına ve çalışma şekillerine ilişkin hususları kapsamaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; OSTİM Teknik Üniversitesi Akademik ve Proje Yazım Merkezi’nin amaçlarına, faaliyet alanına ve çalışma şekillerine ilişkin hususları kapsamaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge 2547 sayılı Yükseköğretim Kanununun 14’üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge 2547 sayılı Yükseköğretim Kanununun 14’üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Merkez: Akademik ve Proje Yazım Merkezini,\nb) Müdür: Merkezin Müdürünü,\nc) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nd) Üniversite: OSTİM Teknik Üniversitesini,\ne) Akademisyen: OSTİM Teknik Üniversitesi’nde görevli Öğretim Elemanını,\nf) Akademik Danışman: Merkezde görevli Bilimsel Makale Yazım/Proje Yazım Akademik Danışmanı,\ng) İdari Personel: Merkezde görevli, idari faaliyetleri yürüten personeli ifade eder",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez: Akademik ve Proje Yazım Merkezini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Akademisyen: OSTİM Teknik Üniversitesi’nde görevli Öğretim Elemanını,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Akademik Danışman: Merkezde görevli Bilimsel Makale Yazım/Proje Yazım Akademik Danışmanı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İdari Personel: Merkezde görevli, idari faaliyetleri yürüten personeli ifade eder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Yönetim Organları ile Görevleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür\nb) Bilimsel Makale Yazım Akademik Danışmanlar\nc) Proje Yazım Akademik Danışmanlar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilimsel Makale Yazım Akademik Danışmanlar"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Proje Yazım Akademik Danışmanlar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Yönetim Organları ile Görevleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Üniversitede çalışma alanı ile ilgili birimlerde görevli öğretim elemanları arasından bir yıl süreyle görev yapmak üzere Rektör tarafından görevlendirilir. Süresi biten Müdür yeniden görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Üniversitede çalışma alanı ile ilgili birimlerde görevli öğretim elemanları arasından bir yıl süreyle görev yapmak üzere Rektör tarafından görevlendirilir. Süresi biten Müdür yeniden görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Yönetim Organları ile Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkez bünyesinde çalışacak akademik danışmanlar arasında iş bölümü yapmak, toplantıya çağırmak ve bu toplantılara başkanlık yapmak,\nb) Yazım ve proje danışmanlık başvuru sayısı ve gününe göre görüşme programı hazırlamak, Merkezin düzenli ve etkin çalışmasını sağlamak,\nc) Akademisyenlerin akademik yazma ve proje yazma becerilerini geliştirmeleri için eğitimler düzenlemek,\nd) Danışmanların çalışmalarıyla ilgili olarak profesyonelliğe ve etik kurallara uymalarını sağlamak,\ne) Merkezin, bütçeyle ilgili önerilerini görüşmek ve Rektöre sunulmak üzere son halini vermek.\nf) Her eğitim-öğretim dönemi sonunda, merkezin yıllık çalışma raporunu Rektörlüğe sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez bünyesinde çalışacak akademik danışmanlar arasında iş bölümü yapmak, toplantıya çağırmak ve bu toplantılara başkanlık yapmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yazım ve proje danışmanlık başvuru sayısı ve gününe göre görüşme programı hazırlamak, Merkezin düzenli ve etkin çalışmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Akademisyenlerin akademik yazma ve proje yazma becerilerini geliştirmeleri için eğitimler düzenlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Danışmanların çalışmalarıyla ilgili olarak profesyonelliğe ve etik kurallara uymalarını sağlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Merkezin, bütçeyle ilgili önerilerini görüşmek ve Rektöre sunulmak üzere son halini vermek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Her eğitim-öğretim dönemi sonunda, merkezin yıllık çalışma raporunu Rektörlüğe sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Yönetim Organları ile Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Bilimsel Makale Yazım Akademik Danışmanları",
+   "tam_metin": "(1) Makale Yazım Akademik Danışmanlar; tercihen en az 5 yıl akademik deneyime sahip, doktorasını yapmış akademisyenlerden ve İngilizce ve Türkçe Hazırlık Okulunda görevli birer öğretim görevlisinden oluşur. Gerektiğinde Müdür, dışarıdan bu alanda uzman kişilerin de görevlendirilmesini Rektörden talep edebilir.\n(2) Akademik Danışmanlar bir yıl süreyle görev yapmak üzere Rektör tarafından görevlendirilir. Süresi biten Akademik Danışman yeniden görevlendirilebilir.\n(3) Süresi bitmeden ayrılan Akademik Danışman’ın yerine kalan süreyi tamamlamak üzere yeni Akademik Danışman aynı usulle görevlendirilir.\n(4) Akademik Danışmanlar, hazırlanacak akademik yayınların fikri sınai mülkiyet hakkı içerecek olabilmesi nedeniyle, yapacakları görevlerde, bilgi sahibi oldukları konuları içeren bir gizlilik sözleşmesi imzalar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Makale Yazım Akademik Danışmanlar; tercihen en az 5 yıl akademik deneyime sahip, doktorasını yapmış akademisyenlerden ve İngilizce ve Türkçe Hazırlık Okulunda görevli birer öğretim görevlisinden oluşur. Gerektiğinde Müdür, dışarıdan bu alanda uzman kişilerin de görevlendirilmesini Rektörden talep edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademik Danışmanlar bir yıl süreyle görev yapmak üzere Rektör tarafından görevlendirilir. Süresi biten Akademik Danışman yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Süresi bitmeden ayrılan Akademik Danışman’ın yerine kalan süreyi tamamlamak üzere yeni Akademik Danışman aynı usulle görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Akademik Danışmanlar, hazırlanacak akademik yayınların fikri sınai mülkiyet hakkı içerecek olabilmesi nedeniyle, yapacakları görevlerde, bilgi sahibi oldukları konuları içeren bir gizlilik sözleşmesi imzalar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Yönetim Organları ile Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Bilimsel Makale Yazım Akademik Danışmanların Görevleri",
+   "tam_metin": "(1) Bilimsel makale yazım akademik danışmanların görevleri:\na) OSTİM Teknik Üniversitesi akademisyenleri tarafından hazırlanan makaleleri, akademisyenin talebine bağlı olarak, yazım iyileştirmesi (gramer/anlam) amacıyla yayınlanması için yayınevine göndermeden önce editörlük yapmak,\nb) Akademisyenlere çalışması ile ilgili geri bildirim vererek daha etkili makale yazmalarına yardımcı olmak,\nc) Gerektiğinde akademisyenlerle yüz yüze veya online çalışmak,\nd) Akademik personelin uzmanlık alanına girmeksizin dil ve anlatım ile ilgili konularda yönlendirme yapmak, tavsiyelerde bulunmak.\ne) Makale iyileştirme kapsamında; gerekli gizlilik, fikri mülkiyet ve telif haklarını gözeterek ve üçüncü kişilerle paylaşmayarak danışmanlık görevini yerine getirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel makale yazım akademik danışmanların görevleri:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "OSTİM Teknik Üniversitesi akademisyenleri tarafından hazırlanan makaleleri, akademisyenin talebine bağlı olarak, yazım iyileştirmesi (gramer/anlam) amacıyla yayınlanması için yayınevine göndermeden önce editörlük yapmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Akademisyenlere çalışması ile ilgili geri bildirim vererek daha etkili makale yazmalarına yardımcı olmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Gerektiğinde akademisyenlerle yüz yüze veya online çalışmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Akademik personelin uzmanlık alanına girmeksizin dil ve anlatım ile ilgili konularda yönlendirme yapmak, tavsiyelerde bulunmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Makale iyileştirme kapsamında; gerekli gizlilik, fikri mülkiyet ve telif haklarını gözeterek ve üçüncü kişilerle paylaşmayarak danışmanlık görevini yerine getirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Yönetim Organları ile Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Proje Yazım Akademik Danışmanları",
+   "tam_metin": "(1) Proje Yazım Akademik Danışmanları bir yıl süreyle görev yapmak üzere Rektör tarafından görevlendirilir. Süresi biten Danışman yeniden görevlendirilebilir.\n(2) Proje Yazım Akademik Danışmanın Görevleri:\na) Amacı açıkça ortaya koymak, hedeflere uygun olarak çalışma planını oluşturmak,\nb) Ekibin doğru kişilerden oluşmasını sağlamak. Ekibin üyeleri arasında etkin bir iletişim ortamı kurmak,\nc) Çalışmaların gelişimini gözden geçirmek amacıyla toplantıları düzenlemek ve yönetmek,\nd) Ekip çalışması üzerinde olumsuz etkileri olan davranışları zamanında fark etmek ve çözümlemek.\ne) Proje danışmanlık faaliyeti kapsamında; gerekli gizlilik, fikri mülkiyet ve telif haklarını gözeterek ve üçüncü kişilerle paylaşmayarak danışmanlık görevini yerine getirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Proje Yazım Akademik Danışmanları bir yıl süreyle görev yapmak üzere Rektör tarafından görevlendirilir. Süresi biten Danışman yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Proje Yazım Akademik Danışmanın Görevleri:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Amacı açıkça ortaya koymak, hedeflere uygun olarak çalışma planını oluşturmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ekibin doğru kişilerden oluşmasını sağlamak. Ekibin üyeleri arasında etkin bir iletişim ortamı kurmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çalışmaların gelişimini gözden geçirmek amacıyla toplantıları düzenlemek ve yönetmek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ekip çalışması üzerinde olumsuz etkileri olan davranışları zamanında fark etmek ve çözümlemek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Proje danışmanlık faaliyeti kapsamında; gerekli gizlilik, fikri mülkiyet ve telif haklarını gözeterek ve üçüncü kişilerle paylaşmayarak danışmanlık görevini yerine getirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Çalışma Usulü, Mali ve Fikri Haklar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Akademik ve Proje Yazım Merkezinin çalışma usulü",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi akademisyenleri, isteğe bağlı olarak, projeleri/makaleleri için yazım desteği almak üzere, akademik ve proje yazım merkezine müracaat ederek idari personel aracılığı ile randevu alır.\n(2) Akademisyen randevu tarihinde, hazırladığı projesini/makalesini üzerinde değişiklik/yorum yapılacak formda (.docx uzantılı) merkeze teslim eder.\n(3) Merkez projenin/makalenin teslimatını tarih-saat olarak kayıt altına alır. Merkez, gelen talebe uygun olarak Üye eşleşmesi yapar ve Üye – Akademisyen görüşmelerini planlar, takip eder.\n(4) Danışmanlık verilecek projenin/makalenin görüşme tarihlerini ve planını, Akademik Danışmana ve Akademisyene bildirir.\n(5) Akademik Danışmanların ve akademisyenlerin etik kurallara riayetini denetler.\n(6) Merkez, ihtiyaca binaen Akademisyenlerin akademik yazma ve proje yazma becerilerini geliştirmeleri için ilgili birimlerle koordineli şekilde eğitimler düzenler.\n(7) Merkez, her eğitim-öğretim dönemi sonunda, merkezin yıllık çalışma raporunu Rektörlüğe sunar.\n(8) Merkez tercüme yapmaz, proje/makale yazmaz. Sadece yazım kuralları kapsamında düzeltme yapar, başvurulacak proje kapsamında tavsiyede bulunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi akademisyenleri, isteğe bağlı olarak, projeleri/makaleleri için yazım desteği almak üzere, akademik ve proje yazım merkezine müracaat ederek idari personel aracılığı ile randevu alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademisyen randevu tarihinde, hazırladığı projesini/makalesini üzerinde değişiklik/yorum yapılacak formda (.docx uzantılı) merkeze teslim eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Merkez projenin/makalenin teslimatını tarih-saat olarak kayıt altına alır. Merkez, gelen talebe uygun olarak Üye eşleşmesi yapar ve Üye – Akademisyen görüşmelerini planlar, takip eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Danışmanlık verilecek projenin/makalenin görüşme tarihlerini ve planını, Akademik Danışmana ve Akademisyene bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Akademik Danışmanların ve akademisyenlerin etik kurallara riayetini denetler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Merkez, ihtiyaca binaen Akademisyenlerin akademik yazma ve proje yazma becerilerini geliştirmeleri için ilgili birimlerle koordineli şekilde eğitimler düzenler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Merkez, her eğitim-öğretim dönemi sonunda, merkezin yıllık çalışma raporunu Rektörlüğe sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Merkez tercüme yapmaz, proje/makale yazmaz. Sadece yazım kuralları kapsamında düzeltme yapar, başvurulacak proje kapsamında tavsiyede bulunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Çalışma Usulü, Mali ve Fikri Haklar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Fikri ve Sınai Mülkiyet Hakları",
+   "tam_metin": "(1) Merkezin faaliyetleri kapsamında; bilimsel çalışmalardan doğacak ve toplumsal katma değer yaratabilecek, ticarileştirmeye konu olabilecek her türlü bilgi, girişim fikri, tasarım, marka, faydalı model, patent, telif gibi her türlü fikrî ve sınai mülkiyet hakkını ve bunların ticarileşmesi kapsamında;\na) 6769 sayılı Sınai Mülkiyet Kanunu’nun madde 121 (3)’te yer alan “Yükseköğretim kurumu, buluş üzerinde hak sahipliği talebinde bulunması durumunda, patent başvurusu yapmakla yükümlüdür.“ hükmü gereğince (buluş sahibi/sahipleri ile başka şekilde anlaşılmadığı sürece) Ostim Teknik Üniversitesi tarafından desteklenen projeler ve/veya Ostim Teknik Üniversitesi içinde yürütülen herhangi bir akademik çalışma sonucu ortaya çıkan buluş sahibi/sahiplerinin buluşlarına ait fikri ve sınai mülkiyet hakkı Ostim Teknik Üniversitesi’ne aittir.\nb) 6769 sayılı Fikri ve Sınai Mülkiyet Kanunu madde 121 (2) hükmü gereğince; buluş sahibi/sahipleri bir buluş yaptığında, bu buluşunu yazılı olarak (Buluş Bildirim Formu ile) ve 30 gün içerisinde Teknoloji Transfer Ofisi’ne yazılı olarak bildirmekle yükümlüdür. Buluş birden çok buluş sahibi tarafından gerçekleştirilmişse bu bildirim birlikte yapılabilir.\n(2) Proje çalışması gizli tutulacak ve her türlü telif hakkı korunacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyetleri kapsamında; bilimsel çalışmalardan doğacak ve toplumsal katma değer yaratabilecek, ticarileştirmeye konu olabilecek her türlü bilgi, girişim fikri, tasarım, marka, faydalı model, patent, telif gibi her türlü fikrî ve sınai mülkiyet hakkını ve bunların ticarileşmesi kapsamında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "6769 sayılı Sınai Mülkiyet Kanunu’nun madde 121 (3)’te yer alan “Yükseköğretim kurumu, buluş üzerinde hak sahipliği talebinde bulunması durumunda, patent başvurusu yapmakla yükümlüdür.“ hükmü gereğince (buluş sahibi/sahipleri ile başka şekilde anlaşılmadığı sürece) Ostim Teknik Üniversitesi tarafından desteklenen projeler ve/veya Ostim Teknik Üniversitesi içinde yürütülen herhangi bir akademik çalışma sonucu ortaya çıkan buluş sahibi/sahiplerinin buluşlarına ait fikri ve sınai mülkiyet hakkı Ostim Teknik Üniversitesi’ne aittir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "6769 sayılı Fikri ve Sınai Mülkiyet Kanunu madde 121 (2) hükmü gereğince; buluş sahibi/sahipleri bir buluş yaptığında, bu buluşunu yazılı olarak (Buluş Bildirim Formu ile) ve 30 gün içerisinde Teknoloji Transfer Ofisi’ne yazılı olarak bildirmekle yükümlüdür. Buluş birden çok buluş sahibi tarafından gerçekleştirilmişse bu bildirim birlikte yapılabilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Proje çalışması gizli tutulacak ve her türlü telif hakkı korunacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Çalışma Usulü, Mali ve Fikri Haklar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Mali İşler",
+   "tam_metin": "(1) Akademik Danışmanlara verdikleri hizmet için Üniversite Yönetim Kurulunun teklifi ve Mütevelli Heyetin onayı ile belirlenecek ilkelere göre ders ücreti ödenebilir. Bu ücret her yıl yapılacak ilk toplantıda belirlenir, ihtiyaç olması halinde yine Yönetim Kurulu tarafından düzenleme yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik Danışmanlara verdikleri hizmet için Üniversite Yönetim Kurulunun teklifi ve Mütevelli Heyetin onayı ile belirlenecek ilkelere göre ders ücreti ödenebilir. Bu ücret her yıl yapılacak ilk toplantıda belirlenir, ihtiyaç olması halinde yine Yönetim Kurulu tarafından düzenleme yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Çalışma Usulü, Mali ve Fikri Haklar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge Senatoda kabul edildikten sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge Senatoda kabul edildikten sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:akademik_ve_proje_yazim_merkezi_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Çalışma Usulü, Mali ve Fikri Haklar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü’nün koordinasyonunda ilgili Rektör Yardımcısı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeyi OSTİM Teknik Üniversitesi Rektörü’nün koordinasyonunda ilgili Rektör Yardımcısı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 24/10/2022 89/2 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 21/12/2022 68/3"
+}

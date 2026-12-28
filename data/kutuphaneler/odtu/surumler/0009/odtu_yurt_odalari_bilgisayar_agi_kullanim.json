@@ -1,0 +1,111 @@
+{
+ "mevzuat_id": "mevzuat:odtu_yurt_odalari_bilgisayar_agi_kullanim",
+ "ad": "ODTÜ Yurt Odaları Bilgisayar Ağı Kullanım Kuralları",
+ "kisa_ad": "Yurt Odaları Bilgisayar Ağı Kullanım Kuralları",
+ "madde_prefix": "odtu_yurt_odalari_bilgisayar_agi_kullanim",
+ "norm_turu": "Kurallar",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "123 Yurt Odaları Bilgisayar Ağı Kullanım Kuralları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_yurt_odalari_bilgisayar_agi_kullanim_giris",
+   "bolum": "GİRİŞ",
+   "madde_no": "Giriş",
+   "madde_basligi": "Dayanak ve karar",
+   "tam_metin": "(1) ODTÜ Yurt Odaları Bilgisayar Ağı Kullanım Kuralları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ Yurt Odaları Bilgisayar Ağı Kullanım Kuralları",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurt_odalari_bilgisayar_agi_kullanim_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Yurt odalarında öğrencilerin kişisel bilgisayarları için tahsis edilen…",
+   "tam_metin": "(1) Yurt odalarında öğrencilerin kişisel bilgisayarları için tahsis edilen ağ kaynakları (ağ bağlantısı, kullanıcı kodu, IPMAC adresi ikilisi, kampüs içi/dışı erişimi vb.) \"http://bilisimetigi.metu.edu.tr\" adresinde tam metni bulunan \"ODTÜ Bilgi İşlem ve Bilgisayar Ağı Kaynakları Kullanım Etiği\" çerçevesinde kullanılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt odalarında öğrencilerin kişisel bilgisayarları için tahsis edilen ağ kaynakları (ağ bağlantısı, kullanıcı kodu, IPMAC adresi ikilisi, kampüs içi/dışı erişimi vb.) \"http://bilisimetigi.metu.edu.tr\" adresinde tam metni bulunan \"ODTÜ Bilgi İşlem ve Bilgisayar Ağı Kaynakları Kullanım Etiği\" çerçevesinde kullanılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurt_odalari_bilgisayar_agi_kullanim_m2",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar…",
+   "tam_metin": "(1) Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar kullanılarak akademik, idari, eğitim ve araştırma birincil amaçlarına hizmet etmek üzere yapılmıştır. Ağ üzerindeki kişisel kullanımlar hiçbir zaman diğer kullanıcıların birincil ağ erişim gereksinimlerini (akademik, idari, eğitim, araştırma) yerine getirmelerine engel olmamalıdır. Bu doğrultuda ağ kaynaklarının kullanımında uyulması gereken kurallar ve yasaklanmış faaliyetler aşağıda belirtilmiştir: a. \"Peertopeer (P2P noktadan noktaya)\" dosya paylaşım programları, telif hakları ve lisansları ihlal etmenin yanı sıra, yüksek bant genişliği tüketerek birincil amaçlar için ağ kullanımına kaynak bırakmamaktadır. Bu nedenle, aşağıda sıralanan fakat bunlarla sınırlı olmayan tüm \"peertopeer\" dosya paylaşım araçlarının kullanılması yasaktır. KaZaA, iMesh, eDonkey2000, Gnutella, Napster, Aimster, Madster, FastTrack, Audiogalaxy, MFTP, eMule, Overnet, NeoModus, Direct Connect, Acquisition, BearShare, Gnucleus , GTKGnutella, LimeWire, Mactella, Morpheus, Phex, Qtella, Shareaza, XoLoX, OpenNap, WinMX, DC++, BitTorrent vs.. b. Ağ kaynaklarının şahsi kazanç ve kar amacı ile kullanılması yasaktır. c. Ağ kaynakları kullanılarak, kütlesel eposta gönderilmesi (mass mailing, mail bombing, spam) ve üçüncü şahısların göndermesine olanak sağlanması yasaktır. d. Yurt odalarında, servis veren (web hosting servisi, eposta servisi vb.) sunucu nitelikli bilgisayar bulundurulması yasaktır. e. Üniversite ağ kaynaklarının üniversite dışından kullanılmasına sebep olabilecek ya da üniversite dışındaki kişi ya da bilgisayarların kendilerini üniversite içindeymiş gibi tanıtmalarını sağlayacak her tür faaliyet (proxy, relay, IP sharer, NAT vb.) yasaktır. f. Ağ güvenliğini tehdit edici faaliyetlerde bulunmak (DoS saldırısı, portnetwork taraması vb.) yasaktır. g. Her bilgisayar için bir IP numarası tahsis edilmiştir. Bu IP numarasının ve/veya ağ arabiriminin donanım adresinin (MAC address) değiştirilmesi yasaktır. Değişikliğin zorunlu olduğu durumlarda (yeni bilgisayar alımı, ethernet kartının arızalanması vb.) değişiklik yapılmadan önce mutlaka Bilgi İşlem Daire Başkanlığı'ndan onay alınması gereklidir. h. Yurt odasında, adına kayıtlı bilgisayar bulunan her öğrenci, üniversite tarafından kendisine tahsis edilen kaynakların (ağ bağlantısı, kullanıcı kodu, IPMAC adresi ikilisi, kampüs içi/dışı erişimi vb.) kullanımından, güvenliğinden ve bu kaynakların bilinçli ya da bilinçsiz olarak üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek yasaklanmış faaliyetlerden birinci derecede sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar kullanılarak akademik, idari, eğitim ve araştırma birincil amaçlarına hizmet etmek üzere yapılmıştır. Ağ üzerindeki kişisel kullanımlar hiçbir zaman diğer kullanıcıların birincil ağ erişim gereksinimlerini (akademik, idari, eğitim, araştırma) yerine getirmelerine engel olmamalıdır. Bu doğrultuda ağ kaynaklarının kullanımında uyulması gereken kurallar ve yasaklanmış faaliyetler aşağıda belirtilmiştir: a. \"Peertopeer (P2P noktadan noktaya)\" dosya paylaşım programları, telif hakları ve lisansları ihlal etmenin yanı sıra, yüksek bant genişliği tüketerek birincil amaçlar için ağ kullanımına kaynak bırakmamaktadır. Bu nedenle, aşağıda sıralanan fakat bunlarla sınırlı olmayan tüm \"peertopeer\" dosya paylaşım araçlarının kullanılması yasaktır. KaZaA, iMesh, eDonkey2000, Gnutella, Napster, Aimster, Madster, FastTrack, Audiogalaxy, MFTP, eMule, Overnet, NeoModus, Direct Connect, Acquisition, BearShare, Gnucleus , GTKGnutella, LimeWire, Mactella, Morpheus, Phex, Qtella, Shareaza, XoLoX, OpenNap, WinMX, DC++, BitTorrent vs.. b. Ağ kaynaklarının şahsi kazanç ve kar amacı ile kullanılması yasaktır. c. Ağ kaynakları kullanılarak, kütlesel eposta gönderilmesi (mass mailing, mail bombing, spam) ve üçüncü şahısların göndermesine olanak sağlanması yasaktır. d. Yurt odalarında, servis veren (web hosting servisi, eposta servisi vb.) sunucu nitelikli bilgisayar bulundurulması yasaktır. e. Üniversite ağ kaynaklarının üniversite dışından kullanılmasına sebep olabilecek ya da üniversite dışındaki kişi ya da bilgisayarların kendilerini üniversite içindeymiş gibi tanıtmalarını sağlayacak her tür faaliyet (proxy, relay, IP sharer, NAT vb.) yasaktır. f. Ağ güvenliğini tehdit edici faaliyetlerde bulunmak (DoS saldırısı, portnetwork taraması vb.) yasaktır. g. Her bilgisayar için bir IP numarası tahsis edilmiştir. Bu IP numarasının ve/veya ağ arabiriminin donanım adresinin (MAC address) değiştirilmesi yasaktır. Değişikliğin zorunlu olduğu durumlarda (yeni bilgisayar alımı, ethernet kartının arızalanması vb.) değişiklik yapılmadan önce mutlaka Bilgi İşlem Daire Başkanlığı'ndan onay alınması gereklidir. h. Yurt odasında, adına kayıtlı bilgisayar bulunan her öğrenci, üniversite tarafından kendisine tahsis edilen kaynakların (ağ bağlantısı, kullanıcı kodu, IPMAC adresi ikilisi, kampüs içi/dışı erişimi vb.) kullanımından, güvenliğinden ve bu kaynakların bilinçli ya da bilinçsiz olarak üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek yasaklanmış faaliyetlerden birinci derecede sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurt_odalari_bilgisayar_agi_kullanim_m3",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki cezalardan…",
+   "tam_metin": "(1) Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki cezalardan bir ya da birkaçı uygulanabilir; Kampus içi ve/veya kampus dışı ağ erişiminin sınırlandırılması, Kampus içi ve/veya kampus dışı ağ erişiminin kapatilmasi, • Sunucu sistemler üzerindeki kullanıcı kodunun kapatılması, • Üniversite bünyesindeki soruşturma mekanizmalarının harekete geçirilmesi, • Adli yargı mekanizmalarının harekete geçirilmesi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki cezalardan bir ya da birkaçı uygulanabilir; Kampus içi ve/veya kampus dışı ağ erişiminin sınırlandırılması, Kampus içi ve/veya kampus dışı ağ erişiminin kapatilmasi, • Sunucu sistemler üzerindeki kullanıcı kodunun kapatılması, • Üniversite bünyesindeki soruşturma mekanizmalarının harekete geçirilmesi, • Adli yargı mekanizmalarının harekete geçirilmesi.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurt_odalari_bilgisayar_agi_kullanim_m4",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Kurallara uymadığı tesbit edilen öğrencilere Yurt Müdürlüğü aracılığı…",
+   "tam_metin": "(1) Kurallara uymadığı tesbit edilen öğrencilere Yurt Müdürlüğü aracılığı ile bildirim yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurallara uymadığı tesbit edilen öğrencilere Yurt Müdürlüğü aracılığı ile bildirim yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurt_odalari_bilgisayar_agi_kullanim_m5",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü…",
+   "tam_metin": "(1) Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü durumlarda metin üzerinde değişiklik yapılabilir. Kuralların güncel sürümüne bu sayfadan erişilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü durumlarda metin üzerinde değişiklik yapılabilir. Kuralların güncel sürümüne bu sayfadan erişilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yurt_odalari_bilgisayar_agi_kullanim_m6",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Sorularınızı ccnet@metu.edu.tr adresine iletebilirsiniz.",
+   "tam_metin": "(1) Sorularınızı ccnet@metu.edu.tr adresine iletebilirsiniz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sorularınızı ccnet@metu.edu.tr adresine iletebilirsiniz.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

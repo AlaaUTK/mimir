@@ -1,0 +1,663 @@
+{
+ "mevzuat_id": "mevzuat:odtu_is_sagligi_ve_guvenligi_yonergesi",
+ "ad": "ODTÜ İş Sağlığı ve Güvenliği Yönergesi",
+ "kisa_ad": "İş Sağlığı ve Güvenliği Yönergesi",
+ "madde_prefix": "odtu_is_sagligi_ve_guvenligi_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "064 İş Sağlığı ve Güvenliği Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı Orta Doğu Teknik Üniversitesinde iş sağlığı ve güvenliğinin sağlanması ve mevcut sağlık ve güvenlik şartlarının iyileştirilmesi için tüm tarafların görev, yetki, sorumluluk ve yükümlülüklerini düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı Orta Doğu Teknik Üniversitesinde iş sağlığı ve güvenliğinin sağlanması ve mevcut sağlık ve güvenlik şartlarının iyileştirilmesi için tüm tarafların görev, yetki, sorumluluk ve yükümlülüklerini düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge faaliyet konularına bakılmaksızın Orta Doğu Teknik Üniversitesindeki; a. Akademik birimler, idari birimler, araştırma ve uygulama merkezleri, enstitüler ve bağlı alt birimlerin yöneticileri ve çalışanlarını, b. Orta Doğu Teknik Üniversitesine bağlı tüm bina ve eklentilerini, c. İstihdam şekline bakılmaksızın proje yürütücülerince sözleşmeli olarak istihdam edilenleri, öğrenci statüsünde çalışanları ve stajyerleri, ç. 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununun ve ilgili diğer mevzuat çerçevesinde, üniversitenin mal ve hizmet alımı ile yapım işi yüklenicilerinin, alt yüklenicilerinin üniversite içerisindeki sözleşmeye dayalı faaliyetlerini, d. Faaliyet gösteren tüm kiracıları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge faaliyet konularına bakılmaksızın Orta Doğu Teknik Üniversitesindeki; a. Akademik birimler, idari birimler, araştırma ve uygulama merkezleri, enstitüler ve bağlı alt birimlerin yöneticileri ve çalışanlarını, b. Orta Doğu Teknik Üniversitesine bağlı tüm bina ve eklentilerini, c. İstihdam şekline bakılmaksızın proje yürütücülerince sözleşmeli olarak istihdam edilenleri, öğrenci statüsünde çalışanları ve stajyerleri, ç. 4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanununun ve ilgili diğer mevzuat çerçevesinde, üniversitenin mal ve hizmet alımı ile yapım işi yüklenicilerinin, alt yüklenicilerinin üniversite içerisindeki sözleşmeye dayalı faaliyetlerini, d. Faaliyet gösteren tüm kiracıları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmeliğin 8. Maddesinin\n(1) . fıkrasının (a) bendine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmeliğin 8. Maddesinin",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": ". fıkrasının (a) bendine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönetmeliğin uygulanmasında aşağıdaki tanımlar haricinde geçen tüm tanımlar, 6331 sayılı İş Sağlığı ve Güvenliği Kanununun tanımlar başlığı altında yer alan 3. Maddesindeki gibidir.\na) Üniversite: Orta Doğu Teknik Üniversitesini,\nb) Rektör / İşveren: Orta Doğu Teknik Üniversitesi Rektörünü,\nc) Üst Yönetici / İşveren Vekili: ODTÜ Rektörü ve/veya İş Sağlığı ve Güvenliği Faaliyetlerini yürütmek ve İş Sağlığı ve Güvenliği Kuruluna başkanlık etmek üzere Rektör tarafından görevlendirilen yöneticiyi,\nç) Birim / Bölüm: Üniversitenin herhangi bir bilim ve uzmanlık dalında eğitim sağlayan birimlerin, başkanlıkların, merkezlerin, müdürlüklerin, idari yapıların vb. her birini, 2\nd) Birim / Bölüm Yöneticisi: Birimin yönetiminde görev alan, rektör adına hareket eden, emir/talimat veren, görev ve yetki sınırlarına göre tüm yöneticileri (rektör yardımcısı, dekan, dekan yardımcısı, şube müdürü, başmüdür, müdür, müdür yardımcısı, bölüm başkanı, bölüm başkan yardımcısı, genel sekreter, fakülte sekreteri, enstitü ve yüksekokul müdürleri, daire başkanı, hukuk müşaviri, başhekim, başhekim yardımcıları, başhemşire vb.),\ne) Harcama Birimi: Satın alma ve/veya protokoller çerçevesinde belirli bir hizmet, yapım işi veya mal alımı gerçekleştiren birimi,\nf) Kurul: ODTÜ İş Sağlığı ve Güvenliği Kurulunu,\ng) İSG: İş Sağlığı ve Güvenliğini,\nğ) İSGB: İş Sağlığı ve Güvenliği Birimini,\nh) OSGB: Ortak Sağlık ve Güvenlik Birimini,\nı) İSG Birim Takip Sorumlusu: Birimlerde iş sağlığı ve güvenliği ile ilgili çalışmaları takip etme, izleme, tedbir alınmasını isteme, teklifte bulunma, çalışanlardan gelen teklifleri değerlendirme ve benzeri konularda bölüm/birim yönetimini temsil etmeye yetkili idari veya akademik çalışanı,\ni) Destek elemanı: Asli görevinin yanında iş sağlığı ve güvenliği ile ilgili önleme, koruma, tahliye, yangınla mücadele, ilk yardım ve benzeri konularda özel olarak görevlendirilmiş uygun donanım ve yeterli eğitime sahip kişiyi,\nj) Çalışan temsilcisi: İş sağlığı ve güvenliği ile ilgili çalışmalara katılma, çalışmaları izleme, tedbir alınmasını isteme, tekliflerde bulunma ve benzeri konularda çalışanları temsil etmeye yetkili çalışanı,\nk) Çalışan: Kendi özel kanunlarındaki statülerine bakılmaksızın kamu veya özel işyerlerinde istihdam edilen gerçek kişiyi ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönetmeliğin uygulanmasında aşağıdaki tanımlar haricinde geçen tüm tanımlar, 6331 sayılı İş Sağlığı ve Güvenliği Kanununun tanımlar başlığı altında yer alan 3. Maddesindeki gibidir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Rektör / İşveren: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üst Yönetici / İşveren Vekili: ODTÜ Rektörü ve/veya İş Sağlığı ve Güvenliği Faaliyetlerini yürütmek ve İş Sağlığı ve Güvenliği Kuruluna başkanlık etmek üzere Rektör tarafından görevlendirilen yöneticiyi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Birim / Bölüm: Üniversitenin herhangi bir bilim ve uzmanlık dalında eğitim sağlayan birimlerin, başkanlıkların, merkezlerin, müdürlüklerin, idari yapıların vb. her birini, 2"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Birim / Bölüm Yöneticisi: Birimin yönetiminde görev alan, rektör adına hareket eden, emir/talimat veren, görev ve yetki sınırlarına göre tüm yöneticileri (rektör yardımcısı, dekan, dekan yardımcısı, şube müdürü, başmüdür, müdür, müdür yardımcısı, bölüm başkanı, bölüm başkan yardımcısı, genel sekreter, fakülte sekreteri, enstitü ve yüksekokul müdürleri, daire başkanı, hukuk müşaviri, başhekim, başhekim yardımcıları, başhemşire vb.),"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Harcama Birimi: Satın alma ve/veya protokoller çerçevesinde belirli bir hizmet, yapım işi veya mal alımı gerçekleştiren birimi,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kurul: ODTÜ İş Sağlığı ve Güvenliği Kurulunu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İSG: İş Sağlığı ve Güvenliğini,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "İSGB: İş Sağlığı ve Güvenliği Birimini,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "OSGB: Ortak Sağlık ve Güvenlik Birimini,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "İSG Birim Takip Sorumlusu: Birimlerde iş sağlığı ve güvenliği ile ilgili çalışmaları takip etme, izleme, tedbir alınmasını isteme, teklifte bulunma, çalışanlardan gelen teklifleri değerlendirme ve benzeri konularda bölüm/birim yönetimini temsil etmeye yetkili idari veya akademik çalışanı,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Destek elemanı: Asli görevinin yanında iş sağlığı ve güvenliği ile ilgili önleme, koruma, tahliye, yangınla mücadele, ilk yardım ve benzeri konularda özel olarak görevlendirilmiş uygun donanım ve yeterli eğitime sahip kişiyi,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Çalışan temsilcisi: İş sağlığı ve güvenliği ile ilgili çalışmalara katılma, çalışmaları izleme, tedbir alınmasını isteme, tekliflerde bulunma ve benzeri konularda çalışanları temsil etmeye yetkili çalışanı,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Çalışan: Kendi özel kanunlarındaki statülerine bakılmaksızın kamu veya özel işyerlerinde istihdam edilen gerçek kişiyi ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Yöneticilerin ve Birim Sorumlularının Görev, Yetki ve Yükümlülükleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Rektör/Üst Yöneticinin Görev, Yetki ve Yükümlülükleri",
+   "tam_metin": "(1) Rektör/Üst yöneticinin görev, yetki ve yükümlülükleri aşağıdadır.\n(1) Rektör/Üst Yönetici, üniversitede alınması gereken iş sağlığı ve güvenliği tedbirlerinin belirlenmesi ve uygulanmasının izlenmesi, iş kazası ve meslek hastalıklarının önlenmesi, çalışanların ilk yardım ve acil tedavi ile koruyucu sağlık ve güvenlik hizmetlerinin yürütülmesi amacıyla;\na) Çalışanları arasından ilgili mevzuatta belirtilen niteliklere haiz bir veya birden fazla işyeri hekimi, iş güvenliği uzmanı ve gerektiğinde diğer sağlık personelini görevlendirir.\nb) Üniversitede gerekli niteliklere sahip personel bulunmaması halinde (1). fıkrada sayılan yükümlülüklerinin tamamını veya bir kısmını, OSGB’den hizmet alarak yerine getirebilir.\n(2) Rektör/Üst Yönetici,\na) İş sağlığı ve güvenliği hizmetleri ile ilgili görevlendirilen personelin etkin bir şekilde çalışması amacıyla gerekli ortamı sağlar ve bu hususta planlama ve düzenleme yapar, 3\nb) Görevlendirdiği kişi veya OSGB’nin görevlerini yerine getirmesi amacıyla araç, gereç, mekân vb. gerekli bütün ihtiyaçlarını karşılar,\nc) Üniversitede sağlık ve iş güvenliği hizmetini yürütenler arasında işbirliği ve koordinasyonu sağlar,\nç) Görevlendirdiği kişi veya hizmet aldığı OSGB tarafından iş sağlığı ve güvenliği ile ilgili mevzuata uygun olan ve yazılı olarak bildirilen talepleri yerine getirir ve/veya birimler hakkında bildirilen talepleri ilgili birim yöneticilerine bildirir,\nd) İşyeri hekimi, iş güvenliği uzmanı ve diğer sağlık personelinin görevlerini yerine getirebilmeleri için, T.C. Çalışma ve Sosyal Güvenlik Bakanlığınca belirlenen sürelerden az olmamak kaydı ile çalışma yapmasını sağlar.\n(3) 08.01.2013 tarihli ve 28532 Sayılı Resmî Gazetede yayımlanan “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında İş Sağlığı ve Güvenliği Kurulunu oluşturur.\n(4) 29.12.2012 tarihli ve 28512 Sayılı Resmî Gazetede yayımlanan “İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği” kapsamında İSGB’yi kurar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektör/Üst yöneticinin görev, yetki ve yükümlülükleri aşağıdadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 1,
+     "metin": "Rektör/Üst Yönetici, üniversitede alınması gereken iş sağlığı ve güvenliği tedbirlerinin belirlenmesi ve uygulanmasının izlenmesi, iş kazası ve meslek hastalıklarının önlenmesi, çalışanların ilk yardım ve acil tedavi ile koruyucu sağlık ve güvenlik hizmetlerinin yürütülmesi amacıyla;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çalışanları arasından ilgili mevzuatta belirtilen niteliklere haiz bir veya birden fazla işyeri hekimi, iş güvenliği uzmanı ve gerektiğinde diğer sağlık personelini görevlendirir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitede gerekli niteliklere sahip personel bulunmaması halinde (1). fıkrada sayılan yükümlülüklerinin tamamını veya bir kısmını, OSGB’den hizmet alarak yerine getirebilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Rektör/Üst Yönetici,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İş sağlığı ve güvenliği hizmetleri ile ilgili görevlendirilen personelin etkin bir şekilde çalışması amacıyla gerekli ortamı sağlar ve bu hususta planlama ve düzenleme yapar, 3"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Görevlendirdiği kişi veya OSGB’nin görevlerini yerine getirmesi amacıyla araç, gereç, mekân vb. gerekli bütün ihtiyaçlarını karşılar,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversitede sağlık ve iş güvenliği hizmetini yürütenler arasında işbirliği ve koordinasyonu sağlar,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Görevlendirdiği kişi veya hizmet aldığı OSGB tarafından iş sağlığı ve güvenliği ile ilgili mevzuata uygun olan ve yazılı olarak bildirilen talepleri yerine getirir ve/veya birimler hakkında bildirilen talepleri ilgili birim yöneticilerine bildirir,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşyeri hekimi, iş güvenliği uzmanı ve diğer sağlık personelinin görevlerini yerine getirebilmeleri için, T.C. Çalışma ve Sosyal Güvenlik Bakanlığınca belirlenen sürelerden az olmamak kaydı ile çalışma yapmasını sağlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "08.01.2013 tarihli ve 28532 Sayılı Resmî Gazetede yayımlanan “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında İş Sağlığı ve Güvenliği Kurulunu oluşturur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "29.12.2012 tarihli ve 28512 Sayılı Resmî Gazetede yayımlanan “İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği” kapsamında İSGB’yi kurar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Yöneticilerin ve Birim Sorumlularının Görev, Yetki ve Yükümlülükleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Birim / Bölüm Yöneticisinin Görev, Yetki ve Yükümlülükleri",
+   "tam_metin": "(1) İSG hizmetlerinin yürütülmesi için rektör/üst yönetici tarafından görevlendirilen işyeri hekimi, iş güvenliği uzmanı ve İSGB ile işbirliği yaparak koordineli hareket eder. İSG hizmetlerinde koordinasyonun sağlanması için birim yönetimini temsilen İSG birim takip sorumlusu görevlendirir. Birim yöneticisinin İSG birim takip sorumlusu görevlendirmesi kendi İSG yükümlülüklerini ortadan kaldırmaz.\n(2) Kendi emir ve talimatlarıyla faaliyet gösteren çalışanlarının İSG hizmetleri kapsamındaki yasal hak ve yükümlülüklerinden sorumludur.\n(3) İSGB’nin önerisi ve rektör/üst yöneticinin onayı ile programlanan İSG hizmetleri kapsamındaki her türlü eğitime çalışanlarının katılmasını sağlar.\n(4) Yürütülmekte olan faaliyetler veya işyerlerinden kaynaklı sağlık ve güvenlik riskleri hakkında çalışanlarını ve İSGB’yi bilgilendirir.\n(5) İSG hizmetleri kapsamında rektör/üst yönetici tarafından görevlendirilmiş olan işyeri hekimi ve iş güvenliği uzmanının birimlerde tespit ettiği tehlikeli durum ve çalışanlarının tehlikeli davranışları hakkında iş sağlığı ve güvenliği ile ilgili mevzuata uygun olan ve yazılı olarak bildirilen talepleri yerine getirir,\n(6) İş sağlığı ve güvenliği kurulunda alınan kararların gereğini yerine getirir.\n(7) Birimlerinde meydana gelen iş kazasına ve tespit edilen meslek hastalığına ilişkin tutanakları hazırlar ve en geç 2 (iki) iş günü içinde genel sekreterlik makamına, İSGB’ye ve personel daire başkanlığına bildirir.\n(8) Kendi emir ve talimatlarıyla faaliyet gösteren çalışanlarının yürüttükleri faaliyetler nedeniyle tehlike ve risklerden korunmalarını sağlayacak olan kişisel koruyucu donanımları İSGB ile koordineli bir şekilde belirleyerek temin edilmesini sağlar. Temin edilen kişisel koruyucu donanımları çalışanına zimmet tutanağı ile teslim ederek kullanmalarını sağlar.\n(9) İSG kuralları, kişisel koruyucu donanımların kullanımı, iş ekipmanının kullanımı vb. konularda gerekli talimatları hazırlayarak çalışanlarına tebliğ eder ve denetler. Denetim sonrası tespit edilen uygunsuzluklarla ilgili talimatlarda belirtilen gerekli yasal prosedürleri yürütür.\n(10) İşyerindeki tehlikelerden kaynaklı, çevresel etki veya doğal afetler sonucu oluşabilecek acil durumlar hakkında İSGB ve/veya sivil savunma uzmanı tarafından hazırlanan acil durum planlarını uygular. Acil durum müdahale ekiplerinin oluşturulması için çalışanları arasından ekiplerde görev alacak uygun destek elemanlarını belirler ve görevlendirir. Görevlendirdiği çalışanın herhangi bir sebeple birimden ayrılması durumunda yerine tekrar uygun destek elemanı görevlendirir. 4\n(11) Yılda en az bir kez sivil savunma uzmanı ve İSGB koordinasyonu ile birimlerinde acil durum tatbikatlarını planlayarak işyerinde uygular.\n(12) Çalışanının işe uygunluğunu denetler, mesleki yeterliliğinin yanında fiziksel ve zihinsel sağlık durumunu da değerlendirerek uygun işlerde çalışmasını sağlar. Çalışanın istihdam şeklini ve ilgili mevzuatı dikkate alarak yürüteceği görevine ilişkin görev tanımlarını oluşturarak çalışana tebliğ eder.\n(13) Yeni işe başlayan çalışanına uyum (oryantasyon) eğitimi verilmesini sağlar ve kayıt altına alır,\n(14) Yükseköğretim faaliyetlerinin yürütülmesinde çalışanların veya eğitim görenlerin tehlike ve risklerden korunması için gerekli düzenlemeleri yapar ve denetler.\n(15) Biriminde görev yapmakta olan çalışanlarının yürütmekte oldukları görevleri sırasında veya sonrasında yaptıkları faaliyetin eksik bırakılması ya da tehlike oluşturacak şekilde bırakılmasının engellenmesi için iş süreçlerini denetler ve gerekli güvenlik önlemlerinin alınması için gerekli önleyici ve düzeltici faaliyetleri uygular.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İSG hizmetlerinin yürütülmesi için rektör/üst yönetici tarafından görevlendirilen işyeri hekimi, iş güvenliği uzmanı ve İSGB ile işbirliği yaparak koordineli hareket eder. İSG hizmetlerinde koordinasyonun sağlanması için birim yönetimini temsilen İSG birim takip sorumlusu görevlendirir. Birim yöneticisinin İSG birim takip sorumlusu görevlendirmesi kendi İSG yükümlülüklerini ortadan kaldırmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kendi emir ve talimatlarıyla faaliyet gösteren çalışanlarının İSG hizmetleri kapsamındaki yasal hak ve yükümlülüklerinden sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İSGB’nin önerisi ve rektör/üst yöneticinin onayı ile programlanan İSG hizmetleri kapsamındaki her türlü eğitime çalışanlarının katılmasını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yürütülmekte olan faaliyetler veya işyerlerinden kaynaklı sağlık ve güvenlik riskleri hakkında çalışanlarını ve İSGB’yi bilgilendirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İSG hizmetleri kapsamında rektör/üst yönetici tarafından görevlendirilmiş olan işyeri hekimi ve iş güvenliği uzmanının birimlerde tespit ettiği tehlikeli durum ve çalışanlarının tehlikeli davranışları hakkında iş sağlığı ve güvenliği ile ilgili mevzuata uygun olan ve yazılı olarak bildirilen talepleri yerine getirir,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İş sağlığı ve güvenliği kurulunda alınan kararların gereğini yerine getirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Birimlerinde meydana gelen iş kazasına ve tespit edilen meslek hastalığına ilişkin tutanakları hazırlar ve en geç 2 (iki) iş günü içinde genel sekreterlik makamına, İSGB’ye ve personel daire başkanlığına bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Kendi emir ve talimatlarıyla faaliyet gösteren çalışanlarının yürüttükleri faaliyetler nedeniyle tehlike ve risklerden korunmalarını sağlayacak olan kişisel koruyucu donanımları İSGB ile koordineli bir şekilde belirleyerek temin edilmesini sağlar. Temin edilen kişisel koruyucu donanımları çalışanına zimmet tutanağı ile teslim ederek kullanmalarını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "İSG kuralları, kişisel koruyucu donanımların kullanımı, iş ekipmanının kullanımı vb. konularda gerekli talimatları hazırlayarak çalışanlarına tebliğ eder ve denetler. Denetim sonrası tespit edilen uygunsuzluklarla ilgili talimatlarda belirtilen gerekli yasal prosedürleri yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "İşyerindeki tehlikelerden kaynaklı, çevresel etki veya doğal afetler sonucu oluşabilecek acil durumlar hakkında İSGB ve/veya sivil savunma uzmanı tarafından hazırlanan acil durum planlarını uygular. Acil durum müdahale ekiplerinin oluşturulması için çalışanları arasından ekiplerde görev alacak uygun destek elemanlarını belirler ve görevlendirir. Görevlendirdiği çalışanın herhangi bir sebeple birimden ayrılması durumunda yerine tekrar uygun destek elemanı görevlendirir. 4",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Yılda en az bir kez sivil savunma uzmanı ve İSGB koordinasyonu ile birimlerinde acil durum tatbikatlarını planlayarak işyerinde uygular.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Çalışanının işe uygunluğunu denetler, mesleki yeterliliğinin yanında fiziksel ve zihinsel sağlık durumunu da değerlendirerek uygun işlerde çalışmasını sağlar. Çalışanın istihdam şeklini ve ilgili mevzuatı dikkate alarak yürüteceği görevine ilişkin görev tanımlarını oluşturarak çalışana tebliğ eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Yeni işe başlayan çalışanına uyum (oryantasyon) eğitimi verilmesini sağlar ve kayıt altına alır,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Yükseköğretim faaliyetlerinin yürütülmesinde çalışanların veya eğitim görenlerin tehlike ve risklerden korunması için gerekli düzenlemeleri yapar ve denetler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Biriminde görev yapmakta olan çalışanlarının yürütmekte oldukları görevleri sırasında veya sonrasında yaptıkları faaliyetin eksik bırakılması ya da tehlike oluşturacak şekilde bırakılmasının engellenmesi için iş süreçlerini denetler ve gerekli güvenlik önlemlerinin alınması için gerekli önleyici ve düzeltici faaliyetleri uygular.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Yöneticilerin ve Birim Sorumlularının Görev, Yetki ve Yükümlülükleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "İSG Birim Takip Sorumlusunun Görev, Yetki ve Yükümlülükleri",
+   "tam_metin": "(1) İSG Birim Takip Sorumlusu, asli görevinin yanında iş sağlığı ve güvenliği ile ilgili hizmetlerin yürütülmesinde birimi ile İSGB arasındaki koordinasyonu sağlar ve bu kapsamda;\na) Birimi ziyaret eden İş Sağlığı ve Güvenliği profesyoneline eşlik eder ve çalışmaların yürütülmesine yardımcı olur,\nb) Birimiyle ilgili İSGB’nin talep ettiği bilgi, belge, veri vb. içerikleri birim yöneticisinin onayını aldıktan sonra temin ederek veya hazırlayarak İSGB’ye gönderir,\nc) İSGB tarafından birim / bölümlerde yapılacak saha gözetimi ve denetim sonucunda tespit edilen uygunsuzlukları giderme çalışmalarını takip eder ve İSGB’ye geri bildirimde bulunur,\n(2) İSG Birim Takip Sorumlusu görev, yetki ve yükümlülükleri kapsamında Birim / Bölüm Yöneticisine karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İSG Birim Takip Sorumlusu, asli görevinin yanında iş sağlığı ve güvenliği ile ilgili hizmetlerin yürütülmesinde birimi ile İSGB arasındaki koordinasyonu sağlar ve bu kapsamda;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Birimi ziyaret eden İş Sağlığı ve Güvenliği profesyoneline eşlik eder ve çalışmaların yürütülmesine yardımcı olur,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Birimiyle ilgili İSGB’nin talep ettiği bilgi, belge, veri vb. içerikleri birim yöneticisinin onayını aldıktan sonra temin ederek veya hazırlayarak İSGB’ye gönderir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İSGB tarafından birim / bölümlerde yapılacak saha gözetimi ve denetim sonucunda tespit edilen uygunsuzlukları giderme çalışmalarını takip eder ve İSGB’ye geri bildirimde bulunur,"
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İSG Birim Takip Sorumlusu görev, yetki ve yükümlülükleri kapsamında Birim / Bölüm Yöneticisine karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Yöneticilerin ve Birim Sorumlularının Görev, Yetki ve Yükümlülükleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Harcama Birimi Yöneticisinin Görev, Yetki ve Yükümlülükleri",
+   "tam_metin": "(1) Harcama birimi yöneticisi, “Birim / Bölüm Yöneticisinin Görev, Yetki ve Yükümlülükleri” başlığı altında yer alan maddelere ek olarak; a. İdari şartnamelerde, sözleşmelerde ve/veya protokollerde İSG hizmetlerinin yürütülmesi için tarafların yükümlülüklerine ilişkin gerekli düzenlemeleri yapar. b. Sözleşme ve/veya protokollerin gereğinin yürütülmesi aşamasında tarafların bu maddenin (a) bendi kapsamında belirlenen yükümlülüklerinin yerine getirilmesini sağlar, c. İSG kurulunca alınan kararlarda alt işverenler, kiracılar, Kamu İhale Kanunu kapsamında hizmet sunan yükleniciler vb. özel veya tüzel kişiliklerle ilgili maddeler bulunması halinde ilgili taraflara gerekli bildirimleri yapar ve kararlara uyulmasını sağlar. ç. Tarafların yürüteceği faaliyetlerde 3. taraflara veya çevreye zarar verebilecek tehlikeli durum veya davranışları önleyici ve/veya düzeltici faaliyetleri yürütür.\n(2) Harcama Birimi Yöneticisi, bu maddede belirtilen konularda, alt işverenler, yükleniciler, kiracılar ve bunların çalışanlarının İş Sağlığı ve Güvenliği Kanunu kapsamında yükümlülüklerini yerine getirmesi için OSGB veya kendi çalışanları arasından görevlendirilmiş İş güvenliği uzmanı ve işyeri hekimi ile koordinasyonunu sağlayarak faaliyetleri işbirliği içinde yürütür. 5",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Harcama birimi yöneticisi, “Birim / Bölüm Yöneticisinin Görev, Yetki ve Yükümlülükleri” başlığı altında yer alan maddelere ek olarak; a. İdari şartnamelerde, sözleşmelerde ve/veya protokollerde İSG hizmetlerinin yürütülmesi için tarafların yükümlülüklerine ilişkin gerekli düzenlemeleri yapar. b. Sözleşme ve/veya protokollerin gereğinin yürütülmesi aşamasında tarafların bu maddenin (a) bendi kapsamında belirlenen yükümlülüklerinin yerine getirilmesini sağlar, c. İSG kurulunca alınan kararlarda alt işverenler, kiracılar, Kamu İhale Kanunu kapsamında hizmet sunan yükleniciler vb. özel veya tüzel kişiliklerle ilgili maddeler bulunması halinde ilgili taraflara gerekli bildirimleri yapar ve kararlara uyulmasını sağlar. ç. Tarafların yürüteceği faaliyetlerde 3. taraflara veya çevreye zarar verebilecek tehlikeli durum veya davranışları önleyici ve/veya düzeltici faaliyetleri yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Harcama Birimi Yöneticisi, bu maddede belirtilen konularda, alt işverenler, yükleniciler, kiracılar ve bunların çalışanlarının İş Sağlığı ve Güvenliği Kanunu kapsamında yükümlülüklerini yerine getirmesi için OSGB veya kendi çalışanları arasından görevlendirilmiş İş güvenliği uzmanı ve işyeri hekimi ile koordinasyonunu sağlayarak faaliyetleri işbirliği içinde yürütür. 5",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Kurulun Görev, Yetki ve Yükümlülükleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İş Sağlığı ve Güvenliği Kurulunun Görev, Yetki ve Yükümlülükleri",
+   "tam_metin": "(1) Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;\na) “İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür.\nb) Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 48 (kırksekiz) saat önce kurul üyelerine bildirilir.\nc) Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az ayda 1 (bir) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar.\nç) Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir.\nd) Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite bünyesinde faaliyet gösteren ve rektörlüğe bağlı bulunan tüm işyerlerini kapsayacak şekilde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "“İş Sağlığı ve Güvenliği Kanunu” ile “İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik” kapsamında belirtilen görevleri yürütür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Toplantının gündemi, tarihi, saati ve yeri kurul başkanınca belirlenir ve toplantıdan en az 48 (kırksekiz) saat önce kurul üyelerine bildirilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kurul, bildirilen gündem maddelerini görüşmek ve karara bağlamak üzere en az ayda 1 (bir) kez toplanır. Alınan kararlar tutanak altına alınır ve kurul başkanı alınan kararları ilgili taraflara bildirir. Yapılan bildirimler tüm tarafları bağlar."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kurul, bu yönerge hükümlerinin üniversitede faaliyet gösteren işyerlerinde uygulanmasını izler ve denetler. Yönerge içeriğinde tespit edilen eksik ve aksayan hususlara ilişkin gerekli düzeltme ve güncellemeler var ise bir rapor oluşturarak kurul gündemine alınması için kurul başkanına bildirir. Kurul, toplantısında bahse konu raporları değerlendirerek rektörün onayına sunar. Denetleme ve yaşanan aksaklıkların veya görülen eksikliklerin tespiti ve rapor oluşturulması için İSG Kurulu dışındaki kişiler de görevlendirilebilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kurul, çalışan temsilcilerinden ve/veya birim / bölüm yöneticilerinden gönderilen yazılı bildirimleri olağan toplantısında görüşür ve karara bağlar. Yapılan bildirimin acil ve/veya hayati tehlike içermesi durumunda kurul derhal toplanır ve karara bağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - İSGB’nin Görev, Yetki ve Yükümlülükleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İş Sağlığı ve Güvenliği Biriminin Görev, Yetki ve Yükümlülükleri",
+   "tam_metin": "(1) İSGB; birim yöneticisi, birim yönetici yardımcısı ve ilgili mevzuata göre üniversitenin ihtiyacını karşılayacak sayıda görevlendirilmiş iş güvenliği uzmanı, işyeri hekimi, diğer sağlık personeli ile yeterli sayıda ve nitelikte ofis çalışanlarından oluşur. İSGB yöneticileri aynı zamanda rektör tarafından görevlendirilmiş İSG profesyonelleridir.\n(2) İSGB, rektör/üst yöneticiye bağlıdır. İSGB, 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu ve İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliğindeki görevlerini yürütür. Üniversitede İSG hizmetlerinin yürütülmesinde tüm taraflara rehberlik ve danışmanlık yapar.\n(3) İSG Kurulunun sekreterya hizmetlerini yürütür.\n(4) İSGB’de görev alan iş güvenliği uzmanı ve işyeri hekiminin çalışmalarını organize eder ve sorumluluk alanlarını belirleyerek ilgili kişilere tebliğ eder,\n(5) İlgili yasal düzenlemeleri takip eder ve İSG hizmetlerini etkileyecek değişiklikleri ilgili taraflara bildirir.\n(6) İSG’nin önemi hakkında üniversite çalışanları arasında farkındalık arttırmaya yönelik çalışmaları yapar.\n(7) Birimlerde yürütülen faaliyetlerin iş sağlığı ve güvenliği mevzuatına uygun olarak sürdürülmesi çalışmalarını desteklemek amacıyla; a. Risk değerlendirmesi çalışmalarını organize eder ve yürütür, b. Çalışanların iş sağlığı ve güvenliği eğitimlerini planlar ve İSG Kurulunun onayına sunar, c. 4857 Sayılı İş Kanununa tabii çalışanların sağlık gözetimlerini yapar, 6 ç. ODTÜ bünyesindeki tüm binalarının acil durum planlarını hazırlar ve rektör/üst yöneticinin onayına sunar, d. Birim yöneticileri tarafından görevlendirilen destek elemanlarının eğitimlerini planlar ve rektör/üst yöneticinin onayına sunar, e. Çalışmaktan kaçınma hakkı kapsamında çalışanlardan gelen talepleri, ivedilikle işlem tesis edilebilmesi için İSG Kurul başkanına bildirir, f. Gerçekleşen iş kazalarını ve meslek hastalıklarını kayıt altına alır ve gerekli araştırmaları yaparak rapor hazırlar. Hazırlanan raporda düzeltici/önleyici faaliyetlere ilişkin önerilerde bulunur ve rektör/üst yöneticiye sunar. g. Saha denetimleri yaparak İSG mevzuatında belirtilen tehlikeli durum ve çalışanların tehlikeli davranışlarını tespit ederek rektör/üst yöneticiye sunar ve ilgili birim yöneticisine bildirilmesini sağlar,\n(8) İş sağlığı ve güvenliği hizmetleri kapsamında yıllık çalışma planı hazırlayarak rektör/üst yöneticinin onayına sunar ve onaylanan planın içeriğine uygun gerekli faaliyetleri yürütür,\n(9) Üniversitede yürütülen İSG faaliyetleri hakkında yıllık faaliyet raporu hazırlar ve rektör/üst yöneticiye sunar.\n(10) İSG Hizmetleri kapsamında yürütülen faaliyetlere ilişkin her türlü bilgi ve belgeyi ilgili mevzuat çerçevesinde arşivler ve saklar.\n(11) İSGB faaliyetlerini iş güvenliği uzmanı ve işyeri hekimi eliyle yürütür. Bu maddenin 2. ve 4. bendi kapsamında yerine getirilecek faaliyetlerden ilgili bölgede görevlendirilmiş İSG profesyoneli sorumludur ve İSGB yönetimine bildirimle yükümlüdür.\n(12) İSG faaliyetlerinin kısmen veya tamamen OSGB eliyle yürütülmesi durumlarında ilgili yasal düzenlemeler ve sözleşmeler kapsamında hizmetin yürütülmesini sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İSGB; birim yöneticisi, birim yönetici yardımcısı ve ilgili mevzuata göre üniversitenin ihtiyacını karşılayacak sayıda görevlendirilmiş iş güvenliği uzmanı, işyeri hekimi, diğer sağlık personeli ile yeterli sayıda ve nitelikte ofis çalışanlarından oluşur. İSGB yöneticileri aynı zamanda rektör tarafından görevlendirilmiş İSG profesyonelleridir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İSGB, rektör/üst yöneticiye bağlıdır. İSGB, 6331 Sayılı İş Sağlığı ve Güvenliği Kanunu ve İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliğindeki görevlerini yürütür. Üniversitede İSG hizmetlerinin yürütülmesinde tüm taraflara rehberlik ve danışmanlık yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İSG Kurulunun sekreterya hizmetlerini yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İSGB’de görev alan iş güvenliği uzmanı ve işyeri hekiminin çalışmalarını organize eder ve sorumluluk alanlarını belirleyerek ilgili kişilere tebliğ eder,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İlgili yasal düzenlemeleri takip eder ve İSG hizmetlerini etkileyecek değişiklikleri ilgili taraflara bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İSG’nin önemi hakkında üniversite çalışanları arasında farkındalık arttırmaya yönelik çalışmaları yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Birimlerde yürütülen faaliyetlerin iş sağlığı ve güvenliği mevzuatına uygun olarak sürdürülmesi çalışmalarını desteklemek amacıyla; a. Risk değerlendirmesi çalışmalarını organize eder ve yürütür, b. Çalışanların iş sağlığı ve güvenliği eğitimlerini planlar ve İSG Kurulunun onayına sunar, c. 4857 Sayılı İş Kanununa tabii çalışanların sağlık gözetimlerini yapar, 6 ç. ODTÜ bünyesindeki tüm binalarının acil durum planlarını hazırlar ve rektör/üst yöneticinin onayına sunar, d. Birim yöneticileri tarafından görevlendirilen destek elemanlarının eğitimlerini planlar ve rektör/üst yöneticinin onayına sunar, e. Çalışmaktan kaçınma hakkı kapsamında çalışanlardan gelen talepleri, ivedilikle işlem tesis edilebilmesi için İSG Kurul başkanına bildirir, f. Gerçekleşen iş kazalarını ve meslek hastalıklarını kayıt altına alır ve gerekli araştırmaları yaparak rapor hazırlar. Hazırlanan raporda düzeltici/önleyici faaliyetlere ilişkin önerilerde bulunur ve rektör/üst yöneticiye sunar. g. Saha denetimleri yaparak İSG mevzuatında belirtilen tehlikeli durum ve çalışanların tehlikeli davranışlarını tespit ederek rektör/üst yöneticiye sunar ve ilgili birim yöneticisine bildirilmesini sağlar,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "İş sağlığı ve güvenliği hizmetleri kapsamında yıllık çalışma planı hazırlayarak rektör/üst yöneticinin onayına sunar ve onaylanan planın içeriğine uygun gerekli faaliyetleri yürütür,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Üniversitede yürütülen İSG faaliyetleri hakkında yıllık faaliyet raporu hazırlar ve rektör/üst yöneticiye sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "İSG Hizmetleri kapsamında yürütülen faaliyetlere ilişkin her türlü bilgi ve belgeyi ilgili mevzuat çerçevesinde arşivler ve saklar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "İSGB faaliyetlerini iş güvenliği uzmanı ve işyeri hekimi eliyle yürütür. Bu maddenin 2. ve 4. bendi kapsamında yerine getirilecek faaliyetlerden ilgili bölgede görevlendirilmiş İSG profesyoneli sorumludur ve İSGB yönetimine bildirimle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "İSG faaliyetlerinin kısmen veya tamamen OSGB eliyle yürütülmesi durumlarında ilgili yasal düzenlemeler ve sözleşmeler kapsamında hizmetin yürütülmesini sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m11",
+   "bolum": "BEŞİNCİ BÖLÜM - Çalışan, Çalışan Temsilcisi ve Destek Elemanlarının Yükümlülükleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Çalışanların Yükümlülükleri,",
+   "tam_metin": "(1) Çalışanlar, iş sağlığı ve güvenliği ile ilgili aldıkları eğitim ve birim yöneticilerinin bu konudaki talimatları doğrultusunda, kendilerinin veya yaptıkları işten etkilenen diğer çalışanların sağlık ve güvenliklerini tehlikeye düşürmemekle yükümlüdür.\n(2) Çalışanların, birim yöneticisi tarafından verilen eğitim ve talimatlar doğrultusunda yükümlülükleri şunlardır:\na) İşyerindeki makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını kurallara uygun şekilde kullanmak, bunların güvenlik donanımlarını doğru olarak kullanmak, keyfi olarak çıkarmamak ve/veya değiştirmemek.\nb) Kendilerine sağlanan kişisel koruyucu donanımı doğru kullanmak ve korumak.\nc) İşyerindeki makine, cihaz, araç, gereç, tesis ve binalarda sağlık ve güvenlik yönünden ciddi ve yakın bir tehlike ile karşılaştıklarında ve koruma tedbirlerinde bir eksiklik gördüklerinde, birim yöneticisine veya çalışan temsilcisine derhal haber vermek.\nç) İşyerinde veya çevrede yangına, parlamaya veya patlamaya neden olabilecek durum ve davranışlardan kaçınmak.\nd) İşyerinde tespit edilen noksanlık ve mevzuata aykırılıkların giderilmesi konusunda, birim / bölüm yöneticisi, İSG profesyoneli ve çalışan temsilcisi ile iş birliği yapmak.\ne) Kendi görev alanında, iş sağlığı ve güvenliğinin sağlanması için birim / bölüm yöneticisi, İSG profesyoneli ve çalışan temsilcisi ile iş birliği yapmak.\nf) Kendi görev alanında ve/veya İSG hizmetleri kapsamında planlanan eğitimlere katılmak, 7\ng) Üniversite yerleşkesinde trafik kurallarına ve hız sınırlarına uymak, yayalara öncelik tanımak ve trafiği tehlikeye düşürmemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çalışanlar, iş sağlığı ve güvenliği ile ilgili aldıkları eğitim ve birim yöneticilerinin bu konudaki talimatları doğrultusunda, kendilerinin veya yaptıkları işten etkilenen diğer çalışanların sağlık ve güvenliklerini tehlikeye düşürmemekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çalışanların, birim yöneticisi tarafından verilen eğitim ve talimatlar doğrultusunda yükümlülükleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İşyerindeki makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını kurallara uygun şekilde kullanmak, bunların güvenlik donanımlarını doğru olarak kullanmak, keyfi olarak çıkarmamak ve/veya değiştirmemek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kendilerine sağlanan kişisel koruyucu donanımı doğru kullanmak ve korumak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşyerindeki makine, cihaz, araç, gereç, tesis ve binalarda sağlık ve güvenlik yönünden ciddi ve yakın bir tehlike ile karşılaştıklarında ve koruma tedbirlerinde bir eksiklik gördüklerinde, birim yöneticisine veya çalışan temsilcisine derhal haber vermek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İşyerinde veya çevrede yangına, parlamaya veya patlamaya neden olabilecek durum ve davranışlardan kaçınmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşyerinde tespit edilen noksanlık ve mevzuata aykırılıkların giderilmesi konusunda, birim / bölüm yöneticisi, İSG profesyoneli ve çalışan temsilcisi ile iş birliği yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kendi görev alanında, iş sağlığı ve güvenliğinin sağlanması için birim / bölüm yöneticisi, İSG profesyoneli ve çalışan temsilcisi ile iş birliği yapmak."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kendi görev alanında ve/veya İSG hizmetleri kapsamında planlanan eğitimlere katılmak, 7"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite yerleşkesinde trafik kurallarına ve hız sınırlarına uymak, yayalara öncelik tanımak ve trafiği tehlikeye düşürmemek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m12",
+   "bolum": "BEŞİNCİ BÖLÜM - Çalışan, Çalışan Temsilcisi ve Destek Elemanlarının Yükümlülükleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Destek Elemanlarının Yükümlülükleri,",
+   "tam_metin": "(1) Destek elemanları, asli görevinin yanında iş sağlığı ve güvenliği ile ilgili önleme, koruma, tahliye, yangınla mücadele, ilk yardım ve benzeri konularda özel olarak görevlendirilmiş uygun donanım ve yeterli eğitime sahip kişilerdir.\n(2) Birimlerde ve birimlere bağlı olmakla birlikte fiziki olarak farklı mekânlarda/binalarda hizmet yürüten alt birimlerde yöneticiler, İSGB danışmanlığında yeterli sayıda destek elemanı görevlendirirler. Bir birimle birlikte aynı mekânı kullanan başka birimler de var ise ve fiziki koşullar da uygunsa ayrı ayrı destek elemanı görevlendirmeden, ortak destek elemanı planlaması o binayı kullanan birimler arasında ayrım olmaksızın birlikte yapılabilir.\n(3) Destek elemanları mümkün olduğunca uygun donanım ve yeterliliğe sahip olanlar arasından görevlendirilir.\n(4) Destek elemanlarına İSG Kurulu planlamaları ve kararları doğrultusunda Üniversitemizin Personel Daire Başkanlığına bağlı Eğitim Koordinatörlüğü tarafından belirlenecek kişi veya kurumlar vasıtasıyla ayrıca eğitim verdirilmesi sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Destek elemanları, asli görevinin yanında iş sağlığı ve güvenliği ile ilgili önleme, koruma, tahliye, yangınla mücadele, ilk yardım ve benzeri konularda özel olarak görevlendirilmiş uygun donanım ve yeterli eğitime sahip kişilerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birimlerde ve birimlere bağlı olmakla birlikte fiziki olarak farklı mekânlarda/binalarda hizmet yürüten alt birimlerde yöneticiler, İSGB danışmanlığında yeterli sayıda destek elemanı görevlendirirler. Bir birimle birlikte aynı mekânı kullanan başka birimler de var ise ve fiziki koşullar da uygunsa ayrı ayrı destek elemanı görevlendirmeden, ortak destek elemanı planlaması o binayı kullanan birimler arasında ayrım olmaksızın birlikte yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Destek elemanları mümkün olduğunca uygun donanım ve yeterliliğe sahip olanlar arasından görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Destek elemanlarına İSG Kurulu planlamaları ve kararları doğrultusunda Üniversitemizin Personel Daire Başkanlığına bağlı Eğitim Koordinatörlüğü tarafından belirlenecek kişi veya kurumlar vasıtasıyla ayrıca eğitim verdirilmesi sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m13",
+   "bolum": "BEŞİNCİ BÖLÜM - Çalışan, Çalışan Temsilcisi ve Destek Elemanlarının Yükümlülükleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Çalışan Temsilcilerinin Yükümlülükleri,",
+   "tam_metin": "(1) Çalışan temsilcileri; iş sağlığı ve güvenliği ile ilgili çalışmalara katılma, çalışmaları izleme, tedbir alınmasını isteme, tekliflerde bulunma ve benzeri konularda çalışanları temsil etmeye yetkilidir.\n(2) Üniversite yetkili sendikalarının “işyeri sendika temsilcileri” Rektör/Üst Yöneticinin görevlendirmesi durumunda aynı zamanda çalışan temsilcisi olarak görev yaparlar.\n(3) “İş Sağlığı ve Güvenliği İle İlgili Çalışan Temsilcisinin Nitelikleri ve Seçilme Usul Ve Esaslarına İlişkin Tebliğ”in 4. maddesinin (3) fıkrası gereği yetkili sendikaların çalışan temsilcileri arasından görevlendirdiği veya görevlendirme yapılmamışsa ya da yetkili sendika bulunmaması halinde çalışan temsilcilerinin kendi aralarından seçtiği “baş temsilci”, İSG Kurulunda üniversite çalışanlarını temsil eder. Çalışan temsilcileri baş temsilcinin yokluğunda kurul çalışmalarına katılmak üzere, bir çalışanı da yedek üye seçerler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çalışan temsilcileri; iş sağlığı ve güvenliği ile ilgili çalışmalara katılma, çalışmaları izleme, tedbir alınmasını isteme, tekliflerde bulunma ve benzeri konularda çalışanları temsil etmeye yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversite yetkili sendikalarının “işyeri sendika temsilcileri” Rektör/Üst Yöneticinin görevlendirmesi durumunda aynı zamanda çalışan temsilcisi olarak görev yaparlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "“İş Sağlığı ve Güvenliği İle İlgili Çalışan Temsilcisinin Nitelikleri ve Seçilme Usul Ve Esaslarına İlişkin Tebliğ”in 4. maddesinin (3) fıkrası gereği yetkili sendikaların çalışan temsilcileri arasından görevlendirdiği veya görevlendirme yapılmamışsa ya da yetkili sendika bulunmaması halinde çalışan temsilcilerinin kendi aralarından seçtiği “baş temsilci”, İSG Kurulunda üniversite çalışanlarını temsil eder. Çalışan temsilcileri baş temsilcinin yokluğunda kurul çalışmalarına katılmak üzere, bir çalışanı da yedek üye seçerler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m14",
+   "bolum": "ALTINCI BÖLÜM - Diğer Tarafların Yükümlülükleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Öğrenci, Stajyer Öğrenci, Misafir ve Diğer Paydaşların Yükümlülükleri,",
+   "tam_metin": "(1) Öğrenci, stajyer öğrenci, misafir ve diğer paydaşlar, iş sağlığı ve güvenliği ile ilgili alınmış olan tedbirlere ve kurallara uyarak, kendi hareketlerinden veya yaptıkları faaliyetlerden etkilenen diğer kişilerin sağlık ve güvenliklerini tehlikeye düşürmemekle yükümlüdür.\n(2) Öğrenci, stajyer öğrenci, misafir ve diğer paydaşların, üniversite tarafından alınan tedbirler, kurallar ve talimatlar doğrultusunda yükümlülükleri şunlardır:\na) Üniversitede makine, cihaz, araç, gereç, tesis ve binalarda sağlık ve güvenlik yönünden ciddi ve yakın bir tehlike ile karşılaştıklarında ve koruma tedbirlerinde bir eksiklik gördüklerinde, birim yöneticisine derhal haber vermek.\nb) Kendi statüleri gereği kullanacakları makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını sorumlu kişi ile birlikte kurallara uygun şekilde 8 kullanmak, gerekli kişisel koruyucu donanımları kullanmak, bunların güvenlik donanımlarını doğru olarak kullanmak, keyfi olarak çıkarmamak ve/veya değiştirmemek.\nc) İşyerinde veya çevrede yangına, parlamaya veya patlamaya neden olabilecek durum ve davranışlardan kaçınmak.\nç) Düşme riskine karşı çatı, bina dışında bulunan yangın merdiveni ve benzeri yüksek alanlarda bulunmamak, amacı dışında bu yerleri kullanmamak.\nd) Yetkileri dışında kullanım izinleri bulunmayan makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını kullanmamak, tehlikeli davranışlardan kaçınmak,\ne) Üniversite yerleşkesinde trafik kurallarına ve hız sınırlarına uymak, yayalara öncelik tanımak ve trafiği tehlikeye düşürmemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci, stajyer öğrenci, misafir ve diğer paydaşlar, iş sağlığı ve güvenliği ile ilgili alınmış olan tedbirlere ve kurallara uyarak, kendi hareketlerinden veya yaptıkları faaliyetlerden etkilenen diğer kişilerin sağlık ve güvenliklerini tehlikeye düşürmemekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenci, stajyer öğrenci, misafir ve diğer paydaşların, üniversite tarafından alınan tedbirler, kurallar ve talimatlar doğrultusunda yükümlülükleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitede makine, cihaz, araç, gereç, tesis ve binalarda sağlık ve güvenlik yönünden ciddi ve yakın bir tehlike ile karşılaştıklarında ve koruma tedbirlerinde bir eksiklik gördüklerinde, birim yöneticisine derhal haber vermek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kendi statüleri gereği kullanacakları makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını sorumlu kişi ile birlikte kurallara uygun şekilde 8 kullanmak, gerekli kişisel koruyucu donanımları kullanmak, bunların güvenlik donanımlarını doğru olarak kullanmak, keyfi olarak çıkarmamak ve/veya değiştirmemek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşyerinde veya çevrede yangına, parlamaya veya patlamaya neden olabilecek durum ve davranışlardan kaçınmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Düşme riskine karşı çatı, bina dışında bulunan yangın merdiveni ve benzeri yüksek alanlarda bulunmamak, amacı dışında bu yerleri kullanmamak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yetkileri dışında kullanım izinleri bulunmayan makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı ve diğer üretim araçlarını kullanmamak, tehlikeli davranışlardan kaçınmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversite yerleşkesinde trafik kurallarına ve hız sınırlarına uymak, yayalara öncelik tanımak ve trafiği tehlikeye düşürmemek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m15",
+   "bolum": "ALTINCI BÖLÜM - Diğer Tarafların Yükümlülükleri",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Alt İşveren, Yükleniciler, Kiracılar ve Çalışanlarının Yükümlülükleri",
+   "tam_metin": "(1) Kamu İhale Kanunu ve ilgili diğer mevzuat çerçevesinde üniversitenin mal ve hizmet alımı ile yapım işi yüklenicileri, alt yüklenicileri ve kiracıları, üniversite içerisindeki sözleşmeye dayalı faaliyetlerini 6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve bu kanuna dayalı olarak çıkarılan yönetmeliklere uygun olarak yürütmek.\n(2) Üniversite içinde sözleşmeye dayalı faaliyetlerini yerine getirmeleri öncesinde, faaliyet sırasında veya faaliyet sonrasında yaptıkları iş nedeniyle kendi çalışanları ve üniversitede bulunan kişilere zarar verebilecek tehlikelere karşı gerekli önlemleri almak ve olası risklerin ortadan kaldırılması için her türlü tedbiri uygulamakla yükümlüdür.\n(3) Üniversite yerleşkesinde trafik kurallarına ve hız sınırlarına uymak, yayalara öncelik tanımak ve trafiği tehlikeye düşürmemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu İhale Kanunu ve ilgili diğer mevzuat çerçevesinde üniversitenin mal ve hizmet alımı ile yapım işi yüklenicileri, alt yüklenicileri ve kiracıları, üniversite içerisindeki sözleşmeye dayalı faaliyetlerini 6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve bu kanuna dayalı olarak çıkarılan yönetmeliklere uygun olarak yürütmek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversite içinde sözleşmeye dayalı faaliyetlerini yerine getirmeleri öncesinde, faaliyet sırasında veya faaliyet sonrasında yaptıkları iş nedeniyle kendi çalışanları ve üniversitede bulunan kişilere zarar verebilecek tehlikelere karşı gerekli önlemleri almak ve olası risklerin ortadan kaldırılması için her türlü tedbiri uygulamakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversite yerleşkesinde trafik kurallarına ve hız sınırlarına uymak, yayalara öncelik tanımak ve trafiği tehlikeye düşürmemek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m16",
+   "bolum": "YEDİNCİ BÖLÜM - Denetleme, Cezai Hükümler, Yürürlük ve Yürütme",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Denetleme",
+   "tam_metin": "(1) Kurul kararı ve/veya üniversite yönetiminin de uygun görüşüyle İSGB veya görevlendirilecek yetkin personel/komisyon marifeti ile birimlerin bu yönergenin uygulanmasına yönelik denetimleri yapılabilir. Denetim raporlarının bir nüshası İSG Kuruluna gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurul kararı ve/veya üniversite yönetiminin de uygun görüşüyle İSGB veya görevlendirilecek yetkin personel/komisyon marifeti ile birimlerin bu yönergenin uygulanmasına yönelik denetimleri yapılabilir. Denetim raporlarının bir nüshası İSG Kuruluna gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m17",
+   "bolum": "YEDİNCİ BÖLÜM - Denetleme, Cezai Hükümler, Yürürlük ve Yürütme",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Cezai Hükümler",
+   "tam_metin": "(1) Bu Yönerge hükümlerine uymayan taraflar hakkında kendi statüleri ile ilgili yasal düzenlemelerde belirtilen ceza hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerine uymayan taraflar hakkında kendi statüleri ile ilgili yasal düzenlemelerde belirtilen ceza hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m18",
+   "bolum": "YEDİNCİ BÖLÜM - Denetleme, Cezai Hükümler, Yürürlük ve Yürütme",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge hükümleri 26 Ekim 2023 tarihinden itibaren yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümleri 26 Ekim 2023 tarihinden itibaren yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_is_sagligi_ve_guvenligi_yonergesi_m19",
+   "bolum": "YEDİNCİ BÖLÜM - Denetleme, Cezai Hükümler, Yürürlük ve Yürütme",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür. 9 ORGANİZASYON ŞEMASI REKTÖR ÜST YÖNETİCİ İŞ SAĞLIĞI VE GÜVENLİĞİ BİRİMİ İŞ SAĞLIĞI VE GÜVENLİĞİ KURULU İSG Birim Takip Sorumluları BİRİM / BÖLÜM YÖNETİCİLERİ",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür. 9 ORGANİZASYON ŞEMASI REKTÖR ÜST YÖNETİCİ İŞ SAĞLIĞI VE GÜVENLİĞİ BİRİMİ İŞ SAĞLIĞI VE GÜVENLİĞİ KURULU İSG Birim Takip Sorumluları BİRİM / BÖLÜM YÖNETİCİLERİ",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

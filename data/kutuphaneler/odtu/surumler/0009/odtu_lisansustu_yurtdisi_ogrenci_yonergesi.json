@@ -1,0 +1,419 @@
+{
+ "mevzuat_id": "mevzuat:odtu_lisansustu_yurtdisi_ogrenci_yonergesi",
+ "ad": "Orta Doğu Teknik Üniversitesi Lisansüstü Programlar için Yurt Dışından Öğrenci Kabul ve Kayıt Yönergesi",
+ "kisa_ad": "Lisansüstü Yurt Dışı Öğrenci Yön.",
+ "madde_prefix": "odtu_lu_yurtdisi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2014-05-20",
+ "kaynak_dosya": "24_odtu_lisansustu_yurtdisi_ogrenci_yonergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönerge, Orta Doğu Teknik Üniversitesi lisansüstü programlarına yurtdışından öğrenci başvuru, kabul ve kayıt süreçleri ile ilgili esasları düzenler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Orta Doğu Teknik Üniversitesi lisansüstü programlarına yurtdışından öğrenci başvuru, kabul ve kayıt süreçleri ile ilgili esasları düzenler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, Orta Doğu Teknik Üniversitesi lisansüstü programlarına yurtdışından öğrenci başvuru, kabul ve kayıt süreçleri ile ilgili hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Orta Doğu Teknik Üniversitesi lisansüstü programlarına yurtdışından öğrenci başvuru, kabul ve kayıt süreçleri ile ilgili hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Yurtdışından öğrenci başvuru, kabul ve kayıtları, ODTÜ’nün lisansüstü eğitim öğretimine ilişkin yönetmelik ve yönergelerinin ilgili hükümleri çerçevesinde yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurtdışından öğrenci başvuru, kabul ve kayıtları, ODTÜ’nün lisansüstü eğitim öğretimine ilişkin yönetmelik ve yönergelerinin ilgili hükümleri çerçevesinde yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen,\na) ALES: Akademik Personel ve Lisansüstü Eğitim Giriş Sınavını,\nb) EABD: Enstitü anabilim dalını,\nc) Enstitü: Üniversiteye bağlı enstitüleri,\nç) GMAT: Uluslararası “Graduate Management Admission Test” sınavını,\nd) GRE: Uluslararası “Graduate Record Examinations” sınavını,\ne) İlgili yönetim kurulu: Orta Doğu Teknik Üniversitesi enstitü yönetim kurullarını,\nf) Lisansüstü programı: Yüksek lisans ve doktora programlarını,\ng) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nğ) Senato: Orta Doğu Teknik Üniversitesi Senatosunu,\nh) Üniversite (ODTÜ): Orta Doğu Teknik Üniversitesini,\nı) Üniversite Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ALES: Akademik Personel ve Lisansüstü Eğitim Giriş Sınavını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "EABD: Enstitü anabilim dalını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Enstitü: Üniversiteye bağlı enstitüleri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "GMAT: Uluslararası “Graduate Management Admission Test” sınavını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "GRE: Uluslararası “Graduate Record Examinations” sınavını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İlgili yönetim kurulu: Orta Doğu Teknik Üniversitesi enstitü yönetim kurullarını,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Lisansüstü programı: Yüksek lisans ve doktora programlarını,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Senato: Orta Doğu Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Üniversite (ODTÜ): Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Üniversite Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru ve Değerlendirme",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başvuru koşulları",
+   "tam_metin": "(1) Aşağıda belirtilen kapsamdaki adaylar lisansüstü programlara kabul edilebilir.\na) Yüksek lisans ve lisans sonrası doktora programlarına, bir üniversitenin lisans programından mezun ya da son sınıfında olanlar,\nb) Doktora programlarına, bir üniversitenin tezli yüksek lisans programından mezun ya da programı tamamlama aşamasında olanlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıda belirtilen kapsamdaki adaylar lisansüstü programlara kabul edilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yüksek lisans ve lisans sonrası doktora programlarına, bir üniversitenin lisans programından mezun ya da son sınıfında olanlar,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Doktora programlarına, bir üniversitenin tezli yüksek lisans programından mezun ya da programı tamamlama aşamasında olanlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru ve Değerlendirme",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Değerlendirme ölçütleri",
+   "tam_metin": "(1) Adayların değerlendirilmesinde aşağıdaki ölçütler dikkate alınır.\na) Lisans/lisansüstü mezuniyet genel not ortalaması ve not çizelgesi,\nb) Özgeçmiş (yayınlar, ödüller, akademik ve profesyonel deneyim ve benzeri),\nc) ALES, GRE, GMAT ve benzeri sınav sonucu,\nç) İngilizce yeterlik belgesi,\nd) İlgili EABD tarafından yapılan yazılı/sözlü sınav,\ne) Referans mektubu,\nf) Niyet mektubu,\ng) İlgili EABD tarafından istenen diğer belgeler (portfolyo ve benzeri),\n(2) Başvuruların değerlendirilmesinde göz önüne alınan lisansüstü programlara başvuru ile ilgili ALES sınavının geçerlik süresi üç yıldır; GRE ve GMAT sınavlarının geçerlik süresi 5 yıldır.\n(3) Adaylar, başvuru sırasında Üniversite Senatosu tarafından belirlenen ulusal/uluslararası İngilizce yeterlik belgesini sunmak zorundadır.\n(4) Başvuru koşullarını sağlamış olmak programa kabul edilmeyi gerektirmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Adayların değerlendirilmesinde aşağıdaki ölçütler dikkate alınır.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Lisans/lisansüstü mezuniyet genel not ortalaması ve not çizelgesi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Özgeçmiş (yayınlar, ödüller, akademik ve profesyonel deneyim ve benzeri),"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ALES, GRE, GMAT ve benzeri sınav sonucu,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İngilizce yeterlik belgesi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İlgili EABD tarafından yapılan yazılı/sözlü sınav,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Referans mektubu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Niyet mektubu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İlgili EABD tarafından istenen diğer belgeler (portfolyo ve benzeri),"
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvuruların değerlendirilmesinde göz önüne alınan lisansüstü programlara başvuru ile ilgili ALES sınavının geçerlik süresi üç yıldır; GRE ve GMAT sınavlarının geçerlik süresi 5 yıldır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Adaylar, başvuru sırasında Üniversite Senatosu tarafından belirlenen ulusal/uluslararası İngilizce yeterlik belgesini sunmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Başvuru koşullarını sağlamış olmak programa kabul edilmeyi gerektirmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru ve Değerlendirme",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Başvuru tarihleri",
+   "tam_metin": "(1) Başvuru tarihleri Akademik Takvimde ilan edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuru tarihleri Akademik Takvimde ilan edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru ve Değerlendirme",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Başvuru süreci",
+   "tam_metin": "(1) Adayların, başvuru duyurusunda belirtilen belgeleri eksiksiz bir biçimde ve duyuruda belirtilen yöntemle ilgili Enstitü Müdürlüğü’ne sunmaları gerekir.\n(2) Posta ile yapılan başvurularda postadaki gecikmeler dikkate alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Adayların, başvuru duyurusunda belirtilen belgeleri eksiksiz bir biçimde ve duyuruda belirtilen yöntemle ilgili Enstitü Müdürlüğü’ne sunmaları gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Posta ile yapılan başvurularda postadaki gecikmeler dikkate alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru ve Değerlendirme",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Değerlendirme ve sonuçların açıklanması",
+   "tam_metin": "(1) Adayların başvuruları, ilgili EABD tarafından değerlendirilir.\n(2) Başvurular aşağıda belirtildiği şekilde sonuçlandırılır; a)Kabul: Tüm başvuru koşullarını sağlayan adaylar içinden, EABD tarafından yapılan değerlendirme sonucunda başarılı bulunan adaylar programa doğrudan kabul edilebilir. b)Bilimsel hazırlık programına kabul: Tüm başvuru koşullarını sağlayan adaylar içinden, mezun oldukları lisans programından farklı bir lisansüstü programa kabul edilen öğrenciler akademik eksikliklerini gidermek ve başvurdukları programa uyum sağlamak amacıyla bilimsel hazırlık programına kabul edilebilir. Bu kapsamda kabul edilen adaylar “Bilimsel Hazırlık” programında önerilen dersleri alırlar.\nc) Koşullu kabul: Başvuru koşulları içinde yer alan ALES veya GRE/GMAT belgesi eksik olan adaylar (Yükseköğretim Kurulu tarafından hükümetler arası veya kültürler arası anlaşmalar çerçevesinde yerleştirilen adaylar dahil) ilgili EABD’nin önerisi ve yönetim kurulu kararı ile lisansüstü programlara “koşullu” olarak kabul edilebilir. Bu adaylar, öğrenim ücretini ödeyerek lisansüstü programlardan en fazla iki ders alabilirler ancak ilgili yönetim kurulu kararıyla ders sayısı artırılabilir.\nç) Ret: EABD tarafından yapılan değerlendirme sonucunda yetersiz bulunan adaylar programa kabul edilmez.\n(3) İlgili EABD tarafından yapılan değerlendirme sonuçları ilgili yönetim kuruluna sunulur.\n(4) Değerlendirme sonuçları ilgili yönetim kurulu kararı ile kesinlik kazanır.\n(5) Lisansüstü programlara kabul edilen adaylara ilgili Enstitü Müdürlüğü tarafından e-posta aracılığıyla kabul yazısı gönderilerek kayda gelip gelmeyeceklerini beyan etmeleri istenir. Kayda geleceklerini beyan eden adaylara vize alabilmeleri için resmi kabul mektubu gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Adayların başvuruları, ilgili EABD tarafından değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurular aşağıda belirtildiği şekilde sonuçlandırılır; a)Kabul: Tüm başvuru koşullarını sağlayan adaylar içinden, EABD tarafından yapılan değerlendirme sonucunda başarılı bulunan adaylar programa doğrudan kabul edilebilir. b)Bilimsel hazırlık programına kabul: Tüm başvuru koşullarını sağlayan adaylar içinden, mezun oldukları lisans programından farklı bir lisansüstü programa kabul edilen öğrenciler akademik eksikliklerini gidermek ve başvurdukları programa uyum sağlamak amacıyla bilimsel hazırlık programına kabul edilebilir. Bu kapsamda kabul edilen adaylar “Bilimsel Hazırlık” programında önerilen dersleri alırlar.",
+     "bentler": [
+      {
+       "bent_no": "c",
+       "metin": "Koşullu kabul: Başvuru koşulları içinde yer alan ALES veya GRE/GMAT belgesi eksik olan adaylar (Yükseköğretim Kurulu tarafından hükümetler arası veya kültürler arası anlaşmalar çerçevesinde yerleştirilen adaylar dahil) ilgili EABD’nin önerisi ve yönetim kurulu kararı ile lisansüstü programlara “koşullu” olarak kabul edilebilir. Bu adaylar, öğrenim ücretini ödeyerek lisansüstü programlardan en fazla iki ders alabilirler ancak ilgili yönetim kurulu kararıyla ders sayısı artırılabilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Ret: EABD tarafından yapılan değerlendirme sonucunda yetersiz bulunan adaylar programa kabul edilmez."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgili EABD tarafından yapılan değerlendirme sonuçları ilgili yönetim kuruluna sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Değerlendirme sonuçları ilgili yönetim kurulu kararı ile kesinlik kazanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Lisansüstü programlara kabul edilen adaylara ilgili Enstitü Müdürlüğü tarafından e-posta aracılığıyla kabul yazısı gönderilerek kayda gelip gelmeyeceklerini beyan etmeleri istenir. Kayda geleceklerini beyan eden adaylara vize alabilmeleri için resmi kabul mektubu gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Başvuru ve Değerlendirme",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Programlara devam koşulları",
+   "tam_metin": "(1) Programa kabul edilen adayların programa devam koşulları aşağıdaki gibidir;\na) Kabul: Bu adayların programa devam koşulları Lisansüstü Eğitim-Öğretim Yönetmeliğinin ilgili maddelerinde belirtildiği gibidir.\nb) Bilimsel hazırlık programına kabul: Bilimsel hazırlık programında başarılı olan öğrenciler ilgili lisansüstü programa başlama hakkı kazanır. Bilimsel hazırlık programı başarı koşulları Lisansüstü Eğitim-Öğretim Yönetmeliğinin ilgili maddelerinde belirtildiği gibidir.\nc) Koşullu kabul\ni) Bu adayların ilk dönem sonunda ilgili programa kesin kabul alabilmeleri için kayıt oldukları derslerden en az BB notu almaları gerekir. ii) Derslerden başarı koşulunu sağlayan adaylardan eksik olan ALES, GRE/GMAT belgesi, ilgili EABD’nin önerisi ve enstitü yönetim kurulu kararıyla istenmeyebilir. iii) Başarı koşulunu sağlayan adayların kesin kabul ve ders sayım işlemleri ilgili EABD’nin önerisi ve enstitü yönetim kurulu kararıyla yapılır. iv) Başarı koşulunu sağlayamayan adaylar, GRE/GMAT/ALES koşulunu sağlasa bile lisansüstü programa başlayamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Programa kabul edilen adayların programa devam koşulları aşağıdaki gibidir;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kabul: Bu adayların programa devam koşulları Lisansüstü Eğitim-Öğretim Yönetmeliğinin ilgili maddelerinde belirtildiği gibidir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilimsel hazırlık programına kabul: Bilimsel hazırlık programında başarılı olan öğrenciler ilgili lisansüstü programa başlama hakkı kazanır. Bilimsel hazırlık programı başarı koşulları Lisansüstü Eğitim-Öğretim Yönetmeliğinin ilgili maddelerinde belirtildiği gibidir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Koşullu kabul"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Bu adayların ilk dönem sonunda ilgili programa kesin kabul alabilmeleri için kayıt oldukları derslerden en az BB notu almaları gerekir. ii) Derslerden başarı koşulunu sağlayan adaylardan eksik olan ALES, GRE/GMAT belgesi, ilgili EABD’nin önerisi ve enstitü yönetim kurulu kararıyla istenmeyebilir. iii) Başarı koşulunu sağlayan adayların kesin kabul ve ders sayım işlemleri ilgili EABD’nin önerisi ve enstitü yönetim kurulu kararıyla yapılır. iv) Başarı koşulunu sağlayamayan adaylar, GRE/GMAT/ALES koşulunu sağlasa bile lisansüstü programa başlayamaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Kayıtlar",
+   "tam_metin": "(1) Lisansüstü programlara yurt dışından kabul edilen öğrencilerin, programa kabul edildikleri ilk dönemlerinde kayıt yaptırmaları zorunludur. Aksi durumda kayıt haklarını kaybederler.\n(2) Bu öğrencilerin kayıt yaptırabilmeleri için Öğrenim Meşruhatlı Vize sahibi olmaları veya Emniyet Genel Müdürlüğü’nün belirlediği ilkeler çerçevesinde Öğrenim Vizesi istenmeyecek uluslararası öğrenci statüsünde olmaları gerekir.\n(3) Kayıt sırasında kayıt için ilan edilen tüm belgelerin eksiksiz olarak sunulması zorunludur.\n(4) Yurt dışından kabul edilen öğrencilerden, maddi durumlarının ülkemizde yükseköğretimlerini sürdürmeye yeterli olduğunu maddi bir güvence göstererek belgelemeleri istenebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü programlara yurt dışından kabul edilen öğrencilerin, programa kabul edildikleri ilk dönemlerinde kayıt yaptırmaları zorunludur. Aksi durumda kayıt haklarını kaybederler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu öğrencilerin kayıt yaptırabilmeleri için Öğrenim Meşruhatlı Vize sahibi olmaları veya Emniyet Genel Müdürlüğü’nün belirlediği ilkeler çerçevesinde Öğrenim Vizesi istenmeyecek uluslararası öğrenci statüsünde olmaları gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kayıt sırasında kayıt için ilan edilen tüm belgelerin eksiksiz olarak sunulması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yurt dışından kabul edilen öğrencilerden, maddi durumlarının ülkemizde yükseköğretimlerini sürdürmeye yeterli olduğunu maddi bir güvence göstererek belgelemeleri istenebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Öğrenim ücreti",
+   "tam_metin": "(1) Yurt dışından kabul edilen öğrencilerden alınacak öğrenim ücreti, Yükseköğretim Kurulu Başkanlığı önerisi üzerine Bakanlar Kurulu tarafından kabul edilen temel esaslar çerçevesinde Üniversite Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt dışından kabul edilen öğrencilerden alınacak öğrenim ücreti, Yükseköğretim Kurulu Başkanlığı önerisi üzerine Bakanlar Kurulu tarafından kabul edilen temel esaslar çerçevesinde Üniversite Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Burs ve yardımlar",
+   "tam_metin": "(1) Yurt dışından kabul edilen öğrencilere öğrenim ve/veya yurt ücretinden indirim/muafiyet, yemek bursu ve benzeri desteklerin verilmesine ilişkin esaslar mevcut yönetmelik ve yönergeler çerçevesinde Üniversite Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yurt dışından kabul edilen öğrencilere öğrenim ve/veya yurt ücretinden indirim/muafiyet, yemek bursu ve benzeri desteklerin verilmesine ilişkin esaslar mevcut yönetmelik ve yönergeler çerçevesinde Üniversite Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Sağlık sigortası",
+   "tam_metin": "(1) Lisansüstü programlara yurt dışından kabul edilen öğrencilerden, Türkiye’de geçerli bir sosyal güvencesi bulunmayanların sağlık sigortası yaptırmaları önerilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Lisansüstü programlara yurt dışından kabul edilen öğrencilerden, Türkiye’de geçerli bir sosyal güvencesi bulunmayanların sağlık sigortası yaptırmaları önerilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Kuzey Kıbrıs Kampusu",
+   "tam_metin": "(1) Bu Yönergenin Kuzey Kıbrıs Kampusunda uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin Kuzey Kıbrıs Kampusunda uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosu tarafından onaylandığı 20 Mayıs 2014 tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosu tarafından onaylandığı 20 Mayıs 2014 tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_lu_yurtdisi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

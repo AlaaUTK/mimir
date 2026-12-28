@@ -1,0 +1,278 @@
+{
+ "mevzuat_id": "mevzuat:kayip_buluntu_esya_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Kayıp-Buluntu Eşya Yönergesi",
+ "kisa_ad": "Kayıp-Buluntu Eşya Yönergesi",
+ "madde_prefix": "kayip_buluntu_esya_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "049 KAYIP-BULUNTU EŞYA YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - (Amaç, Kapsam, Dayanak, Tanımlar)",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin OSTİM Teknik Üniversitesi’ne ait yerleşkeler ile diğer hizmet binaları içerisinde bulunarak güvenlik birimine teslim edilen kayıp ve buluntu eşyalar hakkında yapılması gereken işlemleri belirlemek amacıyla hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin OSTİM Teknik Üniversitesi’ne ait yerleşkeler ile diğer hizmet binaları içerisinde bulunarak güvenlik birimine teslim edilen kayıp ve buluntu eşyalar hakkında yapılması gereken işlemleri belirlemek amacıyla hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - (Amaç, Kapsam, Dayanak, Tanımlar)",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge güvenlik birimine teslim edilen kayıp ve buluntu eşyalar ile ilgili yapılacak işlemleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge güvenlik birimine teslim edilen kayıp ve buluntu eşyalar ile ilgili yapılacak işlemleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - (Amaç, Kapsam, Dayanak, Tanımlar)",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 5188 sayılı Özel Güvenlik Kanununun 7/h bendine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 5188 sayılı Özel Güvenlik Kanununun 7/h bendine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - (Amaç, Kapsam, Dayanak, Tanımlar)",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen\na) Güvenlik Birimi: Teslim edilen kayıp ve buluntu eşyanın kayıt, muhafaza, duyuru, sahibine iade ve diğer ilgili işlemlerini gerçekleştiren birim,\nb) Kayıp ve buluntu eşya: OSTİM Teknik Üniversitesine ait yerleşkeler ile diğer hizmet binalarının içinde bulunarak Güvenlik Birimine teslim edilen eşya, para, ziynet eşyası ve kıymetli evrakı, malzemeyi, araç gereç, cep telefonu vb. tüm varlıklar,\nc) Kayıp ve buluntu eşya tutanağı: Buluntu eşyayı teslim alan güvenlik personelinin tanzim edeceği, iki nüshadan oluşan, tarihli ve buluntu eşya kayıtlarını içerir tutanağı,\nç) Üniversite: OSTİM Teknik Üniversitesi’ni ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Güvenlik Birimi: Teslim edilen kayıp ve buluntu eşyanın kayıt, muhafaza, duyuru, sahibine iade ve diğer ilgili işlemlerini gerçekleştiren birim,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kayıp ve buluntu eşya: OSTİM Teknik Üniversitesine ait yerleşkeler ile diğer hizmet binalarının içinde bulunarak Güvenlik Birimine teslim edilen eşya, para, ziynet eşyası ve kıymetli evrakı, malzemeyi, araç gereç, cep telefonu vb. tüm varlıklar,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kayıp ve buluntu eşya tutanağı: Buluntu eşyayı teslim alan güvenlik personelinin tanzim edeceği, iki nüshadan oluşan, tarihli ve buluntu eşya kayıtlarını içerir tutanağı,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesi’ni ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - (Eşyanın Teslimi, Muhafazası, Görev ve Sorumluluk)",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Kayıp ve buluntu eşya için başvuru ile teslimi",
+   "tam_metin": "(1) Kayıp ve buluntu eşyayı bulan kişi en yakın Güvenlik Birimine eşyayı teslim eder. Eşya, Güvenlik Birimi görevlilerince tutanak tutulmak suretiyle teslim alınır.\n(2) Kayıp ve buluntu eşyayı teslim alan Güvenlik Birimi personelince iki nüshadan oluşan Kayıp ve Buluntu Eşya Tutanağı tanzim edilir. Tutanağı eşyayı bulan, teslim eden kişi ve teslim alan güvenlik görevlisi imzalar. Tutanağın aslı Güvenlik Biriminde kalır; ikinci nüshası kayıp eşyayı bulan kişiye verilir.\n(3) Güvenlik Birimi personeli dışında kayıp eşyayı kimse teslim alamaz.\n(4) Kayıp ve buluntu eşyası olan kişi en yakın Güvenlik Birimine başvuru yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kayıp ve buluntu eşyayı bulan kişi en yakın Güvenlik Birimine eşyayı teslim eder. Eşya, Güvenlik Birimi görevlilerince tutanak tutulmak suretiyle teslim alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kayıp ve buluntu eşyayı teslim alan Güvenlik Birimi personelince iki nüshadan oluşan Kayıp ve Buluntu Eşya Tutanağı tanzim edilir. Tutanağı eşyayı bulan, teslim eden kişi ve teslim alan güvenlik görevlisi imzalar. Tutanağın aslı Güvenlik Biriminde kalır; ikinci nüshası kayıp eşyayı bulan kişiye verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Güvenlik Birimi personeli dışında kayıp eşyayı kimse teslim alamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kayıp ve buluntu eşyası olan kişi en yakın Güvenlik Birimine başvuru yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - (Eşyanın Teslimi, Muhafazası, Görev ve Sorumluluk)",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kayıp ve buluntu eşyanın muhafazası ve duyuru işlemi",
+   "tam_metin": "(1) Kayıp ve buluntu eşya bulunduğu tarih itibariyle bir yıl muhafaza edilir.\n(2) Bir yılın bitiminin Temmuz ayında ayıklama, teslim ve satış işlemleri yapılır.\n(3) Teslim alınan kayıp ve buluntu eşya kokucu, çabuk bozulabilir nitelik taşıması, insan ve çevre sağlığına zarar verici olması, kapladığı alan ile taşıdığı maddi diğer dikkate alınarak, muhafaza edilmeye uygun bulunmaması hallerinde tutanak tutularak birinci ayın sonunda imha edilir.\n(4) Maddi değeri olan ancak muhafazası aşırı gider gerektiren buluntu mal iki ay saklama şartı ile satılabilir; satış bedeli bulunan malın yerine geçer ve bir yıl sonunda sahibi ortaya çıkmaz ise satış bedeli Üniversite adına gelir olarak kaydedilir. Satılan malın bedeli 1 yıl muhasebe bölümünce emanete alınır.\n(5) Hırsızlık, gasp ve diğer adli olaylara konu olduğu anlaşılan kayıp eşyalar hakkında Kayıp ve Buluntu Eşya tutanağı hazırlandıktan sonra kolluk kuvvetine bilgi verilir.\n(6) Kayıp ve buluntu eşyadan sahibinin adı, adres, telefon gibi kişisel bilgilerinin anlaşılması durumunda, Personel ve Öğrenci İşleri Daire Başkanlığından bilgi alınarak ilgili kişi Güvenlik Birimi personelince öncelikle telefon yoluyla haberdar edilir, Üniversite tarafından kişinin Üniversite ilgili birimine bildirildiği ikametgâh adresine iadeli taahhütlü yazı yazılarak kişinin en kısa zamanda eşyasını alması gerektiği bildirilir. Bulunan eşyalar Üniversite web sitesinde, bu iş için ayrılan bir sayfada ilan edilir.\n(7) Bulunan paralar ile döviz cinsi paralar ve ziynet eşyaları ile kıymetli malvarlığı Güvenlik Birimi tarafından tutanakla emanete alınır ve aynı gün Üniversite İdari ve Maili İşler Daire Başkanlığına tutanak ile teslim edilir ve bir yılın sonunda sahibi çıkmaz ise Üniversite adına gelir kaydedilir.\n(8) Bir yıl içerisinde sahibi bulunmayan değerli ziynet eşyaları ile kıymetli malvarlığı bozdurulmak suretiyle elde edilen Türk Lirası Üniversite adına gelir kaydedilir.\n(9) Noter kâğıdı, vekâletname, nüfus ve aile cüzdanı, sürücü belgesi, araç ruhsatı, bir yıl muhafaza edilir. Bir yıl içerisinde sahibi tarafından alınmadığı takdirde ilgili kurumlara yazı ile gönderilir.\n(10) Bir yıl içerisinde sahibi tarafından alınmayan kayıp ve buluntu eşyalardan öncelikle Üniversitenin kütüphanesinde yararlanılabilecek kitap, doküman ve eşyalardan belirlendikten sonra kütüphaneye teslim edilir. Geri kalanlardan sosyal yardım faaliyetlerinde kullanılabilecekler tespit edilir ve Üniversitenin bu amaçla kurulmuş öğrenci topluluklarına haber verilir. Bu toplulukların almak istemeleri halinde eşyalar kendilerine bedelsiz olarak verilir. Bu durum Kayıp ve Buluntu Eşya Tutanağında belirtilir.\n(11) Bir yıl içerisinde sahibi tarafından alınmayan ve ilgili topluluklar tarafından alınmayan dayanıklı ve kullanılabilecek durumdaki kayıp ve buluntu eşyalar Üniversite Genel Sekreterliğince oluşturulacak 3 kişilik komisyon ile her yıl Temmuz ayında eşyalar sayılır, cinsine göre ayrılır, kayıtlara uyundurduğu saptanarak piyasa fiyatlarına göre satış fiyatı belirlenerek satıştan en az yedi gün önce iki gün ara ile Üniversite internet sayfasında ilan edilerek duyurulur ve satış gerçekleştirilerek geliri Üniversite İdari ve Mali İşler Daire Başkanlığı veya ilgili birime teslim edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kayıp ve buluntu eşya bulunduğu tarih itibariyle bir yıl muhafaza edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir yılın bitiminin Temmuz ayında ayıklama, teslim ve satış işlemleri yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Teslim alınan kayıp ve buluntu eşya kokucu, çabuk bozulabilir nitelik taşıması, insan ve çevre sağlığına zarar verici olması, kapladığı alan ile taşıdığı maddi diğer dikkate alınarak, muhafaza edilmeye uygun bulunmaması hallerinde tutanak tutularak birinci ayın sonunda imha edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Maddi değeri olan ancak muhafazası aşırı gider gerektiren buluntu mal iki ay saklama şartı ile satılabilir; satış bedeli bulunan malın yerine geçer ve bir yıl sonunda sahibi ortaya çıkmaz ise satış bedeli Üniversite adına gelir olarak kaydedilir. Satılan malın bedeli 1 yıl muhasebe bölümünce emanete alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Hırsızlık, gasp ve diğer adli olaylara konu olduğu anlaşılan kayıp eşyalar hakkında Kayıp ve Buluntu Eşya tutanağı hazırlandıktan sonra kolluk kuvvetine bilgi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kayıp ve buluntu eşyadan sahibinin adı, adres, telefon gibi kişisel bilgilerinin anlaşılması durumunda, Personel ve Öğrenci İşleri Daire Başkanlığından bilgi alınarak ilgili kişi Güvenlik Birimi personelince öncelikle telefon yoluyla haberdar edilir, Üniversite tarafından kişinin Üniversite ilgili birimine bildirildiği ikametgâh adresine iadeli taahhütlü yazı yazılarak kişinin en kısa zamanda eşyasını alması gerektiği bildirilir. Bulunan eşyalar Üniversite web sitesinde, bu iş için ayrılan bir sayfada ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Bulunan paralar ile döviz cinsi paralar ve ziynet eşyaları ile kıymetli malvarlığı Güvenlik Birimi tarafından tutanakla emanete alınır ve aynı gün Üniversite İdari ve Maili İşler Daire Başkanlığına tutanak ile teslim edilir ve bir yılın sonunda sahibi çıkmaz ise Üniversite adına gelir kaydedilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bir yıl içerisinde sahibi bulunmayan değerli ziynet eşyaları ile kıymetli malvarlığı bozdurulmak suretiyle elde edilen Türk Lirası Üniversite adına gelir kaydedilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Noter kâğıdı, vekâletname, nüfus ve aile cüzdanı, sürücü belgesi, araç ruhsatı, bir yıl muhafaza edilir. Bir yıl içerisinde sahibi tarafından alınmadığı takdirde ilgili kurumlara yazı ile gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Bir yıl içerisinde sahibi tarafından alınmayan kayıp ve buluntu eşyalardan öncelikle Üniversitenin kütüphanesinde yararlanılabilecek kitap, doküman ve eşyalardan belirlendikten sonra kütüphaneye teslim edilir. Geri kalanlardan sosyal yardım faaliyetlerinde kullanılabilecekler tespit edilir ve Üniversitenin bu amaçla kurulmuş öğrenci topluluklarına haber verilir. Bu toplulukların almak istemeleri halinde eşyalar kendilerine bedelsiz olarak verilir. Bu durum Kayıp ve Buluntu Eşya Tutanağında belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Bir yıl içerisinde sahibi tarafından alınmayan ve ilgili topluluklar tarafından alınmayan dayanıklı ve kullanılabilecek durumdaki kayıp ve buluntu eşyalar Üniversite Genel Sekreterliğince oluşturulacak 3 kişilik komisyon ile her yıl Temmuz ayında eşyalar sayılır, cinsine göre ayrılır, kayıtlara uyundurduğu saptanarak piyasa fiyatlarına göre satış fiyatı belirlenerek satıştan en az yedi gün önce iki gün ara ile Üniversite internet sayfasında ilan edilerek duyurulur ve satış gerçekleştirilerek geliri Üniversite İdari ve Mali İşler Daire Başkanlığı veya ilgili birime teslim edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - (Eşyanın Teslimi, Muhafazası, Görev ve Sorumluluk)",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kayıp buluntu eşyanın teslimi",
+   "tam_metin": "(1) Yapılan incelemede, kayıp ve buluntu eşyanın sahibi olduğu anlaşılan kişiye, eşya şahsın açık kimlik bilgileri ve iletişim bilgileri alınmak suretiyle malzemesini tam ve sağlam olarak teslim alındığını kendi el yazısı ile yazdırılarak imza karşılığı teslim edilir.\n(2) Buluntu malın muhafazası için bir harcama yapıldı ise bu bedel buluntu malın malikinden temin edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yapılan incelemede, kayıp ve buluntu eşyanın sahibi olduğu anlaşılan kişiye, eşya şahsın açık kimlik bilgileri ve iletişim bilgileri alınmak suretiyle malzemesini tam ve sağlam olarak teslim alındığını kendi el yazısı ile yazdırılarak imza karşılığı teslim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Buluntu malın muhafazası için bir harcama yapıldı ise bu bedel buluntu malın malikinden temin edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - (Eşyanın Teslimi, Muhafazası, Görev ve Sorumluluk)",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Personelin görev ve sorumluluğu",
+   "tam_metin": "(1) Güvenlik Birimi personelinin görevleri şunlardır:\na) Getirilen kayıp ve buluntu eşyayı teslim almak,\nb) Kayıp ve buluntu eşya tutanağı düzenlemek,\nc) Eşyayı uygun şekilde muhafaza ederek Güvenlik Müdürlüğüne teslim etmek,\n(2) Güvenlik Birimine gelen her türlü eşya, para, kıymetli evrak ve ziynet eşyalarının teslim alınıp muhafazasından Güvenlik Müdürlüğü personeli sorumludur.\n(3) Bulunan eşyanın güvenlik Birimine teslim edilmemesi veya teslim edilmesine rağmen bu yönergeye göre işlem tesis edilmemesi nedeniyle meydana gelecek zararlar ilgisinden rücuen ilgili kişiden tahsil edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Güvenlik Birimi personelinin görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Getirilen kayıp ve buluntu eşyayı teslim almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kayıp ve buluntu eşya tutanağı düzenlemek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Eşyayı uygun şekilde muhafaza ederek Güvenlik Müdürlüğüne teslim etmek,"
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Güvenlik Birimine gelen her türlü eşya, para, kıymetli evrak ve ziynet eşyalarının teslim alınıp muhafazasından Güvenlik Müdürlüğü personeli sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bulunan eşyanın güvenlik Birimine teslim edilmemesi veya teslim edilmesine rağmen bu yönergeye göre işlem tesis edilmemesi nedeniyle meydana gelecek zararlar ilgisinden rücuen ilgili kişiden tahsil edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - (Çeşitli Hükümler)",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu yönergede hüküm bulunmayan hususlarda genel hükümlere göre Rektörlük onayı ile işlem yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede hüküm bulunmayan hususlarda genel hükümlere göre Rektörlük onayı ile işlem yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - (Çeşitli Hükümler)",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Rektörünce onaylandığı tarihten itibaren yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Rektörünce onaylandığı tarihten itibaren yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kayip_buluntu_esya_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - (Çeşitli Hükümler)",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Rektörü Tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Rektörü Tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 23/03/2020 21/7 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 31/03/2020 48/3"
+}

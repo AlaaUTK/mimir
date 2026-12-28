@@ -1,0 +1,903 @@
+{
+ "mevzuat_id": "mevzuat:odtu_bilisim_servisleri_isletim_ilkeleri",
+ "ad": "ODTÜ Bilişim Servisleri İşletim İlkeleri",
+ "kisa_ad": "Bilişim Servisleri İşletim İlkeleri",
+ "madde_prefix": "odtu_bilisim_servisleri_isletim_ilkeleri",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "119 Bilişim Servisleri İşletim İlkeleri.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "ODTÜ Yerleşke Ağında Bilişim Servisleri İşletim İlkeleri",
+   "tam_metin": "(1) ODTÜ Yerleşke Ağında Bilişim Servisleri İşletim İlkeleri\n(2) 1. Amaç Bu belge, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler (ODTÜ bünyesinde faaliyet gösteren akademik ve idari tüzel kişilikler) tarafından verilen bilişim servislerinin işletim ilkelerini belirlemek amacıyla hazırlanmıştır.\n(3) 2. Kısaltma ve Tanımlar BİDB : Bilgi İşlem Daire Başkanlığı DNS : Domain Name System / Alan Adı Sistemi TCP/IP : Transmission Control Protocol / Internet Protokol.\n(4) IP adresi : Internet Protokol adresi. ODTÜ yerleşke alan ağına bağlı her bilgisayar 144.122.X.X formatındaki IP adresi. ODTÜ yerleşke alan ağında iletişim IP ile sağlanır.\n(5) MAC adresi : Media Access Control. Bilgisayarın ağ erişim kartı üzerinde bulunan ve üretici firma tarafından belirlenen karta özel tanımlama bilgisi.\n(6) DHCP : Dynamic Host Configuration Protocol. Ağa bağlı bilgisayarların IP ve diğer gerekli bilgileri bir sunucudan alarak ağa erişmelerini sağlayan protokol.\n(7) Kapı (port) : İşletim sistemi ve yazılımların kendi içinde ve diğer bilgisayarlarda çalışan işletim sistemi ve yazılımlarla ağ üzerinde iletişim kurabilmesi için tanımlanan sanal çıkış yollarıdır.\n(8) Yama (patch) : İşletim sistemi ve yazılımlarda tespit edilen problemlerin giderilmesi ya da mevcut özelliklere yenilerinin eklenebilmesi için üreticiler tarafından geliştirilen yazılımlar.\n(9) Sunucu sistem : Sunucu bilgisayar üzerinde çalışan işletim sistemi ve yazılımlar.\n(10) Güvenlik tehditleri : Ağa bağlı bilgisayarların güvenlik açıklarından yararlanarak yayılan, bilgilere izinsiz erişim sağlayarak kişisel/kurumsal bilgi güvenliğini ve ağ erişimini tehdit eden yöntemler (virüs, truva atı vb.).\n(11) Servis : Son kullanıcılara yönelik bilişim servisleri (örneğin e-posta servisi, Web servisi vb.) Bilgisayar Koordinatörü:. Bilişim altyapısı ile ilgili konularda birimlerin BİDB ile iletişimini sağlayan, birimlerin bilişim altyapısından sorumlu kişi(ler).\n(12) Servis Sorumlusu : Birimde sunucu sistemin işletiminden sorumlu personel.\n(13) Veri Trafiği : Yerleşke alan ağı üzerinde akan veri.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ Yerleşke Ağında Bilişim Servisleri İşletim İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1. Amaç Bu belge, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler (ODTÜ bünyesinde faaliyet gösteren akademik ve idari tüzel kişilikler) tarafından verilen bilişim servislerinin işletim ilkelerini belirlemek amacıyla hazırlanmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2. Kısaltma ve Tanımlar BİDB : Bilgi İşlem Daire Başkanlığı DNS : Domain Name System / Alan Adı Sistemi TCP/IP : Transmission Control Protocol / Internet Protokol.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "IP adresi : Internet Protokol adresi. ODTÜ yerleşke alan ağına bağlı her bilgisayar 144.122.X.X formatındaki IP adresi. ODTÜ yerleşke alan ağında iletişim IP ile sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "MAC adresi : Media Access Control. Bilgisayarın ağ erişim kartı üzerinde bulunan ve üretici firma tarafından belirlenen karta özel tanımlama bilgisi.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "DHCP : Dynamic Host Configuration Protocol. Ağa bağlı bilgisayarların IP ve diğer gerekli bilgileri bir sunucudan alarak ağa erişmelerini sağlayan protokol.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Kapı (port) : İşletim sistemi ve yazılımların kendi içinde ve diğer bilgisayarlarda çalışan işletim sistemi ve yazılımlarla ağ üzerinde iletişim kurabilmesi için tanımlanan sanal çıkış yollarıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yama (patch) : İşletim sistemi ve yazılımlarda tespit edilen problemlerin giderilmesi ya da mevcut özelliklere yenilerinin eklenebilmesi için üreticiler tarafından geliştirilen yazılımlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Sunucu sistem : Sunucu bilgisayar üzerinde çalışan işletim sistemi ve yazılımlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Güvenlik tehditleri : Ağa bağlı bilgisayarların güvenlik açıklarından yararlanarak yayılan, bilgilere izinsiz erişim sağlayarak kişisel/kurumsal bilgi güvenliğini ve ağ erişimini tehdit eden yöntemler (virüs, truva atı vb.).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Servis : Son kullanıcılara yönelik bilişim servisleri (örneğin e-posta servisi, Web servisi vb.) Bilgisayar Koordinatörü:. Bilişim altyapısı ile ilgili konularda birimlerin BİDB ile iletişimini sağlayan, birimlerin bilişim altyapısından sorumlu kişi(ler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Servis Sorumlusu : Birimde sunucu sistemin işletiminden sorumlu personel.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Veri Trafiği : Yerleşke alan ağı üzerinde akan veri.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "3. Kapsam",
+   "tam_metin": "(1) 3. Kapsam Bu belge, ODTÜ yerleşkesinde yerleşke alan ağına bağlı bilgisayarlarda sunucu olarak çalışan sistemlerin kurulumu ve güvenliğinin sağlanması (güvenlik ayarları) ile ilgili bilgileri ve ilkeleri içermektedir. Kurulum ve ayarların bu belgede belirtilenlere göre yapılması, yerleşke alan ağının sağlıklı işletilebilmesi ve ağa bağlı bilgisayarlar üzerindeki kurumsal/kişisel bilgilerin güvenliğinin sağlanabilmesi açısından önem taşımaktadır. Birimler, verdikleri servislerde Bilişim Kaynakları Kullanım Politikaları belgesinde (http://bilisim-etigi.metu.edu.tr/)http://bilisim-etigi.odtu.edu.tr/ belirtilen kelere uymakla yükümlüdür.\n(2) . Politika il 4\n(3) 1. Birimler kendi bünyelerinde bilişim servisleri sunmaya karar vermeden önce, BİDB tarafından merkezi olarak sunulan olanakları değerlendirmeli (http://www.bidb.odtu.edu.tr), öncelikli olarak BİDB tarafından sunulan ervislerin kullanılması tercih edilmelidir.\n(4) vise özel belgelerde yer alan özel ilkeler çerçevesinde servis verebilirler.\n(5) uğu servis işletim yönergelerine uygun ekilde servis vermekle yükümlüdür.\n(6) (Servis Sorumlusu) bilgilerini, Bilgisayar oordinatörlerine bildirmelidir.\n(7) bilgi güvenliğini sağlamak için gerekli önlemleri almakla ükümlüdür.\n(8) s\n(9) 2. Birimler, BİDB'nin merkezi olarak sunduğu servislere ek olarak, bu belgede belirtilen genel ilkeler ve ser\n(10) 3. Birimler, BİDB’nin hazırlayıp duyurd ş\n(11) 4. Birimler, Bilgisayar Koordinatörlerini BİDB’ye yazılı olarak bildirmek ve bu bilgiyi güncel tutmakla yükümlüdür. Birimler, verdikleri servislerin ve bu servislerden sorumlu kişilerin K\n(12) 5. Birimler, sunucular üzerinde çalışan işletim sistemlerinde ve sunucu yazılımlarında y\n(13) 6. Birimler, sundukları servislerde ODTÜ Bilişim Kaynakları Kullanım Politikaları belgesinde (http://bilisim-etigi.metu.edu.tr/)http://bilisim- etigi.odtu.edu.tr/ belirtilen ilkelere uygun ve bu ilkelerle çelişmeyecek biçimde, servis standartlarını belirlemek, kullanıcıların uyması gereken kuralları belgelendirmek ve bu kuralları kullanıcılarına duyurmak zorundadır.\n(14) yaratmayacak boyutta tutulması için gerekli nlemleri almakla yükümlüdür.\n(15) nuculara müdahale edilmemeli, sunucuların fiziksel güvenliği sağlanmalıdır.\n(16) . Genel İlkeler irimler, sundukları bilişim servislerinde aşağıdaki ilkelere uymakla yükümlüdürler.\n(17) ı kaynak kodlu işletim sistemlerine göre daha avantajlı olduğu bilinmektedir.\n(18) ıdır (duyuruların lenebilmesi için, ilgili duyuru listeleri takip edilmelidir).\n(19) i yükselten programlar kullanılmalıdır (güvenlik duvarı, TCP wrapper vb.).",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. Kapsam Bu belge, ODTÜ yerleşkesinde yerleşke alan ağına bağlı bilgisayarlarda sunucu olarak çalışan sistemlerin kurulumu ve güvenliğinin sağlanması (güvenlik ayarları) ile ilgili bilgileri ve ilkeleri içermektedir. Kurulum ve ayarların bu belgede belirtilenlere göre yapılması, yerleşke alan ağının sağlıklı işletilebilmesi ve ağa bağlı bilgisayarlar üzerindeki kurumsal/kişisel bilgilerin güvenliğinin sağlanabilmesi açısından önem taşımaktadır. Birimler, verdikleri servislerde Bilişim Kaynakları Kullanım Politikaları belgesinde (http://bilisim-etigi.metu.edu.tr/)http://bilisim-etigi.odtu.edu.tr/ belirtilen kelere uymakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": ". Politika il 4",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1. Birimler kendi bünyelerinde bilişim servisleri sunmaya karar vermeden önce, BİDB tarafından merkezi olarak sunulan olanakları değerlendirmeli (http://www.bidb.odtu.edu.tr), öncelikli olarak BİDB tarafından sunulan ervislerin kullanılması tercih edilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "vise özel belgelerde yer alan özel ilkeler çerçevesinde servis verebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "uğu servis işletim yönergelerine uygun ekilde servis vermekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "(Servis Sorumlusu) bilgilerini, Bilgisayar oordinatörlerine bildirmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "bilgi güvenliğini sağlamak için gerekli önlemleri almakla ükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "s",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "2. Birimler, BİDB'nin merkezi olarak sunduğu servislere ek olarak, bu belgede belirtilen genel ilkeler ve ser",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "3. Birimler, BİDB’nin hazırlayıp duyurd ş",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "4. Birimler, Bilgisayar Koordinatörlerini BİDB’ye yazılı olarak bildirmek ve bu bilgiyi güncel tutmakla yükümlüdür. Birimler, verdikleri servislerin ve bu servislerden sorumlu kişilerin K",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "5. Birimler, sunucular üzerinde çalışan işletim sistemlerinde ve sunucu yazılımlarında y",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "6. Birimler, sundukları servislerde ODTÜ Bilişim Kaynakları Kullanım Politikaları belgesinde (http://bilisim-etigi.metu.edu.tr/)http://bilisim- etigi.odtu.edu.tr/ belirtilen ilkelere uygun ve bu ilkelerle çelişmeyecek biçimde, servis standartlarını belirlemek, kullanıcıların uyması gereken kuralları belgelendirmek ve bu kuralları kullanıcılarına duyurmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "yaratmayacak boyutta tutulması için gerekli nlemleri almakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "nuculara müdahale edilmemeli, sunucuların fiziksel güvenliği sağlanmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": ". Genel İlkeler irimler, sundukları bilişim servislerinde aşağıdaki ilkelere uymakla yükümlüdürler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "ı kaynak kodlu işletim sistemlerine göre daha avantajlı olduğu bilinmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "ıdır (duyuruların lenebilmesi için, ilgili duyuru listeleri takip edilmelidir).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "i yükselten programlar kullanılmalıdır (güvenlik duvarı, TCP wrapper vb.).",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "7. Birimler, sundukları servislerden kaynaklı veri trafiğinin yerleşke alan ağı",
+   "tam_metin": "(1) 7. Birimler, sundukları servislerden kaynaklı veri trafiğinin yerleşke alan ağı üzerindeki veri akışında aksaklık ö\n(2) 8. Birimlerde, Servis Sorumlusu'nun bilgisi ve/veya onayı dışında, su 5 B\n(3) 1. Güvenilir işletim sistemleri ve yazılımlar kullanılmalıdır : Sunucu bilgisayarın işletim sisteminin ve üzerinde çalışan yazılımların, teknik desteği üretici ve sağlayıcıları tarafından verilmeye devam edilen, güvenlik açıkları zamanında duyurulan ve kapatılan, bu nedenle virüs, truva atı vb. güvenlik tehditlerinden göreceli olarak daha az etkilenen bir işletim sistemi olması gereklidir. Bu konuda, açık kaynak kodlu işletim sistemlerinin, kapal\n(4) 2. İşletim sistemi ve yazılımlar güncel tutulmalıdır : Sunucu bilgisayarda kullanılan işletim sistemi ve yazılımlar güncel tutulmalı, duyurusu yapılmış olan yamalar vakit kaybetmeden sisteme uygulanmal iz\n(5) 3. Erişim güvenliği sağlanmalıdır : Sunucu bilgisayara güvenlik nedeniyle belirli yerlerden erişimin sağlanmasının gerekli olduğu durumda, erişimin yapılacağı IP adresleri ve/veya kullanıcılar tanımlanmalı ve erişim izni verilmelidir. Bunun yanında, erişim güvenli yollarla yapılmalı (terminal erişimi için telnet yerine ssh, e-posta okuma servisi için imap/pop yerine imaps/pops, dosya transferi için ftp yerine sftp vb.), erişim hakları düzenlenerek kullanıcıların sadece yetkilendirilmiş bilgilere erişimi sağlanmalı ve erişim izni düzenlemesi için güvenlik düzeyin\n(6) 4. Kullanılmayan servisler kapatılmalıdır : Sunucu bilgisayar üzerindeki kullanılmayan gereksiz servisler, olası güvenlik açıkları nedeniyle kapatılmalıdır.\n(7) cı sorunlarının iletilebildiği yazışma listelerinin olmasına önem verilmelidir.\n(8) politika belirlenmeli, kullanıcılar olası riskler konusunda bilgilendirilmelidir.\n(9) dan belirlenen yetkilendirme yöntemi standardına (LDAPS vb.) uyulmalıdır.\n(10) kapılarda çalıştırılmalıdır (http://www.iana.org/assignments/port-numbers).\n(11) hızlı bir biçimde kullanıma hazır hale getirilebilmesi için gereklidir.\n(12) kayıtlar (log) yasal mevzuata uygun şekilde tutulmalı ve arşivlenmelidır.\n(13) . Uygulama ve Yaptırımlar ya da kalıcı olarak kısıtlanmasına kadar koşulların gerektirdiği önlemleri alabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "7. Birimler, sundukları servislerden kaynaklı veri trafiğinin yerleşke alan ağı üzerindeki veri akışında aksaklık ö",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "8. Birimlerde, Servis Sorumlusu'nun bilgisi ve/veya onayı dışında, su 5 B",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1. Güvenilir işletim sistemleri ve yazılımlar kullanılmalıdır : Sunucu bilgisayarın işletim sisteminin ve üzerinde çalışan yazılımların, teknik desteği üretici ve sağlayıcıları tarafından verilmeye devam edilen, güvenlik açıkları zamanında duyurulan ve kapatılan, bu nedenle virüs, truva atı vb. güvenlik tehditlerinden göreceli olarak daha az etkilenen bir işletim sistemi olması gereklidir. Bu konuda, açık kaynak kodlu işletim sistemlerinin, kapal",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "2. İşletim sistemi ve yazılımlar güncel tutulmalıdır : Sunucu bilgisayarda kullanılan işletim sistemi ve yazılımlar güncel tutulmalı, duyurusu yapılmış olan yamalar vakit kaybetmeden sisteme uygulanmal iz",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "3. Erişim güvenliği sağlanmalıdır : Sunucu bilgisayara güvenlik nedeniyle belirli yerlerden erişimin sağlanmasının gerekli olduğu durumda, erişimin yapılacağı IP adresleri ve/veya kullanıcılar tanımlanmalı ve erişim izni verilmelidir. Bunun yanında, erişim güvenli yollarla yapılmalı (terminal erişimi için telnet yerine ssh, e-posta okuma servisi için imap/pop yerine imaps/pops, dosya transferi için ftp yerine sftp vb.), erişim hakları düzenlenerek kullanıcıların sadece yetkilendirilmiş bilgilere erişimi sağlanmalı ve erişim izni düzenlemesi için güvenlik düzeyin",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "4. Kullanılmayan servisler kapatılmalıdır : Sunucu bilgisayar üzerindeki kullanılmayan gereksiz servisler, olası güvenlik açıkları nedeniyle kapatılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "cı sorunlarının iletilebildiği yazışma listelerinin olmasına önem verilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "politika belirlenmeli, kullanıcılar olası riskler konusunda bilgilendirilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "dan belirlenen yetkilendirme yöntemi standardına (LDAPS vb.) uyulmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "kapılarda çalıştırılmalıdır (http://www.iana.org/assignments/port-numbers).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "hızlı bir biçimde kullanıma hazır hale getirilebilmesi için gereklidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "kayıtlar (log) yasal mevzuata uygun şekilde tutulmalı ve arşivlenmelidır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": ". Uygulama ve Yaptırımlar ya da kalıcı olarak kısıtlanmasına kadar koşulların gerektirdiği önlemleri alabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m4",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 4",
+   "madde_basligi": "5. Geri bildirim yapılabilir sunucu yazılımları seçilmelidir : Sunucu",
+   "tam_metin": "(1) 5. Geri bildirim yapılabilir sunucu yazılımları seçilmelidir : Sunucu yazılımının seçimi yapılırken, yazılımın kullanı\n(2) 6. Yedekleme politikası belirlenmelidir : Kullanıcılara ve servise ait bilgilerin tutulduğu disk alanlarının periyodik olarak yedeklenmesi konusunda\n(3) 7. Kullanıcı yetkilendirme yöntemleri belirlenmelidir : Kullanıcıların sunucu sistemler üzerinde çalışan servislere erişimlerini sağlayan mekanizmalar (parolalı erişim, IP tabanlı erişim, sertifika tabanlı erişim, akıllı kart erişimi vb.) ve bunlara ilişkin kurallar belirlenmelidir. Merkezi kullanıcı kodları ile yetkilendirme sağlanması gereken servislerde BİDB tarafın\n(4) 8. Sunucu yazılımlar, verilecek servise uygun uluslararası standartlarda çalıştırılmalıdır : Servisler, IANA (Internet Assigned Numbers Authority) TCP/IP kapı (port) numarası tahsislerine uygun olarak 1024 ve altındaki\n(5) 9. Kurulum ve işletim dokümanları okunmalı ve belgelendirme yapılmalıdır:\n(6) Kurulum ve uyarlama (customization) işleminden önce, yazılımla birlikte gelen tüm dokümanlar okunmalı, kurulum ve uyarlama işlemi belgelendirilmeli ve farklı ortamlarda arşivlenmelidir. Bu çalışma sistemi, olası bir sorunda servislerin\n(7) 10. Sunucularda kayıt (log) tutulmalı, arşivlenmelidir : Sunucu bilgisayar üzerinde verilen servislere ilişkin 6 Birimler servisleri bu belgede belirtilen ilkeler çerçevesinde sunmakla yükümlüdür.\n(8) Bu ilkelere uyulmadığı durumlarda BİDB, yerleşke ağının sağlıklı işletiminin sağlanabilmesi amacıyla Bilgisayar Koordinatörü’nün ve/veya Servis Sorumlusu'nun uyarılmasından, servis erişiminin haberli ya da güvenlikle ilgili acil durumlarda önceden haber verilmeden, geçici tin üzerinde değişiklik yapılabilir. Bu nedenle kullanıcıların “http://servis-ilkeleri.odtu.edu.tr“ adresinde yer alan güncel metinleri takip etmeleri önem taşımaktadır.\n(9) Bu belge yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü durumlarda ODTÜ yetkili makamlarınca, me EKLER :\n(10) Ek-1 : Servise Özel İlkeler\n(11) 1. E-Posta Servisi İşletim İlkeleri\n(12) 2. Web Servisi İşletim İlkeleri\n(13) 3. FTP Servisi İşletim İlkeleri\n(14) 4. Veri Tabanı Servisi İşletim İlkeleri\n(15) 5. DNS Servisi İşletim İlkeleri\n(16) 6. DHCP Servisi İşletim İlkeleri\n(17) 7. PC Salon İşletim İlkeleri Ek-2 : Kullanıcı Bilgisayarları İşletim Sistemi Kurulum İlkeleri Ek-3 : Parola Politikası 25 Mart 2008 Ek-1.1 E-posta Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen e-posta servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5. Geri bildirim yapılabilir sunucu yazılımları seçilmelidir : Sunucu yazılımının seçimi yapılırken, yazılımın kullanı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "6. Yedekleme politikası belirlenmelidir : Kullanıcılara ve servise ait bilgilerin tutulduğu disk alanlarının periyodik olarak yedeklenmesi konusunda",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "7. Kullanıcı yetkilendirme yöntemleri belirlenmelidir : Kullanıcıların sunucu sistemler üzerinde çalışan servislere erişimlerini sağlayan mekanizmalar (parolalı erişim, IP tabanlı erişim, sertifika tabanlı erişim, akıllı kart erişimi vb.) ve bunlara ilişkin kurallar belirlenmelidir. Merkezi kullanıcı kodları ile yetkilendirme sağlanması gereken servislerde BİDB tarafın",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "8. Sunucu yazılımlar, verilecek servise uygun uluslararası standartlarda çalıştırılmalıdır : Servisler, IANA (Internet Assigned Numbers Authority) TCP/IP kapı (port) numarası tahsislerine uygun olarak 1024 ve altındaki",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "9. Kurulum ve işletim dokümanları okunmalı ve belgelendirme yapılmalıdır:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kurulum ve uyarlama (customization) işleminden önce, yazılımla birlikte gelen tüm dokümanlar okunmalı, kurulum ve uyarlama işlemi belgelendirilmeli ve farklı ortamlarda arşivlenmelidir. Bu çalışma sistemi, olası bir sorunda servislerin",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "10. Sunucularda kayıt (log) tutulmalı, arşivlenmelidir : Sunucu bilgisayar üzerinde verilen servislere ilişkin 6 Birimler servisleri bu belgede belirtilen ilkeler çerçevesinde sunmakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bu ilkelere uyulmadığı durumlarda BİDB, yerleşke ağının sağlıklı işletiminin sağlanabilmesi amacıyla Bilgisayar Koordinatörü’nün ve/veya Servis Sorumlusu'nun uyarılmasından, servis erişiminin haberli ya da güvenlikle ilgili acil durumlarda önceden haber verilmeden, geçici tin üzerinde değişiklik yapılabilir. Bu nedenle kullanıcıların “http://servis-ilkeleri.odtu.edu.tr“ adresinde yer alan güncel metinleri takip etmeleri önem taşımaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Bu belge yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü durumlarda ODTÜ yetkili makamlarınca, me EKLER :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Ek-1 : Servise Özel İlkeler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "1. E-Posta Servisi İşletim İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "2. Web Servisi İşletim İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "3. FTP Servisi İşletim İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "4. Veri Tabanı Servisi İşletim İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "5. DNS Servisi İşletim İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "6. DHCP Servisi İşletim İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "7. PC Salon İşletim İlkeleri Ek-2 : Kullanıcı Bilgisayarları İşletim Sistemi Kurulum İlkeleri Ek-3 : Parola Politikası 25 Mart 2008 Ek-1.1 E-posta Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen e-posta servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m5",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 5",
+   "madde_basligi": "5. Geri bildirim yapılabilir sunucu yazılımları seçilmelidir : Sunucu",
+   "tam_metin": "(1) BİDB, ODTÜ'deki kişisel ve kurumsal kullanıcılar için merkezi e-posta servisi sağlamaktadır.\n(2) E-posta servisinden merkezi olarak yararlanmak yerine kullanıcılarına daha fazla disk alanı sunmak isteyen ya da kendi alan adları ile e- posta servisi vermek isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz.\n(3) Servis İşletim İlkeleri -> Genel İlkeler).\n(4) Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi e-posta servisine alternatif e- posta servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BİDB, ODTÜ'deki kişisel ve kurumsal kullanıcılar için merkezi e-posta servisi sağlamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "E-posta servisinden merkezi olarak yararlanmak yerine kullanıcılarına daha fazla disk alanı sunmak isteyen ya da kendi alan adları ile e- posta servisi vermek isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Servis İşletim İlkeleri -> Genel İlkeler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi e-posta servisine alternatif e- posta servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m6",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 6",
+   "madde_basligi": "1. SPAM'e karşı önlem alınmalıdır : E-posta sunucusunun SPAM kaynağı",
+   "tam_metin": "(1) 1. SPAM'e karşı önlem alınmalıdır : E-posta sunucusunun SPAM kaynağı olarak kullanılması engellenmelidir.\n(2) Sunucunun SPAM aracı olarak kullanılmasını ve sunucu üzerinden yetkisiz e-posta gönderilmesini önlemek amacıyla, sunucu altyapısında gerekli düzenlemeler yapılmalı, e-posta sunucusu \"open relay\" olarak kullandırılmamalıdır. Bunun yanında, e-posta sunucusuna gelen SPAM mesajların engellenebilmesi amacıyla kullanılan SPAM filtreleme yazılımlarının SPAM olmayan mesajları da elemesi engellenmeli, filtreleyici yazılımların konfigürasyonları bu çerçevede düzenlenmelidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. SPAM'e karşı önlem alınmalıdır : E-posta sunucusunun SPAM kaynağı olarak kullanılması engellenmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sunucunun SPAM aracı olarak kullanılmasını ve sunucu üzerinden yetkisiz e-posta gönderilmesini önlemek amacıyla, sunucu altyapısında gerekli düzenlemeler yapılmalı, e-posta sunucusu \"open relay\" olarak kullandırılmamalıdır. Bunun yanında, e-posta sunucusuna gelen SPAM mesajların engellenebilmesi amacıyla kullanılan SPAM filtreleme yazılımlarının SPAM olmayan mesajları da elemesi engellenmeli, filtreleyici yazılımların konfigürasyonları bu çerçevede düzenlenmelidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m7",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 7",
+   "madde_basligi": "2. E-posta yolu ile yayılan virüsler engellenmelidir : E-posta yolu ile yayılan",
+   "tam_metin": "(1) 2. E-posta yolu ile yayılan virüsler engellenmelidir : E-posta yolu ile yayılan virüslerin engellenebilmesi amacıyla virüs filtreleme yazılımları kullanılmalı ve güncel tutulmalıdır. Bu yazılımlar ile hem sunucudan dışarıya giden hem sunucuya gelen virüslü e-postalar filtrelenmelidir.\n(2) Ek-1.2 Web Servisleri İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen web servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır.\n(3) Web servisinden merkezi olarak yararlanmak yerine yerel ağları üzerinde kendi imkanları dahilinde web servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).\n(4) Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi web servisine alternatif web servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. E-posta yolu ile yayılan virüsler engellenmelidir : E-posta yolu ile yayılan virüslerin engellenebilmesi amacıyla virüs filtreleme yazılımları kullanılmalı ve güncel tutulmalıdır. Bu yazılımlar ile hem sunucudan dışarıya giden hem sunucuya gelen virüslü e-postalar filtrelenmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ek-1.2 Web Servisleri İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen web servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Web servisinden merkezi olarak yararlanmak yerine yerel ağları üzerinde kendi imkanları dahilinde web servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi web servisine alternatif web servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m8",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 8",
+   "madde_basligi": "1. Güvenilir programlama dili derleyicileri ve yorumlayıcıları seçilmelidir",
+   "tam_metin": "(1) 1. Güvenilir programlama dili derleyicileri ve yorumlayıcıları seçilmelidir:\n(2) Web sunucuları üzerinde, programlama dili derleyicileri ve yorumlayıcılarının, görece daha az güvenlik açığı bulunanları seçilmelidir.\n(3) Kullanılan derleyici ve yorumlayıcıların kararlı en son sürümünün kullanılması, olası güvenlik açıklarının takip edilmesi ve herhangi bir açık belirlendiği takdirde, gerekli önlemlerin derhal alınıp düzeltme yapılması büyük önem taşımaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. Güvenilir programlama dili derleyicileri ve yorumlayıcıları seçilmelidir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Web sunucuları üzerinde, programlama dili derleyicileri ve yorumlayıcılarının, görece daha az güvenlik açığı bulunanları seçilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kullanılan derleyici ve yorumlayıcıların kararlı en son sürümünün kullanılması, olası güvenlik açıklarının takip edilmesi ve herhangi bir açık belirlendiği takdirde, gerekli önlemlerin derhal alınıp düzeltme yapılması büyük önem taşımaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m9",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 9",
+   "madde_basligi": "2. Güvenilir web sunucu yazılımları seçilmelidir : Web sunucu yazılımları",
+   "tam_metin": "(1) 2. Güvenilir web sunucu yazılımları seçilmelidir : Web sunucu yazılımları olarak görece daha az güvenlik açığı bulunan yazılımlar seçilmelidir.\n(2) Kullanılan web sunucu yazılımlarının kararlı en son sürümünün kullanılması, olası güvenlik açıklarının takip edilmesi ve herhangi bir açık belirlendiği takdirde, gerekli önlemlerin alınıp düzeltme yapılması büyük önem taşımaktadır.\n(3) Ek-1.3 FTP Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen FTP servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır BİDB, ODTÜ'deki kişisel ve kurumsal kullanıcılar için iki tür merkezi FTP servisi sağlamaktadır.\n(4) 1. Anonim FTP servisi (ftp.metu.edu.tr) : Anonim FTP servisi tüm Internet dünyasına açık olup kullanıcıların ihtiyacı olabilecek masaüstü uygulamaları ve bazı popüler FTP sitelerinin yansılarını barındırmaktadır.\n(5) 2. Lisanslı yazılımlar FTP servisi (ftp.cc.metu.edu.tr) : Lisanslı yazılım FTP servisi sadece yerleşke içinde bulunan personele açık olup yerleşke lisanslı yazılımlara bu servis üzerinden erişilebilmektedir.\n(6) Merkezi FTP servisinden yararlanmak yerine yerel ağları üzerinde kendi imkanları dahilinde FTP servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz.\n(7) Servis İşletim İlkeleri -> Genel İlkeler).\n(8) Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi FTP servisine alternatif FTP servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. Güvenilir web sunucu yazılımları seçilmelidir : Web sunucu yazılımları olarak görece daha az güvenlik açığı bulunan yazılımlar seçilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kullanılan web sunucu yazılımlarının kararlı en son sürümünün kullanılması, olası güvenlik açıklarının takip edilmesi ve herhangi bir açık belirlendiği takdirde, gerekli önlemlerin alınıp düzeltme yapılması büyük önem taşımaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ek-1.3 FTP Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen FTP servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır BİDB, ODTÜ'deki kişisel ve kurumsal kullanıcılar için iki tür merkezi FTP servisi sağlamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "1. Anonim FTP servisi (ftp.metu.edu.tr) : Anonim FTP servisi tüm Internet dünyasına açık olup kullanıcıların ihtiyacı olabilecek masaüstü uygulamaları ve bazı popüler FTP sitelerinin yansılarını barındırmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "2. Lisanslı yazılımlar FTP servisi (ftp.cc.metu.edu.tr) : Lisanslı yazılım FTP servisi sadece yerleşke içinde bulunan personele açık olup yerleşke lisanslı yazılımlara bu servis üzerinden erişilebilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Merkezi FTP servisinden yararlanmak yerine yerel ağları üzerinde kendi imkanları dahilinde FTP servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Servis İşletim İlkeleri -> Genel İlkeler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi FTP servisine alternatif FTP servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m10",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 10",
+   "madde_basligi": "1. Uygun transfer modu kullanılmalıdır : Olası güvenlik tehditlerini",
+   "tam_metin": "(1) 1. Uygun transfer modu kullanılmalıdır : Olası güvenlik tehditlerini engelleyebilmek amacıyla aktif iletim modu yerine pasif iletim modu (passive transfer mode) kullanılmalıdır.\n(2) 2. Erişim haklarının kısıtlanması : FTP servisine erişen kullanıcıların, dosyaların sunulduğu dizin dışına erişim hakkı kısıtlanmalıdır.\n(3) 3. Anonim olmayan FTP servisleri : Lisanslı yazılım bulunduran, anonim olmaması gereken FTP servislerinde, kullanıcı yetkilendirmesinin şifre/parola ikilisi ile yapılması, yazılım dağıtımının lisans anlaşmaları çerçevesinde yapılmasının sağlanması gerekmektedir. Veri transfer protokolü olarak standart FTP yerine SFTP veya FTPS kullanılması önerilmektedir.\n(4) Ek-1.4 Veri Tabanı Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen veri tabanı servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır Yerel ağları üzerinde kendi imkanları dahilinde veri tabanı servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).\n(5) Bu ilkelere ek olarak, veri tabanı servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. Uygun transfer modu kullanılmalıdır : Olası güvenlik tehditlerini engelleyebilmek amacıyla aktif iletim modu yerine pasif iletim modu (passive transfer mode) kullanılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2. Erişim haklarının kısıtlanması : FTP servisine erişen kullanıcıların, dosyaların sunulduğu dizin dışına erişim hakkı kısıtlanmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "3. Anonim olmayan FTP servisleri : Lisanslı yazılım bulunduran, anonim olmaması gereken FTP servislerinde, kullanıcı yetkilendirmesinin şifre/parola ikilisi ile yapılması, yazılım dağıtımının lisans anlaşmaları çerçevesinde yapılmasının sağlanması gerekmektedir. Veri transfer protokolü olarak standart FTP yerine SFTP veya FTPS kullanılması önerilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ek-1.4 Veri Tabanı Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen veri tabanı servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır Yerel ağları üzerinde kendi imkanları dahilinde veri tabanı servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu ilkelere ek olarak, veri tabanı servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m11",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 11",
+   "madde_basligi": "1. Kullanıcı erişimleri düzenlenmelidir : Veri tabanına erişim hakkı, Servis",
+   "tam_metin": "(1) 1. Kullanıcı erişimleri düzenlenmelidir : Veri tabanına erişim hakkı, Servis Sorumlusu tarafından sadece veri tabanına erişmesi gereken kullanıcılara verilmeli, yetkisiz kullanıcıların veri tabanına erişimi engellenmelidir.\n(2) 2. Kullanıcılar yetki düzeylerine göre sınıflandırılmalıdır : Her veri tabanı kullanıcısına gereksinim duyduğu işlemleri yapmasını sağlayacak en alt düzeyde erişim hakkı verilmelidir. Aynı sunucu sistem üzerinde çalışan farklı veritabanları için farklı kullanıcı ve yönetici grupları oluşturulmalıdır. Örneğin, sadece okuma hakkı olması gereken kullanıcıya sadece okuma hakkı verilmeli, yazma ve değiştirme hakkı verilmemeli; X veri tabanında üst düzeyde yetki sahibi olan kullanıcılar, eğer gerekmiyorsa Y veri tabanında aynı yetkilere sahip olmamalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. Kullanıcı erişimleri düzenlenmelidir : Veri tabanına erişim hakkı, Servis Sorumlusu tarafından sadece veri tabanına erişmesi gereken kullanıcılara verilmeli, yetkisiz kullanıcıların veri tabanına erişimi engellenmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2. Kullanıcılar yetki düzeylerine göre sınıflandırılmalıdır : Her veri tabanı kullanıcısına gereksinim duyduğu işlemleri yapmasını sağlayacak en alt düzeyde erişim hakkı verilmelidir. Aynı sunucu sistem üzerinde çalışan farklı veritabanları için farklı kullanıcı ve yönetici grupları oluşturulmalıdır. Örneğin, sadece okuma hakkı olması gereken kullanıcıya sadece okuma hakkı verilmeli, yazma ve değiştirme hakkı verilmemeli; X veri tabanında üst düzeyde yetki sahibi olan kullanıcılar, eğer gerekmiyorsa Y veri tabanında aynı yetkilere sahip olmamalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m12",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 12",
+   "madde_basligi": "3. Veri tabanı yönetim sisteminde öntanımlı kullanıcılar kapatılmalıdır",
+   "tam_metin": "(1) 3. Veri tabanı yönetim sisteminde öntanımlı kullanıcılar kapatılmalıdır :\n(2) Veri tabanı kurulumu sırasında üretici firma tarafından tanımlanan parolasız ya da zayıf parolalı ön tanımlı kullanıcıların devre dışı bırakılması gerekmektedir.\n(3) 4. Veritabanlarında veri boyutu kotası tanımlanmalıdır : Öngörülenin üzerinde disk alanı kullanımını önlemek ve olası servis aksamalarını önlemek amacıyla veritabanlarında kota uygulaması kullanılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. Veri tabanı yönetim sisteminde öntanımlı kullanıcılar kapatılmalıdır :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Veri tabanı kurulumu sırasında üretici firma tarafından tanımlanan parolasız ya da zayıf parolalı ön tanımlı kullanıcıların devre dışı bırakılması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "4. Veritabanlarında veri boyutu kotası tanımlanmalıdır : Öngörülenin üzerinde disk alanı kullanımını önlemek ve olası servis aksamalarını önlemek amacıyla veritabanlarında kota uygulaması kullanılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m13",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 13",
+   "madde_basligi": "5. Veri tabanına erişecek web tabanlı uygulamalarda erişim denetimi",
+   "tam_metin": "(1) 5. Veri tabanına erişecek web tabanlı uygulamalarda erişim denetimi yapılmalıdır : Veri tabanına erişim hakkı verilen web tabanlı uygulamaların erişiminin IP, kullanıcı kodu ve parola bilgilerinin doğruluğu kontrol edilerek sağlanmalı, erişim kayıtları tutulmalıdır.\n(2) 6. Veri/şifre güvenliği için, veri tabanı erişimlerinin farklı sunucular üzerinde olması durumunda iletişim güvenli kanallardan yapılmalıdır :\n(3) Ek-1.4 Veri/şifre güvenliği için, veri tabanı erişimlerinin farklı sunucular üzerinde olması durumunda ilgili makinalara erişim SSH ile sağlanmalı ve veri tabanı işlemleri için “SSL-tunelling” yapılmalıdır.\n(4) Ek-1.5 DNS Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen DNS servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır BİDB, merkezi DNS servisi sağlamaktadır. Bu nedenle, birimlerde DNS servisi sunulmasına gerek bulunmamaktadır. Bununla birlikte yerel ağları üzerinde kendi imkanları dahilinde DNS servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).\n(5) Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi DNS servisine ek olarak yerel DNS servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5. Veri tabanına erişecek web tabanlı uygulamalarda erişim denetimi yapılmalıdır : Veri tabanına erişim hakkı verilen web tabanlı uygulamaların erişiminin IP, kullanıcı kodu ve parola bilgilerinin doğruluğu kontrol edilerek sağlanmalı, erişim kayıtları tutulmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "6. Veri/şifre güvenliği için, veri tabanı erişimlerinin farklı sunucular üzerinde olması durumunda iletişim güvenli kanallardan yapılmalıdır :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ek-1.4 Veri/şifre güvenliği için, veri tabanı erişimlerinin farklı sunucular üzerinde olması durumunda ilgili makinalara erişim SSH ile sağlanmalı ve veri tabanı işlemleri için “SSL-tunelling” yapılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ek-1.5 DNS Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen DNS servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır BİDB, merkezi DNS servisi sağlamaktadır. Bu nedenle, birimlerde DNS servisi sunulmasına gerek bulunmamaktadır. Bununla birlikte yerel ağları üzerinde kendi imkanları dahilinde DNS servisi sunmak isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu ilkelere ek olarak, BİDB tarafından sunulan merkezi DNS servisine ek olarak yerel DNS servisi sunmak isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m14",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 14",
+   "madde_basligi": "1. Zone Transfer özelliği devre dışı bırakılmalıdır : İkincil DNS sunucusu",
+   "tam_metin": "(1) 1. Zone Transfer özelliği devre dışı bırakılmalıdır : İkincil DNS sunucusu kullanılmıyor ise, güvenlik açıklarına neden olabileceği için, DNS sunucusunun barındırdığı Alan Adı - IP eşleme bilgilerinin tümünün başka bir istemci bilgisayara topluca iletilmesini sağlayan Zone Transfer özelliği devre dışı bırakılmalıdır.\n(2) 2. Dinamik DNS özelliği devre dışı bırakılmalıdır : Güvenlik açıklarına neden olabileceği için istemci bilgisayarların kendilerini DNS sunucusuna otomatik olarak kaydetmesini sağlayan Dinamik DNS özelliği devre dışı bırakılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. Zone Transfer özelliği devre dışı bırakılmalıdır : İkincil DNS sunucusu kullanılmıyor ise, güvenlik açıklarına neden olabileceği için, DNS sunucusunun barındırdığı Alan Adı - IP eşleme bilgilerinin tümünün başka bir istemci bilgisayara topluca iletilmesini sağlayan Zone Transfer özelliği devre dışı bırakılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2. Dinamik DNS özelliği devre dışı bırakılmalıdır : Güvenlik açıklarına neden olabileceği için istemci bilgisayarların kendilerini DNS sunucusuna otomatik olarak kaydetmesini sağlayan Dinamik DNS özelliği devre dışı bırakılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m15",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 15",
+   "madde_basligi": "3. Recursive (özyineli) alan adı sorguları engellenmelidir : Birim dışındaki",
+   "tam_metin": "(1) 3. Recursive (özyineli) alan adı sorguları engellenmelidir : Birim dışındaki istemci bilgisayarlardan alınan alan adı sorguları DNS sunucusu tarafından recursive (özyineli) olarak işlenmemeli, bu özellik devre dışı bırakılmalıdır.\n(2) 4. Ayrılmış IP aralıklarından gelen sorgular dikkate alınmamalıdır :\n(3) Internet dünyasında özel amaçlar için ayrılmış olan IP aralıklarından\n(4) (10.0.0.0/8, 192.168.0.0/16, 172.16.0.0-172.31.255.255) gelen alan adı sorguları dikkate alınmamalıdır. Bu tür sorgular genel sistem güvenliğini tehdit edici nitelik taşıyabilmektedir.\n(5) Ek-1.6 DHCP Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen DHCP servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır Birim yerel ağı üzerindeki IP dağıtımlarının, sistem güvenliği ve takip kolaylığı açısından statik olarak yapılması önerilmektedir. Bununla birlikte DHCP servisi kullanan birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri - > Genel İlkeler).\n(6) Bu ilkelere ek olarak, IP-MAC-kullanıcı eşleştirmeleri yapılmalı ve eşleştirme kayıtları yasal mevzuata uygun şekilde tutulmalıdır (DHCP sunucusu üzerinde IP– MAC-kullanıcı eşleştirmeleri tanımlanmalı, bilgisayarların ağa kendisine atanmış olan IP numarası ile erişmesi sağlanmalıdır).\n(7) Ek-1.7 PC Salonu İşletim İlkeleri Bu belge, BİDB dışında, birimler tarafından sunulan kamusal PC salonlarının işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır BİDB, sorumluluğunda servise sunulmakta olan PC salonlarının merkezi teknik ve idari işletimini sağlamaktadır. Kendi imkanları dahilinde PC salonu işletmek isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).\n(8) Bu ilkelere ek olarak PC salonu işletmek isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. Recursive (özyineli) alan adı sorguları engellenmelidir : Birim dışındaki istemci bilgisayarlardan alınan alan adı sorguları DNS sunucusu tarafından recursive (özyineli) olarak işlenmemeli, bu özellik devre dışı bırakılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "4. Ayrılmış IP aralıklarından gelen sorgular dikkate alınmamalıdır :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Internet dünyasında özel amaçlar için ayrılmış olan IP aralıklarından",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(10.0.0.0/8, 192.168.0.0/16, 172.16.0.0-172.31.255.255) gelen alan adı sorguları dikkate alınmamalıdır. Bu tür sorgular genel sistem güvenliğini tehdit edici nitelik taşıyabilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ek-1.6 DHCP Servisi İşletim İlkeleri Bu belge, ODTÜ merkezi sunucuları dışında, ODTÜ yerleşke alan ağına bağlı sunucu bilgisayarlar üzerinde birimler tarafından verilen DHCP servisi işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır Birim yerel ağı üzerindeki IP dağıtımlarının, sistem güvenliği ve takip kolaylığı açısından statik olarak yapılması önerilmektedir. Bununla birlikte DHCP servisi kullanan birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri - > Genel İlkeler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bu ilkelere ek olarak, IP-MAC-kullanıcı eşleştirmeleri yapılmalı ve eşleştirme kayıtları yasal mevzuata uygun şekilde tutulmalıdır (DHCP sunucusu üzerinde IP– MAC-kullanıcı eşleştirmeleri tanımlanmalı, bilgisayarların ağa kendisine atanmış olan IP numarası ile erişmesi sağlanmalıdır).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Ek-1.7 PC Salonu İşletim İlkeleri Bu belge, BİDB dışında, birimler tarafından sunulan kamusal PC salonlarının işletim ilkelerini, Servis İşletim İlkeleri belgesinde belirlenen politika ve genel ilkelere ek olacak şekilde sunmaktadır BİDB, sorumluluğunda servise sunulmakta olan PC salonlarının merkezi teknik ve idari işletimini sağlamaktadır. Kendi imkanları dahilinde PC salonu işletmek isteyen birimler, öncelikle gerekli donanım ve yazılım kurulumu konusunda belirlenmiş ilkeleri inceleyip uygulamakla yükümlüdür (Bkz. Servis İşletim İlkeleri -> Genel İlkeler).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bu ilkelere ek olarak PC salonu işletmek isteyen birimlerin uyması gereken ilkeler aşağıda maddelenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m16",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 16",
+   "madde_basligi": "1. PC salon işletim ve kullanım kuralları belirlenmelidir : Birimler, işlettikleri",
+   "tam_metin": "(1) 1. PC salon işletim ve kullanım kuralları belirlenmelidir : Birimler, işlettikleri PC salonlarının işletim ve kullanım kurallarını hazırlamakla yükümlüdürler.\n(2) 2. PC salonunda kullanılan işletim sistemi ve yazılımların güvenliği sağlanmalıdır : PC salonundaki bilgisayarlarda kullanılan işletim sistemleri güvenlik açıkları bulunmayacak şekilde yapılandırılmalı, virüs vb. güvenlik tehditlerine karşı gerekli önlemler alınmalı ve gerekli güvenlik güncellemeleri mümkünse otomatik hale getirilmelidir.\n(3) Otomatik güncellemelerden kaynaklanabilecek sorunlar kullanıcılara bildirilmeli, gerekli görülen durumlarda güncellemeler devre dışı bırakılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. PC salon işletim ve kullanım kuralları belirlenmelidir : Birimler, işlettikleri PC salonlarının işletim ve kullanım kurallarını hazırlamakla yükümlüdürler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2. PC salonunda kullanılan işletim sistemi ve yazılımların güvenliği sağlanmalıdır : PC salonundaki bilgisayarlarda kullanılan işletim sistemleri güvenlik açıkları bulunmayacak şekilde yapılandırılmalı, virüs vb. güvenlik tehditlerine karşı gerekli önlemler alınmalı ve gerekli güvenlik güncellemeleri mümkünse otomatik hale getirilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Otomatik güncellemelerden kaynaklanabilecek sorunlar kullanıcılara bildirilmeli, gerekli görülen durumlarda güncellemeler devre dışı bırakılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m17",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 17",
+   "madde_basligi": "3. PC salonuna giriş/çıkış yapan kullanıcıların kaydı tutulmalıdır : PC",
+   "tam_metin": "(1) 3. PC salonuna giriş/çıkış yapan kullanıcıların kaydı tutulmalıdır : PC salonunda bulunan bilgisayarlara giriş/çıkış yapan kullanıcıların kaydının (hangi zaman aralığında hangi bilgisayarı kullandığı bilgisinin) birim tarafından (belirlenecek süre içinde geri dönülebilecek şekilde) tutulması gerekmektedir.\n(2) 4. PC salonlarında kurulan yazılımların lisans kuralları ihlal edilmemelidir :\n(3) PC salonlarındaki bilgisayarlarda kullanılan yazılımların, ilgili yazılımın lisans kuralları çerçevesinde kurulması ve kullanılması sağlanmalıdır.\n(4) Ek-2 Kullanıcı Bilgisayarları* İşletim Sistemleri Kurulum İlkeleri\n(5) 1. Amaç Bu belge, ODTÜ yerleşkesinde ağ omurgasına bağlı kullanıcı bilgisayarlarına işletim sistemi kurulum ilkelerini belirlemek amacıyla hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. PC salonuna giriş/çıkış yapan kullanıcıların kaydı tutulmalıdır : PC salonunda bulunan bilgisayarlara giriş/çıkış yapan kullanıcıların kaydının (hangi zaman aralığında hangi bilgisayarı kullandığı bilgisinin) birim tarafından (belirlenecek süre içinde geri dönülebilecek şekilde) tutulması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "4. PC salonlarında kurulan yazılımların lisans kuralları ihlal edilmemelidir :",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "PC salonlarındaki bilgisayarlarda kullanılan yazılımların, ilgili yazılımın lisans kuralları çerçevesinde kurulması ve kullanılması sağlanmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ek-2 Kullanıcı Bilgisayarları* İşletim Sistemleri Kurulum İlkeleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "1. Amaç Bu belge, ODTÜ yerleşkesinde ağ omurgasına bağlı kullanıcı bilgisayarlarına işletim sistemi kurulum ilkelerini belirlemek amacıyla hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m18",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 18",
+   "madde_basligi": "2. Kapsam",
+   "tam_metin": "(1) 2. Kapsam Bu belge, ODTÜ yerleşkesinde ağ omurgasına bağlı olarak çalışan kullanıcı bilgisayarların işletim sistemlerinin kurulumu ve güvenliğinin sağlanması (güvenlik ayarları) ile ilgili bilgileri ve önerileri içermektedir. Kurulum ve ayarların bu belgede önerilenlere göre yapılması, gerek kişisel ve kurumsal bilgilerin güvenliğinin sağlanması, gerekse yerleşke ağ omurgasının sağlıklı işletilebilmesi açısından önem taşımaktadır. Kullanıcılar, Bilişim Kaynakları Kullanım Politikaları belgesinde (http://bilisim-etigi.metu.edu.tr/) belirtilen ilkelere uymakla yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. Kapsam Bu belge, ODTÜ yerleşkesinde ağ omurgasına bağlı olarak çalışan kullanıcı bilgisayarların işletim sistemlerinin kurulumu ve güvenliğinin sağlanması (güvenlik ayarları) ile ilgili bilgileri ve önerileri içermektedir. Kurulum ve ayarların bu belgede önerilenlere göre yapılması, gerek kişisel ve kurumsal bilgilerin güvenliğinin sağlanması, gerekse yerleşke ağ omurgasının sağlıklı işletilebilmesi açısından önem taşımaktadır. Kullanıcılar, Bilişim Kaynakları Kullanım Politikaları belgesinde (http://bilisim-etigi.metu.edu.tr/) belirtilen ilkelere uymakla yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m19",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 19",
+   "madde_basligi": "3. Politika",
+   "tam_metin": "(1) 3. Politika\n(2) 1. Kullanıcılar, bilgisayarlarında aşağıdaki ilkelere uymak koşuluyla yerleşke lisansı, kişisel/birim lisansı bulunan ya da serbest yazılım lisansı bulunan (GNU/Linux, FreeBSD vb.) işletim sistemlerini, yazılımları kurabilir ve kullanabilirler.\n(3) 2. İşletim sistemi kurulumu öncelikli olarak, eğer sağlanıyor ise BİDB Kütüphanesi'nden temin edilen güncel işletim sistemi kurulum medyalarından (CD/DVD ve benzeri) yapılmalıdır. Ancak güvenliğini sağlamak koşulu ile, alternatif işletim sistemi kurulumu yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. Politika",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1. Kullanıcılar, bilgisayarlarında aşağıdaki ilkelere uymak koşuluyla yerleşke lisansı, kişisel/birim lisansı bulunan ya da serbest yazılım lisansı bulunan (GNU/Linux, FreeBSD vb.) işletim sistemlerini, yazılımları kurabilir ve kullanabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2. İşletim sistemi kurulumu öncelikli olarak, eğer sağlanıyor ise BİDB Kütüphanesi'nden temin edilen güncel işletim sistemi kurulum medyalarından (CD/DVD ve benzeri) yapılmalıdır. Ancak güvenliğini sağlamak koşulu ile, alternatif işletim sistemi kurulumu yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m20",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 20",
+   "madde_basligi": "3. Kullanıcıların, işletim sistemini kurarken ve güvenlik ayarlarını yaparken",
+   "tam_metin": "(1) 3. Kullanıcıların, işletim sistemini kurarken ve güvenlik ayarlarını yaparken birim koordinatörlerinden destek almaları önerilir.\n(2) 4. Genel İlkeler\n(3) 1. İşletim sistemi güncel tutulmalıdır : İşletim sisteminin ve işletim sistemi üzerinde çalışan yazılımların güvenlik tehditlerine karşı korunabilmesi için güncel tutulması gerekmektedir. İşletim sistemi güncellemelerinin otomatik olarak gerçekleştirilebilmesi için gerekli ayarlar yapılmalıdır. Otomatik Ek-2 güncellemelerden kaynaklanabilecek sorunlar kullanıcılara bildirilmeli, gerekli durumlarda ilgili güncelleme devre dışı bırakılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. Kullanıcıların, işletim sistemini kurarken ve güvenlik ayarlarını yaparken birim koordinatörlerinden destek almaları önerilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "4. Genel İlkeler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1. İşletim sistemi güncel tutulmalıdır : İşletim sisteminin ve işletim sistemi üzerinde çalışan yazılımların güvenlik tehditlerine karşı korunabilmesi için güncel tutulması gerekmektedir. İşletim sistemi güncellemelerinin otomatik olarak gerçekleştirilebilmesi için gerekli ayarlar yapılmalıdır. Otomatik Ek-2 güncellemelerden kaynaklanabilecek sorunlar kullanıcılara bildirilmeli, gerekli durumlarda ilgili güncelleme devre dışı bırakılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m21",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 21",
+   "madde_basligi": "2. Güvenli dosya sistemi kullanılmalıdır : İşletim sistemi kurulumu sırasında",
+   "tam_metin": "(1) 2. Güvenli dosya sistemi kullanılmalıdır : İşletim sistemi kurulumu sırasında sunulan dosya sistemi seçenekleri arasında kullanıcıların erişim haklarının düzenlenmesi vb. imkanların sağlandığı güvenli dosya sistemi seçilmelidir (örneğin FAT32 ya da FAT yerine NTFS ya da EXT2 gibi).\n(2) 3. Kullanıcı hesap parolaları kullanılmalıdır : İşletim sistemi tek bir kullanıcı tarafından kullanılsa bile işletim sistemine parolasız giriş engellenmeli, kullanıcıların işletim sistemine kullanıcı hesap ve parolaları ile bağlanması sağlanmalıdır. Parolalı erişim, ağa bağlı bilgisayarlardaki verilerin korunması açısından önem taşımaktadır. Kullanıcı hesap parolalarının basit olmaması, rakam, harf ve özel karakterlerden oluşması gerekmektedir (Bkz.\n(3) http://kullanicikodu.bidb.odtu.edu.tr Æ Kullanıcı Kodu Şifresi (Parola) Seçiminde Dikkat Edilmesi Gereken Noktalar).",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. Güvenli dosya sistemi kullanılmalıdır : İşletim sistemi kurulumu sırasında sunulan dosya sistemi seçenekleri arasında kullanıcıların erişim haklarının düzenlenmesi vb. imkanların sağlandığı güvenli dosya sistemi seçilmelidir (örneğin FAT32 ya da FAT yerine NTFS ya da EXT2 gibi).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "3. Kullanıcı hesap parolaları kullanılmalıdır : İşletim sistemi tek bir kullanıcı tarafından kullanılsa bile işletim sistemine parolasız giriş engellenmeli, kullanıcıların işletim sistemine kullanıcı hesap ve parolaları ile bağlanması sağlanmalıdır. Parolalı erişim, ağa bağlı bilgisayarlardaki verilerin korunması açısından önem taşımaktadır. Kullanıcı hesap parolalarının basit olmaması, rakam, harf ve özel karakterlerden oluşması gerekmektedir (Bkz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "http://kullanicikodu.bidb.odtu.edu.tr Æ Kullanıcı Kodu Şifresi (Parola) Seçiminde Dikkat Edilmesi Gereken Noktalar).",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m22",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 22",
+   "madde_basligi": "4. Antivirüs yazılımları kurulmalıdır : Virüslerin, bilgisayarları etkilemesine",
+   "tam_metin": "(1) 4. Antivirüs yazılımları kurulmalıdır : Virüslerin, bilgisayarları etkilemesine karşı alınacak en etkili önlem antivirüs yazılımının kurulması ve güncellenmesidir. Tanımlarına sahip olduğu virüsleri fark edebildiği için antivirüs yazılımının güncellemesini yapmak, yazılımı kurmak kadar önemlidir. ODTÜ yerleşkesinde lisanslı olarak kullanılabilecek antivirüs yazılımları hakkındaki bilgilere Antivirüs web sitesinden (http://antivirus.metu.edu.tr/) ulaşılabilmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4. Antivirüs yazılımları kurulmalıdır : Virüslerin, bilgisayarları etkilemesine karşı alınacak en etkili önlem antivirüs yazılımının kurulması ve güncellenmesidir. Tanımlarına sahip olduğu virüsleri fark edebildiği için antivirüs yazılımının güncellemesini yapmak, yazılımı kurmak kadar önemlidir. ODTÜ yerleşkesinde lisanslı olarak kullanılabilecek antivirüs yazılımları hakkındaki bilgilere Antivirüs web sitesinden (http://antivirus.metu.edu.tr/) ulaşılabilmektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m23",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 23",
+   "madde_basligi": "5. Kullanılması gerekli olmayan servisler kapatılmalıdır : Güvenlik açıklarının",
+   "tam_metin": "(1) 5. Kullanılması gerekli olmayan servisler kapatılmalıdır : Güvenlik açıklarının çoğu, işletim sistemi üzerinde denetimsiz şekilde çalışan servislerden ve bu servislerin açmış olduğu kapılardan (portlardan) kaynaklanmaktadır. Bu nedenle, kullanılması gerekli olmayan servislerin kapatılması gerekmektedir.\n(2) 6. Depolama ünitesindeki bilgilerin yedeklenmesi : Depolama ünitesindeki kritik bilgilerin, kullanıcı dosyalarının düzenli olarak yedeklenmesi, kullanıcıların bilgi kaybına uğramasını engelleyecektir. Yedekleme ortamı işletim sisteminin bulunduğu depolama ünitesi üzerinde bulunmamalıdır.\n(3) Ek-3 Parola Politikası Birimler tarafından verilen servislere (sunucu ve kullanıcı bilgisayarlarının işletim sistemleri erişimi, veri tabanı erişimleri, web servisi erişimleri vb.) kullanıcı hesabı ve parola ikilileri ile yapılan yetkilendirmelerde dikkat edilmesi gerekenler aşağıda maddelenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5. Kullanılması gerekli olmayan servisler kapatılmalıdır : Güvenlik açıklarının çoğu, işletim sistemi üzerinde denetimsiz şekilde çalışan servislerden ve bu servislerin açmış olduğu kapılardan (portlardan) kaynaklanmaktadır. Bu nedenle, kullanılması gerekli olmayan servislerin kapatılması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "6. Depolama ünitesindeki bilgilerin yedeklenmesi : Depolama ünitesindeki kritik bilgilerin, kullanıcı dosyalarının düzenli olarak yedeklenmesi, kullanıcıların bilgi kaybına uğramasını engelleyecektir. Yedekleme ortamı işletim sisteminin bulunduğu depolama ünitesi üzerinde bulunmamalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ek-3 Parola Politikası Birimler tarafından verilen servislere (sunucu ve kullanıcı bilgisayarlarının işletim sistemleri erişimi, veri tabanı erişimleri, web servisi erişimleri vb.) kullanıcı hesabı ve parola ikilileri ile yapılan yetkilendirmelerde dikkat edilmesi gerekenler aşağıda maddelenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m24",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 24",
+   "madde_basligi": "1. Saklanan parolaların güvenliği sağlanmalıdır : Sunucular üzerinde saklanan",
+   "tam_metin": "(1) 1. Saklanan parolaların güvenliği sağlanmalıdır : Sunucular üzerinde saklanan parolaların güvenliğinin sağlanması amacıyla gerekli önlemler alınmalıdır (parolaların düz metin olarak saklanmaması, şifrelenmesi için gerekli yapılandırmaların yapılması gibi).\n(2) 2. Parolalar zayıflığa karşı kontrol edilmelidir : Kullanıcı hesabı/parola tanımlaması ya da parola değişikliklerinde zayıf parolaların tanımlanmasına izin verilmemeli, bu amaçla gerekli kurallar belirlenmelidir. Örneğin, parola, 6 karakterden az olmamalı, içinde büyük harf, küçük harf, sayı ve özel karakterden gruplarından en az üçünü içermeli ve sözlükte bulunan kelimeler arasından seçilmemelidir (Bkz. http://kullanicikodu.bidb.odtu.edu.tr Æ Kullanıcı Kodu Şifresi (Parola) Seçiminde Dikkat Edilmesi Gereken Noktalar).",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. Saklanan parolaların güvenliği sağlanmalıdır : Sunucular üzerinde saklanan parolaların güvenliğinin sağlanması amacıyla gerekli önlemler alınmalıdır (parolaların düz metin olarak saklanmaması, şifrelenmesi için gerekli yapılandırmaların yapılması gibi).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2. Parolalar zayıflığa karşı kontrol edilmelidir : Kullanıcı hesabı/parola tanımlaması ya da parola değişikliklerinde zayıf parolaların tanımlanmasına izin verilmemeli, bu amaçla gerekli kurallar belirlenmelidir. Örneğin, parola, 6 karakterden az olmamalı, içinde büyük harf, küçük harf, sayı ve özel karakterden gruplarından en az üçünü içermeli ve sözlükte bulunan kelimeler arasından seçilmemelidir (Bkz. http://kullanicikodu.bidb.odtu.edu.tr Æ Kullanıcı Kodu Şifresi (Parola) Seçiminde Dikkat Edilmesi Gereken Noktalar).",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_bilisim_servisleri_isletim_ilkeleri_m25",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 25",
+   "madde_basligi": "3. Parolanın güncelliği sağlanmalıdır : Servisin kritiklik düzeyine göre",
+   "tam_metin": "(1) 3. Parolanın güncelliği sağlanmalıdır : Servisin kritiklik düzeyine göre parolanın belirli aralıklarla değiştirilmesi sağlanmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3. Parolanın güncelliği sağlanmalıdır : Servisin kritiklik düzeyine göre parolanın belirli aralıklarla değiştirilmesi sağlanmalıdır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

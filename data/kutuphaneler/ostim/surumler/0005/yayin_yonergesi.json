@@ -1,0 +1,716 @@
+{
+ "mevzuat_id": "mevzuat:yayin_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Yayın Yönergesi",
+ "kisa_ad": "Yayın Yönergesi",
+ "madde_prefix": "yayin_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "076 YAYIN YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yayin_yonergesi_m1",
+   "bolum": "BIRINCI BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu yönergenin amacı, Ostim Teknik Üniversitesi temel yayın politikalarına uygun olarak basılacak yayınlara içerik ve biçim bakımından bir standart getirerek basımını sağlamak, bilgi üretimini teşvik etmek ve ödüllendirmektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin amacı, Ostim Teknik Üniversitesi temel yayın politikalarına uygun olarak basılacak yayınlara içerik ve biçim bakımından bir standart getirerek basımını sağlamak, bilgi üretimini teşvik etmek ve ödüllendirmektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m2",
+   "bolum": "BIRINCI BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu yönerge, Ostim Teknik Üniversitesi ve birimlerinde yapılacak her türlü yayının planlanması, yayın kurallarına uygunluğunun sağlanması, denetlenmesi, basım sırasının belirlenmesi, basımının yapılması, dağıtımı, satışı ve benzeri her türlü işlemin usul ve esaslarını kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge, Ostim Teknik Üniversitesi ve birimlerinde yapılacak her türlü yayının planlanması, yayın kurallarına uygunluğunun sağlanması, denetlenmesi, basım sırasının belirlenmesi, basımının yapılması, dağıtımı, satışı ve benzeri her türlü işlemin usul ve esaslarını kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m3",
+   "bolum": "BIRINCI BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge 2547 Sayılı Yükseköğretim Kanununa göre düzenlenen “Üniversiteler Yayın Yönetmeliği” ve “Üniversitelerde Ders Aracı Olarak Kullanılan Kitaplar, Teksirler ve Yardımcı Ders Kitapları Dışındaki Yayınlarla ilgili Yönetmelik”e dayanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge 2547 Sayılı Yükseköğretim Kanununa göre düzenlenen “Üniversiteler Yayın Yönetmeliği” ve “Üniversitelerde Ders Aracı Olarak Kullanılan Kitaplar, Teksirler ve Yardımcı Ders Kitapları Dışındaki Yayınlarla ilgili Yönetmelik”e dayanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m4",
+   "bolum": "BIRINCI BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu yönergede geçen;\na) Birim: Ostim Teknik Üniversitesi Rektörlüğüne bağlı her türlü akademik ve idari birimi,\nb) Hakem: Bilimsel içerik, biçimsel kurallar, dil, üslup ve bilimsel etik açılarından yayın taslaklarının değerlendirilmesi.\nc) Yayın Taslağı: Yazar(lar), çevirmen(ler) veya derleyen(ler) tarafından Üniversite Yayın Komisyonuna teslim edilen metinlerin basım aşamasına gelene kadarki tüm dijital veya basılı kopyaları,\nç) Editör: Bu yönergede yer alan düzenlemelere göre ve Üniversite Yayın Komisyonuna bağlı olarak çalışan editörü,\nd) Üniversite: Ostim Teknik Üniversitesi\ne) Rektör: Ostim Teknik Üniversitesi Rektörünü,\nf) Rektör Yardımcısı: Ostim Teknik Üniversitesi Rektör Yardımcısını,\ng) Yönetim Kurulu: Ostim Teknik Üniversitesi Yönetim Kurulunu,\nğ) Senato: Ostim Teknik Üniversitesi Senatosunu,\nh) Üniversite Yayın Komisyonu: Bu Yönergede öngörülen usullere göre kurulmuş olan Ostim Teknik Üniversitesi Yayın Komisyonunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Birim: Ostim Teknik Üniversitesi Rektörlüğüne bağlı her türlü akademik ve idari birimi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Hakem: Bilimsel içerik, biçimsel kurallar, dil, üslup ve bilimsel etik açılarından yayın taslaklarının değerlendirilmesi."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yayın Taslağı: Yazar(lar), çevirmen(ler) veya derleyen(ler) tarafından Üniversite Yayın Komisyonuna teslim edilen metinlerin basım aşamasına gelene kadarki tüm dijital veya basılı kopyaları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Editör: Bu yönergede yer alan düzenlemelere göre ve Üniversite Yayın Komisyonuna bağlı olarak çalışan editörü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: Ostim Teknik Üniversitesi"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Rektör: Ostim Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Rektör Yardımcısı: Ostim Teknik Üniversitesi Rektör Yardımcısını,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yönetim Kurulu: Ostim Teknik Üniversitesi Yönetim Kurulunu,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Senato: Ostim Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Üniversite Yayın Komisyonu: Bu Yönergede öngörülen usullere göre kurulmuş olan Ostim Teknik Üniversitesi Yayın Komisyonunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Yayın Komisyonunun Oluşumu, Görevleri, Çalışma Usul ve Esasları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yayın Komisyonunun Oluşumu",
+   "tam_metin": "(1) Üniversite Yayın Komisyonu, Üniversiteler Yayın Yönetmeliği’ne göre, bir Rektör Yardımcısının başkanlığında, Üniversite Yönetim Kurulu’nun kendi içinden seçeceği iki üyeden oluşur.\n(2) Seçilen üyelerin görev süreleri, yönetim kurulu üyeliklerinin süresiyle sınırlıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Yayın Komisyonu, Üniversiteler Yayın Yönetmeliği’ne göre, bir Rektör Yardımcısının başkanlığında, Üniversite Yönetim Kurulu’nun kendi içinden seçeceği iki üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seçilen üyelerin görev süreleri, yönetim kurulu üyeliklerinin süresiyle sınırlıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Yayın Komisyonunun Oluşumu, Görevleri, Çalışma Usul ve Esasları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yayın Komisyonunun Görevleri",
+   "tam_metin": "(1) Üniversite Yayın Komisyonu, bu Yönerge esaslarına göre;\na) Yayın komisyonu Senato tarafından saptanan esaslara göre yayınlar açısından gerekli düzenleme ve planlamaları yapar.\nb) Yayın taslağını, bilimsel niteliği ve eğitim-öğretim ihtiyaçları açısından (ders kitabı, yardımcı ders kitabı ya da Yayın Tanımları bölümünde yer alan diğer sınıflandırmalardan) hangisine girdiğini saptar, yayına uygun olup olmadığına ve baskı adedi ile basım şekline karar verir.\nc) Gerekli gördüğünde basıma hazır olarak gelen eserlere, bu yönetmelik esasları doğrultusunda hakem ve editör görevlendirmelerini yapar.\nç) Eserin maliyet hesabını ve satış fiyatlarını belirler.\nd) Üniversiteler Yayın Yönetmeliği’nin ilgili maddeleri uyarınca eserlerin telif haklarını hesaplar ve ödeme şeklini belirler.\ne) Basılan eserlerin muhafazasını ve arşivlenmesini sağlar. Üniversiteler Yayın Yönetmeliği ile belirlenen kurum ve kuruluşlara dağıtılmasını sağlar.\nf) Üniversite dışında basımı gerçekleştirilecek yayınlara izin verir.\ng) Üniversite, telif hakkı Üniversite’de olan ders kitabı ve diğer yayın türlerinin öğrencilere satış bedeli üzerinden en az %20 indirimli olarak satar. İndirim oranı Üniversite Yayın Komisyonunun teklifi, Yönetim Kurulu’nun teklifi ile belirlenir.\nğ) Basımı üzerinden beş yıl geçen kitapların, öğrencilere ve diğer ilgililere indirimli veya bedelsiz olarak dağıtımına Üniversite Yayın Komisyonu tarafından karar verilebilir.\nh) Üniversite Yayın Komisyonunun sekretarya işlerini Kütüphane ve Dokümantasyon Daire Başkanlığı yapar.\nı) Üniversite stratejik amaç ve hedefleri ile temel yayın politikalarına uygun olarak kitap yazım çağrısında bulunup ortak yazarlı kitap basılmasında koordinasyonu sağlar.\ni) Komisyon kararları üniversite yönetim kurulunun onayı ile kesinleşir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Yayın Komisyonu, bu Yönerge esaslarına göre;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yayın komisyonu Senato tarafından saptanan esaslara göre yayınlar açısından gerekli düzenleme ve planlamaları yapar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yayın taslağını, bilimsel niteliği ve eğitim-öğretim ihtiyaçları açısından (ders kitabı, yardımcı ders kitabı ya da Yayın Tanımları bölümünde yer alan diğer sınıflandırmalardan) hangisine girdiğini saptar, yayına uygun olup olmadığına ve baskı adedi ile basım şekline karar verir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Gerekli gördüğünde basıma hazır olarak gelen eserlere, bu yönetmelik esasları doğrultusunda hakem ve editör görevlendirmelerini yapar."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Eserin maliyet hesabını ve satış fiyatlarını belirler."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversiteler Yayın Yönetmeliği’nin ilgili maddeleri uyarınca eserlerin telif haklarını hesaplar ve ödeme şeklini belirler."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Basılan eserlerin muhafazasını ve arşivlenmesini sağlar. Üniversiteler Yayın Yönetmeliği ile belirlenen kurum ve kuruluşlara dağıtılmasını sağlar."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite dışında basımı gerçekleştirilecek yayınlara izin verir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite, telif hakkı Üniversite’de olan ders kitabı ve diğer yayın türlerinin öğrencilere satış bedeli üzerinden en az %20 indirimli olarak satar. İndirim oranı Üniversite Yayın Komisyonunun teklifi, Yönetim Kurulu’nun teklifi ile belirlenir."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Basımı üzerinden beş yıl geçen kitapların, öğrencilere ve diğer ilgililere indirimli veya bedelsiz olarak dağıtımına Üniversite Yayın Komisyonu tarafından karar verilebilir."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Üniversite Yayın Komisyonunun sekretarya işlerini Kütüphane ve Dokümantasyon Daire Başkanlığı yapar."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Üniversite stratejik amaç ve hedefleri ile temel yayın politikalarına uygun olarak kitap yazım çağrısında bulunup ortak yazarlı kitap basılmasında koordinasyonu sağlar."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Komisyon kararları üniversite yönetim kurulunun onayı ile kesinleşir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Yayın Komisyonunun Oluşumu, Görevleri, Çalışma Usul ve Esasları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yayın Komisyonunun Çalışma Usul ve Esasları",
+   "tam_metin": "(1) Yayın Komisyonu bu yönerge ve aşağıda belirtilen usul ve esaslara göre çalışır:\na) Komisyon yılda en az bir kez olmak üzere gerekli görüldüğü hallerde toplanır.\nb) Toplantı gündemi, tarihi ve yeri yayın komisyonu başkanı tarafından belirlenir ve üyelere duyurulur.\nc) Yayın komisyonu üye tam sayısının salt çoğunluğu ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar alır. Oyların eşit olması durumunda başkanın oyu doğrultusunda karar verilmiş sayılır. Alınan kararlar nihai onay için Ostim Teknik Üniversitesi Senato’na sunulur.\nç) Yayın komisyonu, çalışma açısından öğretim elemanları ile diğer idari personelin hizmetlerinden yararlanabilir, gerektiğinde meslek gruplarına göre geçici alt komiteler ve komisyonlar kurulabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yayın Komisyonu bu yönerge ve aşağıda belirtilen usul ve esaslara göre çalışır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Komisyon yılda en az bir kez olmak üzere gerekli görüldüğü hallerde toplanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Toplantı gündemi, tarihi ve yeri yayın komisyonu başkanı tarafından belirlenir ve üyelere duyurulur."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yayın komisyonu üye tam sayısının salt çoğunluğu ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar alır. Oyların eşit olması durumunda başkanın oyu doğrultusunda karar verilmiş sayılır. Alınan kararlar nihai onay için Ostim Teknik Üniversitesi Senato’na sunulur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yayın komisyonu, çalışma açısından öğretim elemanları ile diğer idari personelin hizmetlerinden yararlanabilir, gerektiğinde meslek gruplarına göre geçici alt komiteler ve komisyonlar kurulabilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yayın Türleri",
+   "tam_metin": "(1) Bu yönergeye göre yayınlanacak eserler aşağıda belirtilmiştir.\na) Birinci Grup Yayınlar: Ders aracı olarak kullanılan kitaplar ve yardımcı ders kitaplarıdır. Bu kapsama giren yayınlar: (i) Ders Kitabı: Üniversitemizin; yabancı dil hazırlık, önlisans, lisans ve lisansüstü öğrencilerinin aldıkları derslerin içeriğini kapsayan özgün yayınlar, (ii) Yardımcı Ders Kitabı: Üniversitemizin; yabancı dil hazırlık, önlisans, lisans, lisansüstü öğrencilerinin aldıkları derslerin içeriklerini büyük ölçüde veya kısmen kapsayan özgün yayınlar, (iii) Çeviri Ders Kitabı: Üniversitemizin; yabancı dil hazırlık, önlisans, lisans, lisansüstü öğrencilerinin aldıkları derslerin içeriklerini büyük ölçüde veya kısmen kapsayan çeviri yayınlar. (iv) Ders Notu: Üniversitemizin, lisans, lisansüstü öğrencilerinin aldıkları derslerin içeriklerini büyük ölçüde veya kısmen kapsayan derleme yayınlar. (v) Elektronik Yayınlar: Elektronik ortamda hazırlanan, çoğaltılabilen ve yayınlanan dijital ortam yayınları.\nb) İkinci Grup Yayınlar: Basılı ve/veya elektronik olarak yayımlanan bilimsel araştırma makaleleri, incelemeleri, derlemeleri ve akademik disipline uygun şekilde hazırlanan diğer çalışmaları kapsayan ve periyodik olarak yayımlanan hakemli dergilerdir.\nc) Üçüncü Grup Yayınlar: Kongre, sempozyum, çalıştay, panel türündeki bilimsel toplantıların bildirilerini içeren kitap.\nç) Dördüncü Grup Yayınlar: Toplumu ve üniversite kamuoyunu çeşitli konularda bilgilendirmek amacıyla hazırlanan akademik nitelikteki kitap, kitapçık, broşür ve benzeri yayınlardır.\ni) Popüler Bilim ve Sanat Kitapları (dizi ve el kitapları): Bilim sanat, eğitim ve kültür alanlarında topluma ve kamuoyuna bilgi aktarmak amacıyla hazırlanan, kitap, kitapçık, broşür ve benzeri yayınlardır. ii) Dergi ve Gazeteler: Üniversite birimlerince hazırlanan bilimsel araştırma ve incelemelerin yayımlandığı süreli yayınlardır. iii) Armağan Kitap: Ostim Teknik Üniversitesi’ne bilimsel çalışmaları ve görevleri ile hizmet etmiş kişiler için kendi Yüksekokulu, Bölümü, Anabilim Dalı, Fakülte vb. birimleri tarafından “Armağan Kitap” olarak hazırlanmış kitaplardır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergeye göre yayınlanacak eserler aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Birinci Grup Yayınlar: Ders aracı olarak kullanılan kitaplar ve yardımcı ders kitaplarıdır. Bu kapsama giren yayınlar: (i) Ders Kitabı: Üniversitemizin; yabancı dil hazırlık, önlisans, lisans ve lisansüstü öğrencilerinin aldıkları derslerin içeriğini kapsayan özgün yayınlar, (ii) Yardımcı Ders Kitabı: Üniversitemizin; yabancı dil hazırlık, önlisans, lisans, lisansüstü öğrencilerinin aldıkları derslerin içeriklerini büyük ölçüde veya kısmen kapsayan özgün yayınlar, (iii) Çeviri Ders Kitabı: Üniversitemizin; yabancı dil hazırlık, önlisans, lisans, lisansüstü öğrencilerinin aldıkları derslerin içeriklerini büyük ölçüde veya kısmen kapsayan çeviri yayınlar. (iv) Ders Notu: Üniversitemizin, lisans, lisansüstü öğrencilerinin aldıkları derslerin içeriklerini büyük ölçüde veya kısmen kapsayan derleme yayınlar. (v) Elektronik Yayınlar: Elektronik ortamda hazırlanan, çoğaltılabilen ve yayınlanan dijital ortam yayınları."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İkinci Grup Yayınlar: Basılı ve/veya elektronik olarak yayımlanan bilimsel araştırma makaleleri, incelemeleri, derlemeleri ve akademik disipline uygun şekilde hazırlanan diğer çalışmaları kapsayan ve periyodik olarak yayımlanan hakemli dergilerdir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üçüncü Grup Yayınlar: Kongre, sempozyum, çalıştay, panel türündeki bilimsel toplantıların bildirilerini içeren kitap."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dördüncü Grup Yayınlar: Toplumu ve üniversite kamuoyunu çeşitli konularda bilgilendirmek amacıyla hazırlanan akademik nitelikteki kitap, kitapçık, broşür ve benzeri yayınlardır."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Popüler Bilim ve Sanat Kitapları (dizi ve el kitapları): Bilim sanat, eğitim ve kültür alanlarında topluma ve kamuoyuna bilgi aktarmak amacıyla hazırlanan, kitap, kitapçık, broşür ve benzeri yayınlardır. ii) Dergi ve Gazeteler: Üniversite birimlerince hazırlanan bilimsel araştırma ve incelemelerin yayımlandığı süreli yayınlardır. iii) Armağan Kitap: Ostim Teknik Üniversitesi’ne bilimsel çalışmaları ve görevleri ile hizmet etmiş kişiler için kendi Yüksekokulu, Bölümü, Anabilim Dalı, Fakülte vb. birimleri tarafından “Armağan Kitap” olarak hazırlanmış kitaplardır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Birinci Grup Yayınlara ilişkin Esaslar",
+   "tam_metin": "(1) Birinci grup yayınlara ilişkin esaslar:\na) Basıma hazır olarak, yayın kuruluna gönderilen eserler hakem değerlendirmesine gönderilir. Hakemlerden dönen raporlara göre komisyon süreci yürütür. Yayınlanmayacağına yayın komisyonunda görüşülerek karar verilir.\nb) Basımına karar verilen eser için editör ataması yapılır.\nc) Çeviri eserlerde telif yasası gereğince yazardan ya da yayın hakkına sahip kişi ve kurumdan yazılı yayım izni alınması ve bu izin belgesinin başvuru evrakına eklenmesi gerekmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Birinci grup yayınlara ilişkin esaslar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Basıma hazır olarak, yayın kuruluna gönderilen eserler hakem değerlendirmesine gönderilir. Hakemlerden dönen raporlara göre komisyon süreci yürütür. Yayınlanmayacağına yayın komisyonunda görüşülerek karar verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Basımına karar verilen eser için editör ataması yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çeviri eserlerde telif yasası gereğince yazardan ya da yayın hakkına sahip kişi ve kurumdan yazılı yayım izni alınması ve bu izin belgesinin başvuru evrakına eklenmesi gerekmektedir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İkinci Grup Yayınlara İlişkin Esaslar",
+   "tam_metin": "(1) İkinci grup yayınlara ilişkin esaslar:\na) Bilimsel faaliyetleri yansıtan dergi türündeki eserler için “Dergi Editörü Kurulu” ve bu kurulun sorumlusu oluşturulur.\nb) Üniversitemiz birimleri tarafından hazırlanan dergiler hakemli olmak zorundadır. Bu sebeple:\ni) Her dergi için hakem kurulu oluşturulması, ii) Denetimden geçen her dergi için Dergi Hakem Kurulu raporu hazırlanarak onaylanması, iii) Türkçe yayınlanan dergilerde, hakem listesinin Ostim Teknik Üniversitesi içinden ve diğer Türk Üniversitelerindeki üyelerden oluşturulması, yabancı dilde yayınlanan dergilerin hakem listesinde yurt dışından üyelerinde bulunması, iv) Yayına kabul edilen ve basılması için gönderilen makalelerin ekinde hakem raporlarının bulunması gereklidir.\nc) Hakem tayininde kör hakemlik ilkesi uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci grup yayınlara ilişkin esaslar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bilimsel faaliyetleri yansıtan dergi türündeki eserler için “Dergi Editörü Kurulu” ve bu kurulun sorumlusu oluşturulur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitemiz birimleri tarafından hazırlanan dergiler hakemli olmak zorundadır. Bu sebeple:"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Her dergi için hakem kurulu oluşturulması, ii) Denetimden geçen her dergi için Dergi Hakem Kurulu raporu hazırlanarak onaylanması, iii) Türkçe yayınlanan dergilerde, hakem listesinin Ostim Teknik Üniversitesi içinden ve diğer Türk Üniversitelerindeki üyelerden oluşturulması, yabancı dilde yayınlanan dergilerin hakem listesinde yurt dışından üyelerinde bulunması, iv) Yayına kabul edilen ve basılması için gönderilen makalelerin ekinde hakem raporlarının bulunması gereklidir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hakem tayininde kör hakemlik ilkesi uygulanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Üçüncü Grup Yayınlara İlişkin Esaslar",
+   "tam_metin": "(1) Üçüncü grup yayınlara ilişkin esaslar:\na) Bilimsel toplantının gerçekleştiği tarihten en geç altı ay sonra ilgili toplantının düzenleme kurulunca yayınlanması istenen tutanaklar veya bildiriler yayıma hazır olarak yayın komisyonuna sunulur.\nb) Komisyon kendi değerlendirmesine göre eserlerin yayınlanmasını kabul veya reddeder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üçüncü grup yayınlara ilişkin esaslar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bilimsel toplantının gerçekleştiği tarihten en geç altı ay sonra ilgili toplantının düzenleme kurulunca yayınlanması istenen tutanaklar veya bildiriler yayıma hazır olarak yayın komisyonuna sunulur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Komisyon kendi değerlendirmesine göre eserlerin yayınlanmasını kabul veya reddeder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Dördüncü Grup Yayınlara İlişkin Esaslar",
+   "tam_metin": "(1) Dördüncü grup yayınlara ilişkin esaslar:\na) Yayın Komisyonu yayınlanması istenen eseri, konuyla ilgili uzman bir hakeme inceletebilir.\nb) Komisyon hakemin görüşüne veya kendi değerlendirmesine göre eserin yayınlanmasını kabul veya reddeder. Yayın Başvuruları 1. Grup Yayınlar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Dördüncü grup yayınlara ilişkin esaslar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yayın Komisyonu yayınlanması istenen eseri, konuyla ilgili uzman bir hakeme inceletebilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Komisyon hakemin görüşüne veya kendi değerlendirmesine göre eserin yayınlanmasını kabul veya reddeder. Yayın Başvuruları 1. Grup Yayınlar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Ostim Teknik Üniversitesi tarafından yayınlanması istenilen yayınların yazarları…",
+   "tam_metin": "(1) Ostim Teknik Üniversitesi tarafından yayınlanması istenilen yayınların yazarları, basma hazır eseri 3 kopya halinde ve yazar(lar) tarafından düzenlenip imzalanmış “Yayın Başvuru Formu” (Ek-1) Üniversite Yayın Komisyonuna gönderilmek üzere bağlı bulundukları bölüm başkanlığı, dekanlık veya enstitü/yüksek okul müdürlüklerine teslim eder. Çeviri eserlerde telif yasası gereğince yazardan ya da yayım hakkına sahip kişi ve kurumdan yazılı yayın izninin alınması ve bu izin belgesinin başvuru evraklarına eklenmesi gereklidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ostim Teknik Üniversitesi tarafından yayınlanması istenilen yayınların yazarları, basma hazır eseri 3 kopya halinde ve yazar(lar) tarafından düzenlenip imzalanmış “Yayın Başvuru Formu” (Ek-1) Üniversite Yayın Komisyonuna gönderilmek üzere bağlı bulundukları bölüm başkanlığı, dekanlık veya enstitü/yüksek okul müdürlüklerine teslim eder. Çeviri eserlerde telif yasası gereğince yazardan ya da yayım hakkına sahip kişi ve kurumdan yazılı yayın izninin alınması ve bu izin belgesinin başvuru evraklarına eklenmesi gereklidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Etik Kurallara Aykırı İlkeler",
+   "tam_metin": "(1) Üniversite Yayın Komisyonu, TÜBİTAK ARAŞTIRMA VE YAYIN ETİĞİ KURULU'nun bir çalışmanın hazırlanma ve yayımlanma aşamasında etiğe aykırı kabul edilecek davranış tanımlarını benimser:\na) Uydurma: Araştırmada bulunmayan verileri üretmek, bunları rapor etmek veya yayımlamak,\nb) Çarpıtma: Değişik sonuç verebilecek şekilde araştırma materyalleri, cihazlar, işlemler ve araştırma kayıtlarında değişiklik yapmak veya sonuçlarını değiştirmek,\nc) Aşırma (intihal): Başkalarının fikirlerini, yöntemlerini, verilerini, yazılarını ve şekillerini sahiplerine yollama (atıf) yapmadan kullanmak,\nç) Tekrar Yayım: Aynı araştırma sonuçlarını, birden fazla dergiye yayım için göndermek veya yayımlamak,\nd) Dilimleme: Bir araştırmanın sonuçlarını, araştırmanın bütünlüğünü bozacak şekilde ve uygun olmayan biçimde parçalara ayırarak çok sayıda yayın yapmak,\ne) Destekleyen Kuruluşu Belirtmeme: Desteklenerek yürütülen çalışmaların sonuçlarını içeren sunum ve yayınlarda destek veren kurum veya kuruluş desteğini belirtmemek,\nf) Haksız Yazarlık: Araştırma ve makalede ortak araştırıcı ve yazarların yazılı görüş birliği olmadan, araştırmada ve makalede aktif katkısı bulunanların isimlerini çıkartmak veya yazarlıkla bağdaşmayacak katkı nedeniyle yeni yazar(lar) eklemek veya yazar sıralamasını değiştirmek.\ng) Yayımlanmış veya yayına sunulmuş kendi çalışmasından usulüne uygun olarak kaynak göstermeden alıntı yapmak,\nğ) Kurumca sağlanan kaynakları amacına veya usulüne aykırı biçimde kullanmak,\nh) Kabul ve taahhüt beyanlarına uymama: Kuruma sunulan araştırma, yayın ve diğer faaliyetlerde öngörülen kabul ve taahhüt beyanlarına uymamak, doğru olmayan, yanıltıcı veya eksik beyanda bulunmak,\nı) Görevi ihmal veya kötüye kullanma: Kurumun iş ve değerlendirme süreçlerinde yer alan hakem, danışman, uzman, editör, panelist, moderatör, izleyici, raportör, komite veya kurul üyeliği ve benzeri görevleri yerine getirirken usulüne uygun davranmamak, görevi ihmal etmek veya kötüye kullanmak,\ni) Asılsız veya dayanaksız olarak etik kural ihlali iddiasında bulunmak,\nj) Etik ilkelere aykırı diğer davranışlarda bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Yayın Komisyonu, TÜBİTAK ARAŞTIRMA VE YAYIN ETİĞİ KURULU'nun bir çalışmanın hazırlanma ve yayımlanma aşamasında etiğe aykırı kabul edilecek davranış tanımlarını benimser:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uydurma: Araştırmada bulunmayan verileri üretmek, bunları rapor etmek veya yayımlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Çarpıtma: Değişik sonuç verebilecek şekilde araştırma materyalleri, cihazlar, işlemler ve araştırma kayıtlarında değişiklik yapmak veya sonuçlarını değiştirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Aşırma (intihal): Başkalarının fikirlerini, yöntemlerini, verilerini, yazılarını ve şekillerini sahiplerine yollama (atıf) yapmadan kullanmak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Tekrar Yayım: Aynı araştırma sonuçlarını, birden fazla dergiye yayım için göndermek veya yayımlamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dilimleme: Bir araştırmanın sonuçlarını, araştırmanın bütünlüğünü bozacak şekilde ve uygun olmayan biçimde parçalara ayırarak çok sayıda yayın yapmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Destekleyen Kuruluşu Belirtmeme: Desteklenerek yürütülen çalışmaların sonuçlarını içeren sunum ve yayınlarda destek veren kurum veya kuruluş desteğini belirtmemek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Haksız Yazarlık: Araştırma ve makalede ortak araştırıcı ve yazarların yazılı görüş birliği olmadan, araştırmada ve makalede aktif katkısı bulunanların isimlerini çıkartmak veya yazarlıkla bağdaşmayacak katkı nedeniyle yeni yazar(lar) eklemek veya yazar sıralamasını değiştirmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yayımlanmış veya yayına sunulmuş kendi çalışmasından usulüne uygun olarak kaynak göstermeden alıntı yapmak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Kurumca sağlanan kaynakları amacına veya usulüne aykırı biçimde kullanmak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Kabul ve taahhüt beyanlarına uymama: Kuruma sunulan araştırma, yayın ve diğer faaliyetlerde öngörülen kabul ve taahhüt beyanlarına uymamak, doğru olmayan, yanıltıcı veya eksik beyanda bulunmak,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Görevi ihmal veya kötüye kullanma: Kurumun iş ve değerlendirme süreçlerinde yer alan hakem, danışman, uzman, editör, panelist, moderatör, izleyici, raportör, komite veya kurul üyeliği ve benzeri görevleri yerine getirirken usulüne uygun davranmamak, görevi ihmal etmek veya kötüye kullanmak,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Asılsız veya dayanaksız olarak etik kural ihlali iddiasında bulunmak,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Etik ilkelere aykırı diğer davranışlarda bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yayın Türleri, Yayınlarla ilgili Usul ve Esaslar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yayınlarda Biçim Bakımından Aranan Özellikler",
+   "tam_metin": "(1) Yayınlarda biçim bakımından aranan özellikler:\na) Ön kapak: Yayının ön kapağı ve iç kapağında OSTİM Teknik Üniversitesi amblemi ve devamında “OSTİM Teknik Üniversitesi Yayınları” ibaresi yer almalıdır.\nb) 1. Grup kitaplarda; İç kapağın arka yüzünde “OSTİM Teknik Üniversitesi Yönetim Kurulu’nun .../.../.... tarih ve ../.. nolu kararı ile basılmıştır” ibaresi, yayın no, ISBN numarası, yayının adı, yazarların ünvanı ve adı soyadı, editörün ünvanı ve adı soyadı, basım yılı ve yeri, telif hakları ile ilgili olarak copyright yazısı, sayfa ve/veya kapak tasarım bilgileri, kaçıncı baskı olduğu, kaynakça ve index kısımlarının olup olmadığı, kitabın içeriği ile ilgili olarak anahtar kelimelerin yer aldığı çizelge, matbaa ve dağıtım bilgisi yer alır.\nc) Arka kapak: Yayının arka kapağının dış yüzünde yazar(lar)ın 100 kelimeyi geçmeyen özgeçmiş(ler)i ve fotoğraf(lar)ı bulunabilir.\nç) Sırt: Yayının sırtında, kalınlık yeterli olduğu takdirde, yukarıdan aşağıya okunacak biçimde, yayının adı, yazar(lar)ın adı ve soyadı ve Ostim Teknik Üniversitesi amblemi bulunabilir.\nd) Ön ve arka kapakların iç yüzleri boş bırakılabilir. Ancak dergilerin iç kapaklarında dergi künyesi ve diğer ilgili açıklamalar yer alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yayınlarda biçim bakımından aranan özellikler:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ön kapak: Yayının ön kapağı ve iç kapağında OSTİM Teknik Üniversitesi amblemi ve devamında “OSTİM Teknik Üniversitesi Yayınları” ibaresi yer almalıdır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "1. Grup kitaplarda; İç kapağın arka yüzünde “OSTİM Teknik Üniversitesi Yönetim Kurulu’nun .../.../.... tarih ve ../.. nolu kararı ile basılmıştır” ibaresi, yayın no, ISBN numarası, yayının adı, yazarların ünvanı ve adı soyadı, editörün ünvanı ve adı soyadı, basım yılı ve yeri, telif hakları ile ilgili olarak copyright yazısı, sayfa ve/veya kapak tasarım bilgileri, kaçıncı baskı olduğu, kaynakça ve index kısımlarının olup olmadığı, kitabın içeriği ile ilgili olarak anahtar kelimelerin yer aldığı çizelge, matbaa ve dağıtım bilgisi yer alır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Arka kapak: Yayının arka kapağının dış yüzünde yazar(lar)ın 100 kelimeyi geçmeyen özgeçmiş(ler)i ve fotoğraf(lar)ı bulunabilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sırt: Yayının sırtında, kalınlık yeterli olduğu takdirde, yukarıdan aşağıya okunacak biçimde, yayının adı, yazar(lar)ın adı ve soyadı ve Ostim Teknik Üniversitesi amblemi bulunabilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ön ve arka kapakların iç yüzleri boş bırakılabilir. Ancak dergilerin iç kapaklarında dergi künyesi ve diğer ilgili açıklamalar yer alır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yayın Başvurularının Değerlendirilmesi",
+   "tam_metin": "(1) Yayın Komisyonu gelen talebin basımına karar verebilir. Gerekli görüldüğü durumlarda bu yönetmelik esaslarına göre hakemlerin görüşüne başvurabilir. Hakemlerden ve/veya alan editör(ler)inden gelen raporlarda eserlerle ilgili düzeltme ve değişiklik varsa, düzeltme ve değişikliklerin yapılması amacıyla raporları yazar(lar)a iletir. Yazar(lar), talep edilen düzenlemeler hakkındaki görüşlerini de ekleyerek eserin düzeltilmiş son kopyasını, hakem kopyaları ile birlikte yayın komisyonuna geri gönderir. Yayın komisyonu, istenen değişiklik ve düzenlemelerin yapılıp yapılmadığını kontrol eder, gerekli gördüğü hallerde ilgili hakem ve/veya editöre kontrol için göndererek tekrar görüş alır ve eser ile ilgili son kararını verir. Bu karar yazarlara yazı ile bildirilir. Düzeltme ve değişikliklerde oluşabilecek anlaşmazlıklarda ilgili nihai kararı yayın komisyonu verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yayın Komisyonu gelen talebin basımına karar verebilir. Gerekli görüldüğü durumlarda bu yönetmelik esaslarına göre hakemlerin görüşüne başvurabilir. Hakemlerden ve/veya alan editör(ler)inden gelen raporlarda eserlerle ilgili düzeltme ve değişiklik varsa, düzeltme ve değişikliklerin yapılması amacıyla raporları yazar(lar)a iletir. Yazar(lar), talep edilen düzenlemeler hakkındaki görüşlerini de ekleyerek eserin düzeltilmiş son kopyasını, hakem kopyaları ile birlikte yayın komisyonuna geri gönderir. Yayın komisyonu, istenen değişiklik ve düzenlemelerin yapılıp yapılmadığını kontrol eder, gerekli gördüğü hallerde ilgili hakem ve/veya editöre kontrol için göndererek tekrar görüş alır ve eser ile ilgili son kararını verir. Bu karar yazarlara yazı ile bildirilir. Düzeltme ve değişikliklerde oluşabilecek anlaşmazlıklarda ilgili nihai kararı yayın komisyonu verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Formlar",
+   "tam_metin": "(1) Basılması uygun görülen eserin yazar(lar)ı ile “OSTİM Teknik Üniversitesi Yayın Sözleşmesi Formu” (EK-3) çerçevesinde bir protokol imzalanır. Eserin basılmasından sonra “OSTİM Teknik Üniversitesi Yayın Devir Formu” (EK-4) ile yazar(lar) yayın haklarını devreder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Basılması uygun görülen eserin yazar(lar)ı ile “OSTİM Teknik Üniversitesi Yayın Sözleşmesi Formu” (EK-3) çerçevesinde bir protokol imzalanır. Eserin basılmasından sonra “OSTİM Teknik Üniversitesi Yayın Devir Formu” (EK-4) ile yazar(lar) yayın haklarını devreder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Arşiv",
+   "tam_metin": "(1) Yayın için başvurulan eserlerin birer kopyası, belgeleriyle birlikte itiraz vb. durumlar için ilgili rapor ve belgeleriyle birlikte sekretarya işlemlerini yürüten Kütüphane ve Dokümantasyon Daire Başkanlığı arşivinde tutulur. Varsa fazla kopyalar yazar(lar)a iade edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yayın için başvurulan eserlerin birer kopyası, belgeleriyle birlikte itiraz vb. durumlar için ilgili rapor ve belgeleriyle birlikte sekretarya işlemlerini yürüten Kütüphane ve Dokümantasyon Daire Başkanlığı arşivinde tutulur. Varsa fazla kopyalar yazar(lar)a iade edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Basım Satış ve Dağıtım",
+   "tam_metin": "(1) Basılması ya da elektronik ortamda yayımlanması uygun bulunan eserin hükümler çerçevesinde yazar(lar)a telif ücreti hesaplanır ve ödenir. Hesaplama Üniversite Yayın Komisyonu tarafından yapılır. Ödeme Üniversite Yönetim Kurulu kararı ile Üniversites tarafından yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Basılması ya da elektronik ortamda yayımlanması uygun bulunan eserin hükümler çerçevesinde yazar(lar)a telif ücreti hesaplanır ve ödenir. Hesaplama Üniversite Yayın Komisyonu tarafından yapılır. Ödeme Üniversite Yönetim Kurulu kararı ile Üniversites tarafından yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Çeviri Yayınlar",
+   "tam_metin": "(1) Çeviri yayın(lar) için çevirmen(ler)in yayın hakkına sahip kişi ve/veya kurum/kuruluştan izin alması gerekir. Telif ücretinin Üniversite bütçesinden ödenip ödenmemesine Yayın Komisyonunun önerisi ile Üniversite Yönetim Kurulu karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çeviri yayın(lar) için çevirmen(ler)in yayın hakkına sahip kişi ve/veya kurum/kuruluştan izin alması gerekir. Telif ücretinin Üniversite bütçesinden ödenip ödenmemesine Yayın Komisyonunun önerisi ile Üniversite Yönetim Kurulu karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Yayın Giderlerine Katılma",
+   "tam_metin": "(1) Bütçe olanaklarının yetersiz olduğu durumlarda giderlerin bir kısmı veya tamamının yazarlar ya da sponsorlar tarafından karşılanması talep edilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçe olanaklarının yetersiz olduğu durumlarda giderlerin bir kısmı veya tamamının yazarlar ya da sponsorlar tarafından karşılanması talep edilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m22",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Yayınların Satılması",
+   "tam_metin": "(1) Ostim Teknik Üniversitesi Yayınları kural olarak Üniversite veya Üniversitenin iktisadi işletmesi aracılığı ile satılır. Üniversite yayınlarının başka bir dağıtım şirketi, yayınevi ya da şahıs tarafından satılması Üniversite Yayın Komisyonunun önerisi ve Yönetim Kurulunun onayı ile mümkündür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ostim Teknik Üniversitesi Yayınları kural olarak Üniversite veya Üniversitenin iktisadi işletmesi aracılığı ile satılır. Üniversite yayınlarının başka bir dağıtım şirketi, yayınevi ya da şahıs tarafından satılması Üniversite Yayın Komisyonunun önerisi ve Yönetim Kurulunun onayı ile mümkündür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m23",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Yeniden Değerlendirme",
+   "tam_metin": "(1) Yeterli kaynağın bulunmaması nedeniyle basılamayan yayınlar, daha sonraki dönemlerde yeniden başvuru yapıldığında değerlendirmeye alınabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yeterli kaynağın bulunmaması nedeniyle basılamayan yayınlar, daha sonraki dönemlerde yeniden başvuru yapıldığında değerlendirmeye alınabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m24",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Değerlendirme, Basım, Satış ve Dağıtım",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yeniden Basım",
+   "tam_metin": "(1) Baskısı tükenen ve değişiklik yapılmaksızın aynen basımı planlanan yayınlar veya değişiklik ve/veya ilave yapılarak tekrar basımı düşünülen yayınlar için ilk başvuru prosedürü uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Baskısı tükenen ve değişiklik yapılmaksızın aynen basımı planlanan yayınlar veya değişiklik ve/veya ilave yapılarak tekrar basımı düşünülen yayınlar için ilk başvuru prosedürü uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m25",
+   "bolum": "BEŞINCI BÖLÜM - Çeşitli Son Hükümler ve Sorumluluklar",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Çeşitli Son Hükümler ve Sorumluluklar",
+   "tam_metin": "(1) Yayımlanacak eserlerin bilim, içerik, dil ve benzeri tüm sorumluluğu yazarlarına aittir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yayımlanacak eserlerin bilim, içerik, dil ve benzeri tüm sorumluluğu yazarlarına aittir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m27",
+   "bolum": "BEŞINCI BÖLÜM - Çeşitli Son Hükümler ve Sorumluluklar",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge OSTİM Teknik Üniversitesi Senatosunca kabul edilip Mütevelli Heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge OSTİM Teknik Üniversitesi Senatosunca kabul edilip Mütevelli Heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_m28",
+   "bolum": "BEŞINCI BÖLÜM - Çeşitli Son Hükümler ve Sorumluluklar",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "tam_metin": "(1) Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN ÖNERİ FORMU",
+   "tam_metin": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN ÖNERİ FORMU",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN ÖNERİ FORMU",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_ek2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ BİLİMSEL HAKEM YAYIN",
+   "tam_metin": "DEĞERLENDİRME FORMU",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "DEĞERLENDİRME FORMU",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_ek3",
+   "bolum": "EKLER",
+   "madde_no": "Ek-3",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN SÖZLEŞME FORMU",
+   "tam_metin": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN SÖZLEŞME FORMU",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN SÖZLEŞME FORMU",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_ek4",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ ESER TELİF HAKKI DEVİR FORMU",
+   "tam_metin": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN ÖNERİ FORMU\nA.Bu bölüm yazar tarafından doldurulacaktır.\nEserin Başlığı:\nHangi Amaçla Kullanılacağı | Bilimsel Eser | Ders Kitabı | Yardımcı Ders Kitabı | Çeviri Ders Kitabı | Diğer (belirtiniz)\nHangi Düzeydeki öğrenciler için yazıldı | Ön Lisans  | Lisans  | Lisansüstü\nKullanılacağı ders(ler)in kodları ve adları: (Derslere ait bologna dökümanlarını ekte iletiniz)\nEserin kullanılacağı derslerin niteliği | Zorunlu  | Seçmeli\nEserimi kendi imkanlarımla dışarı bastırmak istiyorum. | Evet  | Hayır\nEserin OSTİM Teknik Üniversitesi yayını olarak basıldığı takdirde kaç yıl kullanılabileceğini düşünüyorsunuz? |  1-3 Yıl |  4-5 Yıl |  6-10 Yıl |  10 Yıl Üstü\nÖnerilen baskı adedi | Rakamla: | Yazıyla:\nEserin basılı benzerleri varsa belirtiniz:\nEserin benzerlerinden farkı nedir? Belirtiniz.\nYazarın herhangi bir yayıncı ile önceden yapılmış sözleşmesi var mı? |  Var (Açıklayınız) |  Yok\nBasılması istenen eser çeviri ise telif hakkının üniversite tarafından ödenmesi isteniyor mu? |  Evet |  Hayır\nEserin ISBN numarası :\nYazar(lar) veya (Editör) :\nAdı Soyadı | Tarih | İmza\nB. Bu bölüm ilgili birim tarafından doldurulacaktır.\nEserin incelenmesi için önerilen (Aynı bilimsel alanda görevli en az (3) üç öğretim üyesi/görevlisi)nin:\nÜnvanı ve Adı Soyadı | Üniversite | Fakülte/Enstitü/Yüksekokul | Bölüm | İl posta kodu\nOnaylayan Kurum:\nDekan/Müdür:\nAdı Soyadı | Tarih | İmza\nOSTİM TEKNİK ÜNİVERİSTESİ\n1. GRUP YAYINLAR İÇİN HAKEM DEĞERLENDİRME FORMU\nEserin adı:\nKullanılacağı Ders(ler) :\nEserin başlığı içeriğine uygun mudur? |  Evet |  Hayır\nEser hangi düzeydeki öğrencilere yöneliktir? |  Önlisans |  Lisans |  Lisanüstü\nEserin ne tür bir yayın olarak düşünülmesi uygundur? |  Ders Kitabı |  Yardımcı Ders Kitabı |  Çeviri Ders Kitabı |  Diğer (belirtiniz)\nEserde verilen kaynaklar yeterli midir? |  Evet |  Hayır\nEserin OSTİM Teknik Üniversitesi yayını olarak basıldığı takdirde kaç yıl kullanılabileceğini düşünüyorsunuz? |  1-3 yıl |  4-5 yıl |  6-10 yıl |  >10 yıl\nDeğerlendirme: |  Yayınlanabilir |  Yayınlanamaz\nDeğerlendirmeye İlişkin detaylar :\nDeğerlendirmeyi Yapan Öğretim Üyesinin\nÜnvanı ve Adı – Soyadı: | Bölüm:\nÜniversite: | Tarih:\nFakülte / Enstitü / Yüksekokul: | İmza:\nOSTİM TEKNİK ÜNİVERİSTESİ\n1. GRUP YAYINLAR İÇİN ALAN EDİTÖRÜ DEĞERLENDİRME FORMU\n2. Eserin adı:\nEserin başlığı içeriğine uygun mudur? |  Evet |  Hayır\nEser hangi düzeydeki öğrencilere yöneliktir? |  Önlisans |  Lisans |  Lisanüstü\nEserin ne tür bir yayın olarak düşünülmesi uygundur? |  Ders Kitabı |  Yardımcı Ders Kitabı |  Çeviri Ders Kitabı |  Diğer (belirtiniz)\nEser dil ve yazım kurallarına uygun mudur? |  Evet |  Hayır\nEserde kullanılan dil ve üslup anlaşılabilir düzeyde midir? |  Evet |  Hayır\nEserde kullanılan formül, simge ve birimler uluslar arası standartlara uygun mudur? |  Evet |  Hayır\nEserde verilen resim, levha, şekil, grafik ve tablo/çizelge gibi görsel unsurlar nitelik ve nicelik yönünden yeterli midir? |  Evet |  Hayır\nEserde verilen kaynaklar yeterlimidir? |  Evet |  Hayır\nEserde kısaltılması, eklenmesi gereken veya içeriği uygun olmadığından tümüyle çıkarılması gereken bölümler, paragraflar vb. var mıdır? |  Evet |  Hayır\nÖnceden yayımlanmış başka eserlerden telif haklarına girebilecek düzeyde alıntılar var mıdır? |  Evet |  Hayır\nEserin OSTİM Teknik Üniversitesi yayını olarak basıldığı takdirde kaç yıl kullanılabileceğini düşünüyorsunuz? |  1-3 yıl |  4-5 yıl |  6-10 yıl |  >10 yıl\nDeğerlendirme | Yayınlanabilir | Düzeltilerek yayınlanabilir | Yayınlanamaz\nDeğerlendirmeye İlişkin gerekçe :\nAşağıdaki hususların düzeltilmesi gerekir :\nDüzeltmeler yapıldıktan sonra yeniden incelenmesi/ değerlendirilmesi |  Gerekir |  Gerekmez\nDeğerlendirmeyi Yapan Öğretim Üyesinin\nÜnvanı ve Adı – Soyadı: | Bölüm:\nÜniversite: | Tarih:\nFakülte / Enstitü / Yüksekokul: | İmza:\nOSTİM TEKNİK ÜNİVERSİTESİ YAYIN SÖZLEŞME FORMU\nYukarıda açık kimliği yazılı “……………………………………………………..” adlı eser",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ YAYIN ÖNERİ FORMU\nA.Bu bölüm yazar tarafından doldurulacaktır.\nEserin Başlığı:\nHangi Amaçla Kullanılacağı | Bilimsel Eser | Ders Kitabı | Yardımcı Ders Kitabı | Çeviri Ders Kitabı | Diğer (belirtiniz)\nHangi Düzeydeki öğrenciler için yazıldı | Ön Lisans  | Lisans  | Lisansüstü\nKullanılacağı ders(ler)in kodları ve adları: (Derslere ait bologna dökümanlarını ekte iletiniz)\nEserin kullanılacağı derslerin niteliği | Zorunlu  | Seçmeli\nEserimi kendi imkanlarımla dışarı bastırmak istiyorum. | Evet  | Hayır\nEserin OSTİM Teknik Üniversitesi yayını olarak basıldığı takdirde kaç yıl kullanılabileceğini düşünüyorsunuz? |  1-3 Yıl |  4-5 Yıl |  6-10 Yıl |  10 Yıl Üstü\nÖnerilen baskı adedi | Rakamla: | Yazıyla:\nEserin basılı benzerleri varsa belirtiniz:\nEserin benzerlerinden farkı nedir? Belirtiniz.\nYazarın herhangi bir yayıncı ile önceden yapılmış sözleşmesi var mı? |  Var (Açıklayınız) |  Yok\nBasılması istenen eser çeviri ise telif hakkının üniversite tarafından ödenmesi isteniyor mu? |  Evet |  Hayır\nEserin ISBN numarası :\nYazar(lar) veya (Editör) :\nAdı Soyadı | Tarih | İmza\nB. Bu bölüm ilgili birim tarafından doldurulacaktır.\nEserin incelenmesi için önerilen (Aynı bilimsel alanda görevli en az (3) üç öğretim üyesi/görevlisi)nin:\nÜnvanı ve Adı Soyadı | Üniversite | Fakülte/Enstitü/Yüksekokul | Bölüm | İl posta kodu\nOnaylayan Kurum:\nDekan/Müdür:\nAdı Soyadı | Tarih | İmza\nOSTİM TEKNİK ÜNİVERİSTESİ\n1. GRUP YAYINLAR İÇİN HAKEM DEĞERLENDİRME FORMU\nEserin adı:\nKullanılacağı Ders(ler) :\nEserin başlığı içeriğine uygun mudur? |  Evet |  Hayır\nEser hangi düzeydeki öğrencilere yöneliktir? |  Önlisans |  Lisans |  Lisanüstü\nEserin ne tür bir yayın olarak düşünülmesi uygundur? |  Ders Kitabı |  Yardımcı Ders Kitabı |  Çeviri Ders Kitabı |  Diğer (belirtiniz)\nEserde verilen kaynaklar yeterli midir? |  Evet |  Hayır\nEserin OSTİM Teknik Üniversitesi yayını olarak basıldığı takdirde kaç yıl kullanılabileceğini düşünüyorsunuz? |  1-3 yıl |  4-5 yıl |  6-10 yıl |  >10 yıl\nDeğerlendirme: |  Yayınlanabilir |  Yayınlanamaz\nDeğerlendirmeye İlişkin detaylar :\nDeğerlendirmeyi Yapan Öğretim Üyesinin\nÜnvanı ve Adı – Soyadı: | Bölüm:\nÜniversite: | Tarih:\nFakülte / Enstitü / Yüksekokul: | İmza:\nOSTİM TEKNİK ÜNİVERİSTESİ\n1. GRUP YAYINLAR İÇİN ALAN EDİTÖRÜ DEĞERLENDİRME FORMU\n2. Eserin adı:\nEserin başlığı içeriğine uygun mudur? |  Evet |  Hayır\nEser hangi düzeydeki öğrencilere yöneliktir? |  Önlisans |  Lisans |  Lisanüstü\nEserin ne tür bir yayın olarak düşünülmesi uygundur? |  Ders Kitabı |  Yardımcı Ders Kitabı |  Çeviri Ders Kitabı |  Diğer (belirtiniz)\nEser dil ve yazım kurallarına uygun mudur? |  Evet |  Hayır\nEserde kullanılan dil ve üslup anlaşılabilir düzeyde midir? |  Evet |  Hayır\nEserde kullanılan formül, simge ve birimler uluslar arası standartlara uygun mudur? |  Evet |  Hayır\nEserde verilen resim, levha, şekil, grafik ve tablo/çizelge gibi görsel unsurlar nitelik ve nicelik yönünden yeterli midir? |  Evet |  Hayır\nEserde verilen kaynaklar yeterlimidir? |  Evet |  Hayır\nEserde kısaltılması, eklenmesi gereken veya içeriği uygun olmadığından tümüyle çıkarılması gereken bölümler, paragraflar vb. var mıdır? |  Evet |  Hayır\nÖnceden yayımlanmış başka eserlerden telif haklarına girebilecek düzeyde alıntılar var mıdır? |  Evet |  Hayır\nEserin OSTİM Teknik Üniversitesi yayını olarak basıldığı takdirde kaç yıl kullanılabileceğini düşünüyorsunuz? |  1-3 yıl |  4-5 yıl |  6-10 yıl |  >10 yıl\nDeğerlendirme | Yayınlanabilir | Düzeltilerek yayınlanabilir | Yayınlanamaz\nDeğerlendirmeye İlişkin gerekçe :\nAşağıdaki hususların düzeltilmesi gerekir :\nDüzeltmeler yapıldıktan sonra yeniden incelenmesi/ değerlendirilmesi |  Gerekir |  Gerekmez\nDeğerlendirmeyi Yapan Öğretim Üyesinin\nÜnvanı ve Adı – Soyadı: | Bölüm:\nÜniversite: | Tarih:\nFakülte / Enstitü / Yüksekokul: | İmza:\nOSTİM TEKNİK ÜNİVERSİTESİ YAYIN SÖZLEŞME FORMU\nYukarıda açık kimliği yazılı “……………………………………………………..” adlı eser",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yayin_yonergesi_ek4b2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (2. bölüm)",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ ESER TELİF HAKKI DEVİR FORMU",
+   "tam_metin": "sahibi olarak, Fikir ve Sanat Eserleri Kanunu’nun 49’uncu maddesi, Üniversiteler Yayın\nYönetmeliği ve OSTİM Teknik Üniversitesi Yayın Komisyonu Çalışma Esasları Yönergesi\nuyarınca, eserimin\n- Çoğaltma,\n- Yayma,\n- Değiştirme,\n- Satma,\nhaklarını OSTİM Teknik  Üniversitesi Rektörlüğüne devrediyorum.\nEserimin bilim ve dil sorumluluğu tarafıma aittir. Bu çerçevede eserimin çıktılarının tamamını\nbasılabilmesi için Ostim Teknik Üniversitesi Rektörlüğüne teslim ettim.\nYazar/lar\nAdı-Soyadı : | Tarih: | İmza:\nRektör\nAdı-Soyadı: | Tarih: | İmza:\nOSTİM TEKNİK ÜNİVERSİTESİ\nESER TELİF HAKKI DEVİR FORMU\nHazırlamış olduğum ……………………......................................................................... adlı\neserin\n……tarihli sözleşme gereğince OSTİM Teknik Üniversitesi Rektörlüğü tarafından adıma\nsağlanacak\n…………………………………………………………………………………………….\nkarşılığında yayın hakkımı “Fikir ve Sanat Eserleri Kanunu” na göre OSTİM Teknik\nÜniversitesi Rektörlüğüne devir ettim.\nYazar(lar) ın:\nAdı- Soyadı :\nTarih :\nİmza",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "sahibi olarak, Fikir ve Sanat Eserleri Kanunu’nun 49’uncu maddesi, Üniversiteler Yayın\nYönetmeliği ve OSTİM Teknik Üniversitesi Yayın Komisyonu Çalışma Esasları Yönergesi\nuyarınca, eserimin\n- Çoğaltma,\n- Yayma,\n- Değiştirme,\n- Satma,\nhaklarını OSTİM Teknik  Üniversitesi Rektörlüğüne devrediyorum.\nEserimin bilim ve dil sorumluluğu tarafıma aittir. Bu çerçevede eserimin çıktılarının tamamını\nbasılabilmesi için Ostim Teknik Üniversitesi Rektörlüğüne teslim ettim.\nYazar/lar\nAdı-Soyadı : | Tarih: | İmza:\nRektör\nAdı-Soyadı: | Tarih: | İmza:\nOSTİM TEKNİK ÜNİVERSİTESİ\nESER TELİF HAKKI DEVİR FORMU\nHazırlamış olduğum ……………………......................................................................... adlı\neserin\n……tarihli sözleşme gereğince OSTİM Teknik Üniversitesi Rektörlüğü tarafından adıma\nsağlanacak\n…………………………………………………………………………………………….\nkarşılığında yayın hakkımı “Fikir ve Sanat Eserleri Kanunu” na göre OSTİM Teknik\nÜniversitesi Rektörlüğüne devir ettim.\nYazar(lar) ın:\nAdı- Soyadı :\nTarih :\nİmza",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

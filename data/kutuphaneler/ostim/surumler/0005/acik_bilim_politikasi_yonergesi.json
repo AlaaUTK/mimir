@@ -1,0 +1,412 @@
+{
+ "mevzuat_id": "mevzuat:acik_bilim_politikasi_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Açık Bilim Politikası Yönergesi",
+ "kisa_ad": "Açık Bilim Politikası Yönergesi",
+ "madde_prefix": "acik_bilim_politikasi_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "014 AÇIK BİLİM POLİTİKASI YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi tarafından yürütülen veya desteklenen projelerden üretilen yayınlar ile OSTİM Teknik Üniversitesi bünyesinde yapılan yayınların ve araştırma verilerinin yönetimi, saklanması, arşivlenmesi, derlenmesi ve korunması OSTİM Teknik Üniversitesi Açık Bilim Politikasının çerçevesini oluşturmaktadır. Bu doğrultuda iş bu yönerge ile; 1. OSTİM Teknik Üniversitesi, kamu tarafından finanse edilen bilimsel çıktılara ücretsiz çevrimiçi erişim sağlamayı amaçlar. 2. OSTİM Teknik Üniversitesi bilimsel çıktıları etkili ve geniş bir biçimde yaymayı, imkanlar dahilinde açık bilimi desteklemek amacıyla gerekli altyapıyı oluşturmayı ve geliştirmeyi taahhüt eder. 3. OSTİM Teknik Üniversitesi, Kurumsal Akademik Arşivi aracılığıyla bilimsel çıktılarının derlenmesi, uzun dönemli korunması, yayılması ve değerlendirmelerin yapılması amacıyla bu çıktılara erişilmesine olanak sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi tarafından yürütülen veya desteklenen projelerden üretilen yayınlar ile OSTİM Teknik Üniversitesi bünyesinde yapılan yayınların ve araştırma verilerinin yönetimi, saklanması, arşivlenmesi, derlenmesi ve korunması OSTİM Teknik Üniversitesi Açık Bilim Politikasının çerçevesini oluşturmaktadır. Bu doğrultuda iş bu yönerge ile; 1. OSTİM Teknik Üniversitesi, kamu tarafından finanse edilen bilimsel çıktılara ücretsiz çevrimiçi erişim sağlamayı amaçlar. 2. OSTİM Teknik Üniversitesi bilimsel çıktıları etkili ve geniş bir biçimde yaymayı, imkanlar dahilinde açık bilimi desteklemek amacıyla gerekli altyapıyı oluşturmayı ve geliştirmeyi taahhüt eder. 3. OSTİM Teknik Üniversitesi, Kurumsal Akademik Arşivi aracılığıyla bilimsel çıktılarının derlenmesi, uzun dönemli korunması, yayılması ve değerlendirmelerin yapılması amacıyla bu çıktılara erişilmesine olanak sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Politika; tümüyle ya da kısmen OSTİM Teknik Üniversitesi desteğiyle üretilmiş yayınlar, OSTİM Teknik Üniversitesinde görev yapan araştırmacılar tarafından yapılan yayınlar, araştırma verileri ile OSTİM Teknik Üniversitesi yayınlarını ve araştırma verilerini kapsar.\n(2) Açık Bilim Politikası OSTİM Teknik Üniversitesi’ndeki tüm araştırmacılar için geçerlidir. Araştırmanın üçüncü kişilerce finanse edildiği durumlarda, erişim hakları, depolama ve saklama ile ilgili taraflarla yapılan herhangi bir anlaşma bu politikaya göre önceliklidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Politika; tümüyle ya da kısmen OSTİM Teknik Üniversitesi desteğiyle üretilmiş yayınlar, OSTİM Teknik Üniversitesinde görev yapan araştırmacılar tarafından yapılan yayınlar, araştırma verileri ile OSTİM Teknik Üniversitesi yayınlarını ve araştırma verilerini kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Açık Bilim Politikası OSTİM Teknik Üniversitesi’ndeki tüm araştırmacılar için geçerlidir. Araştırmanın üçüncü kişilerce finanse edildiği durumlarda, erişim hakları, depolama ve saklama ile ilgili taraflarla yapılan herhangi bir anlaşma bu politikaya göre önceliklidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) İş bu yönergede geçen;\na) Açık Akran Değerlendirmesi: İnceleme ve yayın süresi boyunca hem inceleyenin hem de yazarın birbirlerinin kimlikleri hakkında bilgi sahibi olduğu bir bilimsel inceleme mekanizması olarak tanımlanmaktadır.\nb) Açık Bilim: Bilimin; yayınların, araştırma verilerinin, laboratuvar notlarının ve diğer araştırma süreçlerinin ücretsiz erişilebildiği, araştırmanın yeniden kullanımı, dağıtımı ve üretilmesine izin veren koşullarla, diğer araştırmacıların birlikte çalışabileceği ve katkıda bulunabileceği şekilde yapılmasıdır.\nc) Açık Eğitim Kaynakları (Open Education Resources): Başkaları tarafından eğitim amaçlı olarak serbestçe yeniden kullanmaya ve sürekli iyileştirmeye izin veren açık lisansları kullanan öğretim, öğrenme ve araştırma materyalleridir.\nç) Açık Erişim: Bilimsel literatürün internet aracılığıyla finansal, yasal ve teknik bariyerler olmaksızın erişilebilir, okunabilir, kaydedilebilir, kopyalanabilir, yazdırılabilir, taranabilir, tam metne bağlantı verilebilir, dizinlenebilir, yazılıma veri olarak aktarılabilir ve her türlü yasal amaç için kullanılabilir olmasıdır. • Altın Yol Açık Erişim: Araştırmacıların akademik dergilerde yayınlanan çalışmalarının yayınlanan dergi aracılığıyla ve yayınlandığı andan itibaren açık erişim olmasıdır. • Yeşil Yol Açık Erişim: Araştırmacıların akademik dergilerde yayınlanan çalışmalarının yayına kabul edilmiş sürümünün birer kopyasının açık arşivlerde açık erişim olmasıdır.\ne) Açık Veri: Herhangi bir telif hakkı, patent ya da diğer kontrol mekanizmalarına tabi olmaksızın herkes tarafından ücretsiz ve özgürce kullanılabilen, tekrar kullanılabilen ve dağıtılabilen veridir.\nf) Akademik Çalışmalar: OSTİM Teknik Üniversitesi mensuplarının araştırmaları, aldıkları fonlar ve yaratıcı faaliyetleri sonucu ortaya çıkan tüm çalışmaları ifade eder.\ng) Akademik Arşivler ve Konu Arşivleri: Kamu kaynaklarıyla desteklenen bilimsel araştırmalardan üretilen yayınları, verileri ve diğer fikri ürünleri (tezler, ders malzemeleri, çalışma raporları, vb.) toplayan, düzenleyen ve uzun dönemli olarak arşivleyen sistemlerdir.\nğ) Araştırma: Bilginin ilerletilmesi hedefi ile her türlü yaratıcı ve sistematik çalışma olarak tanımlanmaktadır.\nh) Araştırma Verisi: Bilimsel yayınlarda sunulan sonuçları doğrulamak için kullanılan veriler (örn. istatistikler, deney sonuçları, ölçümler, gözlemler, görüşme kayıtları, görüntüler, vb.) veya bir proje sırasında kullanılan ve Veri Yönetim Planı'nda açıklanan diğer verilerdir.\nı) Araştırmacı: Çalışanlar ve doktora öğrencilerinin de dahil olduğu, istihdam düzeylerine bakılmaksızın, her seviyeden OSTİM Teknik Üniversitesi araştırma personelinin herhangi bir üyesi olarak tanımlanmaktadır.\ni) OSTİM Teknik Üniversitesi Kurumsal Akademik Arşiv Sistemi: OSTİM Teknik Üniversitesi araştırmacılarının yayınlarına ve araştırma verilerine açık erişim sağlayan arşiv. OSTİM Teknik Üniversitesi Kurumsal Akademik Arşiv yazılımı aracılığıyla depolanmaktadır.\nj) Üniversitesi Mensubu: OSTİM Teknik Üniversitesi akademisyenleri, personeli ve öğrencileri \" OSTİM Teknik Üniversitesi Mensupları\" olarak adlandırılmıştır.\nk) Avrupa Açık Bilim Bulutu (European Open Science Cloud – EOSC): Avrupa Komisyonu’nun Nisan 2018’de ayrıntılarını açıkladığı, Avrupa Birliği’ndeki 1,7 milyon araştırmacı ve 70 milyon bilim ve teknoloji uzmanının akademik dergi ve kitaplarda “gömülü” verisinin toplanmasını ve bu verilerin herkesin kullanımına açılmasını hedefleyen bir projedir. (https://ec.europa.eu/research/openscience/index.cfm?pg=open-science-cloud)\nl) Depolama: Dijital materyallere gerektiği zaman ve sürekli erişimi sağlamak için yapılması gereken eylemlerin tümüdür.\nm) DOI (Digital Object Identifier - Sayısal Nesne Tanımlayıcı): Online ortamda bulunan bir fikri mülkiyeti ya da bu fikri mülkiyetin bir parçasını tanımlayan tanımlayıcılardır. (https://www.doi.org/)\nn) FAIR Prensipleri: Araştırma verisi yönetiminde veya Avrupa Açık Bilim Bulutu ile ilgili girişimlerden herhangi birinde yer alan bir kısaltmadır. Verinin Findable (bulunabilir), Accessible (erişilebilir), Interoperable (birlikte çalışabilir), Reusable (yeniden kullanılabilir) olması prensiplerine dayanmaktadır. (https://www.go-fair.org/fair-principles/)\no) Kapalı yayın: Basılı olarak veya dijital ortamda paylaşma ve erişime açma haklarının yayınevi veya dergiye devredildiği yayınlardır.\nö) OpenAIRE: İzmir Yüksek Teknoloji Enstitüsü Kütüphane ve Dokümantasyon Daire Başkanlığının ortağı olduğu OpenAIRE Projesi, Avrupa Komisyonunun açık bilim hedefleri doğrultusunda bilimsel yayın çıktılarına, açık araştırma verilerine ve araştırma bilgisine erişime, verileri analiz etmeye olanak sağlayan ve içerik sağlayıcılara çeşitli servisler sunan teknik açık erişim altyapı projesidir. (https://www.openaire.eu/)\np) ORCID (Open Researcher and Contributor ID): Bilim insanlarını ve akademik otoriteleri benzersiz olarak tanımlamak için kullanılan alfanümerik koddur. (https://orcid.org/)\nr) Telif Hakkı: Kişinin her türlü fikri çabası ile ürettiği ürünler üzerinde hukuken sahip olduğu maddi ve manevi hakların tamamıdır.\ns) Uygun Arşiv: FAIR Prensipleri, OpenAIRE uyumluluğu, CoreTrust Seal (https://www.coretrustseal.org/) gibi kalite standartlarını karşılayan arşivdir.\nş) Üst Veri: Bir bilgi kaynağını tanımlayan veri kümesi. Başka bir ifadeyle, sayısal bilgilerin ve bilgi kaynaklarının bulunması, kimliklendirilmesi, kullanımı ve yönetimi ile ilgili yapılandırılmış, tanımlayıcı bilgidir.\nt) Veri Yönetim Planı (Data Management Plan): Araştırmacıların araştırma veri kalitesi, veri paylaşımı ve veri güvenliği konusundaki sorumluluklarını nasıl karşılayacaklarını gösteren bir araçtır.\nu) Yayın: Kurumda bulunan araştırmacıların yayınlanmış (veya yayınlanmakta olan) hakemli çalışmaları olarak tanımlanır.\nü) Yayın Kısıtlaması: Araştırma sonuçlarının veya yayına erişimin belirli bir süre erişime kapalı olmasıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İş bu yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Açık Akran Değerlendirmesi: İnceleme ve yayın süresi boyunca hem inceleyenin hem de yazarın birbirlerinin kimlikleri hakkında bilgi sahibi olduğu bir bilimsel inceleme mekanizması olarak tanımlanmaktadır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Açık Bilim: Bilimin; yayınların, araştırma verilerinin, laboratuvar notlarının ve diğer araştırma süreçlerinin ücretsiz erişilebildiği, araştırmanın yeniden kullanımı, dağıtımı ve üretilmesine izin veren koşullarla, diğer araştırmacıların birlikte çalışabileceği ve katkıda bulunabileceği şekilde yapılmasıdır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Açık Eğitim Kaynakları (Open Education Resources): Başkaları tarafından eğitim amaçlı olarak serbestçe yeniden kullanmaya ve sürekli iyileştirmeye izin veren açık lisansları kullanan öğretim, öğrenme ve araştırma materyalleridir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Açık Erişim: Bilimsel literatürün internet aracılığıyla finansal, yasal ve teknik bariyerler olmaksızın erişilebilir, okunabilir, kaydedilebilir, kopyalanabilir, yazdırılabilir, taranabilir, tam metne bağlantı verilebilir, dizinlenebilir, yazılıma veri olarak aktarılabilir ve her türlü yasal amaç için kullanılabilir olmasıdır. • Altın Yol Açık Erişim: Araştırmacıların akademik dergilerde yayınlanan çalışmalarının yayınlanan dergi aracılığıyla ve yayınlandığı andan itibaren açık erişim olmasıdır. • Yeşil Yol Açık Erişim: Araştırmacıların akademik dergilerde yayınlanan çalışmalarının yayına kabul edilmiş sürümünün birer kopyasının açık arşivlerde açık erişim olmasıdır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Açık Veri: Herhangi bir telif hakkı, patent ya da diğer kontrol mekanizmalarına tabi olmaksızın herkes tarafından ücretsiz ve özgürce kullanılabilen, tekrar kullanılabilen ve dağıtılabilen veridir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Akademik Çalışmalar: OSTİM Teknik Üniversitesi mensuplarının araştırmaları, aldıkları fonlar ve yaratıcı faaliyetleri sonucu ortaya çıkan tüm çalışmaları ifade eder."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Akademik Arşivler ve Konu Arşivleri: Kamu kaynaklarıyla desteklenen bilimsel araştırmalardan üretilen yayınları, verileri ve diğer fikri ürünleri (tezler, ders malzemeleri, çalışma raporları, vb.) toplayan, düzenleyen ve uzun dönemli olarak arşivleyen sistemlerdir."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Araştırma: Bilginin ilerletilmesi hedefi ile her türlü yaratıcı ve sistematik çalışma olarak tanımlanmaktadır."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Araştırma Verisi: Bilimsel yayınlarda sunulan sonuçları doğrulamak için kullanılan veriler (örn. istatistikler, deney sonuçları, ölçümler, gözlemler, görüşme kayıtları, görüntüler, vb.) veya bir proje sırasında kullanılan ve Veri Yönetim Planı'nda açıklanan diğer verilerdir."
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Araştırmacı: Çalışanlar ve doktora öğrencilerinin de dahil olduğu, istihdam düzeylerine bakılmaksızın, her seviyeden OSTİM Teknik Üniversitesi araştırma personelinin herhangi bir üyesi olarak tanımlanmaktadır."
+      },
+      {
+       "bent_no": "i",
+       "metin": "OSTİM Teknik Üniversitesi Kurumsal Akademik Arşiv Sistemi: OSTİM Teknik Üniversitesi araştırmacılarının yayınlarına ve araştırma verilerine açık erişim sağlayan arşiv. OSTİM Teknik Üniversitesi Kurumsal Akademik Arşiv yazılımı aracılığıyla depolanmaktadır."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Üniversitesi Mensubu: OSTİM Teknik Üniversitesi akademisyenleri, personeli ve öğrencileri \" OSTİM Teknik Üniversitesi Mensupları\" olarak adlandırılmıştır."
+      },
+      {
+       "bent_no": "k",
+       "metin": "Avrupa Açık Bilim Bulutu (European Open Science Cloud – EOSC): Avrupa Komisyonu’nun Nisan 2018’de ayrıntılarını açıkladığı, Avrupa Birliği’ndeki 1,7 milyon araştırmacı ve 70 milyon bilim ve teknoloji uzmanının akademik dergi ve kitaplarda “gömülü” verisinin toplanmasını ve bu verilerin herkesin kullanımına açılmasını hedefleyen bir projedir. (https://ec.europa.eu/research/openscience/index.cfm?pg=open-science-cloud)"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Depolama: Dijital materyallere gerektiği zaman ve sürekli erişimi sağlamak için yapılması gereken eylemlerin tümüdür."
+      },
+      {
+       "bent_no": "m",
+       "metin": "DOI (Digital Object Identifier - Sayısal Nesne Tanımlayıcı): Online ortamda bulunan bir fikri mülkiyeti ya da bu fikri mülkiyetin bir parçasını tanımlayan tanımlayıcılardır. (https://www.doi.org/)"
+      },
+      {
+       "bent_no": "n",
+       "metin": "FAIR Prensipleri: Araştırma verisi yönetiminde veya Avrupa Açık Bilim Bulutu ile ilgili girişimlerden herhangi birinde yer alan bir kısaltmadır. Verinin Findable (bulunabilir), Accessible (erişilebilir), Interoperable (birlikte çalışabilir), Reusable (yeniden kullanılabilir) olması prensiplerine dayanmaktadır. (https://www.go-fair.org/fair-principles/)"
+      },
+      {
+       "bent_no": "o",
+       "metin": "Kapalı yayın: Basılı olarak veya dijital ortamda paylaşma ve erişime açma haklarının yayınevi veya dergiye devredildiği yayınlardır."
+      },
+      {
+       "bent_no": "ö",
+       "metin": "OpenAIRE: İzmir Yüksek Teknoloji Enstitüsü Kütüphane ve Dokümantasyon Daire Başkanlığının ortağı olduğu OpenAIRE Projesi, Avrupa Komisyonunun açık bilim hedefleri doğrultusunda bilimsel yayın çıktılarına, açık araştırma verilerine ve araştırma bilgisine erişime, verileri analiz etmeye olanak sağlayan ve içerik sağlayıcılara çeşitli servisler sunan teknik açık erişim altyapı projesidir. (https://www.openaire.eu/)"
+      },
+      {
+       "bent_no": "p",
+       "metin": "ORCID (Open Researcher and Contributor ID): Bilim insanlarını ve akademik otoriteleri benzersiz olarak tanımlamak için kullanılan alfanümerik koddur. (https://orcid.org/)"
+      },
+      {
+       "bent_no": "r",
+       "metin": "Telif Hakkı: Kişinin her türlü fikri çabası ile ürettiği ürünler üzerinde hukuken sahip olduğu maddi ve manevi hakların tamamıdır."
+      },
+      {
+       "bent_no": "s",
+       "metin": "Uygun Arşiv: FAIR Prensipleri, OpenAIRE uyumluluğu, CoreTrust Seal (https://www.coretrustseal.org/) gibi kalite standartlarını karşılayan arşivdir."
+      },
+      {
+       "bent_no": "ş",
+       "metin": "Üst Veri: Bir bilgi kaynağını tanımlayan veri kümesi. Başka bir ifadeyle, sayısal bilgilerin ve bilgi kaynaklarının bulunması, kimliklendirilmesi, kullanımı ve yönetimi ile ilgili yapılandırılmış, tanımlayıcı bilgidir."
+      },
+      {
+       "bent_no": "t",
+       "metin": "Veri Yönetim Planı (Data Management Plan): Araştırmacıların araştırma veri kalitesi, veri paylaşımı ve veri güvenliği konusundaki sorumluluklarını nasıl karşılayacaklarını gösteren bir araçtır."
+      },
+      {
+       "bent_no": "u",
+       "metin": "Yayın: Kurumda bulunan araştırmacıların yayınlanmış (veya yayınlanmakta olan) hakemli çalışmaları olarak tanımlanır."
+      },
+      {
+       "bent_no": "ü",
+       "metin": "Yayın Kısıtlaması: Araştırma sonuçlarının veya yayına erişimin belirli bir süre erişime kapalı olmasıdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m4",
+   "bolum": "İKİNCİ BÖLÜM - Haklar, Sorumluluklar ve Görevler",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Sorumluluklar",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi şunlardan sorumludur:\na) Açık Bilim Politikasını desteklemek adına imkanlar dahilinde, gerekli altyapı ve finansmanı sağlamak.\nb) Araştırmacıları ve diğer tüm personeli hedefleyen eğitim, öğretim ve bilinçlendirme faaliyetleri yoluyla bu geçişi desteklemek.\nc) Benzersiz tanımlayıcıların (DOI'ler, ORCID veya diğerleri gibi) kullanımının zorunluluğunu sağlamak.\nç) Veri Yönetimi Planlarının geliştirilmesi ile ilgili konuları içeren, ancak bunlarla sınırlı olmayan ulusal ve uluslararası yasalara uyumlu veriler ile ilgili tüm konulardan sorumlu bir Veri Yöneticisi atamak.\nd) Verilerin ve diğer kayıtların depolanması, korunması, kaydedilmesi, saklanması ve dağıtımı için uzun vadeli korumanın yanı sıra, araştırmacılara uygun rehberlik için hizmetler sağlamak ve bu hizmetleri geliştirmek.\ne) Vatandaş bilimi projelerine katılım, açık akran değerlendirmesi deneyimi veya Açık Eğitim Kaynaklarının kullanımı gibi yayınlara ve verilere açık erişimin sağlanmasının ötesinde araştırma değerlendirmesi ve ölçme kriterlerini iyileştirmede Açık Bilim uygulamalarını yerleştirmek.\nf) Kurumsal Akademik Arşivin içeriğini sistem tarafından sağlanan istatistiklerle izlemek, politika uyumluluğunu takip etmek.\ng) Kurumun akademik arşiv ve diğer araştırma altyapılarının FAIR (Findable=Bulunabilir, Accessible=Erişilebilir, Interoperable=Birlikte Çalışabilir, Reusable=Yeniden Kullanılabilir) veri ilkeleri ve Avrupa Açık Bilim Bulutu teknik özellikleriyle ilgili sertifika gerekliliklerine uygunluğunu sağlamak.\nğ) İçerik ve veri yayınlamak için Açık Lisans politikasına sahip olmak.\n(2) Araştırmacılar şunlardan sorumludur:\na) Bu politikada belirtilen ilke ve şartlara uygun olarak yayınları, verileri ve eğitim kaynaklarını yönetmek.\nb) Öncelikli üçüncü kişilerle herhangi bir anlaşma olmaması durumunda, yayınların ve verilerin üretimi, işlenmesi, depolanması, yönetimi ve dağıtımı ile ilgili örgütsel, düzenleyici, kurumsal ve diğer sözleşmeden doğan yasal yükümlülüklere uymak.\nc) Verilerin işlenmesini yöneten ilkelerin (mevcut politika ve fon verenlerin yetkilerine uygun olarak) bir Veri Yönetim Planında yer almasını sağlamak.\nç) Benzersiz tanımlayıcıları (DOI'ler, ORCID veya diğerleri gibi) kullanmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi şunlardan sorumludur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Açık Bilim Politikasını desteklemek adına imkanlar dahilinde, gerekli altyapı ve finansmanı sağlamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Araştırmacıları ve diğer tüm personeli hedefleyen eğitim, öğretim ve bilinçlendirme faaliyetleri yoluyla bu geçişi desteklemek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Benzersiz tanımlayıcıların (DOI'ler, ORCID veya diğerleri gibi) kullanımının zorunluluğunu sağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Veri Yönetimi Planlarının geliştirilmesi ile ilgili konuları içeren, ancak bunlarla sınırlı olmayan ulusal ve uluslararası yasalara uyumlu veriler ile ilgili tüm konulardan sorumlu bir Veri Yöneticisi atamak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Verilerin ve diğer kayıtların depolanması, korunması, kaydedilmesi, saklanması ve dağıtımı için uzun vadeli korumanın yanı sıra, araştırmacılara uygun rehberlik için hizmetler sağlamak ve bu hizmetleri geliştirmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Vatandaş bilimi projelerine katılım, açık akran değerlendirmesi deneyimi veya Açık Eğitim Kaynaklarının kullanımı gibi yayınlara ve verilere açık erişimin sağlanmasının ötesinde araştırma değerlendirmesi ve ölçme kriterlerini iyileştirmede Açık Bilim uygulamalarını yerleştirmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kurumsal Akademik Arşivin içeriğini sistem tarafından sağlanan istatistiklerle izlemek, politika uyumluluğunu takip etmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kurumun akademik arşiv ve diğer araştırma altyapılarının FAIR (Findable=Bulunabilir, Accessible=Erişilebilir, Interoperable=Birlikte Çalışabilir, Reusable=Yeniden Kullanılabilir) veri ilkeleri ve Avrupa Açık Bilim Bulutu teknik özellikleriyle ilgili sertifika gerekliliklerine uygunluğunu sağlamak."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "İçerik ve veri yayınlamak için Açık Lisans politikasına sahip olmak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Araştırmacılar şunlardan sorumludur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu politikada belirtilen ilke ve şartlara uygun olarak yayınları, verileri ve eğitim kaynaklarını yönetmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öncelikli üçüncü kişilerle herhangi bir anlaşma olmaması durumunda, yayınların ve verilerin üretimi, işlenmesi, depolanması, yönetimi ve dağıtımı ile ilgili örgütsel, düzenleyici, kurumsal ve diğer sözleşmeden doğan yasal yükümlülüklere uymak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Verilerin işlenmesini yöneten ilkelerin (mevcut politika ve fon verenlerin yetkilerine uygun olarak) bir Veri Yönetim Planında yer almasını sağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Benzersiz tanımlayıcıları (DOI'ler, ORCID veya diğerleri gibi) kullanmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m5",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Açık Bilim Politikası Komisyonu ve Görevleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Komisyonun Kurulması",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Açık Bilim Politikası komisyonu araştırmadan sorumlu rektör yardımcısı, fakülte, yüksekokul ve enstitü dekan ve müdürlerince seçilecek birer temsilci, OSTİM Teknik Üniversitesi Kütüphane ve Dokümantasyon Müdürü’nden oluşacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Açık Bilim Politikası komisyonu araştırmadan sorumlu rektör yardımcısı, fakülte, yüksekokul ve enstitü dekan ve müdürlerince seçilecek birer temsilci, OSTİM Teknik Üniversitesi Kütüphane ve Dokümantasyon Müdürü’nden oluşacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m6",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Açık Bilim Politikası Komisyonu ve Görevleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Komisyonun Görevleri",
+   "tam_metin": "(1) Komisyon, iş bu politikanın gerektiği şekilde yürütülmesinden ve gerekli gördüğü hallerde politikanın revize edilmesi için gerekli hazırlıkları yapmaktan sorumlu olacaktır.\n(2) Komisyon, bu politika kapsamında kendisine ulaştırılan öneri ve görüşler doğrultusunda politikanın geliştirilmesi, açık bilim ve açık erişim konularında Üniversite bünyesinde farkındalığın artırılması çalışmalarını yürütecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Komisyon, iş bu politikanın gerektiği şekilde yürütülmesinden ve gerekli gördüğü hallerde politikanın revize edilmesi için gerekli hazırlıkları yapmaktan sorumlu olacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Komisyon, bu politika kapsamında kendisine ulaştırılan öneri ve görüşler doğrultusunda politikanın geliştirilmesi, açık bilim ve açık erişim konularında Üniversite bünyesinde farkındalığın artırılması çalışmalarını yürütecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m7",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Açık Erişim, Eğitim, Politikanın Geçeriliği ve Komisyon",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yayınlara Açık Erişim",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi, araştırmacılarının hakem sürecinden geçerek yayınlanmış yayınlarının tam metinlerinin elektronik birer kopyasının (yayınlanmış makale veya makalenin yayınlanmadan önceki hakem kontrolünden geçmiş kopyası) ve ilgili üst verilerin yayına kabul edilir edilmez, yazarın izniyle akademik arşivde zamanında depolanmasını sağlar. Bu durum, yayınların açık erişimde yayınlanması (Altın Açık Erişim) durumunda da geçerlidir.\n(2) “Yeşil Açık Erişim” söz konusu olduğunda, OSTİM Teknik Üniversitesi 1. maddede bahsedilen tüm yayınların tam metinlerinin en fazla 6 ay içinde (Sosyal Bilimler ve Beşeri Bilimlerdeki yayınlar için 12 ay içerisinde) standart bir açık lisans altında erişilebilir olmasını zorunlu tutar. Monografların da akademik arşivde konulması depolanması zorunludur, ancak yayıncı kısıtlaması sona erene kadar erişim kapalı kalır.\n(3) “Kapalı” yayınların görünürlüklerini artırmak amacı ile yayının üst verilerinin açık bir şekilde erişilebilir olması gerekir.\n(4) OSTİM Teknik Üniversitesi mensupları, birden fazla kurumdan birden fazla yazarla işbirliği yaparak hazırladıkları çalışmaları eser sahiplerinin tamamının izni olması koşuluyla OSTİM Teknik Üniversitesi Kurumsal Akademik Arşivi’nde depolayabilirler. Birden fazla OSTİM Teknik Üniversitesi mensubu tarafından gerçekleştirilmiş çok yazarlı çalışmalarda ise, kaynağı başyazar depolar.\n(5) OSTİM Teknik Üniversitesi, mensuplarının yayınlarını bireysel veya kurumsal olarak değerlendirirken sadece üst veri ve tam metinleri yukarıda belirtilen şartlara uygun olarak akademik arşivde depolanan yayınları değerlendirir.\n(6) Üyelerini telif hakkı sahipliğini korumaya ve sadece yayınlama için gerekli olan haklar konusunda yayıncılara lisans vermeye teşvik eder.\n(7) OSTİM Teknik Üniversitesi, araştırmacıları Politika Belgesi’nin yürürlüğe girdiği tarihten önce yazdıkları yayınları akademik arşive koymaya ve bu yayınları mümkün olan en kısa sürede açık bir şekilde erişilebilir kılmaya teşvik eder. OSTİM Teknik Üniversitesi, açık arşivinde yer alan bilgilerden yararlanılırken kaynak gösterilmesini zorunlu kılar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi, araştırmacılarının hakem sürecinden geçerek yayınlanmış yayınlarının tam metinlerinin elektronik birer kopyasının (yayınlanmış makale veya makalenin yayınlanmadan önceki hakem kontrolünden geçmiş kopyası) ve ilgili üst verilerin yayına kabul edilir edilmez, yazarın izniyle akademik arşivde zamanında depolanmasını sağlar. Bu durum, yayınların açık erişimde yayınlanması (Altın Açık Erişim) durumunda da geçerlidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "“Yeşil Açık Erişim” söz konusu olduğunda, OSTİM Teknik Üniversitesi 1. maddede bahsedilen tüm yayınların tam metinlerinin en fazla 6 ay içinde (Sosyal Bilimler ve Beşeri Bilimlerdeki yayınlar için 12 ay içerisinde) standart bir açık lisans altında erişilebilir olmasını zorunlu tutar. Monografların da akademik arşivde konulması depolanması zorunludur, ancak yayıncı kısıtlaması sona erene kadar erişim kapalı kalır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "“Kapalı” yayınların görünürlüklerini artırmak amacı ile yayının üst verilerinin açık bir şekilde erişilebilir olması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "OSTİM Teknik Üniversitesi mensupları, birden fazla kurumdan birden fazla yazarla işbirliği yaparak hazırladıkları çalışmaları eser sahiplerinin tamamının izni olması koşuluyla OSTİM Teknik Üniversitesi Kurumsal Akademik Arşivi’nde depolayabilirler. Birden fazla OSTİM Teknik Üniversitesi mensubu tarafından gerçekleştirilmiş çok yazarlı çalışmalarda ise, kaynağı başyazar depolar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "OSTİM Teknik Üniversitesi, mensuplarının yayınlarını bireysel veya kurumsal olarak değerlendirirken sadece üst veri ve tam metinleri yukarıda belirtilen şartlara uygun olarak akademik arşivde depolanan yayınları değerlendirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Üyelerini telif hakkı sahipliğini korumaya ve sadece yayınlama için gerekli olan haklar konusunda yayıncılara lisans vermeye teşvik eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "OSTİM Teknik Üniversitesi, araştırmacıları Politika Belgesi’nin yürürlüğe girdiği tarihten önce yazdıkları yayınları akademik arşive koymaya ve bu yayınları mümkün olan en kısa sürede açık bir şekilde erişilebilir kılmaya teşvik eder. OSTİM Teknik Üniversitesi, açık arşivinde yer alan bilgilerden yararlanılırken kaynak gösterilmesini zorunlu kılar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m8",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Açık Erişim, Eğitim, Politikanın Geçeriliği ve Komisyon",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Araştırma Verilerine Açık Erişim",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi, araştırmacıların bilimsel yayınlarda sunulan sonuçları doğrulamak için gerekli olan araştırma verilerini uluslararası standartlarda uygun bir arşive koymalarını teşvik eder.\n(2) OSTİM Teknik Üniversitesi Araştırma Ekosistemi “mümkün olduğunca açık, gerektiği kadar kapalı” ilkesine uyar. Eğer veriler yasal, gizlilik veya ilgili diğer (örneğin hassas veri veya kişisel veriler) nedenlerle açık değilse, bu anlaşılır biçimde açıklanmalıdır.\n(3) OSTİM Teknik Üniversitesi Açık Bilim kaynaklarının izlenmesi için Açık Bilim Bulutu şartlarının kabul edilmesini teşvik eder.\n(4) OSTİM Teknik Üniversitesi, araştırmacıların dahil oldukları her araştırma faaliyeti için uygun bir Veri Yönetim Planı sunma konusunda süreçler geliştirir.\n(5) OSTİM Teknik Üniversitesi araştırma verileri için minimum arşiv süresi, kalıcı bir tanımlayıcının atanmasından sonra 10 yıldır. Gerekli arşiv süresinin sona ermesinden sonra veya yasal ve etik nedenlerden dolayı bu kayıtların silinmesi veya imha edilmesi durumunda, bu tür eylemlerin tüm yasal ve etik perspektiflerinin dikkate alınması gerekmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi, araştırmacıların bilimsel yayınlarda sunulan sonuçları doğrulamak için gerekli olan araştırma verilerini uluslararası standartlarda uygun bir arşive koymalarını teşvik eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİM Teknik Üniversitesi Araştırma Ekosistemi “mümkün olduğunca açık, gerektiği kadar kapalı” ilkesine uyar. Eğer veriler yasal, gizlilik veya ilgili diğer (örneğin hassas veri veya kişisel veriler) nedenlerle açık değilse, bu anlaşılır biçimde açıklanmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "OSTİM Teknik Üniversitesi Açık Bilim kaynaklarının izlenmesi için Açık Bilim Bulutu şartlarının kabul edilmesini teşvik eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "OSTİM Teknik Üniversitesi, araştırmacıların dahil oldukları her araştırma faaliyeti için uygun bir Veri Yönetim Planı sunma konusunda süreçler geliştirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "OSTİM Teknik Üniversitesi araştırma verileri için minimum arşiv süresi, kalıcı bir tanımlayıcının atanmasından sonra 10 yıldır. Gerekli arşiv süresinin sona ermesinden sonra veya yasal ve etik nedenlerden dolayı bu kayıtların silinmesi veya imha edilmesi durumunda, bu tür eylemlerin tüm yasal ve etik perspektiflerinin dikkate alınması gerekmektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m9",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Açık Erişim, Eğitim, Politikanın Geçeriliği ve Komisyon",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Eğitim",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Kütüphanesi; açık erişim yayıncılığı, açık veri, veri yönetimi, araştırma verisi ve araştırma etiği için gerekli becerileri içeren eğitim etkinliklerinin düzenlenmesini koordine eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Kütüphanesi; açık erişim yayıncılığı, açık veri, veri yönetimi, araştırma verisi ve araştırma etiği için gerekli becerileri içeren eğitim etkinliklerinin düzenlenmesini koordine eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Açık Erişim, Eğitim, Politikanın Geçeriliği ve Komisyon",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Politikanın Geçerliliği",
+   "tam_metin": "(1) Bu politika OSTİM Teknik Üniversitesi Senatosu tarafından her iki yılda bir gözden geçirilecek ve güncellenecektir.\n(2) OSTİM Teknik Üniversitesi Açık Bilim Politikası Komisyonu, bu politikanın uygulanmasından sorumlu olacak ve gerektiğinde ortaya çıkabilecek anlaşmazlıkların çözümünde ve politikada yapılabilecek değişiklikler konusunda yürütücü görevini üstlenecektir.\n(3) Bu politikanın araştırma verileriyle ilgili olan bölümü Açık Bilim Politikasının geçerlilik tarihinden itibaren iki yıl boyunca pilot olarak uygulanacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu politika OSTİM Teknik Üniversitesi Senatosu tarafından her iki yılda bir gözden geçirilecek ve güncellenecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİM Teknik Üniversitesi Açık Bilim Politikası Komisyonu, bu politikanın uygulanmasından sorumlu olacak ve gerektiğinde ortaya çıkabilecek anlaşmazlıkların çözümünde ve politikada yapılabilecek değişiklikler konusunda yürütücü görevini üstlenecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu politikanın araştırma verileriyle ilgili olan bölümü Açık Bilim Politikasının geçerlilik tarihinden itibaren iki yıl boyunca pilot olarak uygulanacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m11",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge OSTİM Teknik Üniversitesi Senatosu tarafından kabul edilip Mütevelli Heyeti tarafından onaylandıktan sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge OSTİM Teknik Üniversitesi Senatosu tarafından kabul edilip Mütevelli Heyeti tarafından onaylandıktan sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:acik_bilim_politikasi_yonergesi_m12",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 23/03/2020 21/6 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 31/03/2020 48/2"
+}

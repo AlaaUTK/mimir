@@ -1,0 +1,418 @@
+{
+ "mevzuat_id": "mevzuat:merkez_ekosistem_yonetmeligi",
+ "ad": "ODTÜ Ekosistem Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Ekosistem Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_ekosistem_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2018-03-18",
+ "kaynak_dosya": "011 EKOSİSTEM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ (RG 18.03.2018).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesi Ekosistem Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; Orta Doğu Teknik Üniversitesi Ekosistem Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik; Orta Doğu Teknik Üniversitesi Ekosistem Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; Orta Doğu Teknik Üniversitesi Ekosistem Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve bu organların görevlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Danışma Kurulu: Merkezin Danışma Kurulunu,\nb) Merkez (EKOSAM): Orta Doğu Teknik Üniversitesi Ekosistem Uygulama ve Araştırma Merkezini,\nc) Müdür: Merkezin Müdürünü,\nç) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nd) Üniversite (ODTÜ): Orta Doğu Teknik Üniversitesini,\ne) Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Danışma Kurulu: Merkezin Danışma Kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez (EKOSAM): Orta Doğu Teknik Üniversitesi Ekosistem Uygulama ve Araştırma Merkezini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite (ODTÜ): Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amaçları",
+   "tam_metin": "(1) Merkezin amaçları şunlardır:\na) Üniversite kampüsü dâhil olmak üzere ülkemizde yaygın bulunan sucul, bozkır ve orman ekosistemlerinin yapısı, fonksiyon, biyoçeşitlilik ve ekosistem hizmet ve ürünlerini araştırma, uygulama, eğitim ve bilgiyi topluma yayma amaçlı çalışmaları yürütmek ve bu alanda ulusal ve uluslararası çalışmalara katılarak oluşacak ekosistem temelli araştırma bilgi birikimine katkıda bulunmak ve alt yapıyı güçlendirmek,\nb) Isınan ve kuraklaşan bölgemizde bu ekosistemler için uyum ve azaltma önerileri geliştirmek,\nc) Ekosistem koruma/restorasyon ihtiyaçlarıyla sosyoekonomik gelişmeyi dengeleyecek optimal kararların verilmesine yardımcı olacak sürdürülebilir sosyo-ekolojik yönetim hedefleri geliştirmek,\nç) Türkiye’nin ekosistem hizmet ve ürünlerini kullanma ve yönetmede rekabet gücünü arttırmaya katkıda bulunmak,\nd) Özellikle doğa koruma ve ekosistemlerle ilgili kamu kurumları, sivil toplum örgütleri ve benzeri kuruluşlar ile farklı ekosistemlerin yapıları, fonksiyonları ve hizmet ve ürünleri konusunda bilgi paylaşımı yaparak işbirliğini arttırmak ve farkındalığı sağlamak,\ne) Bu alandaki nitelikli insan gücü ihtiyacını gidermeye katkı sağlamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite kampüsü dâhil olmak üzere ülkemizde yaygın bulunan sucul, bozkır ve orman ekosistemlerinin yapısı, fonksiyon, biyoçeşitlilik ve ekosistem hizmet ve ürünlerini araştırma, uygulama, eğitim ve bilgiyi topluma yayma amaçlı çalışmaları yürütmek ve bu alanda ulusal ve uluslararası çalışmalara katılarak oluşacak ekosistem temelli araştırma bilgi birikimine katkıda bulunmak ve alt yapıyı güçlendirmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Isınan ve kuraklaşan bölgemizde bu ekosistemler için uyum ve azaltma önerileri geliştirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ekosistem koruma/restorasyon ihtiyaçlarıyla sosyoekonomik gelişmeyi dengeleyecek optimal kararların verilmesine yardımcı olacak sürdürülebilir sosyo-ekolojik yönetim hedefleri geliştirmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Türkiye’nin ekosistem hizmet ve ürünlerini kullanma ve yönetmede rekabet gücünü arttırmaya katkıda bulunmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Özellikle doğa koruma ve ekosistemlerle ilgili kamu kurumları, sivil toplum örgütleri ve benzeri kuruluşlar ile farklı ekosistemlerin yapıları, fonksiyonları ve hizmet ve ürünleri konusunda bilgi paylaşımı yaparak işbirliğini arttırmak ve farkındalığı sağlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bu alandaki nitelikli insan gücü ihtiyacını gidermeye katkı sağlamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Faaliyet alanları",
+   "tam_metin": "(1) Merkez 5 inci maddede belirtilen amaçlarına ulaşmak için aşağıdaki faaliyetlerde bulunur:\na) Ülkemizin orman, bozkır ve tatlısu ekosistemleri yapısı, fonksiyonları ve biyoçeşitlilik mirasının korunması için gerekli bilimsel bilgi birikimi sağlayacak araştırma programları ve projeleri geliştirmek ve uygulamak,\nb) Bu ekosistemlerde, ODTÜ kampüsü başta olmak üzere ülkemizin diğer bölgelerinde yaygın olarak yapılmayan uzun dönemli ekolojik izleme, yüksek çözünürlüklü izleme, deneysel araştırmalar gerçekleştirerek derinlemesine bilgi ve deneyim birikimi oluşturmak,\nc) ODTÜ Kampüsünde yer alan 3 farklı ekosistemlerin birlikte bulunduğu Eymir Gölü, ODTÜ Göleti çevresi, Bilkent sınırında yer alan bölgelerde 3 ayrı araştırma, izleme ve vatandaş bilimi hizmeti verecek istasyonlar kurmak, hali hazırda kurulu olanları aktifleştirmek,\nç) İnsan etkilerinden kaynaklanan bu ekosistemlerdeki habitat tahribi ve zamanla gerçekleşmiş kayıpların iyileştirilmesinde uygulanacak yaklaşımlar ve iyi hedeflenmiş restorasyon faaliyetleri geliştirmek,\nd) İklim değişimi ve artan arazi kullanımı gibi etkilerin şimdi ve gelecekte yaratacağı değişimleri farklı bilimsel yaklaşımlar kullanarak tanımlamak ve uyum ve azalma yaklaşımları geliştirmek,\ne) ODTÜ Kampüsü bozkır, orman ve Eymir Gölü ekosistemlerine ilişkin uygulamalardan elde edilen bilgi ve tecrübeyle ülkemizin diğer orman, bozkır ve tatlısu ekosistemlerinin nasıl korunacağına dair modeller oluşturmak,\nf) Türkiye’de ekosistem araştırmalarını yenilikçi ve dünya ile rekabet edebilecek bir düzeye getirecek olan uluslararası işbirliklerini oluşturmak amacıyla ilgili programlara katkıda bulunmak,\ng) Yüksek lisans ve doktora öğrencileri ile araştırıcıların ekosistem ekoloğu olarak yetişmeleri sağlanarak ve bu alandaki nitelikli insan gücü ihtiyacını gidermeye katkı sağlamak,\nğ) Bozkır, orman ve göl ekosistemlerinin işlev ve değerleri ile ilgili bilgi birikimini vatandaş ile paylaşarak bu ekosistemlerin önemini topluma yaymak ve bilimsel paylaşımla ODTÜ’nün toplumla bağını güçlendirmek amacıyla çalışmalar yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez 5 inci maddede belirtilen amaçlarına ulaşmak için aşağıdaki faaliyetlerde bulunur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ülkemizin orman, bozkır ve tatlısu ekosistemleri yapısı, fonksiyonları ve biyoçeşitlilik mirasının korunması için gerekli bilimsel bilgi birikimi sağlayacak araştırma programları ve projeleri geliştirmek ve uygulamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bu ekosistemlerde, ODTÜ kampüsü başta olmak üzere ülkemizin diğer bölgelerinde yaygın olarak yapılmayan uzun dönemli ekolojik izleme, yüksek çözünürlüklü izleme, deneysel araştırmalar gerçekleştirerek derinlemesine bilgi ve deneyim birikimi oluşturmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ Kampüsünde yer alan 3 farklı ekosistemlerin birlikte bulunduğu Eymir Gölü, ODTÜ Göleti çevresi, Bilkent sınırında yer alan bölgelerde 3 ayrı araştırma, izleme ve vatandaş bilimi hizmeti verecek istasyonlar kurmak, hali hazırda kurulu olanları aktifleştirmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İnsan etkilerinden kaynaklanan bu ekosistemlerdeki habitat tahribi ve zamanla gerçekleşmiş kayıpların iyileştirilmesinde uygulanacak yaklaşımlar ve iyi hedeflenmiş restorasyon faaliyetleri geliştirmek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İklim değişimi ve artan arazi kullanımı gibi etkilerin şimdi ve gelecekte yaratacağı değişimleri farklı bilimsel yaklaşımlar kullanarak tanımlamak ve uyum ve azalma yaklaşımları geliştirmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "ODTÜ Kampüsü bozkır, orman ve Eymir Gölü ekosistemlerine ilişkin uygulamalardan elde edilen bilgi ve tecrübeyle ülkemizin diğer orman, bozkır ve tatlısu ekosistemlerinin nasıl korunacağına dair modeller oluşturmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Türkiye’de ekosistem araştırmalarını yenilikçi ve dünya ile rekabet edebilecek bir düzeye getirecek olan uluslararası işbirliklerini oluşturmak amacıyla ilgili programlara katkıda bulunmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yüksek lisans ve doktora öğrencileri ile araştırıcıların ekosistem ekoloğu olarak yetişmeleri sağlanarak ve bu alandaki nitelikli insan gücü ihtiyacını gidermeye katkı sağlamak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Bozkır, orman ve göl ekosistemlerinin işlev ve değerleri ile ilgili bilgi birikimini vatandaş ile paylaşarak bu ekosistemlerin önemini topluma yaymak ve bilimsel paylaşımla ODTÜ’nün toplumla bağını güçlendirmek amacıyla çalışmalar yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür,\nb) Yönetim Kurulu,\nc) Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür, Merkezin faaliyet alanı ile ilgili çalışma yapan Üniversite öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.\n(2) Müdürün önerisi üzerine en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür, Merkezin faaliyet alanı ile ilgili çalışma yapan Üniversite öğretim elemanları arasından Rektör tarafından üç yıllık süre için görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdürün önerisi üzerine en fazla iki kişi Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek,\nb) Yönetim Kurulu kararlarını uygulamak,\nc) Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak,\nç) Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu kararlarını uygulamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen altı üye ile birlikte toplam yedi üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.\n(2) Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen altı üye ile birlikte toplam yedi üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun görevleri",
+   "tam_metin": "(1) Yönetim Kurulunun görevleri şunlardır:\na) Merkezin araştırma, tasarım, geliştirme ve uygulama faaliyetlerini inceleyerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak,\nb) Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek ve sunulan raporu değerlendirmek,\nc) Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içindeki ve yurt dışındaki kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin araştırma, tasarım, geliştirme ve uygulama faaliyetlerini inceleyerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek ve sunulan raporu değerlendirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içindeki ve yurt dışındaki kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışma Kurulu",
+   "tam_metin": "(1) Danışma Kurulu, Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri, istekleri halinde ilgili özel/kamu kurum ve kuruluşlarının temsilcileri, diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri arasından Müdürün önerisi üzerine Rektör tarafından seçilen kişilerden oluşur. Danışma Kurulunda en fazla dokuz üye bulunur. Danışma Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda bir defa toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri, istekleri halinde ilgili özel/kamu kurum ve kuruluşlarının temsilcileri, diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri arasından Müdürün önerisi üzerine Rektör tarafından seçilen kişilerden oluşur. Danışma Kurulunda en fazla dokuz üye bulunur. Danışma Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda bir defa toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Danışma Kurulunun görevleri",
+   "tam_metin": "(1) Danışma Kurulunun görevleri şunlardır:\na) Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek,\nb) Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak,\nc) Yapılan çalışmaları değerlendirmek,\nç) Merkezin çalışmaları hakkında değerlendirmeler yapmak ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yapılan çalışmaları değerlendirmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Merkezin çalışmaları hakkında değerlendirmeler yapmak ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Alt çalışma birimleri",
+   "tam_metin": "(1) Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.\n(2) Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.\n(3) Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür seçer. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür seçer. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Harcama yetkilisi",
+   "tam_metin": "(1) Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_ekosistem_yonetmeligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

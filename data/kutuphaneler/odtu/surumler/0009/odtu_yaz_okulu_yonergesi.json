@@ -1,0 +1,327 @@
+{
+ "mevzuat_id": "mevzuat:odtu_yaz_okulu_yonergesi",
+ "ad": "Orta Doğu Teknik Üniversitesi Yaz Okulu Yönergesi",
+ "kisa_ad": "Yaz Okulu Yön.",
+ "madde_prefix": "odtu_yaz_okulu",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2010-01-01",
+ "kaynak_dosya": "13_odtu_yaz_okulu_yonergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; Orta Doğu Teknik Üniversitesinde güz ve bahar yarıyılları dışında kalan ve Üniversitenin eğitim öğretim imkanlarından yaz aylarında da faydalanarak, eğitimde verimliliği sağlama amacı güden yaz öğretimine ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; Orta Doğu Teknik Üniversitesinde güz ve bahar yarıyılları dışında kalan ve Üniversitenin eğitim öğretim imkanlarından yaz aylarında da faydalanarak, eğitimde verimliliği sağlama amacı güden yaz öğretimine ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, Orta Doğu Teknik Üniversitesinde yazokulu eğitim öğretimi ve uygulanacak esaslara ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Orta Doğu Teknik Üniversitesinde yazokulu eğitim öğretimi ve uygulanacak esaslara ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7, 14 ve Ek 26 ıncı maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7, 14 ve Ek 26 ıncı maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) İlgili kurul: İlgili fakülte, enstitü veya yüksekokul kurulunu,\nb) İlgili yönetim kurulu: İlgili fakülte, enstitü veya yüksekokul yönetim kurulunu,\nc) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nç) Senato: Orta Doğu Teknik Üniversitesi Senatosunu,\nd) Üniversite: Orta Doğu Teknik Üniversitesini\ne) Üniversite Yönetim Kurulu: Üniversitenin Yönetim Kurulunu ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgili kurul: İlgili fakülte, enstitü veya yüksekokul kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili yönetim kurulu: İlgili fakülte, enstitü veya yüksekokul yönetim kurulunu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Senato: Orta Doğu Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesini"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Üniversite Yönetim Kurulu: Üniversitenin Yönetim Kurulunu ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m5",
+   "bolum": "İKİNCİ BÖLÜM - Yaz Okulunun Amacı ve Yaz Okulunda Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yaz okulunun amacı",
+   "tam_metin": "(1) Yaz okulunun amaçları şunlardır;\na) Üniversitenin eğitim ve öğretim olanaklarının yaz aylarında da değerlendirilmesi.\nb) Lisansüstü programlarda, yurt dışından gelecek öğretim üyelerini de istihdam etmek suretiyle, seçmeli derslerin açılmalarının sağlanması ve lisansüstü tez çalışmalarının desteklenmesi.\nc) Çift anadal ve yandal programlarına kayıtlı öğrencilere bu programları izlemede rahatlık sağlanması.\nç) Üstün başarılı öğrencilerin daha kısa sürede mezun olabilmelerine imkan tanınması.\nd) Öğrencilerin normal dönemlerde aldıkları, ancak başarısız oldukları dersleri yaz aylarında da açmak suretiyle başarısız öğrencilere olanak sağlanması.\ne) Bölümlerde meydana gelen öğrenci yığılmalarının giderilerek eğitimin veriminin artırılması.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yaz okulunun amaçları şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitenin eğitim ve öğretim olanaklarının yaz aylarında da değerlendirilmesi."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Lisansüstü programlarda, yurt dışından gelecek öğretim üyelerini de istihdam etmek suretiyle, seçmeli derslerin açılmalarının sağlanması ve lisansüstü tez çalışmalarının desteklenmesi."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çift anadal ve yandal programlarına kayıtlı öğrencilere bu programları izlemede rahatlık sağlanması."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üstün başarılı öğrencilerin daha kısa sürede mezun olabilmelerine imkan tanınması."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrencilerin normal dönemlerde aldıkları, ancak başarısız oldukları dersleri yaz aylarında da açmak suretiyle başarısız öğrencilere olanak sağlanması."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bölümlerde meydana gelen öğrenci yığılmalarının giderilerek eğitimin veriminin artırılması."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m6",
+   "bolum": "İKİNCİ BÖLÜM - Yaz Okulunun Amacı ve Yaz Okulunda Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Akademik takvim",
+   "tam_metin": "(1) Yaz okulunda ders açılması, derslere kayıt, derslerin başlangıç ve bitişi, sınavlar ve diğer ilgili hususlar Senato tarafından belirlenen akademik takvime göre yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yaz okulunda ders açılması, derslere kayıt, derslerin başlangıç ve bitişi, sınavlar ve diğer ilgili hususlar Senato tarafından belirlenen akademik takvime göre yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m7",
+   "bolum": "İKİNCİ BÖLÜM - Yaz Okulunun Amacı ve Yaz Okulunda Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Derslerin açılması",
+   "tam_metin": "(1) Üniversitenin normal eğitim programlarında yer alan dersler, verilmesi gereken dönemlerde açılır ve bu dersler yaz okuluna ertelenemez.\n(2) Yaz okulunda açılacak dersler, dersi verecek olan öğretim elemanının isteği, ilgili bölüm/anabilim dalı başkanlığı önerisi üzerine ilgili yönetim kurulu tarafından belirlenir.\n(3) Yaz okulunda lisans ve lisansüstü ders ve/veya gruplarının açılabilmesi için gerekli en az öğrenci sayısı yirmi olmak üzere Üniversite Yönetim Kurulunca tespit edilir. Kayıtlar sonunda öğrenci sayıları belirlenen sınırın altında kalan derslerin açılabilmesi için ilgili yönetim kurulunun gerekçeli yönetim kurulu kararı gerekir.\n(4) Lisansüstü programlarda teze ilişkin derslerde öğrenci sayısı koşulu aranmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin normal eğitim programlarında yer alan dersler, verilmesi gereken dönemlerde açılır ve bu dersler yaz okuluna ertelenemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yaz okulunda açılacak dersler, dersi verecek olan öğretim elemanının isteği, ilgili bölüm/anabilim dalı başkanlığı önerisi üzerine ilgili yönetim kurulu tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yaz okulunda lisans ve lisansüstü ders ve/veya gruplarının açılabilmesi için gerekli en az öğrenci sayısı yirmi olmak üzere Üniversite Yönetim Kurulunca tespit edilir. Kayıtlar sonunda öğrenci sayıları belirlenen sınırın altında kalan derslerin açılabilmesi için ilgili yönetim kurulunun gerekçeli yönetim kurulu kararı gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Lisansüstü programlarda teze ilişkin derslerde öğrenci sayısı koşulu aranmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m8",
+   "bolum": "İKİNCİ BÖLÜM - Yaz Okulunun Amacı ve Yaz Okulunda Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Öğretim süresi",
+   "tam_metin": "(1) Yaz okulunda, açılan her ders için normal bir dönemde yapılan ders saati kadar ders yapılır. Yaz okulunun süresi, yaz okulu dönem sonu sınavları hariç olmak üzere en az altı haftadır.\n(2) Yaz okulu dönemleri azami eğitim öğretim süresinin dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yaz okulunda, açılan her ders için normal bir dönemde yapılan ders saati kadar ders yapılır. Yaz okulunun süresi, yaz okulu dönem sonu sınavları hariç olmak üzere en az altı haftadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yaz okulu dönemleri azami eğitim öğretim süresinin dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m9",
+   "bolum": "İKİNCİ BÖLÜM - Yaz Okulunun Amacı ve Yaz Okulunda Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Kayıt",
+   "tam_metin": "(1) Yaz Okulunda bir öğrenci en çok iki ders alabilir.\n(2) Sınamalı durumda olan lisans programı öğrencileri, aşağıdaki uygulamalar temelinde ders alabilirler:\na) Genel not ortalaması 1,80'in altında olanlar daha önce almadıkları dersleri veya W notu aldıkları dersleri alamazlar.\nb) Genel not ortalaması 1,80-1,99 arasında olanlar daha önce almadıkları en fazla iki dersi alabilirler.\n(3) Yaz Okulu akademik takviminde ders ekleme-bırakma ve dersten çekilme işlemleri yer almamaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yaz Okulunda bir öğrenci en çok iki ders alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sınamalı durumda olan lisans programı öğrencileri, aşağıdaki uygulamalar temelinde ders alabilirler:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Genel not ortalaması 1,80'in altında olanlar daha önce almadıkları dersleri veya W notu aldıkları dersleri alamazlar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Genel not ortalaması 1,80-1,99 arasında olanlar daha önce almadıkları en fazla iki dersi alabilirler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yaz Okulu akademik takviminde ders ekleme-bırakma ve dersten çekilme işlemleri yer almamaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m10",
+   "bolum": "İKİNCİ BÖLÜM - Yaz Okulunun Amacı ve Yaz Okulunda Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Dönem sonu değerlendirmesi",
+   "tam_metin": "(1) Yaz Okulu sonunda öğrencilerin genel not ortalaması hesaplanır.\n(2) Sınamalı durumda olan öğrenciler yaz okulu sonunda ilgili yönetmelikte belirlenen not ortalamasını sağladıkları takdirde sınamalı durumları ortadan kalkar.\n(3) Yaz Okulunda alınan notlar transcriptlerde Yaz Okulu dönemi olarak gösterilir.\n(4) İlgili yönetmelikte belirlenen koşulları sağlayan öğrenciler yaz okulu sonunda mezun olabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yaz Okulu sonunda öğrencilerin genel not ortalaması hesaplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sınamalı durumda olan öğrenciler yaz okulu sonunda ilgili yönetmelikte belirlenen not ortalamasını sağladıkları takdirde sınamalı durumları ortadan kalkar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yaz Okulunda alınan notlar transcriptlerde Yaz Okulu dönemi olarak gösterilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlgili yönetmelikte belirlenen koşulları sağlayan öğrenciler yaz okulu sonunda mezun olabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönergede hüküm bulunmayan haller",
+   "tam_metin": "(1) Bu Yönergede hüküm bulunmayan hallerde üniversitenin diğer yönetmeliklerinin hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede hüküm bulunmayan hallerde üniversitenin diğer yönetmeliklerinin hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlükten kaldırma",
+   "tam_metin": "(1) 11/4/1991 tarihli ve 20842 sayılı Resmi Gazete’de yayımlanan Orta Doğu Teknik Üniversitesi Yaz Okulu Yönetmeliği yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "11/4/1991 tarihli ve 20842 sayılı Resmi Gazete’de yayımlanan Orta Doğu Teknik Üniversitesi Yaz Okulu Yönetmeliği yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Kuzey Kıbrıs Kampüsü",
+   "tam_metin": "(1) Bu Yönergenin Kuzey Kıbrıs Kampüsünde uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin Kuzey Kıbrıs Kampüsünde uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge Üniversite Senatosu tarafından onaylandığı 12.05.2026 tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge Üniversite Senatosu tarafından onaylandığı 12.05.2026 tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_yaz_okulu_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür. Açıklama: 1- Yönergenin 7. maddesinin 3. fıkrasında 2- Yönergenin 8. maddesinin 1. fıkrasında 3- Yönergenin 9. maddesinin 2. ve 3. fıkralarında Üniversite Senatosunun 12.05.2026 tarihli kararı ile değişiklik yapılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür. Açıklama: 1- Yönergenin 7. maddesinin 3. fıkrasında 2- Yönergenin 8. maddesinin 1. fıkrasında 3- Yönergenin 9. maddesinin 2. ve 3. fıkralarında Üniversite Senatosunun 12.05.2026 tarihli kararı ile değişiklik yapılmıştır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

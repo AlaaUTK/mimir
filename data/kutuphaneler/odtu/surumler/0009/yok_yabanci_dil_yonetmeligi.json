@@ -1,0 +1,421 @@
+{
+ "mevzuat_id": "mevzuat:yok_yabanci_dil_yonetmeligi",
+ "ad": "Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik",
+ "kisa_ad": "YÖK Yabancı Dil Yön.",
+ "madde_prefix": "yok_yabanci_dil",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": "2016-03-23",
+ "kaynak_dosya": "28_yok_yabanci_dil_yonetmeligi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_yabanci_dil_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, yükseköğretim kurumlarında yabancı dil öğretimine ve yabancı dille öğretimin amaç, kapsam, uygulama ve değerlendirme hususlarına ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, yükseköğretim kurumlarında yabancı dil öğretimine ve yabancı dille öğretimin amaç, kapsam, uygulama ve değerlendirme hususlarına ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununa tabi olarak kurulan yükseköğretim kurumlarında yapılan her türdeki yabancı dil öğretimi ve yabancı dille öğretimi kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununa tabi olarak kurulan yükseköğretim kurumlarında yapılan her türdeki yabancı dil öğretimi ve yabancı dille öğretimi kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi, 44 üncü ve 49 uncu maddeleri ile 14/10/1983 tarihli ve 2923 sayılı Yabancı Dil Eğitimi ve Öğretimi ile Türk Vatandaşlarının Farklı Dil ve Lehçelerinin Öğrenilmesi Hakkında Kanunun 3 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 5 inci maddesinin birinci fıkrasının (ı) bendi, 44 üncü ve 49 uncu maddeleri ile 14/10/1983 tarihli ve 2923 sayılı Yabancı Dil Eğitimi ve Öğretimi ile Türk Vatandaşlarının Farklı Dil ve Lehçelerinin Öğrenilmesi Hakkında Kanunun 3 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) İsteğe bağlı hazırlık sınıfı: Öğrencilerin kayıtlı olduğu, öğretim dili tamamen Türkçe olan programın ilk yarıyılından önce talepleri halinde alacağı yabancı dil eğitimini,\nb) Kısmen yabancı dil eğitimi: Programda verilen derslerin toplam kredisinin en az %30’unun yabancı dilde verildiği eğitimi,\nc) Seviye tespit sınavı: Öğrencinin hazırlık sınıfı eğitimine hangi düzeyden devam edeceğini belirleyen sınavı,\nç) Türkiye Yükseköğretim Yeterlilikler Çerçevesi: Avrupa ve Türkiye Yeterlilikler Çerçeveleri ile uyumlu olacak şekilde tasarlanan ve yükseköğretim düzeylerine yönelik eğitim ve öğretim programlarını içeren yeterlilikler çerçevesini,\nd) Yabancı dilde eğitim: Programın öğretim müfredatının tamamının yabancı dilde verildiği eğitimi,\ne) Yeterlilik sınavı: Öğrencinin program için istenen yabancı dil düzeyi ile yeterliliğine sahip olup olmadığını veya yabancı dil yeterliliğini kazanıp kazanmadığını ölçen sınavları,\nf) Zorunlu hazırlık sınıfı: Öğretim dili tamamen veya kısmen yabancı dil olan programlarda öğrencinin devam etmek zorunda olduğu yabancı dil eğitimini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İsteğe bağlı hazırlık sınıfı: Öğrencilerin kayıtlı olduğu, öğretim dili tamamen Türkçe olan programın ilk yarıyılından önce talepleri halinde alacağı yabancı dil eğitimini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kısmen yabancı dil eğitimi: Programda verilen derslerin toplam kredisinin en az %30’unun yabancı dilde verildiği eğitimi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Seviye tespit sınavı: Öğrencinin hazırlık sınıfı eğitimine hangi düzeyden devam edeceğini belirleyen sınavı,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Türkiye Yükseköğretim Yeterlilikler Çerçevesi: Avrupa ve Türkiye Yeterlilikler Çerçeveleri ile uyumlu olacak şekilde tasarlanan ve yükseköğretim düzeylerine yönelik eğitim ve öğretim programlarını içeren yeterlilikler çerçevesini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yabancı dilde eğitim: Programın öğretim müfredatının tamamının yabancı dilde verildiği eğitimi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yeterlilik sınavı: Öğrencinin program için istenen yabancı dil düzeyi ile yeterliliğine sahip olup olmadığını veya yabancı dil yeterliliğini kazanıp kazanmadığını ölçen sınavları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Zorunlu hazırlık sınıfı: Öğretim dili tamamen veya kısmen yabancı dil olan programlarda öğrencinin devam etmek zorunda olduğu yabancı dil eğitimini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m5",
+   "bolum": "İKİNCİ BÖLÜM - Yabancı Dil Öğretimi ve Denetim",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yabancı dil öğretiminin ve yabancı dilde öğretimin amacı",
+   "tam_metin": "(1) Yabancı dil öğretiminin amacı, öğrenciye aldığı yabancı dilin temel kurallarını öğretmeyi, yabancı dil kelime haznelerini geliştirmeyi, yabancı dilde okuduğunu ve duyduğunu anlayabilmeyi ve kendisini sözlü veya yazılı olarak ifade edebilmeyi; yabancı dilde öğretimin amacı ise önlisans, lisans ve lisansüstü diploma programı mezunlarının alanlarına ilişkin yabancı dil yeterliliklerini kazanmalarını sağlamaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yabancı dil öğretiminin amacı, öğrenciye aldığı yabancı dilin temel kurallarını öğretmeyi, yabancı dil kelime haznelerini geliştirmeyi, yabancı dilde okuduğunu ve duyduğunu anlayabilmeyi ve kendisini sözlü veya yazılı olarak ifade edebilmeyi; yabancı dilde öğretimin amacı ise önlisans, lisans ve lisansüstü diploma programı mezunlarının alanlarına ilişkin yabancı dil yeterliliklerini kazanmalarını sağlamaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m6",
+   "bolum": "İKİNCİ BÖLÜM - Yabancı Dil Öğretimi ve Denetim",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yabancı dil yeterlilik ve seviye tespit sınavları",
+   "tam_metin": "(1) Öğretim dili kısmen veya tamamen yabancı dilde olan yükseköğretim programına ilk defa kayıt yaptıran öğrenciler, kayıt yaptırdığı öğretim yılının başında, yükseköğretim kurumları tarafından düzenlenen yabancı dil seviye tespit ve/veya yeterlilik sınavına tabi tutulurlar. Yükseköğretim kurumları, senato kararı ile yabancı dil seviye tespit sınavı ile yeterlilik sınavını tek bir sınav veya ayrı ayrı sınavlar halinde uygulayabilir.\n(2) Yabancı dil yeterlilik ve/veya seviye tespit sınavından alınan puana göre öğrencinin yabancı dil hazırlık sınıfından muaf olup olmadığı ile yabancı dil hazırlık sınıfında hangi seviyeden öğrenim göreceği belirlenir.\n(3) Aşağıdaki öğrenciler yabancı dil seviye tespit ve yeterlilik sınavından muaftır:\na) En az son üç yılında, öğretim dili olarak belirlenen yabancı dilin anadili olarak konuşulduğu bir ülkede o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında eğitim görüp ortaöğrenimini bu kurumlarda tamamlayanlar.\nb) Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarında yükseköğretim kurumu senatosunun belirlediği puanla başarılı olanlar.\n(4) Üçüncü fıkranın (b) bendi kapsamına giren sınavlarda alınan puanın değerlendirmeye alınabilmesi için, sınavı yapan ilgili kurumlar tarafından belirlenen sınav geçerlilik süresi esas alınır. Sınavın geçerlilik süresinin belli olmaması halinde bu süre Yükseköğretim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim dili kısmen veya tamamen yabancı dilde olan yükseköğretim programına ilk defa kayıt yaptıran öğrenciler, kayıt yaptırdığı öğretim yılının başında, yükseköğretim kurumları tarafından düzenlenen yabancı dil seviye tespit ve/veya yeterlilik sınavına tabi tutulurlar. Yükseköğretim kurumları, senato kararı ile yabancı dil seviye tespit sınavı ile yeterlilik sınavını tek bir sınav veya ayrı ayrı sınavlar halinde uygulayabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yabancı dil yeterlilik ve/veya seviye tespit sınavından alınan puana göre öğrencinin yabancı dil hazırlık sınıfından muaf olup olmadığı ile yabancı dil hazırlık sınıfında hangi seviyeden öğrenim göreceği belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aşağıdaki öğrenciler yabancı dil seviye tespit ve yeterlilik sınavından muaftır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "En az son üç yılında, öğretim dili olarak belirlenen yabancı dilin anadili olarak konuşulduğu bir ülkede o ülke vatandaşlarının devam ettiği ortaöğretim kurumlarında eğitim görüp ortaöğrenimini bu kurumlarda tamamlayanlar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarında yükseköğretim kurumu senatosunun belirlediği puanla başarılı olanlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üçüncü fıkranın (b) bendi kapsamına giren sınavlarda alınan puanın değerlendirmeye alınabilmesi için, sınavı yapan ilgili kurumlar tarafından belirlenen sınav geçerlilik süresi esas alınır. Sınavın geçerlilik süresinin belli olmaması halinde bu süre Yükseköğretim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m7",
+   "bolum": "İKİNCİ BÖLÜM - Yabancı Dil Öğretimi ve Denetim",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Zorunlu yabancı dil dersleri",
+   "tam_metin": "(1) Öğretim dili Türkçe olan bir yükseköğretim programına ilk defa kayıt yaptıran öğrencilerin, 2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendi gereğince verilmesi zorunlu olan yabancı dil derslerinden muaf olup olmayacağı, yükseköğretim kurumlarının senato kararıyla bu Yönetmeliğin 6 ncı maddesinde belirtilen seviye tespit ve/veya yeterlik sınavı ile tespit edilebileceği gibi, ayrı bir zorunlu yabancı dil muafiyet sınavı uygulayarak da tespit edilebilir. Muafiyet şartlarını yerine getirmeyen öğrenciler bu dersleri almak ve başarmak zorundadırlar.\n(2) Zorunlu yabancı dil dersleri, Türkiye Yükseköğretim Yeterlilikleri Çerçevesinde o düzey için öngörülen yabancı dil bilgi düzeyini karşılayacak şekilde en az iki yarıyıl olarak programlanır.\n(3) Zorunlu yabancı dil derslerinden muaf olan veya bu dersleri almış ve başarılı olmuş öğrenciler için daha sonraki yarıyıllarda seçmeli yabancı dil dersleri açılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğretim dili Türkçe olan bir yükseköğretim programına ilk defa kayıt yaptıran öğrencilerin, 2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendi gereğince verilmesi zorunlu olan yabancı dil derslerinden muaf olup olmayacağı, yükseköğretim kurumlarının senato kararıyla bu Yönetmeliğin 6 ncı maddesinde belirtilen seviye tespit ve/veya yeterlik sınavı ile tespit edilebileceği gibi, ayrı bir zorunlu yabancı dil muafiyet sınavı uygulayarak da tespit edilebilir. Muafiyet şartlarını yerine getirmeyen öğrenciler bu dersleri almak ve başarmak zorundadırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Zorunlu yabancı dil dersleri, Türkiye Yükseköğretim Yeterlilikleri Çerçevesinde o düzey için öngörülen yabancı dil bilgi düzeyini karşılayacak şekilde en az iki yarıyıl olarak programlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Zorunlu yabancı dil derslerinden muaf olan veya bu dersleri almış ve başarılı olmuş öğrenciler için daha sonraki yarıyıllarda seçmeli yabancı dil dersleri açılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m8",
+   "bolum": "İKİNCİ BÖLÜM - Yabancı Dil Öğretimi ve Denetim",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yabancı dille öğretim ve yabancı dil hazırlık sınıfı",
+   "tam_metin": "(1) Yükseköğretim kurumlarında önlisans, lisans veya lisansüstü programlarda senato kararı ve Yükseköğretim Kurulunun onayı alınarak kısmen veya tamamen yabancı dilde eğitim verilebilir. Bu programlarda zorunlu hazırlık sınıfı açılır. Hazırlık sınıfı, yükseköğretim kurumları arasında düzenlenen protokole istinaden, Yükseköğretim Kurulunun onayı ile kabul edilen bir başka yükseköğretim kurumunda da açılabilir.\n(2) Öğretim dili tamamen Türkçe olan programlarda, meslekî yabancı dil dersleri verilebilir. Bu programlarda zorunlu yabancı dil hazırlık sınıfı açılamaz ancak yükseköğretim kurumunun senato kararı ile isteğe bağlı yabancı dil hazırlık sınıfı açılabilir.\n(3) Yükseköğretim kurumları senatoları, hazırlık sınıfı veya başka yollarla yabancı dil yeterliliğinin kazandırılması ve yabancı dil bilgi düzeyinin ölçülmesine ilişkin düzenlemeleri belirler.\n(4) Kısmen veya tamamen yabancı dilde eğitim veren programlarda;\na) Hazırlık sınıfı uygulanması zorunludur.\nb) Yabancı dil yeterlilik ve/veya seviye tespit sınavında başarılı olanlar ile sınavdan muaf olanlar hariç olmak üzere önlisans, lisans veya lisansüstü programlara kayıt yaptırmış olan öğrenciler yabancı dil hazırlık sınıfına devam etmekle yükümlüdürler. Ancak kendi imkânları ile yabancı dil öğrenmek isteyen öğrencilerden, yükseköğretim kurumunun belirlediği sınavlardan başarılı olmak şartıyla ilgili yönetim kurulunun kararı ile devam mecburiyeti aranmayabilir.\nc) Hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir.\n(5) Bir programda yabancı dille eğitim verilebilmesi veya hazırlık sınıfı açılabilmesi için;\na) En fazla otuz öğrencinin öğrenim görebileceği yabancı dil hazırlık sınıfı dersliklerinin yeterli düzeyde işitsel veya işitsel ve görsel araç ve gereçlerle donatılmış olması,\nb) Yabancı dil öğretimi için gerekli olan ders araçlarının yeterli miktarda mevcut olması,\nc) Kısmen yabancı dilde eğitim veren programlar için yedinci fıkradaki şartları taşıyan;\n1) Lisansüstü programlarda, Yükseköğretim Kurulunun lisansüstü eğitim verilebilmesi için aradığı, alanında asgarî öğretim üyesi sayısı kadar öğretim üyesinin yükseköğretim kurumuna,\n2) Bölüm olarak öğrenci alan lisans programlarında, her bir program için alanında en az üçü öğretim üyesi olmak üzere kadrolu dört öğretim elemanının; fakülte olarak öğrenci alan lisans programlarında ise Yükseköğretim Kurulu tarafından belirlenen sayıda öğretim üyesi ve öğretim elemanının talep edilen fakülteye,\n3) Önlisans programlarında ise her bir program için en az biri lisansüstü dereceye sahip alanında en az üç öğretim elemanının talep edilen programa, 2547 sayılı Kanun ve ilgili mevzuat hükümlerine göre atamasının yapılmış olması,\nç) Tamamen yabancı dilde eğitim veren programlar için yedinci fıkradaki şartları taşıyan;\n1) Bölüm veya programa ilk defa öğrenci alımında Yükseköğretim Kurulu tarafından aranan alanında kadrolu asgarî öğretim üyesinin/elemanının tamamının,\n2) Eğitime başladıktan sonra öğretim dili değiştirilmek istenen programlarda ise bölüm kadrosundaki öğretim üyelerinin/elemanlarının tamamının, 2547 sayılı Kanun ve ilgili mevzuat hükümlerine göre atamasının yapılmış olması, gerekir.\n(6) Zorunlu ve isteğe bağlı hazırlık sınıfı açılabilmesi için her 30 öğrenci için ilgili dilde en az bir yabancı dil okutmanının 2547 sayılı Kanun ve ilgili mevzuat hükümlerine göre atamasının yapılmış olması gerekir.\n(7) Yükseköğretim kurumlarında yabancı dille verilen derslerin bu dile hâkim olan öğretim elemanları tarafından ve bu dille verilmesi sağlanır. Bu programlarda ancak aşağıdaki şartlardan birini taşıyan öğretim elemanları yabancı dilde ders verebilirler:\na) Türkçe dışındaki öğretim dilinin, öğretim elemanının anadili olması.\nb) Öğretim elemanının lisans veya doktora öğreniminin tamamını öğretimin verileceği dilin anadil olarak konuşulduğu ülkede bu dille verildiği bir programda tamamlamış olması.\nc) Öğretimin verileceği dilin resmî dil olarak kabul edildiği bir ülkedeki, Yükseköğretim Kurulu tarafından tanınan ve ülkenin resmî dilinde eğitim veren yükseköğretim kurumlarının birinde toplamda en az bir yıl (iki yarıyıl) öğretim elemanı olarak çalışmış ve ders vermiş olması, bu durumu ilgili yükseköğretim kurumundan resmî olarak belgelendirmiş olması ve ilgili yükseköğretim kurumundan ayrılmasının üzerinden en fazla iki yıl geçmiş olması.\nç) Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından yüz tam puan üzerinden asgarî (Değişik ibare:RG- 18/5/2021-31485) seksen beş puanla başarılı olması. (Çalışılan yükseköğretim kurumundan ayrılan ve iki yıldan fazla öğretim elemanlığına ara verenlerin başka bir yükseköğretim kurumuna öğretim elemanı olarak geçişinde de söz konusu merkezi yabancı dil sınav puanlarına ilişkin belgeleri ilgili merkezi sınavın geçerlilik süresine göre yeniden ibraz etmeleri gerekir.)\n(8) Yükseköğretim kurumları, öğretim elemanlarının yabancı dilde ders verebilmesine ilişkin yetkinliğini ölçmek ve karar vermek için yedinci fıkranın (ç) bendinde yer alan asgarî puanların üzerinde puan belirleyebilir ve deneme dersi de dâhil ilave şartlar getirebilir.\n(9) Yabancı dil hazırlık sınıfında yarıyıllık ve yıllık ders kredileri, Türkiye Yükseköğretim Yeterlilikleri Çerçevesinde öğrencinin hazırlık sınıfına başlangıçtaki yabancı dil düzeyi de dikkate alınarak yükseköğretim kurumunun yetkili kurulları tarafından belirlenir. Hazırlık sınıfında geçirilen süre, öğrencinin önlisans, lisans veya lisansüstü öğrenim programında görmekle yükümlü olduğu derslere ilişkin kredi saatleri bakımından dikkate alınmaz.\n(10) 6 ncı madde hükümlerine göre yabancı dil yeterlilik ve/veya seviye tespit sınavından başarılı olanlar ve sınavdan muaf olanlar ile yabancı dil hazırlık sınıfına devam edip yarıyıl veya yıl sonunda yapılan yabancı dil sınavında başarılı olan öğrenciler, yabancı dille verilen önlisans, lisans veya lisansüstü öğretim programına devam etmeye hak kazanır.\n(11) Hazırlık sınıfının ikinci yarıyılı sonunda yapılan yabancı dil sınavında başarılı olamayan öğrenci, ilave bir veya iki yarıyıl daha hazırlık sınıfına devam ederek ya da yabancı dil bilgisini kendi imkanlarıyla geliştirerek yarıyıl veya yıl sonunda yapılan yabancı dil sınavında başarılı olduğu veya Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarında üniversite senatosunun belirlediği düzeyde puana sahip olduğunu belgelediği takdirde, girmeye hak kazandığı yabancı dille verilen önlisans, lisans veya lisansüstü öğretim programına devam edebilir.\n(12) Öğretim dili Türkçe olmakla birlikte, programında meslekî yabancı dil derslerine yer verilenler de dâhil olmak üzere önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler. Ancak bu öğrencilerden 7 nci maddenin birinci fıkrası kapsamındaki sınavlardan başarılı olamayanlar 2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendi gereğince verilmesi zorunlu olan yabancı dil derslerine devam ederler. Öğretim dili Türkçe olan programlarda meslekî yabancı dil dersleri önlisans, lisans ve lisansüstü eğitimleri sırasında öğrencilerin yabancı dil düzeyi dikkate alınarak verilir.\n(13) 2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendi gereğince görmekle yükümlü olduğu yabancı dil dersinde, öğrenciye Türkiye’de görmüş bulunduğu orta öğretimde öğretilenin dışında başka bir yabancı dil, ancak isteğine bağlı olarak öğretilebilir.\n(14) Derslerin sadece belirli bir yabancı dille verildiği programlarda, sınavların bu yabancı dille yapılması, ödev ve tezlerin bu yabancı dille yazılması zorunludur.\n(15) Kısmen yabancı dilde eğitim veya yabancı dilde eğitim veren önlisans, lisans ve lisansüstü programına kayıt yaptıran ve yabancı dil hazırlık sınıfına devam etmesine rağmen hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir. Hazırlık sınıfında başarısız olarak programdan ilişiği kesilen önlisans ve lisans öğrencileri kendi yükseköğretim kurumlarında öğretim dili Türkçe olan eşdeğer bir programa kayıt yaptırabilirler. Ancak bu öğrenciler talep etmeleri durumunda Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından bir defaya mahsus olmak üzere kayıt yaptırdığı yıl itibarıyla, öğrencinin üniversiteye giriş puanının, yerleştirileceği programa kayıt yaptırmak için aranan taban puanından düşük olmaması şartıyla öğretim dili Türkçe olan programlardan birine merkezî olarak yerleştirilebilirler.\n(16) Bu Yönetmelik hükümleri, yabancı dille yapılan önlisans, lisans veya lisansüstü öğretim programına yatay veya dikey geçişle kayıt yaptıran öğrenciler hakkında da uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumlarında önlisans, lisans veya lisansüstü programlarda senato kararı ve Yükseköğretim Kurulunun onayı alınarak kısmen veya tamamen yabancı dilde eğitim verilebilir. Bu programlarda zorunlu hazırlık sınıfı açılır. Hazırlık sınıfı, yükseköğretim kurumları arasında düzenlenen protokole istinaden, Yükseköğretim Kurulunun onayı ile kabul edilen bir başka yükseköğretim kurumunda da açılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğretim dili tamamen Türkçe olan programlarda, meslekî yabancı dil dersleri verilebilir. Bu programlarda zorunlu yabancı dil hazırlık sınıfı açılamaz ancak yükseköğretim kurumunun senato kararı ile isteğe bağlı yabancı dil hazırlık sınıfı açılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yükseköğretim kurumları senatoları, hazırlık sınıfı veya başka yollarla yabancı dil yeterliliğinin kazandırılması ve yabancı dil bilgi düzeyinin ölçülmesine ilişkin düzenlemeleri belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kısmen veya tamamen yabancı dilde eğitim veren programlarda;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hazırlık sınıfı uygulanması zorunludur."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yabancı dil yeterlilik ve/veya seviye tespit sınavında başarılı olanlar ile sınavdan muaf olanlar hariç olmak üzere önlisans, lisans veya lisansüstü programlara kayıt yaptırmış olan öğrenciler yabancı dil hazırlık sınıfına devam etmekle yükümlüdürler. Ancak kendi imkânları ile yabancı dil öğrenmek isteyen öğrencilerden, yükseköğretim kurumunun belirlediği sınavlardan başarılı olmak şartıyla ilgili yönetim kurulunun kararı ile devam mecburiyeti aranmayabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bir programda yabancı dille eğitim verilebilmesi veya hazırlık sınıfı açılabilmesi için;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "En fazla otuz öğrencinin öğrenim görebileceği yabancı dil hazırlık sınıfı dersliklerinin yeterli düzeyde işitsel veya işitsel ve görsel araç ve gereçlerle donatılmış olması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yabancı dil öğretimi için gerekli olan ders araçlarının yeterli miktarda mevcut olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kısmen yabancı dilde eğitim veren programlar için yedinci fıkradaki şartları taşıyan;",
+       "alt_bentler": [
+        "Lisansüstü programlarda, Yükseköğretim Kurulunun lisansüstü eğitim verilebilmesi için aradığı, alanında asgarî öğretim üyesi sayısı kadar öğretim üyesinin yükseköğretim kurumuna,",
+        "Bölüm olarak öğrenci alan lisans programlarında, her bir program için alanında en az üçü öğretim üyesi olmak üzere kadrolu dört öğretim elemanının; fakülte olarak öğrenci alan lisans programlarında ise Yükseköğretim Kurulu tarafından belirlenen sayıda öğretim üyesi ve öğretim elemanının talep edilen fakülteye,",
+        "Önlisans programlarında ise her bir program için en az biri lisansüstü dereceye sahip alanında en az üç öğretim elemanının talep edilen programa, 2547 sayılı Kanun ve ilgili mevzuat hükümlerine göre atamasının yapılmış olması,"
+       ]
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Tamamen yabancı dilde eğitim veren programlar için yedinci fıkradaki şartları taşıyan;",
+       "alt_bentler": [
+        "Bölüm veya programa ilk defa öğrenci alımında Yükseköğretim Kurulu tarafından aranan alanında kadrolu asgarî öğretim üyesinin/elemanının tamamının,",
+        "Eğitime başladıktan sonra öğretim dili değiştirilmek istenen programlarda ise bölüm kadrosundaki öğretim üyelerinin/elemanlarının tamamının, 2547 sayılı Kanun ve ilgili mevzuat hükümlerine göre atamasının yapılmış olması, gerekir."
+       ]
+      }
+     ]
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Zorunlu ve isteğe bağlı hazırlık sınıfı açılabilmesi için her 30 öğrenci için ilgili dilde en az bir yabancı dil okutmanının 2547 sayılı Kanun ve ilgili mevzuat hükümlerine göre atamasının yapılmış olması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Yükseköğretim kurumlarında yabancı dille verilen derslerin bu dile hâkim olan öğretim elemanları tarafından ve bu dille verilmesi sağlanır. Bu programlarda ancak aşağıdaki şartlardan birini taşıyan öğretim elemanları yabancı dilde ders verebilirler:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Türkçe dışındaki öğretim dilinin, öğretim elemanının anadili olması."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğretim elemanının lisans veya doktora öğreniminin tamamını öğretimin verileceği dilin anadil olarak konuşulduğu ülkede bu dille verildiği bir programda tamamlamış olması."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğretimin verileceği dilin resmî dil olarak kabul edildiği bir ülkedeki, Yükseköğretim Kurulu tarafından tanınan ve ülkenin resmî dilinde eğitim veren yükseköğretim kurumlarının birinde toplamda en az bir yıl (iki yarıyıl) öğretim elemanı olarak çalışmış ve ders vermiş olması, bu durumu ilgili yükseköğretim kurumundan resmî olarak belgelendirmiş olması ve ilgili yükseköğretim kurumundan ayrılmasının üzerinden en fazla iki yıl geçmiş olması."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yükseköğretim Kurulu tarafından kabul edilen merkezî yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarından yüz tam puan üzerinden asgarî (Değişik ibare:RG- 18/5/2021-31485) seksen beş puanla başarılı olması. (Çalışılan yükseköğretim kurumundan ayrılan ve iki yıldan fazla öğretim elemanlığına ara verenlerin başka bir yükseköğretim kurumuna öğretim elemanı olarak geçişinde de söz konusu merkezi yabancı dil sınav puanlarına ilişkin belgeleri ilgili merkezi sınavın geçerlilik süresine göre yeniden ibraz etmeleri gerekir.)"
+      }
+     ]
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yükseköğretim kurumları, öğretim elemanlarının yabancı dilde ders verebilmesine ilişkin yetkinliğini ölçmek ve karar vermek için yedinci fıkranın (ç) bendinde yer alan asgarî puanların üzerinde puan belirleyebilir ve deneme dersi de dâhil ilave şartlar getirebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Yabancı dil hazırlık sınıfında yarıyıllık ve yıllık ders kredileri, Türkiye Yükseköğretim Yeterlilikleri Çerçevesinde öğrencinin hazırlık sınıfına başlangıçtaki yabancı dil düzeyi de dikkate alınarak yükseköğretim kurumunun yetkili kurulları tarafından belirlenir. Hazırlık sınıfında geçirilen süre, öğrencinin önlisans, lisans veya lisansüstü öğrenim programında görmekle yükümlü olduğu derslere ilişkin kredi saatleri bakımından dikkate alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "6 ncı madde hükümlerine göre yabancı dil yeterlilik ve/veya seviye tespit sınavından başarılı olanlar ve sınavdan muaf olanlar ile yabancı dil hazırlık sınıfına devam edip yarıyıl veya yıl sonunda yapılan yabancı dil sınavında başarılı olan öğrenciler, yabancı dille verilen önlisans, lisans veya lisansüstü öğretim programına devam etmeye hak kazanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Hazırlık sınıfının ikinci yarıyılı sonunda yapılan yabancı dil sınavında başarılı olamayan öğrenci, ilave bir veya iki yarıyıl daha hazırlık sınıfına devam ederek ya da yabancı dil bilgisini kendi imkanlarıyla geliştirerek yarıyıl veya yıl sonunda yapılan yabancı dil sınavında başarılı olduğu veya Yükseköğretim Kurulu tarafından kabul edilen merkezi yabancı dil sınavları ile eşdeğerliği kabul edilen uluslararası yabancı dil sınavlarında üniversite senatosunun belirlediği düzeyde puana sahip olduğunu belgelediği takdirde, girmeye hak kazandığı yabancı dille verilen önlisans, lisans veya lisansüstü öğretim programına devam edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Öğretim dili Türkçe olmakla birlikte, programında meslekî yabancı dil derslerine yer verilenler de dâhil olmak üzere önlisans, lisans veya lisansüstü programlara devam eden öğrenciler, isteğe bağlı hazırlık sınıfında, ikinci yarıyıl sonunda yapılan yabancı dil sınavında başarılı olamasalar bile, önlisans, lisans veya lisansüstü programlara devam edebilirler. Ancak bu öğrencilerden 7 nci maddenin birinci fıkrası kapsamındaki sınavlardan başarılı olamayanlar 2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendi gereğince verilmesi zorunlu olan yabancı dil derslerine devam ederler. Öğretim dili Türkçe olan programlarda meslekî yabancı dil dersleri önlisans, lisans ve lisansüstü eğitimleri sırasında öğrencilerin yabancı dil düzeyi dikkate alınarak verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "2547 sayılı Kanunun 5 inci maddesinin birinci fıkrasının (ı) bendi gereğince görmekle yükümlü olduğu yabancı dil dersinde, öğrenciye Türkiye’de görmüş bulunduğu orta öğretimde öğretilenin dışında başka bir yabancı dil, ancak isteğine bağlı olarak öğretilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Derslerin sadece belirli bir yabancı dille verildiği programlarda, sınavların bu yabancı dille yapılması, ödev ve tezlerin bu yabancı dille yazılması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Kısmen yabancı dilde eğitim veya yabancı dilde eğitim veren önlisans, lisans ve lisansüstü programına kayıt yaptıran ve yabancı dil hazırlık sınıfına devam etmesine rağmen hazırlık sınıfını iki yıl içinde başarı ile tamamlayamayan öğrencilerin programdan ilişiği kesilir. Hazırlık sınıfında başarısız olarak programdan ilişiği kesilen önlisans ve lisans öğrencileri kendi yükseköğretim kurumlarında öğretim dili Türkçe olan eşdeğer bir programa kayıt yaptırabilirler. Ancak bu öğrenciler talep etmeleri durumunda Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı tarafından bir defaya mahsus olmak üzere kayıt yaptırdığı yıl itibarıyla, öğrencinin üniversiteye giriş puanının, yerleştirileceği programa kayıt yaptırmak için aranan taban puanından düşük olmaması şartıyla öğretim dili Türkçe olan programlardan birine merkezî olarak yerleştirilebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Bu Yönetmelik hükümleri, yabancı dille yapılan önlisans, lisans veya lisansüstü öğretim programına yatay veya dikey geçişle kayıt yaptıran öğrenciler hakkında da uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m9",
+   "bolum": "İKİNCİ BÖLÜM - Yabancı Dil Öğretimi ve Denetim",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yabancı dille yapılan öğretimin denetlenmesi",
+   "tam_metin": "(1) Yabancı dille yapılan öğretimin kalitesi Yükseköğretim Kurulu tarafından denetlenir. Yapılan bu denetim sonucuna göre Yükseköğretim Kurulunun kararı ile önlisans, lisans veya lisansüstü programın yabancı dille okutulması izni geri alınabilir.\n(2) Bir önlisans, lisans veya lisansüstü programın yabancı dille okutulmasına dair iznin geri alınması halinde, daha önce bu programa kayıt yaptırmış olan öğrenciler, bu programı Türkçe olarak görmeye devam edebilecekleri gibi talepleri üzerine Ölçme, Seçme ve Yerleştirme Merkezi tarafından başka bir üniversitede öğretim dili aynı olan eşdeğer bir programa, eşdeğer programın bulunmaması halinde yakın programlardan birine yerleştirilir. Ancak bunun için kayıt yaptırdığı yıl itibarıyla öğrencinin üniversiteye giriş puanının, yerleştirileceği programa kayıt yaptırmak için aranan taban puandan düşük olmaması gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yabancı dille yapılan öğretimin kalitesi Yükseköğretim Kurulu tarafından denetlenir. Yapılan bu denetim sonucuna göre Yükseköğretim Kurulunun kararı ile önlisans, lisans veya lisansüstü programın yabancı dille okutulması izni geri alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir önlisans, lisans veya lisansüstü programın yabancı dille okutulmasına dair iznin geri alınması halinde, daha önce bu programa kayıt yaptırmış olan öğrenciler, bu programı Türkçe olarak görmeye devam edebilecekleri gibi talepleri üzerine Ölçme, Seçme ve Yerleştirme Merkezi tarafından başka bir üniversitede öğretim dili aynı olan eşdeğer bir programa, eşdeğer programın bulunmaması halinde yakın programlardan birine yerleştirilir. Ancak bunun için kayıt yaptırdığı yıl itibarıyla öğrencinin üniversiteye giriş puanının, yerleştirileceği programa kayıt yaptırmak için aranan taban puandan düşük olmaması gerekir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 4/12/2008 tarihli ve 27074 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4/12/2008 tarihli ve 27074 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmelik yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_gm1",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Geçiş hükmü",
+   "tam_metin": "(1) Bu Yönetmeliğin yayımından önce;\na) Türkiye’deki bir üniversitede derslerin sadece yabancı bir dilde verildiği lisans, yüksek lisans veya doktora programında öğrenimini tamamlamış olması nedeniyle bu Yönetmeliğin yürürlük tarihinden önce yükseköğretim kurumlarında bu yabancı dilde ders veren öğretim elemanları, sadece halen kadrosunun bulunduğu yükseköğretim kurumunda yabancı dilde ders vermeye devam edebilir.\nb) Yükseköğretim kurumlarında merkezi yabancı dil sınavında ilgili dilde 80 ve üzerinde puana sahip olması nedeniyle yabancı dilde ders veren öğretim elemanları, kadrosunun bulunduğu yükseköğretim kurumundan başka bir yükseköğretim kurumuna geçmesi halinde yabancı dilde ders vermeye devam edebilir.\nc) Yükseköğretim kurumları yabancı dilde eğitim veren programlarındaki öğretim elemanı kadrosunu, 8 inci maddede yer alan asgari şartlara uygun olarak 2017-2018 eğitim öğretim dönemi başına kadar sağlaması gerekmektedir. Bu şartların sağlanamaması halinde, yükseköğretim kurumlarının yetkili kurullarının teklifi üzerine programların öğretim dilinin Türkçe’ye çevrilmesine Yükseköğretim Kurulu karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin yayımından önce;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Türkiye’deki bir üniversitede derslerin sadece yabancı bir dilde verildiği lisans, yüksek lisans veya doktora programında öğrenimini tamamlamış olması nedeniyle bu Yönetmeliğin yürürlük tarihinden önce yükseköğretim kurumlarında bu yabancı dilde ders veren öğretim elemanları, sadece halen kadrosunun bulunduğu yükseköğretim kurumunda yabancı dilde ders vermeye devam edebilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yükseköğretim kurumlarında merkezi yabancı dil sınavında ilgili dilde 80 ve üzerinde puana sahip olması nedeniyle yabancı dilde ders veren öğretim elemanları, kadrosunun bulunduğu yükseköğretim kurumundan başka bir yükseköğretim kurumuna geçmesi halinde yabancı dilde ders vermeye devam edebilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yükseköğretim kurumları yabancı dilde eğitim veren programlarındaki öğretim elemanı kadrosunu, 8 inci maddede yer alan asgari şartlara uygun olarak 2017-2018 eğitim öğretim dönemi başına kadar sağlaması gerekmektedir. Bu şartların sağlanamaması halinde, yükseköğretim kurumlarının yetkili kurullarının teklifi üzerine programların öğretim dilinin Türkçe’ye çevrilmesine Yükseköğretim Kurulu karar verir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_gm2",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "Yabancı dil sınavına ilişkin geçiş hükmü",
+   "tam_metin": "(1) (Ek:RG-18/5/2021-31485) Yükseköğretim kurumlarının yabancı dilde eğitim veren programlarındaki öğretim elemanı kadrosunun, 8 inci maddenin yedinci fıkrasının (ç) bendinde yer alan yabancı dil asgari başarı şartını (Değişik ibare:RG-14/3/2024-32489) 2024-2025 (Değişik ibare:RG-15/11/2021-31660) eğitim ve öğretim yılı bahar dönemi başına kadar sağlaması gerekir. Bu şartın sağlanamaması halinde, söz konusu programlara yeni kontenjan verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:RG-18/5/2021-31485) Yükseköğretim kurumlarının yabancı dilde eğitim veren programlarındaki öğretim elemanı kadrosunun, 8 inci maddenin yedinci fıkrasının (ç) bendinde yer alan yabancı dil asgari başarı şartını (Değişik ibare:RG-14/3/2024-32489) 2024-2025 (Değişik ibare:RG-15/11/2021-31660) eğitim ve öğretim yılı bahar dönemi başına kadar sağlaması gerekir. Bu şartın sağlanamaması halinde, söz konusu programlara yeni kontenjan verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_yabanci_dil_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

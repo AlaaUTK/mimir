@@ -1,0 +1,356 @@
+{
+ "mevzuat_id": "mevzuat:merkez_gorsel_isitsel_sistemler_yonetmeligi",
+ "ad": "ODTÜ Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi Yönetmeliği",
+ "kisa_ad": "Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_gorsel_isitsel_sistemler_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "1993-02-06",
+ "kaynak_dosya": "013 GÖRSEL-İŞİTSEL SİSTEMLER ARAŞTIRMA VE UYGULAMA MERKEZİ YÖNETMELİĞİ (RG 06.02.1993).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Kuruluş",
+   "tam_metin": "(1) Bu yönetmelikle 2547 sayılı Kanunun 2880 sayılı Kanunla değişik 3/j maddesindeki tanıma dayanılarak “Orta Doğu Teknik Üniversitesi Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi” (ODTÜ GİSAM) kurulmuştur. Bu yönetmelikte Orta Doğu Teknik Üniversite “ODTÜ”, Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi “Merkez” olarak anılacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönetmelikle 2547 sayılı Kanunun 2880 sayılı Kanunla değişik 3/j maddesindeki tanıma dayanılarak “Orta Doğu Teknik Üniversitesi Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi” (ODTÜ GİSAM) kurulmuştur. Bu yönetmelikte Orta Doğu Teknik Üniversite “ODTÜ”, Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi “Merkez” olarak anılacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Merkezin amacı:\na) Merkez, görsel-işitsel programların planlanması, geliştirilmesi, üretilmesi ve çoğaltılmasını gerçekleştirmek amacıyla, video, film, bilgisayar ve bunları tamamlayan fotoğraf, grafik, slayt, compact disk, ses bandı gibi araçlar yardımıyla üniversitenin eğitsel ve kültürel ağırlıklı çalışmalarını desteklemek ve üniversite dışına hizmet vermek,\nb) Görsel-İşitsel sistemler konusundaki çağdaş gelişmeleri izlemek ve gerekli bilgiyi ülkemize aktarmak,\nc) Aynı konuda özgün bilimsel araştırma ortamı oluşturarak yaratıcılığı özendirmek ve üretim yapmak,\nd) Konu ile ilgili bilimsel araştırma ve uygulama yapmak ve yaptırmak,\ne) Görsel-İşitsel materyali barındıran bir ortam (mediatek) oluşturmak ve gerekli hizmetleri vermek,\nf) Sürekli Eğitim Merkezi (SEM) ile amacına uygun konularda işbirliği yaparak profesyonel sertifikalı eğitim programları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amacı:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkez, görsel-işitsel programların planlanması, geliştirilmesi, üretilmesi ve çoğaltılmasını gerçekleştirmek amacıyla, video, film, bilgisayar ve bunları tamamlayan fotoğraf, grafik, slayt, compact disk, ses bandı gibi araçlar yardımıyla üniversitenin eğitsel ve kültürel ağırlıklı çalışmalarını desteklemek ve üniversite dışına hizmet vermek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Görsel-İşitsel sistemler konusundaki çağdaş gelişmeleri izlemek ve gerekli bilgiyi ülkemize aktarmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Aynı konuda özgün bilimsel araştırma ortamı oluşturarak yaratıcılığı özendirmek ve üretim yapmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Konu ile ilgili bilimsel araştırma ve uygulama yapmak ve yaptırmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Görsel-İşitsel materyali barındıran bir ortam (mediatek) oluşturmak ve gerekli hizmetleri vermek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Sürekli Eğitim Merkezi (SEM) ile amacına uygun konularda işbirliği yaparak profesyonel sertifikalı eğitim programları düzenlemektir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Çalışma Alanı",
+   "tam_metin": "(1) Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yürütür.\na) Araştırma, inceleme, geliştirme ve uygulama projesi yapmak, yaptırmak, bu konulardaki çalışmalara katılmak ve çalışmaları desteklemek,\nb) ODTÜ’de yapılan yüksek lisans, doktora tez çalışmaları ve diğer bilimsel araştırmalarda araştırmacıların merkezin olanaklarından yararlanmasını sağlamak,\nc) Ulusal ve uluslararası düzeyde sertifikaya yönelik kurslar düzenlemek,\nd) Ulusal ve uluslararası kuruluşlarla işbirliği yapmak,\ne) Bilimsel ve teknik çalışmalar çerçevesinde kongre, konferans ve bilimsel toplantıları düzenlemek ve yayın yapmak,\nf) Üniversitenin görsel-işitsel ağırlıklı tanıtım programlarını üretmek,\ng) Uydu yayınlar için program yapmak,\nh) Üniversitede kapalı devre televizyon sistemi kurmak,\ni) Üniversitede verilecek diğer görevleri yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez amacı doğrultusunda aşağıdaki alanlarda çalışmalar yürütür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırma, inceleme, geliştirme ve uygulama projesi yapmak, yaptırmak, bu konulardaki çalışmalara katılmak ve çalışmaları desteklemek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "ODTÜ’de yapılan yüksek lisans, doktora tez çalışmaları ve diğer bilimsel araştırmalarda araştırmacıların merkezin olanaklarından yararlanmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ulusal ve uluslararası düzeyde sertifikaya yönelik kurslar düzenlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ulusal ve uluslararası kuruluşlarla işbirliği yapmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bilimsel ve teknik çalışmalar çerçevesinde kongre, konferans ve bilimsel toplantıları düzenlemek ve yayın yapmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversitenin görsel-işitsel ağırlıklı tanıtım programlarını üretmek,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Uydu yayınlar için program yapmak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Üniversitede kapalı devre televizyon sistemi kurmak,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Üniversitede verilecek diğer görevleri yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Örgütlenme ve Yönetim",
+   "tam_metin": "(1) ODTÜ Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi’nin organları şunlardır:\na) Başkan\nb) Yönetim Kurulu\nc) Danışma Kurulu\nd) Merkez Birimleri ve Proje Grupları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ Görsel-İşitsel Sistemler Araştırma ve Uygulama Merkezi’nin organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başkan"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Merkez Birimleri ve Proje Grupları"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başkan",
+   "tam_metin": "(1) Başkan ODTÜ içinden veya dışından görsel-işitsel sistemler konusunda araştırma ve eğitim deneyimi bulunan öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir. Süresi biten Başkan yeniden görevlendirilebilir.\n(2) Başkan, Yönetim Kurulu üyeleri arasından en çok iki öğretim üyesi Başkan Yardımcısı seçer.\n(3) Başkan görevi başında olmadığı zaman yardımcılardan birini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir başkan görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başkan ODTÜ içinden veya dışından görsel-işitsel sistemler konusunda araştırma ve eğitim deneyimi bulunan öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir. Süresi biten Başkan yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başkan, Yönetim Kurulu üyeleri arasından en çok iki öğretim üyesi Başkan Yardımcısı seçer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Başkan görevi başında olmadığı zaman yardımcılardan birini vekil bırakır. Göreve vekalet dört aydan fazla sürerse yeni bir başkan görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Başkanın Görevleri",
+   "tam_metin": "(1) Başkanın görevleri şunlardır:\na) Yönetim ve Danışma Kurullarını toplantıya çeğırmak ve bu kurullara başkanlık etmek,\nb) Merkezin, Merkeze bağlı Merkez birimlerinin, Proje Gruplarının ve idari personelin düzenli ve etkin çalışmasını sağlamak,\nc) Merkezin yıllık çalışma raporunu, bir sonraki yılın çalışma programı taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başkanın görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim ve Danışma Kurullarını toplantıya çeğırmak ve bu kurullara başkanlık etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkezin, Merkeze bağlı Merkez birimlerinin, Proje Gruplarının ve idari personelin düzenli ve etkin çalışmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin yıllık çalışma raporunu, bir sonraki yılın çalışma programı taslağını ve bütçe önerisini hazırlamak ve Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Yönetim Kurulu ve Görevleri",
+   "tam_metin": "(1) (Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Başkan ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan tüm Fakülte Dekanları, Enstitü Müdürleri ve Yabancı Diller Yüksekokulu Müdürü tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.\n(2) (Değişik:RG-26/6/2023-32233) Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.\n(3) Yönetim Kurulu, Başkanın çağrısı üzerine en az ayda bir defa toplanarak aşağıdaki görevleri yürütmekle yükümlüdür.\na) Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,\nb) Proje Gruplarının kuruluş ve çalışma ilkelerini belirleyen yönergeler hazırlamak,\nc) ODTÜ’de Fakülte ve Yüksekokul bölümleri arasında işbirliği gerektiren çalışmaların yürütülmesini sağlamak amacıyla protokoller düzenlemek,\nd) Başkanın hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kuruluna sunmak,\ne) Başkanın ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,\nf) Yurtiçi ve yurtdışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak,\ng) Başkan tarafından hazırlanan bütçe önerisini incelemek ve onaylamak,\nh) Merkezin profesyonel sertifikalı eğitim programlarına katılanlara vereceği sertifika konusundaki ilkeleri belirlemek ve Sürekli Eğitim Merkezi’ne (SEM) Bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:RG-26/6/2023-32233) Yönetim Kurulu; Başkan ve Merkezin faaliyet alanlarıyla ilgili konularda çalışmalarda bulunan tüm Fakülte Dekanları, Enstitü Müdürleri ve Yabancı Diller Yüksekokulu Müdürü tarafından önerilen on beş öğretim elemanı arasından Rektör tarafından görevlendirilen dört üye olmak üzere toplam beş üyeden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:RG-26/6/2023-32233) Yönetim Kurulu üyelerinin görev süresi üç yıldır. Herhangi bir nedenle görevinden ayrılan üyenin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir. Görev süresi biten üye yeniden görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yönetim Kurulu, Başkanın çağrısı üzerine en az ayda bir defa toplanarak aşağıdaki görevleri yürütmekle yükümlüdür.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin çalışmaları ve yönetimi ile ilgili kararları almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Proje Gruplarının kuruluş ve çalışma ilkelerini belirleyen yönergeler hazırlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ODTÜ’de Fakülte ve Yüksekokul bölümleri arasında işbirliği gerektiren çalışmaların yürütülmesini sağlamak amacıyla protokoller düzenlemek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Başkanın hazırlayacağı yıllık çalışma raporunu değerlendirmek ve değerlendirme sonuçlarını rapor halinde Üniversite Yönetim Kuruluna sunmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Başkanın ve Danışma Kurulunun görüş ve önerilerini değerlendirerek bir sonraki yılın çalışma programını hazırlamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yurtiçi ve yurtdışı kuruluşlarla ortaklaşa yürütülecek çalışmaların temel ilkelerini saptamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Başkan tarafından hazırlanan bütçe önerisini incelemek ve onaylamak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Merkezin profesyonel sertifikalı eğitim programlarına katılanlara vereceği sertifika konusundaki ilkeleri belirlemek ve Sürekli Eğitim Merkezi’ne (SEM) Bildirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Danışma Kurulu ve Görevleri",
+   "tam_metin": "(1) Danışma Kurulu, tercihan aşağıdaki kurum ve alanlardan Yönetim Kurulunca önerilen ve Rektör tarafından onaylanan temsilcilerden oluşur.\na) Millim Eğitim Bakanlığından 1 temsilci,\nb) Kültür Bakanlığından 1 temsilci,\nc) Turizm Bakanlığından 1 temsilci,\nd) Dışişleri Bakanlığı Kültür Dairesinden 1 temsilci,\ne) İlgili kuruluşlardan temsilciler (TRT, FRTM gibi),\nf) Yönetim kurulunun önereceği diğer üyeler.\n(2) Danışma Kurulu üyelerinin süresi iki yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, tercihan aşağıdaki kurum ve alanlardan Yönetim Kurulunca önerilen ve Rektör tarafından onaylanan temsilcilerden oluşur.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Millim Eğitim Bakanlığından 1 temsilci,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kültür Bakanlığından 1 temsilci,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Turizm Bakanlığından 1 temsilci,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dışişleri Bakanlığı Kültür Dairesinden 1 temsilci,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İlgili kuruluşlardan temsilciler (TRT, FRTM gibi),"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yönetim kurulunun önereceği diğer üyeler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Danışma Kurulu üyelerinin süresi iki yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda en az bir defa toplanarak Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Merkez Birimleri ve Proje Grupları",
+   "tam_metin": "(1) Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkanın önerisi ve Yönetim Kurulu kararıyla eğitimde yeni teknolojilerin kapsadığı alanlarda araştırma ve uygulama merkez birimleri ve proje grupları kurulabilir. Merkez birimleri ve proje gruplarının kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma ve eğitim çalışmalarını iş bölümü çerçevesinde yürütmek üzere Başkanın önerisi ve Yönetim Kurulu kararıyla eğitimde yeni teknolojilerin kapsadığı alanlarda araştırma ve uygulama merkez birimleri ve proje grupları kurulabilir. Merkez birimleri ve proje gruplarının kuruluş ve çalışmaları Yönetim Kurulunca hazırlanan yönergeler uyarınca yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İta Amiri",
+   "tam_metin": "(1) Merkezin ita amiri Rektördür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin ita amiri Rektördür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_gorsel_isitsel_sistemler_yonetmeligi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliği Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

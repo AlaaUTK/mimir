@@ -1,0 +1,331 @@
+{
+ "mevzuat_id": "mevzuat:web_alani_hazirlama_ve_yonetim_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Web Alanı Hazırlama ve Yönetim Yönergesi",
+ "kisa_ad": "Web Alanı Hazırlama ve Yönetim Yönergesi",
+ "madde_prefix": "web_alani_hazirlama_ve_yonetim_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "075 WEB ALANI HAZIRLAMA VE YÖNETİM YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı; OSTİM Teknik Üniversitesi Bilgi Yönetim Daire Başkanlığı (BYDB) aracılığıyla akademik ve idari birimlere sağlanan Web Alanlarının kullanımına ilişkin kuralları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı; OSTİM Teknik Üniversitesi Bilgi Yönetim Daire Başkanlığı (BYDB) aracılığıyla akademik ve idari birimlere sağlanan Web Alanlarının kullanımına ilişkin kuralları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi tarafından akademik ve idari birimlere sağlanan web alanı ve veri tabanı hizmetleriyle bunların güvenli bir şekilde kullanılması için uyulması gereken kuralları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi tarafından akademik ve idari birimlere sağlanan web alanı ve veri tabanı hizmetleriyle bunların güvenli bir şekilde kullanılması için uyulması gereken kuralları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 2547 sayılı Kanunun 14’üncü maddesine dayanarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 2547 sayılı Kanunun 14’üncü maddesine dayanarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen: a-Birimler : OSTİM Teknik Üniversitesi bünyesindeki akademik ve idari birimleri, b-BYDB : OSTİM Teknik Üniversitesi Bilgi Yönetimi Daire Başkanlığını, c-BYDB Genel Web Alanı Sorumlusu: BYDB kuruluşunda bulunan Üniversitenin Web Sunucusu ve tüm Web Alanlarının teknik tasarımı, bakımı ve idamesinden sorumlu teknik personeli ç-Birim Web Alanı Sorumlusu: OSTİM Teknik Üniversitesi ilgili birimi tarafından görevlendirilen ve BYDB’ye resmi yazı ile bildirilen sorumlu ve yetkili kişiyi, d- Birim Web Alanı : OSTİM Teknik Üniversitesi Web Sunucuları üzerinde her bir birim için ayrılmış olan bölümleri, e- Kurumsal Bilgi Üst Yöneticisi (CIO): OSTİM Teknik Üniversitesi genelinde bilişim ve bilgi yönetimi hususlarına danışmanlık hizmeti sunan Rektör Danışmanını, f- ProQ yazılımı : BYDB fonksiyonel sorumluluk sahaları ile ilişkili arıza, sorun ve ihtiyaç taleplerinin kayıt altına alındığı İnternet tabanlı sistem. g- WEB Alanı Değişiklik Talep Formu: Birim amirliklerince OSTİM Teknik Üniversitesi Ana Web Sayfasında ihtiyaç duyulan içerik değişiklikleri talebini BYDB’ye iletmek üzere kullanılan formu ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen: a-Birimler : OSTİM Teknik Üniversitesi bünyesindeki akademik ve idari birimleri, b-BYDB : OSTİM Teknik Üniversitesi Bilgi Yönetimi Daire Başkanlığını, c-BYDB Genel Web Alanı Sorumlusu: BYDB kuruluşunda bulunan Üniversitenin Web Sunucusu ve tüm Web Alanlarının teknik tasarımı, bakımı ve idamesinden sorumlu teknik personeli ç-Birim Web Alanı Sorumlusu: OSTİM Teknik Üniversitesi ilgili birimi tarafından görevlendirilen ve BYDB’ye resmi yazı ile bildirilen sorumlu ve yetkili kişiyi, d- Birim Web Alanı : OSTİM Teknik Üniversitesi Web Sunucuları üzerinde her bir birim için ayrılmış olan bölümleri, e- Kurumsal Bilgi Üst Yöneticisi (CIO): OSTİM Teknik Üniversitesi genelinde bilişim ve bilgi yönetimi hususlarına danışmanlık hizmeti sunan Rektör Danışmanını, f- ProQ yazılımı : BYDB fonksiyonel sorumluluk sahaları ile ilişkili arıza, sorun ve ihtiyaç taleplerinin kayıt altına alındığı İnternet tabanlı sistem. g- WEB Alanı Değişiklik Talep Formu: Birim amirliklerince OSTİM Teknik Üniversitesi Ana Web Sayfasında ihtiyaç duyulan içerik değişiklikleri talebini BYDB’ye iletmek üzere kullanılan formu ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Birim Web Alanı Sorumlusu",
+   "tam_metin": "(1) Akademik ve idari birimlerdeki web sorumluları, hazırlamakla yükümlü oldukları web alanlarından ve içeriğinden sorumludurlar.\n(2) BYDB’na, ilgili birim tarafından gönderilen resmi yazı doğrultusunda, birimlerin belirtilen web sorumlusuna kullanıcı adı ve şifresiyle web alanlarına erişim yetkisi verilir.\n(3) Birim Web Alanı Sorumluları ile BYDB Genel Web Alanı Sorumlusu arasında doğrudan yatay koordinasyona izin verilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik ve idari birimlerdeki web sorumluları, hazırlamakla yükümlü oldukları web alanlarından ve içeriğinden sorumludurlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "BYDB’na, ilgili birim tarafından gönderilen resmi yazı doğrultusunda, birimlerin belirtilen web sorumlusuna kullanıcı adı ve şifresiyle web alanlarına erişim yetkisi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Birim Web Alanı Sorumluları ile BYDB Genel Web Alanı Sorumlusu arasında doğrudan yatay koordinasyona izin verilmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Birim Amirlikleri",
+   "tam_metin": "(1) Sıralı birim amirlikleri kendi web alanlarının içeriğinin (Türkçe ve İngilizce) oluşturulmasından, takip ve kontrolünden doğrudan sorumludur.\n(2) Birim amirleri kendileri veya görevlendirecekleri bir personel vasıtasıyla periyodik olarak Web Alanlarındaki içerik, eksik ve aksak hususlar olup olmadığını kontrol ve takip ederler, içerik ile ilgili hususları Birim Web Alan Sorumlusu vasıtasıyla, birim erişim yetkisi haricindeki Web Alanları ile ilişkili hususları ise BYDB Genel Web Alan sorumlusuna WEB Alanı Değişiklik Talep Formu kapsamında iletilmek suretiyle çözümlenmesini sağlarlar.\n(3) BYDB Genel Web Alanı Sorumlusu ile birim Web Alanı Sorumluları arasındaki yatay koordinasyon ilgili idari ve akademik birim amirlerince teşvik edilir.\n(4) BYD Bşk. Birim Amiri olarak BYDB Genel Web Alan sorumlusunun amiri olarak gerekli takip ve kontrolü yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sıralı birim amirlikleri kendi web alanlarının içeriğinin (Türkçe ve İngilizce) oluşturulmasından, takip ve kontrolünden doğrudan sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birim amirleri kendileri veya görevlendirecekleri bir personel vasıtasıyla periyodik olarak Web Alanlarındaki içerik, eksik ve aksak hususlar olup olmadığını kontrol ve takip ederler, içerik ile ilgili hususları Birim Web Alan Sorumlusu vasıtasıyla, birim erişim yetkisi haricindeki Web Alanları ile ilişkili hususları ise BYDB Genel Web Alan sorumlusuna WEB Alanı Değişiklik Talep Formu kapsamında iletilmek suretiyle çözümlenmesini sağlarlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "BYDB Genel Web Alanı Sorumlusu ile birim Web Alanı Sorumluları arasındaki yatay koordinasyon ilgili idari ve akademik birim amirlerince teşvik edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "BYD Bşk. Birim Amiri olarak BYDB Genel Web Alan sorumlusunun amiri olarak gerekli takip ve kontrolü yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "BYDB Genel Web Alan Sorumlusu",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesinin akademik ve İdari tüm birimlerine ait Web Alanları ile Üniversitenin Genel Hizmetleri için kullanılan Web Alan ve Hizmetlerinin teknik olarak pürüzsüz bir şekilde devam ettirilmesini, geliştirilmesini, bildirilen ihtiyaçlara yönelik tedbir getirilmesini sağlar.\n(2) Birim Web Alan Sorumlularının yetkisi dışında kalan Üniversite Web Alanlarına içerik eklenmesi, çıkarılması ve tasarımı hizmetlerini ilgili birimlerin talepleri doğrultusunda gerçekleştirir.\n(3) İçeriğin daha güzel ve etkili sunulması kapsamında Birim Web Alan Sorumlularına danışmanlık yapar.\n(4) OSTİM Teknik Üniversitesi Ana Web Sayfasını teknik kapsamda sık sık kontrol eder. Tespit ettiği teknik aksaklıkları giderir. Bakımını yapar. Kendi yetki ve sorumluluğu çerçevesindeki sayfaların içeriğini yetkili birim yöneticilerinin taleplerini resmi olarak aldıktan sonra imkânlar dâhilinde gerçekleştirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesinin akademik ve İdari tüm birimlerine ait Web Alanları ile Üniversitenin Genel Hizmetleri için kullanılan Web Alan ve Hizmetlerinin teknik olarak pürüzsüz bir şekilde devam ettirilmesini, geliştirilmesini, bildirilen ihtiyaçlara yönelik tedbir getirilmesini sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birim Web Alan Sorumlularının yetkisi dışında kalan Üniversite Web Alanlarına içerik eklenmesi, çıkarılması ve tasarımı hizmetlerini ilgili birimlerin talepleri doğrultusunda gerçekleştirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İçeriğin daha güzel ve etkili sunulması kapsamında Birim Web Alan Sorumlularına danışmanlık yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "OSTİM Teknik Üniversitesi Ana Web Sayfasını teknik kapsamda sık sık kontrol eder. Tespit ettiği teknik aksaklıkları giderir. Bakımını yapar. Kendi yetki ve sorumluluğu çerçevesindeki sayfaların içeriğini yetkili birim yöneticilerinin taleplerini resmi olarak aldıktan sonra imkânlar dâhilinde gerçekleştirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Web Alanı Kullanım Esasları",
+   "tam_metin": "(1) Web alanı kullanımı konusunda kendisine yazılı yetki verilen Genel ve Birim Web Alanı Sorumluları;\na) Web alanında değişiklik yapma yetkisinin yalnız kendisine ilişkin olduğunu, bu yetkinin kullanımına ilişkin kullanıcı adı ve şifresini başkalarıyla paylaşmayacağını, sistemi kullandırmayacağını ve yetkisini devretmeyeceğini, başkası tarafından öğrenilme kuşkusu dahi olsa derhal değiştireceğini, aksi takdirde yapılan tüm işlemlerin sorumluluğunun kendilerinin olacağını, kendisi kullanmadığı iddiasında bulunmayacağını kabul eder.\nb) Kendisine tanınan web alanında yayınlanan tüm yayımların kendisine/birimine ait olduğunu, BYDB’nin içerikten sorumlu olmadığını kabul eder.\nc) Kendisine tanınan web alanı içerisinde toplumu ve kişileri rahatsız edici, kişilik haklarına saldırı, yasadışı, toplum ahlak ve anlayışına aykırı amaç güden etkinliklerde bulunamaz. Bu konuları içeren sitelere link veremez.\nç) Kendisine tanınan web alanında ticari reklamlara ve üyelik ile sağlanan yerli/yabancı sponsor reklamları ile “logo” ve “banner” tarzı linklerine yer veremez.\nd) Kendisine tanınan web alanında izinsiz forum, ve benzeri ortamlar oluşturamaz.\ne) Kendisine tanınan web alanında iftira ve karalama içerikli dokümanın üretimi ve dağıtımını yapamaz.\nf) Kendisine tanınan web alanında açığa çıkarılmış şifre yayınlayamaz. Şifre ve benzeri koruma yöntemlerinin kırılması ile ilgili bilgi içeren belgeleri eğitim ve koruma amacı dışında bulunduramaz. Kasıtlı olarak bilgisayar ve iletişim kaynaklarını yetkisiz kullanmaya, başkalarının verilerine zarar vermeye, kişisel bilgilere erişmeye, başkalarına ilişkin çalışmaları bozmaya ve zarar vermeye yönelik çalışmalarda bulunamaz.\ng) Kendisine tanınan web alanı üzerindeki verilere ilişkin yedekleme işlemlerini yapmakla yükümlüdür.\nğ) Kendisine tanınan web alanında yer alan belgelerin ve her türlü bilginin yayın haklarından doğabilecek hukuki sorumluluğunu üstlenir. Fikir ve sanat eserleri kanununa göre başkalarının fikri haklarını ihlal edici mahiyette dokümanın dağıtımını yapamaz.\nh) Bağlı bulunduğu Birim Amirlerinin talep ve onayını almadan Web Alanı Sorumluları Web Alanında hiçbir değişiklik yapamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Web alanı kullanımı konusunda kendisine yazılı yetki verilen Genel ve Birim Web Alanı Sorumluları;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Web alanında değişiklik yapma yetkisinin yalnız kendisine ilişkin olduğunu, bu yetkinin kullanımına ilişkin kullanıcı adı ve şifresini başkalarıyla paylaşmayacağını, sistemi kullandırmayacağını ve yetkisini devretmeyeceğini, başkası tarafından öğrenilme kuşkusu dahi olsa derhal değiştireceğini, aksi takdirde yapılan tüm işlemlerin sorumluluğunun kendilerinin olacağını, kendisi kullanmadığı iddiasında bulunmayacağını kabul eder."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kendisine tanınan web alanında yayınlanan tüm yayımların kendisine/birimine ait olduğunu, BYDB’nin içerikten sorumlu olmadığını kabul eder."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kendisine tanınan web alanı içerisinde toplumu ve kişileri rahatsız edici, kişilik haklarına saldırı, yasadışı, toplum ahlak ve anlayışına aykırı amaç güden etkinliklerde bulunamaz. Bu konuları içeren sitelere link veremez."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kendisine tanınan web alanında ticari reklamlara ve üyelik ile sağlanan yerli/yabancı sponsor reklamları ile “logo” ve “banner” tarzı linklerine yer veremez."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kendisine tanınan web alanında izinsiz forum, ve benzeri ortamlar oluşturamaz."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kendisine tanınan web alanında iftira ve karalama içerikli dokümanın üretimi ve dağıtımını yapamaz."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kendisine tanınan web alanında açığa çıkarılmış şifre yayınlayamaz. Şifre ve benzeri koruma yöntemlerinin kırılması ile ilgili bilgi içeren belgeleri eğitim ve koruma amacı dışında bulunduramaz. Kasıtlı olarak bilgisayar ve iletişim kaynaklarını yetkisiz kullanmaya, başkalarının verilerine zarar vermeye, kişisel bilgilere erişmeye, başkalarına ilişkin çalışmaları bozmaya ve zarar vermeye yönelik çalışmalarda bulunamaz."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kendisine tanınan web alanı üzerindeki verilere ilişkin yedekleme işlemlerini yapmakla yükümlüdür."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Kendisine tanınan web alanında yer alan belgelerin ve her türlü bilginin yayın haklarından doğabilecek hukuki sorumluluğunu üstlenir. Fikir ve sanat eserleri kanununa göre başkalarının fikri haklarını ihlal edici mahiyette dokümanın dağıtımını yapamaz."
+      },
+      {
+       "bent_no": "h",
+       "metin": "Bağlı bulunduğu Birim Amirlerinin talep ve onayını almadan Web Alanı Sorumluları Web Alanında hiçbir değişiklik yapamazlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Web Sorumlularının Hak ve Sorumlulukları",
+   "tam_metin": "(1) Web sorumlusu ilgili birim tarafından görevlendirildiği andan itibaren bu Yönergede yer alan kurallara uyacağını kabul ve taahhüt eder. Belirtilen kurallara uyulmadığında bütün hukuki ve yönetimsel (idari) işlemlerden kendileri sorumlu olurlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Web sorumlusu ilgili birim tarafından görevlendirildiği andan itibaren bu Yönergede yer alan kurallara uyacağını kabul ve taahhüt eder. Belirtilen kurallara uyulmadığında bütün hukuki ve yönetimsel (idari) işlemlerden kendileri sorumlu olurlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Birimlerin Amirlerinin Yetki ve Sorumlulukları",
+   "tam_metin": "(1) Üniversitemize bağlı bulunan tüm birim (Fakülteler, Meslek Yüksekokulu, Enstitü ve Merkez Müdürlükleri, İdari Yönetim Birimleri) yetkilileri, kendi Web Alan Sorumlularının bu kurallara uygun davranmasından sorumludurlar ve bu amaçla gerekli önlemleri alırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitemize bağlı bulunan tüm birim (Fakülteler, Meslek Yüksekokulu, Enstitü ve Merkez Müdürlükleri, İdari Yönetim Birimleri) yetkilileri, kendi Web Alan Sorumlularının bu kurallara uygun davranmasından sorumludurlar ve bu amaçla gerekli önlemleri alırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Birim amir/yetkilileri Birim Web Alanındaki içeriğin (Türkçe ve…",
+   "tam_metin": "(1) Birim amir/yetkilileri Birim Web Alanındaki içeriğin (Türkçe ve İngilizce) doğru bilgileri yansıtmasından, güncelliğinden, maksada hizmet etme düzeyinden sorumludur. İhtiyaç duyulan içerik değişikliklerini Birim Web Alan Sorumluları vasıtasıyla, Üniversite Ana Web Sayfasındaki içerik değişiklik taleplerini WEB Alanı Değişiklik Talep Formu vasıtasıyla, teknik husus ve arızaları ise ProQ yazılımı üzerinden BYDB’ye ileterek çözümünü sağlarlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Birim amir/yetkilileri Birim Web Alanındaki içeriğin (Türkçe ve İngilizce) doğru bilgileri yansıtmasından, güncelliğinden, maksada hizmet etme düzeyinden sorumludur. İhtiyaç duyulan içerik değişikliklerini Birim Web Alan Sorumluları vasıtasıyla, Üniversite Ana Web Sayfasındaki içerik değişiklik taleplerini WEB Alanı Değişiklik Talep Formu vasıtasıyla, teknik husus ve arızaları ise ProQ yazılımı üzerinden BYDB’ye ileterek çözümünü sağlarlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Kurumsal Bilgi Üst Yöneticisi Yetki ve Sorumlulukları",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesinin stratejik hedeflerini gözeterek Rektör adına Web Alanı tasarımı ve içeriğin sunulması kapsamında tüm akademik ve idari birimlere ve BYDB’ye danışmanlık yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesinin stratejik hedeflerini gözeterek Rektör adına Web Alanı tasarımı ve içeriğin sunulması kapsamında tüm akademik ve idari birimlere ve BYDB’ye danışmanlık yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Uygulama ve Yaptırım",
+   "tam_metin": "(1) OSTİM Teknik Üniversitesi Web Alanını kullanıma sunan Birimler, yukarıda yer alan esaslara uyulmayan tüm durumlarda şu yaptırımlarda bulunurlar;\na) Web Sorumlusu sözlü ve yazılı olarak uyarılır,\nb) Web Sorumlusuna verilen yetkiler süreli veya süresiz olarak durdurulur,\nc) Soruşturma ve diğer yasal süreçler başlatılır ve sonuçları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM Teknik Üniversitesi Web Alanını kullanıma sunan Birimler, yukarıda yer alan esaslara uyulmayan tüm durumlarda şu yaptırımlarda bulunurlar;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Web Sorumlusu sözlü ve yazılı olarak uyarılır,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Web Sorumlusuna verilen yetkiler süreli veya süresiz olarak durdurulur,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Soruşturma ve diğer yasal süreçler başlatılır ve sonuçları uygulanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Diğer Hususlar",
+   "tam_metin": "(1) BYDB, sektörde meydana gelebilecek yasal gelişmeler ve bu Yönerge hükümleri çerçevesinde kullanım kurallarına ilişkin yeni düzenlemeleri, Kurumsal Bilgi Üst Yöneticisi ile koordineli şekilde, teklif haline getirerek OSTİM Teknik Üniversitesi Senatosuna sunabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BYDB, sektörde meydana gelebilecek yasal gelişmeler ve bu Yönerge hükümleri çerçevesinde kullanım kurallarına ilişkin yeni düzenlemeleri, Kurumsal Bilgi Üst Yöneticisi ile koordineli şekilde, teklif haline getirerek OSTİM Teknik Üniversitesi Senatosuna sunabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, Üniversite Senatosunda görüşüldükten sonra Mütevelli Heyet Kararının yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Üniversite Senatosunda görüşüldükten sonra Mütevelli Heyet Kararının yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:web_alani_hazirlama_ve_yonetim_yonergesi_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür. Yönergenin Senato Kararının Tarihi Sayısı 15/05/2023 103 Yönergenin Mütevelli Heyet Kararının Tarihi Sayısı 25/5/2023 71",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür. Yönergenin Senato Kararının Tarihi Sayısı 15/05/2023 103 Yönergenin Mütevelli Heyet Kararının Tarihi Sayısı 25/5/2023 71",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

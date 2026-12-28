@@ -1,0 +1,548 @@
+{
+ "mevzuat_id": "mevzuat:kurum_ici_egitim_ve_gelisim_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Kurum İçi Eğitim ve Gelişim Yönergesi",
+ "kisa_ad": "Kurum İçi Eğitim ve Gelişim Yönergesi",
+ "madde_prefix": "kurum_ici_egitim_ve_gelisim_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "050 KURUM İÇİ EĞİTİM VE GELİŞİM YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi’nde görevli akademik ve idari personelin günün koşullarına uygun olarak yetişmesi, görevinin gerektirdiği bilgi ve becerileri kazanması için uygulanacak hizmet içi eğitimin usul ve esaslarını belirlemek amacıyla hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi’nde görevli akademik ve idari personelin günün koşullarına uygun olarak yetişmesi, görevinin gerektirdiği bilgi ve becerileri kazanması için uygulanacak hizmet içi eğitimin usul ve esaslarını belirlemek amacıyla hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 2547 sayılı Yükseköğretim Kanununun 14.maddesine dayanarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 2547 sayılı Yükseköğretim Kanununun 14.maddesine dayanarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Genel Hükümler",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Kurum İçi Eğitimin Hedefleri",
+   "tam_metin": "(1) Kurum içi eğitimin hedefi, OSTİM Teknik Üniversitesi stratejik planında yer alan hedeflere ulaşmak için öngörülen amaçlar doğrultusunda;\na) Personelin; bilgisini ve verimliliğini artırarak kurum içinde yetişmesini sağlamak,\nb) Uygulamada verimlilik ve etkinliğin arttırılmasını sağlamak,\nc) Personelin kurum içi eğitim ihtiyacını karşılamaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum içi eğitimin hedefi, OSTİM Teknik Üniversitesi stratejik planında yer alan hedeflere ulaşmak için öngörülen amaçlar doğrultusunda;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Personelin; bilgisini ve verimliliğini artırarak kurum içinde yetişmesini sağlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Uygulamada verimlilik ve etkinliğin arttırılmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Personelin kurum içi eğitim ihtiyacını karşılamaktır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m4",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Teşkilatı ve Görevleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Eğitim Teşkilatı",
+   "tam_metin": "(1) Üniversitenin eğitim faaliyetleri İnsan Kaynakları Daire Başkanlığı altında bulunan Hizmet İçi Eğitim Koordinatörlüğü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin eğitim faaliyetleri İnsan Kaynakları Daire Başkanlığı altında bulunan Hizmet İçi Eğitim Koordinatörlüğü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Teşkilatı ve Görevleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Hizmet İçi Eğitim Komisyonu",
+   "tam_metin": "(1) Hizmet içi eğitim komisyonu, Rektörün görevlendireceği yardımcısının başkanlığında, Genel Sekreter ve Genel Sekreter Yardımcısı, Daire Başkanları ile Fakülte Dekanları, Enstitü ve Yüksekokul Müdürlerinden oluşur. Komisyon, kurum içi eğitim konularını görüşmek üzere her yıl Haziran ayında toplanır. Başkanın çağrısı üzerine olağanüstü de toplanabilir.\n(2) Hizmet içi eğitim komisyonunun kararları öneri niteliğindedir. Komisyonun kararları Rektörün onayı ile kesinleşir.\n(3) Hizmet içi eğitim komisyonunun sekreterya görevleri İnsan Kaynakları Daire Başkanlığınca yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hizmet içi eğitim komisyonu, Rektörün görevlendireceği yardımcısının başkanlığında, Genel Sekreter ve Genel Sekreter Yardımcısı, Daire Başkanları ile Fakülte Dekanları, Enstitü ve Yüksekokul Müdürlerinden oluşur. Komisyon, kurum içi eğitim konularını görüşmek üzere her yıl Haziran ayında toplanır. Başkanın çağrısı üzerine olağanüstü de toplanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Hizmet içi eğitim komisyonunun kararları öneri niteliğindedir. Komisyonun kararları Rektörün onayı ile kesinleşir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Hizmet içi eğitim komisyonunun sekreterya görevleri İnsan Kaynakları Daire Başkanlığınca yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Teşkilatı ve Görevleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Hizmet İçi Eğitim Komisyonunun Görevleri",
+   "tam_metin": "(1) Hizmet içi eğitim komisyonu, kurum içi eğitim konularına ilişkin olarak;\na) Kurum içi eğitim faaliyetlerinin yürütülmesi için izlenecek yol, yöntem ve eğitim ihtiyacını saptamak,\nb) İnsan Kaynakları Daire Başkanlığı tarafından hazırlanan yıllık eğitim plan ve programlarını değerlendirip son şeklini vermek, uygulamada ortaya çıkan aksaklıkları gidermek,\nc) Kurum içi eğitim programı kapsamı içerisinde yurt içi veya yurt dışına gönderilecek personeli saptamak,\nç) Kurum içi eğitim ile ilgili yönetmelikleri ve bunlarda yapılacak değişiklikleri saptamak,\nd) Bir önceki yılda uygulanan kurum içi eğitim faaliyetlerinin sonuçlarını değerlendirmek,\ne) Kurum içi eğitim çalışmaları ve uygulamaya ilişkin öneri ve başvuruları incelemek ve karara bağlamak,\nf) Eğitim plan ve programlarının verimli ve etkin bir şekilde gerçekleşmesi amacıyla diğer kuruluşlarla ve yabancı ülkelerdeki benzer ve faydalı kurum ve kuruluşlarla iş birliği yapmak,\ng) Yurt içinde ve yurt dışında eğitim çalışmalarına katılanların raporlarını değerlendirmek,\nğ) Yabancı dil eğitimi alacak personeli saptamak,\nh) Her yıl yapılacak kurum içi eğitim etkinliklerinin türü, süresi ve tarihini belirlemek,\nı) Her yıl kurum içi eğitim kapsamında verilecek dersleri, derslere katılacak personel sayısını ve eğitim görevlilerini saptamak,\ni) Gerçekleştirilen eğitimlerin sonuçlarını değerlendirmektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hizmet içi eğitim komisyonu, kurum içi eğitim konularına ilişkin olarak;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kurum içi eğitim faaliyetlerinin yürütülmesi için izlenecek yol, yöntem ve eğitim ihtiyacını saptamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İnsan Kaynakları Daire Başkanlığı tarafından hazırlanan yıllık eğitim plan ve programlarını değerlendirip son şeklini vermek, uygulamada ortaya çıkan aksaklıkları gidermek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kurum içi eğitim programı kapsamı içerisinde yurt içi veya yurt dışına gönderilecek personeli saptamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kurum içi eğitim ile ilgili yönetmelikleri ve bunlarda yapılacak değişiklikleri saptamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bir önceki yılda uygulanan kurum içi eğitim faaliyetlerinin sonuçlarını değerlendirmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kurum içi eğitim çalışmaları ve uygulamaya ilişkin öneri ve başvuruları incelemek ve karara bağlamak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Eğitim plan ve programlarının verimli ve etkin bir şekilde gerçekleşmesi amacıyla diğer kuruluşlarla ve yabancı ülkelerdeki benzer ve faydalı kurum ve kuruluşlarla iş birliği yapmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yurt içinde ve yurt dışında eğitim çalışmalarına katılanların raporlarını değerlendirmek,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yabancı dil eğitimi alacak personeli saptamak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Her yıl yapılacak kurum içi eğitim etkinliklerinin türü, süresi ve tarihini belirlemek,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Her yıl kurum içi eğitim kapsamında verilecek dersleri, derslere katılacak personel sayısını ve eğitim görevlilerini saptamak,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Gerçekleştirilen eğitimlerin sonuçlarını değerlendirmektir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Teşkilatı ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Hizmet İçi Eğitim Koordinatörlüğünün Görevleri",
+   "tam_metin": "(1) İnsan Kaynakları Daire Başkanlığı altında yer alan Hizmet İçi Eğitim Koordinatörlüğünün görevleri;\na) Üniversitenin kurum içi eğitim faaliyetlerine ilişkin hizmetleri yürütmek,\nb) Yıllık eğitim planı ile kurum içi eğitim programını hazırlamak,\nc) Hizmet içi eğitim komisyonunun sekreterya hizmetlerini yürütmek,\nç) OSTİM Teknik Üniversitesi Stratejik Planı çerçevesinde Hizmet İçi Eğitim Komisyonunun önerilerini dikkate alarak, yıllık eğitim plan taslağını ve eğitim faaliyetleri için gerekli eğitim harcamalarını saptayarak Hizmet içi eğitim komisyonuna sunmak,\nd) Hizmet içi eğitim komisyonunun görüşü ve Rektörün onayından sonra yıllık eğitim planına göre programlar hazırlamak,\ne) Hazırlanan eğitim programı göz önünde bulundurularak personelin eğitimi ile ilgili bütün işleri planlayarak, organize etmek ve takip etmek,\nf) Hizmet içi eğitim komisyonu tarafından saptanan; verilmesi planlanan derslere seçilecek öğretim görevlileri ve haftalık ders programları ile ilgili yazıları Rektörün onayına sunmak,\ng) Kurum içi eğitim programında yapılan etkinliklerin başarısını değerlendirmek,\nh) Kurum içi eğitime katılanların Hizmet içi eğitim değerlendirme karnesini arşivlemek,\nı) Eğitim ve öğretim için mevcut ve gerekli bina, araç ve gereçleri saptayarak eksikliklerin giderilmesi için plan ve program hazırlamak,\ni) Eğitim ile ilgili plan, program, etüt, proje ve araştırmaların zamanında gerçekleştirilmesi için gerekli tedbirleri alarak, karşılaşılan güçlükleri yetkililerle koordinasyon sağlayarak gidermek,\nj) Göreve yeni başlayan personelin eğitim ihtiyaçlarını tespit ederek, gerekli eğitimin verilmesini sağlamak,\nk) Her yıl sonunda kurum içi eğitim çalışmalarından alınan sonuçları rapor halinde Rektöre sunmak,\nl) Kurum içi eğitim sonuçlarını Hizmet içi eğitim komisyonuna sunmak,\nm) Kurum içi eğitimin başlamasından sonra en geç bir hafta içinde ilk raporu, kapanışını izleyen iki hafta içerisinde ise son raporu düzenleyerek ilgililere sunmak,\nn) Her eğitim programı için Rektörün onayı ile program yöneticisini tespit etmektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İnsan Kaynakları Daire Başkanlığı altında yer alan Hizmet İçi Eğitim Koordinatörlüğünün görevleri;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversitenin kurum içi eğitim faaliyetlerine ilişkin hizmetleri yürütmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yıllık eğitim planı ile kurum içi eğitim programını hazırlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hizmet içi eğitim komisyonunun sekreterya hizmetlerini yürütmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "OSTİM Teknik Üniversitesi Stratejik Planı çerçevesinde Hizmet İçi Eğitim Komisyonunun önerilerini dikkate alarak, yıllık eğitim plan taslağını ve eğitim faaliyetleri için gerekli eğitim harcamalarını saptayarak Hizmet içi eğitim komisyonuna sunmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Hizmet içi eğitim komisyonunun görüşü ve Rektörün onayından sonra yıllık eğitim planına göre programlar hazırlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Hazırlanan eğitim programı göz önünde bulundurularak personelin eğitimi ile ilgili bütün işleri planlayarak, organize etmek ve takip etmek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Hizmet içi eğitim komisyonu tarafından saptanan; verilmesi planlanan derslere seçilecek öğretim görevlileri ve haftalık ders programları ile ilgili yazıları Rektörün onayına sunmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kurum içi eğitim programında yapılan etkinliklerin başarısını değerlendirmek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Kurum içi eğitime katılanların Hizmet içi eğitim değerlendirme karnesini arşivlemek,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Eğitim ve öğretim için mevcut ve gerekli bina, araç ve gereçleri saptayarak eksikliklerin giderilmesi için plan ve program hazırlamak,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Eğitim ile ilgili plan, program, etüt, proje ve araştırmaların zamanında gerçekleştirilmesi için gerekli tedbirleri alarak, karşılaşılan güçlükleri yetkililerle koordinasyon sağlayarak gidermek,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Göreve yeni başlayan personelin eğitim ihtiyaçlarını tespit ederek, gerekli eğitimin verilmesini sağlamak,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Her yıl sonunda kurum içi eğitim çalışmalarından alınan sonuçları rapor halinde Rektöre sunmak,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Kurum içi eğitim sonuçlarını Hizmet içi eğitim komisyonuna sunmak,"
+      },
+      {
+       "bent_no": "m",
+       "metin": "Kurum içi eğitimin başlamasından sonra en geç bir hafta içinde ilk raporu, kapanışını izleyen iki hafta içerisinde ise son raporu düzenleyerek ilgililere sunmak,"
+      },
+      {
+       "bent_no": "n",
+       "metin": "Her eğitim programı için Rektörün onayı ile program yöneticisini tespit etmektir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Eğitim Görevlileri, Program Yöneticisi",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Eğitim Görevlilerinin Seçimi ve Nitelikleri",
+   "tam_metin": "(1) Her düzeydeki kurum içi eğitim faaliyetlerinde, eğitim görevlisi olarak öncelikle Üniversite bünyesinde görevli olan personelden yararlanılır. Eğitim faaliyetinde Üniversite içerisinden görevlendirilecek personel bulunmaması veya konunun Üniversite dışından yetkili kişiler tarafından işlenmesinde yarar görülmesi halinde Rektör onayı ile kurum dışından da eğitim görevlisi görevlendirilebilir.\n(2) Kurum içi eğitim faaliyetlerinde görev alacakların yüksek öğrenimli olmaları yanında eğitim programında yer alan konularda gerekli bilgi, beceri ve öğretme yeteneğine sahip olmaları gereklidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Her düzeydeki kurum içi eğitim faaliyetlerinde, eğitim görevlisi olarak öncelikle Üniversite bünyesinde görevli olan personelden yararlanılır. Eğitim faaliyetinde Üniversite içerisinden görevlendirilecek personel bulunmaması veya konunun Üniversite dışından yetkili kişiler tarafından işlenmesinde yarar görülmesi halinde Rektör onayı ile kurum dışından da eğitim görevlisi görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurum içi eğitim faaliyetlerinde görev alacakların yüksek öğrenimli olmaları yanında eğitim programında yer alan konularda gerekli bilgi, beceri ve öğretme yeteneğine sahip olmaları gereklidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Eğitim Görevlileri, Program Yöneticisi",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Eğitim Görevlilerinin Yetki ve Sorumlulukları",
+   "tam_metin": "(1) Kurum içi eğitimde görev verilenler;\na) Üstlendiği eğitim konuları ile ilgili plan yapmakla,\nb) Yaptıkları planla ilgili doküman bulunmaması halinde, eğitim notları hazırlayıp programın başlamasından en az beş gün önce program yöneticisine vermekle,\nc) Programda belirlenen konuları öğretmek ve konuların personel tarafından dikkatle izlenmesini sağlayacak tedbirleri almakla,\nç) Eğitim süresi içinde sözlü veya yazılı sınav yapmak ve değerlendirmekle,\nd) Eğitim süresince program yöneticisi ile iş birliği yapmakla,\ne) Sağlık, olağanüstü durum gibi geçerli sebeplerle görevlerine devam edememeleri halinde durumu derhal program yöneticisine bildirmekle, Yükümlüdürler.\n(2) Eğitim görevlileri, kurum içi eğitim süresince yıllık izin kullanamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum içi eğitimde görev verilenler;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üstlendiği eğitim konuları ile ilgili plan yapmakla,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yaptıkları planla ilgili doküman bulunmaması halinde, eğitim notları hazırlayıp programın başlamasından en az beş gün önce program yöneticisine vermekle,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Programda belirlenen konuları öğretmek ve konuların personel tarafından dikkatle izlenmesini sağlayacak tedbirleri almakla,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Eğitim süresi içinde sözlü veya yazılı sınav yapmak ve değerlendirmekle,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Eğitim süresince program yöneticisi ile iş birliği yapmakla,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Sağlık, olağanüstü durum gibi geçerli sebeplerle görevlerine devam edememeleri halinde durumu derhal program yöneticisine bildirmekle, Yükümlüdürler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim görevlileri, kurum içi eğitim süresince yıllık izin kullanamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurum İçi Eğitimin Planlanması ve Uygulanması",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Kurum İçi Eğitim Planı ve Programları",
+   "tam_metin": "(1) İnsan Kaynakları Daire Başkanlığı, diğer daire başkanlıkları ile iş birliği yaparak, en geç mayıs ayı sonuna kadar bir sonraki yılın kurum içi eğitim programlarını hazırlar. Bu programlar haziran ayında Hizmet İçi Eğitim Komisyonunda görüşüldükten sonra Rektörün onayı ile kesinleşerek uygulamaya konulur. Yıllık eğitim programları Rektörün onayından sonra, eğitim çalışmalarının başlamasından en az bir ay önce bütün birimlere duyurulur.\n(2) Eğitim programlarında, kurum içi eğitimin konusu, süresi, yeri, yöntemi, eğitim görevlileri ve gerekli diğer hususlar belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İnsan Kaynakları Daire Başkanlığı, diğer daire başkanlıkları ile iş birliği yaparak, en geç mayıs ayı sonuna kadar bir sonraki yılın kurum içi eğitim programlarını hazırlar. Bu programlar haziran ayında Hizmet İçi Eğitim Komisyonunda görüşüldükten sonra Rektörün onayı ile kesinleşerek uygulamaya konulur. Yıllık eğitim programları Rektörün onayından sonra, eğitim çalışmalarının başlamasından en az bir ay önce bütün birimlere duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim programlarında, kurum içi eğitimin konusu, süresi, yeri, yöntemi, eğitim görevlileri ve gerekli diğer hususlar belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurum İçi Eğitimin Planlanması ve Uygulanması",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Hizmet İçi Eğitim",
+   "tam_metin": "(1) Hizmet içi eğitim, personelin meslekleri ile ilgili bilgi, beceri, performans, verimlilik ve motivasyonlarının artmasını sağlayan ve ihtiyaç analizine göre belirlenen planlı eğitimlerdir.\n(2) Hizmet içi eğitim zorunlu ve seçmeli eğitimler olarak ikiye ayrılır. Zorunlu eğitimler her personelin almaya zorunlu olduğu eğitim programlarını ifade ederken seçmeli eğitimler departman ve birim ihtiyaçlarına göre belirlenen ve her personelin alma zorunluluğu bulunmayan eğitimleri ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Hizmet içi eğitim, personelin meslekleri ile ilgili bilgi, beceri, performans, verimlilik ve motivasyonlarının artmasını sağlayan ve ihtiyaç analizine göre belirlenen planlı eğitimlerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Hizmet içi eğitim zorunlu ve seçmeli eğitimler olarak ikiye ayrılır. Zorunlu eğitimler her personelin almaya zorunlu olduğu eğitim programlarını ifade ederken seçmeli eğitimler departman ve birim ihtiyaçlarına göre belirlenen ve her personelin alma zorunluluğu bulunmayan eğitimleri ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurum İçi Eğitimin Planlanması ve Uygulanması",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Eğitim Konuları ve Süresi",
+   "tam_metin": "(1) Bu Yönergeye göre yapılacak kurum içi eğitimde yer alacak konular, personelin hizmet ve çalışma alanına göre ihtiyaç duyulan nitelikte olanlardan seçilir.\n(2) Programların süreleri; programın yeri, eğitim görevlileri, eğitime katılanlar, tahsis olunacak ödenek ve diğer programlarla ilişkisi gibi unsurların her biri dikkate alınarak tespit edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergeye göre yapılacak kurum içi eğitimde yer alacak konular, personelin hizmet ve çalışma alanına göre ihtiyaç duyulan nitelikte olanlardan seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Programların süreleri; programın yeri, eğitim görevlileri, eğitime katılanlar, tahsis olunacak ödenek ve diğer programlarla ilişkisi gibi unsurların her biri dikkate alınarak tespit edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Kurum İçi Eğitimin Planlanması ve Uygulanması",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Eğitimin Yapılacağı Yer ve Yönetimi",
+   "tam_metin": "(1) Kurum içi eğitimin Üniversitede uygulanması esastır. Gerektiğinde diğer kurum ve kuruluşların tesislerinden de yararlanılabilir.\n(2) Programların uygulanması, sonuçlandırılması ve değerlendirilmesine ilişkin görevler programın türüne göre görevlendirilecek program yöneticisi tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum içi eğitimin Üniversitede uygulanması esastır. Gerektiğinde diğer kurum ve kuruluşların tesislerinden de yararlanılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Programların uygulanması, sonuçlandırılması ve değerlendirilmesine ilişkin görevler programın türüne göre görevlendirilecek program yöneticisi tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m14",
+   "bolum": "BEŞİNCİ BÖLÜM - Eğitime Katılma, Sınavlar, Değerlendirme ve İzinler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Eğitime Katılma",
+   "tam_metin": "(1) Kesinleşen programlarda hizmet içi eğitime katılması kararlaştırılmış olan personel belirlenen kurum içi eğitim faaliyetine katılmak zorunda olup, bağlı oldukları kurum amiri bunu sağlamakla yükümlüdür.\n(2) Eğitime katılan personele eğitim çalışmaları sonunda eğitimin türüne göre \"Başarı Belgesi\" veya \"Katılma Belgesi\" verilir.\n(3) Personelin eğitime katılım durumu İnsan Kaynakları Daire Başkanlığı tarafından hazırlanan personel özlük dosyasının içinde yer alan hizmet içi eğitim karnesine işlenir. Hizmet içi eğitim karnesi yıllık eğitim planlamasında personelin almış olduğu eğitimleri gösteren bir belgedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kesinleşen programlarda hizmet içi eğitime katılması kararlaştırılmış olan personel belirlenen kurum içi eğitim faaliyetine katılmak zorunda olup, bağlı oldukları kurum amiri bunu sağlamakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitime katılan personele eğitim çalışmaları sonunda eğitimin türüne göre \"Başarı Belgesi\" veya \"Katılma Belgesi\" verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Personelin eğitime katılım durumu İnsan Kaynakları Daire Başkanlığı tarafından hazırlanan personel özlük dosyasının içinde yer alan hizmet içi eğitim karnesine işlenir. Hizmet içi eğitim karnesi yıllık eğitim planlamasında personelin almış olduğu eğitimleri gösteren bir belgedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m15",
+   "bolum": "BEŞİNCİ BÖLÜM - Eğitime Katılma, Sınavlar, Değerlendirme ve İzinler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Sınavlar",
+   "tam_metin": "(1) Eğitime katılan personelin başarısı, yazılı, sözlü, uygulamalı olarak ayrı ayrı veya birlikte yapılacak sınavlarla tespit edilir. Sınavlar eğitimin özelliğine göre eğitim süresi içerisinde olabileceği gibi eğitimin sonunda da yapılabilir.\n(2) Sınavlarda test usulü uygulanabilir.\n(3) Sınavın şekli eğitim programlarında belirtilir. Eğitim içindeki sınavları eğitim görevlisi yapar.\n(4) Yazılı sınav kağıtları hizmet içi eğitim sorumluları tarafından değerlendirilir. Sonuçlar, her sınav için bir liste düzenlenerek üç gün içinde ilgililere duyurulur. Sorumlular tarafından sınavlarda alınan notların ortalaması tespit edilerek başarı listesi bir tutanakla program yöneticisine teslim edilir.\n(5) Sınav kağıtları ilgili birimce;\na) Soruların cevap anahtarı, cevap kağıtları bir yıl,\nb) Tutanaklar, değerlendirme fişleri iki yıl, saklanır. Saklama süresi dolan sınav evrakı imha edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Eğitime katılan personelin başarısı, yazılı, sözlü, uygulamalı olarak ayrı ayrı veya birlikte yapılacak sınavlarla tespit edilir. Sınavlar eğitimin özelliğine göre eğitim süresi içerisinde olabileceği gibi eğitimin sonunda da yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sınavlarda test usulü uygulanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sınavın şekli eğitim programlarında belirtilir. Eğitim içindeki sınavları eğitim görevlisi yapar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yazılı sınav kağıtları hizmet içi eğitim sorumluları tarafından değerlendirilir. Sonuçlar, her sınav için bir liste düzenlenerek üç gün içinde ilgililere duyurulur. Sorumlular tarafından sınavlarda alınan notların ortalaması tespit edilerek başarı listesi bir tutanakla program yöneticisine teslim edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Sınav kağıtları ilgili birimce;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Soruların cevap anahtarı, cevap kağıtları bir yıl,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tutanaklar, değerlendirme fişleri iki yıl, saklanır. Saklama süresi dolan sınav evrakı imha edilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m16",
+   "bolum": "BEŞİNCİ BÖLÜM - Eğitime Katılma, Sınavlar, Değerlendirme ve İzinler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Değerlendirme",
+   "tam_metin": "(1) Eğitim programının genel değerlendirmesine yardımcı olmak üzere, eğitim sırasında veya sonunda, eğitim faaliyetine katılanlar ile görev alanların görüş ve düşüncelerini tespit etmek üzere eğitim değerlendirme formları uygulanabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Eğitim programının genel değerlendirmesine yardımcı olmak üzere, eğitim sırasında veya sonunda, eğitim faaliyetine katılanlar ile görev alanların görüş ve düşüncelerini tespit etmek üzere eğitim değerlendirme formları uygulanabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m17",
+   "bolum": "BEŞİNCİ BÖLÜM - Eğitime Katılma, Sınavlar, Değerlendirme ve İzinler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "İzinler",
+   "tam_metin": "(1) Kurum içi eğitim faaliyeti süresi içinde yıllık izin kullanılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum içi eğitim faaliyeti süresi içinde yıllık izin kullanılmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m18",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Eğitim Giderleri",
+   "tam_metin": "(1) Kurum içi eğitim faaliyetlerinin gerektirdiği harcamalar Rektörlük bütçesinin ilgili tertibinden karşılanır.\n(2) Eğitim görevlilerine, eğitime katıldıkları süreler dikkate alınarak ilgili Mütevelli Heyet Kararı hükümlerine göre ödeme yapılır.\n(3) Eğitim, Eğitim kurulunun önerisi ve Rektörlük makamının onayı ile hizmet satın alma yoluyla da sağlanabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurum içi eğitim faaliyetlerinin gerektirdiği harcamalar Rektörlük bütçesinin ilgili tertibinden karşılanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim görevlilerine, eğitime katıldıkları süreler dikkate alınarak ilgili Mütevelli Heyet Kararı hükümlerine göre ödeme yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Eğitim, Eğitim kurulunun önerisi ve Rektörlük makamının onayı ile hizmet satın alma yoluyla da sağlanabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m19",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Saklı Hükümler",
+   "tam_metin": "(1) Bu Yönergede hüküm bulunmayan hallerde OSTİM Teknik Üniversitesi Ana Yönetmeliği hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede hüküm bulunmayan hallerde OSTİM Teknik Üniversitesi Ana Yönetmeliği hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m20",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kurum_ici_egitim_ve_gelisim_yonergesi_m21",
+   "bolum": "ALTINCI BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

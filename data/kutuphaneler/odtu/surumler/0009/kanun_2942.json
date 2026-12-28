@@ -1,0 +1,112 @@
+{
+ "mevzuat_id": "mevzuat:kanun_2942",
+ "ad": "2942 sayılı Kamulaştırma Kanunu",
+ "kisa_ad": "2942 s. Kamulaştırma Kanunu",
+ "madde_prefix": "kanun_2942",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "2942 Kamulaştırma Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_2942_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Kanun; kamu yararının gerektirdiği hallerde gerçek ve özel hukuk tüzelkişilerinin mülkiyetinde bulunan taşınmaz malların, Devlet ve kamu tüzelkişilerince kamulaştırılmasında yapılacak işlemleri, kamulaştırma bedelinin hesaplanmasını, taşınmaz malın ve irtifak hakkının idare adına tescilini, kullanılmayan taşınmaz malın geri alınmasını, idareler arasında taşınmaz malların devir işlemlerini, karşılıklı hak ve yükümlülükler ile bunlara dayalı uyuşmazlıkların çözüm usul ve yöntemlerini düzenler.\n(2) Özel kanunlarına dayanılarak gerçek ve özel hukuk tüzelkişileri adına yapılacak kamulaştırmalarda da, bu Kanun hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun; kamu yararının gerektirdiği hallerde gerçek ve özel hukuk tüzelkişilerinin mülkiyetinde bulunan taşınmaz malların, Devlet ve kamu tüzelkişilerince kamulaştırılmasında yapılacak işlemleri, kamulaştırma bedelinin hesaplanmasını, taşınmaz malın ve irtifak hakkının idare adına tescilini, kullanılmayan taşınmaz malın geri alınmasını, idareler arasında taşınmaz malların devir işlemlerini, karşılıklı hak ve yükümlülükler ile bunlara dayalı uyuşmazlıkların çözüm usul ve yöntemlerini düzenler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Özel kanunlarına dayanılarak gerçek ve özel hukuk tüzelkişileri adına yapılacak kamulaştırmalarda da, bu Kanun hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2942_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Kanunun uygulanmasında;\na) İdare: Yararına kamulaştırma hak ve yetkisi tanınan kamu tüzelkişilerini, kamu kurum ve kuruluşlarını, gerçek ve özel hukuk tüzelkişilerini,\nb) Taşınmaz mal veya kaynağın bulunduğu yer: Taşınmaz malın tapuda kayıtlı olduğu, değilse tapu siciline kayıtlı olması gereken il veya ilçeyi, İfade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun uygulanmasında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İdare: Yararına kamulaştırma hak ve yetkisi tanınan kamu tüzelkişilerini, kamu kurum ve kuruluşlarını, gerçek ve özel hukuk tüzelkişilerini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Taşınmaz mal veya kaynağın bulunduğu yer: Taşınmaz malın tapuda kayıtlı olduğu, değilse tapu siciline kayıtlı olması gereken il veya ilçeyi, İfade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2942_m6",
+   "bolum": "İKİNCİ BÖLÜM - Kamulaştırmanın Oluşturulması",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Onay mercii",
+   "tam_metin": "(1) Kamu yararı kararı;\na) Köy ihtiyar kurulları ve belediye encümenleri kararları, ilçelerde kaymakamın, il merkezlerinde valinin,\nb) İlçe idare kurulları, il daimi encümenleri ve il idare kurulları kararları, valinin,\nc) Üniversite yönetim kurulu kararları, rektörün,\nd) Yükseköğretim Kurulu kararları, Kurul başkanının,\ne) Türkiye Radyo - Televizyon Kurumu yönetim kurulu kararları, genel müdürün,\nf) Atatürk Kültür, Dil ve Tarih Yüksek Kurumu Yönetim Kurulu kararları, Yüksek Kurum Başkanının,\ng) Kamu kurumları yönetim kurulu veya idare meclisleri veya yetkili idare organları kararları, denetimine bağlı oldukları bakanın,\nh) Gerçek kişiler veya özel hukuk tüzelkişileri yararına; köy, belediye veya özel idarece verilen kararlar, valinin, Onayı ile tamamlanır.\n(2) Cumhurbaşkanı veya bakanlıklar tarafından verilen kamu yararı kararlarının ayrıca onaylanması gerekmez.\n(3) Onaylı imar planına veya ilgili bakanlıklarca onaylı özel plan ve projesine göre yapılacak hizmetler için ayrıca kamu yararı kararı alınmasına ve onaylanmasına gerek yoktur. Bu durumlarda yetkili icra organınca kamulaştırma işlemine başlanıldığını gösteren bir karar alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu yararı kararı;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Köy ihtiyar kurulları ve belediye encümenleri kararları, ilçelerde kaymakamın, il merkezlerinde valinin,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlçe idare kurulları, il daimi encümenleri ve il idare kurulları kararları, valinin,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversite yönetim kurulu kararları, rektörün,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yükseköğretim Kurulu kararları, Kurul başkanının,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Türkiye Radyo - Televizyon Kurumu yönetim kurulu kararları, genel müdürün,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu Yönetim Kurulu kararları, Yüksek Kurum Başkanının,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kamu kurumları yönetim kurulu veya idare meclisleri veya yetkili idare organları kararları, denetimine bağlı oldukları bakanın,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Gerçek kişiler veya özel hukuk tüzelkişileri yararına; köy, belediye veya özel idarece verilen kararlar, valinin, Onayı ile tamamlanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Cumhurbaşkanı veya bakanlıklar tarafından verilen kamu yararı kararlarının ayrıca onaylanması gerekmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Onaylı imar planına veya ilgili bakanlıklarca onaylı özel plan ve projesine göre yapılacak hizmetler için ayrıca kamu yararı kararı alınmasına ve onaylanmasına gerek yoktur. Bu durumlarda yetkili icra organınca kamulaştırma işlemine başlanıldığını gösteren bir karar alınır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

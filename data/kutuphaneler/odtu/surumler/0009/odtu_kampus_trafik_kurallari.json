@@ -1,0 +1,300 @@
+{
+ "mevzuat_id": "mevzuat:odtu_kampus_trafik_kurallari",
+ "ad": "ODTÜ Kampus Trafik Kuralları",
+ "kisa_ad": "Kampus Trafik Kuralları",
+ "madde_prefix": "odtu_kampus_trafik_kurallari",
+ "norm_turu": "Kurallar",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "105 Kampus Trafik Kuralları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_kampus_trafik_kurallari_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Kampus Trafik Kuralları Trafik Kuralları Yerleşkeye giriş yapan…",
+   "tam_metin": "(1) Kampus Trafik Kuralları Trafik Kuralları Yerleşkeye giriş yapan tüm araç sürücüleri aşağıdaki kurallara uymayı taahhüt etmiş sayılacaktır:\n(2) 🚪\n(3) a) Araç sürücüleri, yerleşke giriş kapılarında yavaşlamalı ve güvenlik görevlilerinin yönlendirmelerine uymalıdır.\n(4) 🚦\n(5) b) Araç sürücüleri, yerleşkede bulunan kasis ve bariyerlerden kontrollü geçmeli, trafik işaretlerine, levhalarına, trafik lambalarına ve trafik görevlilerinin uyarılarına uymalıdır.\n(6) 🚶\n(7) c) Yerleşkede yaya önceliği olduğundan, araçlar yola girmiş yayaların geçişini tamamlamasına kadar beklemelidir.\n(8) ⛔\n(9) ç) Araç sürücülerinin kaldırım üzerinde, bisiklet yolunda, ormanlık alanda araç kullanmaları yasaktır.\n(10) 🪖\n(11) d) Motosiklet ve bisiklet sürücüleri ile yolcularının kask takması zorunludur.\n(12) 🔒\n(13) e) Araç sürücüleri ve yolcularının, emniyet kemeri takmaları zorunludur.\n(14) 🚗\n(15) f) Yerleşkede uygulanan hız limitleri:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kampus Trafik Kuralları Trafik Kuralları Yerleşkeye giriş yapan tüm araç sürücüleri aşağıdaki kurallara uymayı taahhüt etmiş sayılacaktır:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "🚪",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "a) Araç sürücüleri, yerleşke giriş kapılarında yavaşlamalı ve güvenlik görevlilerinin yönlendirmelerine uymalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "🚦",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "b) Araç sürücüleri, yerleşkede bulunan kasis ve bariyerlerden kontrollü geçmeli, trafik işaretlerine, levhalarına, trafik lambalarına ve trafik görevlilerinin uyarılarına uymalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "🚶",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "c) Yerleşkede yaya önceliği olduğundan, araçlar yola girmiş yayaların geçişini tamamlamasına kadar beklemelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "⛔",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "ç) Araç sürücülerinin kaldırım üzerinde, bisiklet yolunda, ormanlık alanda araç kullanmaları yasaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "🪖",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "d) Motosiklet ve bisiklet sürücüleri ile yolcularının kask takması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "🔒",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "e) Araç sürücüleri ve yolcularının, emniyet kemeri takmaları zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "🚗",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "f) Yerleşkede uygulanan hız limitleri:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kampus_trafik_kurallari_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "1) A-4 kapısı ile Rektörlük binası arası: 30 km/h",
+   "tam_metin": "(1) 1) A-4 kapısı ile Rektörlük binası arası: 30 km/h\n(2) 2) Rektörlük Binası ile Çevre Mühendisliği arası: 30 km/h\n(3) 3) Hazırlık kavşağı ile Kolej kavşağı arası: 30 km/h\n(4) 4) Diğer bölgeler için: 50 km/h ✅ Olup, tüm sürücülerin bu hız limitlerine uymaları zorunludur.\n(5) 🅿️\n(6) g) Park alanları dışında, yol güzergâhı üzerinde, yangın yoluna, ambulans yoluna, otopark girişlerine, depo girişlerine, toprak alanlara, ring duraklarına, dolmuş ve otobüs duraklarına, delinatör çakılı yol kenarlarına, bisiklet yolu üzerine, kavşak içine, çöp konteyneri önüne, park yerlerindeki orta alanlara ve araçların geçişini engelleyecek şekilde park edilemez.\n(7) ⚠️\n(8) ğ) Trafik güvenliğini tehlikeye atacak şekilde araç kullanmak kesinlikle yasaktır. Bu bağlamda;",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1) A-4 kapısı ile Rektörlük binası arası: 30 km/h",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2) Rektörlük Binası ile Çevre Mühendisliği arası: 30 km/h",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "3) Hazırlık kavşağı ile Kolej kavşağı arası: 30 km/h",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "4) Diğer bölgeler için: 50 km/h ✅ Olup, tüm sürücülerin bu hız limitlerine uymaları zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "🅿️",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "g) Park alanları dışında, yol güzergâhı üzerinde, yangın yoluna, ambulans yoluna, otopark girişlerine, depo girişlerine, toprak alanlara, ring duraklarına, dolmuş ve otobüs duraklarına, delinatör çakılı yol kenarlarına, bisiklet yolu üzerine, kavşak içine, çöp konteyneri önüne, park yerlerindeki orta alanlara ve araçların geçişini engelleyecek şekilde park edilemez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "⚠️",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "ğ) Trafik güvenliğini tehlikeye atacak şekilde araç kullanmak kesinlikle yasaktır. Bu bağlamda;",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kampus_trafik_kurallari_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "1) Araçlarla konvoy oluşturmak,",
+   "tam_metin": "(1) 1) Araçlarla konvoy oluşturmak,\n(2) 2) Yüksek sesle müzik dinlemek,\n(3) 3) Direksiyon eğitimi yapmak,\n(4) 4) Kavşaklarda geçiş önceliğine uymamak\n(5) 5) Araçtan sarkmak,\n(6) 6) Çevre ve gürültü kirliliği yaratmak,\n(7) 7) Aracın plakasının görünmesini engellemek amacıyla kapatmak,\n(8) 8) Sürüş sırasında cep telefonu kullanmak,\n(9) 9) Ters yönde seyretmek,\n(10) 10) 2918 sayılı Karayolları Trafik Kanunu'na göre yayınlanan Trafik Ceza Rehberi'nde bulunan diğer maddeler aykırı araç kullanmak, ⛔ Trafik güvenliğini tehlikeye atacak davranışlar olarak kabul edilecektir.\n(11) 🚫\n(12) h) Alkollü araç kullanmak yasaktır ve trafik kanunlarına göre cezai yaptırımlara tabidir.\n(13) 🚶\n(14) ı) Yayaların, yaya kaldırımlarını ve yaya geçitlerini kullanmaları zorunludur.\n(15) 🚧\n(16) i) Sürücüler, yerleşke içerisinde seyir halinde iken bariyer, kasis ve kapanlara dikkat etmek zorundadır. Oluşabilecek her türlü maddi hasarda hukuki ve mali sorumluluk sürücülere ait olacaktır.\n(17) j) Trafik kurallarının ihlalinden doğabilecek zararlardan üniversite sorumlu tutulamayacak ve ilgili sürücülere gerekli işlem ve yaptırımlar uygulanacaktır.\n(18) 📘\n(19) k) Sürücüler, bu usul ve esaslarda belirtilmeyen hususlarda 2918 sayılı Karayolları Trafik Kanunu ve ilgili mevzuat hükümlerine uygun davranmak zorundadır.\n(20) 🚨\n(21) l) Yerleşke içerisinde kamu zararı oluşturacak herhangi bir kaza olması durumunda; araç sürücüleri tarafından polis veya jandarma ekiplerine, mesai saatlerinde trafik şefliğine, mesai saatleri dışında nöbetçi amirliğine bilgi verilmesi zorunludur.\n(22) 🚌\n(23) m) Toplu taşıma araçları, duraklar dışında yolcu indirip bindiremez veya bekleme yapamaz. İhtiyaç duyulan sayının üzerindeki toplu taşıma araçları yerleşke dışında bekleyecektir.\n(24) 🏗️\n(25) n) Yerleşke içerisinde yapımı devam eden inşaat ve çevre düzenlemesi alanlarına araçların park edilmesi ve yayaların girmesi yasaktır.\n(26) 🚙\n(27) o) Araç sürücülerinin trafik akışını herhangi bir nedenle bireysel ya da toplu olarak engellemesi yasaktır.\n(28) 🤝\n(29) p) Yerleşke içerisinde araç sürücülerinin, yolculara ya da trafikteki diğer kişilere karşı hakaret, küfür, tehdit, fiziki saldırı, taciz veya benzeri olumsuz davranışlarda bulunması durumunda, gerekli adli ve idari yaptırımlara uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1) Araçlarla konvoy oluşturmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2) Yüksek sesle müzik dinlemek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "3) Direksiyon eğitimi yapmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "4) Kavşaklarda geçiş önceliğine uymamak",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "5) Araçtan sarkmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "6) Çevre ve gürültü kirliliği yaratmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "7) Aracın plakasının görünmesini engellemek amacıyla kapatmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "8) Sürüş sırasında cep telefonu kullanmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "9) Ters yönde seyretmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "10) 2918 sayılı Karayolları Trafik Kanunu'na göre yayınlanan Trafik Ceza Rehberi'nde bulunan diğer maddeler aykırı araç kullanmak, ⛔ Trafik güvenliğini tehlikeye atacak davranışlar olarak kabul edilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "🚫",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "h) Alkollü araç kullanmak yasaktır ve trafik kanunlarına göre cezai yaptırımlara tabidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "🚶",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "ı) Yayaların, yaya kaldırımlarını ve yaya geçitlerini kullanmaları zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "🚧",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "i) Sürücüler, yerleşke içerisinde seyir halinde iken bariyer, kasis ve kapanlara dikkat etmek zorundadır. Oluşabilecek her türlü maddi hasarda hukuki ve mali sorumluluk sürücülere ait olacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "j) Trafik kurallarının ihlalinden doğabilecek zararlardan üniversite sorumlu tutulamayacak ve ilgili sürücülere gerekli işlem ve yaptırımlar uygulanacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "📘",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "k) Sürücüler, bu usul ve esaslarda belirtilmeyen hususlarda 2918 sayılı Karayolları Trafik Kanunu ve ilgili mevzuat hükümlerine uygun davranmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "🚨",
+     "bentler": []
+    },
+    {
+     "fikra_no": 21,
+     "metin": "l) Yerleşke içerisinde kamu zararı oluşturacak herhangi bir kaza olması durumunda; araç sürücüleri tarafından polis veya jandarma ekiplerine, mesai saatlerinde trafik şefliğine, mesai saatleri dışında nöbetçi amirliğine bilgi verilmesi zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 22,
+     "metin": "🚌",
+     "bentler": []
+    },
+    {
+     "fikra_no": 23,
+     "metin": "m) Toplu taşıma araçları, duraklar dışında yolcu indirip bindiremez veya bekleme yapamaz. İhtiyaç duyulan sayının üzerindeki toplu taşıma araçları yerleşke dışında bekleyecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 24,
+     "metin": "🏗️",
+     "bentler": []
+    },
+    {
+     "fikra_no": 25,
+     "metin": "n) Yerleşke içerisinde yapımı devam eden inşaat ve çevre düzenlemesi alanlarına araçların park edilmesi ve yayaların girmesi yasaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 26,
+     "metin": "🚙",
+     "bentler": []
+    },
+    {
+     "fikra_no": 27,
+     "metin": "o) Araç sürücülerinin trafik akışını herhangi bir nedenle bireysel ya da toplu olarak engellemesi yasaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 28,
+     "metin": "🤝",
+     "bentler": []
+    },
+    {
+     "fikra_no": 29,
+     "metin": "p) Yerleşke içerisinde araç sürücülerinin, yolculara ya da trafikteki diğer kişilere karşı hakaret, küfür, tehdit, fiziki saldırı, taciz veya benzeri olumsuz davranışlarda bulunması durumunda, gerekli adli ve idari yaptırımlara uygulanır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

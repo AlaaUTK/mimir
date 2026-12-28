@@ -1,0 +1,375 @@
+{
+ "mevzuat_id": "mevzuat:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari",
+ "ad": "ODTÜ Üretken Yapay Zekâ Kullanım İlke ve Esasları",
+ "kisa_ad": "Üretken Yapay Zekâ Kullanım İlke ve Esasları",
+ "madde_prefix": "odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "099 Üretken Yapay Zekâ Kullanım İlke ve Esasları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Üretken Yapay Zekâ Kullanım İlke ve Esasları Orta…",
+   "tam_metin": "(1) Üretken Yapay Zekâ Kullanım İlke ve Esasları Orta Doğu Teknik Üniversitesi Üretken Yapay Zekâ Kullanım İlkeleri ODTÜ'nün Üretken Yapay Zekâ teknolojilerinin etik, sorumlu ve akademik dürüstlük çerçevesinde kullanımına dair yol haritası.\n(2) İlkeleri Keşfet SSS ODTÜ, teknoloji ve bilimsel gelişmelere öncülük eden köklü bir üniversite olarak, Üretken Yapay Zekâ (ÜYZ) teknolojilerinin akademik, bilimsel ve yönetsel faaliyetlerdeki potansiyelinin farkındadır ve etik kullanımını desteklemektedir. Yükseköğretim Kurulu'nun (YÖK) Mayıs 2024 tarihinde yayımladığı \"Yükseköğretim Kurumları Bilimsel Araştırma ve Yayın Faaliyetlerinde Üretken Yapay Zekâ Kullanımına Dair Etik Rehber\" temel alınarak hazırlanan bu kullanım ilkeleri dokümanı, üniversitemiz bünyesindeki tüm paydaşların ÜYZ teknolojilerini etik, sorumlu ve akademik dürüstlük çerçevesinde kullanmalarını sağlamayı amaçlamaktadır.\n(3) Bu ilkeler, ÜYZ teknolojilerinin farklı disiplinlerde nasıl kullanılabileceğine dair esneklik sağlarken, uygulamaya yönelik bir yol haritası sunmayı da hedeflemekte ve “ODTÜ Onur İlkesini” destekler niteliktedir.\n(4) Üretken Yapay Zekâ (ÜYZ) Tanımı Üretken Yapay Zekâlar, eğitim verilerinden öğrenilen örüntüler aracılığıyla metin, görsel, ses veya kod gibi yeni gibi görünen ve anlamlı içerikler üretebilen yapay zekâ sistemlerini ifade etmektedir. Bu sistemler, makine öğrenmesi algoritmalarını kullanarak eğitildikleri verilere benzeyen çıktılar oluştururlar. ÜYZ örnekleri arasında ChatGPT, Gemini, Claude, Copilot gibi büyük dil modelleri ile DALL-E, Midjourney ve Stable Diffusion gibi görsel üreten sistemler ve çeşitli çıktılar üretmek amacıyla geliştirilen diğer araçlar yer almaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üretken Yapay Zekâ Kullanım İlke ve Esasları Orta Doğu Teknik Üniversitesi Üretken Yapay Zekâ Kullanım İlkeleri ODTÜ'nün Üretken Yapay Zekâ teknolojilerinin etik, sorumlu ve akademik dürüstlük çerçevesinde kullanımına dair yol haritası.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İlkeleri Keşfet SSS ODTÜ, teknoloji ve bilimsel gelişmelere öncülük eden köklü bir üniversite olarak, Üretken Yapay Zekâ (ÜYZ) teknolojilerinin akademik, bilimsel ve yönetsel faaliyetlerdeki potansiyelinin farkındadır ve etik kullanımını desteklemektedir. Yükseköğretim Kurulu'nun (YÖK) Mayıs 2024 tarihinde yayımladığı \"Yükseköğretim Kurumları Bilimsel Araştırma ve Yayın Faaliyetlerinde Üretken Yapay Zekâ Kullanımına Dair Etik Rehber\" temel alınarak hazırlanan bu kullanım ilkeleri dokümanı, üniversitemiz bünyesindeki tüm paydaşların ÜYZ teknolojilerini etik, sorumlu ve akademik dürüstlük çerçevesinde kullanmalarını sağlamayı amaçlamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu ilkeler, ÜYZ teknolojilerinin farklı disiplinlerde nasıl kullanılabileceğine dair esneklik sağlarken, uygulamaya yönelik bir yol haritası sunmayı da hedeflemekte ve “ODTÜ Onur İlkesini” destekler niteliktedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üretken Yapay Zekâ (ÜYZ) Tanımı Üretken Yapay Zekâlar, eğitim verilerinden öğrenilen örüntüler aracılığıyla metin, görsel, ses veya kod gibi yeni gibi görünen ve anlamlı içerikler üretebilen yapay zekâ sistemlerini ifade etmektedir. Bu sistemler, makine öğrenmesi algoritmalarını kullanarak eğitildikleri verilere benzeyen çıktılar oluştururlar. ÜYZ örnekleri arasında ChatGPT, Gemini, Claude, Copilot gibi büyük dil modelleri ile DALL-E, Midjourney ve Stable Diffusion gibi görsel üreten sistemler ve çeşitli çıktılar üretmek amacıyla geliştirilen diğer araçlar yer almaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "Önemli Not",
+   "tam_metin": "(1) Önemli Not:\n(2) ÜYZ'nın dış kaynaklara atıf yapabilme yeteneği giderek gelişmekle birlikte, bu araçlar, mevcut yazılı içeriklere dayanarak eğitildiği için zaman zaman gerçeğe aykırı sonuçlar üretebilme riskini taşımaktadır.\n(3) Genel İlkeler\n(4) 1. Şeffaflık ÜYZ araçlarının kullanımında şeffaflık esastır. Akademik çalışmalarda, eğitim-öğretim süreçlerinde ve araştırmalarda ÜYZ kullanımı açıkça belirtilmelidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Önemli Not:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ÜYZ'nın dış kaynaklara atıf yapabilme yeteneği giderek gelişmekle birlikte, bu araçlar, mevcut yazılı içeriklere dayanarak eğitildiği için zaman zaman gerçeğe aykırı sonuçlar üretebilme riskini taşımaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Genel İlkeler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "1. Şeffaflık ÜYZ araçlarının kullanımında şeffaflık esastır. Akademik çalışmalarda, eğitim-öğretim süreçlerinde ve araştırmalarda ÜYZ kullanımı açıkça belirtilmelidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "2. Akademik Dürüstlük",
+   "tam_metin": "(1) 2. Akademik Dürüstlük ÜYZ araçları, akademik dürüstlük ilkelerine uygun şekilde kullanılmalıdır. Bu araçlar, özgün düşünme ve fikir üretme süreçlerini destekleyici olarak görülmeli, asla intihal veya akademik aldatmaya yönelik kullanılmamalıdır.\n(2) 3. Veri Güvenliği ve Mahremiyet ÜYZ araçlarında kişisel, kurumsal veya hassas verilerin kullanımı, veri güvenliği ve mahremiyet ilkelerine uygun olmalıdır. Hassas verilerin kamuya açık ÜYZ araçlarına girilmemesi esastır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2. Akademik Dürüstlük ÜYZ araçları, akademik dürüstlük ilkelerine uygun şekilde kullanılmalıdır. Bu araçlar, özgün düşünme ve fikir üretme süreçlerini destekleyici olarak görülmeli, asla intihal veya akademik aldatmaya yönelik kullanılmamalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "3. Veri Güvenliği ve Mahremiyet ÜYZ araçlarında kişisel, kurumsal veya hassas verilerin kullanımı, veri güvenliği ve mahremiyet ilkelerine uygun olmalıdır. Hassas verilerin kamuya açık ÜYZ araçlarına girilmemesi esastır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m4",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 4",
+   "madde_basligi": "4. Etik Kullanım",
+   "tam_metin": "(1) 4. Etik Kullanım ÜYZ araçları, etik değerlere, insan haklarına ve akademik tarafsızlığa uygun şekilde kullanılmalıdır. Önyargı içeren, yanıltıcı veya manipülatif içerik üretiminden kaçınılmalıdır.\n(2) 5. Eleştirel Değerlendirme ÜYZ araçlarının sunduğu içerik ve öneriler eleştirel bir bakış açısıyla değerlendirilmeli, doğruluk ve güvenilirlik açısından kontrol edilmelidir. Akademik çıktılarda, ÜYZ katkısının bilimsel standartlara uygunluğu sağlanmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4. Etik Kullanım ÜYZ araçları, etik değerlere, insan haklarına ve akademik tarafsızlığa uygun şekilde kullanılmalıdır. Önyargı içeren, yanıltıcı veya manipülatif içerik üretiminden kaçınılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "5. Eleştirel Değerlendirme ÜYZ araçlarının sunduğu içerik ve öneriler eleştirel bir bakış açısıyla değerlendirilmeli, doğruluk ve güvenilirlik açısından kontrol edilmelidir. Akademik çıktılarda, ÜYZ katkısının bilimsel standartlara uygunluğu sağlanmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m5",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 5",
+   "madde_basligi": "6. Disiplinlerarası Esneklik",
+   "tam_metin": "(1) 6. Disiplinlerarası Esneklik ÜYZ kullanımı, farklı disiplinlerde farklı standartlar gerektirebilir. Bu nedenle fakülteler veya bölüm bazlı kılavuzlar üniversitemiz üretken yapay zeka kullanım ilkeleriyle çelişmemek kaydıyla yayımlanabilir, örnek uygulamalar ve iyi deneyimler paylaşılabilir.\n(2) 7. Yasal ve Kurumsal Uyum ÜYZ kullanımı, YÖK rehberlerine, KVKK'ya, fikri mülkiyet hukukuna ve ODTÜ'nün mevcut akademik dürüstlük, etik ve BT politikalarına uygun olmalıdır. Telif hakları, veri gizliliği ve etik kurallara aykırı kullanımlar disiplin prosedürlerine tabidir. ÜYZ kullanımının uygun şekilde belirtilmemesi durumunda öğrenciler ODTÜ Akademik Dürüstlük Kılavuzu kapsamında sorumlu tutulabilir.\n(3) Role Göre Kullanım İlkeleri Öğretim Üyeleri için İlkeler Eğitim-Öğretim Tasarımı: Öğretim üyeleri, ÜYZ araçlarını ders içeriklerini zenginleştirmek, öğretim materyallerini geliştirmek ve farklı öğrenme stillerine hitap eden eğitim-öğretim yöntemleri tasarlamak için kullanabilirler.\n(4) Ölçme ve Değerlendirme: ÜYZ araçları, sınav ve ödev hazırlama süreçlerinde yardımcı bir araç olarak kullanılabilir, ancak ölçme değerlendirme süreçlerinin güvenilirliği ve geçerliliği her zaman öncelikli olmalıdır.\n(5) Öğrenci Çalışmalarının Değerlendirilmesi: Öğretim üyeleri, öğrencilerin ÜYZ kullanımını ödev ve projelerinde izin verdiği ölçüde ve kullanım şeklini açıkça belirterek (örneğin ders izlencelerinde) destekleyebilirler.\n(6) Şeffaflık Sorumluluğu: Öğretim üyeleri, hangi ders etkinliklerinde ÜYZ kullanımına izin verildiğini, hangilerinde kısıtlandığını ve değerlendirme kriterlerini ders başlangıcında açıkça belirtmelidir.\n(7) Akademik Uyum: ÜYZ kullanımının akademik etik, telif hakkı ve kurumsal düzenlemelerle uyumlu olması için öğretim üyeleri örnek uygulamalar sunmalı, öğrencilerin beyanlarını kontrol etmelidir.\n(8) Öğrenciler için İlkeler Akademik Çalışmalarda Kullanım: Öğrenciler, ÜYZ araçlarını akademik çalışmalarında dersin öğretim üyesi tarafından belirlenen kurallar çerçevesinde kullanabilirler. Kullanımın kapsamı ve şekli öğrenci tarafından şeffaf bir şekilde belirtilmelidir.\n(9) Öğrenmeyi Destekleyici Araç Olarak Kullanım: ÜYZ araçları, karmaşık konuları anlamak, farklı perspektifler geliştirmek ve öğrenme sürecini desteklemek için kullanılabilir.\n(10) Özgün Düşünce Geliştirme: Öğrenciler, ÜYZ araçlarını kendi özgün düşüncelerini geliştirmek için bir yardımcı olarak kullanmalı, bu araçların ürettiği içeriği eleştirel bir bakış açısıyla değerlendirmelidir.\n(11) Kaynak Gösterme Sorumluluğu: ÜYZ araçları, irade ve sorumluluk taşıyamadıkları için akademik çalışmalarda yazar olarak gösterilemez. [...] ÜYZ kullanılarak elde edilen içeriklerin doğruluğunun teyit edilmesi, uygun kaynaklardan alıntı yapılması ve kaynakça kurallarına uygun şekilde sunulması öğrencinin sorumluluğundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "6. Disiplinlerarası Esneklik ÜYZ kullanımı, farklı disiplinlerde farklı standartlar gerektirebilir. Bu nedenle fakülteler veya bölüm bazlı kılavuzlar üniversitemiz üretken yapay zeka kullanım ilkeleriyle çelişmemek kaydıyla yayımlanabilir, örnek uygulamalar ve iyi deneyimler paylaşılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "7. Yasal ve Kurumsal Uyum ÜYZ kullanımı, YÖK rehberlerine, KVKK'ya, fikri mülkiyet hukukuna ve ODTÜ'nün mevcut akademik dürüstlük, etik ve BT politikalarına uygun olmalıdır. Telif hakları, veri gizliliği ve etik kurallara aykırı kullanımlar disiplin prosedürlerine tabidir. ÜYZ kullanımının uygun şekilde belirtilmemesi durumunda öğrenciler ODTÜ Akademik Dürüstlük Kılavuzu kapsamında sorumlu tutulabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Role Göre Kullanım İlkeleri Öğretim Üyeleri için İlkeler Eğitim-Öğretim Tasarımı: Öğretim üyeleri, ÜYZ araçlarını ders içeriklerini zenginleştirmek, öğretim materyallerini geliştirmek ve farklı öğrenme stillerine hitap eden eğitim-öğretim yöntemleri tasarlamak için kullanabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ölçme ve Değerlendirme: ÜYZ araçları, sınav ve ödev hazırlama süreçlerinde yardımcı bir araç olarak kullanılabilir, ancak ölçme değerlendirme süreçlerinin güvenilirliği ve geçerliliği her zaman öncelikli olmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenci Çalışmalarının Değerlendirilmesi: Öğretim üyeleri, öğrencilerin ÜYZ kullanımını ödev ve projelerinde izin verdiği ölçüde ve kullanım şeklini açıkça belirterek (örneğin ders izlencelerinde) destekleyebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Şeffaflık Sorumluluğu: Öğretim üyeleri, hangi ders etkinliklerinde ÜYZ kullanımına izin verildiğini, hangilerinde kısıtlandığını ve değerlendirme kriterlerini ders başlangıcında açıkça belirtmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Akademik Uyum: ÜYZ kullanımının akademik etik, telif hakkı ve kurumsal düzenlemelerle uyumlu olması için öğretim üyeleri örnek uygulamalar sunmalı, öğrencilerin beyanlarını kontrol etmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Öğrenciler için İlkeler Akademik Çalışmalarda Kullanım: Öğrenciler, ÜYZ araçlarını akademik çalışmalarında dersin öğretim üyesi tarafından belirlenen kurallar çerçevesinde kullanabilirler. Kullanımın kapsamı ve şekli öğrenci tarafından şeffaf bir şekilde belirtilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Öğrenmeyi Destekleyici Araç Olarak Kullanım: ÜYZ araçları, karmaşık konuları anlamak, farklı perspektifler geliştirmek ve öğrenme sürecini desteklemek için kullanılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Özgün Düşünce Geliştirme: Öğrenciler, ÜYZ araçlarını kendi özgün düşüncelerini geliştirmek için bir yardımcı olarak kullanmalı, bu araçların ürettiği içeriği eleştirel bir bakış açısıyla değerlendirmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Kaynak Gösterme Sorumluluğu: ÜYZ araçları, irade ve sorumluluk taşıyamadıkları için akademik çalışmalarda yazar olarak gösterilemez. [...] ÜYZ kullanılarak elde edilen içeriklerin doğruluğunun teyit edilmesi, uygun kaynaklardan alıntı yapılması ve kaynakça kurallarına uygun şekilde sunulması öğrencinin sorumluluğundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m6",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 6",
+   "madde_basligi": "6. Disiplinlerarası Esneklik",
+   "tam_metin": "(1) Veri Güvenliği Bilinci: Öğrenciler, ÜYZ araçlarını kullanırken kişisel veya hassas verilerin güvenliğine dikkat etmeli, bu tür verileri kamuya açık ÜYZ platformlarında paylaşmaktan kaçınmalıdır.\n(2) Araştırmacılar için İlkeler Araştırma Sürecinde Kullanım: Araştırmacılar, ÜYZ araçlarını literatür taraması, veri analizi, hipotez geliştirme ve araştırma tasarımı gibi süreçlerde yardımcı bir araç olarak kullanabilirler.\n(3) Bilimsel Yayınlarda Şeffaflık: Araştırmacılar, bilimsel yayınlarında ÜYZ kullanımını şeffaf bir şekilde belirtmeli, hangi aşamalarda ve ne ölçüde kullanıldığını açıklamalıdırlar.\n(4) Veri Güvenliği ve Gizlilik: Araştırma verilerinin ÜYZ araçlarında kullanımı, veri güvenliği, gizlilik ve etik kurallar çerçevesinde olmalıdır. Özellikle hassas veya kişisel veri içeren araştırmalarda bu hususa özen gösterilmelidir.\n(5) Doğrulama: ÜYZ araçlarının ürettiği içerik veya analizler, bilimsel yöntemlerle doğrulanmalıdır. Bu araçların çıktıları eleştirel bir şekilde değerlendirilmeli ve bilimsel standartlara uygunluğu kontrol edilmelidir.\n(6) İş Birliği ve Paylaşım: Araştırmacılar, ÜYZ kullanımında edindikleri deneyim ve bilgileri akademik toplulukla paylaşarak, bu alandaki bilgi birikinin gelişmesine katkıda bulunmalıdırlar.\n(7) Öğrenciler için Kullanımda Tanımlar ve Sınırlar Kopya Sayılan Durumlar Kaynak Göstermeden Kullanım Doğrudan ÜYZ çıktılarının kaynak gösterilmeden kullanımı. ÜYZ tarafından üretilen içeriklerin doğruluğunun güvenilir kaynaklarla teyit edilmeden... kullanılması.\n(8) Sahte Kaynak Üretimi ÜYZ'nin var olmayan akademik kaynaklar, alıntılar veya veriler oluşturması ve bunların gerçekmiş gibi sunulması.\n(9) İzinsiz Kullanım Sınav, proje ve değerlendirmelerde öğretim elemanının açık izni olmadan ÜYZ kullanmak.\n(10) Özgün Düşünceyi Devre Dışı Bırakma ÜYZ'nin, öğrencinin öğrenme sürecini, kendi analiz, sentez ve eleştirel düşünme becerilerini tamamen devre dışı bırakacak şekilde kullanılması.\n(11) Şeffaf Olunmaması ÜYZ kullanımının izinli ancak bildirilmesi zorunlu olduğu ödevlerde bu kullanımı belirtmemek.\n(12) Kopya Sayılmayan Durumlar Destekleyici Araç Olarak Kullanım ÜYZ'nin dil bilgisi düzeltmeleri, kaynak tarama veya format düzenleme gibi teknik destek amaçlı kullanımı (Örn:\n(13) Grammarly, Semantic Scholar).\n(14) Fikir Geliştirme ve Taslak Oluşturma Beyin fırtınası yapmak, ana hatları belirlemek veya karmaşık kavramları sadeleştirmek amaçlı kullanım. (Ancak üretilen içerik güvenilir kaynaklarla teyit edilmeli ve uygun şekilde alıntılanmalıdır).\n(15) Açıkça Bildirilen Kullanım Öğretim üyesinin izin verdiği ölçüde, ÜYZ kullanımının şeffaf bir şekilde raporlanması.\n(16) Eğitsel Amaçlı Denemeler Öğretim üyelerinin rehberliğinde, ÜYZ'nin karşılaştırmalı analiz veya teknoloji okuryazarlığı geliştirme amaçlı kullanımı.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Veri Güvenliği Bilinci: Öğrenciler, ÜYZ araçlarını kullanırken kişisel veya hassas verilerin güvenliğine dikkat etmeli, bu tür verileri kamuya açık ÜYZ platformlarında paylaşmaktan kaçınmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Araştırmacılar için İlkeler Araştırma Sürecinde Kullanım: Araştırmacılar, ÜYZ araçlarını literatür taraması, veri analizi, hipotez geliştirme ve araştırma tasarımı gibi süreçlerde yardımcı bir araç olarak kullanabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bilimsel Yayınlarda Şeffaflık: Araştırmacılar, bilimsel yayınlarında ÜYZ kullanımını şeffaf bir şekilde belirtmeli, hangi aşamalarda ve ne ölçüde kullanıldığını açıklamalıdırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Veri Güvenliği ve Gizlilik: Araştırma verilerinin ÜYZ araçlarında kullanımı, veri güvenliği, gizlilik ve etik kurallar çerçevesinde olmalıdır. Özellikle hassas veya kişisel veri içeren araştırmalarda bu hususa özen gösterilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Doğrulama: ÜYZ araçlarının ürettiği içerik veya analizler, bilimsel yöntemlerle doğrulanmalıdır. Bu araçların çıktıları eleştirel bir şekilde değerlendirilmeli ve bilimsel standartlara uygunluğu kontrol edilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İş Birliği ve Paylaşım: Araştırmacılar, ÜYZ kullanımında edindikleri deneyim ve bilgileri akademik toplulukla paylaşarak, bu alandaki bilgi birikinin gelişmesine katkıda bulunmalıdırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrenciler için Kullanımda Tanımlar ve Sınırlar Kopya Sayılan Durumlar Kaynak Göstermeden Kullanım Doğrudan ÜYZ çıktılarının kaynak gösterilmeden kullanımı. ÜYZ tarafından üretilen içeriklerin doğruluğunun güvenilir kaynaklarla teyit edilmeden... kullanılması.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Sahte Kaynak Üretimi ÜYZ'nin var olmayan akademik kaynaklar, alıntılar veya veriler oluşturması ve bunların gerçekmiş gibi sunulması.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "İzinsiz Kullanım Sınav, proje ve değerlendirmelerde öğretim elemanının açık izni olmadan ÜYZ kullanmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Özgün Düşünceyi Devre Dışı Bırakma ÜYZ'nin, öğrencinin öğrenme sürecini, kendi analiz, sentez ve eleştirel düşünme becerilerini tamamen devre dışı bırakacak şekilde kullanılması.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Şeffaf Olunmaması ÜYZ kullanımının izinli ancak bildirilmesi zorunlu olduğu ödevlerde bu kullanımı belirtmemek.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Kopya Sayılmayan Durumlar Destekleyici Araç Olarak Kullanım ÜYZ'nin dil bilgisi düzeltmeleri, kaynak tarama veya format düzenleme gibi teknik destek amaçlı kullanımı (Örn:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Grammarly, Semantic Scholar).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Fikir Geliştirme ve Taslak Oluşturma Beyin fırtınası yapmak, ana hatları belirlemek veya karmaşık kavramları sadeleştirmek amaçlı kullanım. (Ancak üretilen içerik güvenilir kaynaklarla teyit edilmeli ve uygun şekilde alıntılanmalıdır).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Açıkça Bildirilen Kullanım Öğretim üyesinin izin verdiği ölçüde, ÜYZ kullanımının şeffaf bir şekilde raporlanması.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Eğitsel Amaçlı Denemeler Öğretim üyelerinin rehberliğinde, ÜYZ'nin karşılaştırmalı analiz veya teknoloji okuryazarlığı geliştirme amaçlı kullanımı.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m7",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 7",
+   "madde_basligi": "6. Disiplinlerarası Esneklik",
+   "tam_metin": "(1) Şüpheli Durumlarda İzlenecek Prosedür Otomatik Tespit Sistemleri Turnitin, iThenticate gibi araçlarla ÜYZ çıktıları taranacak, ancak yalnızca bu sonuçlar tek kanıt olarak kabul edilmeyecektir.\n(2) Örnek: Yüksek oranda AI benzerliği tespit edilen çalışmalarda, öğrencinin savunma hakkı olacaktır.\n(3) İnsan-Makine İş Birliği ile Değerlendirme Öğretim üyeleri metnin yapısı, argüman kalitesi ve öğrencinin geçmiş çalışmalarıyla tutarlılığı üzerinden insan-makine iş birliği ile değerlendirme yapacaktır.\n(4) Örnek: Öğrencinin önceki çalışmalarıyla dil ve argüman kalitesinin karşılaştırılması.\n(5) İtiraz ve Uzlaşma Mekanizmaları Şüpheli durumlarda öğrenciyle görüşme sağlanacak, öğrencinin kullandığı araçları ve üretim sürecini belgeleyen notlar istenebilecektir.\n(6) Örnek: Öğrencinin, ÜYZ kullanımını belgeleyen taslakları veya araştırma süreçlerini sunma hakkı ve sorumluluğu.\n(7) Önleyici Tedbirler ve Eğitimler Yapay Zeka Okuryazarlığı Tüm bölümlerde ÜYZ okuryazarlığını geliştirmek amacıyla seminerler ve çevrimiçi modüller uygulanacaktır.\n(8) Beyan Formları Ödev ve projelerde, ÜYZ kullanımına dair beyan formu veya şablonları kullanılacaktır.\n(9) Sınavlar Açık uçlu sorular, proje tabanlı ödevler ve yaratıcı içerik üretimi teşvik edilerek, özgün katkı ölçülmeye çalışılacaktır.\n(10) Bu ilkeler, ODTÜ’nün akademik dürüstlük ilkeleri, YÖK rehberleri ve uluslararası etik standartlarla uyumlu olacak şekilde hazırlanmış olup, uygulama sahasında ortaya çıkabilecek sorunları öngörmek ve çözüm yolları sunmak amacıyla tasarlanmıştır.\n(11) Üretken yapay zekâ araçlarını hangi durumlarda kullanabilirim? Dersin öğretim üyesi tarafından aksi belirtilmedikçe, ÜYZ araçlarını öğrenmeyi destekleyici, biçimsel düzenleme veya içerik üretimini planlama amacıyla kullanabilirsiniz. Ancak kullanımınızı her zaman şeffaf bir şekilde belirtmeniz gerekir.\n(12) Üretken yapay zekâ ile yazdığım bir metni kaynak göstermek zorunda mıyım? Evet, Üretken yapay zekâ (ÜYZ) ile yazdığınız bir metni kullanırken kaynak göstermek zorundasınız. ÜYZ, belirli bir kaynağa dayalı olmayabilir ve ürettiği metinler genellikle doğruluğu teyit edilmiş bilgilere dayanmaz. Bu nedenle, ÜYZ tarafından oluşturulan metni kullanmadan önce ilgili literatürü tarayarak güvenilir kaynaklarla doğrulamalı ve akademik dürüstlük kurallarına uygun şekilde alıntılar yapmalısınız. ÜYZ'nin ürettiği içerik, çalışmanın temelini oluşturmamalı;\n(13) yalnızca sınırlı ölçüde kullanılmalı, öğrencinin özgün katkısını tamamlayıcı nitelikte olmalı ve güvenilir kaynaklarla desteklenmelidir.\n(14) Sınav sırasında veya ödev ve projelerde ÜYZ kullanımı serbest mi? Hayır. Sınavlarda veya ödev ve projelerde ÜYZ kullanımı yalnızca öğretim üyesi açıkça izin vermişse mümkündür. Aksi takdirde, bu tür bir kullanım akademik dürüstlük ihlali sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Şüpheli Durumlarda İzlenecek Prosedür Otomatik Tespit Sistemleri Turnitin, iThenticate gibi araçlarla ÜYZ çıktıları taranacak, ancak yalnızca bu sonuçlar tek kanıt olarak kabul edilmeyecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Örnek: Yüksek oranda AI benzerliği tespit edilen çalışmalarda, öğrencinin savunma hakkı olacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İnsan-Makine İş Birliği ile Değerlendirme Öğretim üyeleri metnin yapısı, argüman kalitesi ve öğrencinin geçmiş çalışmalarıyla tutarlılığı üzerinden insan-makine iş birliği ile değerlendirme yapacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Örnek: Öğrencinin önceki çalışmalarıyla dil ve argüman kalitesinin karşılaştırılması.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İtiraz ve Uzlaşma Mekanizmaları Şüpheli durumlarda öğrenciyle görüşme sağlanacak, öğrencinin kullandığı araçları ve üretim sürecini belgeleyen notlar istenebilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Örnek: Öğrencinin, ÜYZ kullanımını belgeleyen taslakları veya araştırma süreçlerini sunma hakkı ve sorumluluğu.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Önleyici Tedbirler ve Eğitimler Yapay Zeka Okuryazarlığı Tüm bölümlerde ÜYZ okuryazarlığını geliştirmek amacıyla seminerler ve çevrimiçi modüller uygulanacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Beyan Formları Ödev ve projelerde, ÜYZ kullanımına dair beyan formu veya şablonları kullanılacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Sınavlar Açık uçlu sorular, proje tabanlı ödevler ve yaratıcı içerik üretimi teşvik edilerek, özgün katkı ölçülmeye çalışılacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Bu ilkeler, ODTÜ’nün akademik dürüstlük ilkeleri, YÖK rehberleri ve uluslararası etik standartlarla uyumlu olacak şekilde hazırlanmış olup, uygulama sahasında ortaya çıkabilecek sorunları öngörmek ve çözüm yolları sunmak amacıyla tasarlanmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Üretken yapay zekâ araçlarını hangi durumlarda kullanabilirim? Dersin öğretim üyesi tarafından aksi belirtilmedikçe, ÜYZ araçlarını öğrenmeyi destekleyici, biçimsel düzenleme veya içerik üretimini planlama amacıyla kullanabilirsiniz. Ancak kullanımınızı her zaman şeffaf bir şekilde belirtmeniz gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Üretken yapay zekâ ile yazdığım bir metni kaynak göstermek zorunda mıyım? Evet, Üretken yapay zekâ (ÜYZ) ile yazdığınız bir metni kullanırken kaynak göstermek zorundasınız. ÜYZ, belirli bir kaynağa dayalı olmayabilir ve ürettiği metinler genellikle doğruluğu teyit edilmiş bilgilere dayanmaz. Bu nedenle, ÜYZ tarafından oluşturulan metni kullanmadan önce ilgili literatürü tarayarak güvenilir kaynaklarla doğrulamalı ve akademik dürüstlük kurallarına uygun şekilde alıntılar yapmalısınız. ÜYZ'nin ürettiği içerik, çalışmanın temelini oluşturmamalı;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "yalnızca sınırlı ölçüde kullanılmalı, öğrencinin özgün katkısını tamamlayıcı nitelikte olmalı ve güvenilir kaynaklarla desteklenmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Sınav sırasında veya ödev ve projelerde ÜYZ kullanımı serbest mi? Hayır. Sınavlarda veya ödev ve projelerde ÜYZ kullanımı yalnızca öğretim üyesi açıkça izin vermişse mümkündür. Aksi takdirde, bu tür bir kullanım akademik dürüstlük ihlali sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_uretken_yapay_zeka_kullanim_ilke_ve_esaslari_m8",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 8",
+   "madde_basligi": "6. Disiplinlerarası Esneklik",
+   "tam_metin": "(1) ÜYZ’nin verdiği yanıtlar her zaman doğru mudur? Hayır. ÜYZ araçları zaman zaman hatalı, eksik veya uydurma bilgiler sunabilir. Bu nedenle, verilen bilgilerin doğruluğu mutlaka kontrol edilmelidir.\n(2) ÜYZ kullanımı tespit edilirse ne olur? Uygunsuz veya bildirimsiz ÜYZ kullanımı tespit edilirse, öğrenci ilgili birimce değerlendirilir. Gerekirse disiplin soruşturması başlatılabilir.\n(3) Üniversite bana hangi ÜYZ araçlarını öneriyor? ODTÜ, kullanıcı verisini güvenli şekilde işleyen ve etik kullanım ilkelerine uygun araçların kullanılmasını önermektedir.\n(4) ÜYZ kullanımı ile ilgili daha fazla bilgiye nereden ulaşabilirim? ODTÜ Uzaktan Eğitim Uygulama ve Araştırma Merkezi ve Bilgi İşlem Daire Başkanlığı tarafından hazırlanan kılavuzlara ve seminer kayıtlarına ulaşabilir, danışma kurullarından destek alabilirsiniz.\n(5) Bu ilkeler, ODTÜ'nün teknolojiye olan bağlılığının ve akademik dürüstlük değerlerinin bir yansımasıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ÜYZ’nin verdiği yanıtlar her zaman doğru mudur? Hayır. ÜYZ araçları zaman zaman hatalı, eksik veya uydurma bilgiler sunabilir. Bu nedenle, verilen bilgilerin doğruluğu mutlaka kontrol edilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ÜYZ kullanımı tespit edilirse ne olur? Uygunsuz veya bildirimsiz ÜYZ kullanımı tespit edilirse, öğrenci ilgili birimce değerlendirilir. Gerekirse disiplin soruşturması başlatılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversite bana hangi ÜYZ araçlarını öneriyor? ODTÜ, kullanıcı verisini güvenli şekilde işleyen ve etik kullanım ilkelerine uygun araçların kullanılmasını önermektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "ÜYZ kullanımı ile ilgili daha fazla bilgiye nereden ulaşabilirim? ODTÜ Uzaktan Eğitim Uygulama ve Araştırma Merkezi ve Bilgi İşlem Daire Başkanlığı tarafından hazırlanan kılavuzlara ve seminer kayıtlarına ulaşabilir, danışma kurullarından destek alabilirsiniz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu ilkeler, ODTÜ'nün teknolojiye olan bağlılığının ve akademik dürüstlük değerlerinin bir yansımasıdır.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

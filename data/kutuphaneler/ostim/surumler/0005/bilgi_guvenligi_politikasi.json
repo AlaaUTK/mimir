@@ -1,0 +1,72 @@
+{
+ "mevzuat_id": "mevzuat:bilgi_guvenligi_politikasi",
+ "ad": "OSTİM Teknik Üniversitesi Bilgi Güvenliği Politikası",
+ "kisa_ad": "Bilgi Güvenliği Politikası",
+ "madde_prefix": "bilgi_guvenligi_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "103 BİLGİ GÜVENLİĞİ POLİTİKASI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:bilgi_guvenligi_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "BİLGİ GÜVENLİĞİ POLİTİKASI",
+   "tam_metin": "(1) BİLGİ GÜVENLİĞİ POLİTİKASI Sayfa No OSTİM Teknik Üniversitesi Bilgi Güvenliği Politikası OSTİM Teknik Üniversitesi olarak, bilgi güvenliğini, gizlilik, bütünlük ve erişilebilirlik ilkelerine dayalı olarak ele alıyor; hem iç hem de dış kaynaklardan gelebilecek tüm tehditlere karşı bilginin korunmasını sağlamayı temel hedef olarak belirliyoruz. Amacımız, gerçekleştirilen tüm faaliyetlerin etkin, doğru, hızlı ve güvenli bir şekilde yürütülmesini teminat altına almaktır.\n(2) Bu hedeflere ulaşabilmek ve potansiyel riskleri etkili bir şekilde yönetebilmek adına, üniversitemiz ISO 27001 Bilgi Güvenliği Yönetim Sistemi (BGYS) standardına uygun süreçler yürütmektedir.\n(3) OSTİM Teknik Üniversitesi, bilgi güvenliği alanında aşağıdaki taahhütleri yerine getirmektedir:\n(4) • Bilgi Güvenliği Yönetim Sistemi'ni TS/ISO 27001:2022 standardına uygun olarak yapılandıracak ve yönetecektir.\n(5) • Bilgi güvenliğiyle ilgili tüm yasal düzenlemelere tam uyum sağlayacaktır.\n(6) • Teknolojideki hızlı gelişmeler ve artan siber tehditler karşısında risk değerlendirmelerini sürekli güncel tutacak ve önlemlerini geliştirecektir.\n(7) • Bilgi güvenliği seviyesini sürekli olarak iyileştirme ve güçlendirme çabalarını sürdürecektir.\n(8) • Üniversitemizdeki tüm paydaşların bilgi güvenliği farkındalığını artırmak amacıyla eğitimler ve bilgilendirme faaliyetleri düzenleyecektir.\n(9) • Bilgi güvenliğine aykırı hareket eden şahıslara, ilgili yasal mevzuat çerçevesinde gerekli yaptırımlar uygulanacaktır.\n(10) Bu doğrultuda, OSTİM Teknik Üniversitesi olarak bilgi güvenliğini en üst seviyede tutmayı ve tüm paydaşlarımızın güvenliğini sağlamayı taahhüt ediyoruz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BİLGİ GÜVENLİĞİ POLİTİKASI Sayfa No OSTİM Teknik Üniversitesi Bilgi Güvenliği Politikası OSTİM Teknik Üniversitesi olarak, bilgi güvenliğini, gizlilik, bütünlük ve erişilebilirlik ilkelerine dayalı olarak ele alıyor; hem iç hem de dış kaynaklardan gelebilecek tüm tehditlere karşı bilginin korunmasını sağlamayı temel hedef olarak belirliyoruz. Amacımız, gerçekleştirilen tüm faaliyetlerin etkin, doğru, hızlı ve güvenli bir şekilde yürütülmesini teminat altına almaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu hedeflere ulaşabilmek ve potansiyel riskleri etkili bir şekilde yönetebilmek adına, üniversitemiz ISO 27001 Bilgi Güvenliği Yönetim Sistemi (BGYS) standardına uygun süreçler yürütmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "OSTİM Teknik Üniversitesi, bilgi güvenliği alanında aşağıdaki taahhütleri yerine getirmektedir:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Bilgi Güvenliği Yönetim Sistemi'ni TS/ISO 27001:2022 standardına uygun olarak yapılandıracak ve yönetecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Bilgi güvenliğiyle ilgili tüm yasal düzenlemelere tam uyum sağlayacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Teknolojideki hızlı gelişmeler ve artan siber tehditler karşısında risk değerlendirmelerini sürekli güncel tutacak ve önlemlerini geliştirecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Bilgi güvenliği seviyesini sürekli olarak iyileştirme ve güçlendirme çabalarını sürdürecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Üniversitemizdeki tüm paydaşların bilgi güvenliği farkındalığını artırmak amacıyla eğitimler ve bilgilendirme faaliyetleri düzenleyecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• Bilgi güvenliğine aykırı hareket eden şahıslara, ilgili yasal mevzuat çerçevesinde gerekli yaptırımlar uygulanacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Bu doğrultuda, OSTİM Teknik Üniversitesi olarak bilgi güvenliğini en üst seviyede tutmayı ve tüm paydaşlarımızın güvenliğini sağlamayı taahhüt ediyoruz.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

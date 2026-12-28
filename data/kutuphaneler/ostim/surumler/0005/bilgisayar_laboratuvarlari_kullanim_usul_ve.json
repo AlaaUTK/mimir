@@ -1,0 +1,374 @@
+{
+ "mevzuat_id": "mevzuat:bilgisayar_laboratuvarlari_kullanim_usul_ve",
+ "ad": "OSTİM Teknik Üniversitesi Bilgisayar Laboratuvarları Kullanım Usul ve Esasları",
+ "kisa_ad": "Bilgisayar Laboratuvarları Kullanım Usul ve Esasları",
+ "madde_prefix": "bilgisayar_laboratuvarlari_kullanim_usul_ve",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "086 BİLGİSAYAR LABORATUVARLARI KULLANIM USUL VE ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Usul ve Esasların amacı; Üniversite bünyesinde bulunan bilgisayar laboratuvarlarının eğitim-öğretim, araştırma ve akademik faaliyetler kapsamında güvenli, düzenli, disiplinli ve sürdürülebilir bir şekilde kullanılmasına ilişkin idari ve teknik çerçeveyi belirlemek; görev, yetki ve sorumlulukları açık biçimde tanımlamak ve uygulama birliğini sağlamaktır.\n(2) Bu metin, laboratuvarların günlük işletimine ilişkin uygulama esaslarını düzenler ve ilgili birimlerin sorumluluk alanlarını netleştirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasların amacı; Üniversite bünyesinde bulunan bilgisayar laboratuvarlarının eğitim-öğretim, araştırma ve akademik faaliyetler kapsamında güvenli, düzenli, disiplinli ve sürdürülebilir bir şekilde kullanılmasına ilişkin idari ve teknik çerçeveyi belirlemek; görev, yetki ve sorumlulukları açık biçimde tanımlamak ve uygulama birliğini sağlamaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu metin, laboratuvarların günlük işletimine ilişkin uygulama esaslarını düzenler ve ilgili birimlerin sorumluluk alanlarını netleştirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Usul ve Esaslar, Üniversiteye bağlı fakülte, yüksekokul, meslek yüksekokulu ve enstitüler bünyesinde yer alan tüm bilgisayar laboratuvarlarını kapsar.\n(2) Laboratuvarların planlanması, kullanımı, gözetimi, teslim-tesellüm süreçleri ile teknik destek mekanizmaları bu metin hükümlerine tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, Üniversiteye bağlı fakülte, yüksekokul, meslek yüksekokulu ve enstitüler bünyesinde yer alan tüm bilgisayar laboratuvarlarını kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Laboratuvarların planlanması, kullanımı, gözetimi, teslim-tesellüm süreçleri ile teknik destek mekanizmaları bu metin hükümlerine tabidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda geçen;\na) Üniversite: OSTİM Teknik Üniversitesini,\nb) BYDB : Bilgi Yönetimi Daire Başkanlığını,\nc) Birim: Laboratuvarın bağlı bulunduğu fakülte, yüksekokul, meslek yüksekokulu veya enstitüyü,\nç) Fakülte Temsilcisi: Birim amiri tarafından laboratuvar işletim süreçlerini koordine etmek üzere görevlendirilen (araştırma görevlisi veya idari) personeli,\nd) Asistan Öğrenci: Laboratuvarların günlük işletimi amacıyla birimler tarafından görevlendirilen stajyer veya asistan öğrencileri,\ne) Laboratuvar Teknisyeni: Laboratuvar işletim süreçlerinde teknik koordinasyon sağlamak üzere görevlendirilecek personeli ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "BYDB : Bilgi Yönetimi Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Birim: Laboratuvarın bağlı bulunduğu fakülte, yüksekokul, meslek yüksekokulu veya enstitüyü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Fakülte Temsilcisi: Birim amiri tarafından laboratuvar işletim süreçlerini koordine etmek üzere görevlendirilen (araştırma görevlisi veya idari) personeli,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Asistan Öğrenci: Laboratuvarların günlük işletimi amacıyla birimler tarafından görevlendirilen stajyer veya asistan öğrencileri,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Laboratuvar Teknisyeni: Laboratuvar işletim süreçlerinde teknik koordinasyon sağlamak üzere görevlendirilecek personeli ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Temel ilkeler",
+   "tam_metin": "(1) Bilgisayar laboratuvarları yalnızca eğitim-öğretim ve akademik faaliyetler kapsamında kullanılır.\n(2) Laboratuvarların kullanımında kamu malının korunması, disiplin, düzen ve sorumluluk ilkeleri esastır.\n(3) Laboratuvarların kullanım planlaması ilgili birimler tarafından yapılır; plan dışı kullanım talepleri birim amirinin onayına tabidir.\n(4) Laboratuvarlar, kullanım dışında kapalı ve kilitli tutulur; yetkisiz erişime müsaade edilmez. Görev, yetki ve sorumluluklar",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilgisayar laboratuvarları yalnızca eğitim-öğretim ve akademik faaliyetler kapsamında kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Laboratuvarların kullanımında kamu malının korunması, disiplin, düzen ve sorumluluk ilkeleri esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Laboratuvarların kullanım planlaması ilgili birimler tarafından yapılır; plan dışı kullanım talepleri birim amirinin onayına tabidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Laboratuvarlar, kullanım dışında kapalı ve kilitli tutulur; yetkisiz erişime müsaade edilmez. Görev, yetki ve sorumluluklar",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bilgi Yönetimi Daire Başkanlığının görevleri",
+   "tam_metin": "(1) BYDB, laboratuvarların teknik altyapısının kurulumu ve işletim standartlarının oluşturulmasından sorumludur.\n(2) BYDB’nin görevleri aşağıda sunulmuştur:\na) Standart sistem imajlarının hazırlanması ve güncellenmesi,\nb) Lisanslı yazılımların merkezi yönetimi,\nc) Güvenlik güncellemelerinin ve altyapı hizmetlerinin yürütülmesi,\nç) Arıza ve olay bildirimleri kapsamında teknik destek sağlanması.\n(3) Kurulum ve hazırlık süreçlerinin tamamlanmasını müteakip, laboratuvarların günlük idari işletimi birimlere devredecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "BYDB, laboratuvarların teknik altyapısının kurulumu ve işletim standartlarının oluşturulmasından sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "BYDB’nin görevleri aşağıda sunulmuştur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Standart sistem imajlarının hazırlanması ve güncellenmesi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Lisanslı yazılımların merkezi yönetimi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Güvenlik güncellemelerinin ve altyapı hizmetlerinin yürütülmesi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Arıza ve olay bildirimleri kapsamında teknik destek sağlanması."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurulum ve hazırlık süreçlerinin tamamlanmasını müteakip, laboratuvarların günlük idari işletimi birimlere devredecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Birimlerin görev ve sorumlulukları",
+   "tam_metin": "(1) Her birim, sorumluluğunda bulunan bilgisayar laboratuvarlarının düzenli, disiplinli ve amacına uygun şekilde işletilmesinden sorumludur.\n(2) Birimler;\na) Fakülte temsilcisini görevlendirir,\nb) Asistan öğrencileri belirler ve görevlendirir,\nc) Laboratuvar teknisyenlerinin koordinasyonunu sağlar,\nç) Laboratuvarların ders dışı kullanım planlamasını yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Her birim, sorumluluğunda bulunan bilgisayar laboratuvarlarının düzenli, disiplinli ve amacına uygun şekilde işletilmesinden sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birimler;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Fakülte temsilcisini görevlendirir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Asistan öğrencileri belirler ve görevlendirir,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Laboratuvar teknisyenlerinin koordinasyonunu sağlar,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Laboratuvarların ders dışı kullanım planlamasını yürütür."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Asistan öğrencilerin yetki ve sorumlulukları",
+   "tam_metin": "(1) Asistan öğrenciler, sorumlu oldukları laboratuvarlarda aşağıdaki hususlarda yetkili ve sorumludur:\na) Ders öncesinde laboratuvarın fiziki ve teknik kontrolünü yapmak,\nb) Ders öncesinde ve sonrasında laboratuvarı kontrol ederek teslim almak,\nc) Bilgisayar ve çevre birimlerine ilişkin eksiklik veya hasarları tespit etmek,\nç) Tespit edilen hususları kayıt altına almak ve ilgili birime bildirmek,\nd) Kullanım kurallarının uygulanmasını sağlamak,\ne) Arıza ve teknik sorunları BYDB destek sistemi üzerinden bildirmek.\n1) Asistan öğrenciler, görevlerini fakülte temsilcisinin gözetim ve koordinasyonunda yerine getirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Asistan öğrenciler, sorumlu oldukları laboratuvarlarda aşağıdaki hususlarda yetkili ve sorumludur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ders öncesinde laboratuvarın fiziki ve teknik kontrolünü yapmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ders öncesinde ve sonrasında laboratuvarı kontrol ederek teslim almak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bilgisayar ve çevre birimlerine ilişkin eksiklik veya hasarları tespit etmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Tespit edilen hususları kayıt altına almak ve ilgili birime bildirmek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kullanım kurallarının uygulanmasını sağlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Arıza ve teknik sorunları BYDB destek sistemi üzerinden bildirmek.",
+       "alt_bentler": [
+        "Asistan öğrenciler, görevlerini fakülte temsilcisinin gözetim ve koordinasyonunda yerine getirir."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Laboratuvar teknisyenleri",
+   "tam_metin": "(1) Laboratuvar teknisyenleri, sorumlu oldukları bilgisayar laboratuvarlarının teknik sürekliliğinin, düzeninin ve operasyonel işlerliğinin sağlanmasından birinci derecede sorumludur.\n(2) Laboratuvar teknisyenlerinin görev ve sorumlulukları şunlardır:\na) Asistan öğrencilerin görevlerini usulüne uygun şekilde yerine getirmelerini sağlamak ve çalışmalarını koordine etmek,\nb) Laboratuvarların günlük açılış ve kapanış süreçlerinin prosedürlere uygun yürütülmesini sağlamak,\nc) Laboratuvarlarda kullanılan donanım ve çevre birimlerinin periyodik kontrolünü yapmak, envanter takibini yürütmek ve kayıt altına almak,\nç) İşletim standartları ile bilgi güvenliği kurallarının uygulanmasını denetlemek ve uygunsuzlukları raporlamak,\nd) Basit donanım arızalarını gidermek, sarf malzeme ihtiyaçlarını tespit etmek ve ilgili birime bildirmek,\ne) Tespit edilen teknik arıza, güvenlik zafiyeti veya olağan dışı durumları gecikmeksizin BYDB destek sistemi üzerinden bildirmek ve sürecin takibini yapmak,\nf) Laboratuvarların ders ve sınav öncesi teknik hazır bulunuşluğunu sağlamak,\ng) Fakülte temsilcisine aylık faaliyet ve durum raporu sunmak,\nğ) BYDB tarafından belirlenen standart imaj, yazılım ve güvenlik politikalarının sahada uygulanmasını sağlamak ve denetlemek,\nh) Laboratuvarlarda meydana gelen hasar, kayıp veya usulsüz kullanımlara ilişkin tutanak sürecini başlatmak ve kayıt altına almak,\nı) Olağanüstü durumlarda (elektrik kesintisi, sistem arızası, güvenlik ihlali vb.) ilk teknik müdahaleyi gerçekleştirmek ve ilgili birimleri bilgilendirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Laboratuvar teknisyenleri, sorumlu oldukları bilgisayar laboratuvarlarının teknik sürekliliğinin, düzeninin ve operasyonel işlerliğinin sağlanmasından birinci derecede sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Laboratuvar teknisyenlerinin görev ve sorumlulukları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Asistan öğrencilerin görevlerini usulüne uygun şekilde yerine getirmelerini sağlamak ve çalışmalarını koordine etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Laboratuvarların günlük açılış ve kapanış süreçlerinin prosedürlere uygun yürütülmesini sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Laboratuvarlarda kullanılan donanım ve çevre birimlerinin periyodik kontrolünü yapmak, envanter takibini yürütmek ve kayıt altına almak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İşletim standartları ile bilgi güvenliği kurallarının uygulanmasını denetlemek ve uygunsuzlukları raporlamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Basit donanım arızalarını gidermek, sarf malzeme ihtiyaçlarını tespit etmek ve ilgili birime bildirmek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Tespit edilen teknik arıza, güvenlik zafiyeti veya olağan dışı durumları gecikmeksizin BYDB destek sistemi üzerinden bildirmek ve sürecin takibini yapmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Laboratuvarların ders ve sınav öncesi teknik hazır bulunuşluğunu sağlamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Fakülte temsilcisine aylık faaliyet ve durum raporu sunmak,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "BYDB tarafından belirlenen standart imaj, yazılım ve güvenlik politikalarının sahada uygulanmasını sağlamak ve denetlemek,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Laboratuvarlarda meydana gelen hasar, kayıp veya usulsüz kullanımlara ilişkin tutanak sürecini başlatmak ve kayıt altına almak,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Olağanüstü durumlarda (elektrik kesintisi, sistem arızası, güvenlik ihlali vb.) ilk teknik müdahaleyi gerçekleştirmek ve ilgili birimleri bilgilendirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Teslim-Tesellüm ve kayıt süreci",
+   "tam_metin": "(1) Laboratuvarların teslim ve tesellüm işlemleri dijital kayıt sistemi üzerinden yürütülür.\n(2) Ders öncesi ve ders sonrası kontroller düzenli olarak gerçekleştirilir ve kayıt altına alınır.\n(3) Tespit edilen eksiklik ve hasarlar ilgili birim tarafından değerlendirilir ve gerekli hallerde BYDB’ye iletilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Laboratuvarların teslim ve tesellüm işlemleri dijital kayıt sistemi üzerinden yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ders öncesi ve ders sonrası kontroller düzenli olarak gerçekleştirilir ve kayıt altına alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tespit edilen eksiklik ve hasarlar ilgili birim tarafından değerlendirilir ve gerekli hallerde BYDB’ye iletilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yazılım ve sistem düzeni",
+   "tam_metin": "(1) Laboratuvar bilgisayarlarına bireysel veya yetkisiz yazılım kurulumu yapılamaz.\n(2) Yazılım talepleri BYDB üzerinden yürütülür ve lisans ile güvenlik uygunluğu sağlanmadan kurulum gerçekleştirilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Laboratuvar bilgisayarlarına bireysel veya yetkisiz yazılım kurulumu yapılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yazılım talepleri BYDB üzerinden yürütülür ve lisans ile güvenlik uygunluğu sağlanmadan kurulum gerçekleştirilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar, Mütevelli Heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar, Mütevelli Heyet tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:bilgisayar_laboratuvarlari_kullanim_usul_ve_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esasları OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasları OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 23.02.2026 165 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 22.04.2026 92"
+}

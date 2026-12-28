@@ -1,0 +1,907 @@
+{
+ "mevzuat_id": "mevzuat:strateji_gelistirme_birimleri_yonetmeligi",
+ "ad": "Strateji Geliştirme Birimleri Yönetmeliği",
+ "kisa_ad": "Strateji Geliştirme Birimleri Yönetmeliği",
+ "madde_prefix": "strateji_gelistirme_birimleri_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Strateji Geliştirme Birimleri Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; strateji geliştirme birimlerinin çalışma usul ve esaslarını düzenlemektir.\n(2) Bu Yönetmelik, düzenleyici ve denetleyici kurumlar hariç olmak üzere, genel yönetim kapsamındaki kamu idarelerini kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; strateji geliştirme birimlerinin çalışma usul ve esaslarını düzenlemektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmelik, düzenleyici ve denetleyici kurumlar hariç olmak üzere, genel yönetim kapsamındaki kamu idarelerini kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 60 ıncı maddesi ile 22/12/2005 tarihli ve 5436 sayılı Kanunun 15 inci maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 60 ıncı maddesi ile 22/12/2005 tarihli ve 5436 sayılı Kanunun 15 inci maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Bakanlık: Maliye Bakanlığını,\nb) Harcama birimi: Kamu idaresi bütçesinde ödenek tahsis edilen ve harcama yetkisi bulunan birimi,\nc) İdare: Düzenleyici ve denetleyici kurumlar hariç olmak üzere, genel yönetim kapsamındaki her bir kamu idaresini,\nd) Kanun: 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununu,\ne) Müdür: Strateji geliştirme ve malî hizmetlerin yerine getirildiği müdürlüklerin yöneticisini,\nf) Strateji geliştirme birimleri: Strateji geliştirme başkanlıkları ve strateji geliştirme daire başkanlıkları ile strateji geliştirme ve malî hizmetlerin yerine getirildiği müdürlükleri,\ng) Üst yönetici: Bakanlıklarda müsteşarı, Milli Savunma Bakanlığında bakanı, diğer kamu idarelerinde en üst yöneticiyi, il özel idarelerinde valiyi ve belediyelerde belediye başkanını, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bakanlık: Maliye Bakanlığını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Harcama birimi: Kamu idaresi bütçesinde ödenek tahsis edilen ve harcama yetkisi bulunan birimi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İdare: Düzenleyici ve denetleyici kurumlar hariç olmak üzere, genel yönetim kapsamındaki her bir kamu idaresini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kanun: 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Müdür: Strateji geliştirme ve malî hizmetlerin yerine getirildiği müdürlüklerin yöneticisini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Strateji geliştirme birimleri: Strateji geliştirme başkanlıkları ve strateji geliştirme daire başkanlıkları ile strateji geliştirme ve malî hizmetlerin yerine getirildiği müdürlükleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üst yönetici: Bakanlıklarda müsteşarı, Milli Savunma Bakanlığında bakanı, diğer kamu idarelerinde en üst yöneticiyi, il özel idarelerinde valiyi ve belediyelerde belediye başkanını, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m4",
+   "bolum": "İKİNCİ BÖLÜM - Strateji Geliştirme Birimlerinin Fonksiyonları, Görevleri ve Yapılanması",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Strateji geliştirme birimleri",
+   "tam_metin": "(1) Strateji geliştirme birimlerinin görevleri, aşağıda belirtilen fonksiyonlar kapsamında yürütülür:\na) Stratejik yönetim ve planlama.\n1) Misyon belirleme.\n2) Kurumsal ve bireysel hedefler oluşturma.\n3) Veri-analiz ve araştırma-geliştirme.\nb) Performans ve kalite ölçütleri geliştirme.\nc) Yönetim bilgi sistemi.\nd) Malî hizmetler.\n1) Bütçe ve performans programı.\n2) Muhasebe, kesin hesap ve raporlama.\n3) İç kontrol.\n(2) İdarelerin görev alanı ve teşkilat yapılarına göre, bu fonksiyonlar alt birimler tarafından yürütülür. Bu fonksiyonlar birleştirilerek bir veya daha fazla alt birim tarafından yürütülebileceği gibi, bir fonksiyon birden fazla sayıda alt birim tarafından da yürütülebilir. Ancak, malî hizmetler fonksiyonu kapsamında yürütülen iç kontrol faaliyetinin, diğer faaliyetleri yürüten alt birim ve personelden ayrı bir alt birim ve personel tarafından yürütülmesi zorunludur. Genel bütçe kapsamı dışında kalan idarelerde, muhasebe yetkililiği görevi, strateji geliştirme biriminin muhasebe-kesin hesap ve raporlama fonksiyonunu yürüten alt birim yöneticisi tarafından yerine getirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji geliştirme birimlerinin görevleri, aşağıda belirtilen fonksiyonlar kapsamında yürütülür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Stratejik yönetim ve planlama.",
+       "alt_bentler": [
+        "Misyon belirleme.",
+        "Kurumsal ve bireysel hedefler oluşturma.",
+        "Veri-analiz ve araştırma-geliştirme."
+       ]
+      },
+      {
+       "bent_no": "b",
+       "metin": "Performans ve kalite ölçütleri geliştirme."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yönetim bilgi sistemi."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Malî hizmetler.",
+       "alt_bentler": [
+        "Bütçe ve performans programı.",
+        "Muhasebe, kesin hesap ve raporlama.",
+        "İç kontrol."
+       ]
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İdarelerin görev alanı ve teşkilat yapılarına göre, bu fonksiyonlar alt birimler tarafından yürütülür. Bu fonksiyonlar birleştirilerek bir veya daha fazla alt birim tarafından yürütülebileceği gibi, bir fonksiyon birden fazla sayıda alt birim tarafından da yürütülebilir. Ancak, malî hizmetler fonksiyonu kapsamında yürütülen iç kontrol faaliyetinin, diğer faaliyetleri yürüten alt birim ve personelden ayrı bir alt birim ve personel tarafından yürütülmesi zorunludur. Genel bütçe kapsamı dışında kalan idarelerde, muhasebe yetkililiği görevi, strateji geliştirme biriminin muhasebe-kesin hesap ve raporlama fonksiyonunu yürüten alt birim yöneticisi tarafından yerine getirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Strateji Geliştirme Birimlerinin Fonksiyonları, Görevleri ve Yapılanması",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Strateji geliştirme birimlerinin görevleri",
+   "tam_metin": "(1) Aşağıda belirtilen görevler, strateji geliştirme birimleri tarafından yürütülür:\na) Ulusal kalkınma strateji ve politikaları, yıllık program ve hükümet programı çerçevesinde idarenin orta ve uzun vadeli strateji ve politikalarını belirlemek, amaçlarını oluşturmak üzere gerekli çalışmaları yapmak.\nb) İdarenin görev alanına giren konularda performans ve kalite ölçütleri geliştirmek ve bu kapsamda verilecek diğer görevleri yerine getirmek.\nc) İdarenin yönetimi ile hizmetlerin geliştirilmesi ve performansla ilgili bilgi ve verileri toplamak, analiz etmek ve yorumlamak.\nd) İdarenin görev alanına giren konularda, hizmetleri etkileyecek dış faktörleri incelemek, kurum içi kapasite araştırması yapmak, hizmetlerin etkililiğini ve tatmin düzeyini analiz etmek ve genel araştırmalar yapmak.\ne) Yönetim bilgi sistemlerine ilişkin hizmetleri yerine getirmek.\nf) İdarede kurulmuşsa Strateji Geliştirme Kurulunun sekretarya hizmetlerini yürütmek.\ng) İdarenin stratejik plan ve performans programının hazırlanmasını koordine etmek ve sonuçlarının konsolide edilmesi çalışmalarını yürütmek.\nh) İzleyen iki yılın bütçe tahminlerini de içeren idare bütçesini, stratejik plan ve yıllık performans programına uygun olarak hazırlamak ve idare faaliyetlerinin bunlara uygunluğunu izlemek ve değerlendirmek.\ni) Mevzuatı uyarınca belirlenecek bütçe ilke ve esasları çerçevesinde, ayrıntılı harcama programı hazırlamak ve hizmet gereksinimleri dikkate alınarak ödeneğin ilgili birimlere gönderilmesini sağlamak.\nj) Bütçe kayıtlarını tutmak, bütçe uygulama sonuçlarına ilişkin verileri toplamak, değerlendirmek ve bütçe kesin hesabı ile malî istatistikleri hazırlamak.\nk) İlgili mevzuatı çerçevesinde idare gelirlerini tahakkuk ettirmek, gelir ve alacaklarının takip ve tahsil işlemlerini yürütmek.\nl) Genel bütçe kapsamı dışında kalan idarelerde muhasebe hizmetlerini yürütmek.\nm) Harcama birimleri tarafından hazırlanan birim faaliyet raporlarını da esas alarak idarenin faaliyet raporunu hazırlamak.\nn) İdarenin mülkiyetinde veya kullanımında bulunan taşınır ve taşınmazlara ilişkin icmal cetvellerini düzenlemek.\no) İdarenin yatırım programının hazırlanmasını koordine etmek, uygulama sonuçlarını izlemek ve yıllık yatırım değerlendirme raporunu hazırlamak.\np) İdarenin, diğer idareler nezdinde takibi gereken malî iş ve işlemlerini yürütmek ve sonuçlandırmak.\nr) Malî kanunlarla ilgili diğer mevzuatın uygulanması konusunda üst yöneticiye ve harcama yetkililerine gerekli bilgileri sağlamak ve danışmanlık yapmak.\ns) Ön malî kontrol faaliyetini yürütmek.\nt) İç kontrol sisteminin kurulması, standartlarının uygulanması ve geliştirilmesi konularında çalışmalar yapmak; üst yönetimin iç denetime yönelik işlevinin etkililiğini ve verimliliğini artırmak için gerekli hazırlıkları yapmak.\nu) Bakan ve/veya üst yönetici tarafından verilecek diğer görevleri yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıda belirtilen görevler, strateji geliştirme birimleri tarafından yürütülür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ulusal kalkınma strateji ve politikaları, yıllık program ve hükümet programı çerçevesinde idarenin orta ve uzun vadeli strateji ve politikalarını belirlemek, amaçlarını oluşturmak üzere gerekli çalışmaları yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İdarenin görev alanına giren konularda performans ve kalite ölçütleri geliştirmek ve bu kapsamda verilecek diğer görevleri yerine getirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İdarenin yönetimi ile hizmetlerin geliştirilmesi ve performansla ilgili bilgi ve verileri toplamak, analiz etmek ve yorumlamak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İdarenin görev alanına giren konularda, hizmetleri etkileyecek dış faktörleri incelemek, kurum içi kapasite araştırması yapmak, hizmetlerin etkililiğini ve tatmin düzeyini analiz etmek ve genel araştırmalar yapmak."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim bilgi sistemlerine ilişkin hizmetleri yerine getirmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "İdarede kurulmuşsa Strateji Geliştirme Kurulunun sekretarya hizmetlerini yürütmek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "İdarenin stratejik plan ve performans programının hazırlanmasını koordine etmek ve sonuçlarının konsolide edilmesi çalışmalarını yürütmek."
+      },
+      {
+       "bent_no": "h",
+       "metin": "İzleyen iki yılın bütçe tahminlerini de içeren idare bütçesini, stratejik plan ve yıllık performans programına uygun olarak hazırlamak ve idare faaliyetlerinin bunlara uygunluğunu izlemek ve değerlendirmek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Mevzuatı uyarınca belirlenecek bütçe ilke ve esasları çerçevesinde, ayrıntılı harcama programı hazırlamak ve hizmet gereksinimleri dikkate alınarak ödeneğin ilgili birimlere gönderilmesini sağlamak."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Bütçe kayıtlarını tutmak, bütçe uygulama sonuçlarına ilişkin verileri toplamak, değerlendirmek ve bütçe kesin hesabı ile malî istatistikleri hazırlamak."
+      },
+      {
+       "bent_no": "k",
+       "metin": "İlgili mevzuatı çerçevesinde idare gelirlerini tahakkuk ettirmek, gelir ve alacaklarının takip ve tahsil işlemlerini yürütmek."
+      },
+      {
+       "bent_no": "l",
+       "metin": "Genel bütçe kapsamı dışında kalan idarelerde muhasebe hizmetlerini yürütmek."
+      },
+      {
+       "bent_no": "m",
+       "metin": "Harcama birimleri tarafından hazırlanan birim faaliyet raporlarını da esas alarak idarenin faaliyet raporunu hazırlamak."
+      },
+      {
+       "bent_no": "n",
+       "metin": "İdarenin mülkiyetinde veya kullanımında bulunan taşınır ve taşınmazlara ilişkin icmal cetvellerini düzenlemek."
+      },
+      {
+       "bent_no": "o",
+       "metin": "İdarenin yatırım programının hazırlanmasını koordine etmek, uygulama sonuçlarını izlemek ve yıllık yatırım değerlendirme raporunu hazırlamak."
+      },
+      {
+       "bent_no": "p",
+       "metin": "İdarenin, diğer idareler nezdinde takibi gereken malî iş ve işlemlerini yürütmek ve sonuçlandırmak."
+      },
+      {
+       "bent_no": "r",
+       "metin": "Malî kanunlarla ilgili diğer mevzuatın uygulanması konusunda üst yöneticiye ve harcama yetkililerine gerekli bilgileri sağlamak ve danışmanlık yapmak."
+      },
+      {
+       "bent_no": "s",
+       "metin": "Ön malî kontrol faaliyetini yürütmek."
+      },
+      {
+       "bent_no": "t",
+       "metin": "İç kontrol sisteminin kurulması, standartlarının uygulanması ve geliştirilmesi konularında çalışmalar yapmak; üst yönetimin iç denetime yönelik işlevinin etkililiğini ve verimliliğini artırmak için gerekli hazırlıkları yapmak."
+      },
+      {
+       "bent_no": "u",
+       "metin": "Bakan ve/veya üst yönetici tarafından verilecek diğer görevleri yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Strateji Geliştirme Birimlerinin Fonksiyonları, Görevleri ve Yapılanması",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Stratejik yönetim ve planlama fonksiyonu",
+   "tam_metin": "(1) Stratejik yönetim ve planlama fonksiyonu kapsamında yürütülecek görevler şunlardır:\na) İdarenin stratejik planlama çalışmalarına yönelik bir hazırlık programı oluşturmak, idarenin stratejik planlama sürecinde ihtiyaç duyulacak eğitim ve danışmanlık hizmetlerini vermek veya verilmesini sağlamak ve stratejik planlama çalışmalarını koordine etmek.\nb) Stratejik planlamaya ilişkin diğer destek hizmetlerini yürütmek.\nc) İdare faaliyet raporunu hazırlamak.\nd) İdarenin misyonunun belirlenmesi çalışmalarını yürütmek.\ne) İdarenin görev alanına giren konularda, hizmetleri etkileyecek dış faktörleri incelemek.\nf) Yeni hizmet fırsatlarını belirlemek, etkililik ve verimliliği önleyen tehditlere tedbirler almak.\ng) Kurum içi kapasite araştırması yapmak, hizmetlerin etkililiğini ve yararlanıcı memnuniyetini analiz etmek ve genel araştırmalar yapmak.\nh) İdarenin üstünlük ve zayıflıklarını tespit etmek.\ni) İdarenin görev alanıyla ilgili araştırma-geliştirme faaliyetlerini yürütmek.\nj) İdare faaliyetleri ile ilgili bilgi ve verileri toplamak, tasnif etmek, analiz etmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Stratejik yönetim ve planlama fonksiyonu kapsamında yürütülecek görevler şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İdarenin stratejik planlama çalışmalarına yönelik bir hazırlık programı oluşturmak, idarenin stratejik planlama sürecinde ihtiyaç duyulacak eğitim ve danışmanlık hizmetlerini vermek veya verilmesini sağlamak ve stratejik planlama çalışmalarını koordine etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Stratejik planlamaya ilişkin diğer destek hizmetlerini yürütmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İdare faaliyet raporunu hazırlamak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İdarenin misyonunun belirlenmesi çalışmalarını yürütmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "İdarenin görev alanına giren konularda, hizmetleri etkileyecek dış faktörleri incelemek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Yeni hizmet fırsatlarını belirlemek, etkililik ve verimliliği önleyen tehditlere tedbirler almak."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Kurum içi kapasite araştırması yapmak, hizmetlerin etkililiğini ve yararlanıcı memnuniyetini analiz etmek ve genel araştırmalar yapmak."
+      },
+      {
+       "bent_no": "h",
+       "metin": "İdarenin üstünlük ve zayıflıklarını tespit etmek."
+      },
+      {
+       "bent_no": "i",
+       "metin": "İdarenin görev alanıyla ilgili araştırma-geliştirme faaliyetlerini yürütmek."
+      },
+      {
+       "bent_no": "j",
+       "metin": "İdare faaliyetleri ile ilgili bilgi ve verileri toplamak, tasnif etmek, analiz etmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Strateji Geliştirme Birimlerinin Fonksiyonları, Görevleri ve Yapılanması",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Performans ve kalite ölçütleri geliştirme fonksiyonu",
+   "tam_metin": "(1) Performans ve kalite ölçütleri geliştirme fonksiyonu kapsamında yürütülecek görevler şunlardır:\na) İdarenin görev alanına giren konularda performans ve kalite ölçütleri geliştirmek.\nb) İdarenin yönetimi ile hizmetlerin geliştirilmesi ve performansla ilgili bilgi ve verileri toplamak, analiz etmek ve yorumlamak.\nc) İdarenin ve/veya birimlerin belirlenen performans ve kalite ölçütlerine uyumunu değerlendirerek üst yöneticiye sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Performans ve kalite ölçütleri geliştirme fonksiyonu kapsamında yürütülecek görevler şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İdarenin görev alanına giren konularda performans ve kalite ölçütleri geliştirmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İdarenin yönetimi ile hizmetlerin geliştirilmesi ve performansla ilgili bilgi ve verileri toplamak, analiz etmek ve yorumlamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İdarenin ve/veya birimlerin belirlenen performans ve kalite ölçütlerine uyumunu değerlendirerek üst yöneticiye sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Strateji Geliştirme Birimlerinin Fonksiyonları, Görevleri ve Yapılanması",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Yönetim bilgi sistemi fonksiyonu",
+   "tam_metin": "(1) Yönetim bilgi sistemi fonksiyonu kapsamında yürütülecek görevler şunlardır:\na) Yönetim bilgi sistemlerine ilişkin hizmetleri varsa ilgili birimlerle işbirliği içinde yerine getirmek.\nb) Yönetim bilgi sisteminin geliştirilmesi çalışmalarını yürütmek.\nc) İstatistikî kayıt ve kalite kontrol işlemlerini yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim bilgi sistemi fonksiyonu kapsamında yürütülecek görevler şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim bilgi sistemlerine ilişkin hizmetleri varsa ilgili birimlerle işbirliği içinde yerine getirmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim bilgi sisteminin geliştirilmesi çalışmalarını yürütmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İstatistikî kayıt ve kalite kontrol işlemlerini yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Strateji Geliştirme Birimlerinin Fonksiyonları, Görevleri ve Yapılanması",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Malî hizmetler fonksiyonu",
+   "tam_metin": "(1) Malî hizmetler fonksiyonu kapsamında yürütülecek görevler şunlardır:\na) Bütçe ve performans programı;\n1) Performans programı hazırlıklarının koordinasyonunu sağlamak,\n2) Bütçeyi hazırlamak,\n3) Ayrıntılı harcama veya finansman programını hazırlamak,\n4) Bütçe işlemlerini gerçekleştirmek ve kayıtlarını tutmak,\n5) Ödenek gönderme belgesi düzenlemek,\n6) Gelirlerin tahakkuku ile gelir ve alacakların takip işlemlerini yürütmek,\n7) Yatırım programı hazırlıklarının koordinasyonunu sağlamak, uygulama sonuçlarını izlemek ve yıllık yatırım değerlendirme raporunu hazırlamak,\n8) Bütçe uygulama sonuçlarını raporlamak; sorunları önleyici ve etkililiği artırıcı tedbirler üretmek,\n9) İdare faaliyetlerinin stratejik plan, performans programı ve bütçeye uygunluğunu izlemek ve değerlendirmek.\nb) Muhasebe, kesin hesap ve raporlama;\n1) Genel bütçe kapsamı dışındaki idarelerde muhasebe hizmetlerini yürütmek,\n2) Bütçe kesin hesabını hazırlamak,\n3) Mal yönetim dönemine ilişkin icmal cetvellerini hazırlamak,\n4) Malî istatistikleri hazırlamak.\nc) İç kontrol;\n1) İç kontrol sisteminin kurulması, standartlarının uygulanması ve geliştirilmesi konularında çalışmalar yapmak,\n2) İdarenin görev alanına ilişkin konularda standartlar hazırlamak,\n3) Ön malî kontrol görevini yürütmek,\n4) Amaçlar ile sonuçlar arasındaki farklılığı giderici ve etkililiği artırıcı tedbirler önermek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Malî hizmetler fonksiyonu kapsamında yürütülecek görevler şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bütçe ve performans programı;",
+       "alt_bentler": [
+        "Performans programı hazırlıklarının koordinasyonunu sağlamak,",
+        "Bütçeyi hazırlamak,",
+        "Ayrıntılı harcama veya finansman programını hazırlamak,",
+        "Bütçe işlemlerini gerçekleştirmek ve kayıtlarını tutmak,",
+        "Ödenek gönderme belgesi düzenlemek,",
+        "Gelirlerin tahakkuku ile gelir ve alacakların takip işlemlerini yürütmek,",
+        "Yatırım programı hazırlıklarının koordinasyonunu sağlamak, uygulama sonuçlarını izlemek ve yıllık yatırım değerlendirme raporunu hazırlamak,",
+        "Bütçe uygulama sonuçlarını raporlamak; sorunları önleyici ve etkililiği artırıcı tedbirler üretmek,",
+        "İdare faaliyetlerinin stratejik plan, performans programı ve bütçeye uygunluğunu izlemek ve değerlendirmek."
+       ]
+      },
+      {
+       "bent_no": "b",
+       "metin": "Muhasebe, kesin hesap ve raporlama;",
+       "alt_bentler": [
+        "Genel bütçe kapsamı dışındaki idarelerde muhasebe hizmetlerini yürütmek,",
+        "Bütçe kesin hesabını hazırlamak,",
+        "Mal yönetim dönemine ilişkin icmal cetvellerini hazırlamak,",
+        "Malî istatistikleri hazırlamak."
+       ]
+      },
+      {
+       "bent_no": "c",
+       "metin": "İç kontrol;",
+       "alt_bentler": [
+        "İç kontrol sisteminin kurulması, standartlarının uygulanması ve geliştirilmesi konularında çalışmalar yapmak,",
+        "İdarenin görev alanına ilişkin konularda standartlar hazırlamak,",
+        "Ön malî kontrol görevini yürütmek,",
+        "Amaçlar ile sonuçlar arasındaki farklılığı giderici ve etkililiği artırıcı tedbirler önermek."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Stratejik planlama çalışmalarının koordinasyonu",
+   "tam_metin": "(1) Stratejik planın hazırlanması, güncellenmesi ve yenilenmesi çalışmalarında koordinasyon görevi strateji geliştirme birimleri tarafından yürütülür. Strateji geliştirme birimleri tarafından yapılacak stratejik plan hazırlık çalışmalarına idarenin diğer birimlerinin temsilcilerinin katılımı sağlanır. Stratejik planlama çalışmalarında Kanunun 9 uncu maddesi uyarınca yapılan düzenlemelere de uyulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Stratejik planın hazırlanması, güncellenmesi ve yenilenmesi çalışmalarında koordinasyon görevi strateji geliştirme birimleri tarafından yürütülür. Strateji geliştirme birimleri tarafından yapılacak stratejik plan hazırlık çalışmalarına idarenin diğer birimlerinin temsilcilerinin katılımı sağlanır. Stratejik planlama çalışmalarında Kanunun 9 uncu maddesi uyarınca yapılan düzenlemelere de uyulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Performans programı hazırlıklarının koordinasyonu",
+   "tam_metin": "(1) Performans programının hazırlanması ve değiştirilmesi çalışmalarında koordinasyon görevi strateji geliştirme birimleri tarafından yürütülür. Bu çalışmalarda kullanılacak belge ve cetveller ile gerekli doküman strateji geliştirme birimleri tarafından idarenin ilgili diğer birimlerine gönderilir.\n(2) Birim performans programları birimler tarafından hazırlanarak belirlenen süre içinde strateji geliştirme birimlerine gönderilir. Strateji geliştirme birimleri, birim performans programlarından hareketle idare performans programını hazırlar. Strateji geliştirme birimleri tarafından yürütülen performans programının hazırlık çalışmalarına idarenin ilgili birimlerinin temsilcilerinin katılımı sağlanır. Performans programı hazırlıklarında, Kanunun 9 uncu maddesi uyarınca yapılan düzenlemelere de uyulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Performans programının hazırlanması ve değiştirilmesi çalışmalarında koordinasyon görevi strateji geliştirme birimleri tarafından yürütülür. Bu çalışmalarda kullanılacak belge ve cetveller ile gerekli doküman strateji geliştirme birimleri tarafından idarenin ilgili diğer birimlerine gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birim performans programları birimler tarafından hazırlanarak belirlenen süre içinde strateji geliştirme birimlerine gönderilir. Strateji geliştirme birimleri, birim performans programlarından hareketle idare performans programını hazırlar. Strateji geliştirme birimleri tarafından yürütülen performans programının hazırlık çalışmalarına idarenin ilgili birimlerinin temsilcilerinin katılımı sağlanır. Performans programı hazırlıklarında, Kanunun 9 uncu maddesi uyarınca yapılan düzenlemelere de uyulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Bütçenin hazırlanması",
+   "tam_metin": "(1) Bütçenin hazırlanmasında kullanılacak belge ve cetveller ile gerekli doküman, strateji geliştirme birimleri tarafından idarenin ilgili birimlerine gönderilir. Her bir harcama birimi bütçe teklifini hazırlayarak birim performans programıyla birlikte strateji geliştirme birimlerine gönderir. Harcama birimi temsilcileri ile görüşmeler yapılarak idarenin bütçe teklifi strateji geliştirme birimleri tarafından hazırlanır.\n(2) Merkezî yönetim kapsamındaki kamu idarelerinin bütçe teklifleri Bakanlığa, idare performans programları ise Bakanlığa ve Devlet Planlama Teşkilatı Müsteşarlığına üst yönetici ile bağlı, ilgili veya ilişkili bulunulan bakan tarafından imzalanarak gönderilir. İdarelerin bütçe tekliflerinin hazırlanmasında orta vadeli program, orta vadeli malî plan, idarenin stratejik planı, bütçe çağrısı ve bütçe hazırlama rehberi, yatırım genelgesi ve yatırım programı hazırlama rehberi esas alınır.\n(3) Sosyal güvenlik kurumları ve mahallî idarelerin bütçelerinin hazırlanmasında teşkilat kanunları ve ilgili diğer mevzuat dikkate alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçenin hazırlanmasında kullanılacak belge ve cetveller ile gerekli doküman, strateji geliştirme birimleri tarafından idarenin ilgili birimlerine gönderilir. Her bir harcama birimi bütçe teklifini hazırlayarak birim performans programıyla birlikte strateji geliştirme birimlerine gönderir. Harcama birimi temsilcileri ile görüşmeler yapılarak idarenin bütçe teklifi strateji geliştirme birimleri tarafından hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezî yönetim kapsamındaki kamu idarelerinin bütçe teklifleri Bakanlığa, idare performans programları ise Bakanlığa ve Devlet Planlama Teşkilatı Müsteşarlığına üst yönetici ile bağlı, ilgili veya ilişkili bulunulan bakan tarafından imzalanarak gönderilir. İdarelerin bütçe tekliflerinin hazırlanmasında orta vadeli program, orta vadeli malî plan, idarenin stratejik planı, bütçe çağrısı ve bütçe hazırlama rehberi, yatırım genelgesi ve yatırım programı hazırlama rehberi esas alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sosyal güvenlik kurumları ve mahallî idarelerin bütçelerinin hazırlanmasında teşkilat kanunları ve ilgili diğer mevzuat dikkate alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yatırım programı hazırlıklarının koordinasyonu",
+   "tam_metin": "(1) İdarelerin yatırım programı teklifinin hazırlanmasında kullanılacak belge ve cetveller ile gerekli doküman strateji geliştirme birimleri tarafından idarenin ilgili birimlerine gönderilir. Harcama birimleri yatırım programına ilişkin tekliflerini hazırlayarak strateji geliştirme birimlerine gönderir. Harcama birimleri temsilcileri ile görüşmeler yapılarak idarenin yatırım programı teklifi strateji geliştirme birimleri tarafından hazırlanır.\n(2) Yatırım programı tekliflerinin hazırlanmasında orta vadeli program, orta vadeli malî plan, idarenin stratejik planı, bütçe çağrısı ve bütçe hazırlama rehberi, yatırım genelgesi ve yatırım programı hazırlama rehberi esas alınır.\n(3) Sosyal güvenlik kurumları ve mahallî idarelerin yatırım programı tekliflerinin hazırlanmasında Kanun, teşkilat kanunları ve ilgili diğer mevzuat dikkate alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İdarelerin yatırım programı teklifinin hazırlanmasında kullanılacak belge ve cetveller ile gerekli doküman strateji geliştirme birimleri tarafından idarenin ilgili birimlerine gönderilir. Harcama birimleri yatırım programına ilişkin tekliflerini hazırlayarak strateji geliştirme birimlerine gönderir. Harcama birimleri temsilcileri ile görüşmeler yapılarak idarenin yatırım programı teklifi strateji geliştirme birimleri tarafından hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yatırım programı tekliflerinin hazırlanmasında orta vadeli program, orta vadeli malî plan, idarenin stratejik planı, bütçe çağrısı ve bütçe hazırlama rehberi, yatırım genelgesi ve yatırım programı hazırlama rehberi esas alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sosyal güvenlik kurumları ve mahallî idarelerin yatırım programı tekliflerinin hazırlanmasında Kanun, teşkilat kanunları ve ilgili diğer mevzuat dikkate alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Ayrıntılı harcama ve finansman programlarının hazırlanması ve uygulanması",
+   "tam_metin": "(1) Ayrıntılı harcama ve finansman programları, harcama birimlerinin teklifleri dikkate alınarak strateji geliştirme birimleri tarafından hazırlanır ve üst yönetici tarafından onaylanır.\n(2) Genel bütçe kapsamındaki kamu idareleri ayrıntılı harcama programlarını hazırlar ve vize edilmek üzere Bakanlığa gönderir. Bütçe ödenekleri, Bakanlıkça belirlenecek esaslar çerçevesinde, nakit planlaması da dikkate alınarak vize edilen ayrıntılı harcama programları ve serbest bırakma oranlarına göre kullanılır.\n(3) Özel bütçeli idareler ve sosyal güvenlik kurumları ayrıntılı finansman programlarını hazırlar ve harcamalarını bu programa uygun olarak yaparlar.\n(4) Ayrıntılı harcama ve finansman programlarının hazırlanması, vize edilmesi, uygulanması ve uygulamanın izlenmesinde Bakanlıkça belirlenen usul ve esaslara uyulur.\n(5) Mahallî idarelerin ayrıntılı harcama ve finansman programları, ilgili mevzuatında yer alan hükümlere göre hazırlanır ve üst yönetici tarafından onaylanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ayrıntılı harcama ve finansman programları, harcama birimlerinin teklifleri dikkate alınarak strateji geliştirme birimleri tarafından hazırlanır ve üst yönetici tarafından onaylanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Genel bütçe kapsamındaki kamu idareleri ayrıntılı harcama programlarını hazırlar ve vize edilmek üzere Bakanlığa gönderir. Bütçe ödenekleri, Bakanlıkça belirlenecek esaslar çerçevesinde, nakit planlaması da dikkate alınarak vize edilen ayrıntılı harcama programları ve serbest bırakma oranlarına göre kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Özel bütçeli idareler ve sosyal güvenlik kurumları ayrıntılı finansman programlarını hazırlar ve harcamalarını bu programa uygun olarak yaparlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ayrıntılı harcama ve finansman programlarının hazırlanması, vize edilmesi, uygulanması ve uygulamanın izlenmesinde Bakanlıkça belirlenen usul ve esaslara uyulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Mahallî idarelerin ayrıntılı harcama ve finansman programları, ilgili mevzuatında yer alan hükümlere göre hazırlanır ve üst yönetici tarafından onaylanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Bütçe işlemlerinin gerçekleştirilmesi ve kaydedilmesi",
+   "tam_metin": "(1) Bütçe işlemleri, harcama birimleriyle koordinasyon sağlanarak strateji geliştirme birimleri tarafından gerçekleştirilir, kayıtları tutulur ve izlenir.\n(2) Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idarelerin, bütçe işlemleri Kanun, merkezî yönetim bütçe kanunu ve Bakanlıkça yürürlüğe konulan düzenlemelere göre, mahallî idareler ve sosyal güvenlik kurumlarının bütçe işlemleri ise ilgili mevzuatına göre gerçekleştirilir, kaydedilir ve izlenir.\n(3) Bütçe kayıt ve işlemleri, strateji geliştirme birimi yöneticisinin veya yetki verdiği personelin onayıyla gerçekleştirilir ve idarenin harcama birimlerine açık tutulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçe işlemleri, harcama birimleriyle koordinasyon sağlanarak strateji geliştirme birimleri tarafından gerçekleştirilir, kayıtları tutulur ve izlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Genel bütçe kapsamındaki kamu idareleri ile özel bütçeli idarelerin, bütçe işlemleri Kanun, merkezî yönetim bütçe kanunu ve Bakanlıkça yürürlüğe konulan düzenlemelere göre, mahallî idareler ve sosyal güvenlik kurumlarının bütçe işlemleri ise ilgili mevzuatına göre gerçekleştirilir, kaydedilir ve izlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bütçe kayıt ve işlemleri, strateji geliştirme birimi yöneticisinin veya yetki verdiği personelin onayıyla gerçekleştirilir ve idarenin harcama birimlerine açık tutulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Ödenek gönderme belgelerinin düzenlenmesi",
+   "tam_metin": "(1) Merkez teşkilatı harcama yetkililerince düzenlenerek strateji geliştirme birimlerine iletilen onaylı ödenek gönderme belgeleri, strateji geliştirme birimleri tarafından kontrol edilerek, merkez dışı birimlere gönderilir. Ancak, bütçelerinde kurumsal sınıflandırma yapılamayan ve birimlerine ödenek tahsis edilemeyen idarelerde üst yöneticinin onayıyla strateji geliştirme birimleri tarafından da ödenek gönderme belgesi düzenlenebilir.\n(2) Merkezî yönetim kapsamındaki kamu idarelerinde ödenek gönderme belgelerinin hazırlanması, onaylanması, gönderilmesi, kaydı ve tenkis işlemleri Bakanlıkça belirlenecek usul ve esaslara göre yürütülür.\n(3) Mahallî idareler ve sosyal güvenlik kurumlarının bu işlemleri ilgili mevzuatı çerçevesinde gerçekleştirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkez teşkilatı harcama yetkililerince düzenlenerek strateji geliştirme birimlerine iletilen onaylı ödenek gönderme belgeleri, strateji geliştirme birimleri tarafından kontrol edilerek, merkez dışı birimlere gönderilir. Ancak, bütçelerinde kurumsal sınıflandırma yapılamayan ve birimlerine ödenek tahsis edilemeyen idarelerde üst yöneticinin onayıyla strateji geliştirme birimleri tarafından da ödenek gönderme belgesi düzenlenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezî yönetim kapsamındaki kamu idarelerinde ödenek gönderme belgelerinin hazırlanması, onaylanması, gönderilmesi, kaydı ve tenkis işlemleri Bakanlıkça belirlenecek usul ve esaslara göre yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mahallî idareler ve sosyal güvenlik kurumlarının bu işlemleri ilgili mevzuatı çerçevesinde gerçekleştirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Gelirlerin tahakkuku, gelir ve alacakların takip ve tahsili",
+   "tam_metin": "(1) İdare gelirlerinin tahakkuku, gelir ve alacakların takibi ve genel bütçe kapsamı dışında kalan idarelerde bu gelir ve alacakların tahsil işlemleri, ilgili mevzuatında özel bir düzenleme bulunmadığı takdirde, strateji geliştirme birimleri tarafından yürütülür.\n(2) İdarelerin işlemleri sonucunda, herhangi bir gelir tahakkuku veya gelir ve alacakların takip ve tahsilini gerektiren bir durumun ortaya çıkması halinde, gereğinin yapılması amacıyla ilgili birim tarafından strateji geliştirme birimlerine bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İdare gelirlerinin tahakkuku, gelir ve alacakların takibi ve genel bütçe kapsamı dışında kalan idarelerde bu gelir ve alacakların tahsil işlemleri, ilgili mevzuatında özel bir düzenleme bulunmadığı takdirde, strateji geliştirme birimleri tarafından yürütülür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İdarelerin işlemleri sonucunda, herhangi bir gelir tahakkuku veya gelir ve alacakların takip ve tahsilini gerektiren bir durumun ortaya çıkması halinde, gereğinin yapılması amacıyla ilgili birim tarafından strateji geliştirme birimlerine bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m18",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Ön malî kontrol işlemleri",
+   "tam_metin": "(1) Ön malî kontrol görevi harcama birimleri ve strateji geliştirme birimleri tarafından yapılır. Ön malî kontrol süreci malî karar ve işlemlerin hazırlanması, yüklenmeye girişilmesi, iş ve işlemlerin gerçekleştirilmesi ve belgelendirilmesinden oluşur.\n(2) İdareler, kaynakların amaçlarına ve mevzuata uygun, etkili, ekonomik ve verimli bir şekilde kullanılması için gerekli ön malî kontrol önlemlerini alır. Etkin bir ön malî kontrol mekanizmasının kurulması idarelerin sorumluluğundadır.\n(3) Harcama birimlerinde yapılacak asgarî kontroller, strateji geliştirme birimleri tarafından ön malî kontrole tabi tutulacak malî karar ve işlemlerin usul ve esasları ile ön malî kontrole ilişkin standart ve yöntemler Bakanlık tarafından belirlenir.\n(4) İdareler, Bakanlıkça yapılacak düzenlemelere uygun olarak ön malî kontrol işlemlerini yürütür. Bakanlıkça belirlenen malî karar ve işlemlerin dışında kalan malî karar ve işlemlerin de aynı usul ve esaslar çerçevesinde strateji geliştirme birimlerine kontrol ettirilmesine yönelik düzenleme yapılabilir. İdarelerce yapılacak düzenlemelerde, strateji geliştirme birimlerinin ön malî kontrolüne tabi tutulacak malî karar ve işlemler riskli alanlar dikkate alınarak tür, tutar ve konu itibarıyla belirlenir.\n(5) İdarelerce, görev alanları çerçevesinde, iç kontrol ve ön malî kontrole ilişkin olarak yapılan düzenlemeler üst yöneticinin onayıyla yürürlüğe konulur ve onayını izleyen on iş günü içinde Bakanlığa bildirilir.\n(6) Strateji geliştirme birimleri tarafından yapılan ön malî kontrolün sonucu ilgili harcama birimine yazılı görüş vermek veya dayanak belge üzerine şerh düşülmek suretiyle bildirilir. Ön malî kontrol sonucunda düzenlenen yazılı görüşün ilgili malî işleme ilişkin dosyada muhafaza edilmesi ve bir örneğinin de ödeme emri belgesine eklenmesi zorunludur. Strateji geliştirme birimleri tarafından ön malî kontrol sonucunda uygun görüş verilmediği durumlarda harcama yetkilileri tarafından gerçekleştirilen işlemlerin kayıtları tutulur ve aylık dönemler itibarıyla üst yöneticiye bildirilir. Söz konusu kayıtlar iç ve dış denetim sırasında denetçilere de sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön malî kontrol görevi harcama birimleri ve strateji geliştirme birimleri tarafından yapılır. Ön malî kontrol süreci malî karar ve işlemlerin hazırlanması, yüklenmeye girişilmesi, iş ve işlemlerin gerçekleştirilmesi ve belgelendirilmesinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İdareler, kaynakların amaçlarına ve mevzuata uygun, etkili, ekonomik ve verimli bir şekilde kullanılması için gerekli ön malî kontrol önlemlerini alır. Etkin bir ön malî kontrol mekanizmasının kurulması idarelerin sorumluluğundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Harcama birimlerinde yapılacak asgarî kontroller, strateji geliştirme birimleri tarafından ön malî kontrole tabi tutulacak malî karar ve işlemlerin usul ve esasları ile ön malî kontrole ilişkin standart ve yöntemler Bakanlık tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İdareler, Bakanlıkça yapılacak düzenlemelere uygun olarak ön malî kontrol işlemlerini yürütür. Bakanlıkça belirlenen malî karar ve işlemlerin dışında kalan malî karar ve işlemlerin de aynı usul ve esaslar çerçevesinde strateji geliştirme birimlerine kontrol ettirilmesine yönelik düzenleme yapılabilir. İdarelerce yapılacak düzenlemelerde, strateji geliştirme birimlerinin ön malî kontrolüne tabi tutulacak malî karar ve işlemler riskli alanlar dikkate alınarak tür, tutar ve konu itibarıyla belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İdarelerce, görev alanları çerçevesinde, iç kontrol ve ön malî kontrole ilişkin olarak yapılan düzenlemeler üst yöneticinin onayıyla yürürlüğe konulur ve onayını izleyen on iş günü içinde Bakanlığa bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Strateji geliştirme birimleri tarafından yapılan ön malî kontrolün sonucu ilgili harcama birimine yazılı görüş vermek veya dayanak belge üzerine şerh düşülmek suretiyle bildirilir. Ön malî kontrol sonucunda düzenlenen yazılı görüşün ilgili malî işleme ilişkin dosyada muhafaza edilmesi ve bir örneğinin de ödeme emri belgesine eklenmesi zorunludur. Strateji geliştirme birimleri tarafından ön malî kontrol sonucunda uygun görüş verilmediği durumlarda harcama yetkilileri tarafından gerçekleştirilen işlemlerin kayıtları tutulur ve aylık dönemler itibarıyla üst yöneticiye bildirilir. Söz konusu kayıtlar iç ve dış denetim sırasında denetçilere de sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Taşınır ve taşınmaz kayıtlarının tutulması",
+   "tam_metin": "(1) İdarenin mülkiyetinde veya idareye tahsisli olan ya da idarenin kullanımında bulunan taşınır ve taşınmazlar ile bunlara ilişkin işlemlerin kaydı ilgili mevzuatında belirlenen kişiler tarafından tutulur. Taşınır kayıtları idarenin birimleri bazında düzenlenerek mevzuatında belirlenen sürede strateji geliştirme birimlerine gönderilir. Strateji geliştirme birimleri tarafından bu kayıtlar idare bazında konsolide edilir ve taşınmaz kayıtları da eklenerek icmal cetvelleri hazırlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İdarenin mülkiyetinde veya idareye tahsisli olan ya da idarenin kullanımında bulunan taşınır ve taşınmazlar ile bunlara ilişkin işlemlerin kaydı ilgili mevzuatında belirlenen kişiler tarafından tutulur. Taşınır kayıtları idarenin birimleri bazında düzenlenerek mevzuatında belirlenen sürede strateji geliştirme birimlerine gönderilir. Strateji geliştirme birimleri tarafından bu kayıtlar idare bazında konsolide edilir ve taşınmaz kayıtları da eklenerek icmal cetvelleri hazırlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Muhasebe hizmetlerinin yürütülmesi",
+   "tam_metin": "(1) 9/12/1994 tarihli ve 4059 sayılı Kanun hükümleri saklı kalmak kaydıyla, genel bütçe kapsamındaki kamu idarelerinin muhasebe hizmetleri Bakanlık tarafından, genel bütçe kapsamı dışındaki kamu idarelerinin muhasebe hizmetleri ise bu idarelerin strateji geliştirme birimleri tarafından yürütülür. Muhasebe hizmetleri, Kanun ve ilgili mevzuat çerçevesinde, muhasebe yetkilileri tarafından yerine getirilir.\n(2) İdareler, muhasebe birimlerini, atanan veya görevlendirilen muhasebe yetkililerini, görev alanlarını ve bunlara ilişkin değişiklikleri, göreve başlama veya değişiklik tarihinden itibaren en geç beş iş günü içinde Sayıştaya ve Bakanlığa bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "9/12/1994 tarihli ve 4059 sayılı Kanun hükümleri saklı kalmak kaydıyla, genel bütçe kapsamındaki kamu idarelerinin muhasebe hizmetleri Bakanlık tarafından, genel bütçe kapsamı dışındaki kamu idarelerinin muhasebe hizmetleri ise bu idarelerin strateji geliştirme birimleri tarafından yürütülür. Muhasebe hizmetleri, Kanun ve ilgili mevzuat çerçevesinde, muhasebe yetkilileri tarafından yerine getirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İdareler, muhasebe birimlerini, atanan veya görevlendirilen muhasebe yetkililerini, görev alanlarını ve bunlara ilişkin değişiklikleri, göreve başlama veya değişiklik tarihinden itibaren en geç beş iş günü içinde Sayıştaya ve Bakanlığa bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m21",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Bütçe kesin hesabının hazırlanması",
+   "tam_metin": "(1) Bütçe kesin hesabı, bütçe uygulama sonuçları dikkate alınarak strateji geliştirme birimleri tarafından hazırlanır.\n(2) Merkezî yönetim kapsamındaki kamu idarelerinin bütçe kesin hesapları, Bakanlıkça belirlenen usul ve esaslar çerçevesinde strateji geliştirme birimleri tarafından hazırlanarak, üst yönetici ve bağlı, ilgili ya da ilişkili bulunulan bakan tarafından onaylanır ve kesin hesap kanun tasarısına dahil edilmek üzere Bakanlığa gönderilir.\n(3) Mahallî idareler ve sosyal güvenlik kurumlarının bütçe kesin hesapları ilgili mevzuatında yer alan hükümlere göre düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçe kesin hesabı, bütçe uygulama sonuçları dikkate alınarak strateji geliştirme birimleri tarafından hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezî yönetim kapsamındaki kamu idarelerinin bütçe kesin hesapları, Bakanlıkça belirlenen usul ve esaslar çerçevesinde strateji geliştirme birimleri tarafından hazırlanarak, üst yönetici ve bağlı, ilgili ya da ilişkili bulunulan bakan tarafından onaylanır ve kesin hesap kanun tasarısına dahil edilmek üzere Bakanlığa gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mahallî idareler ve sosyal güvenlik kurumlarının bütçe kesin hesapları ilgili mevzuatında yer alan hükümlere göre düzenlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m22",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Bütçe uygulama sonuçlarının raporlanması",
+   "tam_metin": "(1) Bütçe uygulama sonuçlarına ilişkin her türlü rapor, cetvel ve belge strateji geliştirme birimleri tarafından hazırlanır. Genel bütçe kapsamındaki idarelerde, muhasebe hizmetleri sonucunda düzenlenen malî tabloların bir örneği muhasebe yetkilileri tarafından strateji geliştirme birimlerine gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütçe uygulama sonuçlarına ilişkin her türlü rapor, cetvel ve belge strateji geliştirme birimleri tarafından hazırlanır. Genel bütçe kapsamındaki idarelerde, muhasebe hizmetleri sonucunda düzenlenen malî tabloların bir örneği muhasebe yetkilileri tarafından strateji geliştirme birimlerine gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m23",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 23",
+   "madde_basligi": "İdare faaliyet raporunun hazırlanması",
+   "tam_metin": "(1) Faaliyet raporları, Kanunun 41 inci maddesi ve bu maddeye dayanılarak yapılan düzenlemelere uygun bir şekilde hazırlanır. Harcama birimleri tarafından hazırlanan birim faaliyet raporları, idare faaliyet raporunun hazırlanmasında esas alınmak üzere, strateji geliştirme birimlerine gönderilir. Strateji geliştirme birimleri tarafından harcama birimleri arasında koordinasyon sağlanarak idare faaliyet raporu hazırlanır ve üst yönetici ile bağlı, ilgili veya ilişkili bulunulan bakan tarafından onaylanır.\n(2) Mahallî idareler ve sosyal güvenlik kurumlarının faaliyet raporları, ilgili mevzuatında yer alan düzenlemeler de dikkate alınarak hazırlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Faaliyet raporları, Kanunun 41 inci maddesi ve bu maddeye dayanılarak yapılan düzenlemelere uygun bir şekilde hazırlanır. Harcama birimleri tarafından hazırlanan birim faaliyet raporları, idare faaliyet raporunun hazırlanmasında esas alınmak üzere, strateji geliştirme birimlerine gönderilir. Strateji geliştirme birimleri tarafından harcama birimleri arasında koordinasyon sağlanarak idare faaliyet raporu hazırlanır ve üst yönetici ile bağlı, ilgili veya ilişkili bulunulan bakan tarafından onaylanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mahallî idareler ve sosyal güvenlik kurumlarının faaliyet raporları, ilgili mevzuatında yer alan düzenlemeler de dikkate alınarak hazırlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m24",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yatırım değerlendirme raporunun hazırlanması",
+   "tam_metin": "(1) Yatırım projelerini uygulayan harcama birimleri, yıllık yatırım değerlendirme raporunun hazırlanmasına dayanak teşkil eden bilgi ve belgeleri strateji geliştirme birimlerine gönderir. Yatırım projelerinin gerçekleşme ve uygulama sonuçlarına ilişkin yıllık yatırım değerlendirme raporu, strateji geliştirme birimleri tarafından hazırlanarak izleyen yılın Mart ayı sonuna kadar Sayıştaya, Bakanlığa ve Devlet Planlama Teşkilatı Müsteşarlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yatırım projelerini uygulayan harcama birimleri, yıllık yatırım değerlendirme raporunun hazırlanmasına dayanak teşkil eden bilgi ve belgeleri strateji geliştirme birimlerine gönderir. Yatırım projelerinin gerçekleşme ve uygulama sonuçlarına ilişkin yıllık yatırım değerlendirme raporu, strateji geliştirme birimleri tarafından hazırlanarak izleyen yılın Mart ayı sonuna kadar Sayıştaya, Bakanlığa ve Devlet Planlama Teşkilatı Müsteşarlığına gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m25",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Malî istatistiklerin hazırlanması",
+   "tam_metin": "(1) Merkezî yönetim kapsamındaki kamu idarelerinin malî istatistiklerinin hazırlanmasına dayanak teşkil eden istatistikî bilgiler strateji geliştirme birimleri tarafından hazırlanarak Bakanlığa gönderilir.\n(2) Merkezî yönetim kapsamı dışındaki kamu idarelerinin malî istatistikleri Bakanlıkça belirlenmiş ilkelere uygun olarak hazırlanır ve belirlenen süre içinde Bakanlığa gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezî yönetim kapsamındaki kamu idarelerinin malî istatistiklerinin hazırlanmasına dayanak teşkil eden istatistikî bilgiler strateji geliştirme birimleri tarafından hazırlanarak Bakanlığa gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezî yönetim kapsamı dışındaki kamu idarelerinin malî istatistikleri Bakanlıkça belirlenmiş ilkelere uygun olarak hazırlanır ve belirlenen süre içinde Bakanlığa gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m26",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Malî iş ve işlemlerin diğer idareler nezdinde izlenmesi",
+   "tam_metin": "(1) İdarelerin, diğer idareler nezdindeki malî iş ve işlemleri, harcama birimleri arasında koordinasyon sağlanarak, strateji geliştirme birimleri tarafından izlenir ve sonuçlandırılır. Bu konudaki yazışmalar strateji geliştirme birimleri tarafından yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İdarelerin, diğer idareler nezdindeki malî iş ve işlemleri, harcama birimleri arasında koordinasyon sağlanarak, strateji geliştirme birimleri tarafından izlenir ve sonuçlandırılır. Bu konudaki yazışmalar strateji geliştirme birimleri tarafından yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m27",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Danışmanlık hizmeti sunma ve bilgilendirme yükümlülüğü",
+   "tam_metin": "(1) Strateji geliştirme birimleri, harcama birimleri tarafından birimlerine ilişkin olarak istenilen bilgileri sağlamak ve harcama birimlerine malî konularda danışmanlık hizmeti sunmakla yükümlüdür. Bu amaçla malî yönetim ve kontrol ile denetim konularında gerekli bilgi ve dokümantasyon, yetki ve görevleri çerçevesinde, strateji geliştirme birimleri tarafından oluşturulur ve izlenir.\n(2) Harcama birimleri, malî mevzuatta meydana gelen değişiklikler konusunda strateji geliştirme birimleri tarafından uygun araçlarla bilgilendirilir.\n(3) Malî konulardaki düzenleme ve kararların uygulanması konusunda, gerektiğinde ilgili idarelerin görüşü de alınarak, strateji geliştirme birimleri tarafından uygulamaya açıklık getirici ve yönlendirici yazılı bilgilendirme yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji geliştirme birimleri, harcama birimleri tarafından birimlerine ilişkin olarak istenilen bilgileri sağlamak ve harcama birimlerine malî konularda danışmanlık hizmeti sunmakla yükümlüdür. Bu amaçla malî yönetim ve kontrol ile denetim konularında gerekli bilgi ve dokümantasyon, yetki ve görevleri çerçevesinde, strateji geliştirme birimleri tarafından oluşturulur ve izlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Harcama birimleri, malî mevzuatta meydana gelen değişiklikler konusunda strateji geliştirme birimleri tarafından uygun araçlarla bilgilendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Malî konulardaki düzenleme ve kararların uygulanması konusunda, gerektiğinde ilgili idarelerin görüşü de alınarak, strateji geliştirme birimleri tarafından uygulamaya açıklık getirici ve yönlendirici yazılı bilgilendirme yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m28",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Strateji Geliştirme Birimlerinin İş ve İşlemleri",
+   "madde_no": "Madde 28",
+   "madde_basligi": "İç kontrol sistemi ve standartları",
+   "tam_metin": "(1) Strateji geliştirme birimleri, iç kontrol sisteminin kurulması, standartlarının uygulanması ve geliştirilmesi konularında çalışmalar yapar ve çalışma sonuçlarını üst yöneticiye sunar.\n(2) Kanuna ve Bakanlıkça belirlenen standartlara aykırı olmamak şartıyla, idarece gerekli görülen her türlü yöntem, süreç ve özellikli işlemlere ilişkin standartlar strateji geliştirme birimleri tarafından hazırlanır ve üst yöneticinin onayına sunulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji geliştirme birimleri, iç kontrol sisteminin kurulması, standartlarının uygulanması ve geliştirilmesi konularında çalışmalar yapar ve çalışma sonuçlarını üst yöneticiye sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kanuna ve Bakanlıkça belirlenen standartlara aykırı olmamak şartıyla, idarece gerekli görülen her türlü yöntem, süreç ve özellikli işlemlere ilişkin standartlar strateji geliştirme birimleri tarafından hazırlanır ve üst yöneticinin onayına sunulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m29",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Mahallî idareler ile strateji geliştirme birimleri kurulmayan idareler",
+   "tam_metin": "(1) 5 inci maddenin birinci fıkrasının (a), (b), (c), (d), (e) ve (f) bentlerinde belirtilenlerin dışındaki görevler, mahallî idarelerde ilgili mevzuatında yer alan hükümler çerçevesinde kurulacak birimler; strateji geliştirme birimi kurulmayan idarelerde ise bu idarelerin mevcut yapılarında malî hizmetlerini yürüten birimler tarafından bu Yönetmelik hükümlerine göre yerine getirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5 inci maddenin birinci fıkrasının (a), (b), (c), (d), (e) ve (f) bentlerinde belirtilenlerin dışındaki görevler, mahallî idarelerde ilgili mevzuatında yer alan hükümler çerçevesinde kurulacak birimler; strateji geliştirme birimi kurulmayan idarelerde ise bu idarelerin mevcut yapılarında malî hizmetlerini yürüten birimler tarafından bu Yönetmelik hükümlerine göre yerine getirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m30",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Strateji geliştirme birimlerinin yöneticileri",
+   "tam_metin": "(1) Strateji Geliştirme Başkanları, Strateji Geliştirme Daire Başkanları ile Müdürler strateji geliştirme birimlerinin yöneticisi olup, birimlerinin görevlerinin yerinde ve zamanında yerine getirilmesinden üst yöneticiye karşı sorumludur.\n(2) Strateji geliştirme birimlerinin yöneticileri, görev ve yetkilerinden bazılarını sınırlarını açıkça belirtmek, yazılı olmak ve Kanuna aykırı olmamak şartıyla ve üst yöneticinin onayıyla alt birim yöneticilerine devredebilir. Yetki devri, uygun araçlarla ilgililere duyurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji Geliştirme Başkanları, Strateji Geliştirme Daire Başkanları ile Müdürler strateji geliştirme birimlerinin yöneticisi olup, birimlerinin görevlerinin yerinde ve zamanında yerine getirilmesinden üst yöneticiye karşı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Strateji geliştirme birimlerinin yöneticileri, görev ve yetkilerinden bazılarını sınırlarını açıkça belirtmek, yazılı olmak ve Kanuna aykırı olmamak şartıyla ve üst yöneticinin onayıyla alt birim yöneticilerine devredebilir. Yetki devri, uygun araçlarla ilgililere duyurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m31",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Çalışmalarda işbirliği ve uyum",
+   "tam_metin": "(1) Strateji geliştirme birimlerinin faaliyet ve çalışmalarını değerlendirmek ve gerekli önlemleri almak amacıyla, strateji geliştirme birimi yöneticisinin başkanlığında alt birim yöneticilerinin katılımı ile ayda bir defadan az olmamak üzere düzenli toplantılar yapılır. Bu toplantılarda, strateji geliştirme birimlerinin faaliyetleri ve gerçekleştirilen işlemler, sorunlar, görüş ve öneriler değerlendirilerek bilgi paylaşımı, işbirliği ve uyum sağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji geliştirme birimlerinin faaliyet ve çalışmalarını değerlendirmek ve gerekli önlemleri almak amacıyla, strateji geliştirme birimi yöneticisinin başkanlığında alt birim yöneticilerinin katılımı ile ayda bir defadan az olmamak üzere düzenli toplantılar yapılır. Bu toplantılarda, strateji geliştirme birimlerinin faaliyetleri ve gerçekleştirilen işlemler, sorunlar, görüş ve öneriler değerlendirilerek bilgi paylaşımı, işbirliği ve uyum sağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m32",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Görev ayrılığı",
+   "tam_metin": "(1) Harcama yetkililiği ile muhasebe yetkililiği görevi aynı kişide birleşemez. Strateji geliştirme birimlerinde ön malî kontrol görevini yürütenler, onay belgesi ve ekleri ile şartname ve sözleşme tasarılarının hazırlanması, malî karar ve işlemlerin belgelendirilmesi, mal ve hizmetlerin teslim alınması gibi malî karar ve işlemlerin hazırlanması ve uygulanması aşamalarında görevlendirilemezler ve ihale komisyonu ile muayene ve kabul komisyonunda başkan veya üye olamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Harcama yetkililiği ile muhasebe yetkililiği görevi aynı kişide birleşemez. Strateji geliştirme birimlerinde ön malî kontrol görevini yürütenler, onay belgesi ve ekleri ile şartname ve sözleşme tasarılarının hazırlanması, malî karar ve işlemlerin belgelendirilmesi, mal ve hizmetlerin teslim alınması gibi malî karar ve işlemlerin hazırlanması ve uygulanması aşamalarında görevlendirilemezler ve ihale komisyonu ile muayene ve kabul komisyonunda başkan veya üye olamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m33",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Strateji geliştirme birimlerinde kullanılacak defter, kayıt ve belgeler",
+   "tam_metin": "(1) Strateji geliştirme birimlerinde kullanılacak defter, kayıt ve belgeler, aynı bilgileri içerecek şekilde elektronik ortamda da düzenlenebilir. Bu şekilde düzenlenecek defter, kayıt ve belgeler, gerektiğinde çıktıları alınarak sayfa numarası verilmek ve yetkililerince imzalanmak suretiyle konularına göre açılacak dosyalarda muhafaza edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji geliştirme birimlerinde kullanılacak defter, kayıt ve belgeler, aynı bilgileri içerecek şekilde elektronik ortamda da düzenlenebilir. Bu şekilde düzenlenecek defter, kayıt ve belgeler, gerektiğinde çıktıları alınarak sayfa numarası verilmek ve yetkililerince imzalanmak suretiyle konularına göre açılacak dosyalarda muhafaza edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m34",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 34",
+   "madde_basligi": "Evrak kayıt sistemi ve yazışmalar",
+   "tam_metin": "(1) Strateji geliştirme birimlerine gelen ve giden her evrak bekletilmeksizin kayda alınarak gelen ve giden evrak defterinde izlenir. Yazışmalar sınıflandırılarak standart dosya planına göre dosyalanır ve arşiv sistemine göre korunur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Strateji geliştirme birimlerine gelen ve giden her evrak bekletilmeksizin kayda alınarak gelen ve giden evrak defterinde izlenir. Yazışmalar sınıflandırılarak standart dosya planına göre dosyalanır ve arşiv sistemine göre korunur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m35",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 35",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik 1/1/2006 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik 1/1/2006 tarihinden geçerli olmak üzere yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:strateji_gelistirme_birimleri_yonetmeligi_m36",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 36",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Bakanlar Kurulu yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Bakanlar Kurulu yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

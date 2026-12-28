@@ -1,0 +1,372 @@
+{
+ "mevzuat_id": "mevzuat:odul_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Ödül Yönergesi",
+ "kisa_ad": "Ödül Yönergesi",
+ "madde_prefix": "odul_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "057 ÖDÜL YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odul_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, OSTİM Teknik Üniversitesi’nde görev yapmakta olan akademik ve idari personel, öğrenciler ile kurum dışındaki gerçek ve tüzel kişilerin Üniversiteye üstün gayret ve başarıları sonucunda sağladıkları olağanüstü katkılarının ödüllendirilmesine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, OSTİM Teknik Üniversitesi’nde görev yapmakta olan akademik ve idari personel, öğrenciler ile kurum dışındaki gerçek ve tüzel kişilerin Üniversiteye üstün gayret ve başarıları sonucunda sağladıkları olağanüstü katkılarının ödüllendirilmesine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi’nde görev yapan akademik ve idari personeli, kayıtlı öğrencileri ile üniversiteye katkı sağlayan kurum dışı gerçek ve tüzel kişileri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi’nde görev yapan akademik ve idari personeli, kayıtlı öğrencileri ile üniversiteye katkı sağlayan kurum dışı gerçek ve tüzel kişileri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 2547 sayılı Yükseköğretim Kanunu, OSTİM Teknik Üniversitesi Ana Yönetmeliği ve ilgili iç düzenlemelere dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 2547 sayılı Yükseköğretim Kanunu, OSTİM Teknik Üniversitesi Ana Yönetmeliği ve ilgili iç düzenlemelere dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Akademik Personel: OSTİM Teknik Üniversitesi’nde 2547 sayılı Kanun’a tabi olarak görev yapan öğretim elemanlarını,\nb) İdari Personel: OSTİM Teknik Üniversitesi’nde görev yapan sözleşmeli ve/veya kadrolu idari çalışanları,\nc) Öğrenci: OSTİM Teknik Üniversitesi’ne kayıtlı ön lisans, lisans ve lisansüstü düzeyde öğrenim gören kişileri,\nç) Üniversite: OSTİM Teknik Üniversitesini,\nd) Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,\ne) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nf) Senato/Yönetim Kurulu: OSTİM Teknik Üniversitesi Senatosunu/Yönetim Kurulunu,\ng) Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,\nğ) İnsan Kaynakları Daire Başkanlığı: OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını,\nh) Ödül: Üniversiteye üstün gayret ve başarıları sonucunda olağanüstü katkı sağlayan akademik veya idari personel ile öğrenciler ve Üniversite dışından kişilere Rektör veya Mütevelli Heyet tarafından verilmesi uygun görülen tebrik belgesi, başarı belgesi, teşekkür belgesi, takdir belgesi, ödül veya belli tutarda para veya eşyanın verilmesini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Akademik Personel: OSTİM Teknik Üniversitesi’nde 2547 sayılı Kanun’a tabi olarak görev yapan öğretim elemanlarını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İdari Personel: OSTİM Teknik Üniversitesi’nde görev yapan sözleşmeli ve/veya kadrolu idari çalışanları,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenci: OSTİM Teknik Üniversitesi’ne kayıtlı ön lisans, lisans ve lisansüstü düzeyde öğrenim gören kişileri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Mütevelli Heyet: OSTİM Teknik Üniversitesi Mütevelli Heyetini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Senato/Yönetim Kurulu: OSTİM Teknik Üniversitesi Senatosunu/Yönetim Kurulunu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "İnsan Kaynakları Daire Başkanlığı: OSTİM Teknik Üniversitesi İnsan Kaynakları Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Ödül: Üniversiteye üstün gayret ve başarıları sonucunda olağanüstü katkı sağlayan akademik veya idari personel ile öğrenciler ve Üniversite dışından kişilere Rektör veya Mütevelli Heyet tarafından verilmesi uygun görülen tebrik belgesi, başarı belgesi, teşekkür belgesi, takdir belgesi, ödül veya belli tutarda para veya eşyanın verilmesini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Genel Hususlar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Genel Hususlar",
+   "tam_metin": "(1) Bu yönerge kapsamında ödüller OSTİM Teknik Üniversitesi akademik ve idari personeline, öğrencilere ve ulusal/uluslararası üst düzey katkı sağlamış kişilere usulüne uygun olarak verilebilir.\n(2) Akademik personele ödül önerisi ilgili akademik birim kurul veya Rektör tarafından Senatoya sunulur. Senato tarafından uygun görülen ödüller her yıl Akademik Açılış Töreni’nde veya başka uygun bir etkinlikte ödül için uygun görülen personele verilir. Teşekkür ve akademik başarı belgeleri, yönetim hizmet belgesi, Rektör tarafından doğrudan verilebilir.\n(3) İdari personel Ödül iş ve işlemleri, başarı belgesi sisteminin kurulması İnsan Kaynakları Daire Başkanlığınca yerine getirilir. İdari personele verilecek ödüller İnsan Kaynakları Daire Başkanlığının ve Genel Sekreterin önerisi üzerine Rektörün onayı ile verilir.\n(4) Öğrencilere verilecek ödüller için öneriler, ilgili akademik birimler tarafından Öğrenci İşleri Daire Başkanlığına iletilir. Öğrenci ödülleri Rektörlük onayı ile verilir. İdari birimlerde kısmi zamanlı olarak çalışan başarılı öğrencilere ilgili daire başkanının önerisi ile genel sekreterlik üzerinden Rektör onayı ile ödül verilebilir.\n(5) Üniversite dışındaki gerçek ve tüzel kişilere verilecek ödüller (Teşekkür belgesi dışında) Senato kararıyla verilir. Ödül verilecek kişiler için teklifler akademik veya idari birimler tarafından doğrudan Rektörlüğe önerilebilir. Teşekkür belgesi Rektör tarafından verilir.\n(6) Ödüller, nakdi, ayni destek veya plaket, berat, madalya veya belge şeklinde olabilir.\n(7) Bir personel/öğrenci/gerçek veya tüzel kişi aynı akademik yıl içinde aynı başlık altında bir kez ödül alabilir.\n(8) Ödüllerin nakit veya ayni destek şeklinde olması halinde ayrıca Mütevelli Heyet kararı alınır.\n(9) Ülkemizin, bilimin, sanayinin, toplumun ve üniversitenin ulusal ve uluslararası düzeyde gelişimine katkı sağlayan (yaşayan veya vefat etmiş) kişilerin isimleri üniversite bünyesindeki bir mekana verilebilir. Bu kapsamdaki uygulama esasları \"OSTİM Teknik Üniversitesi Mekanlarına İsim Verme Usul ve Esasları\" na göre yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge kapsamında ödüller OSTİM Teknik Üniversitesi akademik ve idari personeline, öğrencilere ve ulusal/uluslararası üst düzey katkı sağlamış kişilere usulüne uygun olarak verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademik personele ödül önerisi ilgili akademik birim kurul veya Rektör tarafından Senatoya sunulur. Senato tarafından uygun görülen ödüller her yıl Akademik Açılış Töreni’nde veya başka uygun bir etkinlikte ödül için uygun görülen personele verilir. Teşekkür ve akademik başarı belgeleri, yönetim hizmet belgesi, Rektör tarafından doğrudan verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İdari personel Ödül iş ve işlemleri, başarı belgesi sisteminin kurulması İnsan Kaynakları Daire Başkanlığınca yerine getirilir. İdari personele verilecek ödüller İnsan Kaynakları Daire Başkanlığının ve Genel Sekreterin önerisi üzerine Rektörün onayı ile verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrencilere verilecek ödüller için öneriler, ilgili akademik birimler tarafından Öğrenci İşleri Daire Başkanlığına iletilir. Öğrenci ödülleri Rektörlük onayı ile verilir. İdari birimlerde kısmi zamanlı olarak çalışan başarılı öğrencilere ilgili daire başkanının önerisi ile genel sekreterlik üzerinden Rektör onayı ile ödül verilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Üniversite dışındaki gerçek ve tüzel kişilere verilecek ödüller (Teşekkür belgesi dışında) Senato kararıyla verilir. Ödül verilecek kişiler için teklifler akademik veya idari birimler tarafından doğrudan Rektörlüğe önerilebilir. Teşekkür belgesi Rektör tarafından verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Ödüller, nakdi, ayni destek veya plaket, berat, madalya veya belge şeklinde olabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Bir personel/öğrenci/gerçek veya tüzel kişi aynı akademik yıl içinde aynı başlık altında bir kez ödül alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Ödüllerin nakit veya ayni destek şeklinde olması halinde ayrıca Mütevelli Heyet kararı alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Ülkemizin, bilimin, sanayinin, toplumun ve üniversitenin ulusal ve uluslararası düzeyde gelişimine katkı sağlayan (yaşayan veya vefat etmiş) kişilerin isimleri üniversite bünyesindeki bir mekana verilebilir. Bu kapsamdaki uygulama esasları \"OSTİM Teknik Üniversitesi Mekanlarına İsim Verme Usul ve Esasları\" na göre yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m6",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Akademik Personel Ödülleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Akademik Personel Ödülleri",
+   "tam_metin": "(1) Akademik personele verilebilecek ödül türleri aşağıdaki şekildedir.\na) Eğitim-Öğretim Yılı Performans Ödülü: Bir akademik birimdeki akademik personelin bir eğitim öğretim yılı içinde emsallerinden daha başarılı olması kapsamında kendisine verilen ödüldür. Akademik personele ödül akademik birim yöneticiliği tarafından ödül verilme teklifinin sunulması, Rektörlük ve Senato tarafından onaylanması ile süreç tamamlanır. Performans ödülü proje, eğitim-öğretim ve öğrenci memnuniyeti, yayın, hizmet/ tanıtım ile toplumsal katkı olmak üzere beş branşta ve her akademik birim için ayrı ayrı verilir.\nb) Bilim-Sanat Ödülü: Bilimsel ve sanatsal çalışmaları ile ulusal/uluslararası düzeyde önemli başarı sağlayan akademik personele verilir. Ödül; nakdi/ayni destek, plaket, berat, madalya veya belge şeklinde olabilir.\nc) Hizmet Ödülü: Uzun dönemli olarak üniversitenin akademik gelişimine, eğitim- öğretim süreçlerine, araştırma faaliyetlerine ve yönetimine önemli katkı sağlayan akademik personele verilir.\nç) Teşvik Ödülü: Ulusal veya uluslararası başarı potansiyeline sahip akademik personele elde ettikleri üstün başarılarından dolayı verilir.\nd) Toplumsal Katkı Ödülü: Kendisine tevdi edilen görevlerin haricinde toplumsal katkı başlığı altında üstün gayretler gösteren akademik personele verilir.\ne) Yönetim Hizmet Belgesi: Rektör, dekan, enstitü, MYO/YO müdürü vb. üst düzey idari görevlerde bulunmuş akademik personele üstün başarılarından veya olağanüstü katkılarından dolayı verilir.\nf) Teşekkür Belgesi: Emekli olan, kurumsal süreçlere katkıda bulunan ve başarılı hizmetleri olan akademik personele verilir.\ng) Akademik Başarı Belgesi: Üniversitede tam zamanlı olarak Profesör kadrosuna atananlara “Profesörlük Belgesi”, Doçent ve Dr. Öğr. Üyesi kadrosuna atananlara “Tebrik Belgesi” verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Akademik personele verilebilecek ödül türleri aşağıdaki şekildedir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Eğitim-Öğretim Yılı Performans Ödülü: Bir akademik birimdeki akademik personelin bir eğitim öğretim yılı içinde emsallerinden daha başarılı olması kapsamında kendisine verilen ödüldür. Akademik personele ödül akademik birim yöneticiliği tarafından ödül verilme teklifinin sunulması, Rektörlük ve Senato tarafından onaylanması ile süreç tamamlanır. Performans ödülü proje, eğitim-öğretim ve öğrenci memnuniyeti, yayın, hizmet/ tanıtım ile toplumsal katkı olmak üzere beş branşta ve her akademik birim için ayrı ayrı verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilim-Sanat Ödülü: Bilimsel ve sanatsal çalışmaları ile ulusal/uluslararası düzeyde önemli başarı sağlayan akademik personele verilir. Ödül; nakdi/ayni destek, plaket, berat, madalya veya belge şeklinde olabilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hizmet Ödülü: Uzun dönemli olarak üniversitenin akademik gelişimine, eğitim- öğretim süreçlerine, araştırma faaliyetlerine ve yönetimine önemli katkı sağlayan akademik personele verilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Teşvik Ödülü: Ulusal veya uluslararası başarı potansiyeline sahip akademik personele elde ettikleri üstün başarılarından dolayı verilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Toplumsal Katkı Ödülü: Kendisine tevdi edilen görevlerin haricinde toplumsal katkı başlığı altında üstün gayretler gösteren akademik personele verilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Hizmet Belgesi: Rektör, dekan, enstitü, MYO/YO müdürü vb. üst düzey idari görevlerde bulunmuş akademik personele üstün başarılarından veya olağanüstü katkılarından dolayı verilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Teşekkür Belgesi: Emekli olan, kurumsal süreçlere katkıda bulunan ve başarılı hizmetleri olan akademik personele verilir."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Akademik Başarı Belgesi: Üniversitede tam zamanlı olarak Profesör kadrosuna atananlara “Profesörlük Belgesi”, Doçent ve Dr. Öğr. Üyesi kadrosuna atananlara “Tebrik Belgesi” verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m7",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - İdari Personel Ödülleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "İdari Personel Ödülleri",
+   "tam_metin": "(1) İdari personele aşağıdaki ödüller verilebilir.\na) Başarı Belgesi: Görevinin yapılmasında olağanüstü gayret ve başarı gösteren idari personele verilir.\nb) Üstün Başarı Belgesi: Üç kez başarı belgesi alan personele verilir.\nc) Hizmet Ödülü: Uzun dönemli olarak üniversitenin gelişimine, eğitim-öğretim ve idari süreçlerine, araştırma faaliyetlerine ve yönetimine önemli katkı sağlayan idari personele verilir.\nç) Teşekkür Belgesi: İdari personele emeklilik, başarılı hizmet ya da kurumsal katkılar sebebiyle verilir.\nd) Toplumsal Katkı Ödülü: Kendisine tevdi edilen görevlerin haricinde toplumsal katkı başlığı altında üstün gayretler gösteren idari personele verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İdari personele aşağıdaki ödüller verilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başarı Belgesi: Görevinin yapılmasında olağanüstü gayret ve başarı gösteren idari personele verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üstün Başarı Belgesi: Üç kez başarı belgesi alan personele verilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hizmet Ödülü: Uzun dönemli olarak üniversitenin gelişimine, eğitim-öğretim ve idari süreçlerine, araştırma faaliyetlerine ve yönetimine önemli katkı sağlayan idari personele verilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Teşekkür Belgesi: İdari personele emeklilik, başarılı hizmet ya da kurumsal katkılar sebebiyle verilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Toplumsal Katkı Ödülü: Kendisine tevdi edilen görevlerin haricinde toplumsal katkı başlığı altında üstün gayretler gösteren idari personele verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m8",
+   "bolum": "BEŞİNCİ BÖLÜM - Öğrenci Ödülleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Öğrenci Ödülleri",
+   "tam_metin": "(1) Öğrencilere aşağıdaki ödüller verilebilir.\na) Öğrenci Başarı Ödülü: Fakülte, Yüksekokul ve Enstitülerde derece ile mezun olan öğrencilere verilir.\nb) Öğrenci Başarı Teşvik Ödülü: Üniversiteyi akademik, sosyal, kültürel ve sportif alanlarda başarıyla temsil eden öğrencilere verilir.\nc) Toplumsal Katkı Ödülü: Toplumsal katkı başlığı altında üstün gayretler gösteren öğrencilere verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilere aşağıdaki ödüller verilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci Başarı Ödülü: Fakülte, Yüksekokul ve Enstitülerde derece ile mezun olan öğrencilere verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci Başarı Teşvik Ödülü: Üniversiteyi akademik, sosyal, kültürel ve sportif alanlarda başarıyla temsil eden öğrencilere verilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Toplumsal Katkı Ödülü: Toplumsal katkı başlığı altında üstün gayretler gösteren öğrencilere verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m9",
+   "bolum": "ALTINCI BÖLÜM - Üniversite Dışındaki Gerçek ve Tüzel Kişilere Verilebilecek Ödüller",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Üniversite Dışındaki Gerçek ve Tüzel Kişilere Verilebilecek Ödüller",
+   "tam_metin": "(1) Üniversite dışındaki akademik unvanlı gerçek kişilere aşağıdaki ödüller verilebilir.\na) Üstün Hizmet Ödülü: OSTİM Teknik Üniversitesinin gelişimine önemli katkılar sağlayan akademik unvanı olan gerçek kişilere verilir.\nb) Bilim, Sanayi ve Teknoloji Ödülü: Türkiye’nin sanayi ve teknolojisinin gelişimine ve bilime katkı sağlayan akademik unvanlı gerçek kişilere verilir.\nc) Toplumsal Katkı Ödülü: Toplumsal katkı başlığı altında üstün gayretler gösteren akademik unvanlı verilir.\nç) Fahri Doktora: Bilim, sanat, kültür ve toplum yararına olağanüstü katkılar sunan kişi ve kuruluşlara verilir.\nd) Fahri Profesörlük: Bilim, sanat, kültür ve toplum yararına olağanüstü katkılar sunan profesör unvanlı kişi ve kuruluşlara verilir.\ne) Teşekkür Belgesi: Üniversiteye ayni/nakdi bağışta bulunan, sosyal ve kültürel etkinliklere katkı sağlayan akademik unvanlı kişilere verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite dışındaki akademik unvanlı gerçek kişilere aşağıdaki ödüller verilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üstün Hizmet Ödülü: OSTİM Teknik Üniversitesinin gelişimine önemli katkılar sağlayan akademik unvanı olan gerçek kişilere verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilim, Sanayi ve Teknoloji Ödülü: Türkiye’nin sanayi ve teknolojisinin gelişimine ve bilime katkı sağlayan akademik unvanlı gerçek kişilere verilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Toplumsal Katkı Ödülü: Toplumsal katkı başlığı altında üstün gayretler gösteren akademik unvanlı verilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Fahri Doktora: Bilim, sanat, kültür ve toplum yararına olağanüstü katkılar sunan kişi ve kuruluşlara verilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Fahri Profesörlük: Bilim, sanat, kültür ve toplum yararına olağanüstü katkılar sunan profesör unvanlı kişi ve kuruluşlara verilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Teşekkür Belgesi: Üniversiteye ayni/nakdi bağışta bulunan, sosyal ve kültürel etkinliklere katkı sağlayan akademik unvanlı kişilere verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m10",
+   "bolum": "ALTINCI BÖLÜM - Üniversite Dışındaki Gerçek ve Tüzel Kişilere Verilebilecek Ödüller",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Üniversite dışındaki gerçek ve tüzel kişilere aşağıdaki ödüller…",
+   "tam_metin": "(1) Üniversite dışındaki gerçek ve tüzel kişilere aşağıdaki ödüller verilebilir.\na) Üstün Hizmet Ödülü: OSTİM Teknik Üniversitesinin gelişimine önemli katkılar sağlayan gerçek veya tüzel kişilere verilir.\nb) Bilim, Sanayi ve Teknoloji Ödülü: Türkiye’nin sanayi ve teknolojisinin gelişimine ve bilime katkı sağlayan gerçek ve/veya tüzel kişilere verilir.\nc) Toplumsal Katkı Ödülü: Toplumsal katkı başlığı altında üstün gayretler gösteren gerçek veya tüzel kişilere verilir.\nç) Teşekkür Belgesi: Üniversiteye ayni/nakdi bağışta bulunan, sosyal ve kültürel etkinliklere katkı sağlayan gerçek veya tüzel kişilere verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite dışındaki gerçek ve tüzel kişilere aşağıdaki ödüller verilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üstün Hizmet Ödülü: OSTİM Teknik Üniversitesinin gelişimine önemli katkılar sağlayan gerçek veya tüzel kişilere verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bilim, Sanayi ve Teknoloji Ödülü: Türkiye’nin sanayi ve teknolojisinin gelişimine ve bilime katkı sağlayan gerçek ve/veya tüzel kişilere verilir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Toplumsal Katkı Ödülü: Toplumsal katkı başlığı altında üstün gayretler gösteren gerçek veya tüzel kişilere verilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Teşekkür Belgesi: Üniversiteye ayni/nakdi bağışta bulunan, sosyal ve kültürel etkinliklere katkı sağlayan gerçek veya tüzel kişilere verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m11",
+   "bolum": "YEDİNCİ BÖLÜM - Yürürlük ve Yürütme",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından kabul edildiği tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Mütevelli Heyeti tarafından kabul edildiği tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odul_yonergesi_m12",
+   "bolum": "YEDİNCİ BÖLÜM - Yürürlük ve Yürütme",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümleri, OSTİM Teknik Üniversitesi Rektörü tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümleri, OSTİM Teknik Üniversitesi Rektörü tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 30.06.2025 153 Yürürlüğe Konulduğu Mütevelli Heyeti Toplantısının Tarihi Sayısı 28.08.2025 89"
+}

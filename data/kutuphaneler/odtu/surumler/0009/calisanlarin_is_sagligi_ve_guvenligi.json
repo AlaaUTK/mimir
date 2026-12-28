@@ -1,0 +1,781 @@
+{
+ "mevzuat_id": "mevzuat:calisanlarin_is_sagligi_ve_guvenligi",
+ "ad": "Çalışanların İş Sağlığı ve Güvenliği Eğitimleri Yönetmeliği",
+ "kisa_ad": "Çalışanların İş Sağlığı ve Güvenliği Eğitimleri Yönetmeliği",
+ "madde_prefix": "calisanlarin_is_sagligi_ve_guvenligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Çalışanların İş Sağlığı ve Güvenliği Eğitimleri Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, çalışanlara verilecek iş sağlığı ve güvenliği eğitimlerinin usul ve esaslarını belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, çalışanlara verilecek iş sağlığı ve güvenliği eğitimlerinin usul ve esaslarını belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamında bulunan işyerlerini, bu işyerlerinde çalışanlara eğitim verecek kişi, kurum ve kuruluşları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamında bulunan işyerlerini, bu işyerlerinde çalışanlara eğitim verecek kişi, kurum ve kuruluşları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 16 ncı, 17 nci, 18 inci ve 30 uncu maddeleri ile 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 86 ncı, 90 ıncı ve 508 inci maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanununun 16 ncı, 17 nci, 18 inci ve 30 uncu maddeleri ile 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 86 ncı, 90 ıncı ve 508 inci maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Bakanlık: Çalışma ve Sosyal Güvenlik Bakanlığını,\nb) Ders saati: En az kırk beş dakikalık ders ve on beş dakikalık ara dinlenmeden oluşan zaman dilimini,\nc) İşe başlama eğitimi: Çalışan fiilen çalışmaya başlamadan önce, çalışanın yapacağı işi, varsa kullanacağı iş ekipmanını, çalışma ortamından kaynaklanan riskler ve işyerine özgü iş sağlığı ve güvenliği tedbirlerini içeren konularda uygulamalı ve yüz yüze olarak verilen eğitimi,\nç) Kanun: 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanununu,\nd) Temel eğitim: Asgari olarak Ek-1’de belirtilen konuları içeren ve düzenli aralıklarla tekrarlanan eğitimi,\ne) Uzaktan eğitim: İletişim teknolojileri aracılığıyla elektronik ortamda gerçekleştirilen eğitim faaliyetlerini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bakanlık: Çalışma ve Sosyal Güvenlik Bakanlığını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ders saati: En az kırk beş dakikalık ders ve on beş dakikalık ara dinlenmeden oluşan zaman dilimini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İşe başlama eğitimi: Çalışan fiilen çalışmaya başlamadan önce, çalışanın yapacağı işi, varsa kullanacağı iş ekipmanını, çalışma ortamından kaynaklanan riskler ve işyerine özgü iş sağlığı ve güvenliği tedbirlerini içeren konularda uygulamalı ve yüz yüze olarak verilen eğitimi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kanun: 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği Kanununu,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Temel eğitim: Asgari olarak Ek-1’de belirtilen konuları içeren ve düzenli aralıklarla tekrarlanan eğitimi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Uzaktan eğitim: İletişim teknolojileri aracılığıyla elektronik ortamda gerçekleştirilen eğitim faaliyetlerini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - İşverenin ve Çalışanın Yükümlülükleri",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İşverenin yükümlülükleri",
+   "tam_metin": "(1) İşveren, çalışanların işe başlama eğitimlerini, temel eğitimleri ve gerekli hâllerde bu Yönetmelikte yer alan diğer eğitimleri almasını sağlar.\n(2) İşveren, çalışanların iş sağlığı ve güvenliği eğitimlerine ilişkin aşağıdaki hususları sağlamakla yükümlüdür:\na) Eğitim programlarını hazırlamak ve uygulamak.\nb) Eğitimler için uygun yer, araç ve gereçleri temin etmek.\nc) Çalışanların bu programlara katılmasını sağlamak ve katılımları eğitim katılım tutanağı ile kayıt altına almak.\nç) Eğitimleri tamamlayanlar için gerekli belgeleri düzenlemek.\nd) Eğitimleri, değişen ve ortaya çıkan yeni risklere uygun olarak yenilemek, gerektiğinde ve düzenli aralıklarla eğitimlerin tekrarlanmasını sağlamak.\n(3) İşveren, çalışanlarda iş sağlığı ve güvenliğine yönelik bilgi, tutum ve davranış değişikliği oluşturabilecek nitelikte eğitimlerin verilmesini sağlamakla yükümlüdür.\n(4) İşveren, tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerinde yapılacak işlerde karşılaşılacak sağlık ve güvenlik riskleri ile ilgili yeterli bilgi ve talimatları içeren eğitimin alındığına dair belge olmaksızın, başka işyerlerinden çalışmak üzere gelen çalışanları işe başlatamaz.\n(5) İşveren, iş sağlığı ve güvenliği eğitimlerinin maliyetini çalışanlara yansıtamaz.\n(6) İş sağlığı ve güvenliği eğitimlerinde geçen süre çalışma süresinden sayılır. Eğitim sürelerinin haftalık çalışma süresinin üzerinde olması hâlinde, bu süreler fazla sürelerle çalışma veya fazla çalışma olarak değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren, çalışanların işe başlama eğitimlerini, temel eğitimleri ve gerekli hâllerde bu Yönetmelikte yer alan diğer eğitimleri almasını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşveren, çalışanların iş sağlığı ve güvenliği eğitimlerine ilişkin aşağıdaki hususları sağlamakla yükümlüdür:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Eğitim programlarını hazırlamak ve uygulamak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitimler için uygun yer, araç ve gereçleri temin etmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çalışanların bu programlara katılmasını sağlamak ve katılımları eğitim katılım tutanağı ile kayıt altına almak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Eğitimleri tamamlayanlar için gerekli belgeleri düzenlemek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Eğitimleri, değişen ve ortaya çıkan yeni risklere uygun olarak yenilemek, gerektiğinde ve düzenli aralıklarla eğitimlerin tekrarlanmasını sağlamak."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İşveren, çalışanlarda iş sağlığı ve güvenliğine yönelik bilgi, tutum ve davranış değişikliği oluşturabilecek nitelikte eğitimlerin verilmesini sağlamakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşveren, tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerinde yapılacak işlerde karşılaşılacak sağlık ve güvenlik riskleri ile ilgili yeterli bilgi ve talimatları içeren eğitimin alındığına dair belge olmaksızın, başka işyerlerinden çalışmak üzere gelen çalışanları işe başlatamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İşveren, iş sağlığı ve güvenliği eğitimlerinin maliyetini çalışanlara yansıtamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İş sağlığı ve güvenliği eğitimlerinde geçen süre çalışma süresinden sayılır. Eğitim sürelerinin haftalık çalışma süresinin üzerinde olması hâlinde, bu süreler fazla sürelerle çalışma veya fazla çalışma olarak değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - İşverenin ve Çalışanın Yükümlülükleri",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Çalışanların yükümlülükleri",
+   "tam_metin": "(1) Çalışanların, iş sağlığı ve güvenliği eğitimleri ile ilgili yükümlülükleri şunlardır:\na) Uygulamaya konulan eğitim programları çerçevesinde iş sağlığı ve güvenliği eğitimlerine katılmak.\nb) Eğitimleri düzenli takip etmek.\nc) Eğitimlerin verimli olması için gereken dikkat ve özeni göstermek.\nç) İşveren tarafından uygulanan ölçme ve değerlendirmelere katılmak.\nd) Eğitimlerde edindiği bilgileri yaptığı iş ve işlemlerde uygulamak ve bu konudaki talimatlara uymak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çalışanların, iş sağlığı ve güvenliği eğitimleri ile ilgili yükümlülükleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uygulamaya konulan eğitim programları çerçevesinde iş sağlığı ve güvenliği eğitimlerine katılmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitimleri düzenli takip etmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Eğitimlerin verimli olması için gereken dikkat ve özeni göstermek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İşveren tarafından uygulanan ölçme ve değerlendirmelere katılmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Eğitimlerde edindiği bilgileri yaptığı iş ve işlemlerde uygulamak ve bu konudaki talimatlara uymak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - İşe Başlama Eğitimleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "İşe başlama eğitimleri",
+   "tam_metin": "(1) İşveren, çırak ve stajyerler de dâhil olmak üzere tüm çalışanların fiilen çalışmaya başlamadan önce işe başlama eğitimi almasını sağlar.\n(2) İşe başlama eğitimi; çalışanın yapacağı iş, varsa kullanacağı iş ekipmanı, çalışma ortamından kaynaklanan riskler ve işyerine özgü iş sağlığı ve güvenliği tedbirlerine ilişkin konuları içerir.\n(3) İşe başlama eğitimi, çalışanın tehlike ve risklere karşı korunmasını sağlayacak nitelikte, uygulamalı ve yüz yüze olarak verilir.\n(4) İşe başlama eğitimleri; işveren, işyerinde sağlık ve güvenlik hizmetini yürüten iş güvenliği uzmanları ile işyeri hekimleri veya işveren tarafından görevlendirilen bilgi sahibi ve deneyimli çalışanlar tarafından verilir.\n(5) İşe başlama eğitimi her çalışan için en az iki saat olarak düzenlenir. Bu eğitimlerde geçen süre temel eğitim süresinden sayılmaz.\n(6) Tamamlanan işe başlama eğitimi; eğitim veren kişi, çalışan ve işverenin veya vekilinin imzası ile tutanak altına alınır, çalışanın özlük dosyasında saklanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren, çırak ve stajyerler de dâhil olmak üzere tüm çalışanların fiilen çalışmaya başlamadan önce işe başlama eğitimi almasını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşe başlama eğitimi; çalışanın yapacağı iş, varsa kullanacağı iş ekipmanı, çalışma ortamından kaynaklanan riskler ve işyerine özgü iş sağlığı ve güvenliği tedbirlerine ilişkin konuları içerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İşe başlama eğitimi, çalışanın tehlike ve risklere karşı korunmasını sağlayacak nitelikte, uygulamalı ve yüz yüze olarak verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşe başlama eğitimleri; işveren, işyerinde sağlık ve güvenlik hizmetini yürüten iş güvenliği uzmanları ile işyeri hekimleri veya işveren tarafından görevlendirilen bilgi sahibi ve deneyimli çalışanlar tarafından verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İşe başlama eğitimi her çalışan için en az iki saat olarak düzenlenir. Bu eğitimlerde geçen süre temel eğitim süresinden sayılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Tamamlanan işe başlama eğitimi; eğitim veren kişi, çalışan ve işverenin veya vekilinin imzası ile tutanak altına alınır, çalışanın özlük dosyasında saklanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m8",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Temel eğitimler",
+   "tam_metin": "(1) İşveren, temel eğitimlerin çalışan işe başladıktan sonra en kısa sürede tamamının verilmesini sağlar. Bu süre işyerindeki sağlık ve güvenlik riskleri göz önünde bulundurularak işveren tarafından belirlenir. Ancak bu süre çalışanın işe başlamasından itibaren her hâlükârda üç aydan fazla olamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren, temel eğitimlerin çalışan işe başladıktan sonra en kısa sürede tamamının verilmesini sağlar. Bu süre işyerindeki sağlık ve güvenlik riskleri göz önünde bulundurularak işveren tarafından belirlenir. Ancak bu süre çalışanın işe başlamasından itibaren her hâlükârda üç aydan fazla olamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m9",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Temel eğitimin konuları",
+   "tam_metin": "(1) Temel eğitim, Ek-1’de yer alan konuları asgari olarak içerir.\n(2) Eğitim konularının içeriği; katılımcıların eğitim seviyelerine uygun, çalışanların görev yaptıkları alandaki iş ve çalışma ortamı ögeleri kullanılarak hazırlanır.\n(3) Ek-1’deki konuların anlatımında eğitime katılacakların ihtiyacı olan, işyerinin faaliyet alanında yer alan ve sektöre özgü hususlar göz önünde bulundurulur.\n(4) Ek-1’de yer alan dördüncü konu başlığının içeriği tehlikeli ve çok tehlikeli sınıfta yer alan işyerleri için; işyerinin risk değerlendirmesi dokümanı, acil durum planı, bulunması hâlinde patlamadan korunma dokümanı ve iş sağlığı ve güvenliği mevzuatı kapsamında hazırlanan diğer dokümanlar dikkate alınarak işe ve işyerine özgü hazırlanır.\n(5) Az tehlikeli sınıftaki işyerleri için Ek-1’de yer alan dördüncü konu başlığının içeriği faaliyetin genel tehlike ve risklerini (yüksekte çalışma, yüksekten düşme, kapalı ortamda çalışma, yangın, özel risk taşıyan ekipmanla çalışma gibi) içerecek şekilde hazırlanır. Bu durumda işverenin işyerinde karşılaşılabilecek sağlık ve güvenlik riskleri, koruyucu ve önleyici tedbirlere ilişkin bilgilendirme yapma yükümlülüğü saklıdır.\n(6) Ek-1’de yer alan konu başlıkları ve içeriklere ilave olması hâlinde 13 üncü maddenin birinci fıkrasında belirtilen eğitim süresi, ilave edilen konuların kapsamı ve niteliği doğrultusunda işveren tarafından makul ölçüde artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Temel eğitim, Ek-1’de yer alan konuları asgari olarak içerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim konularının içeriği; katılımcıların eğitim seviyelerine uygun, çalışanların görev yaptıkları alandaki iş ve çalışma ortamı ögeleri kullanılarak hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ek-1’deki konuların anlatımında eğitime katılacakların ihtiyacı olan, işyerinin faaliyet alanında yer alan ve sektöre özgü hususlar göz önünde bulundurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ek-1’de yer alan dördüncü konu başlığının içeriği tehlikeli ve çok tehlikeli sınıfta yer alan işyerleri için; işyerinin risk değerlendirmesi dokümanı, acil durum planı, bulunması hâlinde patlamadan korunma dokümanı ve iş sağlığı ve güvenliği mevzuatı kapsamında hazırlanan diğer dokümanlar dikkate alınarak işe ve işyerine özgü hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Az tehlikeli sınıftaki işyerleri için Ek-1’de yer alan dördüncü konu başlığının içeriği faaliyetin genel tehlike ve risklerini (yüksekte çalışma, yüksekten düşme, kapalı ortamda çalışma, yangın, özel risk taşıyan ekipmanla çalışma gibi) içerecek şekilde hazırlanır. Bu durumda işverenin işyerinde karşılaşılabilecek sağlık ve güvenlik riskleri, koruyucu ve önleyici tedbirlere ilişkin bilgilendirme yapma yükümlülüğü saklıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Ek-1’de yer alan konu başlıkları ve içeriklere ilave olması hâlinde 13 üncü maddenin birinci fıkrasında belirtilen eğitim süresi, ilave edilen konuların kapsamı ve niteliği doğrultusunda işveren tarafından makul ölçüde artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Temel eğitimi verebilecek kişi, kurum ve kuruluşlar",
+   "tam_metin": "(1) Temel eğitimler aşağıda belirtilen kişi, kurum ve kuruluşlar tarafından verilir:\na) İşyerinde sağlık ve güvenlik hizmetini yürüten iş güvenliği uzmanları ile işyeri hekimleri.\nb) Çalışma ve Sosyal Güvenlik Eğitim ve Araştırma Merkezi.\nc) Üniversiteler ile kamu kurum ve kuruluşlarının eğitim birimleri.\nç) Kamu kurumu niteliğindeki meslek kuruluşları.\nd) İşçi, işveren ve kamu görevlileri kuruluşları veya bu kuruluşlarca kurulan eğitim vakıfları ve bunların ortaklaşa oluşturdukları eğitim merkezleri.\ne) Çalışanlara ücretsiz eğitim hizmeti veren ve kamu yararına kuruluş statüsüne haiz, eğitim amaçlı kurulmuş vakıflar.\n(2) Eğiticilerin uzmanlık alanının Ek-1’de yer alan konulara uygun olması şartı aranır. Birinci fıkranın (ç), (d) ve (e) bentlerinde sayılanlar bu eğitimleri bünyelerinde görevli; işyeri hekimliği ve iş güvenliği uzmanlığı eğitici belgesine, iş güvenliği uzmanlığı belgesine veya işyeri hekimliği belgesine sahip kişiler aracılığı ile gerçekleştirir.\n(3) Uzaktan eğitim yöntemi kullanılarak verilebilecek temel eğitim konularının içeriği birinci fıkrada yer alan kişi, kurum ve kuruluşlarca hazırlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Temel eğitimler aşağıda belirtilen kişi, kurum ve kuruluşlar tarafından verilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İşyerinde sağlık ve güvenlik hizmetini yürüten iş güvenliği uzmanları ile işyeri hekimleri."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Çalışma ve Sosyal Güvenlik Eğitim ve Araştırma Merkezi."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversiteler ile kamu kurum ve kuruluşlarının eğitim birimleri."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Kamu kurumu niteliğindeki meslek kuruluşları."
+      },
+      {
+       "bent_no": "d",
+       "metin": "İşçi, işveren ve kamu görevlileri kuruluşları veya bu kuruluşlarca kurulan eğitim vakıfları ve bunların ortaklaşa oluşturdukları eğitim merkezleri."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Çalışanlara ücretsiz eğitim hizmeti veren ve kamu yararına kuruluş statüsüne haiz, eğitim amaçlı kurulmuş vakıflar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğiticilerin uzmanlık alanının Ek-1’de yer alan konulara uygun olması şartı aranır. Birinci fıkranın (ç), (d) ve (e) bentlerinde sayılanlar bu eğitimleri bünyelerinde görevli; işyeri hekimliği ve iş güvenliği uzmanlığı eğitici belgesine, iş güvenliği uzmanlığı belgesine veya işyeri hekimliği belgesine sahip kişiler aracılığı ile gerçekleştirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Uzaktan eğitim yöntemi kullanılarak verilebilecek temel eğitim konularının içeriği birinci fıkrada yer alan kişi, kurum ve kuruluşlarca hazırlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Temel eğitim programının hazırlanması",
+   "tam_metin": "(1) İşveren, verilecek eğitimlerin konusunun, tarihinin, yerinin, süresinin, katılımcılarının ve hedef ile amaçlarının yer aldığı yıllık eğitim programlarının hazırlanmasını sağlar ve onaylar.\n(2) Eğitim programlarının hazırlanmasında çalışanların veya temsilcilerinin görüşleri alınır.\n(3) İlgili mevzuatın değişmesi, değişen şartlara göre yeni risklerin ortaya çıkması veya işe yeni alım durumlarında yıllık eğitim programları güncellenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren, verilecek eğitimlerin konusunun, tarihinin, yerinin, süresinin, katılımcılarının ve hedef ile amaçlarının yer aldığı yıllık eğitim programlarının hazırlanmasını sağlar ve onaylar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim programlarının hazırlanmasında çalışanların veya temsilcilerinin görüşleri alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgili mevzuatın değişmesi, değişen şartlara göre yeni risklerin ortaya çıkması veya işe yeni alım durumlarında yıllık eğitim programları güncellenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Temel eğitimin düzenlenmesi",
+   "tam_metin": "(1) Temel eğitimler, çalışanların kolayca anlayabileceği şekilde bireysel ya da gruplar halinde düzenlenir.\n(2) Ek-1’de yer alan birinci, ikinci ve üçüncü konu başlıkları tüm işyerleri için uzaktan, yüz yüze veya iki yöntemin bir arada kullanılmasıyla verilebilir. İşveren, teknik olanaklar ve çalışanların ihtiyacı doğrultusunda yöntemi belirler.\n(3) Ek-1’de yer alan dördüncü konu başlığı;\na) Az tehlikeli sınıfta yer alan işyerlerinde uzaktan, yüz yüze veya iki yöntemin bir arada kullanılmasıyla,\nb) Tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerinde yüz yüze, verilir.\n(4) Eğitimlerin uzaktan eğitim yöntemi kullanılarak verilmesi halinde çalışanların uzaktan eğitim sistemine giriş ve çıkışları, eğitim tamamlama oranları, ölçüm ve değerlendirme sonuçları ve benzeri veriler kayıt altına alınır, izlenir ve raporlanır.\n(5) İşveren, uzaktan eğitim sisteminin;\na) Kullanıcıların ulaşmakta güçlük çekmeyeceği, kullanıcı talebini karşılayabilir, yönetilebilir ve izlenebilir,\nb) İleri sarma, sekme veya pencere kapatma gibi eğitimin verimliliğini olumsuz etkileyecek hususları önleyecek,\nc) Belirli periyotlarda kısa soru veya önemli bilgi ve benzeri açılır pencereler aracılığıyla çalışanın eğitime aktif olarak katılımını destekleyecek, nitelikte olmasını sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Temel eğitimler, çalışanların kolayca anlayabileceği şekilde bireysel ya da gruplar halinde düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ek-1’de yer alan birinci, ikinci ve üçüncü konu başlıkları tüm işyerleri için uzaktan, yüz yüze veya iki yöntemin bir arada kullanılmasıyla verilebilir. İşveren, teknik olanaklar ve çalışanların ihtiyacı doğrultusunda yöntemi belirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ek-1’de yer alan dördüncü konu başlığı;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Az tehlikeli sınıfta yer alan işyerlerinde uzaktan, yüz yüze veya iki yöntemin bir arada kullanılmasıyla,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tehlikeli ve çok tehlikeli sınıfta yer alan işyerlerinde yüz yüze, verilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Eğitimlerin uzaktan eğitim yöntemi kullanılarak verilmesi halinde çalışanların uzaktan eğitim sistemine giriş ve çıkışları, eğitim tamamlama oranları, ölçüm ve değerlendirme sonuçları ve benzeri veriler kayıt altına alınır, izlenir ve raporlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İşveren, uzaktan eğitim sisteminin;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kullanıcıların ulaşmakta güçlük çekmeyeceği, kullanıcı talebini karşılayabilir, yönetilebilir ve izlenebilir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İleri sarma, sekme veya pencere kapatma gibi eğitimin verimliliğini olumsuz etkileyecek hususları önleyecek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Belirli periyotlarda kısa soru veya önemli bilgi ve benzeri açılır pencereler aracılığıyla çalışanın eğitime aktif olarak katılımını destekleyecek, nitelikte olmasını sağlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Temel eğitimin süresi",
+   "tam_metin": "(1) Temel eğitimler, işyeri tehlike sınıfına göre her çalışana asgari olarak aşağıda belirtilen sürelerde verilir:\na) Az tehlikeli sınıfta yer alan işyerleri için en az sekiz ders saati.\nb) Tehlikeli sınıfta yer alan işyerleri için en az on iki ders saati.\nc) Çok tehlikeli sınıfta yer alan işyerleri için en az on altı ders saati.\n(2) Birinci fıkrada belirtilen eğitim sürelerinin Ek-1’de yer alan konulara göre dağılımında işyerinde yürütülen faaliyetler ile çalışanların ihtiyaçları esas alınır.\n(3) Ek-1’de yer alan dördüncü konu başlığına ayrılan süre, toplam temel eğitim süresi içerisinde az tehlikeli sınıfta yer alan işyerleri için iki ders saatinden, tehlikeli sınıfta yer alan işyerleri için üç ders saatinden ve çok tehlikeli sınıfta yer alan işyerleri için dört ders saatinden az olamaz.\n(4) İşveren tarafından temel eğitimin gerçekleştirilmesinde eğitim süresinin bütün olarak değerlendirilmesi esas olmakla birlikte, bu eğitim işyerindeki vardiya ve benzeri iş programları da dikkate alınarak bir ders saatinden az olmamak kaydıyla farklı zaman dilimlerinde de gerçekleştirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Temel eğitimler, işyeri tehlike sınıfına göre her çalışana asgari olarak aşağıda belirtilen sürelerde verilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Az tehlikeli sınıfta yer alan işyerleri için en az sekiz ders saati."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tehlikeli sınıfta yer alan işyerleri için en az on iki ders saati."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çok tehlikeli sınıfta yer alan işyerleri için en az on altı ders saati."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birinci fıkrada belirtilen eğitim sürelerinin Ek-1’de yer alan konulara göre dağılımında işyerinde yürütülen faaliyetler ile çalışanların ihtiyaçları esas alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ek-1’de yer alan dördüncü konu başlığına ayrılan süre, toplam temel eğitim süresi içerisinde az tehlikeli sınıfta yer alan işyerleri için iki ders saatinden, tehlikeli sınıfta yer alan işyerleri için üç ders saatinden ve çok tehlikeli sınıfta yer alan işyerleri için dört ders saatinden az olamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşveren tarafından temel eğitimin gerçekleştirilmesinde eğitim süresinin bütün olarak değerlendirilmesi esas olmakla birlikte, bu eğitim işyerindeki vardiya ve benzeri iş programları da dikkate alınarak bir ders saatinden az olmamak kaydıyla farklı zaman dilimlerinde de gerçekleştirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Temel eğitimin tekrarlanma periyodu",
+   "tam_metin": "(1) Temel eğitimler, değişen ve ortaya çıkan yeni riskler de dikkate alınarak aşağıda belirtilen düzenli aralıklarla tekrarlanır:\na) Çok tehlikeli sınıfta yer alan işyerlerinde yılda en az bir defa.\nb) Tehlikeli sınıfta yer alan işyerlerinde iki yılda en az bir defa.\nc) Az tehlikeli sınıfta yer alan işyerlerinde üç yılda en az bir defa.\n(2) Temel eğitimlerin tekrarı; az tehlikeli, tehlikeli ve çok tehlikeli sınıfta yer alan tüm işyerleri için asgari sekiz ders saati olarak düzenlenir. Bu eğitimlerde Ek-1’de yer alan dördüncü konu başlığının; 12 nci maddenin üçüncü fıkrasına uygun eğitim yöntemi kullanılarak 13 üncü maddenin üçüncü fıkrasında belirtilen sürelerde verilmesi sağlanır.\n(3) Çalışma yeri veya iş değişikliği, iş ekipmanının değişmesi, yeni teknoloji uygulanması gibi durumlar nedeniyle ortaya çıkacak risklerle ilgili eğitimler birinci fıkrada belirtilen aralıklar beklenmeksizin verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Temel eğitimler, değişen ve ortaya çıkan yeni riskler de dikkate alınarak aşağıda belirtilen düzenli aralıklarla tekrarlanır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çok tehlikeli sınıfta yer alan işyerlerinde yılda en az bir defa."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Tehlikeli sınıfta yer alan işyerlerinde iki yılda en az bir defa."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Az tehlikeli sınıfta yer alan işyerlerinde üç yılda en az bir defa."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Temel eğitimlerin tekrarı; az tehlikeli, tehlikeli ve çok tehlikeli sınıfta yer alan tüm işyerleri için asgari sekiz ders saati olarak düzenlenir. Bu eğitimlerde Ek-1’de yer alan dördüncü konu başlığının; 12 nci maddenin üçüncü fıkrasına uygun eğitim yöntemi kullanılarak 13 üncü maddenin üçüncü fıkrasında belirtilen sürelerde verilmesi sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Çalışma yeri veya iş değişikliği, iş ekipmanının değişmesi, yeni teknoloji uygulanması gibi durumlar nedeniyle ortaya çıkacak risklerle ilgili eğitimler birinci fıkrada belirtilen aralıklar beklenmeksizin verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yüz yüze verilecek temel eğitim mekânının nitelikleri",
+   "tam_metin": "(1) İşveren, yüz yüze verilecek temel eğitimlerde aşağıdaki şartları sağlar:\na) Uygulamaların da yapılmasına imkân verecek uygun ve yeterli bir mekân.\nb) Eğitim mekânlarında, uygun termal konfor şartları ve yeterli aydınlatma.\nc) Eğitimde kullanılmak üzere günün teknolojisine uygun araç ve gereçler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren, yüz yüze verilecek temel eğitimlerde aşağıdaki şartları sağlar:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Uygulamaların da yapılmasına imkân verecek uygun ve yeterli bir mekân."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitim mekânlarında, uygun termal konfor şartları ve yeterli aydınlatma."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Eğitimde kullanılmak üzere günün teknolojisine uygun araç ve gereçler."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Temel eğitimin ölçme ve değerlendirme usulleri",
+   "tam_metin": "(1) İşveren tarafından belirlenecek bir yöntem ile çalışanların bireysel seviye tespiti yapılarak temel eğitim öncesi seviyeleri belirlenir.\n(2) Temel eğitimin sonunda ölçme ve değerlendirme yapılır. Ölçme ve değerlendirme kapsamındaki değerlendirme sınavları; uzaktan, yüz yüze veya iki yöntem bir arada kullanılarak yapılabilir.\n(3) Sınavlarda yüz puan üzerinden en az altmış puan alan katılımcılar başarılı sayılır. İlk sınavda başarısız olan katılımcılar en fazla iki defa daha ilgili sınavlara katılabilir. Bu sınavlarda başarısız olan katılımcılar temel eğitime yeniden katılmak zorundadır.\n(4) İşveren eğitimlerin etkinliğine dair değerlendirme yapar. Değerlendirme sonuçlarına göre ihtiyaç duyulması halinde, eğitim programında veya eğiticilerde değişiklik yapılır veya eğitim tekrarlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren tarafından belirlenecek bir yöntem ile çalışanların bireysel seviye tespiti yapılarak temel eğitim öncesi seviyeleri belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Temel eğitimin sonunda ölçme ve değerlendirme yapılır. Ölçme ve değerlendirme kapsamındaki değerlendirme sınavları; uzaktan, yüz yüze veya iki yöntem bir arada kullanılarak yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sınavlarda yüz puan üzerinden en az altmış puan alan katılımcılar başarılı sayılır. İlk sınavda başarısız olan katılımcılar en fazla iki defa daha ilgili sınavlara katılabilir. Bu sınavlarda başarısız olan katılımcılar temel eğitime yeniden katılmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İşveren eğitimlerin etkinliğine dair değerlendirme yapar. Değerlendirme sonuçlarına göre ihtiyaç duyulması halinde, eğitim programında veya eğiticilerde değişiklik yapılır veya eğitim tekrarlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Temel eğitimin belgelendirilmesi",
+   "tam_metin": "(1) İşveren yüz yüze verilen temel eğitimlerde çalışanların katılımlarını; eğitimin düzenlendiği yer ve tarih, katılımcıların adı, soyadı ve imzası, eğiticinin adı, soyadı ve imzası ile eğitimin süresi, eğitimde yer alan konu başlıklarını içerecek şekilde eğitim katılım tutanakları ile kayıt altına alır.\n(2) İşveren, temel eğitimlerin uzaktan eğitim yöntemi kullanılarak verilmesi halinde çalışanların katılımlarını 12 nci maddenin dördüncü fıkrasında belirtilen verilerle kayıt altına alır.\n(3) İşveren, düzenlenen temel eğitimleri başarıyla tamamlayan çalışanlara, Ek-2’de yer alan örneğine uygun temel eğitim belgesi düzenler ve bu belgeleri çalışanın özlük dosyasında muhafaza eder.\n(4) Çalışanın işten ayrılırken talep etmesi halinde temel eğitim belgesinin bir örneği işveren tarafından imzalanarak çalışana teslim edilir. Belgenin mümkün olan en kısa sürede verilmesinden ve belgede yer alan bilgilerin doğruluğundan işveren sorumludur.\n(5) Eğitimlerin 10 uncu maddenin birinci fıkrasında sayılanlar tarafından verilmesi durumunda eğitimi verenlerin ünvanı da temel eğitim belgesinde yer alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren yüz yüze verilen temel eğitimlerde çalışanların katılımlarını; eğitimin düzenlendiği yer ve tarih, katılımcıların adı, soyadı ve imzası, eğiticinin adı, soyadı ve imzası ile eğitimin süresi, eğitimde yer alan konu başlıklarını içerecek şekilde eğitim katılım tutanakları ile kayıt altına alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İşveren, temel eğitimlerin uzaktan eğitim yöntemi kullanılarak verilmesi halinde çalışanların katılımlarını 12 nci maddenin dördüncü fıkrasında belirtilen verilerle kayıt altına alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İşveren, düzenlenen temel eğitimleri başarıyla tamamlayan çalışanlara, Ek-2’de yer alan örneğine uygun temel eğitim belgesi düzenler ve bu belgeleri çalışanın özlük dosyasında muhafaza eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Çalışanın işten ayrılırken talep etmesi halinde temel eğitim belgesinin bir örneği işveren tarafından imzalanarak çalışana teslim edilir. Belgenin mümkün olan en kısa sürede verilmesinden ve belgede yer alan bilgilerin doğruluğundan işveren sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Eğitimlerin 10 uncu maddenin birinci fıkrasında sayılanlar tarafından verilmesi durumunda eğitimi verenlerin ünvanı da temel eğitim belgesinde yer alır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Bilgi yenileme eğitimi",
+   "tam_metin": "(1) Herhangi bir sebeple altı aydan fazla süreyle işten uzak kalanlara, tekrar işe başlatılmadan önce Ek-1’in dördüncü konu başlığı kapsamında bilgi yenileme eğitimi verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Herhangi bir sebeple altı aydan fazla süreyle işten uzak kalanlara, tekrar işe başlatılmadan önce Ek-1’in dördüncü konu başlığı kapsamında bilgi yenileme eğitimi verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "İş kazası geçiren veya meslek hastalığına yakalanan çalışana verilecek ilave eğitim",
+   "tam_metin": "(1) İş kazası geçiren veya meslek hastalığına yakalanan çalışana işe dönüşünde çalışmaya başlamadan önce, kazanın veya meslek hastalığının sebepleri, korunma yolları ve güvenli çalışma yöntemleri ile ilgili ilave eğitim verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İş kazası geçiren veya meslek hastalığına yakalanan çalışana işe dönüşünde çalışmaya başlamadan önce, kazanın veya meslek hastalığının sebepleri, korunma yolları ve güvenli çalışma yöntemleri ile ilgili ilave eğitim verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Özel politika gerektiren grupların ve özel görevi bulunan çalışanların eğitimi",
+   "tam_metin": "(1) İşyerinde on beş yaşını bitirmiş ancak on sekiz yaşını doldurmamış genç çalışanlar, yaşlı, engelli, gebe veya emziren çalışanlar gibi özel politika gerektiren grupların özellikleri dikkate alınarak gerekli eğitimler verilir. Engelli çalışanlar için eğitim, erişilebilirlik standartlarına uygun ve bu çalışanların ihtiyaçlarını karşılayacak şekilde alternatif formatları içerir.\n(2) Destek elemanlarına ve çalışan temsilcilerine, görevlendirilecekleri konularla ilgili eğitim verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşyerinde on beş yaşını bitirmiş ancak on sekiz yaşını doldurmamış genç çalışanlar, yaşlı, engelli, gebe veya emziren çalışanlar gibi özel politika gerektiren grupların özellikleri dikkate alınarak gerekli eğitimler verilir. Engelli çalışanlar için eğitim, erişilebilirlik standartlarına uygun ve bu çalışanların ihtiyaçlarını karşılayacak şekilde alternatif formatları içerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Destek elemanlarına ve çalışan temsilcilerine, görevlendirilecekleri konularla ilgili eğitim verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Çırak ve stajyerlerin eğitimi",
+   "tam_metin": "(1) Çırak ve stajyerlerin eğitim ve bilgilendirilmelerinden uygulamalı eğitim alınan işyerinin işvereni sorumludur. Ancak işverenin kabul etmesi halinde çırak ve stajyerlerin eğitimini devam ettirdiği eğitim ve öğretim kurumunda tamamladığı iş sağlığı ve güvenliği dersleri veya kursları temel eğitim yerine geçer. Asıl işveren ve alt işveren ilişkisinin bulunduğu işyerlerinde çalışanların iş sağlığı ve güvenliği eğitimleri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çırak ve stajyerlerin eğitim ve bilgilendirilmelerinden uygulamalı eğitim alınan işyerinin işvereni sorumludur. Ancak işverenin kabul etmesi halinde çırak ve stajyerlerin eğitimini devam ettirdiği eğitim ve öğretim kurumunda tamamladığı iş sağlığı ve güvenliği dersleri veya kursları temel eğitim yerine geçer. Asıl işveren ve alt işveren ilişkisinin bulunduğu işyerlerinde çalışanların iş sağlığı ve güvenliği eğitimleri",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m22",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 22",
+   "madde_basligi": "22/5/2003 tarihli ve 4857 sayılı İş Kanununun 2…",
+   "tam_metin": "(1) 22/5/2003 tarihli ve 4857 sayılı İş Kanununun 2 nci maddesinin yedinci fıkrasında belirtilen asıl işveren alt işveren ilişkisi kurulan işyerlerinde, her işveren kendi çalışanlarının iş sağlığı ve güvenliği eğitimlerinin verilmesinden sorumludur. Bu işyerlerinde alt işverenin çalışanlarının eğitimleri ile ilgili asıl işveren alt işverence bilgilendirilir. Asıl işveren, alt işverenin çalışanlarının iş sağlığı ve güvenliği eğitimlerine dair belgeleri kontrol etmekle yükümlüdür. Ayrıca asıl işveren, alt işverenin çalışanlarına işe başlamadan önce işyerine özgü risklere ilişkin bilgi verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "22/5/2003 tarihli ve 4857 sayılı İş Kanununun 2 nci maddesinin yedinci fıkrasında belirtilen asıl işveren alt işveren ilişkisi kurulan işyerlerinde, her işveren kendi çalışanlarının iş sağlığı ve güvenliği eğitimlerinin verilmesinden sorumludur. Bu işyerlerinde alt işverenin çalışanlarının eğitimleri ile ilgili asıl işveren alt işverence bilgilendirilir. Asıl işveren, alt işverenin çalışanlarının iş sağlığı ve güvenliği eğitimlerine dair belgeleri kontrol etmekle yükümlüdür. Ayrıca asıl işveren, alt işverenin çalışanlarına işe başlamadan önce işyerine özgü risklere ilişkin bilgi verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m23",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Geçici iş ilişkisi bulunan işyerlerinde çalışanların iş sağlığı ve güvenliği eğitimleri",
+   "tam_metin": "(1) 4857 sayılı Kanunun 7 nci maddesinde yer alan geçici iş ilişkisi kapsamında geçici iş ilişkisi kurulan işveren, iş sağlığı ve güvenliği risklerine karşı çalışana gerekli eğitimin verilmesini sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4857 sayılı Kanunun 7 nci maddesinde yer alan geçici iş ilişkisi kapsamında geçici iş ilişkisi kurulan işveren, iş sağlığı ve güvenliği risklerine karşı çalışana gerekli eğitimin verilmesini sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m24",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Eğitimlerin belgelendirilmesi",
+   "tam_metin": "(1) İşveren, bu Yönetmelik kapsamında gerçekleştirilen diğer eğitimlerin tamamını belgelendirerek çalışanın özlük dosyasında saklanmasını sağlar.\n(2) Kanun kapsamında yürürlüğe konulan diğer ilgili mevzuatla çalışanlara ayrıca verilmesi gereken eğitimler çalışan ve işverenin imzası ile eğitim içeriği belirtilerek belgelendirilir. Çalışanın özlük dosyasında saklanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İşveren, bu Yönetmelik kapsamında gerçekleştirilen diğer eğitimlerin tamamını belgelendirerek çalışanın özlük dosyasında saklanmasını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kanun kapsamında yürürlüğe konulan diğer ilgili mevzuatla çalışanlara ayrıca verilmesi gereken eğitimler çalışan ve işverenin imzası ile eğitim içeriği belirtilerek belgelendirilir. Çalışanın özlük dosyasında saklanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m25",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Temel Eğitimler ve Diğer Eğitimler",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Çalışanın işyerinin değişmesi",
+   "tam_metin": "(1) Bir işyerinde temel eğitimini tamamladıktan sonra yaptığı iş değişmeden yeni bir işyerinde çalışmaya başlayan çalışan, Ek-1’de yer alan eğitim programının tamamı tekrarlanmaksızın dördüncü konu başlığında yer alan konularda eğitilir. Çalışanın daha önceki işyerinde temel eğitimi tamamladığına dair belgelerinin kontrolünden işveren sorumludur. Bu çalışanların temel eğitimleri, çalışanın eğitimi tamamladığı tarihten itibaren yeni başladığı işyerinin tehlike sınıfına göre 14 üncü maddenin birinci fıkrasında belirtilen düzenli aralıklar süresince geçerlidir. İşveren ayrıca bu çalışanların işe başlama eğitimi almasını sağlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir işyerinde temel eğitimini tamamladıktan sonra yaptığı iş değişmeden yeni bir işyerinde çalışmaya başlayan çalışan, Ek-1’de yer alan eğitim programının tamamı tekrarlanmaksızın dördüncü konu başlığında yer alan konularda eğitilir. Çalışanın daha önceki işyerinde temel eğitimi tamamladığına dair belgelerinin kontrolünden işveren sorumludur. Bu çalışanların temel eğitimleri, çalışanın eğitimi tamamladığı tarihten itibaren yeni başladığı işyerinin tehlike sınıfına göre 14 üncü maddenin birinci fıkrasında belirtilen düzenli aralıklar süresince geçerlidir. İşveren ayrıca bu çalışanların işe başlama eğitimi almasını sağlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m26",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Elektronik imza ve arşiv",
+   "tam_metin": "(1) Bu Yönetmelik kapsamında hazırlanan belgeler; 15/1/2004 tarihli ve 5070 sayılı Elektronik İmza Kanununa uygun olarak imzalanabilir, eğitimlere ilişkin belgeler elektronik ve benzeri ortamlarda hazırlanıp arşivlenebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik kapsamında hazırlanan belgeler; 15/1/2004 tarihli ve 5070 sayılı Elektronik İmza Kanununa uygun olarak imzalanabilir, eğitimlere ilişkin belgeler elektronik ve benzeri ortamlarda hazırlanıp arşivlenebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m27",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 15/5/2013 tarihli ve 28648 sayılı Resmî Gazete'de yayımlanan Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "15/5/2013 tarihli ve 28648 sayılı Resmî Gazete'de yayımlanan Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_gm1",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Geçerli eğitimler",
+   "tam_metin": "(1) Bu Yönetmeliğin yayımı tarihinden önce 27 nci madde ile yürürlükten kaldırılan Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik kapsamında verilen tüm eğitim ve bilgilendirmeler geçerli sayılır.\n(2) Bu Yönetmeliğin yayımı tarihinden önce temel eğitimler için hazırlanan eğitim belgeleri 14 üncü maddenin birinci fıkrasında belirtilen düzenli aralıklar süresince geçerlidir.\n(3) Bu Yönetmeliğin yayımı tarihinden önce verilen ancak belgelendirilemeyen eğitim ve bilgilendirmeler bu Yönetmeliğin yayımı tarihinden itibaren bir ay içerisinde belgelendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin yayımı tarihinden önce 27 nci madde ile yürürlükten kaldırılan Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik kapsamında verilen tüm eğitim ve bilgilendirmeler geçerli sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmeliğin yayımı tarihinden önce temel eğitimler için hazırlanan eğitim belgeleri 14 üncü maddenin birinci fıkrasında belirtilen düzenli aralıklar süresince geçerlidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu Yönetmeliğin yayımı tarihinden önce verilen ancak belgelendirilemeyen eğitim ve bilgilendirmeler bu Yönetmeliğin yayımı tarihinden itibaren bir ay içerisinde belgelendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m28",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:calisanlarin_is_sagligi_ve_guvenligi_m29",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür. Ekleri için tıklayınız.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Çalışma ve Sosyal Güvenlik Bakanı yürütür. Ekleri için tıklayınız.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

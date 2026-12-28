@@ -1,0 +1,414 @@
+{
+ "mevzuat_id": "mevzuat:merkez_siber_savunma_ve_guvenlik_yonetmeligi",
+ "ad": "ODTÜ Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "kisa_ad": "Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezi Yönetmeliği",
+ "madde_prefix": "merkez_siber_savunma_ve_guvenlik_yonetmeligi",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2019-04-15",
+ "kaynak_dosya": "030 SİBER SAVUNMA VE GÜVENLİK UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ (RG 15.04.2019).pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, Orta Doğu Teknik Üniversitesi Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, Orta Doğu Teknik Üniversitesi Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, Orta Doğu Teknik Üniversitesi Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve yönetim organlarının görevlerine ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, Orta Doğu Teknik Üniversitesi Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına ve yönetim organlarının görevlerine ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Danışma Kurulu: Merkezin Danışma Kurulunu,\nb) Merkez(SiMer): Orta Doğu Teknik Üniversitesi Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezini,\nc) Müdür: Merkezin Müdürünü,\nç) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\nd) Üniversite: Orta Doğu Teknik Üniversitesini,\ne) Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Danışma Kurulu: Merkezin Danışma Kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkez(SiMer): Orta Doğu Teknik Üniversitesi Siber Savunma ve Güvenlik Uygulama ve Araştırma Merkezini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müdür: Merkezin Müdürünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yönetim Kurulu: Merkezin Yönetim Kurulunu, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Merkezin amaçları",
+   "tam_metin": "(1) Merkezin amaçları şunlardır:\na) Siber güvenlik ile ilgili konularda disiplinlerarası araştırma ve uygulama projeleri yapan, konuyla ilgili ulusal ve uluslararası bilgi birikimine, standartlara ve patent gelişimine katkıda bulunan, Türkiye’de ve uluslararası çevrede siber savunma ve güvenlik ile ilgili sorunlara çözüm üreten bir Merkez olmak.\nb) Merkezin faaliyet alanında konferans, seminer, kurs, yaz okulu ve çalıştay gibi farkındalık yaratacak etkinlikler düzenleyerek bilgi birikimi ile araştırmaların ulusal ve uluslararası alanda görünürlüğü artırmak.\nc) Lisansüstü ve lisans düzeyinde eğitim faaliyetlerini araştırma ve laboratuvar olanakları ile desteklemek, araştırma çıktılarının eğitim ortamını geri beslemesini sağlayarak eğitim ortamının zenginleşmesine katkıda bulunmak.\nç) İlgili konularda cazibe merkezi olmak, genç araştırmacılara çalışma olanağı sağlayarak Merkezin konuları ile ilgili alanlarda ülkemizin ihtiyacı olan insan kaynağı açığının kapatılmasına yardımcı olmak ve mezunların iş imkanlarını artırmak.\nd) Ulusal ve uluslararası kurum ve kuruluşlarla siber güvenlik ve savunma konularında işbirliği yapmak; üniversite, kamu ve özel sektör işbirliği ile projeler geliştirmek.\ne) Çeşitli eğitim öğretim seviyelerinde kullanılmak üzere eğitim materyallerinin oluşturulmasına katkıda bulunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin amaçları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Siber güvenlik ile ilgili konularda disiplinlerarası araştırma ve uygulama projeleri yapan, konuyla ilgili ulusal ve uluslararası bilgi birikimine, standartlara ve patent gelişimine katkıda bulunan, Türkiye’de ve uluslararası çevrede siber savunma ve güvenlik ile ilgili sorunlara çözüm üreten bir Merkez olmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Merkezin faaliyet alanında konferans, seminer, kurs, yaz okulu ve çalıştay gibi farkındalık yaratacak etkinlikler düzenleyerek bilgi birikimi ile araştırmaların ulusal ve uluslararası alanda görünürlüğü artırmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Lisansüstü ve lisans düzeyinde eğitim faaliyetlerini araştırma ve laboratuvar olanakları ile desteklemek, araştırma çıktılarının eğitim ortamını geri beslemesini sağlayarak eğitim ortamının zenginleşmesine katkıda bulunmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlgili konularda cazibe merkezi olmak, genç araştırmacılara çalışma olanağı sağlayarak Merkezin konuları ile ilgili alanlarda ülkemizin ihtiyacı olan insan kaynağı açığının kapatılmasına yardımcı olmak ve mezunların iş imkanlarını artırmak."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Ulusal ve uluslararası kurum ve kuruluşlarla siber güvenlik ve savunma konularında işbirliği yapmak; üniversite, kamu ve özel sektör işbirliği ile projeler geliştirmek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Çeşitli eğitim öğretim seviyelerinde kullanılmak üzere eğitim materyallerinin oluşturulmasına katkıda bulunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Merkezin Amaçları ve Faaliyet Alanları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Merkezin faaliyet alanları",
+   "tam_metin": "(1) Merkezin faaliyet alanları şunlardır:\na) Araştırma, inceleme, uygulama ve geliştirme çalışmaları yapmak.\nb) Faydalı model ve patentli ürün geliştirmek.\nc) Ulusal ve uluslararası kuruluşlarla işbirliği yapmak, ortak çalışmaları özendirmek ve organize etmek.\nç) Konferans, kongre ve bilimsel toplantılar, çalıştaylar ve eğitim seminerleri düzenlenmek.\nd) Kamu ve özel kuruluşlara danışmanlık, araştırma, eğitim ve uygulama hizmeti vermek.\ne) Öğrencilerin ilgili konularda yaptığı yüksek lisans ve doktora çalışmalarına destek vermek, gerekli altyapıyı sağlayarak uzman insan gücü yetiştirmek.\nf) Üniversite öğrencilerinin Merkezin amaçlarına uygun toplum ve bilim içerikli faaliyetlerini desteklemek.\ng) Merkezin amaçlarına uygun diğer çalışmaları yapmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet alanları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırma, inceleme, uygulama ve geliştirme çalışmaları yapmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Faydalı model ve patentli ürün geliştirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ulusal ve uluslararası kuruluşlarla işbirliği yapmak, ortak çalışmaları özendirmek ve organize etmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Konferans, kongre ve bilimsel toplantılar, çalıştaylar ve eğitim seminerleri düzenlenmek."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Kamu ve özel kuruluşlara danışmanlık, araştırma, eğitim ve uygulama hizmeti vermek."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrencilerin ilgili konularda yaptığı yüksek lisans ve doktora çalışmalarına destek vermek, gerekli altyapıyı sağlayarak uzman insan gücü yetiştirmek."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite öğrencilerinin Merkezin amaçlarına uygun toplum ve bilim içerikli faaliyetlerini desteklemek."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Merkezin amaçlarına uygun diğer çalışmaları yapmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Merkezin yönetim organları",
+   "tam_metin": "(1) Merkezin yönetim organları şunlardır:\na) Müdür.\nb) Yönetim Kurulu.\nc) Danışma Kurulu.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin yönetim organları şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müdür."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışma Kurulu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Müdür",
+   "tam_metin": "(1) Müdür; Merkezin faaliyet alanı ile ilgili araştırma, geliştirme ve uygulama deneyimi bulunan öğretim elemanları arasından Rektör tarafından üç yıllığına görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.\n(2) Müdürün önerisi üzerine en fazla iki kişi, Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdür; Merkezin faaliyet alanı ile ilgili araştırma, geliştirme ve uygulama deneyimi bulunan öğretim elemanları arasından Rektör tarafından üç yıllığına görevlendirilir. Süresi sona eren Müdür tekrar görevlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Müdürün önerisi üzerine en fazla iki kişi, Rektör tarafından müdür yardımcısı olarak görevlendirilir. Müdürün görevi sona erdiğinde müdür yardımcılarının görevi de sona erer. Müdür, görevi başında olmadığı zaman müdür yardımcılarından birini vekil bırakır. Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Müdürün görevleri",
+   "tam_metin": "(1) Müdürün görevleri şunlardır:\na) Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek.\nb) Yönetim Kurulu kararlarını uygulamak.\nc) Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak.\nç) Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müdürün görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yönetim Kurulu kararlarını uygulamak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin idari işlerini yürütmek, gerekli koordinasyon ve denetimi sağlamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Bir önceki yıla ait yıllık faaliyet raporunu hazırlayarak Yönetim Kuruluna sunmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yönetim Kurulu",
+   "tam_metin": "(1) Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen dört üye ile birlikte toplam beş üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.\n(2) Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Oyların eşitliği durumunda Müdürün oyu yönünde karar alınmış sayılır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulu; Müdür ve Üniversitenin, Merkezin faaliyet alanlarıyla ilgili çalışmalarda bulunan öğretim elemanları arasından Rektör tarafından görevlendirilen dört üye ile birlikte toplam beş üyeden oluşur. Yönetim Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Herhangi bir nedenle görevinden ayrılan Yönetim Kurulu üyesinin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni bir üye görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yönetim Kurulu, üye tam sayısının salt çoğunluğuyla ayda en az bir kez toplanır ve kararlar oy çokluğu ile alınır. Oyların eşitliği durumunda Müdürün oyu yönünde karar alınmış sayılır. Yönetim Kurulu gerekli hallerde Müdürün daveti üzerine olağanüstü olarak toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yönetim Kurulunun görevleri",
+   "tam_metin": "(1) Yönetim Kurulunun görevleri şunlardır:\na) Merkezin araştırma, geliştirme ve uygulama faaliyetlerini gözden geçirerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak.\nb) Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek, sunulan raporu değerlendirmek.\nc) Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içi ve yurt dışı kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek.\nç) Müdürün daveti üzerine her ay, işin gerekli kıldığı hallerde ise daha sık toplanmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönetim Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Merkezin araştırma, geliştirme ve uygulama faaliyetlerini gözden geçirerek Merkezin çalışma alanını ilgilendiren konularda kararlar almak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Müdürün her faaliyet dönemi sonunda hazırlayacağı faaliyet raporunun düzenlenmesine ilişkin esasları tespit etmek, sunulan raporu değerlendirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir sonraki döneme ilişkin çalışma programını hazırlamak, yurt içi ve yurt dışı kuruluşlarla yapılacak işbirliğinin esaslarını tespit etmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Müdürün daveti üzerine her ay, işin gerekli kıldığı hallerde ise daha sık toplanmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Danışma Kurulu",
+   "tam_metin": "(1) Danışma Kurulu, Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri, istekleri halinde ilgili özel/kamu kurum ve kuruluşlarının temsilcileri, diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri arasından Müdürün önerisi üzerine Rektör tarafından görevlendirilen kişilerden oluşur. Danışma Kurulunda en fazla dokuz üye bulunur. Danışma Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda bir defa toplanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulu, Merkezin faaliyetleri konusunda deneyimli Üniversite öğretim üyeleri, istekleri halinde ilgili özel/kamu kurum ve kuruluşlarının temsilcileri, diğer üniversitelerin ve uygulama ve araştırma merkezlerinin temsilcileri arasından Müdürün önerisi üzerine Rektör tarafından görevlendirilen kişilerden oluşur. Danışma Kurulunda en fazla dokuz üye bulunur. Danışma Kurulu üyelerinin görev süresi üç yıldır. Süresi biten üye yeniden görevlendirilebilir. Danışma Kurulu yılda bir defa toplanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Merkezin Yönetim Organları ve Görevleri",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Danışma Kurulunun görevleri",
+   "tam_metin": "(1) Danışma Kurulunun görevleri şunlardır:\na) Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek.\nb) Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak.\nc) Merkezin çalışmaları hakkında değerlendirmeler yapmak, yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Danışma Kurulunun görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yönetim Kurulunca hazırlanacak yıllık çalışma planı, araştırma projeleri, uygulama etkinlikleri ile ilgili görüş bildirmek."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Eğitim, araştırma, geliştirme ve uygulama çalışmaları konusunda önerilerde bulunmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Merkezin çalışmaları hakkında değerlendirmeler yapmak, yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Alt çalışma birimleri",
+   "tam_metin": "(1) Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.\n(2) Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.\n(3) Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür görevlendirir. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin faaliyet konularında belirlenecek programların uygulanması ve projelerin yürütülmesi için Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir. Programı tamamlanan alt çalışma birimlerinin görevi kendiliğinden sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Alt çalışma birimleri için Merkezde laboratuvar, atölye, mekân ve/veya personel tahsis edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alt çalışma birimlerinin faaliyetleri alt çalışma birimi yürütücüsü tarafından yürütülür. Alt çalışma birim yürütücülerini Müdür görevlendirir. Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Harcama yetkilisi",
+   "tam_metin": "(1) Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Merkezin harcama yetkilisi Rektördür. Rektör bu yetkisini Müdüre devredebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m16",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:merkez_siber_savunma_ve_guvenlik_yonetmeligi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

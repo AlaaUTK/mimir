@@ -1,0 +1,2448 @@
+{
+ "mevzuat_id": "mevzuat:guvenlik_hizmetleri_usul_esaslari",
+ "ad": "OSTİM Teknik Üniversitesi Güvenlik Hizmetleri Usul Esasları",
+ "kisa_ad": "Güvenlik Hizmetleri Usul Esasları",
+ "madde_prefix": "guvenlik_hizmetleri_usul_esaslari",
+ "norm_turu": "Usul ve Esaslar",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "088 GÜVENLİK HİZMETLERİ USUL ESASLARI.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI\n(2) 1.AMAÇ:\n(3) OSTİM Teknik Üniversitesi Özel Güvenlik Teşkilatının görev alanları içerisindeki çalışmalarına ilişkin usul esasları düzenlemektedir.\n(4) 2.KAPSAM:\n(5) Bu talimat Özel Güvenlik Teşkilatı personelinin, görev yetkilerini, kılık kıyafet, teçhizatını ve yönetmeliğin uygulanmasına ilişkin diğer hususları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1.AMAÇ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "OSTİM Teknik Üniversitesi Özel Güvenlik Teşkilatının görev alanları içerisindeki çalışmalarına ilişkin usul esasları düzenlemektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "2.KAPSAM:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu talimat Özel Güvenlik Teşkilatı personelinin, görev yetkilerini, kılık kıyafet, teçhizatını ve yönetmeliğin uygulanmasına ilişkin diğer hususları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "3.HUKUKİ DAYANAK",
+   "tam_metin": "(1) 3.HUKUKİ DAYANAK:\n(2) Bu plan ‘’ 5188 ‘’ sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e dayanılarak hazırlanmıştır.\n(3) 4.KORUNACAK YERLER HAKKINDA GENEL BİLGİLER\n(4) - OSTİM Teknik Üniversitesi kampüsü ile kampüste bulunan diğer birimler (Güvenlik personeli Ek- I ‘da belirtilen geçici görev belgesiyle nöbet yerleri değişebilmektedir.)\n(5) - Yerleşim Durumu: 100. Yıl Bulvarı, OSTİM Prestij Blokları, No: 55 – F Blok OSTİM / Yenimahalle / Ankara\n(6) - Personel Miktarı: Yukarıda belirtilen yerlerde her an değişmek üzere şu anda 207 Akademik ve 102 İdari Personel bulunmaktadır.\n(7) - Öğrenci Sayısı: Yukarıda belirtilen yerlerde her an değişmek üzere 7514 öğrenci bulunmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "3.HUKUKİ DAYANAK:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu plan ‘’ 5188 ‘’ sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik’e dayanılarak hazırlanmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "4.KORUNACAK YERLER HAKKINDA GENEL BİLGİLER",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- OSTİM Teknik Üniversitesi kampüsü ile kampüste bulunan diğer birimler (Güvenlik personeli Ek- I ‘da belirtilen geçici görev belgesiyle nöbet yerleri değişebilmektedir.)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Yerleşim Durumu: 100. Yıl Bulvarı, OSTİM Prestij Blokları, No: 55 – F Blok OSTİM / Yenimahalle / Ankara",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Personel Miktarı: Yukarıda belirtilen yerlerde her an değişmek üzere şu anda 207 Akademik ve 102 İdari Personel bulunmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Öğrenci Sayısı: Yukarıda belirtilen yerlerde her an değişmek üzere 7514 öğrenci bulunmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "KORUMA GRUPLARI VE GÖREVLERİ",
+   "tam_metin": "(1) KORUMA GRUPLARI VE GÖREVLERİ Koruma Gurupları ve Çalışma Şekli:\n(2) - Koruma grubu; Güvenlik Sorumlusu 1 kişi ve güvenlik görevlisi 16 kişiden oluşmaktadır. Görev ve sorumluluk bağlamında OSTİM Teknik Üniversitesi Yapı İşleri, Teknik ve Destek Hizmetleri Daire Başkanlığı altında Genel Sekreterliğe bağlı olarak çalışmaktadırlar.\n(3) - Fiziki koruma grupları 24 saat süresince gündüz ve gece olmak üzere 2 vardiya olarak çalışmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "KORUMA GRUPLARI VE GÖREVLERİ Koruma Gurupları ve Çalışma Şekli:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Koruma grubu; Güvenlik Sorumlusu 1 kişi ve güvenlik görevlisi 16 kişiden oluşmaktadır. Görev ve sorumluluk bağlamında OSTİM Teknik Üniversitesi Yapı İşleri, Teknik ve Destek Hizmetleri Daire Başkanlığı altında Genel Sekreterliğe bağlı olarak çalışmaktadırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Fiziki koruma grupları 24 saat süresince gündüz ve gece olmak üzere 2 vardiya olarak çalışmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m4",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 4",
+   "madde_basligi": "Fiziki Durum",
+   "tam_metin": "(1) Fiziki Durum:\n(2) - Araç park yerleri Üniversite bahçesinde bulunmakta olup, ani durumlarda tahliyelerine herhangi bir sıkıntı bulunmamaktadır.\n(3) - Bina etrafı demir parmaklıklarla çevrilmiş olup gece iç ve dış aydınlatma yapılmaktadır.\n(4) - Kampüsü sabotaj, deprem, doğalgaz kaçağı, elektrik kaçağı, yangın, hırsızlık, soygun, yağma, toplu öğrenci olayları ve zorla öğrenimden alıkoyma gibi her çeşit tehdit ve tehlikeye karşı koruma altında tutulmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fiziki Durum:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Araç park yerleri Üniversite bahçesinde bulunmakta olup, ani durumlarda tahliyelerine herhangi bir sıkıntı bulunmamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Bina etrafı demir parmaklıklarla çevrilmiş olup gece iç ve dış aydınlatma yapılmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Kampüsü sabotaj, deprem, doğalgaz kaçağı, elektrik kaçağı, yangın, hırsızlık, soygun, yağma, toplu öğrenci olayları ve zorla öğrenimden alıkoyma gibi her çeşit tehdit ve tehlikeye karşı koruma altında tutulmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m5",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 5",
+   "madde_basligi": "Görevleri",
+   "tam_metin": "(1) Görevleri:\n(2) - Görev alanları içerisinde işlenmiş ve işlenmekte olan suçları derhal genel kolluk kuvvetlerine bildirmekle beraber, genel kolluk kuvvetleri gelinceye kadar sanıkları yakalamak ve göz altına almak\n(3) - Delilleri muhafaza ederek kaybolmasını önlemek\n(4) - Genel kolluk kuvvetlerinin işe el koymasından sonra onların emrine girerek yardımcı olmak\n(5) - Koruma, güvenlik hizmetlerinin gerektirdiği diğer önlemleri almak\n(6) - Sivil savunma örgütüne görevlerini yerine getirilmesi için yardımcı olmak Amaç Dışı Toplantı ve Gösteri Yürüyüşü Kampüs içerisinde, dersliklerde ve parklarda, mabetlerde, kamu hizmeti veya ders görülen bina ve tesislerde ve bunların eklentilerinde toplantı yapılamaz ve gösteri yürüyüşleri düzenlenemez. Genel meydanlardaki toplantılarda, halkın ulaşım araçlarının gelip geçmesini sağlamak üzere Valilik ve Kaymakamlıklarca yapılacak düzenlemelere uyulması zorunludur. Kampüs içerisinde ve dersliklerde eğitim-öğretimin aksatılması durumunda, birim amirlerinin kampüs güvenliğine vereceği talimat doğrultusunda olaylara müdahale edilir ve kolluk kuvvetlerine en seri şekilde bilgi verilir. Kolluk OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI kuvvetleri kampüs içerisine Rektörlüğün daveti ve oluru doğrultusunda alınır. Kolluk kuvvetlerinin olaya müdahale etmesiyle birlikte emrine girerek kolluk kuvvetlerine yardımcı olurlar.\n(7) Kanuna aykırı toplantı ve gösteri yürüyüşleri : Ateşli silahlar ve patlayıcı maddeler veya her türlü kesici, delici aletler veya taş, sopa, demir ve lastik çubuklar, boğma veya diğer her türlü zehirler gibi boğucu araçlar veya yakıcı, aşındırıcı, yaralayıcı eczalar veya diğer her türlü zehirler veya her türlü sis, gaz ve benzeri maddeler ile, yasadışı örgüt ve topluluklara ait amblem ve işaret taşınarak veya bu işaret ve amblemleri üzerinde bulunduran üniformayı andırır giysiler giyerek veya kimliklerini gizlemek amacıyla yüzlerini tamamen veya kısmen bez ve sair unsurlarla örterek toplantı ve gösteri yürüyüşlerine katılma ve kanunların suç saydığı nitelik taşıyan afiş, pankart, döviz, resim, levha, araç ve gereçler taşınarak veya bu nitelikte sloganlar söyleyerek veya ses cihazları ile yayınlanarak yapılan toplantılar veya gösteri yürüyüşleri Kanuna aykırı sayılır.\n(8) Toplantı veya gösteri yürüyüşünün dağıtılması: Kanunen uygun olarak başlayan bir toplantı veya gösteri yürüyüşü, daha sonra belirtilen kanuna aykırı durumlardan bir veya birkaçının vukuu bulması nedeniyle, kanuna aykırı toplantı veya gösteri yürüyüşü haline dönüşürse;\n(9) - Hükümet komiseri (Mülki Amir) toplantı ve gösteri yürüyüşünün sona erdiği bizzat veya düzenleme kurulu aracılığı ile topluluğa ilan eder ve durumu en seri vasıta ile mahallin (Kampusun) en büyük mülki amirine bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Görevleri:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Görev alanları içerisinde işlenmiş ve işlenmekte olan suçları derhal genel kolluk kuvvetlerine bildirmekle beraber, genel kolluk kuvvetleri gelinceye kadar sanıkları yakalamak ve göz altına almak",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Delilleri muhafaza ederek kaybolmasını önlemek",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Genel kolluk kuvvetlerinin işe el koymasından sonra onların emrine girerek yardımcı olmak",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Koruma, güvenlik hizmetlerinin gerektirdiği diğer önlemleri almak",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Sivil savunma örgütüne görevlerini yerine getirilmesi için yardımcı olmak Amaç Dışı Toplantı ve Gösteri Yürüyüşü Kampüs içerisinde, dersliklerde ve parklarda, mabetlerde, kamu hizmeti veya ders görülen bina ve tesislerde ve bunların eklentilerinde toplantı yapılamaz ve gösteri yürüyüşleri düzenlenemez. Genel meydanlardaki toplantılarda, halkın ulaşım araçlarının gelip geçmesini sağlamak üzere Valilik ve Kaymakamlıklarca yapılacak düzenlemelere uyulması zorunludur. Kampüs içerisinde ve dersliklerde eğitim-öğretimin aksatılması durumunda, birim amirlerinin kampüs güvenliğine vereceği talimat doğrultusunda olaylara müdahale edilir ve kolluk kuvvetlerine en seri şekilde bilgi verilir. Kolluk OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI kuvvetleri kampüs içerisine Rektörlüğün daveti ve oluru doğrultusunda alınır. Kolluk kuvvetlerinin olaya müdahale etmesiyle birlikte emrine girerek kolluk kuvvetlerine yardımcı olurlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Kanuna aykırı toplantı ve gösteri yürüyüşleri : Ateşli silahlar ve patlayıcı maddeler veya her türlü kesici, delici aletler veya taş, sopa, demir ve lastik çubuklar, boğma veya diğer her türlü zehirler gibi boğucu araçlar veya yakıcı, aşındırıcı, yaralayıcı eczalar veya diğer her türlü zehirler veya her türlü sis, gaz ve benzeri maddeler ile, yasadışı örgüt ve topluluklara ait amblem ve işaret taşınarak veya bu işaret ve amblemleri üzerinde bulunduran üniformayı andırır giysiler giyerek veya kimliklerini gizlemek amacıyla yüzlerini tamamen veya kısmen bez ve sair unsurlarla örterek toplantı ve gösteri yürüyüşlerine katılma ve kanunların suç saydığı nitelik taşıyan afiş, pankart, döviz, resim, levha, araç ve gereçler taşınarak veya bu nitelikte sloganlar söyleyerek veya ses cihazları ile yayınlanarak yapılan toplantılar veya gösteri yürüyüşleri Kanuna aykırı sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Toplantı veya gösteri yürüyüşünün dağıtılması: Kanunen uygun olarak başlayan bir toplantı veya gösteri yürüyüşü, daha sonra belirtilen kanuna aykırı durumlardan bir veya birkaçının vukuu bulması nedeniyle, kanuna aykırı toplantı veya gösteri yürüyüşü haline dönüşürse;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "- Hükümet komiseri (Mülki Amir) toplantı ve gösteri yürüyüşünün sona erdiği bizzat veya düzenleme kurulu aracılığı ile topluluğa ilan eder ve durumu en seri vasıta ile mahallin (Kampusun) en büyük mülki amirine bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m6",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 6",
+   "madde_basligi": "Görevleri",
+   "tam_metin": "(1) - Mahallinin en büyük mülki amiri, yazılı ve acele hallerde sonradan yazı ve teyit edilmek kaydıyla sözlü emirle, mahallinin güvenlik amirlerini veya bunlardan birini görevlendirerek olay yerine gönderir.\n(2) - Bu amir, topluluğa Kanuna uyularak dağılmalarını, dağılmazlarsa zor kullanılacağını ihtar eder.\n(3) Topluluk dağılmazsa zor kullanılarak dağıtılır. Bu gelişmeler hükümet komiserince tutanaklarla tespit edilerek en kısa zamanda mahallin en büyük mülkü amirine tevdi edilir.\n(4) - Güvenlik personeline karşı fiili saldırı veya mukavemet ve korudukları yerlere ve kişilere karşı fiili saldırı hali mevcutsa, ihtira gerek olmaksızın zor kullanılır.\n(5) Toplantı ve gösteri yürüyüşlerinin kanuna aykırı olarak başlaması halinde, güvenlik kuvvetleri mensupları, olayı en seri şekilde mahallin en büyük mülkü amirine haber vermekle beraber mevcut imkanlarla gerekli tedbirleri alır ve olaya müdahale eden güvenlik kuvvetleri amiri, topluluğa dağılmaları, aksi halde zor kullanılarak dağıtılacakları ihtarında bulunur ve topluluk dağılmazsa zor kullanarak dağıtılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "- Mahallinin en büyük mülki amiri, yazılı ve acele hallerde sonradan yazı ve teyit edilmek kaydıyla sözlü emirle, mahallinin güvenlik amirlerini veya bunlardan birini görevlendirerek olay yerine gönderir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Bu amir, topluluğa Kanuna uyularak dağılmalarını, dağılmazlarsa zor kullanılacağını ihtar eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Topluluk dağılmazsa zor kullanılarak dağıtılır. Bu gelişmeler hükümet komiserince tutanaklarla tespit edilerek en kısa zamanda mahallin en büyük mülkü amirine tevdi edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Güvenlik personeline karşı fiili saldırı veya mukavemet ve korudukları yerlere ve kişilere karşı fiili saldırı hali mevcutsa, ihtira gerek olmaksızın zor kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Toplantı ve gösteri yürüyüşlerinin kanuna aykırı olarak başlaması halinde, güvenlik kuvvetleri mensupları, olayı en seri şekilde mahallin en büyük mülkü amirine haber vermekle beraber mevcut imkanlarla gerekli tedbirleri alır ve olaya müdahale eden güvenlik kuvvetleri amiri, topluluğa dağılmaları, aksi halde zor kullanılarak dağıtılacakları ihtarında bulunur ve topluluk dağılmazsa zor kullanarak dağıtılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m7",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 7",
+   "madde_basligi": "GÜVENLİK GÖREVLİLERİNİN YETKİ VE SORUMLULUKLARI",
+   "tam_metin": "(1) GÜVENLİK GÖREVLİLERİNİN YETKİ VE SORUMLULUKLARI:\n(2) Kampüste görevli güvenlik personeli görev alanı içinde 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelikte belirtilen hallerde şu görevleri yaparlar;\n(3) - Kampüste makina ve malzeme ile, yanıcı, parlayıcı ve patlayıcı maddelerin muhafaza edildiği depo ve yerlerin tümü veya bir kısmının tahrip, yok etme, kullanılmayacak hale getirmek, zarar ve işlenmez hale getirmeye veya müesseseye yönelik sabotaj, deprem, doğalgaz kaçağı, elektrik kaçağı, yangın, hırsızlık, soygun, yağma, yıkma ve zorla işten alıkoyma gibi her çeşit tehdit, tehlike ve tecavüze karşı korumak.\n(4) - Görev alanları içinde işlenmiş veya işlenmekte olan suçları derhal genel kolluk kuvvetlerine bildirmekle beraber, genel kolluk kuvvetleri gelinceye kadar sanıkları yakalamak ve göz altına almak.\n(5) - Genel kolluk kuvvetlerinin işe el koymasından itibaren emrine girerek ona yardımcı olmak\n(6) - Suç delillerini muhafaza etmek\n(7) - Sivil Savunma Teşkilatına, görevlerinin yerine getirilmesinden yardımcı olmak\n(8) - Genel kolluğun talebi halinde aranmakta olan ve görev alanı içinde bulunan şahısları yakalamak ve göz altına almak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "GÜVENLİK GÖREVLİLERİNİN YETKİ VE SORUMLULUKLARI:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kampüste görevli güvenlik personeli görev alanı içinde 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelikte belirtilen hallerde şu görevleri yaparlar;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Kampüste makina ve malzeme ile, yanıcı, parlayıcı ve patlayıcı maddelerin muhafaza edildiği depo ve yerlerin tümü veya bir kısmının tahrip, yok etme, kullanılmayacak hale getirmek, zarar ve işlenmez hale getirmeye veya müesseseye yönelik sabotaj, deprem, doğalgaz kaçağı, elektrik kaçağı, yangın, hırsızlık, soygun, yağma, yıkma ve zorla işten alıkoyma gibi her çeşit tehdit, tehlike ve tecavüze karşı korumak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Görev alanları içinde işlenmiş veya işlenmekte olan suçları derhal genel kolluk kuvvetlerine bildirmekle beraber, genel kolluk kuvvetleri gelinceye kadar sanıkları yakalamak ve göz altına almak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Genel kolluk kuvvetlerinin işe el koymasından itibaren emrine girerek ona yardımcı olmak",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Suç delillerini muhafaza etmek",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Sivil Savunma Teşkilatına, görevlerinin yerine getirilmesinden yardımcı olmak",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "- Genel kolluğun talebi halinde aranmakta olan ve görev alanı içinde bulunan şahısları yakalamak ve göz altına almak.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m8",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 8",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI GÖREV ESNASINDA HAREKET TARZI\n(2) - Nöbet hizmetine üniformalı, kılık kıyafet ve teçhizat tam olarak, mesai saatinde başlanır.\n(3) - Görev yeri izinsiz veya devir teslim yapılmadan terk edilmez.\n(4) - Görev sırasında kitap ve gazete vb. okunmaz, oyun oynanmaz, içki içilmez, görev yerine içkili olarak kesinlikle gelinmez.\n(5) - Korumakta sorumlu olunan alanlar dikkatle gözetlenir ve korunur.\n(6) - Görev yerine hiçbir suretle misafir kabul edilmez.\n(7) - Herhangi bir olay meydana geldiğinde en seri vasıta ile amir veya diğer yetkililer haberdar edilir, sanıklar yakalanır ve göz altına alınır.\n(8) - Suç delilleri muhafaza altına alınır.\n(9) - Yemek saati için yerine başka görevli gelmeden görev yerini terk etmez.\n(10) - Mesai bittikten sonra kampüs tamamen kontrol edilir, açık kapı, pencere, elektirik, musluk vb.\n(11) varsa gerekli önlemler alınır. Kampüste görevli personelden başka kimsenin kalmaması için kontroller yapılır. Güvenlik Raporunu hazırlar ve amirlerine arz eder.\n(12) - Güvenlik personeli hizmet ve makam araçlarını acil durumlar hariç kullanmazlar.\n(13) - Çalışma saatleri sonunda bütün giriş ve çıkışlar kontrollü olarak kapatılır. Görev yerleri temiz ve düzenli tutulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI GÖREV ESNASINDA HAREKET TARZI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Nöbet hizmetine üniformalı, kılık kıyafet ve teçhizat tam olarak, mesai saatinde başlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Görev yeri izinsiz veya devir teslim yapılmadan terk edilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Görev sırasında kitap ve gazete vb. okunmaz, oyun oynanmaz, içki içilmez, görev yerine içkili olarak kesinlikle gelinmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Korumakta sorumlu olunan alanlar dikkatle gözetlenir ve korunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Görev yerine hiçbir suretle misafir kabul edilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Herhangi bir olay meydana geldiğinde en seri vasıta ile amir veya diğer yetkililer haberdar edilir, sanıklar yakalanır ve göz altına alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "- Suç delilleri muhafaza altına alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "- Yemek saati için yerine başka görevli gelmeden görev yerini terk etmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "- Mesai bittikten sonra kampüs tamamen kontrol edilir, açık kapı, pencere, elektirik, musluk vb.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "varsa gerekli önlemler alınır. Kampüste görevli personelden başka kimsenin kalmaması için kontroller yapılır. Güvenlik Raporunu hazırlar ve amirlerine arz eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "- Güvenlik personeli hizmet ve makam araçlarını acil durumlar hariç kullanmazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "- Çalışma saatleri sonunda bütün giriş ve çıkışlar kontrollü olarak kapatılır. Görev yerleri temiz ve düzenli tutulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m9",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 9",
+   "madde_basligi": "YETKİLERİ",
+   "tam_metin": "(1) YETKİLERİ:\n(2) Güvenlik personelinin görevli bulundukları sırada, görev alanları içerisindeki yetkileri 5188 sayılı kanuna göre; “MADDE 7 – Özel güvenlik görevlilerinin yetkileri şunlardır:\n(3) - Koruma ve güvenliğini sağladıkları alanlara girmek isteyenleri duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme,\n(4) - Toplantı, konser, spor müsabakası, sahne gösterileri ve benzeri etkinlikler ile cenaze ve düğün törenlerinde kimlik sorma, duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme.\n(5) - Ceza Muhakemesi Kanununun 90 ıncı maddesine göre yakalama,\n(6) - Görev alanında, haklarında yakalama emri veya mahkûmiyet kararı bulunan kişileri yakalama ve arama,\n(7) - Yangın, deprem gibi tabii afet durumlarında ve imdat istenmesi halinde görev alanındaki iş yeri ve konutlara girme.\n(8) - Genel kolluk kuvvetlerine derhal bildirmek şartıyla, aramalar sırasında suç teşkil eden veya delil olabilecek ya da suç teşkil etmemekle birlikte tehlike doğurabilecek eşyayı emanete alma.\n(9) - Terk edilmiş ve bulunmuş eşyayı emanete alma.\n(10) - Kişinin vücudu veya sağlığı bakımından mevcut bir tehlikeden korunması amacıyla yakalama,\n(11) - Olay yerini ve delilleri koruma, bu amaçla Ceza Muhakemesi Kanununun 168 inci maddesine göre yakalama\n(12) - Türk Medeni Kanunu’nun 981 inci maddesine, Borçlar Kanunu’nun 52’nci maddesine, Türk Ceza Kanunu’nun 24 ve 25 inci maddelerine göre zor kullanma.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YETKİLERİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Güvenlik personelinin görevli bulundukları sırada, görev alanları içerisindeki yetkileri 5188 sayılı kanuna göre; “MADDE 7 – Özel güvenlik görevlilerinin yetkileri şunlardır:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Koruma ve güvenliğini sağladıkları alanlara girmek isteyenleri duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Toplantı, konser, spor müsabakası, sahne gösterileri ve benzeri etkinlikler ile cenaze ve düğün törenlerinde kimlik sorma, duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Ceza Muhakemesi Kanununun 90 ıncı maddesine göre yakalama,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Görev alanında, haklarında yakalama emri veya mahkûmiyet kararı bulunan kişileri yakalama ve arama,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Yangın, deprem gibi tabii afet durumlarında ve imdat istenmesi halinde görev alanındaki iş yeri ve konutlara girme.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "- Genel kolluk kuvvetlerine derhal bildirmek şartıyla, aramalar sırasında suç teşkil eden veya delil olabilecek ya da suç teşkil etmemekle birlikte tehlike doğurabilecek eşyayı emanete alma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "- Terk edilmiş ve bulunmuş eşyayı emanete alma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "- Kişinin vücudu veya sağlığı bakımından mevcut bir tehlikeden korunması amacıyla yakalama,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "- Olay yerini ve delilleri koruma, bu amaçla Ceza Muhakemesi Kanununun 168 inci maddesine göre yakalama",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "- Türk Medeni Kanunu’nun 981 inci maddesine, Borçlar Kanunu’nun 52’nci maddesine, Türk Ceza Kanunu’nun 24 ve 25 inci maddelerine göre zor kullanma.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m10",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 10",
+   "madde_basligi": "KILIK KIYAFET TECHİZATINA İLİŞKİN KURALLAR",
+   "tam_metin": "(1) KILIK KIYAFET TECHİZATINA İLİŞKİN KURALLAR:\n(2) - Özel güvenlik personelinin görevleri esnasında resmi elbiselerini giymeleri ve teçhizat kuşanmaları ve yaka kartları takması zorunludur.\n(3) - Özel güvenlik personeli üniformasız olarak göreve çıkamaz ve çıkartılamaz.\n(4) - Özel Güvenlik personeli, kılık kıyafetlerini düzgün – temiz, ütülü olarak kullanmak zorundadır.\n(5) İsimlikler takılı olacaktır.\n(6) - Kaban ve montun önü görev anında daima kapalı olarak bulunmalıdır.\n(7) - Gömlek üzerine mont ve ceket yaka aralarından önden görülecek şekilde kazak, yelek ve benzeri eşyalar giyilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "KILIK KIYAFET TECHİZATINA İLİŞKİN KURALLAR:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Özel güvenlik personelinin görevleri esnasında resmi elbiselerini giymeleri ve teçhizat kuşanmaları ve yaka kartları takması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Özel güvenlik personeli üniformasız olarak göreve çıkamaz ve çıkartılamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Özel Güvenlik personeli, kılık kıyafetlerini düzgün – temiz, ütülü olarak kullanmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İsimlikler takılı olacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Kaban ve montun önü görev anında daima kapalı olarak bulunmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Gömlek üzerine mont ve ceket yaka aralarından önden görülecek şekilde kazak, yelek ve benzeri eşyalar giyilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m11",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 11",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI\n(2) - Her türlü biçimde sakal bırakmak yasaktır. Kulak ortasından aşağıda favori bırakılmaz. Saçlar kulağı kapatmayacak biçimde ve normal duruşta gömlek yakasını aşmayacak şekilde uzatılabilir, temiz, bakımlı ve taranmış ve her gün sakal traşı olunarak görev yapılır.\n(3) Ekler:\n(4) Ek-1 Güvenlik Hizmetleri Talimatı Ek-2 Güvenlik Hizmetleri Koruma Planı OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI EK 1. GÜVENLİK HİZMETLERİ TALİMATI İş Kanunu, 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmeliğe uygun olacak şekilde yürütülecektir.\n(5) Yüklenici, şartnamede belirtilen elemanlarının görev, yetki ve sorumluluklarını elemanlara tebliğ etmek ve ıslak imzalarını muhafaza etmekle yükümlüdür.\n(6) 4857 sayılı İş Kanunu’nun “işçi özlük dosyası” başlıklı 75. Maddesi hükmü gereği personel özlük dosyasında olması gereken ilgili belgelerin bulundurulması gerekmekte olup, Buna göre personel özlük dosyasının güvenli bir ortamda muhafaza edilerek, ileride oluşabilecek hukuki işlemlerde ispat ve delil içeriği taşıyan içeriklerinin Kurumsal ve Yasal mevzuatta belirtilen şekilde düzenlenmesi gerekmektedir.\n(7) 5188 Sayılı Özel Güvenlik Kanununun 7. Maddesi’ne göre Özel Güvenlik Görevlilerinin Yetkileri şunlardır;\n(8) • Koruma ve güvenliğini sağladıkları alanlara girmek isteyenleri duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme,\n(9) • Toplantı, konser, spor müsabakası, sahne gösterileri ve benzeri etkinlikler ile cenaze ve düğün törenlerinde kimlik sorma, duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme.\n(10) • Ceza Muhakemesi Kanununun 90 ıncı maddesine göre yakalama,\n(11) • Görev alanında, haklarında yakalama emri veya mahkûmiyet kararı bulunan kişileri yakalama ve arama,\n(12) • Yangın, deprem gibi tabii afet durumlarında ve imdat istenmesi halinde görev alanındaki iş yeri ve konutlara girme.\n(13) • Genel kolluk kuvvetlerine derhal bildirmek şartıyla, aramalar sırasında suç teşkil eden veya delil olabilecek ya da suç teşkil etmemekle birlikte tehlike doğurabilecek eşyayı emanete alma.\n(14) • Terk edilmiş ve bulunmuş eşyayı emanete alma.\n(15) • Kişinin vücudu veya sağlığı bakımından mevcut bir tehlikeden korunması amacıyla yakalama,\n(16) • Olay yerini ve delilleri koruma, bu amaçla Ceza Muhakemesi Kanununun 168 inci maddesine göre yakalama\n(17) • Türk Medeni Kanunu’nun 981 inci maddesine, Borçlar Kanunu’nun 52’nci maddesine, Türk Ceza Kanunu’nun 24 ve 25 inci maddelerine göre zor kullanma.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Her türlü biçimde sakal bırakmak yasaktır. Kulak ortasından aşağıda favori bırakılmaz. Saçlar kulağı kapatmayacak biçimde ve normal duruşta gömlek yakasını aşmayacak şekilde uzatılabilir, temiz, bakımlı ve taranmış ve her gün sakal traşı olunarak görev yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ekler:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ek-1 Güvenlik Hizmetleri Talimatı Ek-2 Güvenlik Hizmetleri Koruma Planı OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI EK 1. GÜVENLİK HİZMETLERİ TALİMATI İş Kanunu, 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmeliğe uygun olacak şekilde yürütülecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yüklenici, şartnamede belirtilen elemanlarının görev, yetki ve sorumluluklarını elemanlara tebliğ etmek ve ıslak imzalarını muhafaza etmekle yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "4857 sayılı İş Kanunu’nun “işçi özlük dosyası” başlıklı 75. Maddesi hükmü gereği personel özlük dosyasında olması gereken ilgili belgelerin bulundurulması gerekmekte olup, Buna göre personel özlük dosyasının güvenli bir ortamda muhafaza edilerek, ileride oluşabilecek hukuki işlemlerde ispat ve delil içeriği taşıyan içeriklerinin Kurumsal ve Yasal mevzuatta belirtilen şekilde düzenlenmesi gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "5188 Sayılı Özel Güvenlik Kanununun 7. Maddesi’ne göre Özel Güvenlik Görevlilerinin Yetkileri şunlardır;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Koruma ve güvenliğini sağladıkları alanlara girmek isteyenleri duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• Toplantı, konser, spor müsabakası, sahne gösterileri ve benzeri etkinlikler ile cenaze ve düğün törenlerinde kimlik sorma, duyarlı kapıdan geçirme, bu kişilerin üstlerini dedektörle arama, eşyaları X-ray cihazından veya benzeri güvenlik sistemlerinden geçirme.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Ceza Muhakemesi Kanununun 90 ıncı maddesine göre yakalama,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Görev alanında, haklarında yakalama emri veya mahkûmiyet kararı bulunan kişileri yakalama ve arama,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Yangın, deprem gibi tabii afet durumlarında ve imdat istenmesi halinde görev alanındaki iş yeri ve konutlara girme.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "• Genel kolluk kuvvetlerine derhal bildirmek şartıyla, aramalar sırasında suç teşkil eden veya delil olabilecek ya da suç teşkil etmemekle birlikte tehlike doğurabilecek eşyayı emanete alma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "• Terk edilmiş ve bulunmuş eşyayı emanete alma.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "• Kişinin vücudu veya sağlığı bakımından mevcut bir tehlikeden korunması amacıyla yakalama,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "• Olay yerini ve delilleri koruma, bu amaçla Ceza Muhakemesi Kanununun 168 inci maddesine göre yakalama",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "• Türk Medeni Kanunu’nun 981 inci maddesine, Borçlar Kanunu’nun 52’nci maddesine, Türk Ceza Kanunu’nun 24 ve 25 inci maddelerine göre zor kullanma.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m12",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 12",
+   "madde_basligi": "ÖZEL GÜVENLİK HİZMETİ İLE İLGİLİ HUSUSLAR",
+   "tam_metin": "(1) ÖZEL GÜVENLİK HİZMETİ İLE İLGİLİ HUSUSLAR:\n(2) 1. Çalışanların günlük çalışmalarını sürdürmelerini, çalışanların iş takipçilerinin ve ziyaretçilerin konulan kurallara uymalarını temin etmek,\n(3) 2. Görev alanı içerisinde suç işleyenleri, genel kolluk kuvvetlerine teslim etmek, genel kolluk kuvvetlerinin intikaline kadar sanıkları yakalamak ve suç delillerini korumak için gerekli tedbirleri almak,\n(4) 3. İdarenin prensip ve talimatları çerçevesinde, özel güvenlik hizmetlerini takip etmek, gerekli denetim ve kontrolleri yapmak, bu konularda raporları İdareye teslim etmek,\n(5) 4. Girilmesi kayda bağlı yerlere görevli ve yetkili olmayanların girmesini engellemek,\n(6) 5. Gelen ziyaretçiler ile araçların kayıt işlemleri yapıldıktan sonra ziyaretçi kartı verilerek hizmet binalarına alınmasını sağlamak,\n(7) 6. Misafir, ziyaretçi ve başka maksatlarla gelenler, kimin yanına gidiyorsa ilgili çalışandan telefonla randevu alınıp, özel güvenlik görevlisinin yönlendirmesi, gerekiyor ise makam için gelen ziyaretçilere makama kadar refakat ederek ziyareti sağlamak,\n(8) 7. Ziyaretçilerin silahlı olarak İdare hizmet binasına girişine müsaade etmemek, silahların ruhsatlarını kontrol ederek ruhsatsızları polise ve İdareye bildirmek, ruhsatlı olanları makbuz karşılığında emanete almak, kayıtlarını yapmak ve geri iade işlemlerini yapmak, OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI\n(9) 8. Ziyaretçi, misafir, binada çalışan tüm personel, iş takibi vb. kişilerin mutlaka turnikeli kapılardan kart ile geçişleri sağlamak,\n(10) 9. Çalışma saatleri dışında gelen çalışanların, verilmiş izinler çerçevesinde veya İdarenin uygun gördüğü şekilde kontrollü olarak ilgili bölümlere alınmalarını temin etmek,\n(11) 10. İdareye gelen ziyaretçiler ve çalışanlar tarafından mevcut demirbaşlara yapılabilecek zararları engellemek,\n(12) 11. Hizmet binalarında çeşitli görevleri yapan (temizlik, yemek, teknik, toptancı, kargo, vb.) tüm firmaların, İdareye ait mal, malzeme ve demirbaşlara zarar vermemelerini; huzur, disiplin ve asayişi bozmamalarını sağlamak, aksine hareketi tespit etmek ve uyarmak, bu hususlarda İdareye bilgi aktarmak,\n(13) 12. Hizmet binalarına içeriden ve dışarıdan kaynaklanabilecek her türlü hırsızlığa ve eyleme karşı dikkatli ve duyarlı olmak, bu sebeple İdare tarafından verilecek talimatlar doğrultusunda ilgili mevzuata uygun olarak üst aramalarını yapmak, şüpheli durumları İdareye ve gerektiğinde genel kolluk kuvvetlerine bildirmek,\n(14) 13. İdareye içeriden ve dışarıdan kaynaklanabilecek her türlü sabotaja karşı dikkatli ve duyarlı olmak, bu sebeple gerekli denetimleri yapmak, şüpheli durumları İdareye ve gerektiğinde kolluk kuvvetlerine bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ÖZEL GÜVENLİK HİZMETİ İLE İLGİLİ HUSUSLAR:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1. Çalışanların günlük çalışmalarını sürdürmelerini, çalışanların iş takipçilerinin ve ziyaretçilerin konulan kurallara uymalarını temin etmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2. Görev alanı içerisinde suç işleyenleri, genel kolluk kuvvetlerine teslim etmek, genel kolluk kuvvetlerinin intikaline kadar sanıkları yakalamak ve suç delillerini korumak için gerekli tedbirleri almak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "3. İdarenin prensip ve talimatları çerçevesinde, özel güvenlik hizmetlerini takip etmek, gerekli denetim ve kontrolleri yapmak, bu konularda raporları İdareye teslim etmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "4. Girilmesi kayda bağlı yerlere görevli ve yetkili olmayanların girmesini engellemek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "5. Gelen ziyaretçiler ile araçların kayıt işlemleri yapıldıktan sonra ziyaretçi kartı verilerek hizmet binalarına alınmasını sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "6. Misafir, ziyaretçi ve başka maksatlarla gelenler, kimin yanına gidiyorsa ilgili çalışandan telefonla randevu alınıp, özel güvenlik görevlisinin yönlendirmesi, gerekiyor ise makam için gelen ziyaretçilere makama kadar refakat ederek ziyareti sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "7. Ziyaretçilerin silahlı olarak İdare hizmet binasına girişine müsaade etmemek, silahların ruhsatlarını kontrol ederek ruhsatsızları polise ve İdareye bildirmek, ruhsatlı olanları makbuz karşılığında emanete almak, kayıtlarını yapmak ve geri iade işlemlerini yapmak, OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "8. Ziyaretçi, misafir, binada çalışan tüm personel, iş takibi vb. kişilerin mutlaka turnikeli kapılardan kart ile geçişleri sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "9. Çalışma saatleri dışında gelen çalışanların, verilmiş izinler çerçevesinde veya İdarenin uygun gördüğü şekilde kontrollü olarak ilgili bölümlere alınmalarını temin etmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "10. İdareye gelen ziyaretçiler ve çalışanlar tarafından mevcut demirbaşlara yapılabilecek zararları engellemek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "11. Hizmet binalarında çeşitli görevleri yapan (temizlik, yemek, teknik, toptancı, kargo, vb.) tüm firmaların, İdareye ait mal, malzeme ve demirbaşlara zarar vermemelerini; huzur, disiplin ve asayişi bozmamalarını sağlamak, aksine hareketi tespit etmek ve uyarmak, bu hususlarda İdareye bilgi aktarmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "12. Hizmet binalarına içeriden ve dışarıdan kaynaklanabilecek her türlü hırsızlığa ve eyleme karşı dikkatli ve duyarlı olmak, bu sebeple İdare tarafından verilecek talimatlar doğrultusunda ilgili mevzuata uygun olarak üst aramalarını yapmak, şüpheli durumları İdareye ve gerektiğinde genel kolluk kuvvetlerine bildirmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "13. İdareye içeriden ve dışarıdan kaynaklanabilecek her türlü sabotaja karşı dikkatli ve duyarlı olmak, bu sebeple gerekli denetimleri yapmak, şüpheli durumları İdareye ve gerektiğinde kolluk kuvvetlerine bildirmek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m13",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 13",
+   "madde_basligi": "14. Bulunan kayıp eşyaların ilgililere teslimini gerçekleştirmek, sahibi bulunmayan kayıp eşyaları",
+   "tam_metin": "(1) 14. Bulunan kayıp eşyaların ilgililere teslimini gerçekleştirmek, sahibi bulunmayan kayıp eşyaları tutanak düzenleyerek İdareye teslim etmek,\n(2) 15. Hizmet binaları çevresinde düzenli devriye hizmeti yaparak, maddi ve manevi kayıplara yol açabilecek olaylara el koymak, suçun devamını önlemek, sanıkları tespit etmek ve yakalamak, suç delillerini muhafaza ederek genel kolluk kuvvetlerine teslim etmek,\n(3) 16. Meydana gelebilecek olağanüstü hallerde (yangın, su baskını, fırtına, deprem vb.) ilk müdahalede bulunmak, yetkililerce öngörülmüş malzemeleri kendi can emniyetini de dikkate alarak kurtarmak için kılavuzluk hizmetlerini yapmak,\n(4) 17. Binaların tüm girişlerinde, İdarece verilen yetki ve talimatlar doğrultusunda denetimde bulunmak ve bu konularda İdareye bilgi aktarmak,\n(5) 18. Hizmet binalarının asayiş, nizam ve intizamı bozanların nizama uymalarını temin etmek, harici şahıslar gerekirse hizmet binaları sınırları dışına çıkartmak ve/veya ilgili kolluk kuvvetlerine olayı intikal ettirene kadar gözetim altında bulundurmak,\n(6) 19. Hizmet binalarını amacı dışında ve uygun olmayanlarca kullanılmasını, eşyaların tahrip edilmesini ve kirletilmesini engellemek,\n(7) 20. Hizmet binalarını otoparklarında gerekli güvenlik önlemlerini almak, araçların çizilmesini, zarara uğratılmasını, içindeki değerli eşyaların ve aracın kendisinin çalınmaması için gerekli tüm güvenlik tedbirlerini almak,\n(8) 21. Yukarıda belirtilen konularda ilk müdahalede bulunmak, insan ve çevre emniyetini sağlamak,\n(9) 22. Yukarıda belirtilen konularda İdareye bilgi aktarmak, gerekli ve detaylı bilgileri içeren tutanak ve raporlar düzenlemek,\n(10) 23. Hizmet binalarında giriş çıkış ve yol güzergâhlarına park etmeye çalışan araçlara engel olmak.\n(11) Araçların araç park yerlerine park etmelerini sağlamak,\n(12) 24. Mesai saatleri içerisinde posta-kurye servisi ile gelen paket koli, çanta, çiçek vb. gereci kontrol etmek, şüphe arz edenleri gerekli tedbirleri alarak kolluk kuvvetleri ve İdareye bildirmek; mesai saatleri dışında ise İdareye gelen yazı, mektup, paket, koli vb. şeyleri teslim almadan ertesi gün teslim edilmesi hususunda bilgilendirme yapmak,\n(13) 25. Görev yerlerinde, İdare tarafından belirlenen nöbet talimatlarına uymak,\n(14) 26. Her gün çalışma saatinin bitiminde açık kalan camların kapatılması, tüm oda ve bölmelerin iç güvenlik kapı ve kilit güvenlik kontrolleri ile su elektrik ve aydınlatma, doğal ve likit gaz, ısıtma ve soğutma ve iklimlendirme sistemlerinin güvenlik kontrollerini (mesai sonu son kontrol ve periyodik kontroller) ve yapılacak aksaklıkların anında giderilmesini ve arızaların ise derhal giderilmesi için bildirim ve sonuç takip işlemlerin yürütülmesini takip etmek, OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI YÜKLENİCİ TARAFINDAN ÇALIŞTIRILACAK PERSONEL İLE İLGİLİ HUSUSLAR:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "14. Bulunan kayıp eşyaların ilgililere teslimini gerçekleştirmek, sahibi bulunmayan kayıp eşyaları tutanak düzenleyerek İdareye teslim etmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "15. Hizmet binaları çevresinde düzenli devriye hizmeti yaparak, maddi ve manevi kayıplara yol açabilecek olaylara el koymak, suçun devamını önlemek, sanıkları tespit etmek ve yakalamak, suç delillerini muhafaza ederek genel kolluk kuvvetlerine teslim etmek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "16. Meydana gelebilecek olağanüstü hallerde (yangın, su baskını, fırtına, deprem vb.) ilk müdahalede bulunmak, yetkililerce öngörülmüş malzemeleri kendi can emniyetini de dikkate alarak kurtarmak için kılavuzluk hizmetlerini yapmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "17. Binaların tüm girişlerinde, İdarece verilen yetki ve talimatlar doğrultusunda denetimde bulunmak ve bu konularda İdareye bilgi aktarmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "18. Hizmet binalarının asayiş, nizam ve intizamı bozanların nizama uymalarını temin etmek, harici şahıslar gerekirse hizmet binaları sınırları dışına çıkartmak ve/veya ilgili kolluk kuvvetlerine olayı intikal ettirene kadar gözetim altında bulundurmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "19. Hizmet binalarını amacı dışında ve uygun olmayanlarca kullanılmasını, eşyaların tahrip edilmesini ve kirletilmesini engellemek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "20. Hizmet binalarını otoparklarında gerekli güvenlik önlemlerini almak, araçların çizilmesini, zarara uğratılmasını, içindeki değerli eşyaların ve aracın kendisinin çalınmaması için gerekli tüm güvenlik tedbirlerini almak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "21. Yukarıda belirtilen konularda ilk müdahalede bulunmak, insan ve çevre emniyetini sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "22. Yukarıda belirtilen konularda İdareye bilgi aktarmak, gerekli ve detaylı bilgileri içeren tutanak ve raporlar düzenlemek,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "23. Hizmet binalarında giriş çıkış ve yol güzergâhlarına park etmeye çalışan araçlara engel olmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Araçların araç park yerlerine park etmelerini sağlamak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "24. Mesai saatleri içerisinde posta-kurye servisi ile gelen paket koli, çanta, çiçek vb. gereci kontrol etmek, şüphe arz edenleri gerekli tedbirleri alarak kolluk kuvvetleri ve İdareye bildirmek; mesai saatleri dışında ise İdareye gelen yazı, mektup, paket, koli vb. şeyleri teslim almadan ertesi gün teslim edilmesi hususunda bilgilendirme yapmak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "25. Görev yerlerinde, İdare tarafından belirlenen nöbet talimatlarına uymak,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "26. Her gün çalışma saatinin bitiminde açık kalan camların kapatılması, tüm oda ve bölmelerin iç güvenlik kapı ve kilit güvenlik kontrolleri ile su elektrik ve aydınlatma, doğal ve likit gaz, ısıtma ve soğutma ve iklimlendirme sistemlerinin güvenlik kontrollerini (mesai sonu son kontrol ve periyodik kontroller) ve yapılacak aksaklıkların anında giderilmesini ve arızaların ise derhal giderilmesi için bildirim ve sonuç takip işlemlerin yürütülmesini takip etmek, OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI YÜKLENİCİ TARAFINDAN ÇALIŞTIRILACAK PERSONEL İLE İLGİLİ HUSUSLAR:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m14",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 14",
+   "madde_basligi": "1. Güvenlik personelleri görevini, Yüklenici tarafından kendilerine verilen özel giysilerini giyerek ifa",
+   "tam_metin": "(1) 1. Güvenlik personelleri görevini, Yüklenici tarafından kendilerine verilen özel giysilerini giyerek ifa edecektir. Görev haricinde ve sorumluluk alanları dışında resmi elbiseli dolaşamayacaktır.\n(2) 2. Güvenlik personelleri nöbetleri esnasında, saç ve sakal-tıraşlı (erkek personel), elbiseler ütülü, ayakkabılar boyalı, bütün düğmeler ilikli bir şekilde ciddi ve vakur olarak görevleri başında bulunacaktır.\n(3) 3. Güvenlik personelleri resmi elbisenin üzerine ceket, kazak vb. giysiler ile resmi elbisenin altına dışardan görünecek şekilde sıfır yakalı atlet gibi giysiler giymeyeceklerdir.\n(4) 4. Güvenlik personelleri üzerinde; kimlik belgesi, düdük, kelepçe ve coplarını gece ise yanlarında el fenerlerini mutlaka tam tekmil olarak bulunduracaklardır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1. Güvenlik personelleri görevini, Yüklenici tarafından kendilerine verilen özel giysilerini giyerek ifa edecektir. Görev haricinde ve sorumluluk alanları dışında resmi elbiseli dolaşamayacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2. Güvenlik personelleri nöbetleri esnasında, saç ve sakal-tıraşlı (erkek personel), elbiseler ütülü, ayakkabılar boyalı, bütün düğmeler ilikli bir şekilde ciddi ve vakur olarak görevleri başında bulunacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "3. Güvenlik personelleri resmi elbisenin üzerine ceket, kazak vb. giysiler ile resmi elbisenin altına dışardan görünecek şekilde sıfır yakalı atlet gibi giysiler giymeyeceklerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "4. Güvenlik personelleri üzerinde; kimlik belgesi, düdük, kelepçe ve coplarını gece ise yanlarında el fenerlerini mutlaka tam tekmil olarak bulunduracaklardır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m15",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 15",
+   "madde_basligi": "5. Valilik tarafından kendilerine verilen kimlik kartlarını görev alanı ve görev süresi içerisinde herkes",
+   "tam_metin": "(1) 5. Valilik tarafından kendilerine verilen kimlik kartlarını görev alanı ve görev süresi içerisinde herkes tarafından görülebilecek şekilde yakalarına takacaklardır.\n(2) 6. Güvenlik personelleri görev yerlerinde iken sigara içmeyecek, katı-sıvı yiyecek yemeyeceklerdir. Bu tür ihtiyaçlarını dinlenme saatlerinde göreceklerdir.\n(3) 7. Güvenlik personelleri çalıştığı yerin tertip, düzen ve temizliğine özen gösterecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "5. Valilik tarafından kendilerine verilen kimlik kartlarını görev alanı ve görev süresi içerisinde herkes tarafından görülebilecek şekilde yakalarına takacaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "6. Güvenlik personelleri görev yerlerinde iken sigara içmeyecek, katı-sıvı yiyecek yemeyeceklerdir. Bu tür ihtiyaçlarını dinlenme saatlerinde göreceklerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "7. Güvenlik personelleri çalıştığı yerin tertip, düzen ve temizliğine özen gösterecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m16",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 16",
+   "madde_basligi": "8. Güvenlik personelleri görev süresince görev dışı işlerle uğraşmayacak, özel ziyaretçi kabul",
+   "tam_metin": "(1) 8. Güvenlik personelleri görev süresince görev dışı işlerle uğraşmayacak, özel ziyaretçi kabul etmeyecek, özel iş takibinde bulunmayacaktır.\n(2) 9. Güvenlik personelleri nöbet hizmeti esnasında ciddiyetle bağdaşmayacak olan fiil ve hareketlerde bulunmayacaklardır.\n(3) 10. Güvenlik personelleri üniformasıyla bağdaşmayacak biçimde kolye, madalyon, künye vb. gibi süs eşyaları takmayacaktır. Bina içerisinde postal ve kaban giymeyecektir.\n(4) 11. Kamu görevlileri için belirlenen şeklin dışında saç uzatmayacak, favori bırakmayacaklardır. Bayan elemanlar dikkat çekecek şekilde makyaj yapmayacak, ziynet eşyası vb. şeyler takmayacaklardır.\n(5) 12. Personel görev saati başlamadan yarım saat önce görev yerine intikal edecektir. Karşılığı gelmeyen personel, karşılığı personel gelinceye kadar görevine devam etmek zorundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "8. Güvenlik personelleri görev süresince görev dışı işlerle uğraşmayacak, özel ziyaretçi kabul etmeyecek, özel iş takibinde bulunmayacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "9. Güvenlik personelleri nöbet hizmeti esnasında ciddiyetle bağdaşmayacak olan fiil ve hareketlerde bulunmayacaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "10. Güvenlik personelleri üniformasıyla bağdaşmayacak biçimde kolye, madalyon, künye vb. gibi süs eşyaları takmayacaktır. Bina içerisinde postal ve kaban giymeyecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "11. Kamu görevlileri için belirlenen şeklin dışında saç uzatmayacak, favori bırakmayacaklardır. Bayan elemanlar dikkat çekecek şekilde makyaj yapmayacak, ziynet eşyası vb. şeyler takmayacaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "12. Personel görev saati başlamadan yarım saat önce görev yerine intikal edecektir. Karşılığı gelmeyen personel, karşılığı personel gelinceye kadar görevine devam etmek zorundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m17",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 17",
+   "madde_basligi": "13. Görev yaptığı sürece, hiçbir idare personeli ile göreviyle ilgili konular dışında konuşma ve görüşme",
+   "tam_metin": "(1) 13. Görev yaptığı sürece, hiçbir idare personeli ile göreviyle ilgili konular dışında konuşma ve görüşme yapmayacaktır.\n(2) 14. Güvenlik personelleri görev sırasında meydana gelen olaylarda İdare ile sürekli koordinasyonu sağlayacak, diğer yöneticilerle uyumlu çalışacaklardır,\n(3) 15. Nöbet mekânı, nöbet yerleri ve vardiya değişikliği İdarenin isteği doğrultusunda yapılabilecektir.\n(4) Zaman ve yer değişikliği gibi konularda İdarenin istekleri yerine getirilecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "13. Görev yaptığı sürece, hiçbir idare personeli ile göreviyle ilgili konular dışında konuşma ve görüşme yapmayacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "14. Güvenlik personelleri görev sırasında meydana gelen olaylarda İdare ile sürekli koordinasyonu sağlayacak, diğer yöneticilerle uyumlu çalışacaklardır,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "15. Nöbet mekânı, nöbet yerleri ve vardiya değişikliği İdarenin isteği doğrultusunda yapılabilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Zaman ve yer değişikliği gibi konularda İdarenin istekleri yerine getirilecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m18",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 18",
+   "madde_basligi": "16. Hizmet binalarına araçları ile girmek isteyen kişilerin kimlik kontrolü yapılacak ve kapılarda güvenlik",
+   "tam_metin": "(1) 16. Hizmet binalarına araçları ile girmek isteyen kişilerin kimlik kontrolü yapılacak ve kapılarda güvenlik personeli haricinde kimse bulunmayacaktır.\n(2) 17. Nizamiye ve nöbet kulübelerinde görevli güvenlik personeli giriş kapılarında duracaklardır.\n(3) Nizamiye ve nöbet kulübeleri girişinde araç sirkülasyonunu sağlayacak ve araçların uygunsuz park etmelerini önleyeceklerdir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "16. Hizmet binalarına araçları ile girmek isteyen kişilerin kimlik kontrolü yapılacak ve kapılarda güvenlik personeli haricinde kimse bulunmayacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "17. Nizamiye ve nöbet kulübelerinde görevli güvenlik personeli giriş kapılarında duracaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Nizamiye ve nöbet kulübeleri girişinde araç sirkülasyonunu sağlayacak ve araçların uygunsuz park etmelerini önleyeceklerdir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m19",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 19",
+   "madde_basligi": "18. Güvenlik görevlileri görevli bulundukları nizamiye kapıları ve nöbet alanlarını hiçbir şekilde terk",
+   "tam_metin": "(1) 18. Güvenlik görevlileri görevli bulundukları nizamiye kapıları ve nöbet alanlarını hiçbir şekilde terk etmeyecek, bu yerlerde toplu halde bulunmayacaklardır.\n(2) 19. Güvenlik görevlileri görevleri sırasında uyumayacak ve görevle ilgili olmayan işlerle uğraşmayacaklardır.\n(3) 20. Güvenlik personeli görevli oldukları alanları sık sık gezerek yangın, hırsızlık, sabotaj ve su taşması vb. olayları önleyecek ve bu gibi tehlikelere karşı koyacaklardır. Açık pencere, kapı, yanan lambalar ile havagazı musluklarını kapatacaklardır,\n(4) 21. Nöbet esnasında, elektrik ve sıhhi tesisat arızaları gibi herhangi bir olay olduğunda teknik kısım elemanlarına haber vereceklerdir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "18. Güvenlik görevlileri görevli bulundukları nizamiye kapıları ve nöbet alanlarını hiçbir şekilde terk etmeyecek, bu yerlerde toplu halde bulunmayacaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "19. Güvenlik görevlileri görevleri sırasında uyumayacak ve görevle ilgili olmayan işlerle uğraşmayacaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "20. Güvenlik personeli görevli oldukları alanları sık sık gezerek yangın, hırsızlık, sabotaj ve su taşması vb. olayları önleyecek ve bu gibi tehlikelere karşı koyacaklardır. Açık pencere, kapı, yanan lambalar ile havagazı musluklarını kapatacaklardır,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "21. Nöbet esnasında, elektrik ve sıhhi tesisat arızaları gibi herhangi bir olay olduğunda teknik kısım elemanlarına haber vereceklerdir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m20",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 20",
+   "madde_basligi": "22. Görevlerini teslim alan güvenlik görevlileri gece ve gündüz görevli oldukları bölgeyi sık sık dolaşarak",
+   "tam_metin": "(1) 22. Görevlerini teslim alan güvenlik görevlileri gece ve gündüz görevli oldukları bölgeyi sık sık dolaşarak kontrol altında bulunduracaklardır.\n(2) 23. Nöbet yerlerinde ısıtma ve pişirme amaçlı; tüp gaz, gazocağı vb. bulundurulmayacak ve kullanılmayacaktır.\n(3) 24. Hizmet binalarında günlük çalışma saati sona erdikten sonra görev alanında bulunan bina, atölye, garaj, kulübe ve diğer pencere ile kapıların kapatılıp kapatılmadığı, elektriklerin söndürülüp söndürülmediği, çöp sepetlerinde yanıcı madde bulunup bulunmadığı kontrol edilecektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "22. Görevlerini teslim alan güvenlik görevlileri gece ve gündüz görevli oldukları bölgeyi sık sık dolaşarak kontrol altında bulunduracaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "23. Nöbet yerlerinde ısıtma ve pişirme amaçlı; tüp gaz, gazocağı vb. bulundurulmayacak ve kullanılmayacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "24. Hizmet binalarında günlük çalışma saati sona erdikten sonra görev alanında bulunan bina, atölye, garaj, kulübe ve diğer pencere ile kapıların kapatılıp kapatılmadığı, elektriklerin söndürülüp söndürülmediği, çöp sepetlerinde yanıcı madde bulunup bulunmadığı kontrol edilecektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m21",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 21",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI\n(2) 25. Güvenlik görevlileri, çalışan personel ve diğer kimseler tarafından İdarenin izni olmadan kapı ve duvarlara fotoğraf, yayın, bildiri ve duvar afişleri asmalarına engel olacaklardır. Asılan bu nesneler derhal indirilecektir.\n(3) 26. Hizmet binalarında bahçe ve iç mekânlarında dilenci, seyyar satıcı vb. kişilerin içeriye girmesini ve satış yapmasını önleyeceklerdir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "25. Güvenlik görevlileri, çalışan personel ve diğer kimseler tarafından İdarenin izni olmadan kapı ve duvarlara fotoğraf, yayın, bildiri ve duvar afişleri asmalarına engel olacaklardır. Asılan bu nesneler derhal indirilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "26. Hizmet binalarında bahçe ve iç mekânlarında dilenci, seyyar satıcı vb. kişilerin içeriye girmesini ve satış yapmasını önleyeceklerdir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m22",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 22",
+   "madde_basligi": "27. Yemek saati, tuvalet gibi zorunlu durumlarda nöbet yeri, ancak başka yerden eleman kaydırarak",
+   "tam_metin": "(1) 27. Yemek saati, tuvalet gibi zorunlu durumlarda nöbet yeri, ancak başka yerden eleman kaydırarak terk edebilecektir.\n(2) 28. Hizmet binalarında kurulmuş olan kamera sistemi ve yangın algılama sisteminden tamamen güvenlik personeli sorumlu olacaktır.\n(3) Özel Güvenlik Firması:\n(4) Yetkili Ad Soyad:\n(5) Görevi / Ünvanı:\n(6) Tarih:\n(7) İmza:\n(8) Güvenlik Personeli;\n(9) Güvenlik Personeli;",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "27. Yemek saati, tuvalet gibi zorunlu durumlarda nöbet yeri, ancak başka yerden eleman kaydırarak terk edebilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "28. Hizmet binalarında kurulmuş olan kamera sistemi ve yangın algılama sisteminden tamamen güvenlik personeli sorumlu olacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Özel Güvenlik Firması:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yetkili Ad Soyad:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Görevi / Ünvanı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Güvenlik Personeli;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Güvenlik Personeli;",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m23",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 23",
+   "madde_basligi": "Adı Soyadı",
+   "tam_metin": "(1) Adı Soyadı:\n(2) …………………………………………………………… Tarih:\n(3) İmza:\n(4) Adı Soyadı:\n(5) …………………………………………………………… Tarih:\n(6) İmza:\n(7) Adı Soyadı:\n(8) …………………………………………………………… Tarih:\n(9) İmza:\n(10) Adı Soyadı:\n(11) …………………………………………………………… Tarih:\n(12) İmza:\n(13) Adı Soyadı:\n(14) …………………………………………………………… Tarih:\n(15) İmza:\n(16) Adı Soyadı:\n(17) …………………………………………………………… Tarih:\n(18) İmza:\n(19) Adı Soyadı:\n(20) …………………………………………………………… Tarih:\n(21) İmza:\n(22) Adı Soyadı:\n(23) …………………………………………………………… Tarih:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 21,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 22,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 23,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m24",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 24",
+   "madde_basligi": "İmza",
+   "tam_metin": "(1) İmza:\n(2) Adı Soyadı:\n(3) …………………………………………………………… Tarih:\n(4) İmza:\n(5) Adı Soyadı:\n(6) …………………………………………………………… Tarih:\n(7) İmza:\n(8) Adı Soyadı:\n(9) …………………………………………………………… Tarih:\n(10) İmza:\n(11) Adı Soyadı:\n(12) …………………………………………………………… Tarih:\n(13) İmza:\n(14) Adı Soyadı:\n(15) …………………………………………………………… Tarih:\n(16) İmza:\n(17) Adı Soyadı:\n(18) …………………………………………………………… Tarih:\n(19) İmza:\n(20) Adı Soyadı:\n(21) …………………………………………………………… Tarih:\n(22) İmza:\n(23) Adı Soyadı:\n(24) …………………………………………………………… Tarih:",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 21,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 22,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 23,
+     "metin": "Adı Soyadı:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 24,
+     "metin": "…………………………………………………………… Tarih:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m25",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 25",
+   "madde_basligi": "İmza",
+   "tam_metin": "(1) İmza:\n(2) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI EK-2 GÜVENLIK HIZMETLERI KORUMA PLANI GÜVENLİK HİZMETLERİ BÖLGESİ\n(3) 1. Kampüsün Adı: OSTİM Teknik Üniversitesi Merkez Kampüsü\n(4) 2. Kampüsün Adresi: 100. Yıl Bulvarı, OSTİM Prestij Blokları, No: 55-F Blok OSTİM / Yenimahalle / Ankara\n(5) 3. Telefon No: 0.312.386 10 92 – 93\n(6) 4. Kampüsün Konumu:\n(7) Kampüs binası 6 adet bağımsız binadan oluşan OSTİM Prestij Bloklarından en sonda yer alan F Bloktadır. Binanın ana cephesi ve yan tarafı çevre duvarı ile kapatılmış ve yan tarafında çift taraflı giriş – çıkış imkanına sahip otopark bulunmaktadır.\n(8) Kampüs binası E Blokta faaliyet gösteren OSTİM Teknopark binası ile bitişik konumda olup E Bloğun 4. Katı ile F Bloğun 5. Katı arasında kalan ortak teras alanından karşılıklı geçiş imkanına sahiptir.\n(9) Aynı zamanda kampüs alanına ana binaya (F Blok) ek olarak A ve C Blokların 3. Katında ek kapalı alanlarda dahildir. F Bloğun 3. Katından C Bloğa ve C Bloğun 3. Katından A Bloğa tünel-köprü geçiş ile geçme imkânı bulunmaktadır.\n(10) 5. Kampüs kapalı alanı: 32.876,00 m2\n(11) 6. Kampüs Açık Alanı: 8.022,00 m2\n(12) 7. Bina Giriş-Çıkış Kapıları:\n(13) Binanın 1 adet ana giriş kapısı, 1 adet protokol giriş kapısı, 1 adet Sürekli Eğitim Merkezi giriş kapısı, 1 adet Kütüphane Giriş Kapısı ve 2 adet 3. Kata çıkan özel giriş kapısı bulunmaktadır.\n(14) Sürekli Eğitim Merkezi, Kütüphane ve 3. Kat giriş kapıları kilitli tutulmakta olup kontrolsüz giriş çıkışa müsaade edilmemektedir. Aynı zamanda A Bloktan 3. Kata çıkış yapılabilen öğrenci giriş kapısı ve Üniversite kafeteryasının bulunduğu 3. Kata direk çıkış ve kafeteryadan derslik alanına geçiş imkânı bulunan kontrollü geçiş kapısı bulunmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İmza:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI EK-2 GÜVENLIK HIZMETLERI KORUMA PLANI GÜVENLİK HİZMETLERİ BÖLGESİ",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1. Kampüsün Adı: OSTİM Teknik Üniversitesi Merkez Kampüsü",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "2. Kampüsün Adresi: 100. Yıl Bulvarı, OSTİM Prestij Blokları, No: 55-F Blok OSTİM / Yenimahalle / Ankara",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "3. Telefon No: 0.312.386 10 92 – 93",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "4. Kampüsün Konumu:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Kampüs binası 6 adet bağımsız binadan oluşan OSTİM Prestij Bloklarından en sonda yer alan F Bloktadır. Binanın ana cephesi ve yan tarafı çevre duvarı ile kapatılmış ve yan tarafında çift taraflı giriş – çıkış imkanına sahip otopark bulunmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Kampüs binası E Blokta faaliyet gösteren OSTİM Teknopark binası ile bitişik konumda olup E Bloğun 4. Katı ile F Bloğun 5. Katı arasında kalan ortak teras alanından karşılıklı geçiş imkanına sahiptir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Aynı zamanda kampüs alanına ana binaya (F Blok) ek olarak A ve C Blokların 3. Katında ek kapalı alanlarda dahildir. F Bloğun 3. Katından C Bloğa ve C Bloğun 3. Katından A Bloğa tünel-köprü geçiş ile geçme imkânı bulunmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "5. Kampüs kapalı alanı: 32.876,00 m2",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "6. Kampüs Açık Alanı: 8.022,00 m2",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "7. Bina Giriş-Çıkış Kapıları:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Binanın 1 adet ana giriş kapısı, 1 adet protokol giriş kapısı, 1 adet Sürekli Eğitim Merkezi giriş kapısı, 1 adet Kütüphane Giriş Kapısı ve 2 adet 3. Kata çıkan özel giriş kapısı bulunmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Sürekli Eğitim Merkezi, Kütüphane ve 3. Kat giriş kapıları kilitli tutulmakta olup kontrolsüz giriş çıkışa müsaade edilmemektedir. Aynı zamanda A Bloktan 3. Kata çıkış yapılabilen öğrenci giriş kapısı ve Üniversite kafeteryasının bulunduğu 3. Kata direk çıkış ve kafeteryadan derslik alanına geçiş imkânı bulunan kontrollü geçiş kapısı bulunmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m26",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 26",
+   "madde_basligi": "8. Kampüs Planı / Krokisi",
+   "tam_metin": "(1) 8. Kampüs Planı / Krokisi:\n(2) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI\n(3) 9. Kampüs Binası Mülkiyet Durumu: F Blok Fırat İnşaat Firmasından 20 yıllığına kiralanmış olup mülkiyeti Fırat İnşaat’a aittir.\n(4) A ve C Blokların 3. Katlarından oluşan ek alanlar OSTİM Teknik Üniversitesi mülkiyetindedir.\n(5) 10. Kampüste Yürütülen Ana İşler:\n(6) a. Eğitim Öğretim Faaliyetleri b. Eğitim Öğretim ile ilgili yönetim / destek / ofis çalışmaları c. Uygulama – Araştırma – Geliştirme Faaliyetleri d. Yemek, Kantin ve Sosyal Hizmetler\n(7) 11. Kampüste Bulunan Kişi Sayısı: 7823 İdari Personel: 102 Akademik Personel: 207 Öğrenci: 7514 Not: Bu sayılar sürekli değişkenlik göstermektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "8. Kampüs Planı / Krokisi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "9. Kampüs Binası Mülkiyet Durumu: F Blok Fırat İnşaat Firmasından 20 yıllığına kiralanmış olup mülkiyeti Fırat İnşaat’a aittir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "A ve C Blokların 3. Katlarından oluşan ek alanlar OSTİM Teknik Üniversitesi mülkiyetindedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "10. Kampüste Yürütülen Ana İşler:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "a. Eğitim Öğretim Faaliyetleri b. Eğitim Öğretim ile ilgili yönetim / destek / ofis çalışmaları c. Uygulama – Araştırma – Geliştirme Faaliyetleri d. Yemek, Kantin ve Sosyal Hizmetler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "11. Kampüste Bulunan Kişi Sayısı: 7823 İdari Personel: 102 Akademik Personel: 207 Öğrenci: 7514 Not: Bu sayılar sürekli değişkenlik göstermektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m27",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 27",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ KORUMA PLANI",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ KORUMA PLANI\n(2) 1. AMAÇ:\n(3) 100. Yıl Bulvarı, OSTİM Prestij Blokları, No: 55 – F Blok OSTİM / Yenimahalle / Ankara ADRESİNDE BULUNAN OSTİM Teknik Üniversitesi Merkez Kampüs Binası’nın kısmen veya tamamen yıkılması, hasara uğratılması veya geçici ve bir zaman dahi olsa kullanımından alıkonulması, deprem, doğalgaz kaçağı, sabotaj, yangın, hırsızlık, soygun, toplu eylem, yağma ve zorla işten alıkoyma vb. tehdit, tehlike ve tecavüzlere karşı korunması ve güvenliğinin sağlanmasıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ KORUMA PLANI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1. AMAÇ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "100. Yıl Bulvarı, OSTİM Prestij Blokları, No: 55 – F Blok OSTİM / Yenimahalle / Ankara ADRESİNDE BULUNAN OSTİM Teknik Üniversitesi Merkez Kampüs Binası’nın kısmen veya tamamen yıkılması, hasara uğratılması veya geçici ve bir zaman dahi olsa kullanımından alıkonulması, deprem, doğalgaz kaçağı, sabotaj, yangın, hırsızlık, soygun, toplu eylem, yağma ve zorla işten alıkoyma vb. tehdit, tehlike ve tecavüzlere karşı korunması ve güvenliğinin sağlanmasıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m28",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 28",
+   "madde_basligi": "2.KAPSAM",
+   "tam_metin": "(1) 2.KAPSAM:\n(2) OSTİM Teknik Üniversitesi F Blok, bağlantılı alanlar ve ek alanlarda kullanılan mekanların korunması ve güvenliklerinin sağlanması gereken yerlere yönelik muhtemel tecavüzlere karşı caydırıcı, önleyici ve durdurucu önlemleri içerir.\n(3) 3. HUKUKİ DAYANAK:\n(4) Bu plan, 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik hükümlerine göre hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2.KAPSAM:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "OSTİM Teknik Üniversitesi F Blok, bağlantılı alanlar ve ek alanlarda kullanılan mekanların korunması ve güvenliklerinin sağlanması gereken yerlere yönelik muhtemel tecavüzlere karşı caydırıcı, önleyici ve durdurucu önlemleri içerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "3. HUKUKİ DAYANAK:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu plan, 5188 Sayılı Özel Güvenlik Hizmetlerine Dair Kanun ve Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik hükümlerine göre hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m29",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 29",
+   "madde_basligi": "4. HEDEFLER",
+   "tam_metin": "(1) 4. HEDEFLER:\n(2) a. Belirtilen birimleri sabotaj, yangın, hırsızlık, soygun, deprem, doğalgaz kaçağı, toplu eylem, yağma, yıkma ve zorla işten alıkoyma gibi her çeşit tehdit, tehlike ve tecavüze karşı korumak.\n(3) b. Görev alanları içerisinde işlenmiş veya işlenmekte olan suçları derhal genel kolluk kuvvetlerine bildirmekle beraber, genel kolluk kuvvetleri gelinceye kadar sanıkları yakalamak ve göz altında bulundurmak.\n(4) c. Suç delillerini muhafaza etmek d. Genel kolluk kuvvetlerinin işe el koymasından itibaren bu kuvvetlerin emrine girerek onlara yardımcı olmak e. Korunacak binalarda mesai saatleri içerisinde gerekli kapı ve iç kontrolleri yapmak.\n(5) f. Mesai saatleri haricinde de binaların güvenliğini sağlamak, korumak ve güvenlik hizmetlerini gerektirdiği diğer önlemleri almak. (Olası bir durumda en seri şekilde kolluk kuvvetlerine ve yetkili birimlere haber verilecektir.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "4. HEDEFLER:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "a. Belirtilen birimleri sabotaj, yangın, hırsızlık, soygun, deprem, doğalgaz kaçağı, toplu eylem, yağma, yıkma ve zorla işten alıkoyma gibi her çeşit tehdit, tehlike ve tecavüze karşı korumak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "b. Görev alanları içerisinde işlenmiş veya işlenmekte olan suçları derhal genel kolluk kuvvetlerine bildirmekle beraber, genel kolluk kuvvetleri gelinceye kadar sanıkları yakalamak ve göz altında bulundurmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "c. Suç delillerini muhafaza etmek d. Genel kolluk kuvvetlerinin işe el koymasından itibaren bu kuvvetlerin emrine girerek onlara yardımcı olmak e. Korunacak binalarda mesai saatleri içerisinde gerekli kapı ve iç kontrolleri yapmak.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "f. Mesai saatleri haricinde de binaların güvenliğini sağlamak, korumak ve güvenlik hizmetlerini gerektirdiği diğer önlemleri almak. (Olası bir durumda en seri şekilde kolluk kuvvetlerine ve yetkili birimlere haber verilecektir.)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m30",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 30",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI\n(2) 5. İCRA:\n(3) a. Koruma planının uygulanmasından ‘’ Özel Güvenlik Teşkilatı ‘’ personeli tesisi (5188 sayılı yasa hükümleri çerçevesinde) korumak ve güvenliğini sağlamakta görevli olup, yetkileri bu yasa ve yasanın uygulanmasına ilişkin yönetmelikte sınırlıdır.\n(4) b. “Özel Güvenlik Teşkilatı” kadrosu personel durumu; 1 Güvenlik Sorumlusu, 16 Güvenlik personelinden oluşmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "5. İCRA:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "a. Koruma planının uygulanmasından ‘’ Özel Güvenlik Teşkilatı ‘’ personeli tesisi (5188 sayılı yasa hükümleri çerçevesinde) korumak ve güvenliğini sağlamakta görevli olup, yetkileri bu yasa ve yasanın uygulanmasına ilişkin yönetmelikte sınırlıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "b. “Özel Güvenlik Teşkilatı” kadrosu personel durumu; 1 Güvenlik Sorumlusu, 16 Güvenlik personelinden oluşmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m31",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 31",
+   "madde_basligi": "6. KORUMA VE ÖNLEME TEDBİRLERİ",
+   "tam_metin": "(1) 6. KORUMA VE ÖNLEME TEDBİRLERİ Sabotaja karşı hassas yerler aşağıda belirtildiği şekildedir;\n(2) 1. Merkez Bina\n(3) 2. Tüm giriş-çıkış kapıları\n(4) 3. Bina Isı Merkezi, jeneratör ve atölyeler\n(5) 4. Üniversiteye ait derslikler, laboratuvarlar, stüdyolar vb. alanlar\n(6) 5. Üniversitenin yönetim büroları\n(7) 6. Kafeterya, Yemekhane ve Sosyal Tesisler\n(8) 7. Öğrenci İşleri Müdürlüğü\n(9) 8. Kütüphane / Sürekli Eğitim Merkezi\n(10) 9. Otopark alanı\n(11) 10. Toplantı odaları,\n(12) 11. Seminer / Konferans salonları Sabotajlar:\n(13) Yukarıda belirtilen sabotaja hassas yerlerin güvenliği, gündüz çalışma saatlerinde kampüste görevli nöbetçi güvenlik personeli, gece ve tatil günlerinde nöbetçi güvenlik personeli tarafından sağlanmaktadır.\n(14) Sabotajlara karşı hassas yerlerin emniyeti güvenlik memurlarınca sağlanmakta olup, Nöbetçi güvenlik personelleri, Güvenlik sorumlusu ve amirleri tarafından sürekli kontrol edilmektedir.\n(15) Sabotaja müsait olan hassas yerlerin teknik bakımdan emniyet ve kontrolleri, ilgili personel tarafından devamlı olarak yapılmaktadır.\n(16) Tesisin iç ve dışındaki sabotaja hassas olan yerler, sabotaja karşı her türlü emniyet sağlanarak, tesise giriş ve çıkışlar kontrol altında bulundurulmaktadır. Bu tür faaliyetlere karşı koyma konusunda kampüste görevli ilgili personeller eğitimlidir.\n(17) Sabotajlara karşı hassas yerler güvenlik görevlilerince korunmaktadır. Bu yerler Güvenlik Personeli ve Güvenlik Sorumlusu tarafından devamlı kontrol edilmekte olup, izinsiz girilmesi yasaklanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "6. KORUMA VE ÖNLEME TEDBİRLERİ Sabotaja karşı hassas yerler aşağıda belirtildiği şekildedir;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1. Merkez Bina",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "2. Tüm giriş-çıkış kapıları",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "3. Bina Isı Merkezi, jeneratör ve atölyeler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "4. Üniversiteye ait derslikler, laboratuvarlar, stüdyolar vb. alanlar",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "5. Üniversitenin yönetim büroları",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "6. Kafeterya, Yemekhane ve Sosyal Tesisler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "7. Öğrenci İşleri Müdürlüğü",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "8. Kütüphane / Sürekli Eğitim Merkezi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "9. Otopark alanı",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "10. Toplantı odaları,",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "11. Seminer / Konferans salonları Sabotajlar:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Yukarıda belirtilen sabotaja hassas yerlerin güvenliği, gündüz çalışma saatlerinde kampüste görevli nöbetçi güvenlik personeli, gece ve tatil günlerinde nöbetçi güvenlik personeli tarafından sağlanmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Sabotajlara karşı hassas yerlerin emniyeti güvenlik memurlarınca sağlanmakta olup, Nöbetçi güvenlik personelleri, Güvenlik sorumlusu ve amirleri tarafından sürekli kontrol edilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Sabotaja müsait olan hassas yerlerin teknik bakımdan emniyet ve kontrolleri, ilgili personel tarafından devamlı olarak yapılmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Tesisin iç ve dışındaki sabotaja hassas olan yerler, sabotaja karşı her türlü emniyet sağlanarak, tesise giriş ve çıkışlar kontrol altında bulundurulmaktadır. Bu tür faaliyetlere karşı koyma konusunda kampüste görevli ilgili personeller eğitimlidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "Sabotajlara karşı hassas yerler güvenlik görevlilerince korunmaktadır. Bu yerler Güvenlik Personeli ve Güvenlik Sorumlusu tarafından devamlı kontrol edilmekte olup, izinsiz girilmesi yasaklanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m32",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 32",
+   "madde_basligi": "Ziyaretçiler",
+   "tam_metin": "(1) Ziyaretçiler:\n(2) Kampüse çalışma saatlerinde iş takibi ve ziyaretçi olarak gelen kişiler güvenlik memurlarının kontrolünden sonra, gelen kişiler ziyaretçi defterine kayıt yapılarak ziyaretçi kartı verilerek içeri alınmakta ve ilgililere telefonla bilgi verilmektedir. Bu konularda güvenlik personeline gerekli tazminatlar yazılı olarak verilmiştir.\n(3) Hassasiyet:\n(4) Hassas bölge ve yerlerde çalışan ve çalışacak personel güvenilir personelden seçilmekte, takip ve kontrol altında bulundurulmaktadır. Etrafta her türlü zarar verici faaliyette bulunabilecek şahısların içeriye sızmaları önlenerek, şüpheli görünen kişiler derhal en yakın amire bildirilecek şekilde gerekli önlemler alınmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ziyaretçiler:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kampüse çalışma saatlerinde iş takibi ve ziyaretçi olarak gelen kişiler güvenlik memurlarının kontrolünden sonra, gelen kişiler ziyaretçi defterine kayıt yapılarak ziyaretçi kartı verilerek içeri alınmakta ve ilgililere telefonla bilgi verilmektedir. Bu konularda güvenlik personeline gerekli tazminatlar yazılı olarak verilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Hassasiyet:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Hassas bölge ve yerlerde çalışan ve çalışacak personel güvenilir personelden seçilmekte, takip ve kontrol altında bulundurulmaktadır. Etrafta her türlü zarar verici faaliyette bulunabilecek şahısların içeriye sızmaları önlenerek, şüpheli görünen kişiler derhal en yakın amire bildirilecek şekilde gerekli önlemler alınmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m33",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 33",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Elektrik Bakım:\n(2) Tesisteki elektrik tesisatının bakım, onarım ve emniyeti elektrik teknisyenleri tarafından periyodik olarak yapılmaktadır.\n(3) Doğalgaz Bakımı: Merkez kampüsünde doğalgaz kullanılmamaktadır.\n(4) Otopark:\n(5) İçeriye uzun süreli park yapmak yasak olup, gündüz ve gece güvenlik görevlilerince kontrol edilmekte, kampüs park yerlerinde kalan araçlar nöbet defterine yazılmaktadır. İzinsiz araç bırakılmamaktadır.\n(6) Tesiste patlayıcı, parlayıcı ve buna benzer malzeme mevcut olmayıp, hariçten bu maddelerin sokulması katiyetle yasaktır. Tesiste herhangi bir arızayı gören ve tespit eden şahıs mesai saatlerinde Güvenlik Sorumlusuna ve Destek Hizmetleri Sorumlusuna, mesai haricinde Güvenlik personeline ve ilgili birim amirlerine haber vermektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Elektrik Bakım:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tesisteki elektrik tesisatının bakım, onarım ve emniyeti elektrik teknisyenleri tarafından periyodik olarak yapılmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Doğalgaz Bakımı: Merkez kampüsünde doğalgaz kullanılmamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Otopark:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İçeriye uzun süreli park yapmak yasak olup, gündüz ve gece güvenlik görevlilerince kontrol edilmekte, kampüs park yerlerinde kalan araçlar nöbet defterine yazılmaktadır. İzinsiz araç bırakılmamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Tesiste patlayıcı, parlayıcı ve buna benzer malzeme mevcut olmayıp, hariçten bu maddelerin sokulması katiyetle yasaktır. Tesiste herhangi bir arızayı gören ve tespit eden şahıs mesai saatlerinde Güvenlik Sorumlusuna ve Destek Hizmetleri Sorumlusuna, mesai haricinde Güvenlik personeline ve ilgili birim amirlerine haber vermektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m34",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 34",
+   "madde_basligi": "Yangın",
+   "tam_metin": "(1) Yangın:\n(2) Yangını ilk gören kişi diğer personel ile koordineden sonra yangın söndürme cihazına gidecek ve muvaffak olmazsa hemen Ankara itfaiyesine (Tel: 112) bildirecektir.\n(3) Nokta Hizmeti:\n(4) Görevli bulunduğu yerde mevcut düzenin korunması, sağlıklı bir şekilde devam etmesi, düzeni etkileyecek suç sayılan fiillerin meydana gelmesini önlemek, yardım isteyenlere yardım etmek amacıyla sürekli veya geçici olarak sabit yerde üniformalı olarak yapılan görevdir. Nokta görevlinin bulunduğu sahayı görebilecek, olup biteni çabuk kavrayabilecek şekilde konuşlanmalıdır. Güvenlik Görevlilerinin görevi sırasında ihtiyaç duyacağı ekipmanlara sahip olmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yangın:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yangını ilk gören kişi diğer personel ile koordineden sonra yangın söndürme cihazına gidecek ve muvaffak olmazsa hemen Ankara itfaiyesine (Tel: 112) bildirecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Nokta Hizmeti:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Görevli bulunduğu yerde mevcut düzenin korunması, sağlıklı bir şekilde devam etmesi, düzeni etkileyecek suç sayılan fiillerin meydana gelmesini önlemek, yardım isteyenlere yardım etmek amacıyla sürekli veya geçici olarak sabit yerde üniformalı olarak yapılan görevdir. Nokta görevlinin bulunduğu sahayı görebilecek, olup biteni çabuk kavrayabilecek şekilde konuşlanmalıdır. Güvenlik Görevlilerinin görevi sırasında ihtiyaç duyacağı ekipmanlara sahip olmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m35",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 35",
+   "madde_basligi": "Kontrol Noktası Ekipmanları",
+   "tam_metin": "(1) Kontrol Noktası Ekipmanları:\n(2) Masa, dolap, saat, kalem, dosya kâğıdı, telefon, bilgisayar, yangın söndürme tüpü, anahtar dolabı, yedek asma kilitleri, park edilmez levhaları, olay yeri muhafaza şeridi, acil durum uyarı ışığı, ilk yardım çantası, talimatlar, içme suyu ve tuvaletler nöbet yerlerinde / erişilebilir olarak yakınında bulunmalıdır.\n(3) Nokta Görevleri:\n(4) a. Görevleri devriye görevi ile aynıdır. Yalnız sabit yerde görev yaptıkları için bulunduğu yerin hassasiyetlerine dikkat etmelidir.\n(5) b. Nokta görevlileri; görev yerlerinden ayrılmazlar, nokta yerleri boş bırakmazlar.\n(6) c. Görevli bulundukları yerde olay meydana geldiğinde derhal ilgili yerlere bildirilmesi, konunun takibi için bile olsa görev yerini terk etmemelidirler.\n(7) d. Görev yerlerinde; ciddi bulunur, nezaketli davranır, görevlinin bulunduğu ikinci şahsı almaz, şüpheli durumları gözlemler, önemli olanları derhal bildirir. Acil durumlarda haber verip yardım isteyeceği yerleri bilmelidir. Diğer birimlerle ani haberleşmeyi sağlayacak konumda bulunur.\n(8) e. Görev esnasında görevi ile bağdaşmayan davranışta bulunamazlar. Nokta nöbetlerini gösteren kroki Ek-1’de belirtilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kontrol Noktası Ekipmanları:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Masa, dolap, saat, kalem, dosya kâğıdı, telefon, bilgisayar, yangın söndürme tüpü, anahtar dolabı, yedek asma kilitleri, park edilmez levhaları, olay yeri muhafaza şeridi, acil durum uyarı ışığı, ilk yardım çantası, talimatlar, içme suyu ve tuvaletler nöbet yerlerinde / erişilebilir olarak yakınında bulunmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Nokta Görevleri:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "a. Görevleri devriye görevi ile aynıdır. Yalnız sabit yerde görev yaptıkları için bulunduğu yerin hassasiyetlerine dikkat etmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "b. Nokta görevlileri; görev yerlerinden ayrılmazlar, nokta yerleri boş bırakmazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "c. Görevli bulundukları yerde olay meydana geldiğinde derhal ilgili yerlere bildirilmesi, konunun takibi için bile olsa görev yerini terk etmemelidirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "d. Görev yerlerinde; ciddi bulunur, nezaketli davranır, görevlinin bulunduğu ikinci şahsı almaz, şüpheli durumları gözlemler, önemli olanları derhal bildirir. Acil durumlarda haber verip yardım isteyeceği yerleri bilmelidir. Diğer birimlerle ani haberleşmeyi sağlayacak konumda bulunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "e. Görev esnasında görevi ile bağdaşmayan davranışta bulunamazlar. Nokta nöbetlerini gösteren kroki Ek-1’de belirtilmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m36",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 36",
+   "madde_basligi": "Ulaşım Araçları",
+   "tam_metin": "(1) Ulaşım Araçları:\n(2) Üniversite’ye ait hizmet araçları (06 BRA 156, 06 BRA 157, 06 BVV 027, 06 JOJ 11, 06 BLE 378, 06 AA 021, 06 FK 5021) kampüs otoparkına park edilir. Araçların geliş gidiş zamanları ve kullanıcı bilgileri güvenlik personeli gözetiminde kayıt altına alınır. Kampüs otoparkını kullanan sürücüler, araç tanıtım pullarını araçlarına takmak suretiyle girişlerine müsaade edilmektedir. Otoparkı kullanan araçların ve şoförlerinin bilgileri kayıt altına alınmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ulaşım Araçları:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversite’ye ait hizmet araçları (06 BRA 156, 06 BRA 157, 06 BVV 027, 06 JOJ 11, 06 BLE 378, 06 AA 021, 06 FK 5021) kampüs otoparkına park edilir. Araçların geliş gidiş zamanları ve kullanıcı bilgileri güvenlik personeli gözetiminde kayıt altına alınır. Kampüs otoparkını kullanan sürücüler, araç tanıtım pullarını araçlarına takmak suretiyle girişlerine müsaade edilmektedir. Otoparkı kullanan araçların ve şoförlerinin bilgileri kayıt altına alınmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m37",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 37",
+   "madde_basligi": "Fiziki Tedbirler",
+   "tam_metin": "(1) Fiziki Tedbirler:\n(2) Hassas bölge ve tesisleri, can ve mal güvenliğine yönelik yasadışı faaliyetlere karşı korumak amacıyla alınan maddi ve teknolojik tedbirler bütününe fiziki güvenlik tedbiri denir.\n(3) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI a. Parmaklıklar; OSTİM Teknik Üniversitesi’nin ön ve yan cephesi duvar ve demir parmaklıklarla çevrilmiştir.\n(4) b. Aydınlatma; OSTİM Teknik Üniversitesi kampüs girişleri ve bina girişleri ve içlerinde aydınlatmalar yapılmıştır.\n(5) c. Kilitler; OSTİM Teknik Üniversitesi kampüs girişleri ve bina girişleri için gerekli kilitlemeler yapılmaktadır.\n(6) d. Ziyaretçi kartları; Kampüse gelen ziyaretçi ve iş takipçilerinin girişlerde ziyaretçi kartı verilerek ziyaret defterine kayıtları yapıldıktan sonra ziyaret edeceği kişi telefonla aranarak kendisine bilgi verilmektedir.\n(7) Sabotaj gerçekleşti ise;\n(8) Sabotajı ilk gören kişi en seri şekilde Güvenlik Personelini ve/veya Güvenlik Sorumlusunu haberdar eder, güvenlik personeli seri şekilde Güvenlik Sorumlusunu haberdar eder, güvenlik personeli tarafından seri şekilde gerekli emniyet tedbirleri alınır. Tesis içindeki yabancı şahıslar kontrol altında bulundurulur ve yerel güvenlik güçlerine bildirilir. Gece vardiyası ise durum kontrol altına alınarak en kısa zamanda Güvenlik sorumlusuna haber verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fiziki Tedbirler:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Hassas bölge ve tesisleri, can ve mal güvenliğine yönelik yasadışı faaliyetlere karşı korumak amacıyla alınan maddi ve teknolojik tedbirler bütününe fiziki güvenlik tedbiri denir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI a. Parmaklıklar; OSTİM Teknik Üniversitesi’nin ön ve yan cephesi duvar ve demir parmaklıklarla çevrilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "b. Aydınlatma; OSTİM Teknik Üniversitesi kampüs girişleri ve bina girişleri ve içlerinde aydınlatmalar yapılmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "c. Kilitler; OSTİM Teknik Üniversitesi kampüs girişleri ve bina girişleri için gerekli kilitlemeler yapılmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "d. Ziyaretçi kartları; Kampüse gelen ziyaretçi ve iş takipçilerinin girişlerde ziyaretçi kartı verilerek ziyaret defterine kayıtları yapıldıktan sonra ziyaret edeceği kişi telefonla aranarak kendisine bilgi verilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Sabotaj gerçekleşti ise;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Sabotajı ilk gören kişi en seri şekilde Güvenlik Personelini ve/veya Güvenlik Sorumlusunu haberdar eder, güvenlik personeli seri şekilde Güvenlik Sorumlusunu haberdar eder, güvenlik personeli tarafından seri şekilde gerekli emniyet tedbirleri alınır. Tesis içindeki yabancı şahıslar kontrol altında bulundurulur ve yerel güvenlik güçlerine bildirilir. Gece vardiyası ise durum kontrol altına alınarak en kısa zamanda Güvenlik sorumlusuna haber verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m38",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 38",
+   "madde_basligi": "Sabotaja karşı alınacak önlemler",
+   "tam_metin": "(1) Sabotaja karşı alınacak önlemler:\n(2) - Girilmesi yasak yerlere ‘’ Yasak ‘’ levhaları ilk bakışta görülecek şekilde konulacaktır.\n(3) - Tesiste özellikle hassas yerlerde çalışan personelin özel ve genel durumları sürekli şekilde kontrol altında bulundurulacaktır.\n(4) - Durumları kuşku verici kimseler var ise, bunlar hakkında alınabilecek tedbirler konusunda güvenlik birimleri ile temas halinde bulunulacaktır.\n(5) - Bir hedef sahasında toplu halde bulunan su, araç, gereç, akar yakıt ile yiyecek depoları ve tesisin önemli yerleri planlı olarak güvenli bölgelere dağıtılmaları için önlemler alınacaktır.\n(6) - Teknik koruma grupları teşkil edilecektir.\n(7) - Patlayıcı ve yanıcı maddelere karşı tedbirler alınacaktır.\n(8) - Yangına karşı gerekli önlemler alınacaktır.\n(9) - Ziyaretçiler ve taşıtların kaydedilebilmeleri için bir ziyaretçi defteri tutulacaktır.\n(10) - Güvenlik personeline ilk yardım ve terörle ilgili bilgiler verilecektir.\n(11) - Güvenlik personeli kendisine tevdi edilen görevleri yaparken birinci derecede Güvenlik Amirine karşı sorumludur.\n(12) - Güvenlik personeli resmi elbiseli, (elbiseleri ütülü, düğmeleri ilikli) ciddi ve vakur olacaklardır.\n(13) - Kampüse seyyar satıcıların girmesine izin verilmeyecektir.\n(14) - Kampüste hırsızlık ve soyguna karşı gerekli önlemler alınacaktır.\n(15) - Kampüste sahipsiz eşya bulunduğunda ilgili birimler haberdar edilecektir.\n(16) - Güvenlik personeli kendilerine tevdi edilen görevleri bilecekler ve kendileriyle ilgili hususları uygularken noksansız ve büyük bir titizlikle yerine getireceklerdir.\n(17) Hazırlık bakımından;\n(18) - Sabotaja müsait olan yerler öncelikle, Rektörlük katı, bilgisayar laboratuvarları, teknik laboratuvarlar, kampüsün ısınma merkezleri, su depoları, jeneratör, elektrik dağıtımı şebekesi bulunmaktadır. Bu yerler gündüz ve gece güvenlik personeli tarafından korunmaktadır. Kampüste yangına karşı tedbirler alınmış olup, belirli yerlere yangın söndürme cihazları konulmuştur.\n(19) - Kampüs gündüz 8 saat hizmet vermekte olup, ayrıca lüzum olması halinde mesai saatleri dışında da hizmete devam etmektedir. Kampüs 24 saat vardiyalı olarak güvenlik görevlilerince kontrol edilerek, gerekli kayıtların tutulması doğrultusunda korunmaktadır.\n(20) - Kampüsün hassas yerlerinde çalışan personelin güvenlik tahkikatları yaptırılmakta olup, ev adresleri ve telefonları özel dosyalarında muhafaza edilmektedir.\n(21) - Araçlar için açık park alanı kampüs bahçesinde bulunmakta olup, tehlike anında tahliyelerinde herhangi bir sıkıntı bulunmamaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sabotaja karşı alınacak önlemler:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Girilmesi yasak yerlere ‘’ Yasak ‘’ levhaları ilk bakışta görülecek şekilde konulacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Tesiste özellikle hassas yerlerde çalışan personelin özel ve genel durumları sürekli şekilde kontrol altında bulundurulacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Durumları kuşku verici kimseler var ise, bunlar hakkında alınabilecek tedbirler konusunda güvenlik birimleri ile temas halinde bulunulacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Bir hedef sahasında toplu halde bulunan su, araç, gereç, akar yakıt ile yiyecek depoları ve tesisin önemli yerleri planlı olarak güvenli bölgelere dağıtılmaları için önlemler alınacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Teknik koruma grupları teşkil edilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Patlayıcı ve yanıcı maddelere karşı tedbirler alınacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "- Yangına karşı gerekli önlemler alınacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "- Ziyaretçiler ve taşıtların kaydedilebilmeleri için bir ziyaretçi defteri tutulacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "- Güvenlik personeline ilk yardım ve terörle ilgili bilgiler verilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "- Güvenlik personeli kendisine tevdi edilen görevleri yaparken birinci derecede Güvenlik Amirine karşı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "- Güvenlik personeli resmi elbiseli, (elbiseleri ütülü, düğmeleri ilikli) ciddi ve vakur olacaklardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "- Kampüse seyyar satıcıların girmesine izin verilmeyecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "- Kampüste hırsızlık ve soyguna karşı gerekli önlemler alınacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "- Kampüste sahipsiz eşya bulunduğunda ilgili birimler haberdar edilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "- Güvenlik personeli kendilerine tevdi edilen görevleri bilecekler ve kendileriyle ilgili hususları uygularken noksansız ve büyük bir titizlikle yerine getireceklerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "Hazırlık bakımından;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "- Sabotaja müsait olan yerler öncelikle, Rektörlük katı, bilgisayar laboratuvarları, teknik laboratuvarlar, kampüsün ısınma merkezleri, su depoları, jeneratör, elektrik dağıtımı şebekesi bulunmaktadır. Bu yerler gündüz ve gece güvenlik personeli tarafından korunmaktadır. Kampüste yangına karşı tedbirler alınmış olup, belirli yerlere yangın söndürme cihazları konulmuştur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "- Kampüs gündüz 8 saat hizmet vermekte olup, ayrıca lüzum olması halinde mesai saatleri dışında da hizmete devam etmektedir. Kampüs 24 saat vardiyalı olarak güvenlik görevlilerince kontrol edilerek, gerekli kayıtların tutulması doğrultusunda korunmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "- Kampüsün hassas yerlerinde çalışan personelin güvenlik tahkikatları yaptırılmakta olup, ev adresleri ve telefonları özel dosyalarında muhafaza edilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 21,
+     "metin": "- Araçlar için açık park alanı kampüs bahçesinde bulunmakta olup, tehlike anında tahliyelerinde herhangi bir sıkıntı bulunmamaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m39",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 39",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI\n(2) - Bina çevresi gece iç ve dış çevre aydınlatması yapılmaktadır.\n(3) - Bina çevresi 2 metre yüksekliğinde çevre demirleri ile kapatılmıştır ve fiziki emniyet tedbirlerine uygundur.\n(4) 7. EKİPLERİN GÖREVLERİ:\n(5) Ekiplerin görevleri aşağıda belirtilmiş olup görev dağılımları aşağıda belirtilmiştir.\n(6) Söndürme Ekibi:\n(7) Olası Deprem veya Yangın söndürme ekibinin görevi tesiste çıkacak yangına karşı derhal müdahale ederek söndürmek ve genişlemesine mâni olmaktır. Ekip personeli Ek-1 ‘de belirtilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Bina çevresi gece iç ve dış çevre aydınlatması yapılmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Bina çevresi 2 metre yüksekliğinde çevre demirleri ile kapatılmıştır ve fiziki emniyet tedbirlerine uygundur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "7. EKİPLERİN GÖREVLERİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ekiplerin görevleri aşağıda belirtilmiş olup görev dağılımları aşağıda belirtilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Söndürme Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Olası Deprem veya Yangın söndürme ekibinin görevi tesiste çıkacak yangına karşı derhal müdahale ederek söndürmek ve genişlemesine mâni olmaktır. Ekip personeli Ek-1 ‘de belirtilmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m40",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 40",
+   "madde_basligi": "Kurtarma Ekibi",
+   "tam_metin": "(1) Kurtarma Ekibi:\n(2) Deprem ve yangın vukuunda can ve mal kurtarma işlemi yürütmek (yangından öncelikle insanlar, önemli evrak ve dolaplar kurtarılacaktır.) Ekip Personeli EK-2’de belirtilmiştir.\n(3) Koruma Ekibi:\n(4) Deprem veya yangında kurtarılan eşyaları korumak, yangından ötürü meydana gelecek panik ve kargaşaları önlemektir. Ekip personeli EK-3’te belirtilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurtarma Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Deprem ve yangın vukuunda can ve mal kurtarma işlemi yürütmek (yangından öncelikle insanlar, önemli evrak ve dolaplar kurtarılacaktır.) Ekip Personeli EK-2’de belirtilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Koruma Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Deprem veya yangında kurtarılan eşyaları korumak, yangından ötürü meydana gelecek panik ve kargaşaları önlemektir. Ekip personeli EK-3’te belirtilmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m41",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 41",
+   "madde_basligi": "İlk Yardım Ekibi",
+   "tam_metin": "(1) İlk Yardım Ekibi:\n(2) Deprem ve yangın dolayısıyla yaralanan ve hastalananlara ilk yardım yapılacaktır. Ekip personeli EK- 4’te belirtilmiştir.\n(3) 8. DEPREM:\n(4) Üniversite çalışanlarının ve öğrencilerin deprem öncesi, sırasında ve sonrasında nasıl davranacaklarını bilmesi ve bu önlemleri uygulayabilir olması gerekmektedir. Aşağıda deprem öncesi, sırası ve sonrasında çalışanların nasıl davranması gerektiği konusunda bilgiler bulunmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlk Yardım Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Deprem ve yangın dolayısıyla yaralanan ve hastalananlara ilk yardım yapılacaktır. Ekip personeli EK- 4’te belirtilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "8. DEPREM:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üniversite çalışanlarının ve öğrencilerin deprem öncesi, sırasında ve sonrasında nasıl davranacaklarını bilmesi ve bu önlemleri uygulayabilir olması gerekmektedir. Aşağıda deprem öncesi, sırası ve sonrasında çalışanların nasıl davranması gerektiği konusunda bilgiler bulunmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m42",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 42",
+   "madde_basligi": "Deprem öncesinde",
+   "tam_metin": "(1) Deprem öncesinde:\n(2) - Çalıştığımız binanın güvenliği hakkında bilgi edinmeliyiz.\n(3) - Deprem sonrası buluşma planı hazırlamalıyız.\n(4) - Ailemize ilişkin önemli bilgileri not almalıyız.\n(5) - Bulunduğumuz binanın içindeki eşyaların sabit olduğunu kontrol etmeliyiz.\n(6) - Ağır eşyalar ve su tanklarının sabitlenmesi\n(7) - Ayna ve tabloların sabitlenmesi\n(8) - Mutfak dolaplarının sabitlenmesi\n(9) - İlk yardım gereçlerinin tam ve eksiksiz sağlanması\n(10) - Işık ve pilli radyonun temin edilmesi Deprem Sırasında:\n(11) - Hemen güvenli bir yere saklanın. Unutmayın: Sakın KOŞMAYIN…DURUN… daha önce belirlediğimiz sağlam, sert bir nesnenin ALTINA GİRİN YA DA YANINA UZANIN… yer sarsıntısı duruncaya kadar SAKLANDIĞINIZ YERDEN ÇIKMAYIN…( en az 60 saniye ) Deprem esnasında bir çok insan kaçmak ister. Ancak yaralanmaların çoğu, insanlar binaların içine ya da binalardan dışarı koştukları için olur. Oysa böyle bir durumda yapılacak en son şey koşmaktır.\n(12) - Kitaplık, cam eşyalar, ocak, pencere gibi düşüp kırılacak ve insanları yaralayabilecek eşyalardan uzak durulmalıdır.\n(13) - Asansöre kesinlikle binilmemelidir.\n(14) - Açık alanda ise elektrik direklerinden uzak durmalıyız.\n(15) - Araç kullanıyorsak aracı durdurup beklemeliyiz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Deprem öncesinde:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Çalıştığımız binanın güvenliği hakkında bilgi edinmeliyiz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Deprem sonrası buluşma planı hazırlamalıyız.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Ailemize ilişkin önemli bilgileri not almalıyız.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Bulunduğumuz binanın içindeki eşyaların sabit olduğunu kontrol etmeliyiz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Ağır eşyalar ve su tanklarının sabitlenmesi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Ayna ve tabloların sabitlenmesi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "- Mutfak dolaplarının sabitlenmesi",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "- İlk yardım gereçlerinin tam ve eksiksiz sağlanması",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "- Işık ve pilli radyonun temin edilmesi Deprem Sırasında:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "- Hemen güvenli bir yere saklanın. Unutmayın: Sakın KOŞMAYIN…DURUN… daha önce belirlediğimiz sağlam, sert bir nesnenin ALTINA GİRİN YA DA YANINA UZANIN… yer sarsıntısı duruncaya kadar SAKLANDIĞINIZ YERDEN ÇIKMAYIN…( en az 60 saniye ) Deprem esnasında bir çok insan kaçmak ister. Ancak yaralanmaların çoğu, insanlar binaların içine ya da binalardan dışarı koştukları için olur. Oysa böyle bir durumda yapılacak en son şey koşmaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "- Kitaplık, cam eşyalar, ocak, pencere gibi düşüp kırılacak ve insanları yaralayabilecek eşyalardan uzak durulmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "- Asansöre kesinlikle binilmemelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "- Açık alanda ise elektrik direklerinden uzak durmalıyız.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "- Araç kullanıyorsak aracı durdurup beklemeliyiz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m43",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 43",
+   "madde_basligi": "OSTİM TEKNİK ÜNİVERSİTESİ",
+   "tam_metin": "(1) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Deprem Sonrasında:\n(2) - Paniğe kapılmamaya çalışılmalıdır.\n(3) - Eşyaların hareket edip etmediğini kontrol etmeliyiz.\n(4) - Tüpleri, elektrik, suyu varsa doğalgazı kontrol etmeliyiz. Gerekirse hepsini ana vanadan kapatmalıyız. İşyerindeki tüm aletleri kapatıp fişleri prizden çekmeliyiz.\n(5) - Çok acil durumlar dışında telefonu kullanmamalıyız.\n(6) - Yangın kontrolleri yapmalı varsa küçük çaplı yangınları söndürmeliyiz.\n(7) - Ayrıntıları dinlemek için pilli radyo kullanmalıyız.\n(8) - Yalnızca uzman kişilerin ve resmi kaynakların açıklamalarına uymalıyız.\n(9) - Ailemize ve sevdiklerimize ulaşmak için aracımıza atlayıp yollara ÇIKMAMALIYIZ. Trafiğin tıkanması ambulans, itfaiye ve yardım araçlarının, zamanında gereksinimi olanlara ulaşmasını engellememeliyiz.\n(10) Olası bir depremde görevli personel EK-5’teki personeldir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Deprem Sonrasında:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "- Paniğe kapılmamaya çalışılmalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "- Eşyaların hareket edip etmediğini kontrol etmeliyiz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "- Tüpleri, elektrik, suyu varsa doğalgazı kontrol etmeliyiz. Gerekirse hepsini ana vanadan kapatmalıyız. İşyerindeki tüm aletleri kapatıp fişleri prizden çekmeliyiz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "- Çok acil durumlar dışında telefonu kullanmamalıyız.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "- Yangın kontrolleri yapmalı varsa küçük çaplı yangınları söndürmeliyiz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "- Ayrıntıları dinlemek için pilli radyo kullanmalıyız.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "- Yalnızca uzman kişilerin ve resmi kaynakların açıklamalarına uymalıyız.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "- Ailemize ve sevdiklerimize ulaşmak için aracımıza atlayıp yollara ÇIKMAMALIYIZ. Trafiğin tıkanması ambulans, itfaiye ve yardım araçlarının, zamanında gereksinimi olanlara ulaşmasını engellememeliyiz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Olası bir depremde görevli personel EK-5’teki personeldir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m44",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 44",
+   "madde_basligi": "9. TEKNİK ARIZANIN GİDERİLMESİ",
+   "tam_metin": "(1) 9. TEKNİK ARIZANIN GİDERİLMESİ:\n(2) Tesisin kadrolu teknik personeli tarafından meydana gelebilecek arızalar giderilecektir.\n(3) 10.PATLIYICI VE PARLAYICI MADDELERE KARŞI ALINAN ÖNLEMLER:\n(4) Patlayıcı ve parlayıcı maddeler olarak bilinen maddelere karşı gerekli önlemler alınmış olup, yakıt cinsine göre yangın söndürme cihazları uygun yerlere konulmuştur.\n(5) 11. YANGINLARA KARŞI ALINAN ÖNLEMLER:\n(6) Tesisteki herhangi bir yangın vuku bulduğunda yapılacak işler görevlilere gerekli iç hizmet dersi verilerek eğitilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "9. TEKNİK ARIZANIN GİDERİLMESİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tesisin kadrolu teknik personeli tarafından meydana gelebilecek arızalar giderilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "10.PATLIYICI VE PARLAYICI MADDELERE KARŞI ALINAN ÖNLEMLER:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Patlayıcı ve parlayıcı maddeler olarak bilinen maddelere karşı gerekli önlemler alınmış olup, yakıt cinsine göre yangın söndürme cihazları uygun yerlere konulmuştur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "11. YANGINLARA KARŞI ALINAN ÖNLEMLER:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Tesisteki herhangi bir yangın vuku bulduğunda yapılacak işler görevlilere gerekli iç hizmet dersi verilerek eğitilmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m45",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 45",
+   "madde_basligi": "12.GİRİLMESİ YASAK OLAN YERLERDE ALINAN TEDBİRLER",
+   "tam_metin": "(1) 12.GİRİLMESİ YASAK OLAN YERLERDE ALINAN TEDBİRLER:\n(2) Tesisin hassas yerleri devamlı olarak kilitli tutulup, kapı anahtarları yetkili personelde ve nöbetçi kulübesinde kapalı dolapta kilitli olarak bulundurulmaktadır.\n(3) 13. PERSONEL İLE İLGİLİ ÖNLEMLER:\n(4) Tesiste çalışan tüm personelin, sabıka kayıtları (Güvenlik personelinin Güvenlik soruşturması yapılmakta), ayrıca fotoğrafları ve el yazıları ile tanzim ettikleri formlar, imza örnekleri, adresleri, personelin şahsi dosyasında muhafaza edilmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "12.GİRİLMESİ YASAK OLAN YERLERDE ALINAN TEDBİRLER:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tesisin hassas yerleri devamlı olarak kilitli tutulup, kapı anahtarları yetkili personelde ve nöbetçi kulübesinde kapalı dolapta kilitli olarak bulundurulmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "13. PERSONEL İLE İLGİLİ ÖNLEMLER:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tesiste çalışan tüm personelin, sabıka kayıtları (Güvenlik personelinin Güvenlik soruşturması yapılmakta), ayrıca fotoğrafları ve el yazıları ile tanzim ettikleri formlar, imza örnekleri, adresleri, personelin şahsi dosyasında muhafaza edilmektedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m46",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 46",
+   "madde_basligi": "14. OLAY ANINDA PERSONEL VE ARAÇLARIN TAHLİYESİ",
+   "tam_metin": "(1) 14. OLAY ANINDA PERSONEL VE ARAÇLARIN TAHLİYESİ:\n(2) Kampusun bahçesindeki park yerinde bulunan araçların yangından zarar görmemesi için kampus dışına çıkartılacak, personel tahliye edilecektir.\n(3) 15. ÖZEL GÜVENLİK HİZMETLERİ Özel Güvenlik görevlileri 24 saat esasına göre gündüz ve gece olmak üzere 2 vardiya halinde çalışmaktadır. Mesai dahilinde tüm bürolarda görevli personel bulunduğundan güvenlik görevlileri yalnızca kampusu dışardan devamlı kontrol altında bulundurmaktadır. Aynı zamanda öğrencilerin yoğun olarak bulunduğu dersler, kafeterya, kütüphane vb. alanlar sürekli kontrol edilmektedir. Mesai OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI haricinde ise, kampus devriye dolaşarak devriye kontrol formları ile kayıt altına alınarak kontrol edilmektedir. Devriye raporu yazılı ve her gün tutulmaktadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "14. OLAY ANINDA PERSONEL VE ARAÇLARIN TAHLİYESİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kampusun bahçesindeki park yerinde bulunan araçların yangından zarar görmemesi için kampus dışına çıkartılacak, personel tahliye edilecektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "15. ÖZEL GÜVENLİK HİZMETLERİ Özel Güvenlik görevlileri 24 saat esasına göre gündüz ve gece olmak üzere 2 vardiya halinde çalışmaktadır. Mesai dahilinde tüm bürolarda görevli personel bulunduğundan güvenlik görevlileri yalnızca kampusu dışardan devamlı kontrol altında bulundurmaktadır. Aynı zamanda öğrencilerin yoğun olarak bulunduğu dersler, kafeterya, kütüphane vb. alanlar sürekli kontrol edilmektedir. Mesai OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI haricinde ise, kampus devriye dolaşarak devriye kontrol formları ile kayıt altına alınarak kontrol edilmektedir. Devriye raporu yazılı ve her gün tutulmaktadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m47",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 47",
+   "madde_basligi": "GÜVENLİK PERSONELİ GÖREVLERİ",
+   "tam_metin": "(1) GÜVENLİK PERSONELİ GÖREVLERİ:\n(2) Kampüs ve Ek Birimlerin emniyet ve güvenliğinin sağlanması ve önlemlerin alınması ve Genel Sekreterliğin ve Daire Başkanlığı’nın verdiği diğer işleri ve görevlerin yerine getirilmesi;\n(3) Kimlik Kontrolü ve Ziyaretçi Uygulaması:\n(4) • Öğrencilerimize giriş kapılarında kimlik kontrolü yapılır.\n(5) • Öğrencilerin kontrollü geçişlerden kimliklerini okutarak geçmeleri sağlanır.\n(6) • Yeni kayıt yaptırmış ve/veya henüz kimliğini almamış öğrencilerin kayıt durumları listelerden / bilgisayardan / öğrenci bilgi sistemi uygulamasından ve / veya ilgili birim yetkililerinden teyit edilerek giriş yapmaları sağlanır.\n(7) • Giriş kapılarında misafirlere ziyaretçi uygulaması yapılır. Ziyaretçinin hangi birime geldiği ve kiminle görüşmek istediği bilgileri kaydedilir.\n(8) • Görüşülmek istenen kişiye bilgi verildikten sonra ve görüşme kabul edildikten sonra gelen misafirlere geçerli resmi bir kimlik belgesi (nüfus cüzdanı, ehliyet, pasaport vb.) karşılığı ziyaretçi kartı verilir. Ziyaretçi ziyaret süresince kartı görünür şekilde üzerinde taşır.\n(9) • Öğrencilerimize gelen ziyaretçiler giriş kapısında öğrencilerimizin nezaretinde kampüse giriş yaparlar.\n(10) • Güvenlik personeli kimsenin kontrolsüz bir şekilde giriş kapılarından ve / veya diğer giriş yapılabilecek alanlardan geçmesine müsaade etmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "GÜVENLİK PERSONELİ GÖREVLERİ:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kampüs ve Ek Birimlerin emniyet ve güvenliğinin sağlanması ve önlemlerin alınması ve Genel Sekreterliğin ve Daire Başkanlığı’nın verdiği diğer işleri ve görevlerin yerine getirilmesi;",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kimlik Kontrolü ve Ziyaretçi Uygulaması:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Öğrencilerimize giriş kapılarında kimlik kontrolü yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Öğrencilerin kontrollü geçişlerden kimliklerini okutarak geçmeleri sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Yeni kayıt yaptırmış ve/veya henüz kimliğini almamış öğrencilerin kayıt durumları listelerden / bilgisayardan / öğrenci bilgi sistemi uygulamasından ve / veya ilgili birim yetkililerinden teyit edilerek giriş yapmaları sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Giriş kapılarında misafirlere ziyaretçi uygulaması yapılır. Ziyaretçinin hangi birime geldiği ve kiminle görüşmek istediği bilgileri kaydedilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Görüşülmek istenen kişiye bilgi verildikten sonra ve görüşme kabul edildikten sonra gelen misafirlere geçerli resmi bir kimlik belgesi (nüfus cüzdanı, ehliyet, pasaport vb.) karşılığı ziyaretçi kartı verilir. Ziyaretçi ziyaret süresince kartı görünür şekilde üzerinde taşır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• Öğrencilerimize gelen ziyaretçiler giriş kapısında öğrencilerimizin nezaretinde kampüse giriş yaparlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Güvenlik personeli kimsenin kontrolsüz bir şekilde giriş kapılarından ve / veya diğer giriş yapılabilecek alanlardan geçmesine müsaade etmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m48",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 48",
+   "madde_basligi": "Çevre ve Bina Güvenliği",
+   "tam_metin": "(1) Çevre ve Bina Güvenliği:\n(2) • Üniversite yerleşkelerinde bina içi ve çevresinde 24 saat güvenlik hizmeti verilmektedir.\n(3) • Kampüs alanı çevre duvarı ile çevrilidir ve giriş yapılabilecek alanlar kontrol altında tutulmaktadır.\n(4) • Gece ve gündüz devriye gezen güvenlik personeli güvenlikle ilgili görülen aksaklıklara anında müdahale eder ve bir üst amirine bilgi verir.\n(5) • Akşam Üniversite dış kapıları kilitlenerek giriş ve çıkışlar kontrol altına alınır.\n(6) • Gece belirlenen periyotlara göre sürekli devriye gezilerek, özellikle ölü noktalar, koridorlar, çalışma ofisleri, laboratuvarlar, derslikler, Konferans Salonları, Spor Salonu, Kütüphane, Stüdyo, Lavabo, depo vb. gibi yerlerin kapı ve ışıkları sürekli kontrol edilir.\n(7) • Yangın çıkma ihtimaline karşı “yangın söndürme cihazı” ve “yangın muslukları” sürekli kontrol edilmektedir.\n(8) • Yangın, deprem, su baskını vb. doğal afetler için koruma ve kurtarma ekipleri görevlendirilmiştir.\n(9) • Kampüs girişleri ve çevre güvenlik kameralarıyla kontrol altına alınmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çevre ve Bina Güvenliği:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Üniversite yerleşkelerinde bina içi ve çevresinde 24 saat güvenlik hizmeti verilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Kampüs alanı çevre duvarı ile çevrilidir ve giriş yapılabilecek alanlar kontrol altında tutulmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Gece ve gündüz devriye gezen güvenlik personeli güvenlikle ilgili görülen aksaklıklara anında müdahale eder ve bir üst amirine bilgi verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Akşam Üniversite dış kapıları kilitlenerek giriş ve çıkışlar kontrol altına alınır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Gece belirlenen periyotlara göre sürekli devriye gezilerek, özellikle ölü noktalar, koridorlar, çalışma ofisleri, laboratuvarlar, derslikler, Konferans Salonları, Spor Salonu, Kütüphane, Stüdyo, Lavabo, depo vb. gibi yerlerin kapı ve ışıkları sürekli kontrol edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Yangın çıkma ihtimaline karşı “yangın söndürme cihazı” ve “yangın muslukları” sürekli kontrol edilmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Yangın, deprem, su baskını vb. doğal afetler için koruma ve kurtarma ekipleri görevlendirilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "• Kampüs girişleri ve çevre güvenlik kameralarıyla kontrol altına alınmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m49",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 49",
+   "madde_basligi": "Kampüs Otopark Düzeni",
+   "tam_metin": "(1) Kampüs Otopark Düzeni:\n(2) • Kampus içerisinde Akademik ve İdari Personele, kampus çevresinde ise personel, öğrenci ve ziyaretçilere ayrılmış otopark alanları mevcuttur.\n(3) • Akademik ve İdari Personel ile Öğrenci araçlarına Yapı İşleri, Teknik ve Destek Hizmetleri Daire Başkanlığı’na bağlı Güvenlik Hizmetleri birimi tarafından “Araç Tanıtım Pulu” (sticker) verilir.\n(4) • Park için planlanan alanların uygun şekilde kullanılması ve park kurallarını uyulması kontrol edilir ve uymayanlar için gerekli uyarılar yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kampüs Otopark Düzeni:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Kampus içerisinde Akademik ve İdari Personele, kampus çevresinde ise personel, öğrenci ve ziyaretçilere ayrılmış otopark alanları mevcuttur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Akademik ve İdari Personel ile Öğrenci araçlarına Yapı İşleri, Teknik ve Destek Hizmetleri Daire Başkanlığı’na bağlı Güvenlik Hizmetleri birimi tarafından “Araç Tanıtım Pulu” (sticker) verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Park için planlanan alanların uygun şekilde kullanılması ve park kurallarını uyulması kontrol edilir ve uymayanlar için gerekli uyarılar yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:guvenlik_hizmetleri_usul_esaslari_m50",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 50",
+   "madde_basligi": "Etkinlik, Spor Organizasyonu, Konferans, Şenlik",
+   "tam_metin": "(1) Etkinlik, Spor Organizasyonu, Konferans, Şenlik:\n(2) • Üniversitemizde yapılan yoğun katılımlı çeşitli aktivitelerde güvenliği talep edilmesi durumunda ilgili kamu emniyet birimleri ile koordineli şekilde Güvenlik Personeli sağlar.\n(3) OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Etkinlik, Spor Organizasyonu, Konferans, Şenlik vb. etkinliklerde ziyaretçilerin giriş ve çıkışları takip edilir. Müdahale edilmesi gereken durumlarda gerekli kimlik kontrolü, üst araması, eşya araması vb. tedbirler uygulanır.\n(4) • Üniversitemizde yoğun katılımlı organizasyonlar için Genel Sekreterlik kararı ile dışardan ziyaretçilerin ve/veya araçların kampüse alınıp-alınmaması kararlaştırılır.\n(5) • Konferansa gelen konukların davetiyeleri kontrol edilir.\n(6) Ek 2.1 : Söndürme Ekibi:\n(7) Ek 2.2 : Kurtarma Ekibi:\n(8) 1 Alperen Karlıdağ 2 Hasan Gündüz 3 Olcay Kaplan 4 Levent Çam 5 Ali Döndü 6 Faruk Akçeşme 7 Erkan Akbaba 8 Suat Dönmez 9 Refik Günarslan 10 Mesut Seferoğlu 11 Mehmet Serceoğlu 12 Ceyhun Ünal 13 Emin Salih 14 Ali Uçucu 15 Bora Öç Ek 2.3 : Koruma Ekibi:\n(9) Ek 2.4 : İlk Yardım Ekibi:\n(10) 1 Ali Osman Karcı 2 Huzeyfe Erkam Candan 3 Mustafa Samii Cücen 4 Beytullah Beşkaya 5 Ali Arı 6 Uğur Alkaçır 7 Kazım Bedir 8 Nesrin Tikit 9 Özlem Tezcan 10 Abdullah Enes Cücen 11 Kübra Yıldız 12 Bünyamın Zan 13 Mehmet Bilgin 14 Merve Seyhan 15 Doğuş Yüksel 1 Koray Solak 2 Emircan Ekici 3 Hilal Nur Temel 4 İlknur Özen 5 Beste Alparslan 6 Seray Kağıtçı 7 Hikmet Ünaldı 8 Ata Kalay 9 Batuhan Cicikler 10 Hamiyet Bostan 11 Eda Serçeoğlu 12 Onur Tuğrul 13 Halil Tıktık 14 Fazel Rabi 15 Qais Nabi 1 Büşra Güreli 2 Esra Demirci 3 Fikret Kaya 4 Aysel Gedik 5 Alper Öç 6 Zeynep Aydemir 7 Mesut Uğurlu 8 Nazife Tetik 9 Ece Kaplan 10 Suat Dönmez 11 Mehmet Ünal 12 Gökhan Topal 13 Saim Karabulut 14 Ceren Dişçi 15 Burak Han Kınık OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Ek 2.5: Deprem Ekibi:\n(11) 1 Oktay İğci 2 Murat Tuncel 3 Muhammed Burak Akıncı 4 Ece Aydın 5 Doğan Karadoğan 6 Ayşe Atabey 7 Özgür Tekaslan 8 Ünsal Sığrı 9 Hakan Ünsal 10 Hüseyin Kolsuz",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etkinlik, Spor Organizasyonu, Konferans, Şenlik:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "• Üniversitemizde yapılan yoğun katılımlı çeşitli aktivitelerde güvenliği talep edilmesi durumunda ilgili kamu emniyet birimleri ile koordineli şekilde Güvenlik Personeli sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Etkinlik, Spor Organizasyonu, Konferans, Şenlik vb. etkinliklerde ziyaretçilerin giriş ve çıkışları takip edilir. Müdahale edilmesi gereken durumlarda gerekli kimlik kontrolü, üst araması, eşya araması vb. tedbirler uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "• Üniversitemizde yoğun katılımlı organizasyonlar için Genel Sekreterlik kararı ile dışardan ziyaretçilerin ve/veya araçların kampüse alınıp-alınmaması kararlaştırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Konferansa gelen konukların davetiyeleri kontrol edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Ek 2.1 : Söndürme Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Ek 2.2 : Kurtarma Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "1 Alperen Karlıdağ 2 Hasan Gündüz 3 Olcay Kaplan 4 Levent Çam 5 Ali Döndü 6 Faruk Akçeşme 7 Erkan Akbaba 8 Suat Dönmez 9 Refik Günarslan 10 Mesut Seferoğlu 11 Mehmet Serceoğlu 12 Ceyhun Ünal 13 Emin Salih 14 Ali Uçucu 15 Bora Öç Ek 2.3 : Koruma Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Ek 2.4 : İlk Yardım Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "1 Ali Osman Karcı 2 Huzeyfe Erkam Candan 3 Mustafa Samii Cücen 4 Beytullah Beşkaya 5 Ali Arı 6 Uğur Alkaçır 7 Kazım Bedir 8 Nesrin Tikit 9 Özlem Tezcan 10 Abdullah Enes Cücen 11 Kübra Yıldız 12 Bünyamın Zan 13 Mehmet Bilgin 14 Merve Seyhan 15 Doğuş Yüksel 1 Koray Solak 2 Emircan Ekici 3 Hilal Nur Temel 4 İlknur Özen 5 Beste Alparslan 6 Seray Kağıtçı 7 Hikmet Ünaldı 8 Ata Kalay 9 Batuhan Cicikler 10 Hamiyet Bostan 11 Eda Serçeoğlu 12 Onur Tuğrul 13 Halil Tıktık 14 Fazel Rabi 15 Qais Nabi 1 Büşra Güreli 2 Esra Demirci 3 Fikret Kaya 4 Aysel Gedik 5 Alper Öç 6 Zeynep Aydemir 7 Mesut Uğurlu 8 Nazife Tetik 9 Ece Kaplan 10 Suat Dönmez 11 Mehmet Ünal 12 Gökhan Topal 13 Saim Karabulut 14 Ceren Dişçi 15 Burak Han Kınık OSTİM TEKNİK ÜNİVERSİTESİ GÜVENLİK HİZMETLERİ USUL ESASLARI Ek 2.5: Deprem Ekibi:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "1 Oktay İğci 2 Murat Tuncel 3 Muhammed Burak Akıncı 4 Ece Aydın 5 Doğan Karadoğan 6 Ayşe Atabey 7 Özgür Tekaslan 8 Ünsal Sığrı 9 Hakan Ünsal 10 Hüseyin Kolsuz",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

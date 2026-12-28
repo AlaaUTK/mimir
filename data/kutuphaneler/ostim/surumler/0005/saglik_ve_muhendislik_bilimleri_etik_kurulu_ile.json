@@ -1,0 +1,492 @@
+{
+ "mevzuat_id": "mevzuat:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile",
+ "ad": "Sağlık ve Mühendislik Bilimleri Etik Kurulu ile Sosyal ve Beşeri Bilimler Etik Kurulu Çalışma Yönergesi",
+ "kisa_ad": "Sağlık ve Mühendislik Bilimleri Etik Kurulu ile Sosyal ve Beşeri…",
+ "madde_prefix": "saglik_ve_muhendislik_bilimleri_etik_kurulu_ile",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "039 ETİK KURUL YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Tanımlar ve Yasal Dayanak",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, Üniversite bünyesinde, Üniversite Senatosu’nun 23.03.2020 günlü, 21 sayılı toplantısında oluşturulan Etik Kurullarının çalışma yöntemini belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, Üniversite bünyesinde, Üniversite Senatosu’nun 23.03.2020 günlü, 21 sayılı toplantısında oluşturulan Etik Kurullarının çalışma yöntemini belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Tanımlar ve Yasal Dayanak",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, 2547 sayılı Yüksek Öğretim Kanunu’nun 4.maddesinin (c) bendinde belirlenen genel görev uyarınca ve 12.maddenin (ı) bendine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 2547 sayılı Yüksek Öğretim Kanunu’nun 4.maddesinin (c) bendinde belirlenen genel görev uyarınca ve 12.maddenin (ı) bendine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Tanımlar ve Yasal Dayanak",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen:\na) Üniversite: OSTİM Teknik Üniversitesi’ni (kısaca “Üniversite” olarak anılacaktır.),\nb) Etik Kurul: OSTİM Teknik Üniversitesi “Sağlık ve Mühendislik Bilimleri” ile “Sosyal ve Beşerî Bilimler” Etik Kurullarını,\nc) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nç) Sorumlu araştırmacı: Bir araştırmanın etik, bilimsel, teknik, idari, mali ve hukuki her türlü sorumluluğunu taşıyan öğretim üyesi veya lisansüstü bir programda aktif öğrenci olan araştırıcıyı,\nd) Yardımcı araştırıcı: Bir araştırmanın bilimsel sorumluluğunda payı olan ve araştırmanın yürütülmesinde görev alan araştırıcıyı,\ne) Katılımcı: İnsan araştırmasına veri sağlayan kişiyi,\nf) Araştırma: İnsanlardan örnek ve biyolojik veri toplamayı gerektiren deney ve inceleme ile anket, görüşme, çalıştay, alan çalışması vb. yolla veri toplamayı gerektiren çalışmaları ifade eder .",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesi’ni (kısaca “Üniversite” olarak anılacaktır.),"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Etik Kurul: OSTİM Teknik Üniversitesi “Sağlık ve Mühendislik Bilimleri” ile “Sosyal ve Beşerî Bilimler” Etik Kurullarını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sorumlu araştırmacı: Bir araştırmanın etik, bilimsel, teknik, idari, mali ve hukuki her türlü sorumluluğunu taşıyan öğretim üyesi veya lisansüstü bir programda aktif öğrenci olan araştırıcıyı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yardımcı araştırıcı: Bir araştırmanın bilimsel sorumluluğunda payı olan ve araştırmanın yürütülmesinde görev alan araştırıcıyı,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Katılımcı: İnsan araştırmasına veri sağlayan kişiyi,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Araştırma: İnsanlardan örnek ve biyolojik veri toplamayı gerektiren deney ve inceleme ile anket, görüşme, çalıştay, alan çalışması vb. yolla veri toplamayı gerektiren çalışmaları ifade eder ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m4",
+   "bolum": "İKİNCİ BÖLÜM - Etik kurullarının kurulması, amaçları ve çalışmaları",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Etik kurulların kurulması",
+   "tam_metin": "(1) Üniversite Etik Kurulları; Sağlık ve Mühendislik Bilimleri Etik Kurulu ve Sosyal ve Beşerî Bilimler Etik Kurulu olmak üzere iki ayrı kuruldan oluşur.\n(2) Sağlık ve Mühendislik Bilimleri Etik Kurulu; 1 (bir) tıp doktoru, 1 (bir) hukukçu üye, Üniversite Mühendislik Fakültesi’nden 3 (üç) öğretim üyesi, Mimarlık ve Tasarım Fakültesi’nden 1 (bir) öğretim üyesi ve Meslek Yüksekokulu’ndan 1 (bir) öğretim üyesinden oluşur.\n(3) Sosyal ve Beşerî Bilimler Etik Kurulu 1 (bir) hukukçu üye, İktisadi ve İdari Bilimler Fakültesi’nden 2 (iki) öğretim üyesi, Mimarlık ve Tasarım Fakültesi’nden 1 (bir) öğretim üyesi, Meslek Yüksekokulu’ndan 1 (bir) öğretim elemanından oluşur.\n(4) Kurul Başkanları Üniversite Rektörü tarafından atanır. Etik Kurul başkan ve üyelerinin görev süresi 2 yıldır ve görev süreleri uzatılabilir. Görev süresi dolan üyeler yeniden görevlendirilebilir. Kurulun sekretaryasını yapmak üzere Üniversite’nin kadrolu idari personelleri arasından bir kişi görevlendirilir.\n(5) 1 eğitim öğretim yılı içinde geçerli mazeret bildirmeksizin 3 toplantıya katılmayan üyenin üyeliği düşer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Etik Kurulları; Sağlık ve Mühendislik Bilimleri Etik Kurulu ve Sosyal ve Beşerî Bilimler Etik Kurulu olmak üzere iki ayrı kuruldan oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sağlık ve Mühendislik Bilimleri Etik Kurulu; 1 (bir) tıp doktoru, 1 (bir) hukukçu üye, Üniversite Mühendislik Fakültesi’nden 3 (üç) öğretim üyesi, Mimarlık ve Tasarım Fakültesi’nden 1 (bir) öğretim üyesi ve Meslek Yüksekokulu’ndan 1 (bir) öğretim üyesinden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sosyal ve Beşerî Bilimler Etik Kurulu 1 (bir) hukukçu üye, İktisadi ve İdari Bilimler Fakültesi’nden 2 (iki) öğretim üyesi, Mimarlık ve Tasarım Fakültesi’nden 1 (bir) öğretim üyesi, Meslek Yüksekokulu’ndan 1 (bir) öğretim elemanından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kurul Başkanları Üniversite Rektörü tarafından atanır. Etik Kurul başkan ve üyelerinin görev süresi 2 yıldır ve görev süreleri uzatılabilir. Görev süresi dolan üyeler yeniden görevlendirilebilir. Kurulun sekretaryasını yapmak üzere Üniversite’nin kadrolu idari personelleri arasından bir kişi görevlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "1 eğitim öğretim yılı içinde geçerli mazeret bildirmeksizin 3 toplantıya katılmayan üyenin üyeliği düşer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m5",
+   "bolum": "İKİNCİ BÖLÜM - Etik kurullarının kurulması, amaçları ve çalışmaları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Etik kurulların amaçları",
+   "tam_metin": "(1) Etik Kurulları insanlardan veri ve örnek toplamayı gerektiren, anket, inceleme, alan çalışması ve deney içeren araştırmaların, kişi hak ve özgürlüklerine saygılı, evrensel etik ilkelere ve yasalara uygun bir şekilde gerçekleştirilmesini sağlamak için görev yaparlar. Bu nedenle incelenecek araştırmaların, evrensel araştırma etiği çerçevesinde, katılımcıların fiziksel ve ruhsal sağlığını olumsuz etkilemeden gerçekleştirilmesini sağlamak hedef alınmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik Kurulları insanlardan veri ve örnek toplamayı gerektiren, anket, inceleme, alan çalışması ve deney içeren araştırmaların, kişi hak ve özgürlüklerine saygılı, evrensel etik ilkelere ve yasalara uygun bir şekilde gerçekleştirilmesini sağlamak için görev yaparlar. Bu nedenle incelenecek araştırmaların, evrensel araştırma etiği çerçevesinde, katılımcıların fiziksel ve ruhsal sağlığını olumsuz etkilemeden gerçekleştirilmesini sağlamak hedef alınmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m6",
+   "bolum": "İKİNCİ BÖLÜM - Etik kurullarının kurulması, amaçları ve çalışmaları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Toplantı usulü",
+   "tam_metin": "(1) Etik Kurulları ayda bir kez olağan olarak toplanır.\n(2) Toplantı günü, saati ve gündemi üyelere Başkan tarafından bildirilir.\n(3) Etik Kurulları olağan toplantılarının dışında başvuru yoğunluğu ya da acil bir inceleme nedeniyle Başkan tarafından olağanüstü toplantıya çağırılabilir.\n(4) Toplantı ve kararlarda salt çoğunluk aranır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik Kurulları ayda bir kez olağan olarak toplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Toplantı günü, saati ve gündemi üyelere Başkan tarafından bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Etik Kurulları olağan toplantılarının dışında başvuru yoğunluğu ya da acil bir inceleme nedeniyle Başkan tarafından olağanüstü toplantıya çağırılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Toplantı ve kararlarda salt çoğunluk aranır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m7",
+   "bolum": "İKİNCİ BÖLÜM - Etik kurullarının kurulması, amaçları ve çalışmaları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Toplantı gizliliği",
+   "tam_metin": "(1) Etik Kurul üyeleri ve kurullarda görev yapan Üniversite çalışanı, Etik Kurula yapılan başvurular ve bunlarla ilgili bilgiler ile toplantılardaki tartışmaların gizli tutulmasının gerekliliği konusunda bilgilendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik Kurul üyeleri ve kurullarda görev yapan Üniversite çalışanı, Etik Kurula yapılan başvurular ve bunlarla ilgili bilgiler ile toplantılardaki tartışmaların gizli tutulmasının gerekliliği konusunda bilgilendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m8",
+   "bolum": "İKİNCİ BÖLÜM - Etik kurullarının kurulması, amaçları ve çalışmaları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Etik kurulun çalışma usulü",
+   "tam_metin": "(1) Etik Kurullara yapılan başvuruların değerlendirilmesinde, kurullar tarafından gerek görülürse, sorumlu araştırmacı ya da kurul dışından kişilerin görüşüne başvurulabilir. Bu kişiler toplantıya davet edilebilecekleri gibi yazılı olarak da görüşleri alınabilir.\n(2) Kurul dışından belirlenen bir kişi, Başkan tarafından gün ve saat belirtilerek ve çağrı nedeninin dokümanları gönderilerek yazılı olarak toplantıya davet edilir ya da görüşüne başvurulma nedeni belirtilip dokümanlar gönderilerek yazılı görüşü istenir. Görüşüne başvurulan kişinin toplantıya davet edilmesi halinde oy hakkı yoktur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik Kurullara yapılan başvuruların değerlendirilmesinde, kurullar tarafından gerek görülürse, sorumlu araştırmacı ya da kurul dışından kişilerin görüşüne başvurulabilir. Bu kişiler toplantıya davet edilebilecekleri gibi yazılı olarak da görüşleri alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurul dışından belirlenen bir kişi, Başkan tarafından gün ve saat belirtilerek ve çağrı nedeninin dokümanları gönderilerek yazılı olarak toplantıya davet edilir ya da görüşüne başvurulma nedeni belirtilip dokümanlar gönderilerek yazılı görüşü istenir. Görüşüne başvurulan kişinin toplantıya davet edilmesi halinde oy hakkı yoktur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Başvuru",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Başvuru",
+   "tam_metin": "(1) İnsandan alınacak örnek ve/veya insan katılımcı ile yapılacak deney, gözlem, anket, alan çalışması vb. araştırma yöntemleriyle gerçekleştirilecek bir çalışmanın etik açıdan değerlendirilebilmesi için, araştırmanın bilimsel, idari ve etik sorumluluğunu üstlenen sorumlu araştırmacı tarafından, öncelikle araştırma konusuna göre başvuracağı Etik Kurul belirlenerek ilgili kurula başvuru yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İnsandan alınacak örnek ve/veya insan katılımcı ile yapılacak deney, gözlem, anket, alan çalışması vb. araştırma yöntemleriyle gerçekleştirilecek bir çalışmanın etik açıdan değerlendirilebilmesi için, araştırmanın bilimsel, idari ve etik sorumluluğunu üstlenen sorumlu araştırmacı tarafından, öncelikle araştırma konusuna göre başvuracağı Etik Kurul belirlenerek ilgili kurula başvuru yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Başvuru",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Başvuru esnasında sunulacak belgeler ile değerlendirme sonucu",
+   "tam_metin": "(1) Başvuruda Sorumlu araştırmacı tarafından aşağıda belirtilen belgeler sunulur:\na) Başvuru Formu: Sorumlu araştırmacı tarafından yazılır. Çalışmanın adı, amacı, kapsamı, gerekçesi, ayrıntılı yöntemi, literatür özeti, araştırıcıları, sorumlu araştırmacının her türlü iletişim bilgilerini ve tarihi içerir.\nb) Araştırma dosyasının bütün sayfaları imzalı 2 adet basılı kopyası ile elektronik ortamda kopyasının; araştırma projesinin Etik Kurulda değerlendirilebilmesi için, Etik Kurul toplantısından en geç 2 hafta öncesine kadar Kurul sekretaryasına teslimi gerekir.\nc) Araştırmanın etik ile ilgili özeti ve aşağıda belirtilen tüm bilgiler, araştırma dosyasında sorumlu araştırmacı tarafından sunulur:\n1) Araştırmanın gerekçesi, amacı, kapsamı ve kullanılacak yöntemini (örnekleme yöntemi, örneğin kapsamı, veri toplama tekniği, veri toplama aracı vb. ile ilgili detaylı bilgi) içeren ayrıntılı proje,\n2) Destekleyici kurum veya kişi varsa buna dair yazı,\n3) Bilgilendirme ve bilgilendirilmiş katılımcıların “olur” formu,\n4) Sorumlu araştırmacı ve yardımcı araştırmacılar tarafından imzalanmış taahhütname,\n5) Araştırmacıların özgeçmişleri ve yayın listeleri.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuruda Sorumlu araştırmacı tarafından aşağıda belirtilen belgeler sunulur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Başvuru Formu: Sorumlu araştırmacı tarafından yazılır. Çalışmanın adı, amacı, kapsamı, gerekçesi, ayrıntılı yöntemi, literatür özeti, araştırıcıları, sorumlu araştırmacının her türlü iletişim bilgilerini ve tarihi içerir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Araştırma dosyasının bütün sayfaları imzalı 2 adet basılı kopyası ile elektronik ortamda kopyasının; araştırma projesinin Etik Kurulda değerlendirilebilmesi için, Etik Kurul toplantısından en geç 2 hafta öncesine kadar Kurul sekretaryasına teslimi gerekir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Araştırmanın etik ile ilgili özeti ve aşağıda belirtilen tüm bilgiler, araştırma dosyasında sorumlu araştırmacı tarafından sunulur:",
+       "alt_bentler": [
+        "Araştırmanın gerekçesi, amacı, kapsamı ve kullanılacak yöntemini (örnekleme yöntemi, örneğin kapsamı, veri toplama tekniği, veri toplama aracı vb. ile ilgili detaylı bilgi) içeren ayrıntılı proje,",
+        "Destekleyici kurum veya kişi varsa buna dair yazı,",
+        "Bilgilendirme ve bilgilendirilmiş katılımcıların “olur” formu,",
+        "Sorumlu araştırmacı ve yardımcı araştırmacılar tarafından imzalanmış taahhütname,",
+        "Araştırmacıların özgeçmişleri ve yayın listeleri."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Başvuru",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Başvurunun değerlendirilmesi",
+   "tam_metin": "(1) Başvuruların, başvuru tarihinden sonra yapılacak ilk toplantıda gündeme alınıp değerlendirilmesi gerekmektedir.\n(2) Kurul, araştırma projesinde, formlarda ya da başka bir belgede değişiklik ya da düzeltme yapılmasını talep ederse, bu husus sorumlu araştırmacının başvuru formunda vermiş olduğu e-posta adresine bildirilir.\n(3) Değerlendirmenin sonucu; başvurunun değerlendirildiği toplantıdan sonra en geç 15 gün içinde, sorumlu araştırmacının bildirdiği elektronik posta adresine elektronik porta ile bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Başvuruların, başvuru tarihinden sonra yapılacak ilk toplantıda gündeme alınıp değerlendirilmesi gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurul, araştırma projesinde, formlarda ya da başka bir belgede değişiklik ya da düzeltme yapılmasını talep ederse, bu husus sorumlu araştırmacının başvuru formunda vermiş olduğu e-posta adresine bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Değerlendirmenin sonucu; başvurunun değerlendirildiği toplantıdan sonra en geç 15 gün içinde, sorumlu araştırmacının bildirdiği elektronik posta adresine elektronik porta ile bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Katılımcıların Temel Hakları",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Katılımcıların temel hakları",
+   "tam_metin": "(1) Katılımcıların temel hakları şunlardır;\na) Araştırmacıların kim olduğunu bilme hakkı,\nb) Araştırmanın kapsamını ve yapılış amacını bilme hakkı,\nc) Araştırmanın potansiyel yararları ve olası riskler konusunda bilgi edinme hakkı,\nç) Katılımın kapsamı hakkında (katılımcıdan ne yapması ve katılımın ne kadar sürmesi beklenmekte) bilgi edinme hakkı,\nd) Katılımın gönüllülük esasına dayalı olduğunu bilme hakkı,\ne) İstediği zaman, istediği aşamada, herhangi bir yaptırımla karşılaşmaksızın araştırmaya katılımdan vazgeçebileceğini bilme hakkı,\nf) Sağlayacağı bilgilerin gizliliğinin ne oranda ve nasıl korunacağını bilme hakkı,\ng) Elde edilen verilerin nasıl kullanılacağını bilme hakkı,\nğ) Araştırmaya yönelik sorularını ve daha fazla bilgi edinme talebini kime yönlendirebileceğini bilme hakkı,\nh) Elde edilen sonuçları bilme/bilmeme hakkı.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Katılımcıların temel hakları şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırmacıların kim olduğunu bilme hakkı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Araştırmanın kapsamını ve yapılış amacını bilme hakkı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Araştırmanın potansiyel yararları ve olası riskler konusunda bilgi edinme hakkı,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Katılımın kapsamı hakkında (katılımcıdan ne yapması ve katılımın ne kadar sürmesi beklenmekte) bilgi edinme hakkı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Katılımın gönüllülük esasına dayalı olduğunu bilme hakkı,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İstediği zaman, istediği aşamada, herhangi bir yaptırımla karşılaşmaksızın araştırmaya katılımdan vazgeçebileceğini bilme hakkı,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Sağlayacağı bilgilerin gizliliğinin ne oranda ve nasıl korunacağını bilme hakkı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Elde edilen verilerin nasıl kullanılacağını bilme hakkı,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Araştırmaya yönelik sorularını ve daha fazla bilgi edinme talebini kime yönlendirebileceğini bilme hakkı,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Elde edilen sonuçları bilme/bilmeme hakkı."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m13",
+   "bolum": "BEŞİNCİ BÖLÜM - Araştırmacıların Temel Sorumlulukları",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Araştırmacıların temel sorumlulukları",
+   "tam_metin": "(1) Araştırmacıların temel sorumlulukları şunlardır;\na) Araştırmalarını, katılımcılara minimum (günlük yaşamda normal olarak karşılaşılabilecek) risklerin üzerinde herhangi bir rahatsızlık vermeyecek şekilde tasarlamak,\nb) Araştırma öncesi, katılımcıları araştırmanın amacı, kapsamı, bilginin nasıl kullanılacağı ve gizliliğin nasıl korunacağı konularında bilgilendirmek,\nc) Hiçbir koşulda, araştırmaya katılımı zorunlu kılmamak; katılımın gönüllü olmasını sağlamak ve bu konuda katılımcıları çok net bir şekilde bilgilendirmek,\nç) Yukarıdaki bilgilerin sağlanması sonrası, katılımcıların katılım için onaylarını yazılı olarak almak,\nd) Elde edilen verilerin, katılımcılara iletildiği şekliyle kullanılması için gerekli önlemleri almak; bilgilerin amaç dışında kullanımını önlemek,\ne) Yetişkin ya da yetkin olmayan (bebekler, çocuklar ve zihinsel engelli katılımcılar gibi) katılımcılardan bilgi toplanmasının gerekli olduğu durumlarda, katılımcıların veli/vasi veya ebeveynlerinin onayını yazılı olarak almak,\nf) Araştırmanın amacının başlangıç safhasında tamamıyla açıklanmamasını gerektiren bir durumda, araştırma sonrası, katılımcıları amaç konusunda hem yazılı hem de sözlü olarak ayrıntılı bir şekilde bilgilendirmek; başlangıçta amacın tamamıyla paylaşılmamasının nedenlerini katılımcılara aktarmak, katılımcıların bu konuya yönelik sorularını cevaplamak,\ng) Veri toplama, analiz ya da rapor edilme sürecinde öngörülemeyen ya da kontrol edilemeyen nedenlerle, duygusal ya da fiziksel olarak zarar gören katılımcılara karşı sorumlu olmak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırmacıların temel sorumlulukları şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırmalarını, katılımcılara minimum (günlük yaşamda normal olarak karşılaşılabilecek) risklerin üzerinde herhangi bir rahatsızlık vermeyecek şekilde tasarlamak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Araştırma öncesi, katılımcıları araştırmanın amacı, kapsamı, bilginin nasıl kullanılacağı ve gizliliğin nasıl korunacağı konularında bilgilendirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Hiçbir koşulda, araştırmaya katılımı zorunlu kılmamak; katılımın gönüllü olmasını sağlamak ve bu konuda katılımcıları çok net bir şekilde bilgilendirmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yukarıdaki bilgilerin sağlanması sonrası, katılımcıların katılım için onaylarını yazılı olarak almak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Elde edilen verilerin, katılımcılara iletildiği şekliyle kullanılması için gerekli önlemleri almak; bilgilerin amaç dışında kullanımını önlemek,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yetişkin ya da yetkin olmayan (bebekler, çocuklar ve zihinsel engelli katılımcılar gibi) katılımcılardan bilgi toplanmasının gerekli olduğu durumlarda, katılımcıların veli/vasi veya ebeveynlerinin onayını yazılı olarak almak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Araştırmanın amacının başlangıç safhasında tamamıyla açıklanmamasını gerektiren bir durumda, araştırma sonrası, katılımcıları amaç konusunda hem yazılı hem de sözlü olarak ayrıntılı bir şekilde bilgilendirmek; başlangıçta amacın tamamıyla paylaşılmamasının nedenlerini katılımcılara aktarmak, katılımcıların bu konuya yönelik sorularını cevaplamak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Veri toplama, analiz ya da rapor edilme sürecinde öngörülemeyen ya da kontrol edilemeyen nedenlerle, duygusal ya da fiziksel olarak zarar gören katılımcılara karşı sorumlu olmak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m14",
+   "bolum": "ALTINCI BÖLÜM - Etik Kurullarının dikkate alacağı ihlal halleri",
+   "madde_no": "Madde 14",
+   "madde_basligi": "İhlaller",
+   "tam_metin": "(1) Etik kurulun dikkate alacağı ihlaller şunlardır;\na) Katılımın gönüllülük esasına dayanmaması,\nb) Reşit veya yetkin olmayan kişilerin, veli–vasi/ebeveyn onayı ve izini olmadan çalışmada yer alması,\nc) Çalışmanın amacının saklanması ya da katılımcıların amaç konusunda eksik/yanlış bilgilendirilmesi,\nç) Katılımcıların fiziksel ve/veya ruhsal sağlıklarını tehdit edici durumlara maruz bırakılması,\nd) Katılımcının istediği zaman ayrılabileceği mesajının verilmemesi,\ne) Katılım sonunda çok kapsamlı bilgilendirmelerin yapılmaması ve benzeri haller,\nf) Araştırmada verilerin anonim kullanımı ve verilerin proje dışında paylaşılmayacağına dair taahhüt olmaması.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik kurulun dikkate alacağı ihlaller şunlardır;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Katılımın gönüllülük esasına dayanmaması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Reşit veya yetkin olmayan kişilerin, veli–vasi/ebeveyn onayı ve izini olmadan çalışmada yer alması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çalışmanın amacının saklanması ya da katılımcıların amaç konusunda eksik/yanlış bilgilendirilmesi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Katılımcıların fiziksel ve/veya ruhsal sağlıklarını tehdit edici durumlara maruz bırakılması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Katılımcının istediği zaman ayrılabileceği mesajının verilmemesi,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Katılım sonunda çok kapsamlı bilgilendirmelerin yapılmaması ve benzeri haller,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Araştırmada verilerin anonim kullanımı ve verilerin proje dışında paylaşılmayacağına dair taahhüt olmaması."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m15",
+   "bolum": "YEDİNCİ BÖLÜM - Değerlendirme ve Karar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Başvuruların değerlendirilmesi",
+   "tam_metin": "(1) Etik Kurullara başvurular; Helsinki Bildirgesi, Dünya Hekimler Birliği’nin İlke Bildirgeleri, İnsan Hakları Evrensel Bildirgesi, Dünya Sağlık Örgütü’nün biyomedikal araştırmaları değerlendiren etik komiteler için uygulama kuralları, Hasta Hakları Yönetmeliği, TMMOB mesleki davranış ilkeleri ve Dünya Mühendisler Birliği etik ilkeleri ile insan haklarına ilişkin yasalar, tüzükler, yönetmelikler, yönergeler, yüksek yargı organlarının karar ve içtihatları ile hukukun ve ahlakın genel ilkeleri çerçevesinde değerlendirilir.\n(2) Gerekli belgeleri tam olan başvurular değerlendirmeye alınır. Karar alınırken, toplantıda kurul üyelerinden başkası bulunamaz. Kurul üyelerinden biri sorumlu ya da yardımcı araştırıcı ise ya da çalışma ile bağlantısı olduğu düşünülüyorsa, araştırmanın görüşüleceği kurul toplantısından önce üyeler bu konuda bilgilendirilir. O araştırma dosyasının görüşülmesi, tartışılması ve karara bağlanması esnasında, araştırmayla ilişkisi olan kurul üyesi toplantıdan çıkar ve oy hakkı yoktur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik Kurullara başvurular; Helsinki Bildirgesi, Dünya Hekimler Birliği’nin İlke Bildirgeleri, İnsan Hakları Evrensel Bildirgesi, Dünya Sağlık Örgütü’nün biyomedikal araştırmaları değerlendiren etik komiteler için uygulama kuralları, Hasta Hakları Yönetmeliği, TMMOB mesleki davranış ilkeleri ve Dünya Mühendisler Birliği etik ilkeleri ile insan haklarına ilişkin yasalar, tüzükler, yönetmelikler, yönergeler, yüksek yargı organlarının karar ve içtihatları ile hukukun ve ahlakın genel ilkeleri çerçevesinde değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Gerekli belgeleri tam olan başvurular değerlendirmeye alınır. Karar alınırken, toplantıda kurul üyelerinden başkası bulunamaz. Kurul üyelerinden biri sorumlu ya da yardımcı araştırıcı ise ya da çalışma ile bağlantısı olduğu düşünülüyorsa, araştırmanın görüşüleceği kurul toplantısından önce üyeler bu konuda bilgilendirilir. O araştırma dosyasının görüşülmesi, tartışılması ve karara bağlanması esnasında, araştırmayla ilişkisi olan kurul üyesi toplantıdan çıkar ve oy hakkı yoktur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m16",
+   "bolum": "YEDİNCİ BÖLÜM - Değerlendirme ve Karar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Değerlendirme tutanakları",
+   "tam_metin": "(1) Etik Kurul toplantısında alınan tüm kararlar ve bu kararlara ilişkin işlem dosyası Kurul Başkanları tarafından arşivlenir. Bu belgeler 5 (beş) yıl süre ile saklanır. Başvuru hakkında olumsuz karar verilmesi durumunda gerekçeleri de yazılır. Araştırmanın düzetilmesi ya da yeniden düzenlenmesinden sonra tekrar başvurulması tavsiye kararı alınmışsa, talep edilen düzeltmeler ve öneriler net olarak belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik Kurul toplantısında alınan tüm kararlar ve bu kararlara ilişkin işlem dosyası Kurul Başkanları tarafından arşivlenir. Bu belgeler 5 (beş) yıl süre ile saklanır. Başvuru hakkında olumsuz karar verilmesi durumunda gerekçeleri de yazılır. Araştırmanın düzetilmesi ya da yeniden düzenlenmesinden sonra tekrar başvurulması tavsiye kararı alınmışsa, talep edilen düzeltmeler ve öneriler net olarak belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m17",
+   "bolum": "YEDİNCİ BÖLÜM - Değerlendirme ve Karar",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Etik kurul onayı",
+   "tam_metin": "(1) Etik Kurulu onayı, başvuru içeriği değişmediği sürece, başvuruda belirtilen araştırmanın başlangıç tarihinden/projenin başlangıç tarihinden itibaren geçerlidir.\n(2) Anket, test ve ölçeklerin değiştirilmesi, yeni ilaveler yapılması, proje bilgi formunda değişiklik yapılması, kısaca içeriğinin değişmesi ve araştırmanın başlığının değiştirilmesi durumlarında, verilen onay geçersizdir. Bu durumlarda, onay için tekrar başvuru yapılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Etik Kurulu onayı, başvuru içeriği değişmediği sürece, başvuruda belirtilen araştırmanın başlangıç tarihinden/projenin başlangıç tarihinden itibaren geçerlidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Anket, test ve ölçeklerin değiştirilmesi, yeni ilaveler yapılması, proje bilgi formunda değişiklik yapılması, kısaca içeriğinin değişmesi ve araştırmanın başlığının değiştirilmesi durumlarında, verilen onay geçersizdir. Bu durumlarda, onay için tekrar başvuru yapılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m18",
+   "bolum": "SEKİZİNCİ BÖLÜM - Yürürlük ve Yürütme",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Senatosu’nun kabulü ve Mütevelli Heyetin onayının ardından yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Senatosu’nun kabulü ve Mütevelli Heyetin onayının ardından yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:saglik_ve_muhendislik_bilimleri_etik_kurulu_ile_m19",
+   "bolum": "SEKİZİNCİ BÖLÜM - Yürürlük ve Yürütme",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönerge hükümlerini OSTİM Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Yönergenin Kabul Edildiği Senato Toplantısının Tarihi Sayısı 08/04/2020 22/5 Yönergenin Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 18/06/2020 49/3"
+}

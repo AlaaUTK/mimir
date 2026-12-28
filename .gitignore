@@ -1,0 +1,71 @@
+# Python sanal ortam ve önbellekleri
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# API anahtarları ve yerel ayarlar
+.env
+.env.local
+
+
+# Varsayılan Word/PDF çıktı klasörü (kullanıcıya bağlı olmayan çağrılar)
+data/exports/
+
+# Kullanıcıların oluşturduğu kütüphaneler (projeyle gelen iki kütüphane hariç)
+data/kutuphaneler/*
+!data/kutuphaneler/ostim/
+!data/kutuphaneler/odtu/
+
+# Tarayıcı testlerinin ekran görüntüleri ve sunucu günlüğü
+tests/tarayici/_cikti/
+
+# IDE ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Çok kullanıcılı mod: kullanıcı hesapları (SQLite) ve kullanıcıya özel çalışma verileri
+data/app/
+data/users/
+yedekler/
+
+# graphify bilgi grafiği çıktısı (yerel araç, repoya girmesin)
+graphify-out/
+
+# Geliştirme yardımcısının yerel notları
+CLAUDE.md
+.claude/
+
+# Hazır kütüphanelerin yayında olmayan sürümleri
+data/kutuphaneler/ostim/surumler/*
+!data/kutuphaneler/ostim/surumler/0005/
+data/kutuphaneler/odtu/surumler/*
+!data/kutuphaneler/odtu/surumler/0009/
+
+# Kullanılmayan eski veri klasörleri
+data/raw/
+data/processed/
+data/reference/
+
+# Ölçümün yarıda kalırsa sürmesi için tutulan ara kayıtlar
+docs/*.ara.jsonl

@@ -1,0 +1,116 @@
+{
+ "mevzuat_id": "mevzuat:odtu_kisisel_web_sayfasi_servis_politikasi",
+ "ad": "ODTÜ Kişisel Web Sayfası Servis Politikası",
+ "kisa_ad": "Kişisel Web Sayfası Servis Politikası",
+ "madde_prefix": "odtu_kisisel_web_sayfasi_servis_politikasi",
+ "norm_turu": "Politika",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "126 Kişisel Web Sayfası Servis Politikası.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_kisisel_web_sayfasi_servis_politikasi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Kişisel Web Sayfası Servisi Kullanım Politikası Kişisel Web…",
+   "tam_metin": "(1) Kişisel Web Sayfası Servisi Kullanım Politikası Kişisel Web Sayfası Servisinden Yararlanabilecek Kişiler ve Servisin Kapsamı Kullanıcı kodu olan tüm ODTÜ mensuplarının (akademik/idari personel, öğrenci) kişisel web sayfası oluşturma hakkı vardır. Kullanıcılarımız ODTÜ Bilişim Kaynakları Kullanım Politikaları metninde belirtilen kurallar dahilinde ve yasalara uygun olması koşuluyla sayfalarını hazırlayabilirler. ODTÜ BİDB, ODTÜ mensuplarına web sayfalarını oluşturmaları için gerekli ve uygun (ODTÜ BİDB'nın teknik kapasitesi ve güvenlik konuları çerçevesinde) teknik altyapı ile araçları sağlamakla yükümlüdür. ODTÜ BİDB'nın ODTÜ mensupları tarafından oluşturulmuş web sayfalarının içeriği üzerinde herhangi bir sorumluluğu yoktur.\n(2) ODTÜ BİDB bu sayfaların içeriğini kontrol ve takip etmez; bu sayfaların içeriği ile ilgili güvence sağlamaz. ODTÜ BİDB hiç bir durumda, doğrudan veya dolaylı olarak, bu sayfalarda sunulan içeriğin kullanımı veya referans gösterilmesi ile ilgili oluşabilecek veya oluştuğu iddia edilebilecek sorun veya zararlardan sorumlu tutulamaz.\n(3) Kişisel Web Sayfası Servisinin Süresi Kişisel kullanıcı kodları aktif olduğu sürece web sayfaları da kullanımda olacaktır.\n(4) Web Sayfası Hazırlayan Kişilerin Dikkat Etmesi Gerekenler\n(5) • Kişisel kullanıcı kodu ile web sayfası oluşturmak için ODTÜ Sunucularında Web Sayfası Oluşturma sayfasında belirtilen adımlar takip edilmelidir.\n(6) • Kişisel kullanıcı kodu ile oluşturulan web sayfaları dahilinde erişime açılan her türlü dosya kullanıcı koduna ait dizin altında bulunan \"wwwhome\" dizini altına yerleştirilmelidir.\n(7) • Web sayfalarının altyapı, grafik ve içerik tasarımı ile güncellenmesi konularından söz konusu kullanıcı sorumludur.\n(8) • Kişisel kullanıcı kodu ile hazırlanan web sayfalarının ODTÜ Bilişim Kaynakları Kullanım Politikaları'na uygun olması beklenmektedir. Ayrıca, web sayfalarında kaynak/referans göstermeden bir başka şahsa/kuruma ait yazılı eser bulundurulmaması, eserin sahibinden izin alınmadan yayınlanmaması gerekmektedir.\n(9) Kişisel Kullanıcı Kodu ile Oluşturulan Web Sayfasının Teknik Özellikleri\n(10) • Kişisel kullanıcı kodları öğrenciler için 100 MB, akademik ve idari personel için 250 MB öndeğer (default) kota kapasitesi ile açılmaktadır. Bu kullanım kotasına web sayfalarının yer alacağı \"wwwhome\" dizininin yanısıra kişinin özel kullanımı sonucu oluşmuş diğer dizin ve dosyalar da dahildir.\n(11) • Kişisel kullanıcı kodu ile hazırlanan web sayfalarının ana sayfa adresi, http://users.metu.edu.tr/kullanici-kodu olarak tanımlanmaktadır.\n(12) • Kişisel kullanıcı kodu, yedekleme ve program çalıştırma amaçları için kullanılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kişisel Web Sayfası Servisi Kullanım Politikası Kişisel Web Sayfası Servisinden Yararlanabilecek Kişiler ve Servisin Kapsamı Kullanıcı kodu olan tüm ODTÜ mensuplarının (akademik/idari personel, öğrenci) kişisel web sayfası oluşturma hakkı vardır. Kullanıcılarımız ODTÜ Bilişim Kaynakları Kullanım Politikaları metninde belirtilen kurallar dahilinde ve yasalara uygun olması koşuluyla sayfalarını hazırlayabilirler. ODTÜ BİDB, ODTÜ mensuplarına web sayfalarını oluşturmaları için gerekli ve uygun (ODTÜ BİDB'nın teknik kapasitesi ve güvenlik konuları çerçevesinde) teknik altyapı ile araçları sağlamakla yükümlüdür. ODTÜ BİDB'nın ODTÜ mensupları tarafından oluşturulmuş web sayfalarının içeriği üzerinde herhangi bir sorumluluğu yoktur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ODTÜ BİDB bu sayfaların içeriğini kontrol ve takip etmez; bu sayfaların içeriği ile ilgili güvence sağlamaz. ODTÜ BİDB hiç bir durumda, doğrudan veya dolaylı olarak, bu sayfalarda sunulan içeriğin kullanımı veya referans gösterilmesi ile ilgili oluşabilecek veya oluştuğu iddia edilebilecek sorun veya zararlardan sorumlu tutulamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kişisel Web Sayfası Servisinin Süresi Kişisel kullanıcı kodları aktif olduğu sürece web sayfaları da kullanımda olacaktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Web Sayfası Hazırlayan Kişilerin Dikkat Etmesi Gerekenler",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "• Kişisel kullanıcı kodu ile web sayfası oluşturmak için ODTÜ Sunucularında Web Sayfası Oluşturma sayfasında belirtilen adımlar takip edilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "• Kişisel kullanıcı kodu ile oluşturulan web sayfaları dahilinde erişime açılan her türlü dosya kullanıcı koduna ait dizin altında bulunan \"wwwhome\" dizini altına yerleştirilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "• Web sayfalarının altyapı, grafik ve içerik tasarımı ile güncellenmesi konularından söz konusu kullanıcı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "• Kişisel kullanıcı kodu ile hazırlanan web sayfalarının ODTÜ Bilişim Kaynakları Kullanım Politikaları'na uygun olması beklenmektedir. Ayrıca, web sayfalarında kaynak/referans göstermeden bir başka şahsa/kuruma ait yazılı eser bulundurulmaması, eserin sahibinden izin alınmadan yayınlanmaması gerekmektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Kişisel Kullanıcı Kodu ile Oluşturulan Web Sayfasının Teknik Özellikleri",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "• Kişisel kullanıcı kodları öğrenciler için 100 MB, akademik ve idari personel için 250 MB öndeğer (default) kota kapasitesi ile açılmaktadır. Bu kullanım kotasına web sayfalarının yer alacağı \"wwwhome\" dizininin yanısıra kişinin özel kullanımı sonucu oluşmuş diğer dizin ve dosyalar da dahildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "• Kişisel kullanıcı kodu ile hazırlanan web sayfalarının ana sayfa adresi, http://users.metu.edu.tr/kullanici-kodu olarak tanımlanmaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "• Kişisel kullanıcı kodu, yedekleme ve program çalıştırma amaçları için kullanılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kisisel_web_sayfasi_servis_politikasi_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "Bu alanda bulundurulan dosyaların boyutlarının web sayfasının yavaş…",
+   "tam_metin": "(1) Bu alanda bulundurulan dosyaların boyutlarının web sayfasının yavaş çalışması ve kota yetersizliği gibi sorunlara yol açmaması için düşük tutulmasına özen gösterilmelidir.\n(2) Kişisel kullanıcı kodu ile hazırlanan web sayfalarında PHP kullanımı mümkün değildir.\n(3) • Kişisel kullanıcı kodlarına veritabanı desteği verilmemektedir.\n(4) Parola İşlemleri Kullanıcı koduna ait mevcut parolanın unutulması, sıfırlanması durumunda, ODTÜ Kullanıcı Hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine girilerek \"Parolanızı mı Unuttunuz?\" bölümünden yeni parola alınabilir. (Bknz: SSS - ODTÜ Kullanıcı Kodu Parola ve Kurtarma E-Postası İşlemleri) Kullanıcı koduna ait parolanın değiştirilmesi istendiğinde, ODTÜ Kullanıcı hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine kullanıcı adı ve mevcut parola ile giriş yapıldıktan sonra \"Parola Değiştir\" bölümünden değiştirilebilir. (Bknz: SSS - Parolamı nasıl değiştirebilirim? Yeni parola seçerken nelere dikkat etmeliyim?) Kota Arttırım Talebi Kullanıcı kodu ilk açıldığında verilmiş olan öndeğer kotanın sayfanın amacı ve içeriğine bağlı olarak yetersiz kalması durumunda hot-line@metu.edu.tr adresine e-posta göndererek kota arttırım talebinde bulunulabilir. Kota arttırım talebi ODTÜ BİDB'nca incelenir; söz konusu kullanıcı kodunun merkezi sunucu üzerinde kapladığı alan ve dosya kullanımı incelenip talep uygun görülürse kota arttırımı gerçekleştirilir.\n(5) Soru/Sorunlar için İletişim Kişisel kullanıcı kodu ile hazırlayacağınız web sayfası ile ilgili soru/sorunlar, detaylı açıklama ve varsa hata mesajları ile birlikte hot-line@metu.edu.tr e-posta adresine iletilmelidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu alanda bulundurulan dosyaların boyutlarının web sayfasının yavaş çalışması ve kota yetersizliği gibi sorunlara yol açmaması için düşük tutulmasına özen gösterilmelidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kişisel kullanıcı kodu ile hazırlanan web sayfalarında PHP kullanımı mümkün değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "• Kişisel kullanıcı kodlarına veritabanı desteği verilmemektedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Parola İşlemleri Kullanıcı koduna ait mevcut parolanın unutulması, sıfırlanması durumunda, ODTÜ Kullanıcı Hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine girilerek \"Parolanızı mı Unuttunuz?\" bölümünden yeni parola alınabilir. (Bknz: SSS - ODTÜ Kullanıcı Kodu Parola ve Kurtarma E-Postası İşlemleri) Kullanıcı koduna ait parolanın değiştirilmesi istendiğinde, ODTÜ Kullanıcı hesap Yönetimi sayfası https://useraccount.metu.edu.tr/ adresine kullanıcı adı ve mevcut parola ile giriş yapıldıktan sonra \"Parola Değiştir\" bölümünden değiştirilebilir. (Bknz: SSS - Parolamı nasıl değiştirebilirim? Yeni parola seçerken nelere dikkat etmeliyim?) Kota Arttırım Talebi Kullanıcı kodu ilk açıldığında verilmiş olan öndeğer kotanın sayfanın amacı ve içeriğine bağlı olarak yetersiz kalması durumunda hot-line@metu.edu.tr adresine e-posta göndererek kota arttırım talebinde bulunulabilir. Kota arttırım talebi ODTÜ BİDB'nca incelenir; söz konusu kullanıcı kodunun merkezi sunucu üzerinde kapladığı alan ve dosya kullanımı incelenip talep uygun görülürse kota arttırımı gerçekleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Soru/Sorunlar için İletişim Kişisel kullanıcı kodu ile hazırlayacağınız web sayfası ile ilgili soru/sorunlar, detaylı açıklama ve varsa hata mesajları ile birlikte hot-line@metu.edu.tr e-posta adresine iletilmelidir.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

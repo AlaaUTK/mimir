@@ -1,0 +1,842 @@
+{
+ "mevzuat_id": "mevzuat:odtu_ogrenci_temsilcileri_konseyi_yonergesi",
+ "ad": "ODTÜ Öğrenci Temsilcileri Konseyi Yönergesi",
+ "kisa_ad": "Öğrenci Temsilcileri Konseyi Yönergesi",
+ "madde_prefix": "odtu_ogrenci_temsilcileri_konseyi_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "057 Öğrenci Temsilcileri Konseyi Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Dayanak",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amaçları aşağıda belirtilmiştir.\na) Orta Doğu Teknik Üniversitesinin özgörevi çerçevesinde öğrencilerine sunduğu akademik, sosyal ve kültürel olanakların geliştirilmesine yardımcı olmak,\nb) Üniversite yönetim organları ile öğrenciler arasında etkili bir iletişim kurularak öğrencilerin beklenti ve isteklerini yönetim organlarına iletmesini ve öğrencilerin eğitim öğretim konusundaki kararlara katılmasını sağlamak,\nc) Öğrencilerinin toplumsal sorumluluğa sahip, demokratik yönetim ilkelerini özümseyen bireyler olarak yetişmelerine katkıda bulunmak,\nç) Üniversite Öğrenci Temsilcileri Konseyinin (ÖTK) kuruluş ve çalışma esaslarını düzenlemek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amaçları aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Orta Doğu Teknik Üniversitesinin özgörevi çerçevesinde öğrencilerine sunduğu akademik, sosyal ve kültürel olanakların geliştirilmesine yardımcı olmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversite yönetim organları ile öğrenciler arasında etkili bir iletişim kurularak öğrencilerin beklenti ve isteklerini yönetim organlarına iletmesini ve öğrencilerin eğitim öğretim konusundaki kararlara katılmasını sağlamak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencilerinin toplumsal sorumluluğa sahip, demokratik yönetim ilkelerini özümseyen bireyler olarak yetişmelerine katkıda bulunmak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversite Öğrenci Temsilcileri Konseyinin (ÖTK) kuruluş ve çalışma esaslarını düzenlemek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam ve Dayanak",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam ve Dayanak",
+   "tam_metin": "(1) Yönergede belirtilen esaslar önlisans, lisans ve lisansüstü öğrencilerini kapsar.\n(2) Bu yönerge 20.09.2005 tarih ve 25942 sayılı Resmi Gazete’de yayımlanan Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Konseyi Yönetmeliğine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yönergede belirtilen esaslar önlisans, lisans ve lisansüstü öğrencilerini kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu yönerge 20.09.2005 tarih ve 25942 sayılı Resmi Gazete’de yayımlanan Yükseköğretim Kurumları Öğrenci Konseyleri ve Yükseköğretim Kurumları Ulusal Öğrenci Konseyi Yönetmeliğine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m3",
+   "bolum": "İKİNCİ BÖLÜM - Seçim Kurulları",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Üniversite Seçim Kurulu",
+   "tam_metin": "(1) Üniversite Seçim Kurulu Rektör tarafından belirlenir.\n(2) Üniversite Seçim Kurulu Başkanı ilgili Rektör Yardımcısı veya Danışmanıdır.\n(3) Üniversite Seçim Kurulu, başkan dahil üç öğretim elemanından oluşur.\n(4) Üniversite Seçim Kurulunun görevi; öğrenci temsilci seçimlerinin yürütülmesini sağlamaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Seçim Kurulu Rektör tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversite Seçim Kurulu Başkanı ilgili Rektör Yardımcısı veya Danışmanıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversite Seçim Kurulu, başkan dahil üç öğretim elemanından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üniversite Seçim Kurulunun görevi; öğrenci temsilci seçimlerinin yürütülmesini sağlamaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m4",
+   "bolum": "İKİNCİ BÖLÜM - Seçim Kurulları",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Fakülte/Enstitü/YDYO/MYO Seçim Kurulu",
+   "tam_metin": "(1) Fakülte/Enstitü/Yabancı Diller Yüksekokulu (YDYO)/Meslek Yüksekokulu (MYO) Seçim Kurulu, ilgili Dekan/Müdür tarafından belirlenir.\n(2) Fakülte/Enstitü/YDYO/MYO Seçim Kurulu Başkanı;\na) Fakülte Seçim Kurulu Başkanı Dekan Yardımcısı veya Danışmanı\nb) Enstitü Seçim Kurulu Başkanı Enstitü Müdür Yardımcısı,\nc) YDYO Seçim Kurulu Başkanı Temel İngilizce Bölüm Başkanı veya Yardımcısı,\nç) MYO Seçim Kurulu Başkanı Müdür Yardımcısıdır.\n(3) Fakülte/Enstitü/YDYO/MYO Seçim Kurulu, başkan dahil 3 öğretim elemanından oluşur.\n(4) Fakülte/Enstitü/YDYO/MYO Seçim Kurulunun görevleri aşağıda belirtilmiştir.\na) Öğrenci temsilci seçimlerinin bu yönerge esaslarına göre gerçekleşmesi için gerekli tedbirleri almak,\nb) Seçim sonuçlarını tutanakla Üniversite Seçim Kuruluna bildirmek,\nc) Bölüm/Enstitü Ana Bilim Dalı (EABD) ve Fakülte/Enstitü/YDYO/MYO seçimlerine yapılacak itirazları inceleyip karara bağlamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülte/Enstitü/Yabancı Diller Yüksekokulu (YDYO)/Meslek Yüksekokulu (MYO) Seçim Kurulu, ilgili Dekan/Müdür tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fakülte/Enstitü/YDYO/MYO Seçim Kurulu Başkanı;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Fakülte Seçim Kurulu Başkanı Dekan Yardımcısı veya Danışmanı"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Enstitü Seçim Kurulu Başkanı Enstitü Müdür Yardımcısı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "YDYO Seçim Kurulu Başkanı Temel İngilizce Bölüm Başkanı veya Yardımcısı,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "MYO Seçim Kurulu Başkanı Müdür Yardımcısıdır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Fakülte/Enstitü/YDYO/MYO Seçim Kurulu, başkan dahil 3 öğretim elemanından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Fakülte/Enstitü/YDYO/MYO Seçim Kurulunun görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci temsilci seçimlerinin bu yönerge esaslarına göre gerçekleşmesi için gerekli tedbirleri almak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Seçim sonuçlarını tutanakla Üniversite Seçim Kuruluna bildirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bölüm/Enstitü Ana Bilim Dalı (EABD) ve Fakülte/Enstitü/YDYO/MYO seçimlerine yapılacak itirazları inceleyip karara bağlamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Seçim Kurulları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bölüm/EABD Seçim Kurulu",
+   "tam_metin": "(1) Bölüm/EABD Seçim Kurulu, ilgili Bölüm/EABD Başkanı tarafından belirlenir.\n(2) Bölüm/EABD Seçim Kurulu Başkanı, Bölüm/EABD Başkan Yardımcısıdır.\n(3) Bölüm/EABD Seçim Kurulu, başkan dahil 3 öğretim elemanı ve seçimlerde aday olmayan 2 öğrenciden oluşur.\n(4) Bölüm/EABD Seçim Kurulunun görevleri aşağıda belirtilmiştir.\na) Seçmen listelerini hazırlayıp duyurmak,\nb) Öğrenci temsilci adaylarının başvurularını almak ve adaylığa uygun olup olmadıklarını inceleyerek uygun adayları duyurmak,\nc) Oy pusulalarının bastırılmasını ve mühürlenmesini sağlamak,\nç) Sandık Kurullarını tespit etmek ve görevlendirmek,\nd) Oy sandıklarının yerlerinin belirlenerek duyurulmasını ve seçim gününde yerleştirilmesini sağlamak,\ne) Öğrenci temsilci seçimlerini bu yönerge esaslarına göre düzenlemek\nf) Bölüm/EABD seçim sonuçlarını ilgili Fakülte Dekanlığına/Enstitü Müdürlüğüne/Yüksekokul Müdürlüğüne tutanakla bildirmek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bölüm/EABD Seçim Kurulu, ilgili Bölüm/EABD Başkanı tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bölüm/EABD Seçim Kurulu Başkanı, Bölüm/EABD Başkan Yardımcısıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bölüm/EABD Seçim Kurulu, başkan dahil 3 öğretim elemanı ve seçimlerde aday olmayan 2 öğrenciden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bölüm/EABD Seçim Kurulunun görevleri aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Seçmen listelerini hazırlayıp duyurmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci temsilci adaylarının başvurularını almak ve adaylığa uygun olup olmadıklarını inceleyerek uygun adayları duyurmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Oy pusulalarının bastırılmasını ve mühürlenmesini sağlamak,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Sandık Kurullarını tespit etmek ve görevlendirmek,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Oy sandıklarının yerlerinin belirlenerek duyurulmasını ve seçim gününde yerleştirilmesini sağlamak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci temsilci seçimlerini bu yönerge esaslarına göre düzenlemek"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Bölüm/EABD seçim sonuçlarını ilgili Fakülte Dekanlığına/Enstitü Müdürlüğüne/Yüksekokul Müdürlüğüne tutanakla bildirmek."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Seçim Kurulları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Sandık Kurulu",
+   "tam_metin": "(1) İlgili seçim kurulu tarafından bölüm öğretim elemanları arasından belirlenir.\n(2) Sandık Kurulu seçimlerin yürütülmesinden, oyların sayılmasından ve sonucun bir tutanakla seçimin yapıldığı tarihte ilgili seçim kuruluna iletilmesinden sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili seçim kurulu tarafından bölüm öğretim elemanları arasından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sandık Kurulu seçimlerin yürütülmesinden, oyların sayılmasından ve sonucun bir tutanakla seçimin yapıldığı tarihte ilgili seçim kuruluna iletilmesinden sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Seçim takvimi",
+   "tam_metin": "(1) Seçim takvimi Rektörlük tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Seçim takvimi Rektörlük tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Adaylık koşulları",
+   "tam_metin": "(1) Öğrenci Temsilcisi adaylarında aşağıdaki koşullar aranır:\na) Öğrenci temsilcisi adayı olduğu akademik birimin (Bölüm/EABD/YDYO/MYO) kayıtlı öğrencisi olması,\nb) Seçimin yapıldığı yarıyılda dönem izni almamış olması,\nc) Siyasi parti organlarında üye veya görevli olmaması,\nç) Üniversiteden uzaklaştırma cezası almamış olması,\nd) Bir önceki yarıyıl sonunda genel not ortalamasının ve dönem not ortalamasının en az 2.00 olması,\ne) İlgili yönetmeliklerde tanımlanan program süresi içinde olması,\n(2) Çift ana dal program öğrencileri ancak ana dal bölümlerinde aday olabilirler ve ana dal bölümlerinde oy kullanabilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci Temsilcisi adaylarında aşağıdaki koşullar aranır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenci temsilcisi adayı olduğu akademik birimin (Bölüm/EABD/YDYO/MYO) kayıtlı öğrencisi olması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Seçimin yapıldığı yarıyılda dönem izni almamış olması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Siyasi parti organlarında üye veya görevli olmaması,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversiteden uzaklaştırma cezası almamış olması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bir önceki yarıyıl sonunda genel not ortalamasının ve dönem not ortalamasının en az 2.00 olması,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İlgili yönetmeliklerde tanımlanan program süresi içinde olması,"
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çift ana dal program öğrencileri ancak ana dal bölümlerinde aday olabilirler ve ana dal bölümlerinde oy kullanabilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Adaylık başvuruları",
+   "tam_metin": "(1) Adaylık başvuruları Bölüm/EABD/YDYO/MYO Seçim Kuruluna seçim tarihinden bir hafta öncesine kadar yapılır.\n(2) Temsilci adaylarının adları seçimlerden önce en az üç gün boyunca otk.metu.edu.tr internet adresinde duyurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Adaylık başvuruları Bölüm/EABD/YDYO/MYO Seçim Kuruluna seçim tarihinden bir hafta öncesine kadar yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Temsilci adaylarının adları seçimlerden önce en az üç gün boyunca otk.metu.edu.tr internet adresinde duyurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Tanıtım ve propaganda",
+   "tam_metin": "(1) Seçimle ilgili tanıtım ve propaganda mahiyetindeki her türlü ilan ve afişler, Üniversite Seçim Kurulunca ilan edilen süre boyunca, ilgili akademik birimlerde akademik birim yöneticisinin, diğer yerlerde Genel Sekreterliğin belirlediği yerlere asılabilir ve seçimden önceki gün saat 16:00’da kaldırılır.\n(2) Adayların tanıtım etkinlikleri bu süre içinde ilgili akademik birimlerin akademik birim yöneticisinin uygun göreceği mekan ve saatlerde düzenlenebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Seçimle ilgili tanıtım ve propaganda mahiyetindeki her türlü ilan ve afişler, Üniversite Seçim Kurulunca ilan edilen süre boyunca, ilgili akademik birimlerde akademik birim yöneticisinin, diğer yerlerde Genel Sekreterliğin belirlediği yerlere asılabilir ve seçimden önceki gün saat 16:00’da kaldırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Adayların tanıtım etkinlikleri bu süre içinde ilgili akademik birimlerin akademik birim yöneticisinin uygun göreceği mekan ve saatlerde düzenlenebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Seçim usul ve esasları",
+   "tam_metin": "(1) Öğrenci temsilcisi adayı olduğu akademik birimin (Bölüm/EABD/YDYO/MYO) kayıtlı öğrencileri tarafından gizli oy, açık sayım esasına göre seçilir.\n(2) Bölüm/EABD/YDYO/MYO Öğrenci Temsilcisi seçimlerinin geçerli olabilmesi için ilgili akademik birimin kayıtlı öğrencilerinin birinci turda en az %60’ının, ikinci turda ise en az %50’sinin seçime katılmış olması gerekir. İlk iki turda bu koşulun sağlanmaması durumunda seçim yapılamaz ise üçüncü turda katılım şartı aranmaz.\n(3) Seçilebilmek için, her turda, seçimde oy kullanan öğrencilerin salt çoğunluğunun oyunun alınması zorunludur.\n(4) İlk turda sonuç alınamaması durumunda seçimler, birinci turda en çok oy alan iki adayın katılımı ile en geç dört gün içinde tekrar edilir.\n(5) İkinci turda da sonuç alınamaması durumunda, seçimler ikinci tur seçimlerinden sonraki dört gün içinde tekrar edilir.\n(6) Üçüncü turda da sonuç alınamaması durumunda, ilgili akademik birim Öğrenci Temsilcisi seçmeme kararı almış kabul edilir.\n(7) Oylamalarda eşitlik durumunda, seçimler en geç ertesi gün içinde tekrar edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci temsilcisi adayı olduğu akademik birimin (Bölüm/EABD/YDYO/MYO) kayıtlı öğrencileri tarafından gizli oy, açık sayım esasına göre seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bölüm/EABD/YDYO/MYO Öğrenci Temsilcisi seçimlerinin geçerli olabilmesi için ilgili akademik birimin kayıtlı öğrencilerinin birinci turda en az %60’ının, ikinci turda ise en az %50’sinin seçime katılmış olması gerekir. İlk iki turda bu koşulun sağlanmaması durumunda seçim yapılamaz ise üçüncü turda katılım şartı aranmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Seçilebilmek için, her turda, seçimde oy kullanan öğrencilerin salt çoğunluğunun oyunun alınması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlk turda sonuç alınamaması durumunda seçimler, birinci turda en çok oy alan iki adayın katılımı ile en geç dört gün içinde tekrar edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İkinci turda da sonuç alınamaması durumunda, seçimler ikinci tur seçimlerinden sonraki dört gün içinde tekrar edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Üçüncü turda da sonuç alınamaması durumunda, ilgili akademik birim Öğrenci Temsilcisi seçmeme kararı almış kabul edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Oylamalarda eşitlik durumunda, seçimler en geç ertesi gün içinde tekrar edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Seçimler",
+   "tam_metin": "(1) Sandık Kurulu tarafından seçimin yapılacağı yere sandık, seçmen listeleri ve pusulaları seçim günü en geç saat 09:30'da getirilir.\n(2) Seçim sandığı açılarak içinin boş olduğu aday ve seçmenlere gösterilir.\n(3) Seçmenler oy pusulalarını öğrenci kimliğini göstererek Sandık Kurulundan alır ve gizli bir bölmede tercihini işaretledikten sonra oy pusulalarını kapalı olarak sandığa atar ve seçmen listesini imzalayarak seçim yerini terk eder.\n(4) Oy verme işlemi seçim günü saat 16:00'da tamamlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sandık Kurulu tarafından seçimin yapılacağı yere sandık, seçmen listeleri ve pusulaları seçim günü en geç saat 09:30'da getirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seçim sandığı açılarak içinin boş olduğu aday ve seçmenlere gösterilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Seçmenler oy pusulalarını öğrenci kimliğini göstererek Sandık Kurulundan alır ve gizli bir bölmede tercihini işaretledikten sonra oy pusulalarını kapalı olarak sandığa atar ve seçmen listesini imzalayarak seçim yerini terk eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Oy verme işlemi seçim günü saat 16:00'da tamamlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Oy sayımı ve sonuçların ilanı",
+   "tam_metin": "(1) Sayım işlemi seçim günü saat 16:00'da başlar ve kamuya açık olarak Sandık Kurulunca yapılır.\n(2) Seçim sonuçları, ilgili sandık kurulu tarafından ilgili seçim kuruluna bir tutanakla bildirilir.\n(3) Tutanakta seçime katılan öğrenci sayısı ve adayların aldıkları oy sayıları belirtilir.\n(4) Bölüm/EABD/YDYO/MYO Öğrenci Temsilcisi olmaya hak kazanan öğrencilerin isimleri otk.metu.edu.tr internet adresinde duyurulur.\n(5) Seçim sonuçları tutanakla Fakülte/Enstitü/YDYO/MYO Seçim Kuruluna bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sayım işlemi seçim günü saat 16:00'da başlar ve kamuya açık olarak Sandık Kurulunca yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seçim sonuçları, ilgili sandık kurulu tarafından ilgili seçim kuruluna bir tutanakla bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tutanakta seçime katılan öğrenci sayısı ve adayların aldıkları oy sayıları belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bölüm/EABD/YDYO/MYO Öğrenci Temsilcisi olmaya hak kazanan öğrencilerin isimleri otk.metu.edu.tr internet adresinde duyurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Seçim sonuçları tutanakla Fakülte/Enstitü/YDYO/MYO Seçim Kuruluna bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Seçim sonuçlarına itiraz",
+   "tam_metin": "(1) Seçimlerle ilgili her türlü itiraz, seçim sonuçlarının ilanını izleyen ilk iş günü içinde ilgili seçim kuruluna yapılır.\n(2) Seçim kurulu gerekli incelemeleri yaparak itirazları en geç iki gün içinde karara bağlar.\n(3) İlgili seçim kurulu seçimlerin yenilenmesi kararı alırsa, seçimler karar tarihinden itibaren en geç dört gün içinde yenilenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Seçimlerle ilgili her türlü itiraz, seçim sonuçlarının ilanını izleyen ilk iş günü içinde ilgili seçim kuruluna yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seçim kurulu gerekli incelemeleri yaparak itirazları en geç iki gün içinde karara bağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgili seçim kurulu seçimlerin yenilenmesi kararı alırsa, seçimler karar tarihinden itibaren en geç dört gün içinde yenilenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Temsilciliğin sona ermesi",
+   "tam_metin": "(1) Aşağıdaki durumlarda öğrenci temsilciliği sona erer.\na) Seçildikten sonra dönem izni alınması,\nb) Adaylık koşullarının (genel not ortalaması koşulu hariç) kaybedilmesi,\nc) Kendi isteği ile temsilcilik görevinden ayrılması.\n(2) Herhangi bir öğrenci temsilcisinin öğrenci temsilciliğinin sona ermesi halinde, aynı seçim esaslarına göre, ilgili kurullarda bir ay içinde seçim yapılır. Yeni seçilen kişi, yerine seçildiği kişinin süresini tamamlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıdaki durumlarda öğrenci temsilciliği sona erer.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Seçildikten sonra dönem izni alınması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Adaylık koşullarının (genel not ortalaması koşulu hariç) kaybedilmesi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Kendi isteği ile temsilcilik görevinden ayrılması."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Herhangi bir öğrenci temsilcisinin öğrenci temsilciliğinin sona ermesi halinde, aynı seçim esaslarına göre, ilgili kurullarda bir ay içinde seçim yapılır. Yeni seçilen kişi, yerine seçildiği kişinin süresini tamamlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Seçim Süreci",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Üst kurul seçimleri",
+   "tam_metin": "(1) YDYO Öğrenci Temsilcisi seçilen öğrenciler, öğrenci kurulu üyesi olma dışında, ayrıca Temel İngilizce Bölüm Başkanının düzenlediği bir toplantıda bir araya gelerek kendi aralarından iki temsilci seçerler. Temel İngilizce Bölüm Başkanı, bu temsilcileri, öğrencilerle ilgili konuların görüşüldüğü Bölüm Kuruluna oy hakkı olmaksızın katılmaları için davet edebilir.\n(2) Fakülte/Enstitü/MYO ve Üniversite Öğrenci Temsilcileri Konseyi Yönetim Kurulu seçimleri tek oturumda çok turlu olarak yapılır. Bir adayın seçilebilmesi için ilgili kurulun salt çoğunluğunun oyunu alması gerekir. Bu koşul ilk iki tur sonucunda sağlanamazsa, en az oy alan aday çekilir ve seçim tekrar edilir. İki aday kaldığında, fazla oy alan aday oy sayısına bakılmaksızın seçilmiş sayılır.\n(3) Her düzeyde seçilen temsilciler en geç dört gün içinde, ilgili seçim kurulu başkanının daveti üzerine ve başkanlığında toplanarak bir üst kurula katılacak temsilciyi ve yardımcısını seçerler. İlgili seçim kurulu başkanı, sonucu üst kurula bildirir ve sonuçlar otk.metu.edu.tr internet adresinde duyurulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YDYO Öğrenci Temsilcisi seçilen öğrenciler, öğrenci kurulu üyesi olma dışında, ayrıca Temel İngilizce Bölüm Başkanının düzenlediği bir toplantıda bir araya gelerek kendi aralarından iki temsilci seçerler. Temel İngilizce Bölüm Başkanı, bu temsilcileri, öğrencilerle ilgili konuların görüşüldüğü Bölüm Kuruluna oy hakkı olmaksızın katılmaları için davet edebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fakülte/Enstitü/MYO ve Üniversite Öğrenci Temsilcileri Konseyi Yönetim Kurulu seçimleri tek oturumda çok turlu olarak yapılır. Bir adayın seçilebilmesi için ilgili kurulun salt çoğunluğunun oyunu alması gerekir. Bu koşul ilk iki tur sonucunda sağlanamazsa, en az oy alan aday çekilir ve seçim tekrar edilir. İki aday kaldığında, fazla oy alan aday oy sayısına bakılmaksızın seçilmiş sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Her düzeyde seçilen temsilciler en geç dört gün içinde, ilgili seçim kurulu başkanının daveti üzerine ve başkanlığında toplanarak bir üst kurula katılacak temsilciyi ve yardımcısını seçerler. İlgili seçim kurulu başkanı, sonucu üst kurula bildirir ve sonuçlar otk.metu.edu.tr internet adresinde duyurulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m17",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Görev süresi",
+   "tam_metin": "(1) Öğrenci temsilcilerinin ve kurulların görev süreleri seçim sonuçlarının ilanı ile başlar ve ilgili görev tanımına göre iki yıl sonraki seçim sonuçlarının ilanı ile sona erer. YDYO temsilcileri için bu süre bir yıldır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenci temsilcilerinin ve kurulların görev süreleri seçim sonuçlarının ilanı ile başlar ve ilgili görev tanımına göre iki yıl sonraki seçim sonuçlarının ilanı ile sona erer. YDYO temsilcileri için bu süre bir yıldır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m18",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 18",
+   "madde_basligi": "YDYO Öğrenci Kurulu",
+   "tam_metin": "(1) YDYO Öğrenci Kurulu, YDYO öğrencileri içinden seçilen öğrenci temsilcilerinin oluşturduğu bir kuruldur.\n(2) YDYO Öğrenci Kurulu, her yıl ilk toplantıda kendi aralarından seçime katılanların salt çoğunluğuyla bir yıl süre ile görev yapmak üzere YDYO Öğrenci Kurulu Başkanını (YDYO Öğrenci Temsilcisi) ve Başkan Yardımcısını seçer.\n(3) YDYO Öğrenci Kurulu seçim sonucunu YDYO Müdürlüğüne yazılı olarak bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YDYO Öğrenci Kurulu, YDYO öğrencileri içinden seçilen öğrenci temsilcilerinin oluşturduğu bir kuruldur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "YDYO Öğrenci Kurulu, her yıl ilk toplantıda kendi aralarından seçime katılanların salt çoğunluğuyla bir yıl süre ile görev yapmak üzere YDYO Öğrenci Kurulu Başkanını (YDYO Öğrenci Temsilcisi) ve Başkan Yardımcısını seçer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "YDYO Öğrenci Kurulu seçim sonucunu YDYO Müdürlüğüne yazılı olarak bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m19",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Fakülte/Enstitü Öğrenci Kurulu",
+   "tam_metin": "(1) Fakülte/Enstitü Öğrenci Kurulu, ilgili fakültenin/enstitünün bölüm/EABD öğrenci temsilcilerinin oluşturduğu bir kuruldur.\n(2) Fakülte/Enstitü Öğrenci Kurulu (üyelikleri devam edenler hariç olmak üzere), ilgili akademik yılın ilk toplantısında kendi aralarından seçime katılanların salt çoğunluğuyla bir defaya mahsus olmak üzere;\na) Fakülte/Enstitü Öğrenci Kurulu Başkanını (Fakülte/Enstitü Öğrenci Temsilcisi),\nb) Fakülte/Enstitü Öğrenci Kurulu Başkan Yardımcısını seçer.\n(3) Fakülte/Enstitü Öğrenci Kurulu seçim sonuçları ilgili seçim kurulu tarafından Üniversite Seçim Kuruluna yazılı olarak bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Fakülte/Enstitü Öğrenci Kurulu, ilgili fakültenin/enstitünün bölüm/EABD öğrenci temsilcilerinin oluşturduğu bir kuruldur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fakülte/Enstitü Öğrenci Kurulu (üyelikleri devam edenler hariç olmak üzere), ilgili akademik yılın ilk toplantısında kendi aralarından seçime katılanların salt çoğunluğuyla bir defaya mahsus olmak üzere;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Fakülte/Enstitü Öğrenci Kurulu Başkanını (Fakülte/Enstitü Öğrenci Temsilcisi),"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Fakülte/Enstitü Öğrenci Kurulu Başkan Yardımcısını seçer."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Fakülte/Enstitü Öğrenci Kurulu seçim sonuçları ilgili seçim kurulu tarafından Üniversite Seçim Kuruluna yazılı olarak bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m20",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Öğrenci Kurulunun görev ve sorumlulukları",
+   "tam_metin": "(1) Her düzeydeki öğrenci kurulu görev ve sorumlulukları aşağıda belirtilmiştir.\na) Öğrencilerle ilgili faaliyetlerde ilgili birimin öğrencilerini temsil etmek,\nb) Öğrencilerle ilgili konularda çalışma grupları oluşturmak, inceleme, araştırma yapmak ve öneriler geliştirmek,\nc) Öğrencilerin sorunlarını, görüş ve düşüncelerini ilgili birim yönetici ve/veya yönetim organlarına iletmek,\nç) Çalışma ve faaliyetlerini Öğrenci Temsilcileri Konseyi (ÖTK) ve Rektörlük ile koordineli olarak ve gerektiğinde onayını alarak yürürlükteki mevzuata uygun olarak yürütmek.\n(2) ÖTK, görev süresinin sonunda kendi görev dönemi içerisinde gerçekleştirilen ve takip eden öğrenci temsilciliği dönemi için yapılması tavsiye edilen faaliyetleri içeren bir rapor hazırlar. Raporu bir sonraki dönemde görev yapacak olan ÖTK’ya iletilmek üzere ve iki nüsha halinde Rektörlüğe sunar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Her düzeydeki öğrenci kurulu görev ve sorumlulukları aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencilerle ilgili faaliyetlerde ilgili birimin öğrencilerini temsil etmek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencilerle ilgili konularda çalışma grupları oluşturmak, inceleme, araştırma yapmak ve öneriler geliştirmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencilerin sorunlarını, görüş ve düşüncelerini ilgili birim yönetici ve/veya yönetim organlarına iletmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Çalışma ve faaliyetlerini Öğrenci Temsilcileri Konseyi (ÖTK) ve Rektörlük ile koordineli olarak ve gerektiğinde onayını alarak yürürlükteki mevzuata uygun olarak yürütmek."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ÖTK, görev süresinin sonunda kendi görev dönemi içerisinde gerçekleştirilen ve takip eden öğrenci temsilciliği dönemi için yapılması tavsiye edilen faaliyetleri içeren bir rapor hazırlar. Raporu bir sonraki dönemde görev yapacak olan ÖTK’ya iletilmek üzere ve iki nüsha halinde Rektörlüğe sunar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m21",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Öğrenci Temsilci Kurulu Başkanı ve Başkan Yardımcısının görev ve sorumlulukları",
+   "tam_metin": "(1) Her düzeydeki öğrenci temsilci kurulu başkanı ve başkan yardımcısının görev ve sorumlulukları aşağıda belirtilmiştir.\na) İlgili öğrenci temsilci kurulu başkanı veya başkan yardımcısı ilgili öğrenci temsilci kurulunu, gerektiğinde toplantıya çağırır, toplantıyı yönetir ve kurul kararlarının gereklerini yerine getirir,\nb) Öğrencilerle ilgili konuların görüşüldüğü ilgili akademik kurula ilgili birim yöneticisinin daveti üzerine oy hakkı olmaksızın katılır; öğrencilerle ilgili konuların bitiminde toplantıdan ayrılır,\nc) Başkan yardımcısı, başkanın olmadığı durumlarda başkana vekalet eder,\nç) Öğrenci temsilci kurulu başkanı, ilgili üst kurulda kendi birimini temsil eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Her düzeydeki öğrenci temsilci kurulu başkanı ve başkan yardımcısının görev ve sorumlulukları aşağıda belirtilmiştir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgili öğrenci temsilci kurulu başkanı veya başkan yardımcısı ilgili öğrenci temsilci kurulunu, gerektiğinde toplantıya çağırır, toplantıyı yönetir ve kurul kararlarının gereklerini yerine getirir,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencilerle ilgili konuların görüşüldüğü ilgili akademik kurula ilgili birim yöneticisinin daveti üzerine oy hakkı olmaksızın katılır; öğrencilerle ilgili konuların bitiminde toplantıdan ayrılır,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Başkan yardımcısı, başkanın olmadığı durumlarda başkana vekalet eder,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Öğrenci temsilci kurulu başkanı, ilgili üst kurulda kendi birimini temsil eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m22",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 22",
+   "madde_basligi": "ÖTK Genel Kurulu",
+   "tam_metin": "(1) ÖTK Genel Kurulu, fakülte, enstitü ve YDYO öğrenci kurulu başkanları ile MYO öğrenci temsilcisinden oluşur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ÖTK Genel Kurulu, fakülte, enstitü ve YDYO öğrenci kurulu başkanları ile MYO öğrenci temsilcisinden oluşur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m23",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 23",
+   "madde_basligi": "ÖTK Yönetim Kurulu",
+   "tam_metin": "(1) ÖTK Yönetim Kurulu (üyelikleri devam edenler hariç olmak üzere) ÖTK Genel Kurulu tarafından, her yıl ilk toplantıda kendi aralarından seçime katılanların salt çoğunluğuyla bir defaya mahsus ve iki yıl süre ile görev yapmak üzere seçilir.\n(2) ÖTK Yönetim Kurulu aşağıdaki üyelerden oluşur.\na) ÖTK Başkanı,\nb) ÖTK Başkan Yardımcısı,\nc) ÖTK Genel Sekreteri,\nç) ÖTK Saymanı,\nd) ÖTK Halkla İlişkiler ve Bilişim Sorumlusu,\ne) ÖTK Dış İlişkiler Sorumlusu,\nf) ÖTK Çalışma Grupları Sorumlusu,\ng) ÖTK Eğitim Sorumlusu,\nğ) ÖTK Sağlık, Spor ve Kültür Sorumlusu.\n(3) ÖTK Genel Kurulunda bu görevleri üstlenmek üzere yeterli sayıda temsilci bulunmaması durumunda sadece Başkan, Genel Sekreter, Sayman, Eğitim Sorumlusu ile Sağlık, Spor ve Kültür Sorumlusu seçilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ÖTK Yönetim Kurulu (üyelikleri devam edenler hariç olmak üzere) ÖTK Genel Kurulu tarafından, her yıl ilk toplantıda kendi aralarından seçime katılanların salt çoğunluğuyla bir defaya mahsus ve iki yıl süre ile görev yapmak üzere seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "ÖTK Yönetim Kurulu aşağıdaki üyelerden oluşur.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "ÖTK Başkanı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "ÖTK Başkan Yardımcısı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "ÖTK Genel Sekreteri,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "ÖTK Saymanı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "ÖTK Halkla İlişkiler ve Bilişim Sorumlusu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "ÖTK Dış İlişkiler Sorumlusu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "ÖTK Çalışma Grupları Sorumlusu,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "ÖTK Eğitim Sorumlusu,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "ÖTK Sağlık, Spor ve Kültür Sorumlusu."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "ÖTK Genel Kurulunda bu görevleri üstlenmek üzere yeterli sayıda temsilci bulunmaması durumunda sadece Başkan, Genel Sekreter, Sayman, Eğitim Sorumlusu ile Sağlık, Spor ve Kültür Sorumlusu seçilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m24",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 24",
+   "madde_basligi": "ÖTK Denetleme Kurulu",
+   "tam_metin": "(1) ÖTK Denetleme Kurulu, bir başkan ve iki üyeden oluşan ve iki yıl için görev yapmak üzere ÖTK Genel Kurulu tarafından salt çoğunlukla seçilen bir kuruldur.\n(2) Denetleme Kurulu üyeleri, görev süresi bitmekte olan ve öğrenciliği en az bir yıl daha devam edecek olan ÖTK Yönetim Kurulu üyeleri arasından seçilir, yeterli Yönetim Kurulu üyesi olmaması durumunda, Genel Kurul üyeleri arasından seçilir.\n(3) Denetleme Kurulu, Yönetim Kurulunun ilgili mevzuata uygun çalışıp çalışmadığını denetler ve yaptığı çalışmalar hakkında Rektörlüğe ve ÖTK Genel Kurulunu bilgilendirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ÖTK Denetleme Kurulu, bir başkan ve iki üyeden oluşan ve iki yıl için görev yapmak üzere ÖTK Genel Kurulu tarafından salt çoğunlukla seçilen bir kuruldur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Denetleme Kurulu üyeleri, görev süresi bitmekte olan ve öğrenciliği en az bir yıl daha devam edecek olan ÖTK Yönetim Kurulu üyeleri arasından seçilir, yeterli Yönetim Kurulu üyesi olmaması durumunda, Genel Kurul üyeleri arasından seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Denetleme Kurulu, Yönetim Kurulunun ilgili mevzuata uygun çalışıp çalışmadığını denetler ve yaptığı çalışmalar hakkında Rektörlüğe ve ÖTK Genel Kurulunu bilgilendirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m25",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 25",
+   "madde_basligi": "ÖTK seçim sonuçları",
+   "tam_metin": "(1) Üniversite Seçim Kurulu, ÖTK seçim sonucunu Rektörlük Makamına yazılı olarak bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversite Seçim Kurulu, ÖTK seçim sonucunu Rektörlük Makamına yazılı olarak bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m26",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Toplantı ilkeleri",
+   "tam_metin": "(1) Her düzeydeki kurulun toplantı yeter sayısı üye tam sayısının salt çoğunluğudur.\n(2) Her düzeydeki kurul toplantı kararlarında, toplantıya katılanların salt çoğunluğunun oyu gerekir.\n(3) Her düzeydeki kurul toplantılarında tutanak tutularak alınan kararlar kayda geçirilir. Kararlar üyeler tarafından imzalanır. Tutanaklar ve hazırlanacak bütün raporlar üniversite kamuoyuna açıktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Her düzeydeki kurulun toplantı yeter sayısı üye tam sayısının salt çoğunluğudur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Her düzeydeki kurul toplantı kararlarında, toplantıya katılanların salt çoğunluğunun oyu gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Her düzeydeki kurul toplantılarında tutanak tutularak alınan kararlar kayda geçirilir. Kararlar üyeler tarafından imzalanır. Tutanaklar ve hazırlanacak bütün raporlar üniversite kamuoyuna açıktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m27",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Öğrenci Temsilcileri Konseyi Organları",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Bütçe",
+   "tam_metin": "(1) ÖTK’nın ihtiyaçları için gerekli bütçe Rektörlük tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ÖTK’nın ihtiyaçları için gerekli bütçe Rektörlük tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m28",
+   "bolum": "BEŞİNCİ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Kuzey Kıbrıs Kampusu",
+   "tam_metin": "(1) Bu Yönergenin Kuzey Kıbrıs Kampusunda uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin Kuzey Kıbrıs Kampusunda uygulanmasına ilişkin usul ve esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m29",
+   "bolum": "BEŞİNCİ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu yönerge ODTÜ Senatosu tarafından onaylandığı tarihte (01/09/2014) yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge ODTÜ Senatosu tarafından onaylandığı tarihte (01/09/2014) yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ogrenci_temsilcileri_konseyi_yonergesi_m30",
+   "bolum": "BEŞİNCİ BÖLÜM - Diğer Hükümler",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

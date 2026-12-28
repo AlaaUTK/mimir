@@ -1,0 +1,368 @@
+{
+ "mevzuat_id": "mevzuat:seyahat_yonergesi",
+ "ad": "OSTİM Teknik Üniversitesi Seyahat Yönergesi",
+ "kisa_ad": "Seyahat Yönergesi",
+ "madde_prefix": "seyahat_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "067 SEYAHAT YÖNERGESİ.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:seyahat_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönergenin amacı, yurt içine ve yurt dışına yapılacak seyahatler için ödenecek harcama bedelleri ve usullerini düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergenin amacı, yurt içine ve yurt dışına yapılacak seyahatler için ödenecek harcama bedelleri ve usullerini düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge, 11’inci madde ’de belirtilen harcırah grupları içinde yer alan tüm personeli kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, 11’inci madde ’de belirtilen harcırah grupları içinde yer alan tüm personeli kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönerge, OSTİM Teknik Üniversitesi Ana Yönetmeliğinin 18/7-e maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, OSTİM Teknik Üniversitesi Ana Yönetmeliğinin 18/7-e maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönergede geçen;\na) Üniversite: OSTİM Teknik Üniversitesini,\nb) Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanını,\nc) Rektör: OSTİM Teknik Üniversitesi Rektörünü,\nç) Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,\nd) Personel: Üniversitede sürekli veya geçici görevle çalışan akademik ve idari personelini,\ne) Öğrenci: Üniversitenin ön lisans ve lisans öğrencileri ile lisansüstü programlarda öğrenim gören öğrencilerini,\nf) Seyahat: İş seyahati ve akademik amaçlı seyahatleri,\ng) Bilimsel etkinlik: Bilim, meslek ve sanat ile ilgili olarak düzenlenen toplantı, sempozyum, kongre, konferans, seminer ve benzeri bilimsel toplantılar, çalışma grubu, araştırma gezisi, sergi vb. vs. faaliyetleri,\nğ) Katılımcı: Bu yönerge kapsamında görevlendirilen personel ve öğrencileri, Üniversite mensubu olmayıp, seminer, konferans vermek, sergi açmak, görüş bildirmek, çalışma gruplarında yer almak vb. yoluyla akademik veya teknik katkı sağlamak üzere Üniversiteye davet edilen veya Üniversite adına görevlendirilen kişiler ile Üniversitenin gerçekleştirdiği bilimsel, sosyal, kültürel faaliyetler kapsamında davet edilen diğer yükseköğretim kurumu öğrencileri ve öğretim elemanlarını,\nh) Eğitsel etkinlik: Her türlü eğitim, kurs, çalıştay ve benzeri etkinlikleri, ı) Proje bütçesi: Üniversitede yürütülmekte olan projelerin bütçelerini,\nı) Harcırah: Üniversite ile ilgili işler için yapılacak seyahatlerde personele ödenecek belirlenen günlük yevmiye ile konaklama ödemesini ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönergede geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Üniversite: OSTİM Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Mütevelli Heyet Başkanı: OSTİM Teknik Üniversitesi Mütevelli Heyet Başkanını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Rektör: OSTİM Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Genel Sekreter: OSTİM Teknik Üniversitesi Genel Sekreterini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Personel: Üniversitede sürekli veya geçici görevle çalışan akademik ve idari personelini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenci: Üniversitenin ön lisans ve lisans öğrencileri ile lisansüstü programlarda öğrenim gören öğrencilerini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Seyahat: İş seyahati ve akademik amaçlı seyahatleri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilimsel etkinlik: Bilim, meslek ve sanat ile ilgili olarak düzenlenen toplantı, sempozyum, kongre, konferans, seminer ve benzeri bilimsel toplantılar, çalışma grubu, araştırma gezisi, sergi vb. vs. faaliyetleri,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Katılımcı: Bu yönerge kapsamında görevlendirilen personel ve öğrencileri, Üniversite mensubu olmayıp, seminer, konferans vermek, sergi açmak, görüş bildirmek, çalışma gruplarında yer almak vb. yoluyla akademik veya teknik katkı sağlamak üzere Üniversiteye davet edilen veya Üniversite adına görevlendirilen kişiler ile Üniversitenin gerçekleştirdiği bilimsel, sosyal, kültürel faaliyetler kapsamında davet edilen diğer yükseköğretim kurumu öğrencileri ve öğretim elemanlarını,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Eğitsel etkinlik: Her türlü eğitim, kurs, çalıştay ve benzeri etkinlikleri, ı) Proje bütçesi: Üniversitede yürütülmekte olan projelerin bütçelerini,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Harcırah: Üniversite ile ilgili işler için yapılacak seyahatlerde personele ödenecek belirlenen günlük yevmiye ile konaklama ödemesini ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Seyahat Esasları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Seyahat izni",
+   "tam_metin": "(1) Tüm seyahat izinlerinin, yurt içi seyahatlerde en az beş iş günü, yurt dışı seyahatlerde ise en az on iş günü öncesinden alınması esastır. Harcıraha tabi seyahatlerde son onay makamı, Mütevelli Heyet Başkanı veya verilen yetkiye binaen Rektörlük Makamıdır. Gerekli onay işlemi tamamlanmadan personel seyahate çıkamaz, çıksa dahi ödeme yapılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tüm seyahat izinlerinin, yurt içi seyahatlerde en az beş iş günü, yurt dışı seyahatlerde ise en az on iş günü öncesinden alınması esastır. Harcıraha tabi seyahatlerde son onay makamı, Mütevelli Heyet Başkanı veya verilen yetkiye binaen Rektörlük Makamıdır. Gerekli onay işlemi tamamlanmadan personel seyahate çıkamaz, çıksa dahi ödeme yapılmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Seyahat Esasları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Akademik amaçlı seyahat",
+   "tam_metin": "(1) Bilimsel ve eğitsel etkinliklere katılım amaçlı seyahatlerde, seyahat için uygulanacak harcırah usulü (tam, yarım veya harcırahsız), Genel Sekreterliğin teklifi üzerine Rektörlük Makamı tarafından belirlenir. Bu seyahatler için ödenecek toplam harcırah (katılım ücreti hariç), gruplar için belirlenen bedelleri aşamaz.\n(2) Harcıraha tabi bilimsel ve eğitsel etkinliklere kayıt/katılım ücretleri -Rektörlük Makamınca uygun görülmesi halinde- Üniversite tarafından ayrıca ödenir.\n(3) Ön Lisans, Lisans ve Yüksek Lisans öğrencilerinin akademik, bilimsel etkinlikler ve fuarlara katılımları öğrencilerin kayıtlı oldukları bölüm/programın bağlı bulunduğu dekanlığın/müdürlüğün veya öğrenci topluluğunun danışman akademisyeninin seyahat harcamalarını içeren detaylı teklifi ve Rektörlük makamının onay vermesi halinde Üniversite tarafından karşılanır. Öğrencilerin ulaşım, konaklama ve yemek ücretleri, iş bu yönergede yer alan kurallar ve sınırlar dahilinde öğrencinin seyahat sonrasında belge (fiş fatura) ibrazı üzerine ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel ve eğitsel etkinliklere katılım amaçlı seyahatlerde, seyahat için uygulanacak harcırah usulü (tam, yarım veya harcırahsız), Genel Sekreterliğin teklifi üzerine Rektörlük Makamı tarafından belirlenir. Bu seyahatler için ödenecek toplam harcırah (katılım ücreti hariç), gruplar için belirlenen bedelleri aşamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Harcıraha tabi bilimsel ve eğitsel etkinliklere kayıt/katılım ücretleri -Rektörlük Makamınca uygun görülmesi halinde- Üniversite tarafından ayrıca ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ön Lisans, Lisans ve Yüksek Lisans öğrencilerinin akademik, bilimsel etkinlikler ve fuarlara katılımları öğrencilerin kayıtlı oldukları bölüm/programın bağlı bulunduğu dekanlığın/müdürlüğün veya öğrenci topluluğunun danışman akademisyeninin seyahat harcamalarını içeren detaylı teklifi ve Rektörlük makamının onay vermesi halinde Üniversite tarafından karşılanır. Öğrencilerin ulaşım, konaklama ve yemek ücretleri, iş bu yönergede yer alan kurallar ve sınırlar dahilinde öğrencinin seyahat sonrasında belge (fiş fatura) ibrazı üzerine ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Seyahat Esasları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Seyahatle ilgili ödemeler ve limitleri",
+   "tam_metin": "(1) Harcırah esas olarak görev öncesinde verilir. Harcırahın önceden verilemeyeceği durumlarda görev sonunda ödeme yapılır.\n(2) Seyahat günlük yevmiye ve konaklama bedelleri, gerektiğinde, her eğitim öğretim yılı başında eylül ayında Rektörlük Makamının teklifi üzerine Mütevelli Heyet tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Harcırah esas olarak görev öncesinde verilir. Harcırahın önceden verilemeyeceği durumlarda görev sonunda ödeme yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seyahat günlük yevmiye ve konaklama bedelleri, gerektiğinde, her eğitim öğretim yılı başında eylül ayında Rektörlük Makamının teklifi üzerine Mütevelli Heyet tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Seyahat Esasları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Seyahat araçları",
+   "tam_metin": "(1) Seyahat edilecek araç, işin gereği ve aciliyeti göz önüne alınarak, bir üst amirin teklifi ile Rektörlük Makamı tarafından saptanır.\n(2) Prensip olarak yurt içi seyahatlerde kara/demir yolu kullanılır. Acil hallerde (veya gerekli görülen durumlarda) Rektörlük Makamı onayı ile uçakla seyahat yapılabilir. Seyahat edecek kişi isterse istediği araç ile seyahat edebilir ancak kendisine seyahatten önce belirlenen kara/demiryolu seyahat ücreti kadar ücret ödenir.\n(3) Gerekli görülen durumlarda seyahat için Üniversite araçlarının tahsisi Genel Sekreterliğin uygun görüşü ile Rektörlük Makamı onayına tabidir. Üniversite araçları sadece şoför kadrosundaki personel tarafından kullanılır.\n(4) Zorunlu hallerde Rektörlük tarafından onaylan özel araçlarla seyahat haricinde, özel araçla yapılan seyahatlerde tüm sorumluluk seyahat eden personele ait olup bunun için ayrıca yol ücreti (uçak, tren, otobüs vb. karşılığı ücret) ödenmez. Rektörlük tarafından izin verilmesi ve özel aracın seyahat edecek üniversite personeline veya birinci derece yakınına ait olması şartıyla, kilometre başına dizel araçlar için 0,35 krş/km, benzinli araçlar için 0,50 krş/km ödeme yapılır. Aynı yere birden fazla kişi gidecekse tek kişi için ulaşım ücreti ödenecek.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Seyahat edilecek araç, işin gereği ve aciliyeti göz önüne alınarak, bir üst amirin teklifi ile Rektörlük Makamı tarafından saptanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Prensip olarak yurt içi seyahatlerde kara/demir yolu kullanılır. Acil hallerde (veya gerekli görülen durumlarda) Rektörlük Makamı onayı ile uçakla seyahat yapılabilir. Seyahat edecek kişi isterse istediği araç ile seyahat edebilir ancak kendisine seyahatten önce belirlenen kara/demiryolu seyahat ücreti kadar ücret ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Gerekli görülen durumlarda seyahat için Üniversite araçlarının tahsisi Genel Sekreterliğin uygun görüşü ile Rektörlük Makamı onayına tabidir. Üniversite araçları sadece şoför kadrosundaki personel tarafından kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Zorunlu hallerde Rektörlük tarafından onaylan özel araçlarla seyahat haricinde, özel araçla yapılan seyahatlerde tüm sorumluluk seyahat eden personele ait olup bunun için ayrıca yol ücreti (uçak, tren, otobüs vb. karşılığı ücret) ödenmez. Rektörlük tarafından izin verilmesi ve özel aracın seyahat edecek üniversite personeline veya birinci derece yakınına ait olması şartıyla, kilometre başına dizel araçlar için 0,35 krş/km, benzinli araçlar için 0,50 krş/km ödeme yapılır. Aynı yere birden fazla kişi gidecekse tek kişi için ulaşım ücreti ödenecek.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Seyahat Esasları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Seyahat süresinde gün hesabı",
+   "tam_metin": "(1) Yevmiye tahakkukunda süre, personelin beyanı esas alınarak, gidiş ve dönüş tarihlerine göre hesaplanır. Gereken durumlarda, personelden seyahat tarihlerine esas olacak ulaşım vasıtası belgelerini sunması istenebilir. Her hâlükârda, hesaba konu olan süre görevlendirme yapılan toplantı gün sayısından fazla olamaz. İstisnai olarak, personelin bir gün öncesinden gitmesi veya bir gün sonrası gelmesinin daha ekonomik olacağı durumlarında personelin konaklama ücreti ödenir ücreti ödenir.\n(2) Seyahatin, seyahat esnasında zorunlu haller nedeniyle uzatılması ancak Rektörlük Makamı'ndan (veya Rektörlük Makamı'nca verilecek yetki bağlamında Genel Sekreterlik'ten) sözlü veya elektronik olarak uygunluk alınması kaydıyla mümkündür. Bu durumda, seyahat sonunda yazılı ek onay alınır. Sözlü uygunluk alınmayan uzatma için ek ödeme yapılmaz.\n(3) Seyahatin, seyahat için alınan Onay'da belirtilen süreden kısa sürmesi halinde, peşin olarak fazla alınan harcırah en fazla 5 işgünü içinde Üniversite hesabına iade edilir. Seyahat öncesinde harcırah alınmadı ise, gerçekleşen seyahat süresine uygun harcırah ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yevmiye tahakkukunda süre, personelin beyanı esas alınarak, gidiş ve dönüş tarihlerine göre hesaplanır. Gereken durumlarda, personelden seyahat tarihlerine esas olacak ulaşım vasıtası belgelerini sunması istenebilir. Her hâlükârda, hesaba konu olan süre görevlendirme yapılan toplantı gün sayısından fazla olamaz. İstisnai olarak, personelin bir gün öncesinden gitmesi veya bir gün sonrası gelmesinin daha ekonomik olacağı durumlarında personelin konaklama ücreti ödenir ücreti ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seyahatin, seyahat esnasında zorunlu haller nedeniyle uzatılması ancak Rektörlük Makamı'ndan (veya Rektörlük Makamı'nca verilecek yetki bağlamında Genel Sekreterlik'ten) sözlü veya elektronik olarak uygunluk alınması kaydıyla mümkündür. Bu durumda, seyahat sonunda yazılı ek onay alınır. Sözlü uygunluk alınmayan uzatma için ek ödeme yapılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Seyahatin, seyahat için alınan Onay'da belirtilen süreden kısa sürmesi halinde, peşin olarak fazla alınan harcırah en fazla 5 işgünü içinde Üniversite hesabına iade edilir. Seyahat öncesinde harcırah alınmadı ise, gerçekleşen seyahat süresine uygun harcırah ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m10",
+   "bolum": "İKİNCİ BÖLÜM - Seyahat Esasları",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Üniversite Dışı Destekli Seyahatler",
+   "tam_metin": "(1) ERASMUS, TUBİTAK, proje vb. faaliyetler kapsamındaki seyahatlerde ilgili kurum/kuruluşlar tarafından harcırah (yol ücreti dahil) ödenmesi durumunda, harcırah tutarı Üniversitece belirlenen bedelden az dahi olsa Üniversite tarafından herhangi bir ek ödeme yapılmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ERASMUS, TUBİTAK, proje vb. faaliyetler kapsamındaki seyahatlerde ilgili kurum/kuruluşlar tarafından harcırah (yol ücreti dahil) ödenmesi durumunda, harcırah tutarı Üniversitece belirlenen bedelden az dahi olsa Üniversite tarafından herhangi bir ek ödeme yapılmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Harcırah Grupları ve Uygulama",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Harcırah grupları",
+   "tam_metin": "(1) Bu yönergenin uygulanması bakımından Üniversite personeli Ek-1 tabloda belirtilen şekilde ayrılır. Mütevelli Heyet Başkan ve Üyelerinin Mütevelli Heyet toplantıları için yapacakları seyahatler bu Yönerge kapsamı dışındadır.\n(2) Birden fazla kişinin aynı iş seyahatine çıkması halinde gruptaki kişiler için kendi harcırah gruplarında belirlenen bedeller uygulanır.\n(3) Bahsekonu tabloda belirtilen harcırah bedelleri günlük olarak belirlenmiş olup bu bedeller dışında herhangi bir ek ücret ödenmez.\n(4) Yol ücreti (Uçak, Tren, Otobüs Bileti) belgelenmesi kaydıyla Madde 8(2) uyarınca ayrıca ödenir. Şehir içi ulaşım için esas olan toplu taşıma kullanımıdır. Şehir içi ulaşımlarda (havaalanına/tren-otobüs garına ulaşım, şehir içi ulaşım, vb.) belgelenmesi kaydıyla, belediye tarafından belirlenen ulaşım bedeli (belko air ve EGO otobüs/metro ücreti) ödenir. Toplu taşımanın olmadığı veya saat itibari ile toplu taşıma kullanmanın mümkün olmadığı durumlarda, belgelenmek kaydıyla taksi ücreti ödenir. Bu özel durumda ödenen taksi ücreti günlük yevmiye tutarının yarısından daha fazla olamaz. Evden alana/terminale veya alandan toplantı alanına seyahat başına 100 TL ödenir.\n(5) Rektörün yapacağı seyahatlerde, kendisine eşlik edecek Özel Kalem Müdürü ve Makam Şoförü için konaklama ücreti limiti yükseltilebilir. Ancak ödeme belge ibrazına göre, bu rakam geçilmeyecek şekilde, gerçek ödeme esas alınarak yapılır. Belge ibraz edilmeyen durumlarda, tabi olunan grup esas bedeli ödenir.\n(6) Harcıraha tabi yurtdışı seyahatleri için fiilen yapılan vize ve vizeyle ilgili diğer masraflar ile yurt dışı çıkış harç pulu masrafları, Üniversitece ödenir.\n(7) Seyahatlerde; uçak/tren biletleri ekonomik mevki bilet alınır. Mütevelli Heyet Başkan ve Üyeleri ile Rektöre, talep etmeleri halinde 1.Sınıf (business) bilet alınabilir.\n(8) Uçak biletlerinin Üniversite tarafından temin edilmesi esastır.\n(9) Seyahat kapsamında gidilen görev yerinde araç kiralanması gerektiren durumlar için seyahat öncesinde Rektörlük Makamı Onayı alınması gereklidir.\n(10) İşle ilgili olarak bir kolinin götürülmesi veya getirilmesi dışında fazla bagaj bedeli ödenmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin uygulanması bakımından Üniversite personeli Ek-1 tabloda belirtilen şekilde ayrılır. Mütevelli Heyet Başkan ve Üyelerinin Mütevelli Heyet toplantıları için yapacakları seyahatler bu Yönerge kapsamı dışındadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Birden fazla kişinin aynı iş seyahatine çıkması halinde gruptaki kişiler için kendi harcırah gruplarında belirlenen bedeller uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bahsekonu tabloda belirtilen harcırah bedelleri günlük olarak belirlenmiş olup bu bedeller dışında herhangi bir ek ücret ödenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yol ücreti (Uçak, Tren, Otobüs Bileti) belgelenmesi kaydıyla Madde 8(2) uyarınca ayrıca ödenir. Şehir içi ulaşım için esas olan toplu taşıma kullanımıdır. Şehir içi ulaşımlarda (havaalanına/tren-otobüs garına ulaşım, şehir içi ulaşım, vb.) belgelenmesi kaydıyla, belediye tarafından belirlenen ulaşım bedeli (belko air ve EGO otobüs/metro ücreti) ödenir. Toplu taşımanın olmadığı veya saat itibari ile toplu taşıma kullanmanın mümkün olmadığı durumlarda, belgelenmek kaydıyla taksi ücreti ödenir. Bu özel durumda ödenen taksi ücreti günlük yevmiye tutarının yarısından daha fazla olamaz. Evden alana/terminale veya alandan toplantı alanına seyahat başına 100 TL ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Rektörün yapacağı seyahatlerde, kendisine eşlik edecek Özel Kalem Müdürü ve Makam Şoförü için konaklama ücreti limiti yükseltilebilir. Ancak ödeme belge ibrazına göre, bu rakam geçilmeyecek şekilde, gerçek ödeme esas alınarak yapılır. Belge ibraz edilmeyen durumlarda, tabi olunan grup esas bedeli ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Harcıraha tabi yurtdışı seyahatleri için fiilen yapılan vize ve vizeyle ilgili diğer masraflar ile yurt dışı çıkış harç pulu masrafları, Üniversitece ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Seyahatlerde; uçak/tren biletleri ekonomik mevki bilet alınır. Mütevelli Heyet Başkan ve Üyeleri ile Rektöre, talep etmeleri halinde 1.Sınıf (business) bilet alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Uçak biletlerinin Üniversite tarafından temin edilmesi esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Seyahat kapsamında gidilen görev yerinde araç kiralanması gerektiren durumlar için seyahat öncesinde Rektörlük Makamı Onayı alınması gereklidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "İşle ilgili olarak bir kolinin götürülmesi veya getirilmesi dışında fazla bagaj bedeli ödenmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yürürlükten kaldırma",
+   "tam_metin": "(1) Bu yönergenin kabulü ile 07/02/2019 tarihli mütevelli heyet toplantısında kabul edilen Ostim Teknik Üniversitesi Seyahat Yönergesi yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergenin kabulü ile 07/02/2019 tarihli mütevelli heyet toplantısında kabul edilen Ostim Teknik Üniversitesi Seyahat Yönergesi yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, Ostim Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Ostim Teknik Üniversitesi Mütevelli Heyeti tarafından onaylandığı tarihte yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini, Ostim Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini, Ostim Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_ek",
+   "bolum": "EKLER",
+   "madde_no": "Ek",
+   "madde_basligi": "YÖNETİM KURULU KARARLARI",
+   "tam_metin": "T.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi :10/04/2023\nToplantı No :2023/87\n23.04.10.87/1- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile\nharcırah limitlerini belirleme yetkisi Rektör’e verilmiş olup, en son Üniversitemiz Yönetim\nKurulunun 11/10/2022 tarih ve 2022/77 sayılı Kararı ile belirlenen harcırah limitlerinin\naşağıdaki şekilde güncellenmesine oy birliği ile karar verilmiştir.\nUNVAN | YURTİÇİ (TL) | YURTDIŞI (USD)\n*Konaklama | Yevmiye | *Konaklama | Yevmiye\nRektör, Rektör Yardımcıları, Dekanlar, Genel Sekreter | 750 | 250 | 200 | 100\nProfesörler, Genel Sekreter Yardımcıları | 750 | 250 | 200 | 100\nDoçentler, Daire Başkanları | 750 | 250 | 150 | 100\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 750 | 250 | 150 | 100\nDiğer Akademik Personel | 750 | 250 | 150 | 100\nDiğer İdari Personel, Öğrenciler | 750 | 250 | 150 | 100\n* Belirtilen ücrete kadar belge karşılığı ödenir.\nT.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi :12/02/2024\nToplantı No :2024/108\n24.02.12.108/1- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile\nharcırah limitlerini belirleme yetkisi Rektör’e verilmiş olup, en son Üniversitemiz Yönetim\nKurulunun 10.04.2023 tarih ve 2023/87 sayılı kararı ile belirlenen harcırah limitlerinin\naşağıdaki şekilde güncellenmesine oybirliği ile karar verilmiştir.\nUNVAN | YURT İÇİ (TL) | YURT DIŞI (USD)\nKonaklama | Yevmiye | Konaklama | Yevmiye\nRektör, Rektör Yardımcıları, Dekanlar, Genel Sekreter | 1250 | 450 | 200 | 100\nProfesörler, Genel Sekreter Yardımcıları | 1250 | 450 | 200 | 100\nDoçentler, Daire Başkanları | 1250 | 450 | 150 | 100\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 1250 | 450 | 150 | 100\nDiğer Akademik Personel | 1250 | 450 | 150 | 100\nDiğer İdari Personel, Öğrenciler | 1250 | 450 | 150 | 100\nT.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi :07/10/2024\nToplantı No :2024/128\n24.10.07.128/2- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile\nharcırah limitlerini belirleme yetkisi Rektör’e verilmiş olup, en son Üniversitemiz Yönetim\nKurulunun 12.02.2024 tarih ve 108 sayılı kararı ile belirlenen harcırah limitlerinin\nRektörlük Makamının 01.10.2024 tarihli ve 59375910-E-99650833-902.01-36727 sayılı\nyazısı ile güncellenen aşağıdaki şekliyle kabul edilmesine oybirliği ile karar verildi.\n2024-2025 Yılı Harcırah Ödeme Çizelgesi\nUNVAN | YURT İÇİ (TL) | YURT DIŞI (USD)\nKonaklama | Yevmiye | Konaklama | Yevmiye\nRektör, Rektör Yardımcıları, Dekanlar, Genel Sekreter | 2,500.00 | 750.00 | 200.00 | 100.00\nProfesörler, Genel Sekreter Yardımcıları | 2,500.00 | 750.00 | 200.00 | 100.00\nDoçentler, Daire Başkanları | 2,500.00 | 750.00 | 200.00 | 100.00\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 2,500.00 | 750.00 | 200.00 | 100.00\nDiğer Akademik Personel | 2,500.00 | 750.00 | 200.00 | 100.00\nDiğer İdari Personel, Öğrenciler | 2,500.00 | 750.00 | 200.00 | 100.00\nT.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi : 14/01/2026\nToplantı No : 2026/156\n156/1- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile harcırah\nlimitlerini belirleme yetkisi Rektör’e verilmiş, Üniversitemiz Yönetim Kurulunun 07.10.2024\ntarih ve 128 sayılı kararı ile belirlenen harcırah limitlerinin Rektörlük Makamının 07.01.2026\ntarihli ve 99650833-902.01-55922 sayılı oluru güncellenen Harcırah Ödeme Çizelgesi\naşağıdaki şekliyle kabul edilmesine oybirliği ile karar verildi.\n2025-2026 Yılı Harcırah Ödeme Çizelgesi\nUNVAN | YURT İÇİ (TL) | YURT DIŞI (USD)\nKonaklama | Yevmiye | Konaklama | Yevmiye\nRektör, Rektör Yrd., Dekanlar, Genel Sekreter | 3,250 TL | 1,000 TL | 200 $ | 100 $\nProfesörler, Genel Sekreter Yardımcıları | 3,250 TL | 1,000 TL | 200 $ | 100 $\nDoçentler, Daire Başkanları | 3,250 TL | 1,000 TL | 200 $ | 100 $\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 3,250 TL | 1,000 TL | 200 $ | 100 $\nDiğer Akademik Personel | 3,250 TL | 1,000 TL | 200 $ | 100 $",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "T.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi :10/04/2023\nToplantı No :2023/87\n23.04.10.87/1- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile\nharcırah limitlerini belirleme yetkisi Rektör’e verilmiş olup, en son Üniversitemiz Yönetim\nKurulunun 11/10/2022 tarih ve 2022/77 sayılı Kararı ile belirlenen harcırah limitlerinin\naşağıdaki şekilde güncellenmesine oy birliği ile karar verilmiştir.\nUNVAN | YURTİÇİ (TL) | YURTDIŞI (USD)\n*Konaklama | Yevmiye | *Konaklama | Yevmiye\nRektör, Rektör Yardımcıları, Dekanlar, Genel Sekreter | 750 | 250 | 200 | 100\nProfesörler, Genel Sekreter Yardımcıları | 750 | 250 | 200 | 100\nDoçentler, Daire Başkanları | 750 | 250 | 150 | 100\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 750 | 250 | 150 | 100\nDiğer Akademik Personel | 750 | 250 | 150 | 100\nDiğer İdari Personel, Öğrenciler | 750 | 250 | 150 | 100\n* Belirtilen ücrete kadar belge karşılığı ödenir.\nT.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi :12/02/2024\nToplantı No :2024/108\n24.02.12.108/1- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile\nharcırah limitlerini belirleme yetkisi Rektör’e verilmiş olup, en son Üniversitemiz Yönetim\nKurulunun 10.04.2023 tarih ve 2023/87 sayılı kararı ile belirlenen harcırah limitlerinin\naşağıdaki şekilde güncellenmesine oybirliği ile karar verilmiştir.\nUNVAN | YURT İÇİ (TL) | YURT DIŞI (USD)\nKonaklama | Yevmiye | Konaklama | Yevmiye\nRektör, Rektör Yardımcıları, Dekanlar, Genel Sekreter | 1250 | 450 | 200 | 100\nProfesörler, Genel Sekreter Yardımcıları | 1250 | 450 | 200 | 100\nDoçentler, Daire Başkanları | 1250 | 450 | 150 | 100\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 1250 | 450 | 150 | 100\nDiğer Akademik Personel | 1250 | 450 | 150 | 100\nDiğer İdari Personel, Öğrenciler | 1250 | 450 | 150 | 100\nT.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi :07/10/2024\nToplantı No :2024/128\n24.10.07.128/2- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile\nharcırah limitlerini belirleme yetkisi Rektör’e verilmiş olup, en son Üniversitemiz Yönetim\nKurulunun 12.02.2024 tarih ve 108 sayılı kararı ile belirlenen harcırah limitlerinin\nRektörlük Makamının 01.10.2024 tarihli ve 59375910-E-99650833-902.01-36727 sayılı\nyazısı ile güncellenen aşağıdaki şekliyle kabul edilmesine oybirliği ile karar verildi.\n2024-2025 Yılı Harcırah Ödeme Çizelgesi\nUNVAN | YURT İÇİ (TL) | YURT DIŞI (USD)\nKonaklama | Yevmiye | Konaklama | Yevmiye\nRektör, Rektör Yardımcıları, Dekanlar, Genel Sekreter | 2,500.00 | 750.00 | 200.00 | 100.00\nProfesörler, Genel Sekreter Yardımcıları | 2,500.00 | 750.00 | 200.00 | 100.00\nDoçentler, Daire Başkanları | 2,500.00 | 750.00 | 200.00 | 100.00\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 2,500.00 | 750.00 | 200.00 | 100.00\nDiğer Akademik Personel | 2,500.00 | 750.00 | 200.00 | 100.00\nDiğer İdari Personel, Öğrenciler | 2,500.00 | 750.00 | 200.00 | 100.00\nT.C.\nOSTİM TEKNİK ÜNİVERSİTESİ\nYÖNETİM KURULU KARARLARI\nToplantı Tarihi : 14/01/2026\nToplantı No : 2026/156\n156/1- Üniversitemiz Mütevelli Heyetinin 29.11.2019 tarih ve 46/8 sayılı Kararı ile harcırah\nlimitlerini belirleme yetkisi Rektör’e verilmiş, Üniversitemiz Yönetim Kurulunun 07.10.2024\ntarih ve 128 sayılı kararı ile belirlenen harcırah limitlerinin Rektörlük Makamının 07.01.2026\ntarihli ve 99650833-902.01-55922 sayılı oluru güncellenen Harcırah Ödeme Çizelgesi\naşağıdaki şekliyle kabul edilmesine oybirliği ile karar verildi.\n2025-2026 Yılı Harcırah Ödeme Çizelgesi\nUNVAN | YURT İÇİ (TL) | YURT DIŞI (USD)\nKonaklama | Yevmiye | Konaklama | Yevmiye\nRektör, Rektör Yrd., Dekanlar, Genel Sekreter | 3,250 TL | 1,000 TL | 200 $ | 100 $\nProfesörler, Genel Sekreter Yardımcıları | 3,250 TL | 1,000 TL | 200 $ | 100 $\nDoçentler, Daire Başkanları | 3,250 TL | 1,000 TL | 200 $ | 100 $\nDoktor Öğretim Üyesi, Öğretim Görevlisi | 3,250 TL | 1,000 TL | 200 $ | 100 $\nDiğer Akademik Personel | 3,250 TL | 1,000 TL | 200 $ | 100 $",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:seyahat_yonergesi_ekb2",
+   "bolum": "EKLER",
+   "madde_no": "Ek (2. bölüm)",
+   "madde_basligi": "YÖNETİM KURULU KARARLARI",
+   "tam_metin": "Diğer İdari Personel, Öğrenciler | 3,250 TL | 1,000 TL | 200 $ | 100 $",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Diğer İdari Personel, Öğrenciler | 3,250 TL | 1,000 TL | 200 $ | 100 $",
+     "bentler": []
+    }
+   ]
+  }
+ ],
+ "onay_bilgisi": "Kabul Edildiği Senato Toplantısının Tarihi Sayısı 27/11/2019 18/5 Kabul Edildiği Mütevelli Heyet Toplantısının Tarihi Sayısı 28/11/2019 46/8"
+}

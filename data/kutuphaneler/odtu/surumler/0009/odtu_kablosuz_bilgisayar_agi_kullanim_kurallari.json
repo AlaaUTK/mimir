@@ -1,0 +1,97 @@
+{
+ "mevzuat_id": "mevzuat:odtu_kablosuz_bilgisayar_agi_kullanim_kurallari",
+ "ad": "ODTÜ Kablosuz Bilgisayar Ağı Kullanım Kuralları",
+ "kisa_ad": "Kablosuz Bilgisayar Ağı Kullanım Kuralları",
+ "madde_prefix": "odtu_kablosuz_bilgisayar_agi_kullanim_kurallari",
+ "norm_turu": "Kurallar",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "122 Kablosuz Bilgisayar Ağı Kullanım Kuralları.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_kablosuz_bilgisayar_agi_kullanim_kurallari_giris",
+   "bolum": "GİRİŞ",
+   "madde_no": "Giriş",
+   "madde_basligi": "Dayanak ve karar",
+   "tam_metin": "(1) ODTÜ Kablosuz Bilgisayar Ağı Kullanım Kuralları",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ Kablosuz Bilgisayar Ağı Kullanım Kuralları",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kablosuz_bilgisayar_agi_kullanim_kurallari_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "ODTÜ öğrenci ve mensupları için tahsis edilen ağ…",
+   "tam_metin": "(1) ODTÜ öğrenci ve mensupları için tahsis edilen ağ kablosuz ağ kaynakları (ağ bağlantısı, kablosuz ağ bağlantı kartı, kampus içi/dışı erişimi vb.) http://bilisimetigi.metu.edu.tr/ adresinde tam metni bulunan \"ODTÜ Bilgi İşlem ve Bilgisayar Ağı Kaynakları Kullanım Etiği\" çerçevesinde kullanılmalıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ öğrenci ve mensupları için tahsis edilen ağ kablosuz ağ kaynakları (ağ bağlantısı, kablosuz ağ bağlantı kartı, kampus içi/dışı erişimi vb.) http://bilisimetigi.metu.edu.tr/ adresinde tam metni bulunan \"ODTÜ Bilgi İşlem ve Bilgisayar Ağı Kaynakları Kullanım Etiği\" çerçevesinde kullanılmalıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kablosuz_bilgisayar_agi_kullanim_kurallari_m2",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar…",
+   "tam_metin": "(1) Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar kullanılarak akademik, idari, eğitim ve araştırma birincil amaçlarına hizmet etmek üzere yapılmıştır. Kablosuz ağ üzerindeki kişisel kullanımlar hiçbir zaman diğer kullanıcıların birincil ağ erişim gereksinimlerini (akademik, idari, eğitim, araştırma) yerine getirmelerine engel olmamalıdır. Bu doğrultuda ağ kaynaklarının kullanımında uyulması gereken kurallar ve yasaklanmış faaliyetler aşağıda belirtilmiştir: a. Peertopeer (P2P noktadan noktaya) dosya paylaşım programları, telif hakları ve lisansları ihlal etmenin yanı sıra, yüksek bant genişliği tüketerek birincil amaçlar için ağ kullanımına kaynak bırakmamaktadır. Bu nedenle, aşağıda sıralanan fakat bunlarla sınırlı olmayan tüm \"peertopeer\" dosya paylaşım araçlarının kullanılması trafık kampüs içinde yaratılıyor olsa bile yasaktır. KaZaA, iMesh, eDonkey2000, Gnutella, Napster, Aimster, Madster, FastTrack, Audiogalaxy, MFTP, eMule, Overnet, NeoModus, Direct Connect, Acquisition, BearShare, Gnucleus, GTK Gnutella, LimeWire, Mactella, Morpheus, Phex, Qtella, Shareaza, XoLoX, OpenNap, WinMX, DC++, BitTorrent, DC++ vs.. b. Kablosuz ağ kaynaklarının şahsi kazanç ve kar amacı ile kullanılması yasaktır. c. Kablosuz ağ kaynakları kullanılarak, kütlesel eposta gönderilmesi (mass mailing, mail bombing, spam) ve üçüncü şahısların göndermesine olanak sağlanması yasaktır. d. Kablosuz ağ baglantısı kullanılarak servis veren (web hosting servisi, eposta servisi vb.) sunucu nitelikli bilgisayar bulundurulması yasaktır. e. Üniversite ağ kaynaklarının üniversite dışından kullanılmasına sebep olabilecek ya da üniversite dışındaki kişi ya da bilgisayarların kendilerini üniversite içindeymis gibi tanıtmalarını sağlayacak her tür faaliyet (proxy, relay, IP sharer, NAT vb.) yasaktır. f. Ağ güvenliğini tehdit edici faaliyetlerde bulunmak (DoS saldırısı, portnetwork taraması vb.) yasaktır. g. Kablosuz ağ arabiriminin donanım adresinin (MAC address) değistirilmesi yasaktır. Bu adres ODTÜ BIDB'de kurulu bulunan kimlik doğrulama sistemine BIDB Network Grubu elemanları tarafından tanıtılmalıdır. Değişikliğin zorunlu olduğu durumlarda (kablosuz ağ erişim kartının arızalanması, değiştirilmesi vb.) Bilgi İşlem Daire Başkanlığı'na bildirilmesi gerekmektedir. (Yeni adres kimlik doğrulama sistemine tanıtılmadan sistem kablosuz ağ erişimine izin vermemektedir.) h. Kablosuz ağ hizmetinden faydalanan her kullanıcı, üniversite tarafından kendisine tahsis edilen kaynakların (ağ bağlantısı, kullanıcı kodu, kampüs içi/dışı erişimi vb.) kullanımından, güvenliğinden ve bu kaynakların bilinçli ya da bilinçsiz olarak üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek yasaklanmış faaliyetlerden birinci derecede sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversitenin bilgisayar ağı yatırımları, devlet tarafından belirlenen kaynaklar kullanılarak akademik, idari, eğitim ve araştırma birincil amaçlarına hizmet etmek üzere yapılmıştır. Kablosuz ağ üzerindeki kişisel kullanımlar hiçbir zaman diğer kullanıcıların birincil ağ erişim gereksinimlerini (akademik, idari, eğitim, araştırma) yerine getirmelerine engel olmamalıdır. Bu doğrultuda ağ kaynaklarının kullanımında uyulması gereken kurallar ve yasaklanmış faaliyetler aşağıda belirtilmiştir: a. Peertopeer (P2P noktadan noktaya) dosya paylaşım programları, telif hakları ve lisansları ihlal etmenin yanı sıra, yüksek bant genişliği tüketerek birincil amaçlar için ağ kullanımına kaynak bırakmamaktadır. Bu nedenle, aşağıda sıralanan fakat bunlarla sınırlı olmayan tüm \"peertopeer\" dosya paylaşım araçlarının kullanılması trafık kampüs içinde yaratılıyor olsa bile yasaktır. KaZaA, iMesh, eDonkey2000, Gnutella, Napster, Aimster, Madster, FastTrack, Audiogalaxy, MFTP, eMule, Overnet, NeoModus, Direct Connect, Acquisition, BearShare, Gnucleus, GTK Gnutella, LimeWire, Mactella, Morpheus, Phex, Qtella, Shareaza, XoLoX, OpenNap, WinMX, DC++, BitTorrent, DC++ vs.. b. Kablosuz ağ kaynaklarının şahsi kazanç ve kar amacı ile kullanılması yasaktır. c. Kablosuz ağ kaynakları kullanılarak, kütlesel eposta gönderilmesi (mass mailing, mail bombing, spam) ve üçüncü şahısların göndermesine olanak sağlanması yasaktır. d. Kablosuz ağ baglantısı kullanılarak servis veren (web hosting servisi, eposta servisi vb.) sunucu nitelikli bilgisayar bulundurulması yasaktır. e. Üniversite ağ kaynaklarının üniversite dışından kullanılmasına sebep olabilecek ya da üniversite dışındaki kişi ya da bilgisayarların kendilerini üniversite içindeymis gibi tanıtmalarını sağlayacak her tür faaliyet (proxy, relay, IP sharer, NAT vb.) yasaktır. f. Ağ güvenliğini tehdit edici faaliyetlerde bulunmak (DoS saldırısı, portnetwork taraması vb.) yasaktır. g. Kablosuz ağ arabiriminin donanım adresinin (MAC address) değistirilmesi yasaktır. Bu adres ODTÜ BIDB'de kurulu bulunan kimlik doğrulama sistemine BIDB Network Grubu elemanları tarafından tanıtılmalıdır. Değişikliğin zorunlu olduğu durumlarda (kablosuz ağ erişim kartının arızalanması, değiştirilmesi vb.) Bilgi İşlem Daire Başkanlığı'na bildirilmesi gerekmektedir. (Yeni adres kimlik doğrulama sistemine tanıtılmadan sistem kablosuz ağ erişimine izin vermemektedir.) h. Kablosuz ağ hizmetinden faydalanan her kullanıcı, üniversite tarafından kendisine tahsis edilen kaynakların (ağ bağlantısı, kullanıcı kodu, kampüs içi/dışı erişimi vb.) kullanımından, güvenliğinden ve bu kaynakların bilinçli ya da bilinçsiz olarak üçüncü kişilere kullandırılması durumunda ortaya çıkabilecek yasaklanmış faaliyetlerden birinci derecede sorumludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kablosuz_bilgisayar_agi_kullanim_kurallari_m3",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki cezalardan…",
+   "tam_metin": "(1) Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki cezalardan bir ya da birkaçı uygulanabilir ; • Kampus içi ve/veya kampus dışı ağ erişiminin sınırlandırılması, • Kampus içi ve/veya kampus dışı ağ erişiminin kapatılması, • Sunucu sistemler üzerindeki kullanıcı kodunun kapatılması, • Üniversite bünyesindeki soruşturma mekanizmalarinin harekete geçirilmesi, • Adli yargı mekanizmalarının harekete geçirilmesi.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yukarıda belirtilen kurallara uyulmadığının tesbiti durumunda aşağıdaki cezalardan bir ya da birkaçı uygulanabilir ; • Kampus içi ve/veya kampus dışı ağ erişiminin sınırlandırılması, • Kampus içi ve/veya kampus dışı ağ erişiminin kapatılması, • Sunucu sistemler üzerindeki kullanıcı kodunun kapatılması, • Üniversite bünyesindeki soruşturma mekanizmalarinin harekete geçirilmesi, • Adli yargı mekanizmalarının harekete geçirilmesi.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kablosuz_bilgisayar_agi_kullanim_kurallari_m4",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Kurallara uymadığı tesbit edilen öğrenci ve mensuplara ilgili…",
+   "tam_metin": "(1) Kurallara uymadığı tesbit edilen öğrenci ve mensuplara ilgili idari birim aracılığı ile bildirim yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kurallara uymadığı tesbit edilen öğrenci ve mensuplara ilgili idari birim aracılığı ile bildirim yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_kablosuz_bilgisayar_agi_kullanim_kurallari_m5",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü…",
+   "tam_metin": "(1) Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü durumlarda metin üzerinde değişiklik yapılabilir. Kuralların güncel sürümüne bu web adresinden erişilebilir. YASAL SORUMLULUK REDDİ: ODTÜ Bilgi Islem Dairesi ODTÜ kablosuz ag kullanimindan dogacak riskler konusunda sorumluluk kabul etmez. Bütün sorumluluk kullaniciya aittir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu kurallar yayınlandığı tarihten itibaren geçerlidir. Gerekli görüldüğü durumlarda metin üzerinde değişiklik yapılabilir. Kuralların güncel sürümüne bu web adresinden erişilebilir. YASAL SORUMLULUK REDDİ: ODTÜ Bilgi Islem Dairesi ODTÜ kablosuz ag kullanimindan dogacak riskler konusunda sorumluluk kabul etmez. Bütün sorumluluk kullaniciya aittir.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

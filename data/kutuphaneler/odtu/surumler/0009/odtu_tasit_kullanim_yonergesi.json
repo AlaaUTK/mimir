@@ -1,0 +1,224 @@
+{
+ "mevzuat_id": "mevzuat:odtu_tasit_kullanim_yonergesi",
+ "ad": "ODTÜ Taşıt Kullanım Yönergesi",
+ "kisa_ad": "Taşıt Kullanım Yönergesi",
+ "madde_prefix": "odtu_tasit_kullanim_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "066 Taşıt Kullanım Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu esas ve usullerin amacı, 5/1/1961 tarihli ve 237 sayılı Taşıt Kanununa tabi olan şoför haricinde taşıtları sürebilecek görevlilerin belirlenmesine ilişkin esas ve usulleri tespit etmektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu esas ve usullerin amacı, 5/1/1961 tarihli ve 237 sayılı Taşıt Kanununa tabi olan şoför haricinde taşıtları sürebilecek görevlilerin belirlenmesine ilişkin esas ve usulleri tespit etmektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu esas ve usuller, üniversiteye ait resmi ve özel plakalı araçlar ile hizmet alımı suretiyle edinilmiş olan motorlu ve motorsuz bütün ulaştırma araçlarını kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu esas ve usuller, üniversiteye ait resmi ve özel plakalı araçlar ile hizmet alımı suretiyle edinilmiş olan motorlu ve motorsuz bütün ulaştırma araçlarını kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu esas ve usuller, 237 sayılı Kanunun 12. maddesine göre Bakanlar Kurulunca 17.03.2006 tarih 2006/10194 sayılı kararına dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu esas ve usuller, 237 sayılı Kanunun 12. maddesine göre Bakanlar Kurulunca 17.03.2006 tarih 2006/10194 sayılı kararına dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu esas ve usullerde geçen;\na) Kanun: 5/1/1961 tarih ve 237 sayılı Taşıt Kanununu,\nb) Kamu görevlisi: Kanuna istinaden emir ve zatlarına, makam hizmetlerine veya görevin ifası için kendisine taşıt tahsis edilen görevlileri,\nc) Şoför: Üniversite kadro veya pozisyonlarında görev yapan şoför/ağır vasıta şoförü/iş makinesi operatörünü,\nd) Taşıt: Orta Doğu Teknik Üniversitesinin mülkiyetinde veya hizmet alımı suretiyle edinilmiş olan motorlu ve motorsuz bütün ulaştırma araçlarını,\ne) Taşıt kullanma yetkisi verilen görevli: Resmi görevin ifası için usulüne uygun görevlendirilen üniversitenin kadro ve pozisyonlarında bulunan personelini,\nf) Üniversite: Orta Doğu Teknik Üniversitesini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu esas ve usullerde geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kanun: 5/1/1961 tarih ve 237 sayılı Taşıt Kanununu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kamu görevlisi: Kanuna istinaden emir ve zatlarına, makam hizmetlerine veya görevin ifası için kendisine taşıt tahsis edilen görevlileri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Şoför: Üniversite kadro veya pozisyonlarında görev yapan şoför/ağır vasıta şoförü/iş makinesi operatörünü,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Taşıt: Orta Doğu Teknik Üniversitesinin mülkiyetinde veya hizmet alımı suretiyle edinilmiş olan motorlu ve motorsuz bütün ulaştırma araçlarını,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Taşıt kullanma yetkisi verilen görevli: Resmi görevin ifası için usulüne uygun görevlendirilen üniversitenin kadro ve pozisyonlarında bulunan personelini,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite: Orta Doğu Teknik Üniversitesini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Genel Kullanım Esasları",
+   "tam_metin": "(1) Genel Sekreterlik Makamından izin alınmak kaydıyla, şoför dışında taşıt kullanma yetkisi verilen personelin,\na) Geçerli ve gerekli sürücü belgesine sahip olması,\nb) Üniversitenin kadro veya pozisyonlarında bulunması,\nc) Aracı sürmeyi kabul ettiğine dair yazılı belgenin bulunması,\nd) Aracı kullanacak personelin toplantı, keşif, sağlık hizmetleri, tahsilat, tebligat, arazide yürütülecek hizmet ve benzeri bir görev için görevlendirilmiş olması,\ne) Görevlendirme nedeninin taşıt kullanımını zorunlu kılması,\nf) Araç kullanım izin süresinin belirtilmesi,\ng) Araç kullanımı için verilen izinlerde kampüs içi ve dışı kullanım izinlerinin belirlenmesi veya sınırlandırılmış olması,\nh) İ1 dışına veya mücavir alan dışına çıkılacaksa her seferinde yazılı izin alınması, gerekmektedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel Sekreterlik Makamından izin alınmak kaydıyla, şoför dışında taşıt kullanma yetkisi verilen personelin,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Geçerli ve gerekli sürücü belgesine sahip olması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üniversitenin kadro veya pozisyonlarında bulunması,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Aracı sürmeyi kabul ettiğine dair yazılı belgenin bulunması,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Aracı kullanacak personelin toplantı, keşif, sağlık hizmetleri, tahsilat, tebligat, arazide yürütülecek hizmet ve benzeri bir görev için görevlendirilmiş olması,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Görevlendirme nedeninin taşıt kullanımını zorunlu kılması,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Araç kullanım izin süresinin belirtilmesi,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Araç kullanımı için verilen izinlerde kampüs içi ve dışı kullanım izinlerinin belirlenmesi veya sınırlandırılmış olması,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "İ1 dışına veya mücavir alan dışına çıkılacaksa her seferinde yazılı izin alınması, gerekmektedir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "İkametgâha geliş ve gidişlerinde kullanım",
+   "tam_metin": "(1) İkametgahının, görevli olduğu yerin belediye sınırları içinde ve bu konudaki güncel mevzuata uygun olması koşulu ile, ikametgahına geliş ve gidişlerinde taşıt tahsis edilecek kullanma yetkisi verilen görevliler 5. maddenin a. ve b. fıkralarındaki şartları taşımaları halinde taşıtı kendileri sürebilir. 2",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkametgahının, görevli olduğu yerin belediye sınırları içinde ve bu konudaki güncel mevzuata uygun olması koşulu ile, ikametgahına geliş ve gidişlerinde taşıt tahsis edilecek kullanma yetkisi verilen görevliler 5. maddenin a. ve b. fıkralarındaki şartları taşımaları halinde taşıtı kendileri sürebilir. 2",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Zarar ve cezalar",
+   "tam_metin": "(1) Kullanılmak üzere taşıt teslim edilen şoför veya taşıt kullanma yetkisi verilen görevliler, taşıtın korunmasından ve taşıta verilen zararlardan sorumludur. Görevlerini kasıt, ihmal veya tedbirsizlik sonucu gereken dikkat ve itina ile yapmamaları sebebiyle Üniversitenin tazminat ödeme durumunda kalması halinde, Üniversitenin rücu hakkı saklıdır. Şoför veya taşıt kullanma yetkisi verilen görevlilerden kaynaklanan zararlar hakkında, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 48 inci maddesine göre işlem yapılır. Cezalar 237 sayılı Taşıt Kanunu madde 16 (değişik madde:23.10.2008-5728 S.K./285.mad.) hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kullanılmak üzere taşıt teslim edilen şoför veya taşıt kullanma yetkisi verilen görevliler, taşıtın korunmasından ve taşıta verilen zararlardan sorumludur. Görevlerini kasıt, ihmal veya tedbirsizlik sonucu gereken dikkat ve itina ile yapmamaları sebebiyle Üniversitenin tazminat ödeme durumunda kalması halinde, Üniversitenin rücu hakkı saklıdır. Şoför veya taşıt kullanma yetkisi verilen görevlilerden kaynaklanan zararlar hakkında, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 48 inci maddesine göre işlem yapılır. Cezalar 237 sayılı Taşıt Kanunu madde 16 (değişik madde:23.10.2008-5728 S.K./285.mad.) hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Araçların kullanımı",
+   "tam_metin": "a) Günlük görev öncesi bakım: 1- Kullanılan aracın yağ, su ve yakıtının kontrol edilmesi, 2- Araç lastiklerinin kontrolünün yapılması, 3- Araç iç ve dış temizliğinin yapılması, 4- Araçta arıza var ise arıza onarım görevlisine bildirimlerin yapılması,\nb) Genel bakımları 1- Araçların periyodik bakımlarını zamanında yapılması, 2- Akü sularının kontrolü ve kutup başlarının temizliğinin yapılması, 3- Mevsim geçişlerinde uygulanması gereken bakımların yaptırılması, 4- Araç resmi evraklarının ve araç avadanlıklarının güvenli yerde muhafaza edilmesi,\nc) Günlük görevlerde, 1- Kamu görevlisine yakışır bir şekilde trafik kurallarına uyulması ve tehlikeli araç kullanılmaması, 2- Görev esnasında 2918 sayılı Karayolları Kanunu ve 237 sayılı Resmi Taşıt Kanununda yazılı kurallara uygun hareket edilmesi, 3- Resmi görevlerin dışında araçların kullanılmaması, 4- Araç kullanırken kamu görevlilerine yakışmayacak tutum ve davranış içerisinde olunmaması, 5- Kampus dışı görevlendirmelerde görev kağıdı alınması, 6- Araçları kullanan personel tarafından aylık görev çizelgesinin düzenli şekilde doldurulması, 7- Araçları kullanmak üzere görevlendirilmiş şoför veya taşıt kullanım yetkisi verilen personel dışında başka personelin araçları kullanmaması, 8- Kampus'ta ve şehir içinde hız limitlerine ve trafik kurallarına uyulması, zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Günlük görev öncesi bakım: 1- Kullanılan aracın yağ, su ve yakıtının kontrol edilmesi, 2- Araç lastiklerinin kontrolünün yapılması, 3- Araç iç ve dış temizliğinin yapılması, 4- Araçta arıza var ise arıza onarım görevlisine bildirimlerin yapılması,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Genel bakımları 1- Araçların periyodik bakımlarını zamanında yapılması, 2- Akü sularının kontrolü ve kutup başlarının temizliğinin yapılması, 3- Mevsim geçişlerinde uygulanması gereken bakımların yaptırılması, 4- Araç resmi evraklarının ve araç avadanlıklarının güvenli yerde muhafaza edilmesi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Günlük görevlerde, 1- Kamu görevlisine yakışır bir şekilde trafik kurallarına uyulması ve tehlikeli araç kullanılmaması, 2- Görev esnasında 2918 sayılı Karayolları Kanunu ve 237 sayılı Resmi Taşıt Kanununda yazılı kurallara uygun hareket edilmesi, 3- Resmi görevlerin dışında araçların kullanılmaması, 4- Araç kullanırken kamu görevlilerine yakışmayacak tutum ve davranış içerisinde olunmaması, 5- Kampus dışı görevlendirmelerde görev kağıdı alınması, 6- Araçları kullanan personel tarafından aylık görev çizelgesinin düzenli şekilde doldurulması, 7- Araçları kullanmak üzere görevlendirilmiş şoför veya taşıt kullanım yetkisi verilen personel dışında başka personelin araçları kullanmaması, 8- Kampus'ta ve şehir içinde hız limitlerine ve trafik kurallarına uyulması, zorunludur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge Üniversite Yönetim Kurulu kararıyla yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge Üniversite Yönetim Kurulu kararıyla yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_tasit_kullanim_yonergesi_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu yönerge hükümlerini ODTÜ Genel Sekreterliği yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge hükümlerini ODTÜ Genel Sekreterliği yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

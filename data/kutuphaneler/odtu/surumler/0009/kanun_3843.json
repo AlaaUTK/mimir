@@ -1,0 +1,426 @@
+{
+ "mevzuat_id": "mevzuat:kanun_3843",
+ "ad": "3843 sayılı İkinci Öğretim Kanunu",
+ "kisa_ad": "3843 s. İkinci Öğretim Kanunu",
+ "madde_prefix": "kanun_3843",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "3843 İkili (İkinci) Öğretim Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_3843_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı, Yükseköğretim kurumlarında yapılacak ikili öğretimde ikinci öğretimle ilgili hususları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı, Yükseköğretim kurumlarında yapılacak ikili öğretimde ikinci öğretimle ilgili hususları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun, yükseköğretim kurumlarında yapılacak ikinci öğretime özgü faaliyet ve esasları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun, yükseköğretim kurumlarında yapılacak ikinci öğretime özgü faaliyet ve esasları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Kanunda geçen;\na) İkili Öğretim: Yükseköğretim kurumlarında önlisans, lisans ve lisansüstü düzeyde yapılan normal örgün öğretim ve ikinci örgün öğretimi,\nb) İkinci Öğretim: Yükseköğretim kurumlarında normal örgün öğretimin bitimini takiben yapılan örgün öğretimi,\nc) İkinci Lisansüstü Öğretim: Normal lisansüstü öğretimin bitimini takiben veya yaz aylarında yapılan lisansüstü öğretimi,\nd) Öğrenim Ücreti: İkinci öğretimde öğrencilerin eğitim-öğretimin karşılığı olarak ödeyecekleri ücreti,\ne) Ders Ücreti: İkinci öğretimde öğretim elemanlarına her ders için ödenecek ücreti,\nf) Fazla Çalışma Ücreti: İkinci öğretimde görev yapan öğretim elemanları ile idari personele, yasal çalışma saatleri dışında yapacakları fazla çalışmanın karşılığı olarak ödenecek ücreti, İfade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İkili Öğretim: Yükseköğretim kurumlarında önlisans, lisans ve lisansüstü düzeyde yapılan normal örgün öğretim ve ikinci örgün öğretimi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İkinci Öğretim: Yükseköğretim kurumlarında normal örgün öğretimin bitimini takiben yapılan örgün öğretimi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İkinci Lisansüstü Öğretim: Normal lisansüstü öğretimin bitimini takiben veya yaz aylarında yapılan lisansüstü öğretimi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Öğrenim Ücreti: İkinci öğretimde öğrencilerin eğitim-öğretimin karşılığı olarak ödeyecekleri ücreti,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Ders Ücreti: İkinci öğretimde öğretim elemanlarına her ders için ödenecek ücreti,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Fazla Çalışma Ücreti: İkinci öğretimde görev yapan öğretim elemanları ile idari personele, yasal çalışma saatleri dışında yapacakları fazla çalışmanın karşılığı olarak ödenecek ücreti, İfade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Karar Verme",
+   "tam_metin": "(1) Yükseköğretim kurumlarının hangi programlarında ikinci öğretim yapılacağına her yıl en geç Şubat ayında ilgili üniversite veya yüksek teknoloji enstitüsü senatosunun önerisi üzerine Yükseköğretim Kurulunca karar verilir. Kararda bu programlara alınacak öğrenci sayıları da belirlenir.\n(2) İkinci öğretimin yapılmasına karar verilen yükseköğretim programlarına, öğrenci seçme ve yerleştirme birinci ve ikinci basamak sınavlarında alınan puanlara göre öğrenci yerleştirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumlarının hangi programlarında ikinci öğretim yapılacağına her yıl en geç Şubat ayında ilgili üniversite veya yüksek teknoloji enstitüsü senatosunun önerisi üzerine Yükseköğretim Kurulunca karar verilir. Kararda bu programlara alınacak öğrenci sayıları da belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İkinci öğretimin yapılmasına karar verilen yükseköğretim programlarına, öğrenci seçme ve yerleştirme birinci ve ikinci basamak sınavlarında alınan puanlara göre öğrenci yerleştirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Öğretim",
+   "tam_metin": "(1) İkinci öğretim; öğretim süreleri, önlisans ve lisans düzeyinde sürdürülecek öğretimin esasları, devam, ara sınav sayısı, bunların başarı notuna katkısı, uygulama ve bütünleme şartları ve eğitim-öğretimle ilgili diğer konularda normal örgün öğretimden hiçbir farklılık taşımaz.\n(2) İkinci öğretim uygulanan yükseköğretim kurumlarında gerektiğinde hafta tatilinde de eğitim-öğretim yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim; öğretim süreleri, önlisans ve lisans düzeyinde sürdürülecek öğretimin esasları, devam, ara sınav sayısı, bunların başarı notuna katkısı, uygulama ve bütünleme şartları ve eğitim-öğretimle ilgili diğer konularda normal örgün öğretimden hiçbir farklılık taşımaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İkinci öğretim uygulanan yükseköğretim kurumlarında gerektiğinde hafta tatilinde de eğitim-öğretim yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yatay Geçiş",
+   "tam_metin": "(1) İkinci öğretimde öğrenim gören öğrenciler, ikinci öğretim programlarından normal örgün öğretim programlarına yatay geçiş yapamazlar. Ancak bu Kanunun 7 nci maddesinin birinci fıkrasının son cümlesindeki şartları yerine getiren öğrenciler normal örgün öğretim programlarına yatay geçiş yapabilirler. Normal örgün öğretimden ikinci öğretime yatay geçiş yapılabilir.\n(2) Bu yatay geçişler de örgün öğretimde uygulanan mevzuat hükümlerine tabidir. (Mülga cümle: 19/11/2014-6569/39 md.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretimde öğrenim gören öğrenciler, ikinci öğretim programlarından normal örgün öğretim programlarına yatay geçiş yapamazlar. Ancak bu Kanunun 7 nci maddesinin birinci fıkrasının son cümlesindeki şartları yerine getiren öğrenciler normal örgün öğretim programlarına yatay geçiş yapabilirler. Normal örgün öğretimden ikinci öğretime yatay geçiş yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu yatay geçişler de örgün öğretimde uygulanan mevzuat hükümlerine tabidir. (Mülga cümle: 19/11/2014-6569/39 md.)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Öğrenim Ücreti",
+   "tam_metin": "(1) İkinci öğretim isteğe bağlı ve paralıdır. Paralı öğretime kabul edilecek öğrencilerin ödeyecekleri öğrenim ücretleri, öğrenim dallarının niteliklerine, Yükseköğretim kurumlarının özelliklerine ve sürelerine göre öğrenci maliyetleri de dikkate alınarak Cumhurbaşkanınca tespit edilir. Ancak, alınacak ücretler normal örgün öğretim için belirlenen cari hizmet maliyetlerinin yarısından az olamaz. Hazırlık sınıfı hariç, bulundukları sınıfın bütün derslerini vermek ve ilk yüzde on'a girmek suretiyle bir üst sınıfa geçmiş olan öğrenciler, üst sınıfta o yıl için, normal örgün öğretim öğrencilerinin ödeyecekleri öğrenci katkı payı kadar miktarı, öğrenim ücreti olarak öderler.\n(2) Öğrenim ücretleri, peşin olarak ya da biri kayıt veya kayıt yenileme sırasında, diğeri Şubat ayında olmak üzere iki eşit taksitte üniversite veya yüksek teknoloji enstitüsü adına milli bankalardan birinde açılacak hesaba yatırılır.\n(3) Bu miktarlar rektörlükçe en geç ilgili ayın sonuna kadar Bütçe Dairesi Başkanlığı hesabına bir yandan gelir, diğer yandan özel ödenek kaydolunmak üzere aktarılır. Yatırılan bu miktarlar Maliye ve Gümrük Bakanlığınca özel ödenek kaydedilir. Kaydolunan ödenekler ikinci öğretime ilişkin giderlerin yanı sıra bu öğretimin yapıldığı birimlere öncelik verilmek suretiyle, o üniversitenin veya yüksek teknoloji enstitüsünün giderlerinde kullanılır. Kullanım ve harcamaya ilişkin esas ve usuller Maliye ve Gümrük Bakanlığının görüşü alınarak Yükseköğretim Kurulunca belirlenir.\n(4) Bu ödeneklerin harcanmayan kısmı, ertesi yılın bütçesine devren gelir ve ödenek kaydolunur.\n(5) Öğrenim ücretlerinin birinci taksidini ödemeyenlerin kayıtları yapılmaz ve yenilenmez. İkinci taksitlerini ödemeyen öğrencilere ise bir aylık ek süre tanınır, bu süre içerisinde de öğrenim ücretini kanuni faiziyle birlikte ödemeyen öğrencinin yükseköğretim kurumu ile ilişkisi kesilir.\n(6) Öğrenim ücreti Yüksek Öğrenim Kredi ve Yurtlar Kurumunca kredi olarak verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim isteğe bağlı ve paralıdır. Paralı öğretime kabul edilecek öğrencilerin ödeyecekleri öğrenim ücretleri, öğrenim dallarının niteliklerine, Yükseköğretim kurumlarının özelliklerine ve sürelerine göre öğrenci maliyetleri de dikkate alınarak Cumhurbaşkanınca tespit edilir. Ancak, alınacak ücretler normal örgün öğretim için belirlenen cari hizmet maliyetlerinin yarısından az olamaz. Hazırlık sınıfı hariç, bulundukları sınıfın bütün derslerini vermek ve ilk yüzde on'a girmek suretiyle bir üst sınıfa geçmiş olan öğrenciler, üst sınıfta o yıl için, normal örgün öğretim öğrencilerinin ödeyecekleri öğrenci katkı payı kadar miktarı, öğrenim ücreti olarak öderler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenim ücretleri, peşin olarak ya da biri kayıt veya kayıt yenileme sırasında, diğeri Şubat ayında olmak üzere iki eşit taksitte üniversite veya yüksek teknoloji enstitüsü adına milli bankalardan birinde açılacak hesaba yatırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu miktarlar rektörlükçe en geç ilgili ayın sonuna kadar Bütçe Dairesi Başkanlığı hesabına bir yandan gelir, diğer yandan özel ödenek kaydolunmak üzere aktarılır. Yatırılan bu miktarlar Maliye ve Gümrük Bakanlığınca özel ödenek kaydedilir. Kaydolunan ödenekler ikinci öğretime ilişkin giderlerin yanı sıra bu öğretimin yapıldığı birimlere öncelik verilmek suretiyle, o üniversitenin veya yüksek teknoloji enstitüsünün giderlerinde kullanılır. Kullanım ve harcamaya ilişkin esas ve usuller Maliye ve Gümrük Bakanlığının görüşü alınarak Yükseköğretim Kurulunca belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bu ödeneklerin harcanmayan kısmı, ertesi yılın bütçesine devren gelir ve ödenek kaydolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenim ücretlerinin birinci taksidini ödemeyenlerin kayıtları yapılmaz ve yenilenmez. İkinci taksitlerini ödemeyen öğrencilere ise bir aylık ek süre tanınır, bu süre içerisinde de öğrenim ücretini kanuni faiziyle birlikte ödemeyen öğrencinin yükseköğretim kurumu ile ilişkisi kesilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Öğrenim ücreti Yüksek Öğrenim Kredi ve Yurtlar Kurumunca kredi olarak verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Öğrencilik Hakları",
+   "tam_metin": "(1) İkinci öğretim öğrencileri normal örgün öğretim öğrencilerinin her türlü haklarından yararlanırlar. Ancak, bu öğrencilere Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından verilecek kredinin esas ve şartları Milli Eğitim Bakanlığınca çıkarılacak bir yönetmelikle tespit edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim öğrencileri normal örgün öğretim öğrencilerinin her türlü haklarından yararlanırlar. Ancak, bu öğrencilere Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından verilecek kredinin esas ve şartları Milli Eğitim Bakanlığınca çıkarılacak bir yönetmelikle tespit edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Öğretim Elemanlarının Görevlendirilmesi",
+   "tam_metin": "(1) Kendi kurumlarında yapılmakta olan normal örgün öğretimde zorunlu ders yükünün en az yarısını doldurmuş olanlara öncelik verilmek üzere ikinci öğretimde hangi öğretim elemanlarının görevlendirileceğine, bölüm kurulunun görüşü dikkate alınarak, ilgili yükseköğretim kurumunun yönetim kurulu karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kendi kurumlarında yapılmakta olan normal örgün öğretimde zorunlu ders yükünün en az yarısını doldurmuş olanlara öncelik verilmek üzere ikinci öğretimde hangi öğretim elemanlarının görevlendirileceğine, bölüm kurulunun görüşü dikkate alınarak, ilgili yükseköğretim kurumunun yönetim kurulu karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Ders Ücreti",
+   "tam_metin": "(1) Normal örgün öğretimde zorunlu ders yükünü doldurmuş olan öğretim elemanlarına ikinci öğretimde verdikleri her ders için; dolduramamış olan öğretim elemanlarına bu yükün doldurulmasından sonra verdikleri her ders için, 2914 sayılı Yükseköğretim Personel Kanununun 11 inci maddesinde öngörülen hükümler çerçevesinde ek ders ücreti ile ara sınav, yarıyıl ve yıl sonu sınavları için ödenecek ücretlerin üç katını aşmayacak şekilde ikinci öğretim programları esas alınarak, Cumhurbaşkanınca belirlenecek ders ücreti ödenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Normal örgün öğretimde zorunlu ders yükünü doldurmuş olan öğretim elemanlarına ikinci öğretimde verdikleri her ders için; dolduramamış olan öğretim elemanlarına bu yükün doldurulmasından sonra verdikleri her ders için, 2914 sayılı Yükseköğretim Personel Kanununun 11 inci maddesinde öngörülen hükümler çerçevesinde ek ders ücreti ile ara sınav, yarıyıl ve yıl sonu sınavları için ödenecek ücretlerin üç katını aşmayacak şekilde ikinci öğretim programları esas alınarak, Cumhurbaşkanınca belirlenecek ders ücreti ödenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Akademik Yönetici ve İdari Personelin Görevlendirilmesi",
+   "tam_metin": "(1) İkinci öğretim yapılan yükseköğretim kurumlarında görevli akademik yöneticiler ve öğretim elemanları ile idari personelden isteğe bağlı olarak kimlerin, bu öğretim süresince çalışma saati bitiminden sonra fazla çalışma yapacaklarına, ilgili yükseköğretim kurumunun yönetim kurulunun görüşünü alarak kurumun yöneticisi karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim yapılan yükseköğretim kurumlarında görevli akademik yöneticiler ve öğretim elemanları ile idari personelden isteğe bağlı olarak kimlerin, bu öğretim süresince çalışma saati bitiminden sonra fazla çalışma yapacaklarına, ilgili yükseköğretim kurumunun yönetim kurulunun görüşünü alarak kurumun yöneticisi karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m12",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Fazla Çalışma Ücreti",
+   "tam_metin": "(1) (Değişik: 21/5/2013-6486/10 md.) Yükseköğretim kurumlarının ikinci öğretim yapan birimlerinde görevli öğretim elemanları ile idari personele yasal çalışma saati bitiminden sonra fiilen yaptıkları fazla çalışma süreleri için saat ücreti ödenir. Yapılacak fazla çalışmanın aylık saati ile ödenecek ücretin miktarı, (…) her yıl bütçe kanunu ile belirlenen saat başı fazla çalışma ücretinin üç katını aşmayacak şekilde Cumhurbaşkanı tarafından belirlenir.\n(2) Ancak, öğretim elemanlarına aynı süre için ek ders ücreti ile birlikte fazla çalışma ücreti ödenmez.\n(3) Öğretim elemanlarına ödenecek ek ders ve sınav ücretleri ile personele ödenecek fazla çalışma ücretlerinin toplamı, toplanan ikinci öğretim ücretlerinin %70’ini aşamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 21/5/2013-6486/10 md.) Yükseköğretim kurumlarının ikinci öğretim yapan birimlerinde görevli öğretim elemanları ile idari personele yasal çalışma saati bitiminden sonra fiilen yaptıkları fazla çalışma süreleri için saat ücreti ödenir. Yapılacak fazla çalışmanın aylık saati ile ödenecek ücretin miktarı, (…) her yıl bütçe kanunu ile belirlenen saat başı fazla çalışma ücretinin üç katını aşmayacak şekilde Cumhurbaşkanı tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ancak, öğretim elemanlarına aynı süre için ek ders ücreti ile birlikte fazla çalışma ücreti ödenmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğretim elemanlarına ödenecek ek ders ve sınav ücretleri ile personele ödenecek fazla çalışma ücretlerinin toplamı, toplanan ikinci öğretim ücretlerinin %70’ini aşamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m13",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Ödenek",
+   "tam_metin": "(1) Yükseköğretim Kurulunca ikinci öğretim yapılmasına karar verilen öğretim programlarının bağlı olduğu yükseköğretim kurumunun bütçesine ikinci öğretim giderlerini karşılamak üzere yeterli ödenek konulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim Kurulunca ikinci öğretim yapılmasına karar verilen öğretim programlarının bağlı olduğu yükseköğretim kurumunun bütçesine ikinci öğretim giderlerini karşılamak üzere yeterli ödenek konulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m14",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Lisansüstü Öğretim",
+   "tam_metin": "(1) Üniversiteler ve yüksek teknoloji enstitüleri bünyelerindeki enstitülerde ikinci lisansüstü öğretim yapılmasına, ilgili enstitü yönetim kurulunun ve senatonun önerisi üzerine Yükseköğretim Kurulunca karar verilir. Bu öğretim isteğe bağlı ve paralıdır. (Değişik cümle:15/4/2020-7243/29 md.) İkinci lisansüstü öğretime kabul edilecek öğrencilerin ödeyecekleri öğrenim ücretini, maliyetleri dikkate alarak Yükseköğretim Kurulunca belirlenecek üst limiti aşmamak şartıyla ilgili üniversite veya yüksek teknoloji enstitüsü yönetim kurulu tespit eder. Öğrenim ücreti 7 nci madde uyarınca açılan hesaba iki eşit taksit halinde ödenir.\n(2) İkinci lisansüstü öğretimde görevlendirmeler ve ders ücreti bu Kanun hükümlerine, diğer hususlar normal lisansüstü öğretimle ilgili mevzuat hükümlerine tabidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Üniversiteler ve yüksek teknoloji enstitüleri bünyelerindeki enstitülerde ikinci lisansüstü öğretim yapılmasına, ilgili enstitü yönetim kurulunun ve senatonun önerisi üzerine Yükseköğretim Kurulunca karar verilir. Bu öğretim isteğe bağlı ve paralıdır. (Değişik cümle:15/4/2020-7243/29 md.) İkinci lisansüstü öğretime kabul edilecek öğrencilerin ödeyecekleri öğrenim ücretini, maliyetleri dikkate alarak Yükseköğretim Kurulunca belirlenecek üst limiti aşmamak şartıyla ilgili üniversite veya yüksek teknoloji enstitüsü yönetim kurulu tespit eder. Öğrenim ücreti 7 nci madde uyarınca açılan hesaba iki eşit taksit halinde ödenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İkinci lisansüstü öğretimde görevlendirmeler ve ders ücreti bu Kanun hükümlerine, diğer hususlar normal lisansüstü öğretimle ilgili mevzuat hükümlerine tabidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m15",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Hüküm Bulunmayan Haller",
+   "tam_metin": "(1) Bu Kanunda hüküm bulunmayan hallerde 2547 sayılı Yükseköğretim Kanunu, 2914 sayılı Yükseköğretim Personel Kanunu ve 657 sayılı Devlet Memurları Kanunu hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunda hüküm bulunmayan hallerde 2547 sayılı Yükseköğretim Kanunu, 2914 sayılı Yükseköğretim Personel Kanunu ve 657 sayılı Devlet Memurları Kanunu hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m16",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 16",
+   "madde_basligi": "(4/11/1981 tarih ve 2547sayılı Kanunun 46 ıncı maddesinin",
+   "tam_metin": "(1) (4/11/1981 tarih ve 2547sayılı Kanunun 46 ıncı maddesinin",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(4/11/1981 tarih ve 2547sayılı Kanunun 46 ıncı maddesinin",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m17",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 17",
+   "madde_basligi": "değiştirilmesi ile igili olup, yerine işlenmiştir.)",
+   "tam_metin": "(1) (4/11/1981 tarih ve 2547 sayılı Kanunun ek 18 inci maddesinin",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(4/11/1981 tarih ve 2547 sayılı Kanunun ek 18 inci maddesinin",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m18",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 18",
+   "madde_basligi": "değiştirilmesi ile ilgili olup, yerine işlenmiştir.)",
+   "tam_metin": "(1) (4/11/1981 tarih ve 2547 sayılı Kanuna Ek 22 inci madde eklenmesi",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(4/11/1981 tarih ve 2547 sayılı Kanuna Ek 22 inci madde eklenmesi",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_gm1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "ile ilgili olup, yerine işlenmiştir.)",
+   "tam_metin": "(1) 1992 - 1993 eğitim-öğretim yılında yükseköğretim kurumlarının hangi programlarında ikinci öğretimin yapılacağı ve bu programlara alınacak öğrenci sayısı, bu Kanunun yayımını izleyen bir hafta içinde üniversite senatolarının önerisi üzerine Yükseköğretim Kurulunca tespit edilir.\n(2) 1992 - 1993 eğitim - öğretim yılında yapılacak ikinci öğretimin ücretleri bu Kanunun yayımı tarihinden itibaren bir hafta içinde Bakanlar Kurulunca tespit edilir.\n(3) 1992 - 1993 eğitim - öğretim yılında ikinci öğretim yapılacak programlar, bu programlara alınacak öğrenci sayıları, öğrenim ücretleri ve başvuru şartları Öğrenci Seçme ve Yerleştirme Merkezince hazırlanacak bir kılavuzda belirtilir ve başvuran öğrenciler, 1992 öğrenci seçme ve yerleştirme birinci ve ikinci basamak sınavlarında almış oldukları puanlara göre yeniden tercih edecekleri programlara yerleştirilir.\n(4) 1992 - 1993 eğitim - öğretim yılı için ikinci öğretim en geç, bu Kanunun yayımı tarihini izleyen ayın sonunda başlar.\n(5) 1992 - 1993 eğitim - öğretim yılı ikinci öğretiminin başladığı tarihten 31.12.1992 tarihine kadar ihtiyaç duyulan ödenek, Maliye ve Gümrük Bakanlığınca yedek ödenekten karşılanır.\n(6) 1992 öğrenci seçme ve yerleştirme sınavlarında almış oldukları puanlara veya özel yetenek sınavı sonuçlarına göre bir yükseköğretim kurumuna kayıt hakkı kazanmış bulunanlar (Açıköğretim hariç), 1992 - 1993 eğitim - öğretim yılında ikinci öğretime başvuramazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "1992 - 1993 eğitim-öğretim yılında yükseköğretim kurumlarının hangi programlarında ikinci öğretimin yapılacağı ve bu programlara alınacak öğrenci sayısı, bu Kanunun yayımını izleyen bir hafta içinde üniversite senatolarının önerisi üzerine Yükseköğretim Kurulunca tespit edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "1992 - 1993 eğitim - öğretim yılında yapılacak ikinci öğretimin ücretleri bu Kanunun yayımı tarihinden itibaren bir hafta içinde Bakanlar Kurulunca tespit edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "1992 - 1993 eğitim - öğretim yılında ikinci öğretim yapılacak programlar, bu programlara alınacak öğrenci sayıları, öğrenim ücretleri ve başvuru şartları Öğrenci Seçme ve Yerleştirme Merkezince hazırlanacak bir kılavuzda belirtilir ve başvuran öğrenciler, 1992 öğrenci seçme ve yerleştirme birinci ve ikinci basamak sınavlarında almış oldukları puanlara göre yeniden tercih edecekleri programlara yerleştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "1992 - 1993 eğitim - öğretim yılı için ikinci öğretim en geç, bu Kanunun yayımı tarihini izleyen ayın sonunda başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "1992 - 1993 eğitim - öğretim yılı ikinci öğretiminin başladığı tarihten 31.12.1992 tarihine kadar ihtiyaç duyulan ödenek, Maliye ve Gümrük Bakanlığınca yedek ödenekten karşılanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "1992 öğrenci seçme ve yerleştirme sınavlarında almış oldukları puanlara veya özel yetenek sınavı sonuçlarına göre bir yükseköğretim kurumuna kayıt hakkı kazanmış bulunanlar (Açıköğretim hariç), 1992 - 1993 eğitim - öğretim yılında ikinci öğretime başvuramazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_gm2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "Ekli listede gösterilen kadrolar ihdas edilerek 190 sayılı…",
+   "tam_metin": "(1) Ekli listede gösterilen kadrolar ihdas edilerek 190 sayılı Genel Kadro ve USulü Hakkında Kanun Hükmünde Kararnameye eklenmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ekli listede gösterilen kadrolar ihdas edilerek 190 sayılı Genel Kadro ve USulü Hakkında Kanun Hükmünde Kararnameye eklenmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m19",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Kanun yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_3843_m20",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Kanun hükümlerini Bakanlar Kurulu yürütür. İHDAS EDİLEN KADROLAR (V) SAYILI CETVEL Sınıfı Unvanı Derecesi Adedi GİH Memur 9 5 000 Bu cetvelde yer alan kadrolar gerektiğinde Cumhurbaşkanı Kararı ile sınıf, unvan ve derece değişikliği yapılmak suretiyle, ikili öğretim yapılmasına karar verilen yükseköğretim kurumlarına ihtiyaçları dahilinde tahsis edilebilir. Bu şekilde tahsis edilecek kadroların",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür. İHDAS EDİLEN KADROLAR (V) SAYILI CETVEL Sınıfı Unvanı Derecesi Adedi GİH Memur 9 5 000 Bu cetvelde yer alan kadrolar gerektiğinde Cumhurbaşkanı Kararı ile sınıf, unvan ve derece değişikliği yapılmak suretiyle, ikili öğretim yapılmasına karar verilen yükseköğretim kurumlarına ihtiyaçları dahilinde tahsis edilebilir. Bu şekilde tahsis edilecek kadroların",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,780 @@
+{
+ "mevzuat_id": "mevzuat:kanun_5070",
+ "ad": "5070 sayılı Elektronik İmza Kanunu",
+ "kisa_ad": "5070 s. Elektronik İmza Kanunu",
+ "madde_prefix": "kanun_5070",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "5070 Elektronik İmza Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_5070_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı, elektronik imzanın hukukî ve teknik yönleri ile kullanımına ilişkin esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı, elektronik imzanın hukukî ve teknik yönleri ile kullanımına ilişkin esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun, elektronik imzanın hukukî yapısını, elektronik sertifika hizmet sağlayıcılarının faaliyetlerini ve her alanda elektronik imzanın kullanımına ilişkin işlemleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun, elektronik imzanın hukukî yapısını, elektronik sertifika hizmet sağlayıcılarının faaliyetlerini ve her alanda elektronik imzanın kullanımına ilişkin işlemleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Kanunda geçen;\na) Elektronik veri: Elektronik, optik veya benzeri yollarla üretilen, taşınan veya saklanan kayıtları,\nb) Elektronik imza: Başka bir elektronik veriye eklenen veya elektronik veriyle mantıksal bağlantısı bulunan ve kimlik doğrulama amacıyla kullanılan elektronik veriyi,\nc) İmza sahibi: Elektronik imza oluşturmak amacıyla bir imza oluşturma aracını kullanan gerçek kişiyi,\nd) İmza oluşturma verisi: İmza sahibine ait olan, imza sahibi tarafından elektronik imza oluşturma amacıyla kullanılan ve bir eşi daha olmayan şifreler, kriptografik gizli anahtarlar gibi verileri,\ne) İmza oluşturma aracı: Elektronik imza oluşturmak üzere, imza oluşturma verisini kullanan yazılım veya donanım aracını,\nf) İmza doğrulama verisi: Elektronik imzayı doğrulamak için kullanılan şifreler, kriptografik açık anahtarlar gibi verileri,\ng) İmza doğrulama aracı: Elektronik imzayı doğrulamak amacıyla imza doğrulama verisini kullanan yazılım veya donanım aracını,\nh) Zaman damgası: Bir elektronik verinin, üretildiği, değiştirildiği, gönderildiği, alındığı ve / veya kaydedildiği zamanın tespit edilmesi amacıyla, elektronik sertifika hizmet sağlayıcısı tarafından elektronik imzayla doğrulanan kaydı,\nı) Elektronik sertifika: İmza sahibinin imza doğrulama verisini ve kimlik bilgilerini birbirine bağlayan elektronik kaydı,\nj) Kurum: Telekomünikasyon Kurumunu, ifade eder. İKİNCİ KISIM Güvenli Elektronik İmza ve Sertifika Hizmetleri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Elektronik veri: Elektronik, optik veya benzeri yollarla üretilen, taşınan veya saklanan kayıtları,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Elektronik imza: Başka bir elektronik veriye eklenen veya elektronik veriyle mantıksal bağlantısı bulunan ve kimlik doğrulama amacıyla kullanılan elektronik veriyi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İmza sahibi: Elektronik imza oluşturmak amacıyla bir imza oluşturma aracını kullanan gerçek kişiyi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İmza oluşturma verisi: İmza sahibine ait olan, imza sahibi tarafından elektronik imza oluşturma amacıyla kullanılan ve bir eşi daha olmayan şifreler, kriptografik gizli anahtarlar gibi verileri,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İmza oluşturma aracı: Elektronik imza oluşturmak üzere, imza oluşturma verisini kullanan yazılım veya donanım aracını,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İmza doğrulama verisi: Elektronik imzayı doğrulamak için kullanılan şifreler, kriptografik açık anahtarlar gibi verileri,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "İmza doğrulama aracı: Elektronik imzayı doğrulamak amacıyla imza doğrulama verisini kullanan yazılım veya donanım aracını,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Zaman damgası: Bir elektronik verinin, üretildiği, değiştirildiği, gönderildiği, alındığı ve / veya kaydedildiği zamanın tespit edilmesi amacıyla, elektronik sertifika hizmet sağlayıcısı tarafından elektronik imzayla doğrulanan kaydı,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Elektronik sertifika: İmza sahibinin imza doğrulama verisini ve kimlik bilgilerini birbirine bağlayan elektronik kaydı,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Kurum: Telekomünikasyon Kurumunu, ifade eder. İKİNCİ KISIM Güvenli Elektronik İmza ve Sertifika Hizmetleri"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Güvenli Elektronik İmza, Güvenli Elektronik İmza Oluşturma ve Doğrulama Araçları",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Güvenli elektronik imza",
+   "tam_metin": "(1) Güvenli elektronik imza;\na) Münhasıran imza sahibine bağlı olan,\nb) Sadece imza sahibinin tasarrufunda bulunan güvenli elektronik imza oluşturma aracı ile oluşturulan,\nc) Nitelikli elektronik sertifikaya dayanarak imza sahibinin kimliğinin tespitini sağlayan,\nd) İmzalanmış elektronik veride sonradan herhangi bir değişiklik yapılıp yapılmadığının tespitini sağlayan, elektronik imzadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Güvenli elektronik imza;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Münhasıran imza sahibine bağlı olan,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sadece imza sahibinin tasarrufunda bulunan güvenli elektronik imza oluşturma aracı ile oluşturulan,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Nitelikli elektronik sertifikaya dayanarak imza sahibinin kimliğinin tespitini sağlayan,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İmzalanmış elektronik veride sonradan herhangi bir değişiklik yapılıp yapılmadığının tespitini sağlayan, elektronik imzadır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m5",
+   "bolum": "BİRİNCİ BÖLÜM - Güvenli Elektronik İmza, Güvenli Elektronik İmza Oluşturma ve Doğrulama Araçları",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Güvenli elektronik imzanın hukukî sonucu ve uygulama alanı",
+   "tam_metin": "(1) Güvenli elektronik imza, elle atılan imza ile aynı hukukî sonucu doğurur.\n(2) Kanunların resmî şekle veya özel bir merasime tabi tuttuğu hukukî işlemler ile banka teminat mektupları ve Türkiye’de yerleşik sigorta şirketleri tarafından düzenlenen kefalet senetleri dışındaki teminat sözleşmeleri, güvenli elektronik imza ile gerçekleştirilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Güvenli elektronik imza, elle atılan imza ile aynı hukukî sonucu doğurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kanunların resmî şekle veya özel bir merasime tabi tuttuğu hukukî işlemler ile banka teminat mektupları ve Türkiye’de yerleşik sigorta şirketleri tarafından düzenlenen kefalet senetleri dışındaki teminat sözleşmeleri, güvenli elektronik imza ile gerçekleştirilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m6",
+   "bolum": "BİRİNCİ BÖLÜM - Güvenli Elektronik İmza, Güvenli Elektronik İmza Oluşturma ve Doğrulama Araçları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Güvenli elektronik imza oluşturma araçları",
+   "tam_metin": "(1) Güvenli elektronik imza oluşturma araçları;\na) Ürettiği elektronik imza oluşturma verilerinin kendi aralarında bir eşi daha bulunmamasını,\nb) Üzerinde kayıtlı olan elektronik imza oluşturma verilerinin araç dışına hiçbir biçimde çıkarılamamasını ve gizliliğini,\nc) Üzerinde kayıtlı olan elektronik imza oluşturma verilerinin, üçüncü kişilerce elde edilememesini, kullanılamamasını ve elektronik imzanın sahteciliğe karşı korunmasını,\nd) İmzalanacak verinin imza sahibi dışında değiştirilememesini ve bu verinin imza sahibi tarafından imzanın oluşturulmasından önce görülebilmesini, sağlayan imza oluşturma araçlarıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Güvenli elektronik imza oluşturma araçları;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ürettiği elektronik imza oluşturma verilerinin kendi aralarında bir eşi daha bulunmamasını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Üzerinde kayıtlı olan elektronik imza oluşturma verilerinin araç dışına hiçbir biçimde çıkarılamamasını ve gizliliğini,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üzerinde kayıtlı olan elektronik imza oluşturma verilerinin, üçüncü kişilerce elde edilememesini, kullanılamamasını ve elektronik imzanın sahteciliğe karşı korunmasını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İmzalanacak verinin imza sahibi dışında değiştirilememesini ve bu verinin imza sahibi tarafından imzanın oluşturulmasından önce görülebilmesini, sağlayan imza oluşturma araçlarıdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m7",
+   "bolum": "BİRİNCİ BÖLÜM - Güvenli Elektronik İmza, Güvenli Elektronik İmza Oluşturma ve Doğrulama Araçları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Güvenli elektronik imza doğrulama araçları",
+   "tam_metin": "(1) Güvenli elektronik imza doğrulama araçları;\na) İmzanın doğrulanması için kullanılan verileri, değiştirmeksizin doğrulama yapan kişiye gösteren,\nb) İmza doğrulama işlemini güvenilir ve kesin bir biçimde çalıştıran ve doğrulama sonuçlarını değiştirmeksizin doğrulama yapan kişiye gösteren,\nc) Gerektiğinde, imzalanmış verinin güvenilir bir biçimde gösterilmesini sağlayan,\nd) İmzanın doğrulanması için kullanılan elektronik sertifikanın doğruluğunu ve geçerliliğini güvenilir bir biçimde tespit ederek sonuçlarını değiştirmeksizin doğrulama yapan kişiye gösteren,\ne) İmza sahibinin kimliğini değiştirmeksizin doğrulama yapan kişiye gösteren,\nf) İmzanın doğrulanması ile ilgili şartlara etki edecek değişikliklerin tespit edilebilmesini sağlayan, imza doğrulama araçlarıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Güvenli elektronik imza doğrulama araçları;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İmzanın doğrulanması için kullanılan verileri, değiştirmeksizin doğrulama yapan kişiye gösteren,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İmza doğrulama işlemini güvenilir ve kesin bir biçimde çalıştıran ve doğrulama sonuçlarını değiştirmeksizin doğrulama yapan kişiye gösteren,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Gerektiğinde, imzalanmış verinin güvenilir bir biçimde gösterilmesini sağlayan,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İmzanın doğrulanması için kullanılan elektronik sertifikanın doğruluğunu ve geçerliliğini güvenilir bir biçimde tespit ederek sonuçlarını değiştirmeksizin doğrulama yapan kişiye gösteren,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "İmza sahibinin kimliğini değiştirmeksizin doğrulama yapan kişiye gösteren,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "İmzanın doğrulanması ile ilgili şartlara etki edecek değişikliklerin tespit edilebilmesini sağlayan, imza doğrulama araçlarıdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m8",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Elektronik sertifika hizmet sağlayıcısı",
+   "tam_metin": "(1) Elektronik sertifika hizmet sağlayıcısı, elektronik sertifika, zaman damgası ve elektronik imzalarla ilgili hizmetleri sağlayan kamu kurum ve kuruluşları ile gerçek veya özel hukuk tüzel kişilerdir. Elektronik sertifika hizmet sağlayıcısı, Kuruma yapacağı bildirimden iki ay sonra faaliyete geçer.\n(2) Elektronik sertifika hizmet sağlayıcısı yapacağı bildirimde;\na) Güvenli ürün ve sistemleri kullanmak,\nb) Hizmeti güvenilir bir biçimde yürütmek,\nc) Sertifikaların taklit ve tahrif edilmesini önlemekle ilgili her türlü tedbiri almak, ile ilgili şartları sağladığını ayrıntılı bir biçimde gösterir.\n(3) Kurum, yukarıdaki şartlardan birinin eksikliğini veya yerine getirilmediğini tespit ederse, bu eksikliklerin giderilmesi için, elektronik sertifika hizmet sağlayıcısına bir ayı geçmemek üzere bir süre verir, bu süre içinde elektronik sertifika hizmet sağlayıcısının faaliyetlerini durdurur. Sürenin sonunda eksikliklerin giderilmemesi halinde elektronik sertifika hizmet sağlayıcısının faaliyetine son verir. Kurumun bu kararlarına karşı 19 uncu maddenin ikinci fıkrası hükümleri gereğince itiraz edilebilir.\n(4) Elektronik sertifika hizmet sağlayıcılarının faaliyetlerinin devamı sırasında bu maddede gösterilen şartları kaybetmeleri hâlinde de yukarıdaki fıkra hükümleri uygulanır.\n(5) Elektronik sertifika hizmet sağlayıcıları, Kurumun belirleyeceği ücret alt ve üst sınırlarına uymak zorundadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı, elektronik sertifika, zaman damgası ve elektronik imzalarla ilgili hizmetleri sağlayan kamu kurum ve kuruluşları ile gerçek veya özel hukuk tüzel kişilerdir. Elektronik sertifika hizmet sağlayıcısı, Kuruma yapacağı bildirimden iki ay sonra faaliyete geçer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı yapacağı bildirimde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Güvenli ürün ve sistemleri kullanmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Hizmeti güvenilir bir biçimde yürütmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sertifikaların taklit ve tahrif edilmesini önlemekle ilgili her türlü tedbiri almak, ile ilgili şartları sağladığını ayrıntılı bir biçimde gösterir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kurum, yukarıdaki şartlardan birinin eksikliğini veya yerine getirilmediğini tespit ederse, bu eksikliklerin giderilmesi için, elektronik sertifika hizmet sağlayıcısına bir ayı geçmemek üzere bir süre verir, bu süre içinde elektronik sertifika hizmet sağlayıcısının faaliyetlerini durdurur. Sürenin sonunda eksikliklerin giderilmemesi halinde elektronik sertifika hizmet sağlayıcısının faaliyetine son verir. Kurumun bu kararlarına karşı 19 uncu maddenin ikinci fıkrası hükümleri gereğince itiraz edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Elektronik sertifika hizmet sağlayıcılarının faaliyetlerinin devamı sırasında bu maddede gösterilen şartları kaybetmeleri hâlinde de yukarıdaki fıkra hükümleri uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Elektronik sertifika hizmet sağlayıcıları, Kurumun belirleyeceği ücret alt ve üst sınırlarına uymak zorundadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m9",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Nitelikli elektronik sertifika",
+   "tam_metin": "(1) Nitelikli elektronik sertifikada;\na) Sertifikanın \"nitelikli elektronik sertifika\" olduğuna dair bir ibarenin,\nb) Sertifika hizmet sağlayıcısının kimlik bilgileri ve kurulduğu ülke adının,\nc) İmza sahibinin teşhis edilebileceği kimlik bilgilerinin,\nd) Elektronik imza oluşturma verisine karşılık gelen imza doğrulama verisinin,\ne) Sertifikanın geçerlilik süresinin başlangıç ve bitiş tarihlerinin,\nf) Sertifikanın seri numarasının,\ng) Sertifika sahibi diğer bir kişi adına hareket ediyorsa bu yetkisine ilişkin bilginin,\nh) Sertifika sahibi talep ederse meslekî veya diğer kişisel bilgilerinin,\nı) Varsa sertifikanın kullanım şartları ve kullanılacağı işlemlerdeki maddî sınırlamalara ilişkin bilgilerin,\nj) Sertifika hizmet sağlayıcısının sertifikada yer alan bilgileri doğrulayan güvenli elektronik imzasının, bulunması zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Nitelikli elektronik sertifikada;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Sertifikanın \"nitelikli elektronik sertifika\" olduğuna dair bir ibarenin,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sertifika hizmet sağlayıcısının kimlik bilgileri ve kurulduğu ülke adının,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İmza sahibinin teşhis edilebileceği kimlik bilgilerinin,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Elektronik imza oluşturma verisine karşılık gelen imza doğrulama verisinin,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Sertifikanın geçerlilik süresinin başlangıç ve bitiş tarihlerinin,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Sertifikanın seri numarasının,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Sertifika sahibi diğer bir kişi adına hareket ediyorsa bu yetkisine ilişkin bilginin,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Sertifika sahibi talep ederse meslekî veya diğer kişisel bilgilerinin,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Varsa sertifikanın kullanım şartları ve kullanılacağı işlemlerdeki maddî sınırlamalara ilişkin bilgilerin,"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Sertifika hizmet sağlayıcısının sertifikada yer alan bilgileri doğrulayan güvenli elektronik imzasının, bulunması zorunludur."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m10",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Elektronik sertifika hizmet sağlayıcısının yükümlülükleri",
+   "tam_metin": "(1) Elektronik sertifika hizmet sağlayıcısı;\na) Hizmetin gerektirdiği nitelikte personel istihdam etmekle,\nb) (Değişik: 14/1/2016-6661/7 md.) Nitelikli sertifika verdiği kişilerin kimliğini resmî belgelere göre veya Türkiye Cumhuriyeti kimlik kartı vasıtasıyla uzaktan güvenilir bir biçimde tespit etmekle,\nc) Sertifika sahibinin diğer bir kişi adına hareket edebilme yetkisi, meslekî veya diğer kişisel bilgilerinin sertifikada bulunması durumunda, bu bilgileri de resmî belgelere dayandırarak güvenilir bir biçimde belirlemekle,\nd) İmza oluşturma verisinin sertifika hizmet sağlayıcısı tarafından veya sertifika talep eden kişi tarafından sertifika hizmet sağlayıcısına ait yerlerde üretilmesi durumunda bu işlemin gizliliğini sağlamak veya sertifika hizmet sağlayıcısının sağladığı araçlarla üretilmesi durumunda, bu işleyişin güvenliğini sağlamakla,\ne) (Değişik: 14/1/2016-6661/7 md.) Kanunlarda öngörülen sınırlamalar saklı kalmak üzere sertifikanın kullanımına ilişkin özellikler, uyuşmazlıkların çözüm yolları ile ilgili şartlar ve güvenli elektronik imzanın elle atılan imza ile eşdeğer olduğu hakkında talep eden kişiyi sertifikanın tesliminden önce bilgilendirmekle,\nf) (Değişik: 14/1/2016-6661/7 md.) Sertifikada bulunan imza doğrulama verisine karşılık gelen imza oluşturma verisini başkasına kullandırmaması konusunda, sertifika sahibini bilgilendirmekle,\ng) Yaptığı hizmetlere ilişkin tüm kayıtları yönetmelikle belirlenen süreyle saklamakla,\nh) Faaliyetine son vereceği tarihten en az üç ay önce durumu Kuruma ve elektronik sertifika sahibine bildirmekle, yükümlüdür.\n(2) Elektronik sertifika hizmet sağlayıcısı üretilen imza oluşturma verisinin bir kopyasını alamaz veya bu veriyi saklayamaz.\n(3) (Ek fıkra:28/1/2021-7263/11 md.) Elektronik sertifika hizmet sağlayıcısı, nitelikli sertifika verdiği kişilerin kimlik bilgilerini Türkiye Cumhuriyeti kimlik kartı vasıtasıyla uzaktan güvenilir bir biçimde tespit etmiş ise nitelikli sertifikayı kimlik kartına uzaktan güvenilir bir biçimde yükleyebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Hizmetin gerektirdiği nitelikte personel istihdam etmekle,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Değişik: 14/1/2016-6661/7 md.) Nitelikli sertifika verdiği kişilerin kimliğini resmî belgelere göre veya Türkiye Cumhuriyeti kimlik kartı vasıtasıyla uzaktan güvenilir bir biçimde tespit etmekle,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Sertifika sahibinin diğer bir kişi adına hareket edebilme yetkisi, meslekî veya diğer kişisel bilgilerinin sertifikada bulunması durumunda, bu bilgileri de resmî belgelere dayandırarak güvenilir bir biçimde belirlemekle,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İmza oluşturma verisinin sertifika hizmet sağlayıcısı tarafından veya sertifika talep eden kişi tarafından sertifika hizmet sağlayıcısına ait yerlerde üretilmesi durumunda bu işlemin gizliliğini sağlamak veya sertifika hizmet sağlayıcısının sağladığı araçlarla üretilmesi durumunda, bu işleyişin güvenliğini sağlamakla,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "(Değişik: 14/1/2016-6661/7 md.) Kanunlarda öngörülen sınırlamalar saklı kalmak üzere sertifikanın kullanımına ilişkin özellikler, uyuşmazlıkların çözüm yolları ile ilgili şartlar ve güvenli elektronik imzanın elle atılan imza ile eşdeğer olduğu hakkında talep eden kişiyi sertifikanın tesliminden önce bilgilendirmekle,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "(Değişik: 14/1/2016-6661/7 md.) Sertifikada bulunan imza doğrulama verisine karşılık gelen imza oluşturma verisini başkasına kullandırmaması konusunda, sertifika sahibini bilgilendirmekle,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Yaptığı hizmetlere ilişkin tüm kayıtları yönetmelikle belirlenen süreyle saklamakla,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Faaliyetine son vereceği tarihten en az üç ay önce durumu Kuruma ve elektronik sertifika sahibine bildirmekle, yükümlüdür."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı üretilen imza oluşturma verisinin bir kopyasını alamaz veya bu veriyi saklayamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Ek fıkra:28/1/2021-7263/11 md.) Elektronik sertifika hizmet sağlayıcısı, nitelikli sertifika verdiği kişilerin kimlik bilgilerini Türkiye Cumhuriyeti kimlik kartı vasıtasıyla uzaktan güvenilir bir biçimde tespit etmiş ise nitelikli sertifikayı kimlik kartına uzaktan güvenilir bir biçimde yükleyebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m11",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Nitelikli elektronik sertifikaların iptal edilmesi",
+   "tam_metin": "(1) Elektronik sertifika hizmet sağlayıcısı;\na) Nitelikli elektronik sertifika sahibinin talebi,\nb) Sağladığı nitelikli elektronik sertifikaya ilişkin veri tabanında bulunan bilgilerin sahteliğinin veya yanlışlığının ortaya çıkması veya bilgilerin değişmesi,\nc) Nitelikli elektronik sertifika sahibinin fiil ehliyetinin sınırlandığının, iflâsının veya gaipliğinin ya da ölümünün öğrenilmesi, Durumunda vermiş olduğu nitelikli elektronik sertifikaları derhâl iptal eder.\n(2) Elektronik sertifika hizmet sağlayıcısı, nitelikli elektronik sertifikaların iptal edildiği zamanın tam olarak tespit edilmesine imkân veren ve üçüncü kişilerin hızlı ve güvenli bir biçimde ulaşabileceği bir kayıt oluşturur.\n(3) Elektronik sertifika hizmet sağlayıcısı, faaliyetine son vermesi ve vermiş olduğu nitelikli elektronik sertifikaların başka bir elektronik sertifika hizmet sağlayıcısı tarafından kullanımının sağlanamaması durumunda vermiş olduğu nitelikli elektronik sertifikaları derhâl iptal eder.\n(4) Elektronik sertifika hizmet sağlayıcısının faaliyetine Kurum tarafından son verilmesi halinde Kurum, faaliyetine son verilen elektronik sertifika hizmet sağlayıcısının vermiş olduğu nitelikli elektronik sertifikaların başka bir elektronik sertifika hizmet sağlayıcısına devredilmesine karar verir ve durumu ilgililere duyurur.\n(5) Elektronik sertifika hizmet sağlayıcısı geçmişe yönelik olarak nitelikli elektronik sertifika iptal edemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Nitelikli elektronik sertifika sahibinin talebi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sağladığı nitelikli elektronik sertifikaya ilişkin veri tabanında bulunan bilgilerin sahteliğinin veya yanlışlığının ortaya çıkması veya bilgilerin değişmesi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Nitelikli elektronik sertifika sahibinin fiil ehliyetinin sınırlandığının, iflâsının veya gaipliğinin ya da ölümünün öğrenilmesi, Durumunda vermiş olduğu nitelikli elektronik sertifikaları derhâl iptal eder."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı, nitelikli elektronik sertifikaların iptal edildiği zamanın tam olarak tespit edilmesine imkân veren ve üçüncü kişilerin hızlı ve güvenli bir biçimde ulaşabileceği bir kayıt oluşturur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı, faaliyetine son vermesi ve vermiş olduğu nitelikli elektronik sertifikaların başka bir elektronik sertifika hizmet sağlayıcısı tarafından kullanımının sağlanamaması durumunda vermiş olduğu nitelikli elektronik sertifikaları derhâl iptal eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Elektronik sertifika hizmet sağlayıcısının faaliyetine Kurum tarafından son verilmesi halinde Kurum, faaliyetine son verilen elektronik sertifika hizmet sağlayıcısının vermiş olduğu nitelikli elektronik sertifikaların başka bir elektronik sertifika hizmet sağlayıcısına devredilmesine karar verir ve durumu ilgililere duyurur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı geçmişe yönelik olarak nitelikli elektronik sertifika iptal edemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m12",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Bilgilerin korunması",
+   "tam_metin": "(1) Elektronik sertifika hizmet sağlayıcısı;\na) Elektronik sertifika talep eden kişiden, elektronik sertifika vermek için gerekli bilgiler hariç bilgi talep edemez ve bu bilgileri kişinin rızası dışında elde edemez,\nb) Elektronik sertifika sahibinin izni olmaksızın sertifikayı üçüncü kişilerin ulaşabileceği ortamlarda bulunduramaz,\nc) Elektronik sertifika talep eden kişinin yazılı rızası olmaksızın üçüncü kişilerin kişisel verileri elde etmesini engeller. Bu bilgileri sertifika sahibinin onayı olmaksızın üçüncü kişilere iletemez ve başka amaçlarla kullanamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Elektronik sertifika talep eden kişiden, elektronik sertifika vermek için gerekli bilgiler hariç bilgi talep edemez ve bu bilgileri kişinin rızası dışında elde edemez,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Elektronik sertifika sahibinin izni olmaksızın sertifikayı üçüncü kişilerin ulaşabileceği ortamlarda bulunduramaz,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Elektronik sertifika talep eden kişinin yazılı rızası olmaksızın üçüncü kişilerin kişisel verileri elde etmesini engeller. Bu bilgileri sertifika sahibinin onayı olmaksızın üçüncü kişilere iletemez ve başka amaçlarla kullanamaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m13",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Hukukî sorumluluk",
+   "tam_metin": "(1) Elektronik sertifika hizmet sağlayıcısının, elektronik sertifika sahibine karşı sorumluluğu genel hükümlere tâbidir.\n(2) Elektronik sertifika hizmet sağlayıcısı, bu Kanun veya bu Kanuna dayanılarak çıkarılan yönetmelik hükümlerinin ihlâli suretiyle üçüncü kişilere verdiği zararları tazminle yükümlüdür. Elektronik sertifika hizmet sağlayıcısı kusursuzluğunu ispat ettiği takdirde tazminat ödeme yükümlülüğü doğmaz.\n(3) Elektronik sertifika hizmet sağlayıcısı, söz konusu yükümlülük ihlâlinin istihdam ettiği kişilerin davranışına dayanması hâlinde de zarardan sorumlu olup, elektronik sertifika hizmet sağlayıcısı, bu sorumluluğundan, Borçlar Kanununun 55 inci maddesinde öngörülen türden bir kurtuluş kanıtı getirerek kurtulamaz.\n(4) Nitelikli elektronik sertifikanın içerdiği kullanım ve maddî kapsamına ilişkin sınırlamalar hariç olmak üzere, elektronik sertifika hizmet sağlayıcısının üçüncü kişilere ve nitelikli elektronik imza sahibine karşı sorumluluğunu ortadan kaldıran veya sınırlandıran her türlü şart geçersizdir.\n(5) Elektronik sertifika hizmet sağlayıcısı, bu Kanundan doğan yükümlülüklerini yerine getirmemesi sonucu doğan zararların karşılanması amacıyla sertifika malî sorumluluk sigortası yaptırmak zorundadır. Sigortaya ilişkin usul ve esaslar Hazine Müsteşarlığının görüşü alınarak Kurum tarafından çıkarılacak yönetmelikle belirlenir.\n(6) Bu maddede öngörülen sertifika malî sorumluluk sigortası Türkiye'de ilgili branşta çalışmaya yetkili olan sigorta şirketleri tarafından yapılır. Bu sigorta şirketleri sertifika malî sorumluluk sigortasını yapmakla yükümlüdürler. Bu yükümlülüğe uymayan sigorta şirketlerine Hazine Müsteşarlığınca sekizmilyar lira idarî para cezası verilir. Bu para cezasının tahsilinde ve cezaya itiraz usulünde 18 inci madde hükümleri uygulanır.\n(7) Elektronik sertifika hizmet sağlayıcısı, nitelikli elektronik sertifikayı elektronik imza sahibine sigorta ettirerek teslim etmekle yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik sertifika hizmet sağlayıcısının, elektronik sertifika sahibine karşı sorumluluğu genel hükümlere tâbidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı, bu Kanun veya bu Kanuna dayanılarak çıkarılan yönetmelik hükümlerinin ihlâli suretiyle üçüncü kişilere verdiği zararları tazminle yükümlüdür. Elektronik sertifika hizmet sağlayıcısı kusursuzluğunu ispat ettiği takdirde tazminat ödeme yükümlülüğü doğmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı, söz konusu yükümlülük ihlâlinin istihdam ettiği kişilerin davranışına dayanması hâlinde de zarardan sorumlu olup, elektronik sertifika hizmet sağlayıcısı, bu sorumluluğundan, Borçlar Kanununun 55 inci maddesinde öngörülen türden bir kurtuluş kanıtı getirerek kurtulamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Nitelikli elektronik sertifikanın içerdiği kullanım ve maddî kapsamına ilişkin sınırlamalar hariç olmak üzere, elektronik sertifika hizmet sağlayıcısının üçüncü kişilere ve nitelikli elektronik imza sahibine karşı sorumluluğunu ortadan kaldıran veya sınırlandıran her türlü şart geçersizdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı, bu Kanundan doğan yükümlülüklerini yerine getirmemesi sonucu doğan zararların karşılanması amacıyla sertifika malî sorumluluk sigortası yaptırmak zorundadır. Sigortaya ilişkin usul ve esaslar Hazine Müsteşarlığının görüşü alınarak Kurum tarafından çıkarılacak yönetmelikle belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bu maddede öngörülen sertifika malî sorumluluk sigortası Türkiye'de ilgili branşta çalışmaya yetkili olan sigorta şirketleri tarafından yapılır. Bu sigorta şirketleri sertifika malî sorumluluk sigortasını yapmakla yükümlüdürler. Bu yükümlülüğe uymayan sigorta şirketlerine Hazine Müsteşarlığınca sekizmilyar lira idarî para cezası verilir. Bu para cezasının tahsilinde ve cezaya itiraz usulünde 18 inci madde hükümleri uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Elektronik sertifika hizmet sağlayıcısı, nitelikli elektronik sertifikayı elektronik imza sahibine sigorta ettirerek teslim etmekle yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m14",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yabancı elektronik sertifikalar",
+   "tam_metin": "(1) Yabancı bir ülkede kurulu bir elektronik sertifika hizmet sağlayıcısı tarafından verilen elektronik sertifikaların hukukî sonuçları milletlerarası anlaşmalarla belirlenir.\n(2) Yabancı bir ülkede kurulu bir elektronik sertifika hizmet sağlayıcısı tarafından verilen elektronik sertifikaların, Türkiye'de kurulu bir elektronik sertifika hizmet sağlayıcısı tarafından kabul edilmesi durumunda, bu elektronik sertifikalar nitelikli elektronik sertifika sayılır. Bu elektronik sertifikaların kullanılması sonucunda doğacak zararlardan, Türkiye'deki elektronik sertifika hizmet sağlayıcısı da sorumludur. ÜÇÜNCÜ KISIM Denetim ve Ceza Hükümleri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yabancı bir ülkede kurulu bir elektronik sertifika hizmet sağlayıcısı tarafından verilen elektronik sertifikaların hukukî sonuçları milletlerarası anlaşmalarla belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yabancı bir ülkede kurulu bir elektronik sertifika hizmet sağlayıcısı tarafından verilen elektronik sertifikaların, Türkiye'de kurulu bir elektronik sertifika hizmet sağlayıcısı tarafından kabul edilmesi durumunda, bu elektronik sertifikalar nitelikli elektronik sertifika sayılır. Bu elektronik sertifikaların kullanılması sonucunda doğacak zararlardan, Türkiye'deki elektronik sertifika hizmet sağlayıcısı da sorumludur. ÜÇÜNCÜ KISIM Denetim ve Ceza Hükümleri",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m15",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Denetim",
+   "tam_metin": "(1) Elektronik sertifika hizmet sağlayıcılarının bu Kanunun uygulanmasına ilişkin faaliyet ve işlemlerinin denetimi Kurumca yerine getirilir.\n(2) Kurum, gerekli gördüğü zamanlarda elektronik sertifika hizmet sağlayıcılarını denetleyebilir. Denetleme sırasında, denetleme yapmaya yetkili görevliler tarafından her türlü defter, belge ve kayıtların verilmesi, yönetim yerleri, binalar ve eklentilerine girme, yazılı ve sözlü bilgi alma, örnek alma ve işlem ve hesapları denetleme isteminin elektronik sertifika hizmet sağlayıcıları ve ilgililer tarafından yerine getirilmesi zorunludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Elektronik sertifika hizmet sağlayıcılarının bu Kanunun uygulanmasına ilişkin faaliyet ve işlemlerinin denetimi Kurumca yerine getirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kurum, gerekli gördüğü zamanlarda elektronik sertifika hizmet sağlayıcılarını denetleyebilir. Denetleme sırasında, denetleme yapmaya yetkili görevliler tarafından her türlü defter, belge ve kayıtların verilmesi, yönetim yerleri, binalar ve eklentilerine girme, yazılı ve sözlü bilgi alma, örnek alma ve işlem ve hesapları denetleme isteminin elektronik sertifika hizmet sağlayıcıları ve ilgililer tarafından yerine getirilmesi zorunludur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m16",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "İmza oluşturma verilerinin izinsiz kullanımı",
+   "tam_metin": "(1) (Değişik: 23/1/2008 – 5728/525 md.) Elektronik imza oluşturma amacı ile ilgili kişinin rızası dışında; imza oluşturma verisi veya imza oluşturma aracını elde eden, veren, kopyalayan ve bu araçları yeniden oluşturanlar ile izinsiz elde edilen imza oluşturma araçlarını kullanarak izinsiz elektronik imza oluşturanlar bir yıldan üç yıla kadar hapis ve elli günden az olmamak üzere adlî para cezasıyla cezalandırılırlar.\n(2) Yukarıdaki fıkrada belirtilen suçlar elektronik sertifika hizmet sağlayıcısı çalışanları tarafından işlenirse bu cezalar yarısına kadar artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 23/1/2008 – 5728/525 md.) Elektronik imza oluşturma amacı ile ilgili kişinin rızası dışında; imza oluşturma verisi veya imza oluşturma aracını elde eden, veren, kopyalayan ve bu araçları yeniden oluşturanlar ile izinsiz elde edilen imza oluşturma araçlarını kullanarak izinsiz elektronik imza oluşturanlar bir yıldan üç yıla kadar hapis ve elli günden az olmamak üzere adlî para cezasıyla cezalandırılırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yukarıdaki fıkrada belirtilen suçlar elektronik sertifika hizmet sağlayıcısı çalışanları tarafından işlenirse bu cezalar yarısına kadar artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m17",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Elektronik sertifikalarda sahtekârlık",
+   "tam_metin": "(1) (Değişik: 23/1/2008 – 5728/526 md.) Tamamen veya kısmen sahte elektronik sertifika oluşturanlar veya geçerli olarak oluşturulan elektronik sertifikaları taklit veya tahrif edenler ile bu elektronik sertifikaları bilerek kullananlar, iki yıldan beş yıla kadar hapis ve yüz günden az olmamak üzere adlî para cezasıyla cezalandırılır.\n(2) Yukarıdaki fıkrada belirtilen suçlar elektronik sertifika hizmet sağlayıcısı çalışanları tarafından işlenirse bu cezalar yarısına kadar artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 23/1/2008 – 5728/526 md.) Tamamen veya kısmen sahte elektronik sertifika oluşturanlar veya geçerli olarak oluşturulan elektronik sertifikaları taklit veya tahrif edenler ile bu elektronik sertifikaları bilerek kullananlar, iki yıldan beş yıla kadar hapis ve yüz günden az olmamak üzere adlî para cezasıyla cezalandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yukarıdaki fıkrada belirtilen suçlar elektronik sertifika hizmet sağlayıcısı çalışanları tarafından işlenirse bu cezalar yarısına kadar artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m18",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 18",
+   "madde_basligi": "İdarî para cezaları",
+   "tam_metin": "(1) (Değişik: 23/1/2008 – 5728/527 md.) Bu Kanunun;\na) 10 uncu maddesindeki yükümlülüklerinden herhangi birini yerine getirmeyen elektronik sertifika hizmet sağlayıcısına onbeşbin Türk Lirasından otuzbin Türk Lirasına kadar,\nb) 11 inci maddesindeki yükümlülüklerden herhangi birini yerine getirmeyen elektronik sertifika hizmet sağlayıcısına onikibin Türk Lirasından yirmibin Türk Lirasına kadar,\nc) 12 nci maddesi hükümlerine aykırı hareket edenler hakkında onbeşbin Türk Lirasından otuzbin Türk Lirasına kadar,\nd) 13 üncü maddesinin beşinci ve yedinci fıkralarındaki yükümlülükleri yerine getirmeyen elektronik sertifika hizmet sağlayıcısına onikibin Türk Lirasından yirmibin Türk Lirasına kadar,\ne) 15 inci maddesi hükümlerine aykırı hareket eden elektronik sertifika hizmet sağlayıcısına otuzbin Türk Lirasından ellibin Türk Lirasına kadar, idarî para cezası Telekomünikasyon Kurulu tarafından verilir. Bu madde hükümlerine göre ilgili tüzel kişi hakkında verilecek olan idarî para cezasının üst sınırı yetmişbeşbin Türk Lirasıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 23/1/2008 – 5728/527 md.) Bu Kanunun;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "10 uncu maddesindeki yükümlülüklerinden herhangi birini yerine getirmeyen elektronik sertifika hizmet sağlayıcısına onbeşbin Türk Lirasından otuzbin Türk Lirasına kadar,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "11 inci maddesindeki yükümlülüklerden herhangi birini yerine getirmeyen elektronik sertifika hizmet sağlayıcısına onikibin Türk Lirasından yirmibin Türk Lirasına kadar,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "12 nci maddesi hükümlerine aykırı hareket edenler hakkında onbeşbin Türk Lirasından otuzbin Türk Lirasına kadar,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "13 üncü maddesinin beşinci ve yedinci fıkralarındaki yükümlülükleri yerine getirmeyen elektronik sertifika hizmet sağlayıcısına onikibin Türk Lirasından yirmibin Türk Lirasına kadar,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "15 inci maddesi hükümlerine aykırı hareket eden elektronik sertifika hizmet sağlayıcısına otuzbin Türk Lirasından ellibin Türk Lirasına kadar, idarî para cezası Telekomünikasyon Kurulu tarafından verilir. Bu madde hükümlerine göre ilgili tüzel kişi hakkında verilecek olan idarî para cezasının üst sınırı yetmişbeşbin Türk Lirasıdır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m19",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Tüzel kişilere özgü güvenlik tedbirleri",
+   "tam_metin": "(1) (Değişik: 23/1/2008 – 5728/528 md.) Bu Kanunda tanımlanan suçlar dolayısıyla ilgili tüzel kişiler hakkında Türk Ceza Kanununun 60 ıncı maddesi hükmüne göre tüzel kişilere özgü güvenlik tedbirlerine hükmolunur.\n(2) İdarî para cezasını gerektiren eylemlerin işlendikleri tarihten itibaren geriye doğru üç yıl içinde üçüncü kez işlenmesi hâlinde Kurum tarafından elektronik sertifika hizmet sağlayıcısı tüzel kişinin faaliyet izninin iptaline karar verilir. DÖRDÜNCÜ KISIM Çeşitli Hükümler",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 23/1/2008 – 5728/528 md.) Bu Kanunda tanımlanan suçlar dolayısıyla ilgili tüzel kişiler hakkında Türk Ceza Kanununun 60 ıncı maddesi hükmüne göre tüzel kişilere özgü güvenlik tedbirlerine hükmolunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İdarî para cezasını gerektiren eylemlerin işlendikleri tarihten itibaren geriye doğru üç yıl içinde üçüncü kez işlenmesi hâlinde Kurum tarafından elektronik sertifika hizmet sağlayıcısı tüzel kişinin faaliyet izninin iptaline karar verilir. DÖRDÜNCÜ KISIM Çeşitli Hükümler",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m20",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yönetmelik",
+   "tam_metin": "(1) (Değişik:28/1/2021-7263/12 md.) Bu Kanunun uygulanmasına ilişkin usul ve esaslar, ilgili kurum ve kuruluşların görüşü alınarak Kurum tarafından çıkarılacak yönetmeliklerle düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:28/1/2021-7263/12 md.) Bu Kanunun uygulanmasına ilişkin usul ve esaslar, ilgili kurum ve kuruluşların görüşü alınarak Kurum tarafından çıkarılacak yönetmeliklerle düzenlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m21",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Kamu kurum ve kuruluşları hakkında uygulanmayacak hükümler",
+   "tam_metin": "(1) (Değişik:28/1/2021-7263/13 md.) Bu Kanunun 19 uncu maddesi hükmü, elektronik sertifika hizmet sağlama faaliyeti yerine getiren kamu kurum ve kuruluşları hakkında uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik:28/1/2021-7263/13 md.) Bu Kanunun 19 uncu maddesi hükmü, elektronik sertifika hizmet sağlama faaliyeti yerine getiren kamu kurum ve kuruluşları hakkında uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m22",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 22",
+   "madde_basligi": "(22.4.1926 tarihli ve 818 sayılı Borçlar Kanunu ile…",
+   "tam_metin": "(1) (22.4.1926 tarihli ve 818 sayılı Borçlar Kanunu ile ilgili olup yerine",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(22.4.1926 tarihli ve 818 sayılı Borçlar Kanunu ile ilgili olup yerine",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m23",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 23",
+   "madde_basligi": "işlenmiştir.)",
+   "tam_metin": "(1) (18.6.1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(18.6.1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_em1",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Ek Madde 1",
+   "madde_basligi": "Elektronik mühür",
+   "tam_metin": "(1) (Ek:28/1/2021-7263/14 md.) Elektronik mühür, başka bir elektronik veriye eklenen veya elektronik veriyle mantıksal bağlantısı bulunan ve mühür sahibinin bilgilerini doğrulama amacıyla kullanılan elektronik veridir.\n(2) Elektronik mühür sahibi; elektronik mührü oluşturan kamu kurum ve kuruluşları, kamu idareleri, kamu kurumu niteliğindeki meslek kuruluşları ve üst kuruluşları, kamu ve özel hukuk tüzel kişileri ile yargı mercileri ve noterliklerdir.\n(3) Elektronik mühür, elektronik belgenin veya verinin mühür sahibi tarafından oluşturulduğunu, belgenin veya verinin kaynağını ve bütünlüğünü garanti eden delil kaydıdır.\n(4) Elektronik mühür, resmî mühür dâhil her türlü fiziki mühür ile aynı hukuki niteliği haizdir.\n(5) Elektronik mühür oluşturma amacı ile ilgili mühür sahibinin rızası veya talebi dışında; mühür oluşturma verisi veya mühür oluşturma aracını elde eden, veren, kopyalayan ve bu araçları yeniden oluşturanlar ile izinsiz elde edilen mühür oluşturma araçlarını kullanarak izinsiz elektronik mühür oluşturanlar bir yıldan üç yıla kadar hapis ve elli günden az olmamak üzere adlî para cezasıyla cezalandırılırlar. Suçun elektronik sertifika hizmet sağlayıcısı çalışanları tarafından işlenmesi halinde, bu cezalar yarısına kadar artırılır.\n(6) Kanunlarda yer alan elektronik imzaya ilişkin hükümler, kıyasen elektronik mühür hakkında da uygulanır.\n(7) Elektronik sertifika hizmet sağlayıcılarının kanunlarda yer alan elektronik imza ile ilgili hak, yetki ve yükümlülükleri, elektronik mühür hakkında da uygulanır. Bu yükümlülüklere aykırı hareket eden elektronik sertifika hizmet sağlayıcıları hakkında 18 inci maddede belirtilen idari para cezaları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:28/1/2021-7263/14 md.) Elektronik mühür, başka bir elektronik veriye eklenen veya elektronik veriyle mantıksal bağlantısı bulunan ve mühür sahibinin bilgilerini doğrulama amacıyla kullanılan elektronik veridir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Elektronik mühür sahibi; elektronik mührü oluşturan kamu kurum ve kuruluşları, kamu idareleri, kamu kurumu niteliğindeki meslek kuruluşları ve üst kuruluşları, kamu ve özel hukuk tüzel kişileri ile yargı mercileri ve noterliklerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Elektronik mühür, elektronik belgenin veya verinin mühür sahibi tarafından oluşturulduğunu, belgenin veya verinin kaynağını ve bütünlüğünü garanti eden delil kaydıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Elektronik mühür, resmî mühür dâhil her türlü fiziki mühür ile aynı hukuki niteliği haizdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Elektronik mühür oluşturma amacı ile ilgili mühür sahibinin rızası veya talebi dışında; mühür oluşturma verisi veya mühür oluşturma aracını elde eden, veren, kopyalayan ve bu araçları yeniden oluşturanlar ile izinsiz elde edilen mühür oluşturma araçlarını kullanarak izinsiz elektronik mühür oluşturanlar bir yıldan üç yıla kadar hapis ve elli günden az olmamak üzere adlî para cezasıyla cezalandırılırlar. Suçun elektronik sertifika hizmet sağlayıcısı çalışanları tarafından işlenmesi halinde, bu cezalar yarısına kadar artırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kanunlarda yer alan elektronik imzaya ilişkin hükümler, kıyasen elektronik mühür hakkında da uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Elektronik sertifika hizmet sağlayıcılarının kanunlarda yer alan elektronik imza ile ilgili hak, yetki ve yükümlülükleri, elektronik mühür hakkında da uygulanır. Bu yükümlülüklere aykırı hareket eden elektronik sertifika hizmet sağlayıcıları hakkında 18 inci maddede belirtilen idari para cezaları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_em2",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Ek Madde 2",
+   "madde_basligi": "İnternet sitesi kimlik doğrulama sertifikası ve diğer elektronik sertifikalar",
+   "tam_metin": "(1) (Ek:28/1/2021-7263/15 md.) İnternet sitesi kimlik doğrulama sertifikası, bir internet sitesi ile bu sitenin sahibi olan gerçek veya tüzel kişinin bilgilerini birbirine bağlayan elektronik kayıttır.\n(2) Benzer altyapıyı kullanan diğer elektronik sertifikalar, elektronik veriyi şifreleme veya verinin bütünlüğünü, inkâr edilemezliğini ve kaynağını belirleme gibi amaçlarla kullanılmak üzere elektronik sertifika hizmet sağlayıcıları tarafından açık anahtar altyapısı vasıtasıyla üretilen sertifikalardır.\n(3) Kanunlarda yer alan elektronik imzaya ilişkin hükümler, kıyasen internet sitesi kimlik doğrulama sertifikası ve benzer altyapıyı kullanan diğer elektronik sertifikalar hakkında da uygulanır.\n(4) Elektronik sertifika hizmet sağlayıcılarının kanunlarda yer alan elektronik imza ile ilgili hak, yetki ve yükümlülükleri, internet sitesi kimlik doğrulama sertifikası ve benzer altyapıyı kullanan diğer elektronik sertifikalar hakkında da uygulanır. Bu yükümlülüklere aykırı hareket eden elektronik sertifika hizmet sağlayıcıları hakkında 18 inci maddede belirtilen idari para cezaları uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek:28/1/2021-7263/15 md.) İnternet sitesi kimlik doğrulama sertifikası, bir internet sitesi ile bu sitenin sahibi olan gerçek veya tüzel kişinin bilgilerini birbirine bağlayan elektronik kayıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Benzer altyapıyı kullanan diğer elektronik sertifikalar, elektronik veriyi şifreleme veya verinin bütünlüğünü, inkâr edilemezliğini ve kaynağını belirleme gibi amaçlarla kullanılmak üzere elektronik sertifika hizmet sağlayıcıları tarafından açık anahtar altyapısı vasıtasıyla üretilen sertifikalardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kanunlarda yer alan elektronik imzaya ilişkin hükümler, kıyasen internet sitesi kimlik doğrulama sertifikası ve benzer altyapıyı kullanan diğer elektronik sertifikalar hakkında da uygulanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Elektronik sertifika hizmet sağlayıcılarının kanunlarda yer alan elektronik imza ile ilgili hak, yetki ve yükümlülükleri, internet sitesi kimlik doğrulama sertifikası ve benzer altyapıyı kullanan diğer elektronik sertifikalar hakkında da uygulanır. Bu yükümlülüklere aykırı hareket eden elektronik sertifika hizmet sağlayıcıları hakkında 18 inci maddede belirtilen idari para cezaları uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m25",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Kanun yayımı tarihinden altı ay sonra yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun yayımı tarihinden altı ay sonra yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5070_m26",
+   "bolum": "İKİNCİ BÖLÜM - Elektronik Sertifika Hizmet Sağlayıcısı, Nitelikli Elektronik Sertifika ve Yabancı Elektronik Sertifikalar",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

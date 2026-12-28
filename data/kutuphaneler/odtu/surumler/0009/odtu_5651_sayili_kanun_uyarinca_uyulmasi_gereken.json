@@ -1,0 +1,111 @@
+{
+ "mevzuat_id": "mevzuat:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken",
+ "ad": "ODTÜ 5651 Sayılı Kanun Uyarınca Uyulması Gereken Kurallar",
+ "kisa_ad": "5651 Sayılı Kanun Uyarınca Uyulması Gereken Kurallar",
+ "madde_prefix": "odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken",
+ "norm_turu": "Kurallar",
+ "norm_seviyesi": 6,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "118 5651 Sayılı Kanun Uyarınca Uyulması Gereken Kurallar.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken_giris",
+   "bolum": "GİRİŞ",
+   "madde_no": "Giriş",
+   "madde_basligi": "Dayanak ve karar",
+   "tam_metin": "(1) ODTÜ Yerel Alan Ağında 5651 Sayılı Kanun Uyarınca Uyulması Gereken Kurallar [1]",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ Yerel Alan Ağında 5651 Sayılı Kanun Uyarınca Uyulması Gereken Kurallar [1]",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken_m1",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç Bu belge, ODTÜ bünyesinde faaliyet gösteren akademik…",
+   "tam_metin": "(1) Amaç Bu belge, ODTÜ bünyesinde faaliyet gösteren akademik ve idari birimler ile ODTÜ bilişim kaynakları kullanıcılarının 5651 sayılı kanun ve ilgili mevzuat çerçevesinde uymakla yükümlü olduğu kuralları belirlemek amacıyla hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Amaç Bu belge, ODTÜ bünyesinde faaliyet gösteren akademik ve idari birimler ile ODTÜ bilişim kaynakları kullanıcılarının 5651 sayılı kanun ve ilgili mevzuat çerçevesinde uymakla yükümlü olduğu kuralları belirlemek amacıyla hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken_m2",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Tanımlar : [2] Kurum : Telekomünikasyon Kurumu Başkanlık…",
+   "tam_metin": "(1) Tanımlar : [2] Kurum : Telekomünikasyon Kurumu Başkanlık : Kurum bünyesinde bulunan Telekomünikasyon İletişim Başkanlığı İnternet Ortamı : Haberleşme ile kişisel veya kurumsal bilgisayar sistemleri dışında kalan ve kamuya açık olan İnternet üzerinde oluşturulan ortam İçerik Sağlayıcı : İnternet ortamı üzerinden kullanıcılara sunulan her türlü bilgi veya veriyi üreten, değiştiren ve sağlayan gerçek veya tüzel kişiler Yer Sağlayıcı : İnternet ortamında hizmet ve içerikleri barındıran sistemleri sağlayan veya işleten gerçek veya tüzel kişiler İnternet Toplu Kullanım Sağlayıcı : Kişilere belli bir yerde ve belli bir süre İnternet ortamı kullanım olanağı sağlayan gerçek veya tüzel kişiler IP Adresi : Belirli bir ağa bağlı cihazların birbirini tanımak, birbirleriyle iletişim kurmak ve veri alışverişinde bulunmak için kullandıkları İnternet Protokolü standartlarına göre verilen adres (IP: Internet Protocol) Yer Sağlayıcı Trafik Bilgisi : İnternet ortamındaki her türlü yer sağlamaya ilişkin olarak; kaynak IP adresi, hedef IP adresi, bağlantı tarih ve saat bilgisi, istenen sayfa adresi, işlem bilgisi (GET, POST komut detayları) ve sonuç bilgileri gibi bilgiler İç IP Dağıtım Logları : Kendi iç ağlarında dağıtılan IP adres bilgilerini, kullanıma başlama ve bitiş tarih ve saatini ve bu IP adreslerini kullanan bilgisayarların tekil ağ cihaz numarasını (MAC adresi) gösteren bilgiler 2. Sorumluluklar ve Yükümlülükler 2.1. İçerik Sağlayıcının Sorumlulukları ve Yükümlülükleri Sayfa no: 1/3 5651 Sayılı Kanunun Uygulanma Kuralları v1.1 12 Mayıs 2022 1.ODTÜ Yerel ağına bağlı ve İnternet ortamına açık bilgisayarlar (\"144.122.\" ile başlayan IP adresine sahip bilgisayarlar) üzerinde web içeriği sağlayan gerçek ve tüzel kişiler (birimler ve kişisel kullanıcılar), sağladıkları web içerikleri dolayısıyla, 5651 sayılı kanun kapsamında, \"İçerik Sağlayıcı\" olarak nitelendirilmektedir. İçerik Sağlayıcılar, sitelerindeki her türlü içerikten yasalara karşı sorumludur. 2. İçerik Sağlayıcı, kişilik hakları ihlali iddiasıyla kişi ve/veya idari-adli makamlar tarafından \"İçeriğin Yayından Çıkarılması ve Cevap Hakkı\" [3] ile ilgili olarak kendisine yapılan başvurularda, herhangi bir işlem yapmadan önce, durumu aynı gün içinde resmi yazı ile Rektörlük Makamı'na bildirmekle yükümlüdür. 2.2. Yer Sağlayıcının Sorumlulukları ve Yükümlülükleri 1.İnternet ortamına açık hizmet ve içeriklerin üzerinde yer aldığı, ODTÜ Yerel ağına bağlı sunucu sistemleri (\"144.122.\" ile başlayan IP adresine sahip) sağlayan veya işleten gerçek ve tüzel kişiler (birimler ve kişisel kullanıcılar), 5651 sayılı kanun kapsamında, \"Yer Sağlayıcı\" olarak nitelendirilmektedir. 2. Yer Sağlayıcı, yer sağladığı içeriği kontrol etmek veya hukuka aykırı bir faaliyetin söz konusu olup olmadığını araştırmakla yükümlü olmamakla birlikte; Başkanlık, adli makamlar veya hakları ihlal edilen kişiler tarafından haberdar edilmesi halinde ve teknik olarak engelleme imkânı bulunduğu ölçüde hukuka aykırı içeriği yayından kaldırmakla [3] yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Tanımlar : [2] Kurum : Telekomünikasyon Kurumu Başkanlık : Kurum bünyesinde bulunan Telekomünikasyon İletişim Başkanlığı İnternet Ortamı : Haberleşme ile kişisel veya kurumsal bilgisayar sistemleri dışında kalan ve kamuya açık olan İnternet üzerinde oluşturulan ortam İçerik Sağlayıcı : İnternet ortamı üzerinden kullanıcılara sunulan her türlü bilgi veya veriyi üreten, değiştiren ve sağlayan gerçek veya tüzel kişiler Yer Sağlayıcı : İnternet ortamında hizmet ve içerikleri barındıran sistemleri sağlayan veya işleten gerçek veya tüzel kişiler İnternet Toplu Kullanım Sağlayıcı : Kişilere belli bir yerde ve belli bir süre İnternet ortamı kullanım olanağı sağlayan gerçek veya tüzel kişiler IP Adresi : Belirli bir ağa bağlı cihazların birbirini tanımak, birbirleriyle iletişim kurmak ve veri alışverişinde bulunmak için kullandıkları İnternet Protokolü standartlarına göre verilen adres (IP: Internet Protocol) Yer Sağlayıcı Trafik Bilgisi : İnternet ortamındaki her türlü yer sağlamaya ilişkin olarak; kaynak IP adresi, hedef IP adresi, bağlantı tarih ve saat bilgisi, istenen sayfa adresi, işlem bilgisi (GET, POST komut detayları) ve sonuç bilgileri gibi bilgiler İç IP Dağıtım Logları : Kendi iç ağlarında dağıtılan IP adres bilgilerini, kullanıma başlama ve bitiş tarih ve saatini ve bu IP adreslerini kullanan bilgisayarların tekil ağ cihaz numarasını (MAC adresi) gösteren bilgiler 2. Sorumluluklar ve Yükümlülükler 2.1. İçerik Sağlayıcının Sorumlulukları ve Yükümlülükleri Sayfa no: 1/3 5651 Sayılı Kanunun Uygulanma Kuralları v1.1 12 Mayıs 2022 1.ODTÜ Yerel ağına bağlı ve İnternet ortamına açık bilgisayarlar (\"144.122.\" ile başlayan IP adresine sahip bilgisayarlar) üzerinde web içeriği sağlayan gerçek ve tüzel kişiler (birimler ve kişisel kullanıcılar), sağladıkları web içerikleri dolayısıyla, 5651 sayılı kanun kapsamında, \"İçerik Sağlayıcı\" olarak nitelendirilmektedir. İçerik Sağlayıcılar, sitelerindeki her türlü içerikten yasalara karşı sorumludur. 2. İçerik Sağlayıcı, kişilik hakları ihlali iddiasıyla kişi ve/veya idari-adli makamlar tarafından \"İçeriğin Yayından Çıkarılması ve Cevap Hakkı\" [3] ile ilgili olarak kendisine yapılan başvurularda, herhangi bir işlem yapmadan önce, durumu aynı gün içinde resmi yazı ile Rektörlük Makamı'na bildirmekle yükümlüdür. 2.2. Yer Sağlayıcının Sorumlulukları ve Yükümlülükleri 1.İnternet ortamına açık hizmet ve içeriklerin üzerinde yer aldığı, ODTÜ Yerel ağına bağlı sunucu sistemleri (\"144.122.\" ile başlayan IP adresine sahip) sağlayan veya işleten gerçek ve tüzel kişiler (birimler ve kişisel kullanıcılar), 5651 sayılı kanun kapsamında, \"Yer Sağlayıcı\" olarak nitelendirilmektedir. 2. Yer Sağlayıcı, yer sağladığı içeriği kontrol etmek veya hukuka aykırı bir faaliyetin söz konusu olup olmadığını araştırmakla yükümlü olmamakla birlikte; Başkanlık, adli makamlar veya hakları ihlal edilen kişiler tarafından haberdar edilmesi halinde ve teknik olarak engelleme imkânı bulunduğu ölçüde hukuka aykırı içeriği yayından kaldırmakla [3] yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken_m3",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Yer Sağlayıcı, sunucu barındırma hizmeti dahil, yer sağlamakla…",
+   "tam_metin": "(1) Yer Sağlayıcı, sunucu barındırma hizmeti dahil, yer sağlamakla ilgili hizmetlerinde 2. maddede belirtilen hükümlere uymakla yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yer Sağlayıcı, sunucu barındırma hizmeti dahil, yer sağlamakla ilgili hizmetlerinde 2. maddede belirtilen hükümlere uymakla yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken_m4",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Yer Sağlayıcı, kişilik hakları ihlali iddiasıyla kişi ve/veya…",
+   "tam_metin": "(1) Yer Sağlayıcı, kişilik hakları ihlali iddiasıyla kişi ve/veya idari-adli makamlar tarafından İçeriğin Yayından Çıkarılması ve Cevap Hakkı [3] ile ilgili olarak kendisine yapılan başvurularda, herhangi bir işlem yapmadan önce, durumu aynı gün içinde resmi yazı ile Rektörlük Makamı'na bildirmekle yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yer Sağlayıcı, kişilik hakları ihlali iddiasıyla kişi ve/veya idari-adli makamlar tarafından İçeriğin Yayından Çıkarılması ve Cevap Hakkı [3] ile ilgili olarak kendisine yapılan başvurularda, herhangi bir işlem yapmadan önce, durumu aynı gün içinde resmi yazı ile Rektörlük Makamı'na bildirmekle yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken_m5",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Yer Sağlayıcı, 1. maddede belirtilen sunucu sistemler için…",
+   "tam_metin": "(1) Yer Sağlayıcı, 1. maddede belirtilen sunucu sistemler için, dokümanın \"Tanımlar\" kısmında tanımlanan \"Yer Sağlayıcı Trafik Bilgisi\"ni (http loglarını); e-posta ve/veya ftp servisi vermesi durumda bu servislere ait logları, en az altı ay saklamakla, bu bilgilerin doğruluğunu, bütünlüğünü oluşan verilerin dosya bütünlük değerlerini (hash) zaman damgası ile birlikte saklamak ve gizliliğini temin etmekle yükümlüdür. [4]",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yer Sağlayıcı, 1. maddede belirtilen sunucu sistemler için, dokümanın \"Tanımlar\" kısmında tanımlanan \"Yer Sağlayıcı Trafik Bilgisi\"ni (http loglarını); e-posta ve/veya ftp servisi vermesi durumda bu servislere ait logları, en az altı ay saklamakla, bu bilgilerin doğruluğunu, bütünlüğünü oluşan verilerin dosya bütünlük değerlerini (hash) zaman damgası ile birlikte saklamak ve gizliliğini temin etmekle yükümlüdür. [4]",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_5651_sayili_kanun_uyarinca_uyulmasi_gereken_m6",
+   "bolum": "UYGULAMA ESASLARI",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Yer Sağlayıcı, tanıtıcı bilgilerini (gerçek kişi ise ad-soyad…",
+   "tam_metin": "(1) Yer Sağlayıcı, tanıtıcı bilgilerini (gerçek kişi ise ad-soyad, -tüzel kişi ise unvanı ve sorumlu kişiler, vergi kimlik numarası veya ticaret sicil numarası-, yerleşim yeri, -tüzel kişi ise merkezinin bulunduğu yer-, e-posta adresi, telefon numarası) kendilerine ait İnternet ortamında, kullanıcıların ana sayfadan doğrudan ulaşabileceği şekilde, iletişim başlığı altında, doğru, eksiksiz ve güncel olarak bulundurmakla yükümlüdür. Sayfa no: 2/3 5651 Sayılı Kanunun Uygulanma Kuralları v1.1 12 Mayıs 2022 2.3. İnternet Toplu Kullanım Sağlayıcının Sorumlulukları ve Yükümlülükleri 1. ODTÜ tarafından kullanımlarına tahsis edilen IP adres blokları/adresleri (\"144.122\" ile başlayan IP adres bloğu/adresi) üzerinde, kablolu ve/veya kablosuz ağ teknolojileri kullanarak, sabit ve/veya dinamik IP (DHCP, NAT, vb.) ile ODTÜ yerel ağına toplu erişim sağlayan gerçek ve tüzel kişiler (birimler, kişisel kullanıcılar) \"İnternet Toplu Kullanım Sağlayıcı\" olarak nitelendirilmektedir. 2. İnternet Toplu Kullanım Sağlayıcıları, konusu suç oluşturan içeriklere erişimi önleyici tedbirleri almakla yükümlüdür. 3. İnternet Toplu Kullanım Sağlayıcıları, bu dokümanın \"Tanımlar\" kısmında tanımlanan \"İç IP Dağıtım Logları\"nı ve kullanıma tahsis ettikleri bilgisayarların MAC adreslerine ait kullanıcı bilgilerini elektronik ortamda sistemlerine kaydetmekle yükümlüdür. 3. Uygulama ve Yaptırımlar Bu belgede belirtilen kurallara uyulmaması, sorumlular hakkında idari işlemlerin başlatılmasına ve 5651 sayılı kanun ve yasal mevzuatta belirtilen cezaların uygulanmasına yol açar. [1] Bu belgede yer alan kurallar, Üniversite Yönetim Kurulu'nun 22 Nisan 2008 tarih ve 2008/14-1 sayılı kararı ile kabul edilmiştir. [2] Tanımlar, 5651 sayılı kanun ve ilgili yönetmeliklerde yazıldığı şekliyle dokümanda yer almaktadır. [3] İçeriğin Yayından Çıkarılması ve Cevap Hakkı konusunda uygulanan usul ve esaslar ile, bu usul ve esaslara uyulmadığı durumda uygulanan cezai yaptırımlar 30 Kasım 2007 tarihli yönetmeliğin 10. ve 11. maddesinde belirtilmiştir. Sayfa no: 3/3 5651 Sayılı Kanunun Uygulanma Kuralları v1.1 12 Mayıs 2022",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yer Sağlayıcı, tanıtıcı bilgilerini (gerçek kişi ise ad-soyad, -tüzel kişi ise unvanı ve sorumlu kişiler, vergi kimlik numarası veya ticaret sicil numarası-, yerleşim yeri, -tüzel kişi ise merkezinin bulunduğu yer-, e-posta adresi, telefon numarası) kendilerine ait İnternet ortamında, kullanıcıların ana sayfadan doğrudan ulaşabileceği şekilde, iletişim başlığı altında, doğru, eksiksiz ve güncel olarak bulundurmakla yükümlüdür. Sayfa no: 2/3 5651 Sayılı Kanunun Uygulanma Kuralları v1.1 12 Mayıs 2022 2.3. İnternet Toplu Kullanım Sağlayıcının Sorumlulukları ve Yükümlülükleri 1. ODTÜ tarafından kullanımlarına tahsis edilen IP adres blokları/adresleri (\"144.122\" ile başlayan IP adres bloğu/adresi) üzerinde, kablolu ve/veya kablosuz ağ teknolojileri kullanarak, sabit ve/veya dinamik IP (DHCP, NAT, vb.) ile ODTÜ yerel ağına toplu erişim sağlayan gerçek ve tüzel kişiler (birimler, kişisel kullanıcılar) \"İnternet Toplu Kullanım Sağlayıcı\" olarak nitelendirilmektedir. 2. İnternet Toplu Kullanım Sağlayıcıları, konusu suç oluşturan içeriklere erişimi önleyici tedbirleri almakla yükümlüdür. 3. İnternet Toplu Kullanım Sağlayıcıları, bu dokümanın \"Tanımlar\" kısmında tanımlanan \"İç IP Dağıtım Logları\"nı ve kullanıma tahsis ettikleri bilgisayarların MAC adreslerine ait kullanıcı bilgilerini elektronik ortamda sistemlerine kaydetmekle yükümlüdür. 3. Uygulama ve Yaptırımlar Bu belgede belirtilen kurallara uyulmaması, sorumlular hakkında idari işlemlerin başlatılmasına ve 5651 sayılı kanun ve yasal mevzuatta belirtilen cezaların uygulanmasına yol açar. [1] Bu belgede yer alan kurallar, Üniversite Yönetim Kurulu'nun 22 Nisan 2008 tarih ve 2008/14-1 sayılı kararı ile kabul edilmiştir. [2] Tanımlar, 5651 sayılı kanun ve ilgili yönetmeliklerde yazıldığı şekliyle dokümanda yer almaktadır. [3] İçeriğin Yayından Çıkarılması ve Cevap Hakkı konusunda uygulanan usul ve esaslar ile, bu usul ve esaslara uyulmadığı durumda uygulanan cezai yaptırımlar 30 Kasım 2007 tarihli yönetmeliğin 10. ve 11. maddesinde belirtilmiştir. Sayfa no: 3/3 5651 Sayılı Kanunun Uygulanma Kuralları v1.1 12 Mayıs 2022",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

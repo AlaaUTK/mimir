@@ -1,0 +1,432 @@
+{
+ "mevzuat_id": "mevzuat:yok_ogretim_uyeligine_yukseltilme_ve_atanma",
+ "ad": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+ "kisa_ad": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği",
+ "madde_prefix": "yok_ogretim_uyeligine_yukseltilme_ve_atanma",
+ "norm_turu": "YÖK Yönetmeliği",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Genel Şartlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı doktor öğretim üyeliği, doçentlik ve profesörlüğe yükseltilme ve atanma işlemlerini düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı doktor öğretim üyeliği, doçentlik ve profesörlüğe yükseltilme ve atanma işlemlerini düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Genel Şartlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 65 inci maddesinin (a) fıkrasının dördüncü bendi hükümlerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 65 inci maddesinin (a) fıkrasının dördüncü bendi hükümlerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam, Dayanak ve Genel Şartlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Genel şartlar",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerine göre doktor öğretim üyesi, doçent ve profesör kadrolarına atanabilmek için;\na) 657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartlara sahip olmak,\nb) Yükseköğretim kurumlarının, 2547 sayılı Kanunun 23 üncü, 24 üncü ve 26 ncı maddeleri uyarınca belirlenerek Yükseköğretim Kurulu tarafından onaylanmış öğretim üyeliğine yükseltilme ve atanmayla ilgili ek koşullar varsa, bu koşulları sağlamış olmak, gerekir.\n(2) 2547 sayılı Kanunun yabancı uyruklu öğretim elemanları ile ilgili hükümleri saklıdır.\n(3) (Ek:RG-9/3/2021-31418) İlana başvuru koşulu olarak adayların lisansüstü tez veya uzmanlık tezi adlarının bir kısmı veya tamamı yazılamayacağı gibi ilanda sadece belirli bir adayı tanımlayan özel şartlara da yer verilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerine göre doktor öğretim üyesi, doçent ve profesör kadrolarına atanabilmek için;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "657 sayılı Devlet Memurları Kanununun 48 inci maddesindeki genel şartlara sahip olmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yükseköğretim kurumlarının, 2547 sayılı Kanunun 23 üncü, 24 üncü ve 26 ncı maddeleri uyarınca belirlenerek Yükseköğretim Kurulu tarafından onaylanmış öğretim üyeliğine yükseltilme ve atanmayla ilgili ek koşullar varsa, bu koşulları sağlamış olmak, gerekir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2547 sayılı Kanunun yabancı uyruklu öğretim elemanları ile ilgili hükümleri saklıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "(Ek:RG-9/3/2021-31418) İlana başvuru koşulu olarak adayların lisansüstü tez veya uzmanlık tezi adlarının bir kısmı veya tamamı yazılamayacağı gibi ilanda sadece belirli bir adayı tanımlayan özel şartlara da yer verilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m4",
+   "bolum": "İKİNCİ BÖLÜM - Doktor Öğretim Üyesi Kadrolarına Atanma",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Atanma şartı",
+   "tam_metin": "(1) Doktor öğretim üyesi kadrolarına başvurabilmek için doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olmak gereklidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktor öğretim üyesi kadrolarına başvurabilmek için doktora veya tıpta, diş hekimliğinde, eczacılıkta ve veteriner hekimlikte uzmanlık ya da sanatta yeterlik eğitimini tamamlamış olmak gereklidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m5",
+   "bolum": "İKİNCİ BÖLÜM - Doktor Öğretim Üyesi Kadrolarına Atanma",
+   "madde_no": "Madde 5",
+   "madde_basligi": "İlan",
+   "tam_metin": "(1) Bir üniversite veya yüksek teknoloji enstitüsündeki açık bulunan doktor öğretim üyesi kadroları, Resmî Gazete’de ve üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında rektörlük tarafından ilan edilerek duyurulur. Bu ilanda adaylara on beş günden az olmamak üzere başvuru süresi tanınır ve son başvuru tarihi belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir üniversite veya yüksek teknoloji enstitüsündeki açık bulunan doktor öğretim üyesi kadroları, Resmî Gazete’de ve üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında rektörlük tarafından ilan edilerek duyurulur. Bu ilanda adaylara on beş günden az olmamak üzere başvuru süresi tanınır ve son başvuru tarihi belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m6",
+   "bolum": "İKİNCİ BÖLÜM - Doktor Öğretim Üyesi Kadrolarına Atanma",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Başvuru ve atanma süreci",
+   "tam_metin": "(1) Doktor öğretim üyesi kadrolarına başvuranlar özgeçmişlerini, bilimsel çalışma ve yayınlarını dört nüsha olarak ilgili dekanlık veya müdürlüğe teslim eder.\n(2) Fakültelerde dekan, diğer birimlerde müdür; ilan edilen kadrolar için adayların durumlarını incelemek üzere, en az biri başka üniversite veya yüksek teknoloji enstitüsünden olmak üzere adayın başvurduğu bilim alanı ile ilgili olan üç profesör veya doçent kadrosunda bulunan doçenti, ilana son başvuru tarihinden itibaren on beş gün içinde tespit eder. İlan edilen kadronun bulunduğu birimin bölüm başkanının, profesör veya doçent kadrosundaki doçent olması halinde, tespit edilecek üç profesör veya doçent kadrosundaki doçentten biri olarak belirlenmesi zorunludur.\n(3) Dekan veya ilgili müdür her aday için bu öğretim üyelerine, adaylarla ilgili bilimsel yayın ve çalışmalara ilişkin dosyaları göndererek bir ay içerisinde yazılı görüşlerini bildirmelerini ister. Dosya inceleme sonuçlarının bir ay içinde gelmemesi halinde aynı usulle tespit edilen başka profesör veya doçente dosyalar incelenmesi için gönderilir.\n(4) Dekan veya ilgili müdür yazılı görüşlerin alınmasından sonra ilk yönetim kurulu toplantısında aday veya adaylar hakkında ayrı ayrı görüş alır. Bir açık kadroya birden fazla adayın başvurması halinde yönetim kurulu gerekçeli olarak tercihini belirtir. Dekan veya ilgili müdür kanaat ve önerilerini rektöre sunar. Rektör atamanın yapılıp yapılmayacağına karar vererek gerekli işlemleri yürütür.\n(5) (Mülga:RG-6/3/2026-33188)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktor öğretim üyesi kadrolarına başvuranlar özgeçmişlerini, bilimsel çalışma ve yayınlarını dört nüsha olarak ilgili dekanlık veya müdürlüğe teslim eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fakültelerde dekan, diğer birimlerde müdür; ilan edilen kadrolar için adayların durumlarını incelemek üzere, en az biri başka üniversite veya yüksek teknoloji enstitüsünden olmak üzere adayın başvurduğu bilim alanı ile ilgili olan üç profesör veya doçent kadrosunda bulunan doçenti, ilana son başvuru tarihinden itibaren on beş gün içinde tespit eder. İlan edilen kadronun bulunduğu birimin bölüm başkanının, profesör veya doçent kadrosundaki doçent olması halinde, tespit edilecek üç profesör veya doçent kadrosundaki doçentten biri olarak belirlenmesi zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Dekan veya ilgili müdür her aday için bu öğretim üyelerine, adaylarla ilgili bilimsel yayın ve çalışmalara ilişkin dosyaları göndererek bir ay içerisinde yazılı görüşlerini bildirmelerini ister. Dosya inceleme sonuçlarının bir ay içinde gelmemesi halinde aynı usulle tespit edilen başka profesör veya doçente dosyalar incelenmesi için gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Dekan veya ilgili müdür yazılı görüşlerin alınmasından sonra ilk yönetim kurulu toplantısında aday veya adaylar hakkında ayrı ayrı görüş alır. Bir açık kadroya birden fazla adayın başvurması halinde yönetim kurulu gerekçeli olarak tercihini belirtir. Dekan veya ilgili müdür kanaat ve önerilerini rektöre sunar. Rektör atamanın yapılıp yapılmayacağına karar vererek gerekli işlemleri yürütür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Mülga:RG-6/3/2026-33188)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m7",
+   "bolum": "İKİNCİ BÖLÜM - Doktor Öğretim Üyesi Kadrolarına Atanma",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Atama",
+   "tam_metin": "(1) Doktor öğretim üyeleri, ilgili yönetim kurulunun görüşü alındıktan sonra fakültelerde ilgili dekanın, diğer birimlerde müdürün önerisi ile rektör tarafından en az bir en çok dört yıl süre ile atanır.\n(2) Her atama süresinin sonunda görev kendiliğinden sona erer. Görev süresi sona erenler ilgili yönetim kurulunun uygun görüşü üzerine rektör tarafından yeniden atanabilir.\n(3) Doktor öğretim üyelerinin ne kadar süre ile atandığı kendilerine tebliğ edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktor öğretim üyeleri, ilgili yönetim kurulunun görüşü alındıktan sonra fakültelerde ilgili dekanın, diğer birimlerde müdürün önerisi ile rektör tarafından en az bir en çok dört yıl süre ile atanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Her atama süresinin sonunda görev kendiliğinden sona erer. Görev süresi sona erenler ilgili yönetim kurulunun uygun görüşü üzerine rektör tarafından yeniden atanabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Doktor öğretim üyelerinin ne kadar süre ile atandığı kendilerine tebliğ edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doçent Kadrolarına Atanma",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Atanma şartı",
+   "tam_metin": "(1) Doçent kadrolarına atanabilmek için, 2547 sayılı Kanunun 24 üncü maddesi uyarınca doçentlik unvanını almış bulunmak veya yurt dışında alınan doçentlik unvanının, 2547 sayılı Kanunun 27 nci maddesi gereğince Üniversitelerarası Kurul tarafından Türkiye’de geçerli sayılmış olması gereklidir.\n(2) Yükseköğretim kurumlarının 2547 sayılı Kanunun 24 üncü maddesi uyarınca doçent kadrolarına atama için belirlediği ek koşullar arasında sözlü sınavın yer alması halinde Üniversitelerarası Kurul tarafından oluşturulacak jüriler tarafından yapılacak bu sınavda başarılı olmak gereklidir. Ancak sözlü sınav sonucunda doçentlik unvanını kazananlar için ek koşul olarak sözlü sınavdan başarılı olma şartı getirilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doçent kadrolarına atanabilmek için, 2547 sayılı Kanunun 24 üncü maddesi uyarınca doçentlik unvanını almış bulunmak veya yurt dışında alınan doçentlik unvanının, 2547 sayılı Kanunun 27 nci maddesi gereğince Üniversitelerarası Kurul tarafından Türkiye’de geçerli sayılmış olması gereklidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yükseköğretim kurumlarının 2547 sayılı Kanunun 24 üncü maddesi uyarınca doçent kadrolarına atama için belirlediği ek koşullar arasında sözlü sınavın yer alması halinde Üniversitelerarası Kurul tarafından oluşturulacak jüriler tarafından yapılacak bu sınavda başarılı olmak gereklidir. Ancak sözlü sınav sonucunda doçentlik unvanını kazananlar için ek koşul olarak sözlü sınavdan başarılı olma şartı getirilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doçent Kadrolarına Atanma",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İlan ve başvuru",
+   "tam_metin": "(1) Bir üniversite veya yüksek teknoloji enstitüsündeki açık bulunan doçent kadroları, Resmî Gazete’de ve üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında rektörlükçe ilan edilerek duyurulur. Bu ilanda adaylara on beş günden az olmamak üzere başvuru süresi tanınır ve son başvuru tarihi belirtilir.\n(2) Adaylar özgeçmişlerini, bilimsel çalışma ve yayınlarını kapsayan bir dosyayı dört nüsha olarak, ilanda belirtilen süre içerisinde rektörlüğe teslim eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir üniversite veya yüksek teknoloji enstitüsündeki açık bulunan doçent kadroları, Resmî Gazete’de ve üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında rektörlükçe ilan edilerek duyurulur. Bu ilanda adaylara on beş günden az olmamak üzere başvuru süresi tanınır ve son başvuru tarihi belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Adaylar özgeçmişlerini, bilimsel çalışma ve yayınlarını kapsayan bir dosyayı dört nüsha olarak, ilanda belirtilen süre içerisinde rektörlüğe teslim eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doçent Kadrolarına Atanma",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Sözlü sınav",
+   "tam_metin": "(1) Doçent kadrolarına atama ek koşulları arasında sözlü sınav şartı bulunan yükseköğretim kurumlarının doçent kadrolarına başvurmak isteyen adaylar için ayrıca sözlü sınav yapılır.\n(2) Adayın başvurduğu bilim/sanat alanına göre beş asıl iki yedek üyeden oluşan sözlü sınav jürisi, rektörün talebi üzerine Üniversitelerarası Kurul tarafından belirlenir. Adayın başvurduğu bilim/sanat alanında yeterli öğretim üyesi yoksa jüri, en yakın bilim alanından tamamlanır, buna rağmen beş asıl iki yedek üyenin tamamlanmasının mümkün olmaması durumunda jüri üç asıl ve bir yedek üye ile tamamlanır. Sözlü sınav jürisinde görev alabilmek için öğretim üyesinin devlet veya vakıf yükseköğretim kurumlarında 2547 sayılı Kanunun 26 ncı maddesi hükümlerine göre profesör olarak atanmış olması şarttır. Sözlü sınav jürilerinde görev alabilecek profesör unvanlı öğretim üyelerinin listesi, Yükseköğretim Kurulu personel veri tabanındaki bilgiler esas alınarak Üniversitelerarası Kurul tarafından belirlenir. Sözlü sınav jürisindeki asıl ve yedek üyelikler, bu listede ilgili bilim alanlarında yer alan öğretim üyeleri arasından objektif ölçütlere göre belirlenir.\n(3) Sözlü sınav jüri üyelerinden profesörlük süresine göre en kıdemli olanı, onun kabul etmemesi halinde ise jürinin kendi aralarından seçecekleri bir üye sözlü sınav jürisine başkanlık eder.\n(4) Sözlü sınav sürecini rektör yürütür ve sonuçlandırır. Rektör, sınav için gerekli fiziki ve teknik imkanlarıhazırlamakla yükümlüdür.\n(5) İlan edilen doçentlik kadrosuna birden fazla adayın başvurması halinde her bir aday için ayrı ayrı sözlü sınav yapılır.\n(6) Sözlü sınav öğretim üyelerine açık olarak yapılır. Sözlü sınavın yapılacağı yer, tarih ve saati üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında ilan edilir. Jüri başkanı, sözlü sınavın denetlenebilirliğini sağlamak için gerekli tedbirleri alır.\n(7) Jüri, sözlü sınav için üye tamsayısı ile toplanır. Adaylar ilanda belirtilen yer, tarih ve saatte sözlü sınava alınırlar.\n(8) Sözlü sınav sonunda yapılacak kapalı oturumda jüri adayın başarılı olup olmadığına üye tamsayısının salt çoğunluğuyla karar verir. Bu karar, düzenlenen tutanakla imza altına alınır ve başkan tarafından jüri üyeleri önünde adaya sözlü olarak bildirilir. Adayın başarısız bulunması halinde jüri üyeleri sözlü sınav tutanağına eklemek üzere gerekçeli karar hazırlar.\n(9) Sözlü sınav tutanağı, jüri başkanı tarafından sınavın yapıldığı üniversite rektörüne veya rektörün sınav için görevlendirdiği dekan veya müdüre imza karşılığında teslim edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doçent kadrolarına atama ek koşulları arasında sözlü sınav şartı bulunan yükseköğretim kurumlarının doçent kadrolarına başvurmak isteyen adaylar için ayrıca sözlü sınav yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Adayın başvurduğu bilim/sanat alanına göre beş asıl iki yedek üyeden oluşan sözlü sınav jürisi, rektörün talebi üzerine Üniversitelerarası Kurul tarafından belirlenir. Adayın başvurduğu bilim/sanat alanında yeterli öğretim üyesi yoksa jüri, en yakın bilim alanından tamamlanır, buna rağmen beş asıl iki yedek üyenin tamamlanmasının mümkün olmaması durumunda jüri üç asıl ve bir yedek üye ile tamamlanır. Sözlü sınav jürisinde görev alabilmek için öğretim üyesinin devlet veya vakıf yükseköğretim kurumlarında 2547 sayılı Kanunun 26 ncı maddesi hükümlerine göre profesör olarak atanmış olması şarttır. Sözlü sınav jürilerinde görev alabilecek profesör unvanlı öğretim üyelerinin listesi, Yükseköğretim Kurulu personel veri tabanındaki bilgiler esas alınarak Üniversitelerarası Kurul tarafından belirlenir. Sözlü sınav jürisindeki asıl ve yedek üyelikler, bu listede ilgili bilim alanlarında yer alan öğretim üyeleri arasından objektif ölçütlere göre belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sözlü sınav jüri üyelerinden profesörlük süresine göre en kıdemli olanı, onun kabul etmemesi halinde ise jürinin kendi aralarından seçecekleri bir üye sözlü sınav jürisine başkanlık eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Sözlü sınav sürecini rektör yürütür ve sonuçlandırır. Rektör, sınav için gerekli fiziki ve teknik imkanlarıhazırlamakla yükümlüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İlan edilen doçentlik kadrosuna birden fazla adayın başvurması halinde her bir aday için ayrı ayrı sözlü sınav yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Sözlü sınav öğretim üyelerine açık olarak yapılır. Sözlü sınavın yapılacağı yer, tarih ve saati üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında ilan edilir. Jüri başkanı, sözlü sınavın denetlenebilirliğini sağlamak için gerekli tedbirleri alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Jüri, sözlü sınav için üye tamsayısı ile toplanır. Adaylar ilanda belirtilen yer, tarih ve saatte sözlü sınava alınırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Sözlü sınav sonunda yapılacak kapalı oturumda jüri adayın başarılı olup olmadığına üye tamsayısının salt çoğunluğuyla karar verir. Bu karar, düzenlenen tutanakla imza altına alınır ve başkan tarafından jüri üyeleri önünde adaya sözlü olarak bildirilir. Adayın başarısız bulunması halinde jüri üyeleri sözlü sınav tutanağına eklemek üzere gerekçeli karar hazırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Sözlü sınav tutanağı, jüri başkanı tarafından sınavın yapıldığı üniversite rektörüne veya rektörün sınav için görevlendirdiği dekan veya müdüre imza karşılığında teslim edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Doçent Kadrolarına Atanma",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Atama süreci",
+   "tam_metin": "(1) Rektör, ilan edilen doçent kadrosuna başvuran adayların durumlarının incelenmesi için en az biri başka üniversite veya yüksek teknoloji enstitüsünden olmak üzere adayın başvurduğu bilim alanı ile ilgili olan üç profesörü, ilana son başvuru tarihinden itibaren on beş gün içinde, sözlü sınavın yapılması halinde ise sözlü sınavların bitiş tarihinden itibaren on beş gün içinde tespit eder. İlan edilen kadronun bulunduğu birimin bölüm başkanının profesör olması halinde, tespit edilecek üç profesörden birinin bölüm başkanı olması zorunludur.\n(2) Rektör, aday veya adayların özgeçmişlerini, bilimsel çalışma ve yayınlarını kapsayan dosyaları bu profesörlere göndererek kişisel raporlarını bir ay içinde bildirmelerini ister. Bu profesörler aday veya adaylar hakkında ayrı ayrı tercih ve görüşlerini rektöre bildirir.\n(3) Dosya inceleme sonuçlarının bir ay içinde gelmemesi halinde aynı usulle tespit edilen başka profesörlere dosyalar incelenmesi için gönderilir.\n(4) Rektör dosya inceleme sonuçlarına dayanarak, üniversite veya yüksek teknoloji enstitüsü yönetim kurulunun gerekçeli görüşünü de aldıktan sonra atama hakkındaki kararını verir.\n(5) (Mülga:RG-6/3/2026-33188)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Rektör, ilan edilen doçent kadrosuna başvuran adayların durumlarının incelenmesi için en az biri başka üniversite veya yüksek teknoloji enstitüsünden olmak üzere adayın başvurduğu bilim alanı ile ilgili olan üç profesörü, ilana son başvuru tarihinden itibaren on beş gün içinde, sözlü sınavın yapılması halinde ise sözlü sınavların bitiş tarihinden itibaren on beş gün içinde tespit eder. İlan edilen kadronun bulunduğu birimin bölüm başkanının profesör olması halinde, tespit edilecek üç profesörden birinin bölüm başkanı olması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Rektör, aday veya adayların özgeçmişlerini, bilimsel çalışma ve yayınlarını kapsayan dosyaları bu profesörlere göndererek kişisel raporlarını bir ay içinde bildirmelerini ister. Bu profesörler aday veya adaylar hakkında ayrı ayrı tercih ve görüşlerini rektöre bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Dosya inceleme sonuçlarının bir ay içinde gelmemesi halinde aynı usulle tespit edilen başka profesörlere dosyalar incelenmesi için gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Rektör dosya inceleme sonuçlarına dayanarak, üniversite veya yüksek teknoloji enstitüsü yönetim kurulunun gerekçeli görüşünü de aldıktan sonra atama hakkındaki kararını verir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "(Mülga:RG-6/3/2026-33188)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Profesör Kadrolarına Atanma",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Atanma şartı",
+   "tam_metin": "(1) Profesör kadrolarına atanabilmek için doçentlik unvanını aldıktan sonra en az beş yıl açık bulunan profesörlük kadrosu ile ilgili bilim alanında çalışmış olmak, kendi bilim alanında uluslararası düzeyde orijinal eserler vermiş olmak ve uygulama alanı bulunan dallarda uygulamaya yönelik çalışmalarda bulunması gereklidir.\n(2) 2547 sayılı Kanunun 27 nci maddesi gereğince doçentlik sınavını başarmış sayılarak yabancı ülkelerde aldığı unvanı Türkiye’de geçerli kabul edilen adayların doçentlikteki hizmet süreleri doçentlik unvanını yabancı ülkede aldıkları tarihten başlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Profesör kadrolarına atanabilmek için doçentlik unvanını aldıktan sonra en az beş yıl açık bulunan profesörlük kadrosu ile ilgili bilim alanında çalışmış olmak, kendi bilim alanında uluslararası düzeyde orijinal eserler vermiş olmak ve uygulama alanı bulunan dallarda uygulamaya yönelik çalışmalarda bulunması gereklidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "2547 sayılı Kanunun 27 nci maddesi gereğince doçentlik sınavını başarmış sayılarak yabancı ülkelerde aldığı unvanı Türkiye’de geçerli kabul edilen adayların doçentlikteki hizmet süreleri doçentlik unvanını yabancı ülkede aldıkları tarihten başlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Profesör Kadrolarına Atanma",
+   "madde_no": "Madde 13",
+   "madde_basligi": "İlan",
+   "tam_metin": "(1) Bir üniversite veya yüksek teknoloji enstitüsündeki açık bulunan profesör kadroları, Resmî Gazete’de ve üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında rektörlük tarafından ilan edilerek duyurulur. Bu ilanda adaylara on beş günden az olmamak üzere başvuru süresi tanınır ve son başvurma tarihi belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir üniversite veya yüksek teknoloji enstitüsündeki açık bulunan profesör kadroları, Resmî Gazete’de ve üniversite veya yüksek teknoloji enstitüsünün internet ana sayfasında rektörlük tarafından ilan edilerek duyurulur. Bu ilanda adaylara on beş günden az olmamak üzere başvuru süresi tanınır ve son başvurma tarihi belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Profesör Kadrolarına Atanma",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Başvuru",
+   "tam_metin": "(1) Profesör adayları; özgeçmişlerini, bilimsel yayınlarını kongre ve konferans tebliğleri ile bunlara yapılan atıfları, sanat eserlerini, icralarını ve bunlara ilişkin dokümanı, eğitim-öğretim faaliyetlerini, yönetimlerinde devam eden ve biten doktora, sanatta yeterlik veya yüksek lisans çalışmalarını, üniversite veya yüksek teknoloji enstitüsüne katkılarını kapsayan bir dosyayla birlikte bir dilekçeyi rektörlüğe altı nüsha olarak teslim eder. Adaylar, bu başvurularında yayınlarından birini başlıca araştırma eseri olarak gösterir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Profesör adayları; özgeçmişlerini, bilimsel yayınlarını kongre ve konferans tebliğleri ile bunlara yapılan atıfları, sanat eserlerini, icralarını ve bunlara ilişkin dokümanı, eğitim-öğretim faaliyetlerini, yönetimlerinde devam eden ve biten doktora, sanatta yeterlik veya yüksek lisans çalışmalarını, üniversite veya yüksek teknoloji enstitüsüne katkılarını kapsayan bir dosyayla birlikte bir dilekçeyi rektörlüğe altı nüsha olarak teslim eder. Adaylar, bu başvurularında yayınlarından birini başlıca araştırma eseri olarak gösterir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Profesör Kadrolarına Atanma",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Atama süreci",
+   "tam_metin": "(1) Profesörlük kadrosuna başvuran adayların durumlarını ve bilimsel veya sanatsal niteliklerini tespit etmek için üniversite veya yüksek teknoloji enstitüsü yönetim kurulunca, en az üçü başka üniversite veya yüksek teknoloji enstitüsünden olmak üzere ilan edilen kadronun bilim veya sanat alanı ile ilgili en az beş profesör, ilana son başvuru tarihinden itibaren bir ay içinde seçilir. Bu profesörler belgelerin kendilerine verildiği tarihi izleyen iki ay içinde her aday için ayrı ayrı olmak üzere birer rapor hazırlar ve kadroya atanmak üzere müracaat eden birden fazla aday varsa tercihlerini bildirir. Bu raporlarda adayların bilimsel veya sanatsal nitelikleri ve çalışmaları değerlendirilir, yöneticilik, yapıcılık ve geliştiricilik özellikleri ile bilim ve sanat adamı yetiştirme konusundaki çabaları ayrıntılı olarak belirtilir.\n(2) Dosya inceleme raporlarının iki ay içinde gelmemesi halinde aynı usulle tespit edilen başka profesörlere dosyalar incelenmesi için gönderilir.\n(3) Üniversite veya yüksek teknoloji enstitüsü yönetim kurulunun dosya inceleme raporlarını göz önünde tutarak alacağı karar üzerine, rektör tarafından atama yapılır.\n(4) (Mülga:RG-6/3/2026-33188)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Profesörlük kadrosuna başvuran adayların durumlarını ve bilimsel veya sanatsal niteliklerini tespit etmek için üniversite veya yüksek teknoloji enstitüsü yönetim kurulunca, en az üçü başka üniversite veya yüksek teknoloji enstitüsünden olmak üzere ilan edilen kadronun bilim veya sanat alanı ile ilgili en az beş profesör, ilana son başvuru tarihinden itibaren bir ay içinde seçilir. Bu profesörler belgelerin kendilerine verildiği tarihi izleyen iki ay içinde her aday için ayrı ayrı olmak üzere birer rapor hazırlar ve kadroya atanmak üzere müracaat eden birden fazla aday varsa tercihlerini bildirir. Bu raporlarda adayların bilimsel veya sanatsal nitelikleri ve çalışmaları değerlendirilir, yöneticilik, yapıcılık ve geliştiricilik özellikleri ile bilim ve sanat adamı yetiştirme konusundaki çabaları ayrıntılı olarak belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Dosya inceleme raporlarının iki ay içinde gelmemesi halinde aynı usulle tespit edilen başka profesörlere dosyalar incelenmesi için gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversite veya yüksek teknoloji enstitüsü yönetim kurulunun dosya inceleme raporlarını göz önünde tutarak alacağı karar üzerine, rektör tarafından atama yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "(Mülga:RG-6/3/2026-33188)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m16",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Unvanların yükseköğretim kurumları dışında kullanımı",
+   "tam_metin": "(1) Profesörlük, doçentlik veya doktor öğretim üyesi unvanlarını kazananlar, her unvan dönemi içinde yükseköğretim kurumlarında fiilen iki yıl görev yapmadıkları takdirde yükseköğretim kurumları dışındaki çalışmalarında bu unvanı kullanamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Profesörlük, doçentlik veya doktor öğretim üyesi unvanlarını kazananlar, her unvan dönemi içinde yükseköğretim kurumlarında fiilen iki yıl görev yapmadıkları takdirde yükseköğretim kurumları dışındaki çalışmalarında bu unvanı kullanamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m17",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Jürilerde yabancı uyruklu profesörler ile yurt dışındaki Türk profesörlerin görevlendirilmesi",
+   "tam_metin": "(1) Doktor öğretim üyesi, doçent ve profesörlüğe yükseltilme ile atanma esnasında oluşturulan jürilere yurt içinde yükseköğretim kurumlarında görev yapmakta olan yabancı uyruklu profesörler ile Yükseköğretim Kurulu tarafından tanınan yurt dışındaki yükseköğretim kurumlarında görev yapmakta olan Türkiye Cumhuriyeti vatandaşı ve yabancı ülke vatandaşı profesörler görevlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doktor öğretim üyesi, doçent ve profesörlüğe yükseltilme ile atanma esnasında oluşturulan jürilere yurt içinde yükseköğretim kurumlarında görev yapmakta olan yabancı uyruklu profesörler ile Yükseköğretim Kurulu tarafından tanınan yurt dışındaki yükseköğretim kurumlarında görev yapmakta olan Türkiye Cumhuriyeti vatandaşı ve yabancı ülke vatandaşı profesörler görevlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m18",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 28/1/1982 tarihli ve 17588 sayılı Resmî Gazete’de yayımlanan Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "28/1/1982 tarihli ve 17588 sayılı Resmî Gazete’de yayımlanan Öğretim Üyeliğine Yükseltilme ve Atanma Yönetmeliği yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m19",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_ogretim_uyeligine_yukseltilme_ve_atanma_m20",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

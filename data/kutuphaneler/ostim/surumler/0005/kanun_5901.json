@@ -1,0 +1,1078 @@
+{
+ "mevzuat_id": "mevzuat:kanun_5901",
+ "ad": "5901 sayılı Türk Vatandaşlığı Kanunu",
+ "kisa_ad": "5901 s. Türk Vatandaşlığı Kanunu",
+ "madde_prefix": "kanun_5901",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "5901 Türk Vatandaşlığı Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_5901_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar ve Vatandaşlık Hizmetlerinin Yürütülmesi",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı; Türk vatandaşlığının kazanılması ve kaybına dair iş ve işlemlerin yürütülmesine ilişkin usul ve esasları belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı; Türk vatandaşlığının kazanılması ve kaybına dair iş ve işlemlerin yürütülmesine ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar ve Vatandaşlık Hizmetlerinin Yürütülmesi",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun, Türk vatandaşlığının kazanılması ve kaybına ilişkin esasların düzenlenmesine ve vatandaşlık hizmetlerinin yürütülmesine ilişkin usulleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun, Türk vatandaşlığının kazanılması ve kaybına ilişkin esasların düzenlenmesine ve vatandaşlık hizmetlerinin yürütülmesine ilişkin usulleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar ve Vatandaşlık Hizmetlerinin Yürütülmesi",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Kanunun uygulanmasında;\na) Bakanlık: İçişleri Bakanlığını,\nb) Çok vatandaşlık: Türk vatandaşının aynı anda birden çok vatandaşlığa sahip olmasını,\nc) Genel Müdürlük: Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünü,\nç) Türk vatandaşı: Türkiye Cumhuriyeti Devletine vatandaşlık bağı ile bağlı olan kişiyi,\nd) Yabancı: Türkiye Cumhuriyeti Devleti ile vatandaşlık bağı bulunmayan kişiyi, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun uygulanmasında;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bakanlık: İçişleri Bakanlığını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Çok vatandaşlık: Türk vatandaşının aynı anda birden çok vatandaşlığa sahip olmasını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Genel Müdürlük: Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünü,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Türk vatandaşı: Türkiye Cumhuriyeti Devletine vatandaşlık bağı ile bağlı olan kişiyi,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yabancı: Türkiye Cumhuriyeti Devleti ile vatandaşlık bağı bulunmayan kişiyi, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Tanımlar ve Vatandaşlık Hizmetlerinin Yürütülmesi",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Vatandaşlık hizmetlerinin yürütülmesi",
+   "tam_metin": "(1) Türk vatandaşlığının kazanılmasına ve kaybına ilişkin hizmetler yurt içinde Bakanlık, yurt dışında ise dış temsilcilikler tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının kazanılmasına ve kaybına ilişkin hizmetler yurt içinde Bakanlık, yurt dışında ise dış temsilcilikler tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m5",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Türk vatandaşlığının kazanılması halleri",
+   "tam_metin": "(1) Türk vatandaşlığı, doğumla veya sonradan kazanılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığı, doğumla veya sonradan kazanılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m6",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Doğumla kazanılan vatandaşlık",
+   "tam_metin": "(1) Doğumla kazanılan Türk vatandaşlığı, soy bağı veya doğum yeri esasına göre kendiliğinden kazanılır. Doğumla kazanılan vatandaşlık doğum anından itibaren hüküm ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Doğumla kazanılan Türk vatandaşlığı, soy bağı veya doğum yeri esasına göre kendiliğinden kazanılır. Doğumla kazanılan vatandaşlık doğum anından itibaren hüküm ifade eder.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m7",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Soy bağı",
+   "tam_metin": "(1) Türkiye içinde veya dışında Türk vatandaşı ana veya babadan evlilik birliği içinde doğan çocuk Türk vatandaşıdır.\n(2) Türk vatandaşı ana ve yabancı babadan evlilik birliği dışında doğan çocuk Türk vatandaşıdır.\n(3) Türk vatandaşı baba ve yabancı anadan evlilik birliği dışında doğan çocuk ise soy bağı kurulmasını sağlayan usul ve esasların yerine getirilmesi halinde Türk vatandaşlığını kazanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türkiye içinde veya dışında Türk vatandaşı ana veya babadan evlilik birliği içinde doğan çocuk Türk vatandaşıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Türk vatandaşı ana ve yabancı babadan evlilik birliği dışında doğan çocuk Türk vatandaşıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Türk vatandaşı baba ve yabancı anadan evlilik birliği dışında doğan çocuk ise soy bağı kurulmasını sağlayan usul ve esasların yerine getirilmesi halinde Türk vatandaşlığını kazanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m8",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Doğum yeri",
+   "tam_metin": "(1) Türkiye'de doğan ve yabancı ana ve babasından dolayı doğumla herhangi bir ülkenin vatandaşlığını kazanamayan çocuk, doğumdan itibaren Türk vatandaşıdır.\n(2) Türkiye'de bulunmuş çocuk aksi sabit olmadıkça Türkiye'de doğmuş sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türkiye'de doğan ve yabancı ana ve babasından dolayı doğumla herhangi bir ülkenin vatandaşlığını kazanamayan çocuk, doğumdan itibaren Türk vatandaşıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Türkiye'de bulunmuş çocuk aksi sabit olmadıkça Türkiye'de doğmuş sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m9",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Sonradan kazanılan vatandaşlık",
+   "tam_metin": "(1) Sonradan kazanılan Türk vatandaşlığı, yetkili makam kararı veya evlat edinilme ya da seçme hakkının kullanılması ile gerçekleşir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sonradan kazanılan Türk vatandaşlığı, yetkili makam kararı veya evlat edinilme ya da seçme hakkının kullanılması ile gerçekleşir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m10",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Yetkili makam kararı ile Türk vatandaşlığının kazanılması",
+   "tam_metin": "(1) Türk vatandaşlığını kazanmak isteyen bir yabancı, bu Kanunda belirtilen şartları taşıması halinde yetkili makam kararı ile Türk vatandaşlığını kazanabilir. Ancak, aranan şartları taşımak vatandaşlığın kazanılmasında kişiye mutlak bir hak sağlamaz.\n(2) (Ek: 19/10/2017-7039/28 md.) Bu Kanun uyarınca sonradan Türk vatandaşlığının kazanılmasında uygulanacak temel ilke ve esaslar ilgili kamu kurum ve kuruluşlarının görüşleri alınmak suretiyle Bakanlıkça belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığını kazanmak isteyen bir yabancı, bu Kanunda belirtilen şartları taşıması halinde yetkili makam kararı ile Türk vatandaşlığını kazanabilir. Ancak, aranan şartları taşımak vatandaşlığın kazanılmasında kişiye mutlak bir hak sağlamaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek: 19/10/2017-7039/28 md.) Bu Kanun uyarınca sonradan Türk vatandaşlığının kazanılmasında uygulanacak temel ilke ve esaslar ilgili kamu kurum ve kuruluşlarının görüşleri alınmak suretiyle Bakanlıkça belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m11",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Başvuru için aranan şartlar",
+   "tam_metin": "(1) Türk vatandaşlığını kazanmak isteyen yabancılarda;\na) Kendi millî kanununa, vatansız ise Türk kanunlarına göre ergin ve ayırt etme gücüne sahip olmak,\nb) Başvuru tarihinden geriye doğru Türkiye'de kesintisiz beş yıl ikamet etmek,\nc) Türkiye'de yerleşmeye karar verdiğini davranışları ile teyit etmek,\nç) Genel sağlık bakımından tehlike teşkil eden bir hastalığı bulunmamak,\nd) İyi ahlak sahibi olmak,\ne) Yeteri kadar Türkçe konuşabilmek,\nf) Türkiye'de kendisinin ve bakmakla yükümlü olduğu kimselerin geçimini sağlayacak gelire veya mesleğe sahip olmak,\ng) Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak, şartları aranır.\n(2) (Mülga: 19/10/2017-7039/34 md.)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığını kazanmak isteyen yabancılarda;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kendi millî kanununa, vatansız ise Türk kanunlarına göre ergin ve ayırt etme gücüne sahip olmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Başvuru tarihinden geriye doğru Türkiye'de kesintisiz beş yıl ikamet etmek,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Türkiye'de yerleşmeye karar verdiğini davranışları ile teyit etmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Genel sağlık bakımından tehlike teşkil eden bir hastalığı bulunmamak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İyi ahlak sahibi olmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yeteri kadar Türkçe konuşabilmek,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Türkiye'de kendisinin ve bakmakla yükümlü olduğu kimselerin geçimini sağlayacak gelire veya mesleğe sahip olmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak, şartları aranır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Mülga: 19/10/2017-7039/34 md.)",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m12",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Türk vatandaşlığının kazanılmasında istisnai haller",
+   "tam_metin": "(1) Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak şartıyla Cumhurbaşkanı kararı ile aşağıda belirtilen yabancılar Türk vatandaşlığını kazanabilirler.\na) Türkiye'ye sanayi tesisleri getiren veya bilimsel, teknolojik, ekonomik, sosyal, sportif, kültürel, sanatsal alanlarda olağanüstü hizmeti geçen ya da geçeceği düşünülen ve ilgili bakanlıklarca haklarında gerekçeli teklifte bulunulan kişiler.\nb) (Ek: 28/7/2016-6735/27 md.) 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanununun 31 inci maddesinin birinci fıkrasının (j) bendi uyarınca ikamet izni alanlar ile Turkuaz Kart sahibi yabancılar ve bunların yabancı eşi, kendisinin ve eşinin ergin olmayan veya bağımlı yabancı çocuğu.\nc) Vatandaşlığa alınması zaruri görülen kişiler.\nd) Göçmen olarak kabul edilen kişiler.\n(2) (Ek: 19/10/2017-7039/29 md.) Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek hali bulunanların talepleri Bakanlıkça reddedilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak şartıyla Cumhurbaşkanı kararı ile aşağıda belirtilen yabancılar Türk vatandaşlığını kazanabilirler.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Türkiye'ye sanayi tesisleri getiren veya bilimsel, teknolojik, ekonomik, sosyal, sportif, kültürel, sanatsal alanlarda olağanüstü hizmeti geçen ya da geçeceği düşünülen ve ilgili bakanlıklarca haklarında gerekçeli teklifte bulunulan kişiler."
+      },
+      {
+       "bent_no": "b",
+       "metin": "(Ek: 28/7/2016-6735/27 md.) 4/4/2013 tarihli ve 6458 sayılı Yabancılar ve Uluslararası Koruma Kanununun 31 inci maddesinin birinci fıkrasının (j) bendi uyarınca ikamet izni alanlar ile Turkuaz Kart sahibi yabancılar ve bunların yabancı eşi, kendisinin ve eşinin ergin olmayan veya bağımlı yabancı çocuğu."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Vatandaşlığa alınması zaruri görülen kişiler."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Göçmen olarak kabul edilen kişiler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek: 19/10/2017-7039/29 md.) Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek hali bulunanların talepleri Bakanlıkça reddedilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m13",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Türk vatandaşlığının ikamet şartı aranmaksızın yeniden kazanılması",
+   "tam_metin": "(1) Millî güvenlik bakımından engel teşkil edecek bir hali bulunmamak şartıyla aşağıda belirtilen kişiler Türkiye'de ikamet etme süresine bakılmaksızın, Türk vatandaşlığını Bakanlık kararıyla yeniden kazanabilirler.\na) Çıkma izni almak suretiyle Türk vatandaşlığını kaybedenler.\nb) Ana veya babalarına bağlı olarak Türk vatandaşlığını kaybedenlerden 21 inci maddede öngörülen süre içerisinde seçme hakkını kullanmayanlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Millî güvenlik bakımından engel teşkil edecek bir hali bulunmamak şartıyla aşağıda belirtilen kişiler Türkiye'de ikamet etme süresine bakılmaksızın, Türk vatandaşlığını Bakanlık kararıyla yeniden kazanabilirler.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çıkma izni almak suretiyle Türk vatandaşlığını kaybedenler."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ana veya babalarına bağlı olarak Türk vatandaşlığını kaybedenlerden 21 inci maddede öngörülen süre içerisinde seçme hakkını kullanmayanlar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m14",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Türk vatandaşlığının ikamet şartına bağlı olarak yeniden kazanılması",
+   "tam_metin": "(1) 29 uncu madde uyarınca Türk vatandaşlığı kaybettirilenler Cumhurbaşkanı kararıyla, 34 üncü madde uyarınca Türk vatandaşlığını kaybedenler Bakanlık kararıyla, millî güvenlik bakımından engel teşkil edecek bir halinin bulunmaması ve Türkiye'de üç yıl ikamet etmek şartıyla Türk vatandaşlığını yeniden kazanabilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "29 uncu madde uyarınca Türk vatandaşlığı kaybettirilenler Cumhurbaşkanı kararıyla, 34 üncü madde uyarınca Türk vatandaşlığını kaybedenler Bakanlık kararıyla, millî güvenlik bakımından engel teşkil edecek bir halinin bulunmaması ve Türkiye'de üç yıl ikamet etmek şartıyla Türk vatandaşlığını yeniden kazanabilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m15",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 15",
+   "madde_basligi": "İkamet ve sürelerin hesaplanması",
+   "tam_metin": "(1) Bir yabancı için ikamet, Türk kanunlarına uygun olarak Türkiye'de oturmaktır. Türk vatandaşlığını kazanma talebinde bulunan bir yabancı başvuru için aranan ikamet süresi içinde toplam oniki ayı geçmemek üzere Türkiye dışında bulunabilir. Türkiye dışında geçirilen süreler bu Kanunda öngörülen ikamet süreleri içinde değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir yabancı için ikamet, Türk kanunlarına uygun olarak Türkiye'de oturmaktır. Türk vatandaşlığını kazanma talebinde bulunan bir yabancı başvuru için aranan ikamet süresi içinde toplam oniki ayı geçmemek üzere Türkiye dışında bulunabilir. Türkiye dışında geçirilen süreler bu Kanunda öngörülen ikamet süreleri içinde değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m16",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Türk vatandaşlığının evlenme yoluyla kazanılması",
+   "tam_metin": "(1) Bir Türk vatandaşı ile evlenme doğrudan Türk vatandaşlığını kazandırmaz. Ancak bir Türk vatandaşı ile en az üç yıldan beri evli olan ve evliliği devam eden yabancılar Türk vatandaşlığını kazanmak üzere başvuruda bulunabilir. Başvuru sahiplerinde;\na) Aile birliği içinde yaşama,\nb) Evlilik birliği ile bağdaşmayacak bir faaliyette bulunmama,\nc) Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmama, şartları aranır.\n(2) Başvurudan sonra Türk vatandaşı eşin ölümü nedeniyle evliliğin sona ermesi halinde birinci fıkranın (a) bendindeki şart aranmaz.\n(3) Evlenme ile Türk vatandaşlığını kazanan yabancılar evlenmenin butlanına karar verilmesi halinde evlenmede iyiniyetli iseler Türk vatandaşlığını muhafaza ederler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir Türk vatandaşı ile evlenme doğrudan Türk vatandaşlığını kazandırmaz. Ancak bir Türk vatandaşı ile en az üç yıldan beri evli olan ve evliliği devam eden yabancılar Türk vatandaşlığını kazanmak üzere başvuruda bulunabilir. Başvuru sahiplerinde;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Aile birliği içinde yaşama,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Evlilik birliği ile bağdaşmayacak bir faaliyette bulunmama,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmama, şartları aranır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Başvurudan sonra Türk vatandaşı eşin ölümü nedeniyle evliliğin sona ermesi halinde birinci fıkranın (a) bendindeki şart aranmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Evlenme ile Türk vatandaşlığını kazanan yabancılar evlenmenin butlanına karar verilmesi halinde evlenmede iyiniyetli iseler Türk vatandaşlığını muhafaza ederler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m17",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Türk vatandaşlığının evlat edinilme ile kazanılması",
+   "tam_metin": "(1) Bir Türk vatandaşı tarafından evlat edinilen ergin olmayan kişi, millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak şartıyla, karar tarihinden itibaren Türk vatandaşlığını kazanabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir Türk vatandaşı tarafından evlat edinilen ergin olmayan kişi, millî güvenlik ve kamu düzeni bakımından engel teşkil edecek bir hali bulunmamak şartıyla, karar tarihinden itibaren Türk vatandaşlığını kazanabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m18",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Vatandaşlık başvuru inceleme komisyonu",
+   "tam_metin": "(1) 11 inci ve 16 ncı maddeler uyarınca Türk vatandaşlığını kazanmak isteyen yabancıların başvuru için gerekli şartları taşıyıp taşımadıklarının tespiti, illerde oluşturulan vatandaşlık başvuru inceleme komisyonu tarafından yapılır. Komisyonun oluşumu ve çalışma esasları yönetmelikle belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "11 inci ve 16 ncı maddeler uyarınca Türk vatandaşlığını kazanmak isteyen yabancıların başvuru için gerekli şartları taşıyıp taşımadıklarının tespiti, illerde oluşturulan vatandaşlık başvuru inceleme komisyonu tarafından yapılır. Komisyonun oluşumu ve çalışma esasları yönetmelikle belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m19",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Yetkili makam kararı ile Türk vatandaşlığının kazanılmasında usul ve esaslar",
+   "tam_metin": "(1) Yetkili makam kararı ile Türk vatandaşlığını kazanmak isteyen yabancılardan başvuru için gerekli şartları taşıyanların adına vatandaşlık dosyası düzenlenir ve karar verilmek üzere Bakanlığa gönderilir. Bakanlıkça yapılacak inceleme ve araştırma sonucunda durumu uygun bulunanlar Bakanlık kararı ile Türk vatandaşlığını kazanabilirler, uygun görülmeyenlerin talepleri ise Bakanlıkça reddedilir.\n(2) 12 nci madde uyarınca Türk vatandaşlığını kazanma işlemleri Bakanlıkça yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yetkili makam kararı ile Türk vatandaşlığını kazanmak isteyen yabancılardan başvuru için gerekli şartları taşıyanların adına vatandaşlık dosyası düzenlenir ve karar verilmek üzere Bakanlığa gönderilir. Bakanlıkça yapılacak inceleme ve araştırma sonucunda durumu uygun bulunanlar Bakanlık kararı ile Türk vatandaşlığını kazanabilirler, uygun görülmeyenlerin talepleri ise Bakanlıkça reddedilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "12 nci madde uyarınca Türk vatandaşlığını kazanma işlemleri Bakanlıkça yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m20",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Yetkili makam kararı ile Türk vatandaşlığının kazanılmasının geçerliliği ve sonuçları",
+   "tam_metin": "(1) Türk vatandaşlığının kazanılmasına ilişkin kararlar, karar tarihinden itibaren hüküm ifade eder.\n(2) Yetkili makam kararı ile Türk vatandaşlığının kazanılması eşin vatandaşlığına tesir etmez. Ana veya babanın velayeti kendisinde bulunan çocukları, diğer eşin muvafakat etmesi halinde Türk vatandaşlığını kazanır. Muvafakat verilmemesi halinde ana veya babanın mutad meskeninin bulunduğu ülkedeki hakim kararına göre işlem yapılır. Türk vatandaşlığını birlikte kazanan ana ve babanın çocukları da Türk vatandaşlığını kazanır.\n(3) Ana veya babanın Türk vatandaşlığını kazandığı tarihte kendileri ile birlikte işlem görmeyen çocukları, ergin olduktan sonra Türk vatandaşlığını kazanmak üzere başvurdukları takdirde haklarında 11 inci madde hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının kazanılmasına ilişkin kararlar, karar tarihinden itibaren hüküm ifade eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yetkili makam kararı ile Türk vatandaşlığının kazanılması eşin vatandaşlığına tesir etmez. Ana veya babanın velayeti kendisinde bulunan çocukları, diğer eşin muvafakat etmesi halinde Türk vatandaşlığını kazanır. Muvafakat verilmemesi halinde ana veya babanın mutad meskeninin bulunduğu ülkedeki hakim kararına göre işlem yapılır. Türk vatandaşlığını birlikte kazanan ana ve babanın çocukları da Türk vatandaşlığını kazanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ana veya babanın Türk vatandaşlığını kazandığı tarihte kendileri ile birlikte işlem görmeyen çocukları, ergin olduktan sonra Türk vatandaşlığını kazanmak üzere başvurdukları takdirde haklarında 11 inci madde hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m21",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Türk vatandaşlığının seçme hakkı ile kazanılması",
+   "tam_metin": "(1) 27 nci madde uyarınca ana veya babalarına bağlı olarak Türk vatandaşlığını kaybeden çocuklar ergin olmalarından itibaren üç yıl içinde seçme hakkını kullanmak suretiyle Türk vatandaşlığını kazanabilirler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "27 nci madde uyarınca ana veya babalarına bağlı olarak Türk vatandaşlığını kaybeden çocuklar ergin olmalarından itibaren üç yıl içinde seçme hakkını kullanmak suretiyle Türk vatandaşlığını kazanabilirler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m22",
+   "bolum": "İKİNCİ BÖLÜM - Türk Vatandaşlığının Kazanılması",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Türk vatandaşlığının seçme hakkı ile kazanılmasının geçerliliği ve sonuçları",
+   "tam_metin": "(1) Seçme hakkı ile Türk vatandaşlığının kazanılması, bu hakkın kullanılmasına dair şartların tespitine ilişkin karar tarihinden itibaren hüküm ifade eder.\n(2) Seçme hakkını kullanarak Türk vatandaşlığını kazanan kişilerin eşleri ve çocukları hakkında 20 nci madde hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Seçme hakkı ile Türk vatandaşlığının kazanılması, bu hakkın kullanılmasına dair şartların tespitine ilişkin karar tarihinden itibaren hüküm ifade eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seçme hakkını kullanarak Türk vatandaşlığını kazanan kişilerin eşleri ve çocukları hakkında 20 nci madde hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m23",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Türk vatandaşlığının kaybı halleri",
+   "tam_metin": "(1) Türk vatandaşlığı, yetkili makam kararı veya seçme hakkının kullanılması ile kaybedilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığı, yetkili makam kararı veya seçme hakkının kullanılması ile kaybedilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m24",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yetkili makam kararı ile kayıp yolları",
+   "tam_metin": "(1) Yetkili makam kararı ile Türk vatandaşlığının kaybı, çıkma veya kaybettirme ya da vatandaşlığa alınmanın iptali ile gerçekleşir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yetkili makam kararı ile Türk vatandaşlığının kaybı, çıkma veya kaybettirme ya da vatandaşlığa alınmanın iptali ile gerçekleşir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m25",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Türk vatandaşlığından çıkma",
+   "tam_metin": "(1) Türk vatandaşlığından çıkmak için izin isteyen kişilere aşağıdaki şartları taşımaları halinde Bakanlıkça çıkma izni veya çıkma belgesi verilebilir.\na) Ergin ve ayırt etme gücüne sahip olmak.\nb) Yabancı bir devlet vatandaşlığını kazanmış olmak veya kazanacağına ilişkin inandırıcı belirtiler bulunmak.\nc) Herhangi bir suç veya askerlik hizmeti nedeniyle aranan kişilerden olmamak.\nç) Hakkında herhangi bir mali ve cezai tahdit bulunmamak.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığından çıkmak için izin isteyen kişilere aşağıdaki şartları taşımaları halinde Bakanlıkça çıkma izni veya çıkma belgesi verilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ergin ve ayırt etme gücüne sahip olmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Yabancı bir devlet vatandaşlığını kazanmış olmak veya kazanacağına ilişkin inandırıcı belirtiler bulunmak."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Herhangi bir suç veya askerlik hizmeti nedeniyle aranan kişilerden olmamak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Hakkında herhangi bir mali ve cezai tahdit bulunmamak."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m26",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Türk vatandaşlığından çıkma belgeleri",
+   "tam_metin": "(1) Yabancı bir devlet vatandaşlığını kazanmak üzere Türk vatandaşlığından çıkmak için izin isteyenlerden talepleri uygun görülenlere Bakanlıkça, Türk vatandaşlığından çıkma izin belgesi; verilen izin sonucunda veya önceden yabancı bir devlet vatandaşlığını kazandığını belgeleyenlere ise Türk vatandaşlığından çıkma belgesi verilir.\n(2) Çıkma izin belgesi, karar tarihinden itibaren iki yıl geçerlidir. İzin belgesini alanlar bu süre içerisinde yurt içinde ikamet edilen yer valiliğine, yurt dışında ise dış temsilciliklere yabancı devlet vatandaşlığını kazandıklarına dair bilgi ve belgeleri vermek zorundadır. Süresi içinde yabancı devlet vatandaşlığının kazanılamaması durumunda çıkma izin belgesi geçersiz hale gelir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yabancı bir devlet vatandaşlığını kazanmak üzere Türk vatandaşlığından çıkmak için izin isteyenlerden talepleri uygun görülenlere Bakanlıkça, Türk vatandaşlığından çıkma izin belgesi; verilen izin sonucunda veya önceden yabancı bir devlet vatandaşlığını kazandığını belgeleyenlere ise Türk vatandaşlığından çıkma belgesi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çıkma izin belgesi, karar tarihinden itibaren iki yıl geçerlidir. İzin belgesini alanlar bu süre içerisinde yurt içinde ikamet edilen yer valiliğine, yurt dışında ise dış temsilciliklere yabancı devlet vatandaşlığını kazandıklarına dair bilgi ve belgeleri vermek zorundadır. Süresi içinde yabancı devlet vatandaşlığının kazanılamaması durumunda çıkma izin belgesi geçersiz hale gelir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m27",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Türk vatandaşlığından çıkmanın geçerliliği ve sonuçları",
+   "tam_metin": "(1) Çıkma belgesinin ilgiliye imza karşılığı teslimi ile Türk vatandaşlığı kaybedilir. Türk vatandaşlığını kaybeden kişilerin nüfus aile kütüklerindeki kayıtları kapatılır ve kayıp tarihinden itibaren yabancı muamelesine tabi tutulurlar.\n(2) (Değişik:6/12/2019-7196/63 md.) Eşlerden birinin çıkma izni almak suretiyle Türk vatandaşlığını kaybetmesi diğer eşin vatandaşlığına tesir etmez. Türk vatandaşlığını kaybeden ana ya da babanın talebinin bulunması ve diğer ebeveynin de muvafakat etmesi halinde çocukları da kendileri ile birlikte Türk vatandaşlığını kaybederler. Muvafakat verilmemesi halinde hakim kararına göre işlem yapılır.\n(3) Vatandaşlığın kaybı, çocukları vatansız kılacak ise bu madde hükümleri uygulanmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çıkma belgesinin ilgiliye imza karşılığı teslimi ile Türk vatandaşlığı kaybedilir. Türk vatandaşlığını kaybeden kişilerin nüfus aile kütüklerindeki kayıtları kapatılır ve kayıp tarihinden itibaren yabancı muamelesine tabi tutulurlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Değişik:6/12/2019-7196/63 md.) Eşlerden birinin çıkma izni almak suretiyle Türk vatandaşlığını kaybetmesi diğer eşin vatandaşlığına tesir etmez. Türk vatandaşlığını kaybeden ana ya da babanın talebinin bulunması ve diğer ebeveynin de muvafakat etmesi halinde çocukları da kendileri ile birlikte Türk vatandaşlığını kaybederler. Muvafakat verilmemesi halinde hakim kararına göre işlem yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Vatandaşlığın kaybı, çocukları vatansız kılacak ise bu madde hükümleri uygulanmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m28",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Çıkma izni almak suretiyle Türk vatandaşlığını kaybeden kişilere tanınan haklar",
+   "tam_metin": "(1) (Değişik: 9/5/2012-6304/14 md.) Doğumla Türk vatandaşı olup da çıkma izni almak suretiyle Türk vatandaşlığını kaybedenler ve üçüncü dereceye kadar olan altsoyları, bu maddede belirtilen istisnalar dışında Türk vatandaşlarına tanınan haklardan aynen yararlanmaya devam ederler. Millî güvenliğe ve kamu düzenine ilişkin hükümler saklıdır.\n(2) Bu madde kapsamında bulunan kişilerin, seçme ve seçilme, muafen araç veya ev eşyası ithal etme hakları ile askerlik hizmetini yapma yükümlülüğü yoktur. Bu kişilerin sosyal güvenliğe ilişkin kazanılmış hakları saklı olup bu hakların kullanımında ilgili kanunlardaki hükümlere tabidirler.\n(3) Bu madde kapsamında bulunan kişiler, bir kadroya dayalı ve kamu hukuku rejimine tabi olarak asli ve sürekli kamu hizmeti görevlerinde bulunamazlar. Ancak kamu kurum ve kuruluşlarında işçi, geçici veya sözleşmeli personel olarak çalıştırılabilirler.\n(4) Cumhurbaşkanı gerekli görmesi halinde üçüncü dereceden itibaren hangi dereceye kadar olan altsoyların bu maddede tanınan haklardan faydalanabileceğini belirleyebilir.\n(5) Bu madde hükümlerinden yararlanacak olan altsoyun, üstsoyu ile soy bağını belgelendirmesi şarttır.\n(6) Bu madde kapsamında bulunan kişilere, talepleri halinde bu maddede belirtilen haklardan faydalanabileceklerini gösteren Mavi Kart düzenlenir. Bu Kart, 21/2/1963 tarihli ve 210 sayılı Değerli Kağıtlar Kanunu kapsamındadır.\n(7) Bu maddenin sağladığı hakların kullanılmasında Mavi Kartın ibrazı yeterlidir. Kartın ibraz edilememesi durumunda Kimlik Paylaşımı Sistemi aracılığıyla Mavi Kartlılar Kütüğünden alınacak kayıt örneği ve uyruğunda bulunulan devlet makamlarınca verilmiş kimlik bilgilerini gösteren belge ile işlem yapılır. Bu kişilerin kimlik bilgilerinde değişiklik olması durumunda uyruğunda bulunduğu devlet makamından alınmış eski ve yeni kimlik bilgilerini gösteren belgenin usulüne göre tasdik edilmiş Türkçe tercümesi ile birlikte ibrazı zorunludur.\n(8) Bu madde kapsamında bulunan kişilere Bakanlığın tespit edeceği esaslar çerçevesinde kimlik numarası verilir. Türkiye Cumhuriyeti kimlik numarası aranan yerlerde bu kimlik numarası kullanılır.\n(9) Mavi Kartın düzenlenmesi ve dağıtılması ile Mavi Kartlılar Kütüğünün elektronik ortamda tutulmasına ilişkin usul ve esaslar Bakanlıkça belirlenir.\n(10) Kamu kurum ve kuruluşları, bu madde hükümlerinin uygulanması amacıyla her türlü tedbiri alır ve gerekli düzenlemeleri yapar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Değişik: 9/5/2012-6304/14 md.) Doğumla Türk vatandaşı olup da çıkma izni almak suretiyle Türk vatandaşlığını kaybedenler ve üçüncü dereceye kadar olan altsoyları, bu maddede belirtilen istisnalar dışında Türk vatandaşlarına tanınan haklardan aynen yararlanmaya devam ederler. Millî güvenliğe ve kamu düzenine ilişkin hükümler saklıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu madde kapsamında bulunan kişilerin, seçme ve seçilme, muafen araç veya ev eşyası ithal etme hakları ile askerlik hizmetini yapma yükümlülüğü yoktur. Bu kişilerin sosyal güvenliğe ilişkin kazanılmış hakları saklı olup bu hakların kullanımında ilgili kanunlardaki hükümlere tabidirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bu madde kapsamında bulunan kişiler, bir kadroya dayalı ve kamu hukuku rejimine tabi olarak asli ve sürekli kamu hizmeti görevlerinde bulunamazlar. Ancak kamu kurum ve kuruluşlarında işçi, geçici veya sözleşmeli personel olarak çalıştırılabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Cumhurbaşkanı gerekli görmesi halinde üçüncü dereceden itibaren hangi dereceye kadar olan altsoyların bu maddede tanınan haklardan faydalanabileceğini belirleyebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bu madde hükümlerinden yararlanacak olan altsoyun, üstsoyu ile soy bağını belgelendirmesi şarttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bu madde kapsamında bulunan kişilere, talepleri halinde bu maddede belirtilen haklardan faydalanabileceklerini gösteren Mavi Kart düzenlenir. Bu Kart, 21/2/1963 tarihli ve 210 sayılı Değerli Kağıtlar Kanunu kapsamındadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Bu maddenin sağladığı hakların kullanılmasında Mavi Kartın ibrazı yeterlidir. Kartın ibraz edilememesi durumunda Kimlik Paylaşımı Sistemi aracılığıyla Mavi Kartlılar Kütüğünden alınacak kayıt örneği ve uyruğunda bulunulan devlet makamlarınca verilmiş kimlik bilgilerini gösteren belge ile işlem yapılır. Bu kişilerin kimlik bilgilerinde değişiklik olması durumunda uyruğunda bulunduğu devlet makamından alınmış eski ve yeni kimlik bilgilerini gösteren belgenin usulüne göre tasdik edilmiş Türkçe tercümesi ile birlikte ibrazı zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Bu madde kapsamında bulunan kişilere Bakanlığın tespit edeceği esaslar çerçevesinde kimlik numarası verilir. Türkiye Cumhuriyeti kimlik numarası aranan yerlerde bu kimlik numarası kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Mavi Kartın düzenlenmesi ve dağıtılması ile Mavi Kartlılar Kütüğünün elektronik ortamda tutulmasına ilişkin usul ve esaslar Bakanlıkça belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Kamu kurum ve kuruluşları, bu madde hükümlerinin uygulanması amacıyla her türlü tedbiri alır ve gerekli düzenlemeleri yapar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m29",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Türk vatandaşlığını kaybettirme",
+   "tam_metin": "(1) Aşağıda belirtilen eylemlerde bulundukları resmi makamlarca tespit edilen kişilerin Türk vatandaşlığı Cumhurbaşkanı kararı ile kaybettirilebilir.\na) Yabancı bir devletin, Türkiye'nin menfaatlerine uymayan herhangi bir hizmetinde bulunup da bu görevi bırakmaları kendilerine yurt dışında dış temsilcilikler, yurt içinde ise mülki idare amirleri tarafından bildirilmesine rağmen, üç aydan az olmamak üzere verilecek uygun bir süre içerisinde kendi istekleri ile bu görevi bırakmayanlar.\nb) Türkiye ile savaş halinde bulunan bir devletin her türlü hizmetinde Cumhurbaşkanının izni olmaksızın kendi istekleriyle çalışmaya devam edenler.\nc) İzin almaksızın yabancı bir devlet hizmetinde gönüllü olarak askerlik yapanlar.\n(2) (Ek: 2/1/2017 - KHK-680/75 md.; Aynen kabul: 1/2/2018-7072/73 md.) 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun 302 nci, 309 uncu, 310 uncu, 311 inci, 312 nci, 313 üncü, 314 üncü ve 315 inci maddelerinde yazılı suçlar nedeniyle hakkında soruşturma veya kovuşturma yürütülen ve yabancı ülkede bulunması nedeniyle kendisine ulaşılamayan vatandaşlar, bu durumun soruşturma aşamasında Cumhuriyet savcısı veya kovuşturma aşamasında mahkeme tarafından öğrenilmesinden itibaren bir ay içinde vatandaşlıklarının kaybettirilmesi amacıyla Bakanlığa bildirilir. Bakanlıkça Resmî Gazetede yapılan yurda dön ilanına rağmen üç ay içinde yurda dönmemeleri halinde, bu kişilerin Türk vatandaşlıkları Cumhurbaşkanı kararıyla kaybettirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıda belirtilen eylemlerde bulundukları resmi makamlarca tespit edilen kişilerin Türk vatandaşlığı Cumhurbaşkanı kararı ile kaybettirilebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yabancı bir devletin, Türkiye'nin menfaatlerine uymayan herhangi bir hizmetinde bulunup da bu görevi bırakmaları kendilerine yurt dışında dış temsilcilikler, yurt içinde ise mülki idare amirleri tarafından bildirilmesine rağmen, üç aydan az olmamak üzere verilecek uygun bir süre içerisinde kendi istekleri ile bu görevi bırakmayanlar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Türkiye ile savaş halinde bulunan bir devletin her türlü hizmetinde Cumhurbaşkanının izni olmaksızın kendi istekleriyle çalışmaya devam edenler."
+      },
+      {
+       "bent_no": "c",
+       "metin": "İzin almaksızın yabancı bir devlet hizmetinde gönüllü olarak askerlik yapanlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "(Ek: 2/1/2017 - KHK-680/75 md.; Aynen kabul: 1/2/2018-7072/73 md.) 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununun 302 nci, 309 uncu, 310 uncu, 311 inci, 312 nci, 313 üncü, 314 üncü ve 315 inci maddelerinde yazılı suçlar nedeniyle hakkında soruşturma veya kovuşturma yürütülen ve yabancı ülkede bulunması nedeniyle kendisine ulaşılamayan vatandaşlar, bu durumun soruşturma aşamasında Cumhuriyet savcısı veya kovuşturma aşamasında mahkeme tarafından öğrenilmesinden itibaren bir ay içinde vatandaşlıklarının kaybettirilmesi amacıyla Bakanlığa bildirilir. Bakanlıkça Resmî Gazetede yapılan yurda dön ilanına rağmen üç ay içinde yurda dönmemeleri halinde, bu kişilerin Türk vatandaşlıkları Cumhurbaşkanı kararıyla kaybettirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m30",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Türk vatandaşlığının kaybettirilmesinin geçerliliği ve sonuçları",
+   "tam_metin": "(1) Türk vatandaşlığının kaybettirilmesi Cumhurbaşkanı kararının Resmi Gazetede yayımlandığı tarihten itibaren hüküm ifade eder.\n(2) Kaybettirme kararları şahsidir, ilgilinin eş ve çocuklarına tesir etmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının kaybettirilmesi Cumhurbaşkanı kararının Resmi Gazetede yayımlandığı tarihten itibaren hüküm ifade eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kaybettirme kararları şahsidir, ilgilinin eş ve çocuklarına tesir etmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m31",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Türk vatandaşlığının iptali",
+   "tam_metin": "(1) Türk vatandaşlığını kazanma kararı; ilgilinin yalan beyanı veya vatandaşlığı kazanmaya esas teşkil eden önemli hususları gizlemesi sonucunda vuku bulmuş ise kararı veren makam tarafından iptal edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığını kazanma kararı; ilgilinin yalan beyanı veya vatandaşlığı kazanmaya esas teşkil eden önemli hususları gizlemesi sonucunda vuku bulmuş ise kararı veren makam tarafından iptal edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m32",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 32",
+   "madde_basligi": "İptal kararının geçerliliği ve sonuçları",
+   "tam_metin": "(1) İptal kararı, karar tarihinden itibaren hüküm ifade eder. İptal kararı ilgili kişiye bağlı olarak Türk vatandaşlığını kazanan eş ve çocuklar hakkında da uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İptal kararı, karar tarihinden itibaren hüküm ifade eder. İptal kararı ilgili kişiye bağlı olarak Türk vatandaşlığını kazanan eş ve çocuklar hakkında da uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m33",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Malların tasfiyesi",
+   "tam_metin": "(1) Vatandaşlığı iptal edilenler hakkında 15/7/1950 tarihli ve 5683 sayılı Yabancıların Türkiye'de İkamet ve Seyahatleri Hakkında Kanun hükümleri uygulanır. Bunlardan mallarının tasfiyesi gerekli görülen hallerde bu husus iptal kararında belirtilir. Bu kişiler en geç bir yıl içinde Türkiye'deki mallarını tasfiye etmek zorundadır. Aksi halde, malları Hazinece satılarak bedelleri nam ve hesaplarına kamu haznedarlığı sistemine dahil bir kamu bankasına yatırılır.\n(2) Bu kişiler iptal kararı aleyhine yargı yoluna başvurdukları takdirde malların tasfiyesi dava sonuna bırakılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Vatandaşlığı iptal edilenler hakkında 15/7/1950 tarihli ve 5683 sayılı Yabancıların Türkiye'de İkamet ve Seyahatleri Hakkında Kanun hükümleri uygulanır. Bunlardan mallarının tasfiyesi gerekli görülen hallerde bu husus iptal kararında belirtilir. Bu kişiler en geç bir yıl içinde Türkiye'deki mallarını tasfiye etmek zorundadır. Aksi halde, malları Hazinece satılarak bedelleri nam ve hesaplarına kamu haznedarlığı sistemine dahil bir kamu bankasına yatırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu kişiler iptal kararı aleyhine yargı yoluna başvurdukları takdirde malların tasfiyesi dava sonuna bırakılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m34",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 34",
+   "madde_basligi": "Türk vatandaşlığının seçme hakkı ile kaybı",
+   "tam_metin": "(1) Aşağıda durumları belirtilenler, ergin olmalarından itibaren üç yıl içinde Türk vatandaşlığından ayrılabilirler.\na) Ana ya da babadan dolayı soy bağı nedeniyle doğumla Türk vatandaşı olanlardan yabancı ana veya babanın vatandaşlığını doğumla veya sonradan kazananlar.\nb) Ana ya da babadan dolayı soy bağı nedeniyle Türk vatandaşı olanlardan doğum yeri esasına göre yabancı bir devlet vatandaşlığını kazananlar.\nc) Evlat edinilme yoluyla Türk vatandaşlığını kazananlar.\nç) Doğum yeri esasına göre Türk vatandaşı oldukları halde, sonradan yabancı ana veya babasının vatandaşlığını kazananlar.\nd) Herhangi bir şekilde Türk vatandaşlığını kazanmış ana veya babaya bağlı olarak Türk vatandaşlığını kazananlar.\n(2) Yukarıdaki hükümler gereğince vatandaşlığın kaybı ilgiliyi vatansız kılacak ise seçme hakkı kullanılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aşağıda durumları belirtilenler, ergin olmalarından itibaren üç yıl içinde Türk vatandaşlığından ayrılabilirler.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ana ya da babadan dolayı soy bağı nedeniyle doğumla Türk vatandaşı olanlardan yabancı ana veya babanın vatandaşlığını doğumla veya sonradan kazananlar."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Ana ya da babadan dolayı soy bağı nedeniyle Türk vatandaşı olanlardan doğum yeri esasına göre yabancı bir devlet vatandaşlığını kazananlar."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Evlat edinilme yoluyla Türk vatandaşlığını kazananlar."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Doğum yeri esasına göre Türk vatandaşı oldukları halde, sonradan yabancı ana veya babasının vatandaşlığını kazananlar."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Herhangi bir şekilde Türk vatandaşlığını kazanmış ana veya babaya bağlı olarak Türk vatandaşlığını kazananlar."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yukarıdaki hükümler gereğince vatandaşlığın kaybı ilgiliyi vatansız kılacak ise seçme hakkı kullanılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m35",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Türk Vatandaşlığının Kaybı",
+   "madde_no": "Madde 35",
+   "madde_basligi": "Seçme hakkı ile Türk vatandaşlığını kaybetmenin geçerliliği ve sonuçları",
+   "tam_metin": "(1) Seçme hakkı ile Türk vatandaşlığının kaybı, bu hakkın kullanılmasına dair şartların varlığının tespitine ilişkin karar tarihinden itibaren hüküm ifade eder.\n(2) Seçme hakkını kullanarak Türk vatandaşlığından ayrılan kişilerin eşleri ve çocukları hakkında 27 nci madde hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Seçme hakkı ile Türk vatandaşlığının kaybı, bu hakkın kullanılmasına dair şartların varlığının tespitine ilişkin karar tarihinden itibaren hüküm ifade eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Seçme hakkını kullanarak Türk vatandaşlığından ayrılan kişilerin eşleri ve çocukları hakkında 27 nci madde hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m36",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ortak Hükümler",
+   "madde_no": "Madde 36",
+   "madde_basligi": "Türk vatandaşlığının ispatı",
+   "tam_metin": "(1) Türk vatandaşlığının ispatı herhangi bir şekle tabi değildir.\n(2) Aşağıdaki resmi kayıt ve belgeler, aksi sabit oluncaya kadar ilgilinin Türk vatandaşı olduğuna karine teşkil eder.\na) Nüfus kayıtları.\nb) Nüfus cüzdanları.\nc) Pasaport veya pasaport yerine geçen belgeler.\n(3) Bir kişinin Türk vatandaşı olup olmadığı konusunda herhangi bir tereddüde düşüldüğü takdirde bu husus Bakanlıktan sorulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının ispatı herhangi bir şekle tabi değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Aşağıdaki resmi kayıt ve belgeler, aksi sabit oluncaya kadar ilgilinin Türk vatandaşı olduğuna karine teşkil eder.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Nüfus kayıtları."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Nüfus cüzdanları."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Pasaport veya pasaport yerine geçen belgeler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir kişinin Türk vatandaşı olup olmadığı konusunda herhangi bir tereddüde düşüldüğü takdirde bu husus Bakanlıktan sorulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m37",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ortak Hükümler",
+   "madde_no": "Madde 37",
+   "madde_basligi": "Vatandaşlık işlemlerinde müracaat makamı ve usul",
+   "tam_metin": "(1) Türk vatandaşlığının kazanılması ve kaybına ilişkin başvurular yurt içinde ikamet edilen yer valiliğine, yurt dışında ise dış temsilciliklere bizzat veya bu hakkın kullanılmasına ilişkin vekâletname ile yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının kazanılması ve kaybına ilişkin başvurular yurt içinde ikamet edilen yer valiliğine, yurt dışında ise dış temsilciliklere bizzat veya bu hakkın kullanılmasına ilişkin vekâletname ile yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m38",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ortak Hükümler",
+   "madde_no": "Madde 38",
+   "madde_basligi": "Bilgi ve belge istenmesi",
+   "tam_metin": "(1) Vatandaşlık işlemlerine ilişkin inceleme ve araştırmalarla ilgili bilgi ve belgeler, kamu kurum ve kuruluşlarınca herhangi bir gecikmeye mahal bırakılmaksızın verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Vatandaşlık işlemlerine ilişkin inceleme ve araştırmalarla ilgili bilgi ve belgeler, kamu kurum ve kuruluşlarınca herhangi bir gecikmeye mahal bırakılmaksızın verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m39",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ortak Hükümler",
+   "madde_no": "Madde 39",
+   "madde_basligi": "Maddi hataların düzeltilmesi ve tamamlama",
+   "tam_metin": "(1) (Başlığı ile Birlikte Değişik: 19/10/2017-7039/31 md.) Bu Kanuna göre alınan kararlarda maddi bir hata veya eksikliğin bulunduğunun sonradan anlaşılması halinde, dayanağına uygun şekilde Genel Müdürlükçe düzeltme veya tamamlama kararı alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Başlığı ile Birlikte Değişik: 19/10/2017-7039/31 md.) Bu Kanuna göre alınan kararlarda maddi bir hata veya eksikliğin bulunduğunun sonradan anlaşılması halinde, dayanağına uygun şekilde Genel Müdürlükçe düzeltme veya tamamlama kararı alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m40",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ortak Hükümler",
+   "madde_no": "Madde 40",
+   "madde_basligi": "Vatandaşlık kararlarının geri alınması",
+   "tam_metin": "(1) Türk vatandaşlığının kazanılması veya kaybına ilişkin kararlar, hukuki şartlar oluşmadan veya mükerrer olarak verildiği sonradan anlaşıldığı takdirde geri alınır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının kazanılması veya kaybına ilişkin kararlar, hukuki şartlar oluşmadan veya mükerrer olarak verildiği sonradan anlaşıldığı takdirde geri alınır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m41",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Ortak Hükümler",
+   "madde_no": "Madde 41",
+   "madde_basligi": "Tebligat",
+   "tam_metin": "(1) Türk vatandaşlığının kazanılmasına ve kaybına ilişkin kararlar ilgiliye ve başvuru makamlarına tebliğ olunur. 29 uncu madde uyarınca verilen kaybettirme kararları Resmi Gazete’de yayımlanır ve yayımlandığı tarihte tebliğ edilmiş sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının kazanılmasına ve kaybına ilişkin kararlar ilgiliye ve başvuru makamlarına tebliğ olunur. 29 uncu madde uyarınca verilen kaybettirme kararları Resmi Gazete’de yayımlanır ve yayımlandığı tarihte tebliğ edilmiş sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m42",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 42",
+   "madde_basligi": "Kuzey Kıbrıs Türk Cumhuriyeti vatandaşları",
+   "tam_metin": "(1) Türk vatandaşlığını kazanmak üzere başvuruda bulunan Kuzey Kıbrıs Türk Cumhuriyeti vatandaşları, Türk vatandaşı olmak istediklerini yazılı olarak beyan ettikleri takdirde Türk vatandaşlığını kazanırlar.\n(2) Kuzey Kıbrıs Türk Cumhuriyeti vatandaşlığını sonradan kazanmış olanlar hakkında 11 inci maddede belirtilen hükümler uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığını kazanmak üzere başvuruda bulunan Kuzey Kıbrıs Türk Cumhuriyeti vatandaşları, Türk vatandaşı olmak istediklerini yazılı olarak beyan ettikleri takdirde Türk vatandaşlığını kazanırlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kuzey Kıbrıs Türk Cumhuriyeti vatandaşlığını sonradan kazanmış olanlar hakkında 11 inci maddede belirtilen hükümler uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m43",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 43",
+   "madde_basligi": "Türk vatandaşlığını kaybedenler veya vatandaşlıktan ıskat edilenler",
+   "tam_metin": "(1) (Başlığı ile Birlikte Değişik: 19/10/2017-7039/32 md.) Mülga 403 sayılı Türk Vatandaşlığı Kanununun 25 inci maddesinin (a), (ç), (d) ve (e) bentleri uyarınca Türk vatandaşlığını kaybetmiş olan kişiler, başvurmaları halinde, millî güvenlik bakımından engel teşkil edecek bir hali bulunmamak kaydıyla, Türkiye’de ikamet etme şartı aranmaksızın Bakanlık kararı ile yeniden Türk vatandaşlığına alınabilirler.\n(2) Mülga 28/5/1928 tarihli ve 1312 sayılı Türk Vatandaşlığı Kanununa göre vatandaşlıktan ıskat edilmiş kişiler, başvurmaları hâlinde, millî güvenlik bakımından engel teşkil edecek bir hâli bulunmamak kaydıyla, Türkiye’de ikamet etme şartı aranmaksızın Bakanlık kararı ile yeniden Türk vatandaşlığına alınabilirler.\n(3) Millî güvenlik bakımından engel teşkil edecek hali bulunanların talepleri Bakanlıkça reddedilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Başlığı ile Birlikte Değişik: 19/10/2017-7039/32 md.) Mülga 403 sayılı Türk Vatandaşlığı Kanununun 25 inci maddesinin (a), (ç), (d) ve (e) bentleri uyarınca Türk vatandaşlığını kaybetmiş olan kişiler, başvurmaları halinde, millî güvenlik bakımından engel teşkil edecek bir hali bulunmamak kaydıyla, Türkiye’de ikamet etme şartı aranmaksızın Bakanlık kararı ile yeniden Türk vatandaşlığına alınabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Mülga 28/5/1928 tarihli ve 1312 sayılı Türk Vatandaşlığı Kanununa göre vatandaşlıktan ıskat edilmiş kişiler, başvurmaları hâlinde, millî güvenlik bakımından engel teşkil edecek bir hâli bulunmamak kaydıyla, Türkiye’de ikamet etme şartı aranmaksızın Bakanlık kararı ile yeniden Türk vatandaşlığına alınabilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Millî güvenlik bakımından engel teşkil edecek hali bulunanların talepleri Bakanlıkça reddedilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m44",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 44",
+   "madde_basligi": "Çok vatandaşlık",
+   "tam_metin": "(1) Herhangi bir nedenle yabancı bir devlet vatandaşlığını kazanan kişilerin, bu durumlarına ilişkin belgeleri ibraz etmeleri ve yapılacak inceleme sonucunda kayden aynı kişiler olduklarının tespiti halinde, nüfus aile kütüklerindeki kayıtlarına çok vatandaşlığa sahip olduklarına dair açıklama yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Herhangi bir nedenle yabancı bir devlet vatandaşlığını kazanan kişilerin, bu durumlarına ilişkin belgeleri ibraz etmeleri ve yapılacak inceleme sonucunda kayden aynı kişiler olduklarının tespiti halinde, nüfus aile kütüklerindeki kayıtlarına çok vatandaşlığa sahip olduklarına dair açıklama yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m45",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 45",
+   "madde_basligi": "Vatandaşlık işlemleri hizmet bedeli",
+   "tam_metin": "(1) Türk vatandaşlığının sonradan kazanılmasına ilişkin verilen hizmet bedeli karşılığı, Bakanlık ve Maliye Bakanlığınca birlikte belirlenir. Tahsil edilen hizmet bedeli tutarları bütçeye gelir kaydedilir.\n(2) 193 sayılı Gelir Vergisi Kanununa göre geliri olmayanlar ve kendileri ile birlikte işlem gören ergin olmayan çocukları için birinci fıkra uyarınca belirlenen hizmet bedeli alınmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Türk vatandaşlığının sonradan kazanılmasına ilişkin verilen hizmet bedeli karşılığı, Bakanlık ve Maliye Bakanlığınca birlikte belirlenir. Tahsil edilen hizmet bedeli tutarları bütçeye gelir kaydedilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "193 sayılı Gelir Vergisi Kanununa göre geliri olmayanlar ve kendileri ile birlikte işlem gören ergin olmayan çocukları için birinci fıkra uyarınca belirlenen hizmet bedeli alınmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m46",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 46",
+   "madde_basligi": "Yönetmelik",
+   "tam_metin": "(1) Bu Kanunun uygulanmasına ilişkin usul ve esaslar Cumhurbaşkanı tarafından çıkarılacak yönetmelikle düzenlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun uygulanmasına ilişkin usul ve esaslar Cumhurbaşkanı tarafından çıkarılacak yönetmelikle düzenlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m47",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 47",
+   "madde_basligi": "Yürürlükten kaldırılan mevzuat ve atıflar",
+   "tam_metin": "(1) 11/2/1964 tarihli ve 403 sayılı Türk Vatandaşlığı Kanunu, 24/4/2006 tarihli ve 5490 sayılı Nüfus Hizmetleri Kanununun 22 nci maddesinin ikinci fıkrasında geçen \"il ve ilçe\" ibaresi yürürlükten kaldırılmıştır.\n(2) Diğer mevzuatta 11/2/1964 tarihli ve 403 sayılı Türk Vatandaşlığı Kanununa yapılmış olan atıflar bu Kanuna yapılmış sayılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "11/2/1964 tarihli ve 403 sayılı Türk Vatandaşlığı Kanunu, 24/4/2006 tarihli ve 5490 sayılı Nüfus Hizmetleri Kanununun 22 nci maddesinin ikinci fıkrasında geçen \"il ve ilçe\" ibaresi yürürlükten kaldırılmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diğer mevzuatta 11/2/1964 tarihli ve 403 sayılı Türk Vatandaşlığı Kanununa yapılmış olan atıflar bu Kanuna yapılmış sayılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_em1",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Ek Madde 1",
+   "madde_basligi": "Saklı nüfus",
+   "tam_metin": "(1) (Ek: 19/10/2017-7039/33 md.) Onsekiz yaşını tamamlayıncaya kadar herhangi bir nedenle aile kütüklerine kaydedilmemiş olan ve yabancı bir devletle vatandaşlık bağı bulunmayan kişiler; ana veya baba, bunların ölmüş olması halinde, varsa kardeşleri ile hısımlığını gösterir tıbbî rapor ibraz etmeleri durumunda Türk vatandaşlığını kazanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "(Ek: 19/10/2017-7039/33 md.) Onsekiz yaşını tamamlayıncaya kadar herhangi bir nedenle aile kütüklerine kaydedilmemiş olan ve yabancı bir devletle vatandaşlık bağı bulunmayan kişiler; ana veya baba, bunların ölmüş olması halinde, varsa kardeşleri ile hısımlığını gösterir tıbbî rapor ibraz etmeleri durumunda Türk vatandaşlığını kazanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_gm1",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Türk soylu yabancılar",
+   "tam_metin": "(1) 11 inci maddenin birinci fıkrasının (b) bendinde öngörülen ikamet süresi, Türk soylu yabancılar için 31/12/2010 tarihine kadar iki yıl olarak uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "11 inci maddenin birinci fıkrasının (b) bendinde öngörülen ikamet süresi, Türk soylu yabancılar için 31/12/2010 tarihine kadar iki yıl olarak uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_gm2",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Geçici Madde 2",
+   "madde_basligi": "Mevcut yönetmeliğin uygulanması",
+   "tam_metin": "(1) 46 ncı maddede öngörülen yönetmelik altı ay içinde hazırlanarak yürürlüğe konulur. Bu yönetmelik yürürlüğe girinceye kadar mevcut yönetmeliklerin bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "46 ncı maddede öngörülen yönetmelik altı ay içinde hazırlanarak yürürlüğe konulur. Bu yönetmelik yürürlüğe girinceye kadar mevcut yönetmeliklerin bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m48",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 48",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Kanun yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_5901_m49",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli Hükümler",
+   "madde_no": "Madde 49",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun hükümlerini Bakanlar Kurulu yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

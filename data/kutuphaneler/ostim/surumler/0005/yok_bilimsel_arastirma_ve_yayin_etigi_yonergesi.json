@@ -1,0 +1,499 @@
+{
+ "mevzuat_id": "mevzuat:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi",
+ "ad": "Yükseköğretim Kurumları Bilimsel Araştırma ve Yayın Etiği Yönergesi",
+ "kisa_ad": "Bilimsel Araştırma ve Yayın Etiği Yönergesi",
+ "madde_prefix": "yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi",
+ "norm_turu": "YÖK Usul ve Esasları",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Bilimsel Araştırma ve Yayın Etiği Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönerge, bilimsel araştırma, çalışma, yayın ve etkinliklerde uyulması gereken etik kurallarını ve yükseköğretim kurumlarının kendi bünyelerinde oluşturacakları bilimsel araştırma ve yayın etiği kurullarının görev, yetki ve sorumlulukları ile çalışma usul ve esaslarını belirlemek amacıyla hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, bilimsel araştırma, çalışma, yayın ve etkinliklerde uyulması gereken etik kurallarını ve yükseköğretim kurumlarının kendi bünyelerinde oluşturacakları bilimsel araştırma ve yayın etiği kurullarının görev, yetki ve sorumlulukları ile çalışma usul ve esaslarını belirlemek amacıyla hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönerge,\na) Yükseköğretim kurumları mensuplarınca veya yükseköğretim kurumlarıyla ilişkisine bakılmaksızın kişilerce yürürlükteki mevzuat hükümleri uyarınca akademik unvanların elde edilmesi aşamasında ve sonrasında yapılan her tür bilimsel araştırma ve çalışmalar ile gerçekleştirilen bilimsel etkinlikler, desteklenen ve/veya yürütülen bilimsel araştırma- geliştirme projeleriyle ilgili araştırma etiği konularını,\nb) Lisans üstü eğitim sırasında yapılan tez ve bilimsel yayınlar ile yürütülen bilimsel araştırma-geliştirme projeleriyle ilgili araştırma etiği konularını,\nc) Yükseköğretim kurumları mensuplarınca yurtiçinde ve yurtdışında her çeşit basın, görsel ve işitsel yayın organlarında yayımlanan ya da yayımlanmak üzere gönderilmiş olan her tür yayınla ilgili yayın etiği sorunlarını,\nç) Yükseköğretim kurumları mensuplarınca biyomedikal araştırmalarda kullanılacak deneklerde ve ekoloji ile ilgili çalışmalarda yapılan etik ihlallerini,\nd) Yükseköğretim kurumlarında yürütülen ve/veya yükseköğretim kurumu mensuplarınca “insan ve hayvan üzerinde deney niteliği taşımayan” her türlü bilimsel araştırma, çalışma, proje ve sanatsal etkinliği etik ilke ve kurallar doğrultusunda inceleme, görüş bildirme ve onay süreçlerini kapsar. (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge,",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yükseköğretim kurumları mensuplarınca veya yükseköğretim kurumlarıyla ilişkisine bakılmaksızın kişilerce yürürlükteki mevzuat hükümleri uyarınca akademik unvanların elde edilmesi aşamasında ve sonrasında yapılan her tür bilimsel araştırma ve çalışmalar ile gerçekleştirilen bilimsel etkinlikler, desteklenen ve/veya yürütülen bilimsel araştırma- geliştirme projeleriyle ilgili araştırma etiği konularını,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Lisans üstü eğitim sırasında yapılan tez ve bilimsel yayınlar ile yürütülen bilimsel araştırma-geliştirme projeleriyle ilgili araştırma etiği konularını,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Yükseköğretim kurumları mensuplarınca yurtiçinde ve yurtdışında her çeşit basın, görsel ve işitsel yayın organlarında yayımlanan ya da yayımlanmak üzere gönderilmiş olan her tür yayınla ilgili yayın etiği sorunlarını,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yükseköğretim kurumları mensuplarınca biyomedikal araştırmalarda kullanılacak deneklerde ve ekoloji ile ilgili çalışmalarda yapılan etik ihlallerini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Yükseköğretim kurumlarında yürütülen ve/veya yükseköğretim kurumu mensuplarınca “insan ve hayvan üzerinde deney niteliği taşımayan” her türlü bilimsel araştırma, çalışma, proje ve sanatsal etkinliği etik ilke ve kurallar doğrultusunda inceleme, görüş bildirme ve onay süreçlerini kapsar. (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu yönerge 2547 sayılı Kanunun 24 üncü, 42 inci ve 65 inci maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge 2547 sayılı Kanunun 24 üncü, 42 inci ve 65 inci maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m4",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Araştırma ve Yayın Etiğine Aykırı Eylemler",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Bilimsel Araştırma ve Yayın Etiğine Aykırı Eylemler",
+   "tam_metin": "(1) Bilimsel araştırma ve yayın etiğine aykırı eylemler şunlardır:\na) İntihal: Başkalarının özgün fikirlerini, metotlarını, verilerini veya eserlerini bilimsel kurallara uygun biçimde atıf yapmadan kısmen veya tamamen kendi eseri gibi göstermek,\nb) Sahtecilik: Bilimsel araştırmalarda gerçekte var olmayan veya tahrif edilmiş verileri kullanmak,\nc) Çarpıtma: Araştırma kayıtları veya elde edilen verileri tahrif etmek, araştırmada kullanılmayan cihaz veya materyalleri kullanılmış gibi göstermek, destek alınan kişi ve kuruluşların çıkarları doğrultusunda araştırma sonuçlarını tahrif etmek veya şekillendirmek,\nç) Tekrar yayım: Mükerrer yayınlarını akademik atama ve yükselmelerde ayrı yayınlar olarak sunmak,\nd) Dilimleme: Bir araştırmanın sonuçlarını, araştırmanın bütünlüğünü bozacak şekilde ve uygun olmayan biçimde parçalara ayırıp birden fazla sayıda yayımlayarak bu yayınları akademik atama ve yükselmelerde ayrı yayınlar olarak sunmak,\ne) Haksız yazarlık: Aktif katkısı olmayan kişileri yazarlar arasına dâhil etmek veya olan kişileri dâhil etmemek, yazar sıralamasını gerekçesiz ve uygun olmayan bir biçimde değiştirmek, aktif katkısı olanların isimlerini sonraki baskılarda eserden çıkartmak, aktif katkısı olmadığı halde nüfuzunu kullanarak ismini yazarlar arasına dâhil ettirmek,\n(2) Diğer etik ihlal türleri şunlardır:\na) Destek alınarak yürütülen araştırmalar sonucu yapılan yayınlarda destek veren kişi, kurum veya kuruluşlar ile bunların katkılarını belirtmemek,\nb) Henüz sunulmamış veya savunularak kabul edilmemiş tez veya çalışmaları, sahibinin izni olmadan kaynak olarak kullanmak,\nc) İnsan ve hayvanlar üzerinde yapılan araştırmalarda etik kurallara uymamak, yayınlarında hasta haklarına saygı göstermemek,\nç) İnsanlarla ilgili biyomedikal araştırmalarda ve diğer klinik araştırmalarda ilgili mevzuat hükümlerine aykırı davranmak,\nd) İncelemek üzere görevlendirildiği bir eserde yer alan bilgileri eser sahibinin açık izni olmaksızın yayımlanmadan önce başkalarıyla paylaşmak,\ne) Bilimsel araştırma için sağlanan veya ayrılan kaynakları, mekânları, imkânları ve cihazları amaç dışı kullanmak,\nf) Dayanaksız, yersiz ve kasıtlı olarak etik ihlal isnadında bulunmak,\ng) Bilimsel bir çalışma kapsamında yapılan anket ve tutum araştırmalarında katılımcıların açık rızasını almadan ya da araştırma bir kurumda yapılacaksa ayrıca kurumun iznini almadan elde edilen verileri yayımlamak,\nh) Araştırma ve deneylerde, hayvan sağlığına ve ekolojik dengeye zarar vermek,\nı) Araştırma ve deneylerde, çalışmalara başlamadan önce alınması gereken izinleri yetkili birimlerden yazılı olarak almamak.\ni) Araştırma ve deneylerde mevzuatın veya Türkiye’nin taraf olduğu uluslararası sözleşmelerin ilgili araştırma ve deneylere dair hükümlerine aykırı çalışmalarda bulunmak.\nj) Araştırmacılar ve yetkililerce, yapılan bilimsel araştırma ile ilgili olarak muhtemel zararlı uygulamalar konusunda ilgilileri bilgilendirme ve uyarma yükümlüğüne uymamak,\nk) Bilimsel çalışmalarda, diğer kişi ve kurumlardan temin edilen veri ve bilgileri, izin verildiği ölçüde ve şekilde kullanmamak, bu bilgilerin gizliliğine riayet etmemek ve korunmasını sağlamamak,\nl) Akademik atama ve yükseltmelerde bilimsel araştırma ve yayınlara ilişkin yanlış veya yanıltıcı beyanda bulunmak,",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel araştırma ve yayın etiğine aykırı eylemler şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İntihal: Başkalarının özgün fikirlerini, metotlarını, verilerini veya eserlerini bilimsel kurallara uygun biçimde atıf yapmadan kısmen veya tamamen kendi eseri gibi göstermek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Sahtecilik: Bilimsel araştırmalarda gerçekte var olmayan veya tahrif edilmiş verileri kullanmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Çarpıtma: Araştırma kayıtları veya elde edilen verileri tahrif etmek, araştırmada kullanılmayan cihaz veya materyalleri kullanılmış gibi göstermek, destek alınan kişi ve kuruluşların çıkarları doğrultusunda araştırma sonuçlarını tahrif etmek veya şekillendirmek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Tekrar yayım: Mükerrer yayınlarını akademik atama ve yükselmelerde ayrı yayınlar olarak sunmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Dilimleme: Bir araştırmanın sonuçlarını, araştırmanın bütünlüğünü bozacak şekilde ve uygun olmayan biçimde parçalara ayırıp birden fazla sayıda yayımlayarak bu yayınları akademik atama ve yükselmelerde ayrı yayınlar olarak sunmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Haksız yazarlık: Aktif katkısı olmayan kişileri yazarlar arasına dâhil etmek veya olan kişileri dâhil etmemek, yazar sıralamasını gerekçesiz ve uygun olmayan bir biçimde değiştirmek, aktif katkısı olanların isimlerini sonraki baskılarda eserden çıkartmak, aktif katkısı olmadığı halde nüfuzunu kullanarak ismini yazarlar arasına dâhil ettirmek,"
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diğer etik ihlal türleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Destek alınarak yürütülen araştırmalar sonucu yapılan yayınlarda destek veren kişi, kurum veya kuruluşlar ile bunların katkılarını belirtmemek,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Henüz sunulmamış veya savunularak kabul edilmemiş tez veya çalışmaları, sahibinin izni olmadan kaynak olarak kullanmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İnsan ve hayvanlar üzerinde yapılan araştırmalarda etik kurallara uymamak, yayınlarında hasta haklarına saygı göstermemek,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İnsanlarla ilgili biyomedikal araştırmalarda ve diğer klinik araştırmalarda ilgili mevzuat hükümlerine aykırı davranmak,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "İncelemek üzere görevlendirildiği bir eserde yer alan bilgileri eser sahibinin açık izni olmaksızın yayımlanmadan önce başkalarıyla paylaşmak,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Bilimsel araştırma için sağlanan veya ayrılan kaynakları, mekânları, imkânları ve cihazları amaç dışı kullanmak,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Dayanaksız, yersiz ve kasıtlı olarak etik ihlal isnadında bulunmak,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Bilimsel bir çalışma kapsamında yapılan anket ve tutum araştırmalarında katılımcıların açık rızasını almadan ya da araştırma bir kurumda yapılacaksa ayrıca kurumun iznini almadan elde edilen verileri yayımlamak,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "Araştırma ve deneylerde, hayvan sağlığına ve ekolojik dengeye zarar vermek,"
+      },
+      {
+       "bent_no": "ı",
+       "metin": "Araştırma ve deneylerde, çalışmalara başlamadan önce alınması gereken izinleri yetkili birimlerden yazılı olarak almamak."
+      },
+      {
+       "bent_no": "i",
+       "metin": "Araştırma ve deneylerde mevzuatın veya Türkiye’nin taraf olduğu uluslararası sözleşmelerin ilgili araştırma ve deneylere dair hükümlerine aykırı çalışmalarda bulunmak."
+      },
+      {
+       "bent_no": "j",
+       "metin": "Araştırmacılar ve yetkililerce, yapılan bilimsel araştırma ile ilgili olarak muhtemel zararlı uygulamalar konusunda ilgilileri bilgilendirme ve uyarma yükümlüğüne uymamak,"
+      },
+      {
+       "bent_no": "k",
+       "metin": "Bilimsel çalışmalarda, diğer kişi ve kurumlardan temin edilen veri ve bilgileri, izin verildiği ölçüde ve şekilde kullanmamak, bu bilgilerin gizliliğine riayet etmemek ve korunmasını sağlamamak,"
+      },
+      {
+       "bent_no": "l",
+       "metin": "Akademik atama ve yükseltmelerde bilimsel araştırma ve yayınlara ilişkin yanlış veya yanıltıcı beyanda bulunmak,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Bilimsel Araştırma ve Yayın Etiğine Aykırı Eylemler",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Bilimsel Araştırma ve Yayın Etiğine Aykırı Olarak Değerlendirilemeyecek Haller",
+   "tam_metin": "(1) Bir başkasının özgün üslup ve ifadesinin aynen kullanmamak şartıyla, anonim bilgilerin, bilim alanlarının temel bilgilerinin, matematik teoremleri ve ispatları gibi önermelerin çalışmalarda kullanılması etik ihlal olarak değerlendirilemez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir başkasının özgün üslup ve ifadesinin aynen kullanmamak şartıyla, anonim bilgilerin, bilim alanlarının temel bilgilerinin, matematik teoremleri ve ispatları gibi önermelerin çalışmalarda kullanılması etik ihlal olarak değerlendirilemez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m6",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yükseköğretim Kurumlarında Yer Alan Bilimsel Araştırma ve Yayın Etiği Kurullarının Oluşumu, Görevleri, Çalışma Usul ve Esasları",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Kurulların oluşumu",
+   "tam_metin": "(1) Yükseköğretim kurumları bilimsel araştırma ve yayın etiği kurulları sosyal ve beşeri bilimler, sağlık bilimleri ve fen ve mühendislik bilimleri alanlarında oluşturulur. Bu kurullar yükseköğretim kurumlarının ilgili bilim alanlarında görev yapan profesör unvanına sahip öğretim üyeleri arasından iki yıllık süreyle rektör/meslek yüksekokul müdürü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) tarafından seçilen yedişer üyeden oluşur. Yükseköğretim kurumları bünyesinde yukarıdaki koşulları sağlayacak yeterli sayıda profesör unvanına sahip öğretim üyesinin bulunmaması durumunda yedi üyeden oluşan bir adet bilimsel araştırma ve yayın etiği kurulu oluşturabilir. Rektörlük görevini yürütenlerle ilgili etik ihlal iddialarını incelemek üzere Yükseköğretim Genel Kurulu tarafından; sosyal ve beşeri bilimler, sağlık bilimleri ile fen ve mühendislik bilimleri alanlarından iki yıllık süreyle, birisi Yürütme Kurulu üyesi olmak üzere üç Genel Kurul üyesi seçilir.\n(2) Gerekli görülmesi halinde çalışmaların verimliliğini sağlamak amacıyla farklı bilim alanları için farklı bilimsel araştırma ve yayın etiği kurulları oluşturulabilir.\n(3) Belirlenen kurul üyeleri hakkında etik ihlalinde bulunduklarına dair kesinleşmiş bir adli veya idari karar bulunmamalıdır.\n(4) Etik kurallarına aykırı eylemi tespit edilen etik kurulu üyesinin görevi, rektörün/meslek yüksekokul müdürünün (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) bu konudaki kararının kendisine tebliği ile sona erer.\n(5) Görev süresi biten bir üye aynı usulle yeniden seçilebilir. İzinsiz ve özürsüz olarak üst üste üç toplantıya katılmayan veya en az altı ay süreyle izinli olan üyenin, üyeliği kendiliğinden sona erer. Herhangi bir nedenle boşalan üyelik için, aynı usulle yeni üye seçilir.\n(6) Bilimsel araştırma ve yayın etiği kurulları başkanları rektör/meslek yüksekokul müdürü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) tarafından seçilir. Her bir bilimsel araştırma ve yayın etiği kurulu başkanı kurul üyeleri arasından bir kişiyi başkan yardımcısı olarak seçer. Başkanın görevinin sona ermesiyle birlikte başkan yardımcılığı görevi de sona erer.\n(7) Bilimsel araştırma ve yayın etiği kurullarının sekretaryası yükseköğretim kurumlarının hukuk müşavirliği; rektörlük görevini yürütenlerle ilgili etik kurul sekretaryası ise Yükseköğretim Kurulu Hukuk Müşavirliği tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumları bilimsel araştırma ve yayın etiği kurulları sosyal ve beşeri bilimler, sağlık bilimleri ve fen ve mühendislik bilimleri alanlarında oluşturulur. Bu kurullar yükseköğretim kurumlarının ilgili bilim alanlarında görev yapan profesör unvanına sahip öğretim üyeleri arasından iki yıllık süreyle rektör/meslek yüksekokul müdürü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) tarafından seçilen yedişer üyeden oluşur. Yükseköğretim kurumları bünyesinde yukarıdaki koşulları sağlayacak yeterli sayıda profesör unvanına sahip öğretim üyesinin bulunmaması durumunda yedi üyeden oluşan bir adet bilimsel araştırma ve yayın etiği kurulu oluşturabilir. Rektörlük görevini yürütenlerle ilgili etik ihlal iddialarını incelemek üzere Yükseköğretim Genel Kurulu tarafından; sosyal ve beşeri bilimler, sağlık bilimleri ile fen ve mühendislik bilimleri alanlarından iki yıllık süreyle, birisi Yürütme Kurulu üyesi olmak üzere üç Genel Kurul üyesi seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Gerekli görülmesi halinde çalışmaların verimliliğini sağlamak amacıyla farklı bilim alanları için farklı bilimsel araştırma ve yayın etiği kurulları oluşturulabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Belirlenen kurul üyeleri hakkında etik ihlalinde bulunduklarına dair kesinleşmiş bir adli veya idari karar bulunmamalıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Etik kurallarına aykırı eylemi tespit edilen etik kurulu üyesinin görevi, rektörün/meslek yüksekokul müdürünün (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) bu konudaki kararının kendisine tebliği ile sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Görev süresi biten bir üye aynı usulle yeniden seçilebilir. İzinsiz ve özürsüz olarak üst üste üç toplantıya katılmayan veya en az altı ay süreyle izinli olan üyenin, üyeliği kendiliğinden sona erer. Herhangi bir nedenle boşalan üyelik için, aynı usulle yeni üye seçilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bilimsel araştırma ve yayın etiği kurulları başkanları rektör/meslek yüksekokul müdürü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) tarafından seçilir. Her bir bilimsel araştırma ve yayın etiği kurulu başkanı kurul üyeleri arasından bir kişiyi başkan yardımcısı olarak seçer. Başkanın görevinin sona ermesiyle birlikte başkan yardımcılığı görevi de sona erer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Bilimsel araştırma ve yayın etiği kurullarının sekretaryası yükseköğretim kurumlarının hukuk müşavirliği; rektörlük görevini yürütenlerle ilgili etik kurul sekretaryası ise Yükseköğretim Kurulu Hukuk Müşavirliği tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m7",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yükseköğretim Kurumlarında Yer Alan Bilimsel Araştırma ve Yayın Etiği Kurullarının Oluşumu, Görevleri, Çalışma Usul ve Esasları",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Kurulların görevleri",
+   "tam_metin": "(1) Bilimsel araştırma ve yayın etiği kurullarının görevleri şunlardır:\na) Etik ihlal iddialarını incelemek; inceleme kapsamında rektörlük/meslek yüksekokul müdürlüğü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) aracılığıyla gerektiğinde bilirkişi veya uzman görüşü almak, ilgili kişi ve kurumlarla yazışmalar yapmak, bilgi istemek ve inceleme kapsamında gerekli diğer işlemleri yapmak,\nb) İnceleme sonucunda alınan kararları rektöre/meslek yüksekokul müdürüne (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) sunmak,\nc) Akademik, araştırma ve yayın etiği konularında muhtemel etik dışı eylemleri ortadan kaldırmak için, ilgili birim ya da kurum ve kuruluşlar ile işbirliği yaparak eğitici faaliyetler düzenlenmesini sağlamak üzere rektöre/meslek yüksekokul müdürüne (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) önerilerde bulunmak.\nç) Yükseköğretim kurumlarında yürütülen ve/veya yükseköğretim kurumu mensuplarınca “insan ve hayvan üzerinde deney niteliği taşımayan” her türlü bilimsel araştırma, çalışma, proje ve sanatsal etkinliği etik ilke ve kurallar doğrultusunda incelemek, görüş bildirmek ve onay vermek. (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı)",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel araştırma ve yayın etiği kurullarının görevleri şunlardır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Etik ihlal iddialarını incelemek; inceleme kapsamında rektörlük/meslek yüksekokul müdürlüğü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) aracılığıyla gerektiğinde bilirkişi veya uzman görüşü almak, ilgili kişi ve kurumlarla yazışmalar yapmak, bilgi istemek ve inceleme kapsamında gerekli diğer işlemleri yapmak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İnceleme sonucunda alınan kararları rektöre/meslek yüksekokul müdürüne (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) sunmak,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Akademik, araştırma ve yayın etiği konularında muhtemel etik dışı eylemleri ortadan kaldırmak için, ilgili birim ya da kurum ve kuruluşlar ile işbirliği yaparak eğitici faaliyetler düzenlenmesini sağlamak üzere rektöre/meslek yüksekokul müdürüne (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) önerilerde bulunmak."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yükseköğretim kurumlarında yürütülen ve/veya yükseköğretim kurumu mensuplarınca “insan ve hayvan üzerinde deney niteliği taşımayan” her türlü bilimsel araştırma, çalışma, proje ve sanatsal etkinliği etik ilke ve kurallar doğrultusunda incelemek, görüş bildirmek ve onay vermek. (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m8",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yükseköğretim Kurumlarında Yer Alan Bilimsel Araştırma ve Yayın Etiği Kurullarının Oluşumu, Görevleri, Çalışma Usul ve Esasları",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Etik kurullarının toplantı usul ve esasları",
+   "tam_metin": "(1) Bilimsel araştırma ve yayın etiği kurulları üye tam sayısının salt çoğunluğuyla toplanır ve karar alır. Başkanın katılmadığı toplantılarda başkan yardımcısı, bilimsel araştırma ve yayın etiği kurulları toplantılarına başkanlık eder.\n(2) Bilimsel araştırma ve yayın etiği kurulları çalışmalarını bizzat yürütür. Ancak gerektiğinde alanında uzman bilirkişilerden görüş de alabilir.\n(3) Aşağıdaki kişiler bu düzenleme kapsamında yapılan incelemelerde bilirkişi ve uzman olarak görevlendirilemez:\na) İlgilinin lisansüstü tez danışmanları ve doçentlik jürilerinde görev almış öğretim üyeleri,\nb) İlgilinin kendi üniversitesinde görev yapan öğretim üyeleri,\nc) İlgilinin eşi ve üçüncü dereceye kadar (üçüncü derece dâhil) kan veya sıhrî hısımları,\nç) İlgili ile aralarında husumet bulunan kişiler.\n(4) İlgilinin çalıştığı bilim alanında öğretim üyesi bulunmaması halinde, en yakın bilim alanında çalışan öğretim üyeleri arasından bilirkişi görevlendirilebilir. Ayrıca etik ihlal iddiasının hukuki anlam ve kapsamına ilişkin olarak bir hukukçu bilirkişi de görevlendirilebilir. Birden fazla bilirkişi atanması halinde her bilirkişi ayrı rapor tanzim eder.\n(5) Bilirkişiler dosya kendilerine ulaştığı andan itibaren en geç bir ay içerisinde konuya ilişkin raporunu kendisine gönderilen örneğe uygun olarak hazırlayıp gönderirler. Bu süre bir defaya mahsus olmak üzere en çok bir ay uzatılabilir.\n(6) Bilimsel araştırma ve yayın etiği kurulları üyeleri kendileriyle, kendilerinin daha önce birlikte çalışma yaptıkları kişilerle ve etik ihlalde bulunduğunu iddia ettikleri kişilerle ilgili etik ihlali iddialarının görüşüldüğü toplantılara katılamazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel araştırma ve yayın etiği kurulları üye tam sayısının salt çoğunluğuyla toplanır ve karar alır. Başkanın katılmadığı toplantılarda başkan yardımcısı, bilimsel araştırma ve yayın etiği kurulları toplantılarına başkanlık eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bilimsel araştırma ve yayın etiği kurulları çalışmalarını bizzat yürütür. Ancak gerektiğinde alanında uzman bilirkişilerden görüş de alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aşağıdaki kişiler bu düzenleme kapsamında yapılan incelemelerde bilirkişi ve uzman olarak görevlendirilemez:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgilinin lisansüstü tez danışmanları ve doçentlik jürilerinde görev almış öğretim üyeleri,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgilinin kendi üniversitesinde görev yapan öğretim üyeleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "İlgilinin eşi ve üçüncü dereceye kadar (üçüncü derece dâhil) kan veya sıhrî hısımları,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "İlgili ile aralarında husumet bulunan kişiler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlgilinin çalıştığı bilim alanında öğretim üyesi bulunmaması halinde, en yakın bilim alanında çalışan öğretim üyeleri arasından bilirkişi görevlendirilebilir. Ayrıca etik ihlal iddiasının hukuki anlam ve kapsamına ilişkin olarak bir hukukçu bilirkişi de görevlendirilebilir. Birden fazla bilirkişi atanması halinde her bilirkişi ayrı rapor tanzim eder.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Bilirkişiler dosya kendilerine ulaştığı andan itibaren en geç bir ay içerisinde konuya ilişkin raporunu kendisine gönderilen örneğe uygun olarak hazırlayıp gönderirler. Bu süre bir defaya mahsus olmak üzere en çok bir ay uzatılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bilimsel araştırma ve yayın etiği kurulları üyeleri kendileriyle, kendilerinin daha önce birlikte çalışma yaptıkları kişilerle ve etik ihlalde bulunduğunu iddia ettikleri kişilerle ilgili etik ihlali iddialarının görüşüldüğü toplantılara katılamazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m9",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Yükseköğretim Kurumlarında Yer Alan Bilimsel Araştırma ve Yayın Etiği Kurullarının Oluşumu, Görevleri, Çalışma Usul ve Esasları",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Etik kurullarına başvuru ve kurulların çalışma esasları",
+   "tam_metin": "(1) Yükseköğretim kurumuna ulaşan etik ihlal iddiaları, yükseköğretim kurumu bilimsel araştırma ve yayın etiği kurullarında incelenir.\n(2) Söz konusu iddialar ile ilgili tüm bilgi ve belgeler bilimsel araştırma ve yayın etiği kurullarına iletilir.\n(3) Yükseköğretim kurumu, gönderilen her başvuru dosyası için ayrı dosya açar.\n(4) Yükseköğretim kurumuna gönderilen ve etik ihlal iddiası içeren şikâyet ve ihbar dilekçelerinde, kişilerin doçentlik başvuru sürecinin devam ettiğinin de belirtilmesi halinde hakkında etik ihlal iddiası bulunan kişinin devam eden bir doçentlik başvurusunun bulunup bulunmadığı hususu yükseköğretim kurumu tarafından derhal Üniversitelerarası Kurul Başkanlığından sorulur. Üniversitelerarası Kurul Başkanlığınca devam eden doçentlik başvurusunun bulunduğunun bildirilmesi halinde iddialar ile ilgili tüm bilgi ve belgeler Üniversitelerarası Kurul Başkanlığına gönderilir.\n(5) Etik ihlali iddiası sebebiyle hakkında inceleme başlatılan kişilerden iddialara ilişkin olarak gerekli bilgi ve belgelerle birlikte yazılı savunmaları istenir. İlgili kişiler, savunma talep yazısının kendilerine ulaştığı tarihten itibaren on beş gün içerisinde savunmalarını vermedikleri takdirde, bu durumun savunma istem yazısında belirtilmesi koşuluyla kurul, diğer bilgi ve kanıtlara dayalı olarak karar verebilir. Hakkında inceleme başlatılanlar, yazılı savunmalarını sunmak üzere iddiaları içeren evrakların bir örneğinin kendilerine verilmesini talep etmeleri halinde, incelemeyi yürüten ilgili kurulca savunma istenmesi yönünde bir karar alınmaksızın da doğrudan yazılı savunmalarını sunabilirler. Ancak bu halde bu kişilerden yeniden yazılı savunma istenmeden de incelemeye devam edilebilmesi için, iddiaları içeren evrakların teslimine ilişkin tutanakta, teslim tarihinden itibaren on beş gün içerisinde savunmasını vermedikleri takdirde diğer bilgi ve kanıtlara dayalı olarak karar verileceğinin açıkça belirtilmesi şarttır. Gerekli görülen hallerde savunma sözlü olarak da alınabilir.\n(6) Alınacak kararlar, ilgili bilimsel araştırma ve yayın etiği kurulunda tartışmaya açıldıktan sonra oylanır ve kurul üyelerince imzalanır. Karara muhalif kalan üye karşı oy gerekçesini yazmak zorundadır.\n(7) Bilimsel araştırma ve yayın etiği kurullarınca alınan nihai kararlar inceleme raporu niteliğinde olup, bu kararlar onaylanmak ya da başka bir karar alınmak üzere rektöre/meslek yüksekokul müdürüne (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) sunulur.\n(8) Kurul üyeleri, uzman ve bilirkişiler yaptıkları incelemeyle ilgili edindikleri bilgi ve belgeleri açıklayamazlar.\n(9) Bilimsel araştırma ve yayın etiği kurullarının inceleme sürecinde diğer kurum ve kuruluşlarla her türlü yazışmalar rektörlük/meslek yüksekokul müdürlüğü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) aracılığıyla yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumuna ulaşan etik ihlal iddiaları, yükseköğretim kurumu bilimsel araştırma ve yayın etiği kurullarında incelenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Söz konusu iddialar ile ilgili tüm bilgi ve belgeler bilimsel araştırma ve yayın etiği kurullarına iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yükseköğretim kurumu, gönderilen her başvuru dosyası için ayrı dosya açar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yükseköğretim kurumuna gönderilen ve etik ihlal iddiası içeren şikâyet ve ihbar dilekçelerinde, kişilerin doçentlik başvuru sürecinin devam ettiğinin de belirtilmesi halinde hakkında etik ihlal iddiası bulunan kişinin devam eden bir doçentlik başvurusunun bulunup bulunmadığı hususu yükseköğretim kurumu tarafından derhal Üniversitelerarası Kurul Başkanlığından sorulur. Üniversitelerarası Kurul Başkanlığınca devam eden doçentlik başvurusunun bulunduğunun bildirilmesi halinde iddialar ile ilgili tüm bilgi ve belgeler Üniversitelerarası Kurul Başkanlığına gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Etik ihlali iddiası sebebiyle hakkında inceleme başlatılan kişilerden iddialara ilişkin olarak gerekli bilgi ve belgelerle birlikte yazılı savunmaları istenir. İlgili kişiler, savunma talep yazısının kendilerine ulaştığı tarihten itibaren on beş gün içerisinde savunmalarını vermedikleri takdirde, bu durumun savunma istem yazısında belirtilmesi koşuluyla kurul, diğer bilgi ve kanıtlara dayalı olarak karar verebilir. Hakkında inceleme başlatılanlar, yazılı savunmalarını sunmak üzere iddiaları içeren evrakların bir örneğinin kendilerine verilmesini talep etmeleri halinde, incelemeyi yürüten ilgili kurulca savunma istenmesi yönünde bir karar alınmaksızın da doğrudan yazılı savunmalarını sunabilirler. Ancak bu halde bu kişilerden yeniden yazılı savunma istenmeden de incelemeye devam edilebilmesi için, iddiaları içeren evrakların teslimine ilişkin tutanakta, teslim tarihinden itibaren on beş gün içerisinde savunmasını vermedikleri takdirde diğer bilgi ve kanıtlara dayalı olarak karar verileceğinin açıkça belirtilmesi şarttır. Gerekli görülen hallerde savunma sözlü olarak da alınabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Alınacak kararlar, ilgili bilimsel araştırma ve yayın etiği kurulunda tartışmaya açıldıktan sonra oylanır ve kurul üyelerince imzalanır. Karara muhalif kalan üye karşı oy gerekçesini yazmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Bilimsel araştırma ve yayın etiği kurullarınca alınan nihai kararlar inceleme raporu niteliğinde olup, bu kararlar onaylanmak ya da başka bir karar alınmak üzere rektöre/meslek yüksekokul müdürüne (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Kurul üyeleri, uzman ve bilirkişiler yaptıkları incelemeyle ilgili edindikleri bilgi ve belgeleri açıklayamazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Bilimsel araştırma ve yayın etiği kurullarının inceleme sürecinde diğer kurum ve kuruluşlarla her türlü yazışmalar rektörlük/meslek yüksekokul müdürlüğü (Değişik: YÖK Genel Kurulu 28/8/2025 tarihli Kararı) aracılığıyla yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m10",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 10",
+   "madde_basligi": "İnceleme sonucunda yapılacak işlemler",
+   "tam_metin": "(1) Bilimsel araştırma ve yayın etiğine aykırı eylemlerde bulunduğu tespit edilen kişiler hakkında ilgili mevzuat uyarınca gerekli disiplin işlemleri ile diğer idari, hukuki ve cezai işlemler yükseköğretim kurumu tarafından yapılır.\n(2) Etiğe aykırı eyleme konu olan eserle daha önce akademik unvan elde edilmiş ise kişi hakkında yapılan işlemler sonucunda alınan etik ihlal kararı sebebiyle bu unvanın geri alınıp alınmayacağı hususu da ilgili yükseköğretim kurumu tarafından değerlendirilir.\n(3) Etiğe aykırı eylemlerin gerçekleşmesi halinde asıl müellif, zarar gören veya hakları olumsuz etkilenen kişi ve kuruluşların rıza göstermesi ilgililerin sorumluluğunu ortadan kaldırmaz.\n(4) Bilimsel araştırma ve yayın etiğine aykırı bir eylemin tespit edilmesi halinde yükseköğretim kurumu tarafından ilgili yayının ortak yazarlarının görev yaptıkları kamu kurumuna da bilgi verilir.\n(5) Etik ihlal kararları en geç bir ay içerisinde Yükseköğretim Kurulu Başkanlığına bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel araştırma ve yayın etiğine aykırı eylemlerde bulunduğu tespit edilen kişiler hakkında ilgili mevzuat uyarınca gerekli disiplin işlemleri ile diğer idari, hukuki ve cezai işlemler yükseköğretim kurumu tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Etiğe aykırı eyleme konu olan eserle daha önce akademik unvan elde edilmiş ise kişi hakkında yapılan işlemler sonucunda alınan etik ihlal kararı sebebiyle bu unvanın geri alınıp alınmayacağı hususu da ilgili yükseköğretim kurumu tarafından değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Etiğe aykırı eylemlerin gerçekleşmesi halinde asıl müellif, zarar gören veya hakları olumsuz etkilenen kişi ve kuruluşların rıza göstermesi ilgililerin sorumluluğunu ortadan kaldırmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bilimsel araştırma ve yayın etiğine aykırı bir eylemin tespit edilmesi halinde yükseköğretim kurumu tarafından ilgili yayının ortak yazarlarının görev yaptıkları kamu kurumuna da bilgi verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Etik ihlal kararları en geç bir ay içerisinde Yükseköğretim Kurulu Başkanlığına bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Gizlilik",
+   "tam_metin": "(1) Bilimsel araştırma ve yayın etiği kurullarının kararları, genel düzenlemeler dışında gizlidir, etik kurulların tespitleri hakkında bu Yönergede belirtilen kişi ve kuruluşlar ile başvuru sahibinden başkasına bilgi verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel araştırma ve yayın etiği kurullarının kararları, genel düzenlemeler dışında gizlidir, etik kurulların tespitleri hakkında bu Yönergede belirtilen kişi ve kuruluşlar ile başvuru sahibinden başkasına bilgi verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Yeniden inceleme",
+   "tam_metin": "(1) Bilimsel araştırma ve yayın etiği kurullarında daha önce incelenen ve esası hakkında bir karar verilen eserlere ilişkin aynı iddialarla yapılan başvurularda yeniden bir inceleme yapılamaz. Bu halde eserlerin ve eserlere ilişkin iddiaların tamamen aynı olduğunun ilgili bilimsel araştırma ve yayın etiği kurullarınca tespit edilmesi şarttır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bilimsel araştırma ve yayın etiği kurullarında daha önce incelenen ve esası hakkında bir karar verilen eserlere ilişkin aynı iddialarla yapılan başvurularda yeniden bir inceleme yapılamaz. Bu halde eserlerin ve eserlere ilişkin iddiaların tamamen aynı olduğunun ilgili bilimsel araştırma ve yayın etiği kurullarınca tespit edilmesi şarttır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Etik ihlallerine ilişkin kayıtlar",
+   "tam_metin": "(1) Bu düzenleme kapsamında yapılan inceleme sonucunda alınacak kararlar yükseköğretim kurumu tarafından gizlilik ilkesine riayet edilmek suretiyle uygun bir şekilde dosyalanıp saklanır.\n(2) Doçentlik sınavına başvuruda bulunan adaylar dışında kalan kişiler hakkındaki bilimsel araştırma ve yayın etiğine ilişkin şikayet ve ihbar başvuruları, iddiada bulunulan kişinin eylemi gerçekleştirdiği sırada bağlı bulunduğu yükseköğretim kurumunca değerlendirilerek karara bağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu düzenleme kapsamında yapılan inceleme sonucunda alınacak kararlar yükseköğretim kurumu tarafından gizlilik ilkesine riayet edilmek suretiyle uygun bir şekilde dosyalanıp saklanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Doçentlik sınavına başvuruda bulunan adaylar dışında kalan kişiler hakkındaki bilimsel araştırma ve yayın etiğine ilişkin şikayet ve ihbar başvuruları, iddiada bulunulan kişinin eylemi gerçekleştirdiği sırada bağlı bulunduğu yükseköğretim kurumunca değerlendirilerek karara bağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönerge, Yükseköğretim Kurulu tarafından kabul edildiği tarihten itibaren yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge, Yükseköğretim Kurulu tarafından kabul edildiği tarihten itibaren yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_m15",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönerge hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönerge hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_bilimsel_arastirma_ve_yayin_etigi_yonergesi_gm1",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Yükseköğretim kurumları etik kurullarını, bu Yönergede belirtilen yeni…",
+   "tam_metin": "(1) Yükseköğretim kurumları etik kurullarını, bu Yönergede belirtilen yeni kriterlere uygun olarak Yönergenin yürürlüğe girmesinden itibaren en geç üç ay içinde oluştururlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yükseköğretim kurumları etik kurullarını, bu Yönergede belirtilen yeni kriterlere uygun olarak Yönergenin yürürlüğe girmesinden itibaren en geç üç ay içinde oluştururlar.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

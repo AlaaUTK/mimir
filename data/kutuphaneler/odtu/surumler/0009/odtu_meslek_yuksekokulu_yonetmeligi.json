@@ -1,0 +1,1301 @@
+{
+ "mevzuat_id": "mevzuat:odtu_meslek_yuksekokulu_yonetmeligi",
+ "ad": "Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Eğitim Öğretim Yönetmeliği",
+ "kisa_ad": "ODTÜ MYO Yön.",
+ "madde_prefix": "odtu_myo",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 4,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2022-02-06",
+ "kaynak_dosya": "25_odtu_meslek_yuksekokulu_yonetmeligi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_myo_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı, Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu programlarına öğrenci kabul ve kayıt işlemleri ile ön lisans eğitim öğretimi ve sınavlarına ilişkin esasları düzenlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı, Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu programlarına öğrenci kabul ve kayıt işlemleri ile ön lisans eğitim öğretimi ve sınavlarına ilişkin esasları düzenlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Yönetmelik, Orta Doğu Teknik Üniversitesinde yürütülen Meslek Yüksekokulu programlarına öğrenci kabul ve kayıt işlemleri ile ön lisans eğitim öğretimi ve sınavlarına ilişkin hükümleri kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, Orta Doğu Teknik Üniversitesinde yürütülen Meslek Yüksekokulu programlarına öğrenci kabul ve kayıt işlemleri ile ön lisans eğitim öğretimi ve sınavlarına ilişkin hükümleri kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) İlgili Yüksekokul Kurulu: Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Kurulunu,\nb) İlgili Yüksekokul Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Yönetim Kurulunu,\nc) Ön lisans programı: Orta öğretime ve/veya mesleki eğitime dayalı en az dört yarıyıllık meslek yüksekokulu eğitim ve öğretimini,\nç) ÖİDB: Orta Doğu Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,\nd) Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,\ne) Senato: Orta Doğu Teknik Üniversitesi Senatosunu,\nf) Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini,\ng) Üniversite Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu,\nğ) Yönetmelik: Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Eğitim Öğretim Yönetmeliğini, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "İlgili Yüksekokul Kurulu: Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Kurulunu,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlgili Yüksekokul Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Yönetim Kurulunu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ön lisans programı: Orta öğretime ve/veya mesleki eğitime dayalı en az dört yarıyıllık meslek yüksekokulu eğitim ve öğretimini,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "ÖİDB: Orta Doğu Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Rektör: Orta Doğu Teknik Üniversitesi Rektörünü,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Senato: Orta Doğu Teknik Üniversitesi Senatosunu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Üniversite/ODTÜ: Orta Doğu Teknik Üniversitesini,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "Üniversite Yönetim Kurulu: Orta Doğu Teknik Üniversitesi Yönetim Kurulunu,"
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Yönetmelik: Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Eğitim Öğretim Yönetmeliğini, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m5",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Öğretim dili",
+   "tam_metin": "(1) ODTÜ’nün Meslek Yüksekokulu ön lisans programlarında eğitim öğretim dili Türkçedir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "ODTÜ’nün Meslek Yüksekokulu ön lisans programlarında eğitim öğretim dili Türkçedir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m6",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Eğitim öğretim süresi",
+   "tam_metin": "(1) Program süresi, Meslek Yüksekokulu ön lisans programları için iki yıl (dört yarıyıl)’dır.\n(2) Azami eğitim öğretim süresi, ön lisans programları için dört yıl (sekiz yarıyıl)’dır.\n(3) İlgili yönetim kurulunca izinli sayılan yarıyıllar program süresine ve azami eğitim öğretim süresine dâhil değildir.\n(4) Öğrencilerin ön lisans programına ilk kayıt yaptırdığı tarihten itibaren kayıtlı olduğu veya kayıt yenilememe nedeni ile kayıtsız olarak geçirdiği tüm yarıyıllar program süresine, azami ve ek eğitim öğretim süresine dâhildir.\n(5) Değişim programları kapsamında yurt içi veya yurt dışı yükseköğretim kurumlarında geçirilen yarıyıllar program süresine, azami ve ek eğitim öğretim süresine dâhildir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Program süresi, Meslek Yüksekokulu ön lisans programları için iki yıl (dört yarıyıl)’dır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Azami eğitim öğretim süresi, ön lisans programları için dört yıl (sekiz yarıyıl)’dır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "İlgili yönetim kurulunca izinli sayılan yarıyıllar program süresine ve azami eğitim öğretim süresine dâhil değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrencilerin ön lisans programına ilk kayıt yaptırdığı tarihten itibaren kayıtlı olduğu veya kayıt yenilememe nedeni ile kayıtsız olarak geçirdiği tüm yarıyıllar program süresine, azami ve ek eğitim öğretim süresine dâhildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Değişim programları kapsamında yurt içi veya yurt dışı yükseköğretim kurumlarında geçirilen yarıyıllar program süresine, azami ve ek eğitim öğretim süresine dâhildir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m7",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Eğitim öğretim yılı",
+   "tam_metin": "(1) Bir eğitim öğretim yılı yarıyıl sonu sınav süreleri dâhil olmak üzere, her biri on altı haftalık iki yarıyıldan oluşur.\n(2) Eğitim öğretim yılı kapsamında yaz okulu açılabilir. Yaz okulunda eğitim öğretime ilişkin esaslar Senato tarafından belirlenir.\n(3) Bir eğitim öğretim yılındaki kayıt, ders, sınav ve benzeri faaliyetlerin süre ve tarihleri, akademik takvim ile düzenlenir.\n(4) Yarıyıllarda ve yaz okulunda derslerin haftalık programları ÖİDB koordinasyonunda ilgili bölüm başkanlıkları tarafından düzenlenir ve ilan edilir.\n(5) Yarıyıllarda ve yaz okulunda verilecek dersler, ilgili bölüm başkanlığı tarafından belirlenerek Meslek Yüksekokulu Yönetim Kurulu tarafından karara bağlanır. Bu derslerin grupları, kapasiteleri ve kriterlerine ilişkin düzenlemeler ise ilgili bölüm başkanlığı tarafından yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir eğitim öğretim yılı yarıyıl sonu sınav süreleri dâhil olmak üzere, her biri on altı haftalık iki yarıyıldan oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Eğitim öğretim yılı kapsamında yaz okulu açılabilir. Yaz okulunda eğitim öğretime ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir eğitim öğretim yılındaki kayıt, ders, sınav ve benzeri faaliyetlerin süre ve tarihleri, akademik takvim ile düzenlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yarıyıllarda ve yaz okulunda derslerin haftalık programları ÖİDB koordinasyonunda ilgili bölüm başkanlıkları tarafından düzenlenir ve ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yarıyıllarda ve yaz okulunda verilecek dersler, ilgili bölüm başkanlığı tarafından belirlenerek Meslek Yüksekokulu Yönetim Kurulu tarafından karara bağlanır. Bu derslerin grupları, kapasiteleri ve kriterlerine ilişkin düzenlemeler ise ilgili bölüm başkanlığı tarafından yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m8",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Ön lisans programı",
+   "tam_metin": "(1) Bir ön lisans programı Meslek Yüksekokulu Müdürlüğü tarafından hazırlanır, ilgili yüksekokul kurulunun önerisi, Senatonun kararı ve Yükseköğretim Kurulunun onayı ile açılır.\n(2) Bir ön lisans programının müfredatı, ders, laboratuvar, uygulama, atölye, stüdyo, staj ve benzeri çalışmalardan ve bu çalışmaların yarıyıllara göre dersler şeklinde dağılımından oluşur.\n(3) Bir programın müfredatındaki değişiklikler ve öğrencilerin bu değişikliklere intibak ilkeleri ilgili bölümler tarafından hazırlanır; Yüksekokul Kurulu tarafından karara bağlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir ön lisans programı Meslek Yüksekokulu Müdürlüğü tarafından hazırlanır, ilgili yüksekokul kurulunun önerisi, Senatonun kararı ve Yükseköğretim Kurulunun onayı ile açılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir ön lisans programının müfredatı, ders, laboratuvar, uygulama, atölye, stüdyo, staj ve benzeri çalışmalardan ve bu çalışmaların yarıyıllara göre dersler şeklinde dağılımından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir programın müfredatındaki değişiklikler ve öğrencilerin bu değişikliklere intibak ilkeleri ilgili bölümler tarafından hazırlanır; Yüksekokul Kurulu tarafından karara bağlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m9",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Değişim programları",
+   "tam_metin": "(1) Karşılıklı anlaşmalar çerçevesinde yurt içi veya yurt dışı yükseköğretim kurumları ve ODTÜ kampüsleri arasında değişim programları düzenlenebilir. Bu programlara ilişkin esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Karşılıklı anlaşmalar çerçevesinde yurt içi veya yurt dışı yükseköğretim kurumları ve ODTÜ kampüsleri arasında değişim programları düzenlenebilir. Bu programlara ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m10",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Sertifika programı",
+   "tam_metin": "(1) Sertifika programlarına ilişkin esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Sertifika programlarına ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m11",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Özel öğrenciler",
+   "tam_metin": "(1) Özel öğrenciler, ODTÜ’de herhangi bir programa kayıtlı olmayan, sınırlı sayıda derse kaydolarak bu derslerin gereklerini yerine getirmeleri beklenen öğrencilerdir. Özel öğrencilerle ilgili esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Özel öğrenciler, ODTÜ’de herhangi bir programa kayıtlı olmayan, sınırlı sayıda derse kaydolarak bu derslerin gereklerini yerine getirmeleri beklenen öğrencilerdir. Özel öğrencilerle ilgili esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m12",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Ön lisans programına kabul",
+   "tam_metin": "(1) Ön lisans programlarına öğrenci kabulü, bu Yönetmeliğin dayanak ile ilgili maddelerinde belirtilen mevzuat çerçevesinde ve Senato tarafından tespit edilen esaslara göre yapılır.\n(2) Yurt dışından öğrenci kontenjanlarına başvuru, kabul ve kayıt işlemlerine ilişkin esaslar Senato tarafından belirlenir.\n(3) Üniversite dışından veya içinden yatay geçiş başvuru, kabul ve kayıt işlemlerine ilişkin esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön lisans programlarına öğrenci kabulü, bu Yönetmeliğin dayanak ile ilgili maddelerinde belirtilen mevzuat çerçevesinde ve Senato tarafından tespit edilen esaslara göre yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yurt dışından öğrenci kontenjanlarına başvuru, kabul ve kayıt işlemlerine ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversite dışından veya içinden yatay geçiş başvuru, kabul ve kayıt işlemlerine ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m13",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Üniversiteye ilk kayıt",
+   "tam_metin": "(1) Ön lisans programlarına yerleştirilen veya kabul edilen öğrencilerin kayıt işlemleri akademik takvimde belirtilen tarihlerde ÖİDB tarafından yapılır.\n(2) Öğrencilerin Üniversiteye kayıtlarının kesinleşmesi için aşağıdaki koşullar aranır:\na) Türkiye'de bir liseden veya Milli Eğitim Bakanlığı tarafından lise dengi olarak kabul edilen yurt içinde veya yurt dışındaki bir okuldan diploma almaya hak kazandığını gösteren bir belgeye sahip olmak.\nb) Öğrenci katkı payı veya öğrenim ücretine ilişkin yükümlülükleri yerine getirmek.\nc) Uluslararası öğrenciler için öğrenim vizesi yükümlülüklerini yerine getirmek.\nç) Üniversitenin ilan ettiği diğer koşulları yerine getirmek.\n(3) Kayıt için istenen belgelerin aslı veya Üniversite tarafından aslı görülerek onaylanacak örneği kabul edilir. Askerlik durumu ve adli sicil kaydına ilişkin olarak ise adayın beyanına dayanılarak işlem yapılır. Gerçeğe aykırı veya yanıltıcı beyan ve belgelerle Üniversiteye kayıt hakkı kazanmış olanların belirlenmesi halinde kayıtları yapılmaz, kayıt yaptırmış olanların ise bulundukları yarıyıla bakılmaksızın kayıtları iptal edilir, kendilerine verilmiş olan diploma dahil tüm belgeler geçersiz sayılır ve haklarında yasal işlem başlatılır. Bu durumda olanlar öğrencilik statüsü kazanmamış sayılır ve gelecekte öğrencilikle ilgili hiçbir haktan yararlanamazlar.\n(4) Kayıt işlemlerini tamamlayan öğrencilere öğrenci kimlik belgesi düzenlenir. Kimlik belgesinde öğrenciyi tanıtıcı bilgiler yer alır.\n(5) Kayıt işlemlerini süresi içinde yaptırmayanlar, Üniversite öğrencisi olma hakkından vazgeçmiş sayılır ve herhangi bir hak iddia edemezler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön lisans programlarına yerleştirilen veya kabul edilen öğrencilerin kayıt işlemleri akademik takvimde belirtilen tarihlerde ÖİDB tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencilerin Üniversiteye kayıtlarının kesinleşmesi için aşağıdaki koşullar aranır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Türkiye'de bir liseden veya Milli Eğitim Bakanlığı tarafından lise dengi olarak kabul edilen yurt içinde veya yurt dışındaki bir okuldan diploma almaya hak kazandığını gösteren bir belgeye sahip olmak."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrenci katkı payı veya öğrenim ücretine ilişkin yükümlülükleri yerine getirmek."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Uluslararası öğrenciler için öğrenim vizesi yükümlülüklerini yerine getirmek."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Üniversitenin ilan ettiği diğer koşulları yerine getirmek."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Kayıt için istenen belgelerin aslı veya Üniversite tarafından aslı görülerek onaylanacak örneği kabul edilir. Askerlik durumu ve adli sicil kaydına ilişkin olarak ise adayın beyanına dayanılarak işlem yapılır. Gerçeğe aykırı veya yanıltıcı beyan ve belgelerle Üniversiteye kayıt hakkı kazanmış olanların belirlenmesi halinde kayıtları yapılmaz, kayıt yaptırmış olanların ise bulundukları yarıyıla bakılmaksızın kayıtları iptal edilir, kendilerine verilmiş olan diploma dahil tüm belgeler geçersiz sayılır ve haklarında yasal işlem başlatılır. Bu durumda olanlar öğrencilik statüsü kazanmamış sayılır ve gelecekte öğrencilikle ilgili hiçbir haktan yararlanamazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kayıt işlemlerini tamamlayan öğrencilere öğrenci kimlik belgesi düzenlenir. Kimlik belgesinde öğrenciyi tanıtıcı bilgiler yer alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kayıt işlemlerini süresi içinde yaptırmayanlar, Üniversite öğrencisi olma hakkından vazgeçmiş sayılır ve herhangi bir hak iddia edemezler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m14",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Dersler ve kredi değerleri",
+   "tam_metin": "(1) Ön lisans programlarındaki dersler zorunlu ve seçmeli olmak üzere iki gruba ayrılır. Zorunlu dersler müfredatta tanımlanmış ve alınması gereken derslerdir. Seçmeli dersler ise sayısı ve türü müfredatta tanımlanan ve seçimi öğrenciler tarafından yapılan derslerdir.\n(2) Derslerin adı, kodu, içeriği, kredi değeri, kategorisi, ön koşulları, eş koşulları, ara sınav ve yarıyıl sonu sınavları ve benzeri özellikleri ile bu özelliklerde yapılacak değişiklikler ilgili bölümün önerisi üzerine Meslek Yüksekokulu Kurulu tarafından kararlaştırılır.\n(3) Bir dersin alınabilmesi için ön koşul ve eş koşul dersleri belirlenebilir.\na) Bir dersin alınabilmesi için daha önce en az bir kez DD veya S notu alınmış olması gereken derse o dersin ön koşul dersi denir.\nb) Bir dersin alınabilmesi için o dersle aynı dönem birlikte alınması gereken derse, eş koşul dersi denir. Eş koşul dersinden daha önce bir harf notu alındıysa (NA, W notları hariç), eş koşul sağlanmış sayılır.\n(4) Bir dersin alınabilmesi için ön koşul ve eş koşul dersleri dışında ilgili bölüm başkanlığı tarafından ek koşullar da belirlenebilir.\n(5) Herhangi bir dersin ön koşulu veya eş koşulu olan bir dersten muaf olunması durumunda ilgili dersin ön koşulu veya eş koşulu sağlanmış sayılır.\n(6) Bir dersin kredi değeri, o dersin haftalık teorik ders saatleri ile laboratuvar, uygulama, atölye, stüdyo, staj ve benzeri çalışmaların haftalık saatlerinin toplamından oluşur.\n(7) Kredisiz derslerin haftalık teorik ve uygulamalı saatleri belirlenir; ancak bu derslere kredi değeri verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön lisans programlarındaki dersler zorunlu ve seçmeli olmak üzere iki gruba ayrılır. Zorunlu dersler müfredatta tanımlanmış ve alınması gereken derslerdir. Seçmeli dersler ise sayısı ve türü müfredatta tanımlanan ve seçimi öğrenciler tarafından yapılan derslerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Derslerin adı, kodu, içeriği, kredi değeri, kategorisi, ön koşulları, eş koşulları, ara sınav ve yarıyıl sonu sınavları ve benzeri özellikleri ile bu özelliklerde yapılacak değişiklikler ilgili bölümün önerisi üzerine Meslek Yüksekokulu Kurulu tarafından kararlaştırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir dersin alınabilmesi için ön koşul ve eş koşul dersleri belirlenebilir.",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bir dersin alınabilmesi için daha önce en az bir kez DD veya S notu alınmış olması gereken derse o dersin ön koşul dersi denir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bir dersin alınabilmesi için o dersle aynı dönem birlikte alınması gereken derse, eş koşul dersi denir. Eş koşul dersinden daha önce bir harf notu alındıysa (NA, W notları hariç), eş koşul sağlanmış sayılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bir dersin alınabilmesi için ön koşul ve eş koşul dersleri dışında ilgili bölüm başkanlığı tarafından ek koşullar da belirlenebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Herhangi bir dersin ön koşulu veya eş koşulu olan bir dersten muaf olunması durumunda ilgili dersin ön koşulu veya eş koşulu sağlanmış sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Bir dersin kredi değeri, o dersin haftalık teorik ders saatleri ile laboratuvar, uygulama, atölye, stüdyo, staj ve benzeri çalışmaların haftalık saatlerinin toplamından oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Kredisiz derslerin haftalık teorik ve uygulamalı saatleri belirlenir; ancak bu derslere kredi değeri verilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m15",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Ders yükü",
+   "tam_metin": "(1) Bir programın normal ders yükü, o programın müfredatında en fazla sayıda kredili dersin yer aldığı yarıyıldaki kredili ders sayısıdır.\n(2) Öğrencilerin bir yarıyıldaki ders yükü normal ders yükü ile sınırlıdır. Normal ders yükü;\na) Öğrencinin talebi ve danışmanın onayı ile genel not ortalaması en az 2,00 olan öğrenciler için en fazla bir ders artırılabilir.\nb) Öğrencinin talebi ve danışmanın onayı ile genel not ortalaması en az 2,50 olan öğrenciler için en fazla iki ders artırılabilir.\n(3) Öğrencilerin bir yarıyıldaki asgari ders yükü kredili beş derstir. Gerekçeli durumlarda bu yük, akademik danışmanın ve ilgili bölüm başkanlığının onayı ile azaltılabilir.\n(4) Kayıtlı olunan yarıyıl sonunda mezuniyet koşullarını sağlayabilecek öğrenciler için asgari ders yükü koşulu aranmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir programın normal ders yükü, o programın müfredatında en fazla sayıda kredili dersin yer aldığı yarıyıldaki kredili ders sayısıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencilerin bir yarıyıldaki ders yükü normal ders yükü ile sınırlıdır. Normal ders yükü;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencinin talebi ve danışmanın onayı ile genel not ortalaması en az 2,00 olan öğrenciler için en fazla bir ders artırılabilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin talebi ve danışmanın onayı ile genel not ortalaması en az 2,50 olan öğrenciler için en fazla iki ders artırılabilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencilerin bir yarıyıldaki asgari ders yükü kredili beş derstir. Gerekçeli durumlarda bu yük, akademik danışmanın ve ilgili bölüm başkanlığının onayı ile azaltılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kayıtlı olunan yarıyıl sonunda mezuniyet koşullarını sağlayabilecek öğrenciler için asgari ders yükü koşulu aranmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m16",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Ön lisans programına ders sayımı",
+   "tam_metin": "(1) Bir öğrencinin herhangi bir yükseköğretim kurumundan aldığı derslerin kayıtlı olduğu programa sayım işlemleri, ilgili bölüm başkanlığının önerisi üzerine meslek yüksekokulu yönetim kurulu tarafından yapılır.\n(2) Ders sayımı işlemleri güncel müfredata göre yapılır.\n(3) Ders sayımı işlemlerinde CC ve üzeri, S veya bunların eşdeğeri not alınmış derslerden hangilerinin programa sayılacağı belirlenir.\n(4) Programa sayılan ders sayısına göre öğrencinin azami süresinden harcadığı kabul edilen yarıyıl(lar) hesaplanarak öğrencinin azami süresinden düşülür. Bu işlemde, bir yarıyıla karşılık olarak ilgili programın normal ders yükü kullanılır.\n(5) Ders sayımı işlemlerine ilişkin diğer esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir öğrencinin herhangi bir yükseköğretim kurumundan aldığı derslerin kayıtlı olduğu programa sayım işlemleri, ilgili bölüm başkanlığının önerisi üzerine meslek yüksekokulu yönetim kurulu tarafından yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ders sayımı işlemleri güncel müfredata göre yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Ders sayımı işlemlerinde CC ve üzeri, S veya bunların eşdeğeri not alınmış derslerden hangilerinin programa sayılacağı belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Programa sayılan ders sayısına göre öğrencinin azami süresinden harcadığı kabul edilen yarıyıl(lar) hesaplanarak öğrencinin azami süresinden düşülür. Bu işlemde, bir yarıyıla karşılık olarak ilgili programın normal ders yükü kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Ders sayımı işlemlerine ilişkin diğer esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m17",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Program dışı dersler",
+   "tam_metin": "(1) Program dışı dersler, öğrencinin kayıtlı olduğu ön lisans programının müfredatında yer almayan ancak öğrenci tarafından fazladan alınan kredili derslerdir ve şu hususlar uygulanır:\na) Bu dersler NI (not included) statüsünde alınır.\nb) NI statüsünde alınan dersler, öğrencinin ilgili yarıyıldaki ders yüküne sayılır.\nc) Bir yarıyılda NI statüsünde en fazla iki adet ders alınabilir.\nç) NI olarak alınan derslerin statüsü ilgili yarıyıla ait kayıt süreci bittikten sonra değiştirilemez.\nd) Derslerin statüsü ilgili yarıyıla ait kayıt süreci bittikten sonra NI olarak değiştirilemez.\ne) NI statüsünde alınan dersler, aynı statüde ancak bir kez tekrarlanabilir.\nf) NI statüsünde alınan dersler not ortalaması hesaplamalarında kullanılmaz.\ng) NI statüsünde alınan dersler alınan harf notu ile birlikte not belgesinde gösterilir.\nğ) NI statüsünde alınan bir ders, öğrencinin bu dersi aldığı yarıyılda kayıtlı olduğu program ya da programlara saydırılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Program dışı dersler, öğrencinin kayıtlı olduğu ön lisans programının müfredatında yer almayan ancak öğrenci tarafından fazladan alınan kredili derslerdir ve şu hususlar uygulanır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu dersler NI (not included) statüsünde alınır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "NI statüsünde alınan dersler, öğrencinin ilgili yarıyıldaki ders yüküne sayılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Bir yarıyılda NI statüsünde en fazla iki adet ders alınabilir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "NI olarak alınan derslerin statüsü ilgili yarıyıla ait kayıt süreci bittikten sonra değiştirilemez."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Derslerin statüsü ilgili yarıyıla ait kayıt süreci bittikten sonra NI olarak değiştirilemez."
+      },
+      {
+       "bent_no": "e",
+       "metin": "NI statüsünde alınan dersler, aynı statüde ancak bir kez tekrarlanabilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "NI statüsünde alınan dersler not ortalaması hesaplamalarında kullanılmaz."
+      },
+      {
+       "bent_no": "g",
+       "metin": "NI statüsünde alınan dersler alınan harf notu ile birlikte not belgesinde gösterilir."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "NI statüsünde alınan bir ders, öğrencinin bu dersi aldığı yarıyılda kayıtlı olduğu program ya da programlara saydırılamaz."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m18",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Yarıyıl kayıtları",
+   "tam_metin": "(1) Öğrenciler her yarıyıl, akademik takvimde ilan edilen etkileşimli kayıt tarihlerinde kayıtlarını yenilemekle yükümlüdür. Ancak ön lisans programına ilk kez kayıt yaptıran öğrenciler akademik takvimde belirtilen ders ekleme bırakma haftasında da kayıt yaptırabilir. Belirtilen tarihlerde kayıt yaptırmayan öğrenciler kayıtsız duruma düşer ve kayıtlı öğrencilerin yararlandığı haklardan yararlanamazlar.\n(2) Yarıyıl kayıt işlemleri aşağıdaki aşamalardan oluşur:\na) Öğrencinin katkı payı veya öğrenim ücretini ödemesi ve varsa geçmiş yarıyıllara ait diğer mali yükümlülüklerini (yurt, kütüphane borcu ve benzeri) yerine getirmesi.\nb) Öğrencinin etkileşimli ders kaydını yapması.\nc) Öğrencinin akademik danışmanı ile yüz yüze görüşerek danışmanından etkileşimli yarıyıl kayıt onayını alması.\n(3) Öğrenciler kayıt oldukları ilk yarıyılda muaf olunan dersler hariç olmak üzere müfredatta o yarıyıla ait bütün derslere kayıt olmak zorundadır.\n(4) Öğrencilerin yarıyıl kayıtlarında alacakları dersler oluşturulurken ön koşulları sağlamak kaydı ile aşağıdaki öncelik sıralaması kullanılır; ancak bu sıralama akademik danışmanın önerisi ve ilgili bölüm başkanlığının onayı ile değiştirilebilir:\na) Tekrarlanması gereken dersler.\nb) Daha önceki yarıyıllarda alınması gerekirken alınmamış dersler.\nc) Müfredattaki sınıf sıralamasına göre alınması gereken, not yükseltmek amacıyla tekrar alınmak istenen ve/veya NI statüsünde alınmak istenen dersler.\n(5) Yarıyıl kaydını etkileşimli kayıt tarihlerinde tamamlamış olan öğrenciler akademik takvimde belirtilen ders ekleme bırakma tarihlerinde ders ekleme, bırakma ve grup değişikliği yapabilir. Yapılan değişikliklerin geçerli olması için yeniden danışman onayı alınması zorunludur.\n(6) Kayıtsız duruma düşen öğrencilerden yarıyıl kaydını yaptırmak isteyenler, gerekçelerini belirterek ve belgeleyerek ilgili bölüm başkanlığına en geç o yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur. Mazereti Meslek Yüksekokulu Yönetim Kurulunca uygun görülen ve gerekli kayıt koşullarını sağlamış olan öğrencinin yarıyıl kaydı ÖİDB tarafından yenilenir.\n(7) Kayıtsız duruma düşen öğrenciler azami süre içerisinde olmak koşuluyla daha sonraki yarıyıllarda akademik takvimde ilan edilen etkileşimli kayıt tarihlerinde kayıt yaptırabilir. Bu öğrencilerin en geç etkileşimli kayıtların başladığı tarihe kadar bir dilekçe ile ÖİDB’ye başvurmaları gerekir.\n(8) Geçerli bir mazereti olmaksızın, iki eğitim öğretim yılı (dört yarıyıl) üst üste kayıtlarını yenilemeyen öğrencilerin, Üniversite ile ilişikleri ilgili fakülte yönetim kurulu kararı ve Yükseköğretim Kurulu’nun onayı ile kesilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler her yarıyıl, akademik takvimde ilan edilen etkileşimli kayıt tarihlerinde kayıtlarını yenilemekle yükümlüdür. Ancak ön lisans programına ilk kez kayıt yaptıran öğrenciler akademik takvimde belirtilen ders ekleme bırakma haftasında da kayıt yaptırabilir. Belirtilen tarihlerde kayıt yaptırmayan öğrenciler kayıtsız duruma düşer ve kayıtlı öğrencilerin yararlandığı haklardan yararlanamazlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yarıyıl kayıt işlemleri aşağıdaki aşamalardan oluşur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrencinin katkı payı veya öğrenim ücretini ödemesi ve varsa geçmiş yarıyıllara ait diğer mali yükümlülüklerini (yurt, kütüphane borcu ve benzeri) yerine getirmesi."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Öğrencinin etkileşimli ders kaydını yapması."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrencinin akademik danışmanı ile yüz yüze görüşerek danışmanından etkileşimli yarıyıl kayıt onayını alması."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrenciler kayıt oldukları ilk yarıyılda muaf olunan dersler hariç olmak üzere müfredatta o yarıyıla ait bütün derslere kayıt olmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrencilerin yarıyıl kayıtlarında alacakları dersler oluşturulurken ön koşulları sağlamak kaydı ile aşağıdaki öncelik sıralaması kullanılır; ancak bu sıralama akademik danışmanın önerisi ve ilgili bölüm başkanlığının onayı ile değiştirilebilir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Tekrarlanması gereken dersler."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Daha önceki yarıyıllarda alınması gerekirken alınmamış dersler."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müfredattaki sınıf sıralamasına göre alınması gereken, not yükseltmek amacıyla tekrar alınmak istenen ve/veya NI statüsünde alınmak istenen dersler."
+      }
+     ]
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yarıyıl kaydını etkileşimli kayıt tarihlerinde tamamlamış olan öğrenciler akademik takvimde belirtilen ders ekleme bırakma tarihlerinde ders ekleme, bırakma ve grup değişikliği yapabilir. Yapılan değişikliklerin geçerli olması için yeniden danışman onayı alınması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Kayıtsız duruma düşen öğrencilerden yarıyıl kaydını yaptırmak isteyenler, gerekçelerini belirterek ve belgeleyerek ilgili bölüm başkanlığına en geç o yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur. Mazereti Meslek Yüksekokulu Yönetim Kurulunca uygun görülen ve gerekli kayıt koşullarını sağlamış olan öğrencinin yarıyıl kaydı ÖİDB tarafından yenilenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Kayıtsız duruma düşen öğrenciler azami süre içerisinde olmak koşuluyla daha sonraki yarıyıllarda akademik takvimde ilan edilen etkileşimli kayıt tarihlerinde kayıt yaptırabilir. Bu öğrencilerin en geç etkileşimli kayıtların başladığı tarihe kadar bir dilekçe ile ÖİDB’ye başvurmaları gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Geçerli bir mazereti olmaksızın, iki eğitim öğretim yılı (dört yarıyıl) üst üste kayıtlarını yenilemeyen öğrencilerin, Üniversite ile ilişikleri ilgili fakülte yönetim kurulu kararı ve Yükseköğretim Kurulu’nun onayı ile kesilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m19",
+   "bolum": "İKİNCİ BÖLÜM - Eğitim Öğretime İlişkin Esaslar",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Dersten çekilme",
+   "tam_metin": "(1) Öğrenciler kayıtlı oldukları derslerden aşağıda belirtilen kurallara göre çekilebilirler:\na) Dersten çekilme işlemi, yarıyılın onuncu haftası içinde yapılır.\nb) Dersten çekilme işlemi ve danışman onayı, etkileşimli ortamda yapılır.\nc) Danışman onayı öğrenci ile yüz yüze görüşülerek yapılır.\nç) Dersi veren öğretim elemanına etkileşimli ortamda bilgi iletilir.\nd) Bir yarıyıl içinde en çok bir dersten çekilme işlemi yapılabilir.\ne) Öğrenim boyunca en çok üç dersten çekilme işlemi yapılabilir.\nf) Müfredatın ilk iki yarıyılındaki derslerden çekilme işlemi yapılamaz.\ng) Tekrarlanan, daha önce çekilme işlemi yapılan, NI statüsünde alınan veya kredisiz derslerden çekilme işlemi yapılamaz.\nğ) Bir yarıyılda asgari ders yükü veya altında ders alan öğrencilere dersten çekilme izni verilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler kayıtlı oldukları derslerden aşağıda belirtilen kurallara göre çekilebilirler:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Dersten çekilme işlemi, yarıyılın onuncu haftası içinde yapılır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Dersten çekilme işlemi ve danışman onayı, etkileşimli ortamda yapılır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Danışman onayı öğrenci ile yüz yüze görüşülerek yapılır."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Dersi veren öğretim elemanına etkileşimli ortamda bilgi iletilir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Bir yarıyıl içinde en çok bir dersten çekilme işlemi yapılabilir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Öğrenim boyunca en çok üç dersten çekilme işlemi yapılabilir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Müfredatın ilk iki yarıyılındaki derslerden çekilme işlemi yapılamaz."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Tekrarlanan, daha önce çekilme işlemi yapılan, NI statüsünde alınan veya kredisiz derslerden çekilme işlemi yapılamaz."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Bir yarıyılda asgari ders yükü veya altında ders alan öğrencilere dersten çekilme izni verilmez."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 20",
+   "madde_basligi": "Devam ve sınavlar",
+   "tam_metin": "(1) Öğrenciler derslere, uygulamalara, sınavlara ve öğretim elemanının gerekli gördüğü akademik çalışmalara katılmak zorundadır.\n(2) Öğrencilerin derse devam durumları öğretim elemanı tarafından izlenir.\n(3) Öğrencilerin derse devam durumlarının ara sınav ve yarıyıl sonu sınavlarına katılmaya ve yarıyıl harf notuna katkısı; sorumlu oldukları ara sınav, ödev, uygulama ve benzeri çalışmalar ile bunların yarıyıl harf notuna katkısı ve varsa yarıyıl sonu sınavına katılma koşulları dersi veren öğretim elemanı tarafından belirlenir ve yarıyıl başında öğrencilere ders izlencesinde açıklanır.\n(4) Her derste en az bir yarıyıl ara sınavı ve bir yarıyıl sonu sınavı yapılır. Ara sınav ve/veya yarıyıl sonu sınavı gerektirmeyen dersler ilgili bölüm tarafından belirlenerek ÖİDB’ye iletilir.\n(5) Öğrenciler, her dersteki yarıyıl içi başarı durumları hakkında ilgili öğretim elemanı tarafından bilgilendirilir. Bu bilgilendirmede öğrencilerin kimlik bilgilerinin gizliliği ilkesi gözetilir.\n(6) Ara sınav uygulanan derslerde sınav tarihleri dersi veren öğretim elemanı veya öğretim elemanlarının önerileri alınarak bölüm başkanlıkları tarafından belirlenir. Ara sınav tarihleri yarıyılın ilk dört haftası içinde öğrencilere ilan edilir. Programlar arası çok gruplu zorunlu derslerde ara sınav tarihleri ÖİDB koordinasyonunda ilgili bölüm başkanlığı tarafından düzenlenir ve ilan edilir.\n(7) Ara sınavlar ve yarıyıl sonu sınavları dışında diğer sınavlar önceden tarih belirlenmeksizin yapılabilir.\n(8) Yarıyıl sonu sınavı uygulanan derslerde sınav düzenlemesi aşağıdaki şekilde yapılır:\na) Yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Meslek Yüksekokulu Müdürlüğü tarafından düzenlenir ve ilan edilir.\nb) İlan edilen sınav tarihleri, ilgili bölüm başkanlığının gerekçeli önerisi üzerine Meslek Yüksekokulu Müdürlüğü tarafından yarıyıl sonu sınav tarihleri içinde olmak koşulu ile değiştirilebilir. Bu işlem, akademik takvimde belirtilen yarıyıl sonu sınav dönemi başlamadan önce yapılır.\n(9) Gerekli durumlarda ders ve sınavlar, hafta içi mesai saatleri bitiminden sonra ve/veya Cumartesi ve Pazar günlerinde de yapılabilir.\n(10) Sınavların kurallara uygun yapılmasından, ilgili öğretim elemanları ve sınav gözetmenleri sorumludur.\n(11) Herhangi bir sınava girmeyen öğrencilere uygulanacak işlemler ile ilgili esaslar dersi veren öğretim elemanı veya öğretim elemanlarının önerisi üzerine Meslek Yüksekokulu Müdürlüğü tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler derslere, uygulamalara, sınavlara ve öğretim elemanının gerekli gördüğü akademik çalışmalara katılmak zorundadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrencilerin derse devam durumları öğretim elemanı tarafından izlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencilerin derse devam durumlarının ara sınav ve yarıyıl sonu sınavlarına katılmaya ve yarıyıl harf notuna katkısı; sorumlu oldukları ara sınav, ödev, uygulama ve benzeri çalışmalar ile bunların yarıyıl harf notuna katkısı ve varsa yarıyıl sonu sınavına katılma koşulları dersi veren öğretim elemanı tarafından belirlenir ve yarıyıl başında öğrencilere ders izlencesinde açıklanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Her derste en az bir yarıyıl ara sınavı ve bir yarıyıl sonu sınavı yapılır. Ara sınav ve/veya yarıyıl sonu sınavı gerektirmeyen dersler ilgili bölüm tarafından belirlenerek ÖİDB’ye iletilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenciler, her dersteki yarıyıl içi başarı durumları hakkında ilgili öğretim elemanı tarafından bilgilendirilir. Bu bilgilendirmede öğrencilerin kimlik bilgilerinin gizliliği ilkesi gözetilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Ara sınav uygulanan derslerde sınav tarihleri dersi veren öğretim elemanı veya öğretim elemanlarının önerileri alınarak bölüm başkanlıkları tarafından belirlenir. Ara sınav tarihleri yarıyılın ilk dört haftası içinde öğrencilere ilan edilir. Programlar arası çok gruplu zorunlu derslerde ara sınav tarihleri ÖİDB koordinasyonunda ilgili bölüm başkanlığı tarafından düzenlenir ve ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Ara sınavlar ve yarıyıl sonu sınavları dışında diğer sınavlar önceden tarih belirlenmeksizin yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yarıyıl sonu sınavı uygulanan derslerde sınav düzenlemesi aşağıdaki şekilde yapılır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Yarıyıl sonu sınavlarının tarih, gün ve saatleri, ilgili bölümlerin görüşü alınarak Meslek Yüksekokulu Müdürlüğü tarafından düzenlenir ve ilan edilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "İlan edilen sınav tarihleri, ilgili bölüm başkanlığının gerekçeli önerisi üzerine Meslek Yüksekokulu Müdürlüğü tarafından yarıyıl sonu sınav tarihleri içinde olmak koşulu ile değiştirilebilir. Bu işlem, akademik takvimde belirtilen yarıyıl sonu sınav dönemi başlamadan önce yapılır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Gerekli durumlarda ders ve sınavlar, hafta içi mesai saatleri bitiminden sonra ve/veya Cumartesi ve Pazar günlerinde de yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Sınavların kurallara uygun yapılmasından, ilgili öğretim elemanları ve sınav gözetmenleri sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Herhangi bir sınava girmeyen öğrencilere uygulanacak işlemler ile ilgili esaslar dersi veren öğretim elemanı veya öğretim elemanlarının önerisi üzerine Meslek Yüksekokulu Müdürlüğü tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m21",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Değerlendirme ve notlar",
+   "tam_metin": "(1) Öğrencilere kayıtlı oldukları yarıyıl sonunda her ders için bir harf notu verilir.\n(2) Bu harf notu dersi veren öğretim elemanı tarafından takdir olunur.\n(3) Harf notunun takdirinde öğrencinin ara sınav, yarıyıl sonu sınavı, yarıyıl içi çalışmalarındaki başarısı ile ders ve uygulamalara devamı göz önünde bulundurulur.\n(4) Muafiyet sınavı verilecek dersler, muafiyet için gerekli koşullar ve uygulama esasları ilgili Yüksekokul Kurulunun önerisi ile Senato tarafından belirlenir.\n(5) Not ortalaması hesaplarına katılan harf notlarının katsayı, puan ve statüsü aşağıda belirtilmiştir:\na) Harf Notu Katsayı Puan AA 4,00 90-l00 BA 3,50 85-89 BB 3,00 80-84 CB 2,50 75-79 CC 2,00 70-74 DC 1,50 65-69 DD 1,00 60-64 FD 0,50 50-59 FF 0,00 0-49 NA 0,00 - Harf Notu Statü S Başarılı U Başarısız EX Muaf I Eksik W Dersten çekilme\nb) NA notu aşağıdaki nedenlerin herhangi birinden dolayı takdir olunur ve not ortalamaları hesabında FF notu işlemi görür:\n1) Ders izlencesinde belirtilen, dersin teorik ve uygulama saatlerine devam yükümlülüklerini yerine getirmemek.\n2) Ders izlencesinde belirtilen ders ile ilgili yükümlülükleri yerine getirmediği için yarıyıl sonu sınavına girmeye hak kazanamamak.\n3) Yarıyıl ara sınavları ve yarıyıl sonu sınavının hiçbirine katılmamak.\nc) Ortalamalara katılmayan notlar aşağıda belirtilmiştir:\n1) S (başarılı) notu, kredisiz derslerde başarılı olan öğrencilere verilir.\n2) U (başarısız) notu, kredisiz derslerde başarısız olan öğrencilere verilir.\n3) EX (muaf) notu, müfredatlarda yer alan bazı derslerden muaf olan öğrencilere verilir.\n4) I (eksik) notu, dersi veren öğretim elemanının kabul edeceği geçerli bir nedenle ders için gerekli koşulları yarıyıl veya yaz okulu sonunda tamamlayamayan öğrencilere verilir. I notunun, yarıyıl veya yaz okulu notlarının son veriliş tarihinden itibaren bir hafta içinde harf notuna çevrilmesi gerekir. Ancak, özel durumlarda bu süre en geç bir sonraki yarıyılın etkileşimli kayıtlarının başlama tarihine kadar uzatılabilir ve bu süre sonunda harf notuna çevrilmesi gerekir. Özel durumlardaki bu işlemler dersin verildiği bölüm başkanlığının önerisi ve o bölümün bağlı bulunduğu Meslek Yüksekokulu Yönetim Kurulu kararı ile gerçekleştirilir. Süresi içinde harf notuna çevrilmeyen I notu kendiliğinden FF veya U notuna dönüşür. I notu ile ilgili tarihler akademik takvimde belirtilir.\n5) W (dersten çekilme) notu, bir dersten çekilen öğrencilere verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilere kayıtlı oldukları yarıyıl sonunda her ders için bir harf notu verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu harf notu dersi veren öğretim elemanı tarafından takdir olunur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Harf notunun takdirinde öğrencinin ara sınav, yarıyıl sonu sınavı, yarıyıl içi çalışmalarındaki başarısı ile ders ve uygulamalara devamı göz önünde bulundurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Muafiyet sınavı verilecek dersler, muafiyet için gerekli koşullar ve uygulama esasları ilgili Yüksekokul Kurulunun önerisi ile Senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Not ortalaması hesaplarına katılan harf notlarının katsayı, puan ve statüsü aşağıda belirtilmiştir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Harf Notu Katsayı Puan AA 4,00 90-l00 BA 3,50 85-89 BB 3,00 80-84 CB 2,50 75-79 CC 2,00 70-74 DC 1,50 65-69 DD 1,00 60-64 FD 0,50 50-59 FF 0,00 0-49 NA 0,00 - Harf Notu Statü S Başarılı U Başarısız EX Muaf I Eksik W Dersten çekilme"
+      },
+      {
+       "bent_no": "b",
+       "metin": "NA notu aşağıdaki nedenlerin herhangi birinden dolayı takdir olunur ve not ortalamaları hesabında FF notu işlemi görür:",
+       "alt_bentler": [
+        "Ders izlencesinde belirtilen, dersin teorik ve uygulama saatlerine devam yükümlülüklerini yerine getirmemek.",
+        "Ders izlencesinde belirtilen ders ile ilgili yükümlülükleri yerine getirmediği için yarıyıl sonu sınavına girmeye hak kazanamamak.",
+        "Yarıyıl ara sınavları ve yarıyıl sonu sınavının hiçbirine katılmamak."
+       ]
+      },
+      {
+       "bent_no": "c",
+       "metin": "Ortalamalara katılmayan notlar aşağıda belirtilmiştir:",
+       "alt_bentler": [
+        "S (başarılı) notu, kredisiz derslerde başarılı olan öğrencilere verilir.",
+        "U (başarısız) notu, kredisiz derslerde başarısız olan öğrencilere verilir.",
+        "EX (muaf) notu, müfredatlarda yer alan bazı derslerden muaf olan öğrencilere verilir.",
+        "I (eksik) notu, dersi veren öğretim elemanının kabul edeceği geçerli bir nedenle ders için gerekli koşulları yarıyıl veya yaz okulu sonunda tamamlayamayan öğrencilere verilir. I notunun, yarıyıl veya yaz okulu notlarının son veriliş tarihinden itibaren bir hafta içinde harf notuna çevrilmesi gerekir. Ancak, özel durumlarda bu süre en geç bir sonraki yarıyılın etkileşimli kayıtlarının başlama tarihine kadar uzatılabilir ve bu süre sonunda harf notuna çevrilmesi gerekir. Özel durumlardaki bu işlemler dersin verildiği bölüm başkanlığının önerisi ve o bölümün bağlı bulunduğu Meslek Yüksekokulu Yönetim Kurulu kararı ile gerçekleştirilir. Süresi içinde harf notuna çevrilmeyen I notu kendiliğinden FF veya U notuna dönüşür. I notu ile ilgili tarihler akademik takvimde belirtilir.",
+        "W (dersten çekilme) notu, bir dersten çekilen öğrencilere verilir."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m22",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Notların verilmesi, açıklanması ve maddi hata düzeltmeleri",
+   "tam_metin": "(1) Yarıyıl sonu harf notları dersi veren öğretim elemanları tarafından akademik takvimde belirtilen tarihlerde verilir.\n(2) Harf notları, akademik takvimde belirtilen tarihte ilgili İnternet adresinde öğrencilerin erişimine açılır.\n(3) Harf notları ile ilgili herhangi bir maddi hata, dersi veren öğretim elemanının başvurusu ile yarıyıl veya yaz okulu sonu notlarının son veriliş tarihinden itibaren bir hafta içinde bölüm başkanlığının onayı ile yapılır. Bu süreyi aşan durumlarda maddi hata nedeni ile düzeltme işlemleri dersin verildiği bölüm başkanlığının önerisi üzerine Meslek Yüksekokulu Yönetim Kurulu kararı ile yapılması gerekir. Maddi hata düzeltme işlemleri ile ilgili tarihler akademik takvimde belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yarıyıl sonu harf notları dersi veren öğretim elemanları tarafından akademik takvimde belirtilen tarihlerde verilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Harf notları, akademik takvimde belirtilen tarihte ilgili İnternet adresinde öğrencilerin erişimine açılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Harf notları ile ilgili herhangi bir maddi hata, dersi veren öğretim elemanının başvurusu ile yarıyıl veya yaz okulu sonu notlarının son veriliş tarihinden itibaren bir hafta içinde bölüm başkanlığının onayı ile yapılır. Bu süreyi aşan durumlarda maddi hata nedeni ile düzeltme işlemleri dersin verildiği bölüm başkanlığının önerisi üzerine Meslek Yüksekokulu Yönetim Kurulu kararı ile yapılması gerekir. Maddi hata düzeltme işlemleri ile ilgili tarihler akademik takvimde belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m23",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Ders tekrarı",
+   "tam_metin": "(1) FF, FD, NA, U, W harf notu alınan derslerin tekrarlanması gerekir.\n(2) Tekrarlanacak seçmeli derslerin yerine danışman onayı ile müfredat çerçevesinde ve aynı kategori/türde olmak koşulu ile başka seçmeli dersler alınabilir. Gerekçeli durumlar ilgili bölüm başkanlığının önerisi üzerine Meslek Yüksekokulu Yönetim Kurulu tarafından değerlendirilir.\n(3) DD ve üzeri not alınan dersler, dersin alındığı yarıyılı izleyen üç yarıyıl içinde tekrarlanabilir. Sınamalı durumda olan öğrenciler ile mezuniyet için bütün derslerden geçer not almış ancak gereken not ortalamasını sağlayamamış öğrenciler için bu kural uygulanmaz.\n(4) Tekrarlanan derste önceki not ne olursa olsun, alınan son not geçerlidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "FF, FD, NA, U, W harf notu alınan derslerin tekrarlanması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tekrarlanacak seçmeli derslerin yerine danışman onayı ile müfredat çerçevesinde ve aynı kategori/türde olmak koşulu ile başka seçmeli dersler alınabilir. Gerekçeli durumlar ilgili bölüm başkanlığının önerisi üzerine Meslek Yüksekokulu Yönetim Kurulu tarafından değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "DD ve üzeri not alınan dersler, dersin alındığı yarıyılı izleyen üç yarıyıl içinde tekrarlanabilir. Sınamalı durumda olan öğrenciler ile mezuniyet için bütün derslerden geçer not almış ancak gereken not ortalamasını sağlayamamış öğrenciler için bu kural uygulanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tekrarlanan derste önceki not ne olursa olsun, alınan son not geçerlidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m24",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Not ortalamaları",
+   "tam_metin": "(1) Öğrencilerin her yarıyıl sonunda yarıyıl sonu not ortalaması ile genel not ortalaması hesaplanır ve başarı durumları belirlenir.\n(2) Bir dersten kazanılan toplam kredi, o dersin kredi değeri ile yarıyıl sonunda alınan harf notuna karşılık gelen katsayının çarpımı ile elde edilir.\n(3) Yarıyıl not ortalaması, öğrencinin ilgili yarıyılda kayıtlı olduğu tüm derslerden kazandığı toplam kredinin, bu derslerin kredi değerlerinin toplamına bölünmesiyle hesaplanır.\n(4) Genel not ortalaması, öğrencinin ilgili yarıyıl da dâhil olmak üzere, o zamana kadar almış olduğu tüm derslerden kazandığı toplam kredinin, bu derslerin kredi değerlerinin toplamına bölünmesiyle hesaplanır.\n(5) Hesaplamalarda elde edilen ortalamalar, virgülden sonra iki hane olacak şekilde yuvarlanarak ifade edilir. Yuvarlama işleminde, üçüncü hane 5'ten küçükse ikinci hane değişmez; 5 veya 5'ten büyükse, ikinci hanenin değeri bir artırılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilerin her yarıyıl sonunda yarıyıl sonu not ortalaması ile genel not ortalaması hesaplanır ve başarı durumları belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bir dersten kazanılan toplam kredi, o dersin kredi değeri ile yarıyıl sonunda alınan harf notuna karşılık gelen katsayının çarpımı ile elde edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yarıyıl not ortalaması, öğrencinin ilgili yarıyılda kayıtlı olduğu tüm derslerden kazandığı toplam kredinin, bu derslerin kredi değerlerinin toplamına bölünmesiyle hesaplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Genel not ortalaması, öğrencinin ilgili yarıyıl da dâhil olmak üzere, o zamana kadar almış olduğu tüm derslerden kazandığı toplam kredinin, bu derslerin kredi değerlerinin toplamına bölünmesiyle hesaplanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Hesaplamalarda elde edilen ortalamalar, virgülden sonra iki hane olacak şekilde yuvarlanarak ifade edilir. Yuvarlama işleminde, üçüncü hane 5'ten küçükse ikinci hane değişmez; 5 veya 5'ten büyükse, ikinci hanenin değeri bir artırılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m25",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Başarılı öğrenciler",
+   "tam_metin": "(1) Genel ve yarıyıl not ortalaması en az 2,00 olan ve ilgili yarıyılda FF, FD, NA veya U notu olmayan öğrenciler yarıyıl not ortalamalarına göre aşağıdaki şekilde tanımlanır:\na) Azami eğitim öğretim süresi içinde olan ve ilgili yarıyılda en az beş adet kredili ders almış olan öğrencilerden yarıyıl not ortalaması 3,50 – 4,00 arasında olanlar Yüksek Şeref (High Honor), 3,00 – 3,49 arasında olanlar Şeref (Honor) öğrencisi olarak tanımlanır. Not ortalaması koşulunu sağlayan ancak beş adet kredili ders koşulunu sağlamayanlar Başarılı (Satisfactory) öğrenci olarak tanımlanır.\nb) Azami eğitim öğretim süresi içinde yarıyıl not ortalaması 2,00 – 2,99 arasında olan veya azami eğitim öğretim süresi dışında olup yarıyıl not ortalaması en az 2,00 olanlar Başarılı (Satisfactory) öğrenci olarak tanımlanır.\n(2) Genel ve yarıyıl not ortalaması en az 2,00 olan ancak ilgili yarıyılda herhangi bir dersten FF, FD, NA veya U notu olan öğrenciler Yeterli (Sufficient) öğrenci olarak tanımlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel ve yarıyıl not ortalaması en az 2,00 olan ve ilgili yarıyılda FF, FD, NA veya U notu olmayan öğrenciler yarıyıl not ortalamalarına göre aşağıdaki şekilde tanımlanır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Azami eğitim öğretim süresi içinde olan ve ilgili yarıyılda en az beş adet kredili ders almış olan öğrencilerden yarıyıl not ortalaması 3,50 – 4,00 arasında olanlar Yüksek Şeref (High Honor), 3,00 – 3,49 arasında olanlar Şeref (Honor) öğrencisi olarak tanımlanır. Not ortalaması koşulunu sağlayan ancak beş adet kredili ders koşulunu sağlamayanlar Başarılı (Satisfactory) öğrenci olarak tanımlanır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Azami eğitim öğretim süresi içinde yarıyıl not ortalaması 2,00 – 2,99 arasında olan veya azami eğitim öğretim süresi dışında olup yarıyıl not ortalaması en az 2,00 olanlar Başarılı (Satisfactory) öğrenci olarak tanımlanır."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Genel ve yarıyıl not ortalaması en az 2,00 olan ancak ilgili yarıyılda herhangi bir dersten FF, FD, NA veya U notu olan öğrenciler Yeterli (Sufficient) öğrenci olarak tanımlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m26",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Başarısız öğrenciler",
+   "tam_metin": "(1) Genel ve/veya yarıyıl not ortalaması 2,00’ın altında olan öğrenciler Başarısız (Unsatisfactory) öğrenci olarak tanımlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel ve/veya yarıyıl not ortalaması 2,00’ın altında olan öğrenciler Başarısız (Unsatisfactory) öğrenci olarak tanımlanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m27",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Sınamalı öğrenciler",
+   "tam_metin": "(1) Genel not ortalaması iki yarıyıl üst üste 2,00’ın altında olan öğrenciler Sınamalı (Probation) öğrenci olarak tanımlanır.\n(2) Sınamalı öğrenciler daha önce almadıkları veya W notu aldıkları dersleri alamazlar. Bu öğrenciler, öncelikle FF, FD, NA veya U notu aldıkları dersler olmak üzere daha önce almış oldukları dersleri tekrarlarlar.\n(3) Sınamalı öğrenciler, daha önce aldıkları seçmeli bir dersin yerine danışman onayı ile müfredat çerçevesinde ve aynı kategoride olmak koşulu ile başka seçmeli ders alabilir. Gerekçeli durumlar ilgili Bölüm Başkanlığının önerisi üzerine ilgili Fakülte Yönetim Kurulu tarafından değerlendirilir.\n(4) Sınamalı öğrenciler için asgari ders yükü ile ilgili kural uygulanmaz.\n(5) Sınamalı statünün sona ermesi için genel not ortalamasının en az 2,00 olması gerekir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel not ortalaması iki yarıyıl üst üste 2,00’ın altında olan öğrenciler Sınamalı (Probation) öğrenci olarak tanımlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Sınamalı öğrenciler daha önce almadıkları veya W notu aldıkları dersleri alamazlar. Bu öğrenciler, öncelikle FF, FD, NA veya U notu aldıkları dersler olmak üzere daha önce almış oldukları dersleri tekrarlarlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sınamalı öğrenciler, daha önce aldıkları seçmeli bir dersin yerine danışman onayı ile müfredat çerçevesinde ve aynı kategoride olmak koşulu ile başka seçmeli ders alabilir. Gerekçeli durumlar ilgili Bölüm Başkanlığının önerisi üzerine ilgili Fakülte Yönetim Kurulu tarafından değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Sınamalı öğrenciler için asgari ders yükü ile ilgili kural uygulanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Sınamalı statünün sona ermesi için genel not ortalamasının en az 2,00 olması gerekir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m28",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Mezuniyet koşulları ve tarihi",
+   "tam_metin": "(1) Ön lisans programından mezun olmak için aşağıdaki koşulların sağlanması gerekir:\na) Müfredatta yer alan tüm dersler en az DD veya S harf notu ile tamamlanmalıdır.\nb) Genel not ortalaması en az 2,00 olmalıdır.\nc) Müfredatın toplam kredisinin en az yarısının ODTÜ’de alınmış olması gerekir.\nç) Yurt dışındaki anlaşmalı yükseköğretim kurumları ile yürütülen değişim programları hariç kayıtlı olunan son iki yarıyıl ODTÜ’de geçirilmelidir.\n(2) Ön lisans programlarında mezuniyet tarihi, akademik takvimde ilgili yarıyıl veya yaz okulu için belirtilen harf notlarının ilan tarihidir. Harf notları ilan edildikten sonra, maddi hata düzeltmesi, I notunun tamamlanması ve bütünleme hakkının kullanılması sonucunda mezun olanlar için mezuniyet tarihi son harf notunun kesinleştiği tarihtir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ön lisans programından mezun olmak için aşağıdaki koşulların sağlanması gerekir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Müfredatta yer alan tüm dersler en az DD veya S harf notu ile tamamlanmalıdır."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Genel not ortalaması en az 2,00 olmalıdır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Müfredatın toplam kredisinin en az yarısının ODTÜ’de alınmış olması gerekir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Yurt dışındaki anlaşmalı yükseköğretim kurumları ile yürütülen değişim programları hariç kayıtlı olunan son iki yarıyıl ODTÜ’de geçirilmelidir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ön lisans programlarında mezuniyet tarihi, akademik takvimde ilgili yarıyıl veya yaz okulu için belirtilen harf notlarının ilan tarihidir. Harf notları ilan edildikten sonra, maddi hata düzeltmesi, I notunun tamamlanması ve bütünleme hakkının kullanılması sonucunda mezun olanlar için mezuniyet tarihi son harf notunun kesinleştiği tarihtir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m29",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Bütünleme sınavları",
+   "tam_metin": "(1) Bütünleme sınavlarına ilişkin esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bütünleme sınavlarına ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m30",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Azami eğitim öğretim süresi sonunda yapılacak işlemler",
+   "tam_metin": "(1) ((1) Azami süreler sonunda mezuniyet koşullarını sağlayamayan öğrenciler hakkında 2547 sayılı Kanunun 44 üncü maddesinin (c) fıkrası kapsamında işlem yapılır.”",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "((1) Azami süreler sonunda mezuniyet koşullarını sağlayamayan öğrenciler hakkında 2547 sayılı Kanunun 44 üncü maddesinin (c) fıkrası kapsamında işlem yapılır.”",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m31",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Sınavlar, Değerlendirme ve Mezuniyet",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Diploma, sertifika ve belgeler",
+   "tam_metin": "(1) Öğrencilere ve mezunlara verilen diploma, sertifika ve belgeler ile bunların verilme koşulları aşağıda tanımlanmıştır:\na) Meslek Yüksekokulu Ön Lisans Diploması: Meslek Yüksekokulu programlarının mezuniyet koşullarını sağlayan öğrencilere verilir.\nb) Geçici mezuniyet belgesi: Diploma almaya hak kazananlara bir defaya mahsus olmak üzere verilen, ilgili akademik yılın diploma töreni tarihine kadar geçerli olan ve diploma yerine geçen bir belgedir.\nc) Diploma eki: Akademik ve mesleki yeterliklerin uluslararası düzeyde tanınmasına yardımcı olan ve diplomalara ek olarak verilen bir belgedir.\nç) Mezuniyet başarı belgesi: Ön lisans programlarından dereceye girerek mezun olanlara verilen bir belgedir. Dereceye giren mezunların başarı sıralamalarına ilişkin esaslar Senato tarafından belirlenir.\nd) Not çizelgesi (transkript): Öğrencilerin Üniversiteye ilk kayıt oldukları yarıyıldan itibaren her yarıyılda almış oldukları dersleri, derslerin kredi durumlarını, bu derslerden alınan notları, ilgili yarıyıl not ortalaması ile genel not ortalamasını ve başarı durumlarını gösteren bir belgedir.\ne) Yarıyıl başarı belgesi: Yarıyıl sonunda “Şeref” veya “Yüksek Şeref” öğrencisi olanlara verilen bir belgedir.\nf) Öğrenci belgesi: Öğrencinin Üniversiteye kayıt durumunu gösteren bir belgedir.\n(2) Diploma, sertifika ve belgeler aşağıda belirtilen yetkililer tarafından imzalanır:\na) Meslek Yüksekokulu önlisans diploması Rektör ve ilgili meslek yüksekokulu müdürü.\nb) Geçici mezuniyet belgesi Meslek Yüksekokulu Müdürü ve ÖİDB yetkilisi.\nc) Mezuniyet ve yarıyıl başarı belgeleri Rektör.\nç) Diploma eki, not çizelgesi ve öğrenci belgesi ÖİDB yetkilisi.\n(3) Diploma, sertifika ve belgelerde öğrencinin meslek yüksekokulu, bölümü ve programı belirtilir.\n(4) Ön lisans programından 3,00 – 3,49 genel not ortalaması ile mezun olanlar “Şeref”; 3,50 veya daha yukarı genel not ortalaması ile mezun olanlar “Yüksek Şeref” mezunu olarak tanımlanır. Bu tanımlar diplomalarda belirtilir.\n(5) Diploma ve sertifikaların şekli, ölçüleri ve üzerine yazılacak diğer bilgiler Senato tarafından belirlenir.\n(6) Diploma ve sertifikaların kaybı halinde bir defaya mahsus olmak üzere yenisi hazırlanır. Yeni nüsha üzerine \"ikinci nüsha\" ibaresi konulur.\n(7) Mezuniyet tarihinden sonra mezunun adı ve/veya soyadının değişmesi durumunda diploma ve/veya sertifika üzerindeki bilgiler değiştirilmez veya yenileri düzenlenmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilere ve mezunlara verilen diploma, sertifika ve belgeler ile bunların verilme koşulları aşağıda tanımlanmıştır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Meslek Yüksekokulu Ön Lisans Diploması: Meslek Yüksekokulu programlarının mezuniyet koşullarını sağlayan öğrencilere verilir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Geçici mezuniyet belgesi: Diploma almaya hak kazananlara bir defaya mahsus olmak üzere verilen, ilgili akademik yılın diploma töreni tarihine kadar geçerli olan ve diploma yerine geçen bir belgedir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Diploma eki: Akademik ve mesleki yeterliklerin uluslararası düzeyde tanınmasına yardımcı olan ve diplomalara ek olarak verilen bir belgedir."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mezuniyet başarı belgesi: Ön lisans programlarından dereceye girerek mezun olanlara verilen bir belgedir. Dereceye giren mezunların başarı sıralamalarına ilişkin esaslar Senato tarafından belirlenir."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Not çizelgesi (transkript): Öğrencilerin Üniversiteye ilk kayıt oldukları yarıyıldan itibaren her yarıyılda almış oldukları dersleri, derslerin kredi durumlarını, bu derslerden alınan notları, ilgili yarıyıl not ortalaması ile genel not ortalamasını ve başarı durumlarını gösteren bir belgedir."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yarıyıl başarı belgesi: Yarıyıl sonunda “Şeref” veya “Yüksek Şeref” öğrencisi olanlara verilen bir belgedir."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Öğrenci belgesi: Öğrencinin Üniversiteye kayıt durumunu gösteren bir belgedir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Diploma, sertifika ve belgeler aşağıda belirtilen yetkililer tarafından imzalanır:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Meslek Yüksekokulu önlisans diploması Rektör ve ilgili meslek yüksekokulu müdürü."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Geçici mezuniyet belgesi Meslek Yüksekokulu Müdürü ve ÖİDB yetkilisi."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Mezuniyet ve yarıyıl başarı belgeleri Rektör."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Diploma eki, not çizelgesi ve öğrenci belgesi ÖİDB yetkilisi."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Diploma, sertifika ve belgelerde öğrencinin meslek yüksekokulu, bölümü ve programı belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ön lisans programından 3,00 – 3,49 genel not ortalaması ile mezun olanlar “Şeref”; 3,50 veya daha yukarı genel not ortalaması ile mezun olanlar “Yüksek Şeref” mezunu olarak tanımlanır. Bu tanımlar diplomalarda belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Diploma ve sertifikaların şekli, ölçüleri ve üzerine yazılacak diğer bilgiler Senato tarafından belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Diploma ve sertifikaların kaybı halinde bir defaya mahsus olmak üzere yenisi hazırlanır. Yeni nüsha üzerine \"ikinci nüsha\" ibaresi konulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Mezuniyet tarihinden sonra mezunun adı ve/veya soyadının değişmesi durumunda diploma ve/veya sertifika üzerindeki bilgiler değiştirilmez veya yenileri düzenlenmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m32",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Danışmanlık",
+   "tam_metin": "(1) Bölüm başkanlıkları, ön lisans programına kaydolan her öğrenciye tam zamanlı öğretim üye veya görevlileri arasından bir akademik danışman atar.\n(2) Akademik danışmanın işlevleri aşağıda belirtilmiştir:\na) Öğrenciyi her yarıyılda alacağı derslerin seçiminde bilgilendirir ve yönlendirir.\nb) Kayıt olunacak dersleri öğrencinin akademik başarı durumuna göre birlikte değerlendirdikten sonra yarıyıl kayıt onayı verir.\nc) Öğrenciyi Üniversite yaşamına uyum, mesleki gelişim ve kariyer konularında bilgilendirir ve yönlendirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bölüm başkanlıkları, ön lisans programına kaydolan her öğrenciye tam zamanlı öğretim üye veya görevlileri arasından bir akademik danışman atar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Akademik danışmanın işlevleri aşağıda belirtilmiştir:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Öğrenciyi her yarıyılda alacağı derslerin seçiminde bilgilendirir ve yönlendirir."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Kayıt olunacak dersleri öğrencinin akademik başarı durumuna göre birlikte değerlendirdikten sonra yarıyıl kayıt onayı verir."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Öğrenciyi Üniversite yaşamına uyum, mesleki gelişim ve kariyer konularında bilgilendirir ve yönlendirir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m33",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 33",
+   "madde_basligi": "Disiplin",
+   "tam_metin": "(1) Öğrencilerin disiplin işlemleri 18/8/2012 tarihli ve 28388 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümlerine göre yapılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilerin disiplin işlemleri 18/8/2012 tarihli ve 28388 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümlerine göre yapılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m34",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 34",
+   "madde_basligi": "Burs ve yardım",
+   "tam_metin": "(1) Öğrencilere çeşitli kaynaklardan sağlanan bursların ve yardımların dağıtımına ilişkin esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilere çeşitli kaynaklardan sağlanan bursların ve yardımların dağıtımına ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m35",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 35",
+   "madde_basligi": "Sağlık işleri",
+   "tam_metin": "(1) Öğrencilere verilecek sağlık hizmetlerine ilişkin esaslar Senato tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrencilere verilecek sağlık hizmetlerine ilişkin esaslar Senato tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m36",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 36",
+   "madde_basligi": "Katkı payı, öğrenim ücreti ve diğer ücretler",
+   "tam_metin": "(1) Cumhurbaşkanı Kararı çerçevesinde belirlenen katkı payları, öğrenim ücretleri ile diğer ücretler Üniversite Yönetim Kurulu tarafından belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Cumhurbaşkanı Kararı çerçevesinde belirlenen katkı payları, öğrenim ücretleri ile diğer ücretler Üniversite Yönetim Kurulu tarafından belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m37",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 37",
+   "madde_basligi": "İzin",
+   "tam_metin": "(1) Öğrenciler sağlık, askerlik, yurt içi veya yurt dışı yükseköğretim kurumlarında eğitim, maddi ve ailevi nedenlerle, Meslek Yüksekokulu Yönetim Kurulu kararıyla her defasında bir yarıyılı aşmamak koşulu ile en fazla iki yarıyıl süre ile izinli sayılabilirler. İki yarıyıldan daha uzun süreli izinler için Üniversite Yönetim Kurulu yetkilidir.\n(2) İzinli sayılmak isteyen öğrenciler, mazeretini belirten dilekçesi ve belgeleri ile birlikte ilgili bölüm başkanlığına en geç ilgili yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur; ancak izin gerekçesinin ders ekleme bırakma süresi bitiminden sonra ortaya çıkması durumunda başvuru için süre kısıtlaması yoktur.\n(3) Öğrencinin izin dilekçesinin tarihi, dönem için etkileşimli kayıtların son tarihinden önce ise, izin başvurusu sırasında öğrencinin ders kaydını tamamlamış, katkı payını ödemiş, danışman onayı almış olması şartı aranmaz. Öğrencinin izin dilekçesinin tarihi, dönem için etkileşimli kayıtların son tarihinden sonra ancak ders ekleme bırakma süresi içindeyse, öğrencinin başvuru yapabilmesi için ders kaydı, katkı payı, danışman onayı işlemlerinin tümünün eksiksiz olması beklenir; aksi halde öğrenci kayıtsız durumdadır ve izin işlemi yapılamaz. İlgili yarıyılın ders ekleme bırakma süresi bitiminde ortaya çıkan bir durum nedeniyle izin başvurusu yapılabilmesi için, öğrencinin kayıtlı öğrenci olması gerekir.\n(4) İlgili yönetim kurulu kararı ÖİDB’ye iletilir ve ÖİDB tarafından işleme konulur.\n(5) İzin süresinin bitiminden önce öğrenimine dönmek isteyen öğrencilerin bir dilekçe ile etkileşimli kayıtlar başlamadan önce ilgili bölüm başkanlığına başvurmaları gerekir. Başvuru, öğrencinin akademik danışmanının görüşü ve bölüm başkanlığının önerisi üzerine Meslek Yüksekokulu Yönetim Kurulu tarafından karara bağlanarak ÖİDB’ye iletilir ve ÖİDB tarafından işleme konulur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler sağlık, askerlik, yurt içi veya yurt dışı yükseköğretim kurumlarında eğitim, maddi ve ailevi nedenlerle, Meslek Yüksekokulu Yönetim Kurulu kararıyla her defasında bir yarıyılı aşmamak koşulu ile en fazla iki yarıyıl süre ile izinli sayılabilirler. İki yarıyıldan daha uzun süreli izinler için Üniversite Yönetim Kurulu yetkilidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "İzinli sayılmak isteyen öğrenciler, mazeretini belirten dilekçesi ve belgeleri ile birlikte ilgili bölüm başkanlığına en geç ilgili yarıyılın ders ekleme bırakma süresi bitimine kadar başvurur; ancak izin gerekçesinin ders ekleme bırakma süresi bitiminden sonra ortaya çıkması durumunda başvuru için süre kısıtlaması yoktur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Öğrencinin izin dilekçesinin tarihi, dönem için etkileşimli kayıtların son tarihinden önce ise, izin başvurusu sırasında öğrencinin ders kaydını tamamlamış, katkı payını ödemiş, danışman onayı almış olması şartı aranmaz. Öğrencinin izin dilekçesinin tarihi, dönem için etkileşimli kayıtların son tarihinden sonra ancak ders ekleme bırakma süresi içindeyse, öğrencinin başvuru yapabilmesi için ders kaydı, katkı payı, danışman onayı işlemlerinin tümünün eksiksiz olması beklenir; aksi halde öğrenci kayıtsız durumdadır ve izin işlemi yapılamaz. İlgili yarıyılın ders ekleme bırakma süresi bitiminde ortaya çıkan bir durum nedeniyle izin başvurusu yapılabilmesi için, öğrencinin kayıtlı öğrenci olması gerekir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlgili yönetim kurulu kararı ÖİDB’ye iletilir ve ÖİDB tarafından işleme konulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İzin süresinin bitiminden önce öğrenimine dönmek isteyen öğrencilerin bir dilekçe ile etkileşimli kayıtlar başlamadan önce ilgili bölüm başkanlığına başvurmaları gerekir. Başvuru, öğrencinin akademik danışmanının görüşü ve bölüm başkanlığının önerisi üzerine Meslek Yüksekokulu Yönetim Kurulu tarafından karara bağlanarak ÖİDB’ye iletilir ve ÖİDB tarafından işleme konulur.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m38",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 38",
+   "madde_basligi": "Kayıt sildirme",
+   "tam_metin": "(1) Öğrenciler istedikleri takdirde ÖİDB’ye başvurarak kayıtlarını sildirebilirler.\n(2) Üniversiteden kaydını sildiren veya herhangi bir neden ile Üniversite ile ilişiği kesilen öğrencilerin dosyalarındaki kendilerine ait belgeleri alabilmeleri için Üniversite tarafından belirlenen kayıt sildirme işlemlerini yapmaları ve mali yükümlülükleri (katkı payı veya öğrenim ücreti, yurt, kütüphane borcu ve benzeri) yerine getirmeleri zorunludur.\n(3) Mezuniyet koşullarını sağlamadan kayıtlı oldukları programdan kayıt sildiren öğrenciler, Üniversitedeki tüm öğrencilik haklarını kaybeder ve öğrenimlerini tamamlamak üzere kayıt sildirdikleri programa tekrar kayıt yaptıramazlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciler istedikleri takdirde ÖİDB’ye başvurarak kayıtlarını sildirebilirler.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversiteden kaydını sildiren veya herhangi bir neden ile Üniversite ile ilişiği kesilen öğrencilerin dosyalarındaki kendilerine ait belgeleri alabilmeleri için Üniversite tarafından belirlenen kayıt sildirme işlemlerini yapmaları ve mali yükümlülükleri (katkı payı veya öğrenim ücreti, yurt, kütüphane borcu ve benzeri) yerine getirmeleri zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Mezuniyet koşullarını sağlamadan kayıtlı oldukları programdan kayıt sildiren öğrenciler, Üniversitedeki tüm öğrencilik haklarını kaybeder ve öğrenimlerini tamamlamak üzere kayıt sildirdikleri programa tekrar kayıt yaptıramazlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m39",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Danışmanlık, Disiplin, Burs, Sağlık İşleri, Katkı Payı, İzin, Kayıt Sildirme ve Tebligat",
+   "madde_no": "Madde 39",
+   "madde_basligi": "Tebligat",
+   "tam_metin": "(1) Öğrenciye her türlü tebligat, öğrencinin resmi kayıtlarda yer alan posta adresine ve/veya öğrenciye Üniversite tarafından sağlanan e-posta adresine gönderilerek yapılır.\n(2) Öğrenci, Üniversite tarafından sağlanan e-posta adresine gönderilen iletileri izlemekle yükümlüdür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Öğrenciye her türlü tebligat, öğrencinin resmi kayıtlarda yer alan posta adresine ve/veya öğrenciye Üniversite tarafından sağlanan e-posta adresine gönderilerek yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Öğrenci, Üniversite tarafından sağlanan e-posta adresine gönderilen iletileri izlemekle yükümlüdür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m40",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 40",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 17/8/2012 tarihli ve 28387 sayılı Resmî Gazete’de yayımlanan Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Eğitim Öğretim Yönetmeliği yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "17/8/2012 tarihli ve 28387 sayılı Resmî Gazete’de yayımlanan Orta Doğu Teknik Üniversitesi Meslek Yüksekokulu Eğitim Öğretim Yönetmeliği yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_gm1",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Geçiş hükümleri",
+   "tam_metin": "(1) 2014-2015 eğitim-öğretim yılı birinci yarıyılı veya öncesinde ön lisans programlarına kayıt hakkı kazanan öğrenciler için bu Yönetmeliğin 6 ncı ve 30 uncu maddelerinde geçen azami sürenin belirlenmesinde 2014-2015 eğitim-öğretim yılı ikinci yarıyılı başlangıç kabul edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2014-2015 eğitim-öğretim yılı birinci yarıyılı veya öncesinde ön lisans programlarına kayıt hakkı kazanan öğrenciler için bu Yönetmeliğin 6 ncı ve 30 uncu maddelerinde geçen azami sürenin belirlenmesinde 2014-2015 eğitim-öğretim yılı ikinci yarıyılı başlangıç kabul edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m41",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 41",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik 2021-2022 Eğitim Öğretim Yılı başından geçerli olmak üzere yayımı tarihinde (06.02.2022 tarih ve 31742 sayılı Resmi Gazete ile) yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik 2021-2022 Eğitim Öğretim Yılı başından geçerli olmak üzere yayımı tarihinde (06.02.2022 tarih ve 31742 sayılı Resmi Gazete ile) yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_myo_m42",
+   "bolum": "BEŞİNCİ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 42",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Orta Doğu Teknik Üniversitesi Rektörü yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

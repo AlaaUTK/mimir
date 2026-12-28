@@ -1,0 +1,167 @@
+{
+ "mevzuat_id": "mevzuat:odtu_ikinci_ogretim_tezsiz_yl_yonergesi",
+ "ad": "Orta Doğu Teknik Üniversitesi İkinci Öğretim Tezsiz Yüksek Lisans Programları Yönergesi",
+ "kisa_ad": "İ.Ö. Tezsiz YL Yön.",
+ "madde_prefix": "odtu_io_tezsiz",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": "2016-09-27",
+ "kaynak_dosya": "21_odtu_ikinci_ogretim_tezsiz_yl_yonergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m1",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) İkinci öğretim tezsiz yüksek lisans programlarının amacı, birinci öğretim programlarına değişik nedenlerle katılamayan öğrencilere, ilgili alanda bilgiye erişme, bilgiyi değerlendirme ve yorumlama yeteneği kazandırarak var olan bilginin uygulamada nasıl kullanılacağını öğretmektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim tezsiz yüksek lisans programlarının amacı, birinci öğretim programlarına değişik nedenlerle katılamayan öğrencilere, ilgili alanda bilgiye erişme, bilgiyi değerlendirme ve yorumlama yeteneği kazandırarak var olan bilginin uygulamada nasıl kullanılacağını öğretmektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m2",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Programın Açılması",
+   "tam_metin": "(1) İkinci öğretim kapsamında tezsiz yüksek lisans programı açılmasına, ilgili Enstitü Kurulunun önerisi üzerine Üniversite Senatosu karar verir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim kapsamında tezsiz yüksek lisans programı açılmasına, ilgili Enstitü Kurulunun önerisi üzerine Üniversite Senatosu karar verir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m3",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Program Süresi ve Ders Yükü",
+   "tam_metin": "(1) İkinci öğretim tezsiz yüksek lisans programı toplam 30 krediden az olmamak koşuluyla en az on adet ders ile kredisiz dönem projesi dersinden oluşur. Bu programı tamamlama süresi en fazla üç yarıyıldır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim tezsiz yüksek lisans programı toplam 30 krediden az olmamak koşuluyla en az on adet ders ile kredisiz dönem projesi dersinden oluşur. Bu programı tamamlama süresi en fazla üç yarıyıldır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m4",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Başvuru ve Kabul Koşulları",
+   "tam_metin": "(1) İkinci öğretim yüksek lisans programlarına kabul koşulları, üniversitenin birinci öğretim yüksek lisans programları koşullarıyla aynıdır. Bu programlara yapılan başvurular ilgili Enstitü Anabilim Dalı Başkanlığı’nca değerlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim yüksek lisans programlarına kabul koşulları, üniversitenin birinci öğretim yüksek lisans programları koşullarıyla aynıdır. Bu programlara yapılan başvurular ilgili Enstitü Anabilim Dalı Başkanlığı’nca değerlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m5",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Başarı ve Mezuniyet",
+   "tam_metin": "(1) İkinci öğretim yüksek lisans programlarında başarı ve mezuniyet koşulları, üniversitenin birinci öğretim tezsiz yüksek lisans programlarıyla aynıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim yüksek lisans programlarında başarı ve mezuniyet koşulları, üniversitenin birinci öğretim tezsiz yüksek lisans programlarıyla aynıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m6",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Öğretim Ücretleri",
+   "tam_metin": "(1) İkinci öğretim yüksek lisans programlarına kabul edilen öğrencilerin kredi başına ödeyecekleri öğretim ücreti, her dönem başında Üniversite Yönetim Kurulu’nca belirlenir. Öğrenciler her yarıyılda alacakları derslerin toplam kredisi ile belirlenen yarıyıl öğretim ücretini üniversitenin duyurduğu banka hesabına belirtilen tarihlerde yatırırlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim yüksek lisans programlarına kabul edilen öğrencilerin kredi başına ödeyecekleri öğretim ücreti, her dönem başında Üniversite Yönetim Kurulu’nca belirlenir. Öğrenciler her yarıyılda alacakları derslerin toplam kredisi ile belirlenen yarıyıl öğretim ücretini üniversitenin duyurduğu banka hesabına belirtilen tarihlerde yatırırlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m7",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Özel Öğrencilik",
+   "tam_metin": "(1) İkinci öğretim yüksek lisans programlarındaki dersler özel öğrenci statüsünde alınabilir. Özel öğrenci statüsünde ders alabilmek için, belirlenen tarihlerde birinci öğretim özel öğrencilerinden alınan başvuru ücreti yatırılarak Öğrenci İşleri Dairesi Başkanlığına başvurulur. Başvurular ilgili Enstitü Anabilim Dalı Başkanlığı tarafından değerlendirilir. Kabul edilen başvuru sahipleri almayı planladıkları ders(ler)i, ikinci öğretim ücretini yatırmak koşuluyla alabilirler. Özel öğrenci statüsünde ders alan öğrenciler ileride ilgili yüksek lisans programına kabul edilmek üzere başvurabilirler. Bu çerçevede programa kabul edilen öğrencilerin son dört dönemde ikinci öğretim özel öğrenci statüsünde aldıkları ve başarılı oldukları (BB ve üstü) dersler sayılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim yüksek lisans programlarındaki dersler özel öğrenci statüsünde alınabilir. Özel öğrenci statüsünde ders alabilmek için, belirlenen tarihlerde birinci öğretim özel öğrencilerinden alınan başvuru ücreti yatırılarak Öğrenci İşleri Dairesi Başkanlığına başvurulur. Başvurular ilgili Enstitü Anabilim Dalı Başkanlığı tarafından değerlendirilir. Kabul edilen başvuru sahipleri almayı planladıkları ders(ler)i, ikinci öğretim ücretini yatırmak koşuluyla alabilirler. Özel öğrenci statüsünde ders alan öğrenciler ileride ilgili yüksek lisans programına kabul edilmek üzere başvurabilirler. Bu çerçevede programa kabul edilen öğrencilerin son dört dönemde ikinci öğretim özel öğrenci statüsünde aldıkları ve başarılı oldukları (BB ve üstü) dersler sayılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m8",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Programlar Arası Geçiş",
+   "tam_metin": "(1) İkinci öğretim programlarında açılan dersleri ancak ikinci öğretim programlarına kayıtlı öğrenciler ya da ikinci öğretim özel öğrencileri alabilirler. İkinci öğretim programlarına kayıtlı öğrenciler birinci öğretim programlarında açılan dersleri alamazlar. Birinci öğretim programından ikinci öğretim programına geçiş yapılabilir. Başvurular başvurulan programın bağlı olduğu Enstitü Anabilim Dalı Başkanlığı tarafından değerlendirilir. İkinci öğretim programlarına kabul edilen öğrenciler son dört dönem içerisinde birinci öğretim programlarından aldıkları eşdeğer derslerden en fazla ikisini saydırabilirler. Öğrencinin aldığı diğer başarılı dersler NI statüsüyle tanımlanır. Bir ikinci öğretim programından başka bir ikinci öğretim programına yatay geçiş yapılabilir. Başvurular başvurulan programın bağlı olduğu Enstitü Anabilim Dalı Başkanlığı tarafından değerlendirilir ve kabul edilebilecek öğrencilerin programına sayılacak dersleri belirlenir. İkinci öğretim programlarından birinci öğretim programlarına geçiş yapılamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İkinci öğretim programlarında açılan dersleri ancak ikinci öğretim programlarına kayıtlı öğrenciler ya da ikinci öğretim özel öğrencileri alabilirler. İkinci öğretim programlarına kayıtlı öğrenciler birinci öğretim programlarında açılan dersleri alamazlar. Birinci öğretim programından ikinci öğretim programına geçiş yapılabilir. Başvurular başvurulan programın bağlı olduğu Enstitü Anabilim Dalı Başkanlığı tarafından değerlendirilir. İkinci öğretim programlarına kabul edilen öğrenciler son dört dönem içerisinde birinci öğretim programlarından aldıkları eşdeğer derslerden en fazla ikisini saydırabilirler. Öğrencinin aldığı diğer başarılı dersler NI statüsüyle tanımlanır. Bir ikinci öğretim programından başka bir ikinci öğretim programına yatay geçiş yapılabilir. Başvurular başvurulan programın bağlı olduğu Enstitü Anabilim Dalı Başkanlığı tarafından değerlendirilir ve kabul edilebilecek öğrencilerin programına sayılacak dersleri belirlenir. İkinci öğretim programlarından birinci öğretim programlarına geçiş yapılamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m9",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 9",
+   "madde_basligi": "İzin",
+   "tam_metin": "(1) Programa kabul edilen öğrencilerin izin durumları üniversitenin birinci öğretim yüksek lisans programları ile aynıdır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Programa kabul edilen öğrencilerin izin durumları üniversitenin birinci öğretim yüksek lisans programları ile aynıdır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m10",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Bu yönergede belirtilmemiş konularda ODTÜ Lisansüstü Eğitim- Öğretim…",
+   "tam_metin": "(1) Bu yönergede belirtilmemiş konularda ODTÜ Lisansüstü Eğitim- Öğretim Yönetmeliği geçerlidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönergede belirtilmemiş konularda ODTÜ Lisansüstü Eğitim- Öğretim Yönetmeliği geçerlidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_io_tezsiz_m11",
+   "bolum": "GENEL HÜKÜMLER",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Yürürlük Tarihi",
+   "tam_metin": "(1) Bu yönerge Üniversite Senatosunca 27.09.2016 tarihinde kabul edilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu yönerge Üniversite Senatosunca 27.09.2016 tarihinde kabul edilmiştir.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

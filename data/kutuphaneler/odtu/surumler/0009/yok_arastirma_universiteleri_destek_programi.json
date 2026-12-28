@@ -1,0 +1,339 @@
+{
+ "mevzuat_id": "mevzuat:yok_arastirma_universiteleri_destek_programi",
+ "ad": "Araştırma Üniversiteleri Destek Programı (ADEP) Usul ve Esasları",
+ "kisa_ad": "Araştırma Üniversiteleri Destek Programı (ADEP) Usul ve Esasları",
+ "madde_prefix": "yok_arastirma_universiteleri_destek_programi",
+ "norm_turu": "YÖK Usul ve Esasları",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Araştırma Üniversiteleri Destek Programı (ADEP) Usul ve Esasları.txt",
+ "maddeler": [
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Usul ve Esaslar ülkemiz yükseköğretim sisteminde üniversitelere yönelik hazırlanan Araştırma Odaklı İhtisaslaşma Programına dahil olan devlet üniversitelerine Araştırma Üniversiteleri Destek Programı kapsamında tahsis edilecek destek sürecine ilişkin hususları düzenler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar ülkemiz yükseköğretim sisteminde üniversitelere yönelik hazırlanan Araştırma Odaklı İhtisaslaşma Programına dahil olan devlet üniversitelerine Araştırma Üniversiteleri Destek Programı kapsamında tahsis edilecek destek sürecine ilişkin hususları düzenler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Araştırma Üniversiteleri Destek Programı kapsamında sağlanan desteğin; kullanılacağı alanların, proje süreçlerinin, destek kullanım süreçlerini izleme ve değerlendirmeye ilişkin kriterlerin belirlenmesine ilişkin hususları kapsar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma Üniversiteleri Destek Programı kapsamında sağlanan desteğin; kullanılacağı alanların, proje süreçlerinin, destek kullanım süreçlerini izleme ve değerlendirmeye ilişkin kriterlerin belirlenmesine ilişkin hususları kapsar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Usul ve Esaslar 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun \"Yükseköğretim Kurulunun Görevleri” başlıklı 7 nci maddesinin (a) ve (d) fıkralarına ve Ek Madde 28'e dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun \"Yükseköğretim Kurulunun Görevleri” başlıklı 7 nci maddesinin (a) ve (d) fıkralarına ve Ek Madde 28'e dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç, Kapsam, Dayanak ve Tanımlar",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Tanımlar ve Kısaltmalar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda geçen;\na) Araştırma Üniversitesi: Yükseköğretim Kurulu tarafından Araştırma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı kapsamında belirlenen devlet üniversitelerini,\nb) Komisyon: Araştırma Üniversitelerine tahsis edilen bütçenin dağılımın yönelik öneri oluşturmak ile programın izlenmesi ve değerlendirilmesi amacıyla YÖK Başkanlığı tarafından oluşturulan izleme ve değerlendirme komisyonunu,\nc) Üniversite: Araştırma Üniversitesini,\nd) YÖK: Yükseköğretim Kurulu'nu,\ne) Yürütme Kurulu: Yükseköğretim Yürütme Kurulu'nu,\nf) SBB: Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı'nı,\ng) YÖKSİS: Yükseköğretim Kurulu Bilgi Sistemini,\nh) BAP: Bilimsel Araştırma Projelerini,\ni) Program: Araştırma Üniversiteleri Destek Programını\nj) Yönetmelik: Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmeliği, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Araştırma Üniversitesi: Yükseköğretim Kurulu tarafından Araştırma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı kapsamında belirlenen devlet üniversitelerini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Komisyon: Araştırma Üniversitelerine tahsis edilen bütçenin dağılımın yönelik öneri oluşturmak ile programın izlenmesi ve değerlendirilmesi amacıyla YÖK Başkanlığı tarafından oluşturulan izleme ve değerlendirme komisyonunu,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Üniversite: Araştırma Üniversitesini,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "YÖK: Yükseköğretim Kurulu'nu,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Yürütme Kurulu: Yükseköğretim Yürütme Kurulu'nu,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "SBB: Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı'nı,"
+      },
+      {
+       "bent_no": "g",
+       "metin": "YÖKSİS: Yükseköğretim Kurulu Bilgi Sistemini,"
+      },
+      {
+       "bent_no": "h",
+       "metin": "BAP: Bilimsel Araştırma Projelerini,"
+      },
+      {
+       "bent_no": "i",
+       "metin": "Program: Araştırma Üniversiteleri Destek Programını"
+      },
+      {
+       "bent_no": "j",
+       "metin": "Yönetmelik: Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmeliği, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m5",
+   "bolum": "İKİNCİ BÖLÜM - Araştırma Üniversiteleri Destek Programına İlişkin Genel Esaslar",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Programın Genel İlkeleri",
+   "tam_metin": "(1) Araştırma Üniversiteleri Destek Program kapsamında üniversitelere sağlanacak ödenek, yıllık ve performans bazlı olarak tahsis edilir.\n(2) Tahsis edilen ödenek, üniversiteler tarafından BAP mevzuatı çerçevesinde kullanılır.\n(3) Tahsis edilen ödenek, Kalkınma Planı öncelikleri ve üniversitelerin yetkinlikleri dikkate alınarak YÖK tarafından üniversitelerin eşleştirildikleri alanlardaki projelerde kullanılır.\n(4) Desteklenecek projeler üniversiteler tarafından, araştırma üniversiteleri performans puanlarını yükseltecek şekilde belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma Üniversiteleri Destek Program kapsamında üniversitelere sağlanacak ödenek, yıllık ve performans bazlı olarak tahsis edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Tahsis edilen ödenek, üniversiteler tarafından BAP mevzuatı çerçevesinde kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tahsis edilen ödenek, Kalkınma Planı öncelikleri ve üniversitelerin yetkinlikleri dikkate alınarak YÖK tarafından üniversitelerin eşleştirildikleri alanlardaki projelerde kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Desteklenecek projeler üniversiteler tarafından, araştırma üniversiteleri performans puanlarını yükseltecek şekilde belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m6",
+   "bolum": "İKİNCİ BÖLÜM - Araştırma Üniversiteleri Destek Programına İlişkin Genel Esaslar",
+   "madde_no": "Madde 6",
+   "madde_basligi": "İzleme ve Değerlendirme Komisyonu",
+   "tam_metin": "(1) Araştırma üniversitelerine tahsis edilen bütçenin dağılımına yönelik öneri oluşturmak ile programın izlenmesi ve değerlendirilmesi amacıyla YÖK Başkanlığı tarafından İzleme ve Değerlendirme Komisyonu teşkil edilir.\n(2) Komisyon, Yürütme Kurulu Üyelerinden birinin başkanlığında, SBB'den bir temsilci ile YÖK Başkanlığı tarafından uygun bulunan öğretim üyelerinden oluşur. Gerekli görüldüğü takdirde Komisyon toplantılarına ilgili kurum ve kuruluşlardan kişiler davet edilebilir.\n(3) Alınan kararlar YÖK Başkanlığının onayına sunulur.\n(4) Komisyonun sekretarya hizmetleri YÖK Başkanlığı tarafından yürütülür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma üniversitelerine tahsis edilen bütçenin dağılımına yönelik öneri oluşturmak ile programın izlenmesi ve değerlendirilmesi amacıyla YÖK Başkanlığı tarafından İzleme ve Değerlendirme Komisyonu teşkil edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Komisyon, Yürütme Kurulu Üyelerinden birinin başkanlığında, SBB'den bir temsilci ile YÖK Başkanlığı tarafından uygun bulunan öğretim üyelerinden oluşur. Gerekli görüldüğü takdirde Komisyon toplantılarına ilgili kurum ve kuruluşlardan kişiler davet edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Alınan kararlar YÖK Başkanlığının onayına sunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Komisyonun sekretarya hizmetleri YÖK Başkanlığı tarafından yürütülür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m7",
+   "bolum": "İKİNCİ BÖLÜM - Araştırma Üniversiteleri Destek Programına İlişkin Genel Esaslar",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Program Desteğinin Belirlenmesi",
+   "tam_metin": "(1) YÖK, her yıl Temmuz ayı sonuna kadar Programa ilişkin bir sonraki yıl ihtiyaç duyulacak toplam ödenek teklifini SBB'ye iletir.\n(2) Merkezî yönetim bütçe kanun teklifi kapsamında bir sonraki yıl için toplam Program ödenek tavanı Ekim ayı sonuna kadar belirlenir.\n(3) YÖK tarafından, üniversitelerin performans puan ve sıralaması ile Program kapsamında önceki yıllarda sağlanan desteğin harcama ve uygulama sonuçları dikkate alınarak üniversite bazında belirlenen taslak ödenek tavanı, Kasım ayı sonuna kadar ilgili üniversitelere bildirilir.\n(4) Üniversiteler, taslak ödenek tavanı çerçevesinde, desteklenmesi öngörülen projelere ilişkin toplam ödenek teklifini içeren teklif dokümanlarını Aralık ayı sonuna kadar YÖK'e iletir. Teklif dokümanlarında projelerin amaçları, hedefleri, kapsamları, gerekçeleri, projelerin sosyal ve ekonomik faydaları gibi hususlara YÖK tarafından belirlenen formata uygun olarak toplu bir şekilde yer verilir. Gerekli durumlarda YÖK, üniversitelerden revizyon talebinde bulunabilir.\n(5) YÖK, her yıl Ocak ayı sonuna kadar araştırma üniversiteleri, bunların performans puanları ile sıralama listesini ve toplam ödenek tahsisi çerçevesinde her bir üniversite için Program kapsamında o yıl için uygun gördüğü ödenek dağılımını, ödenek aktarma işlemlerini yürütmek üzere SBB'ye iletir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "YÖK, her yıl Temmuz ayı sonuna kadar Programa ilişkin bir sonraki yıl ihtiyaç duyulacak toplam ödenek teklifini SBB'ye iletir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Merkezî yönetim bütçe kanun teklifi kapsamında bir sonraki yıl için toplam Program ödenek tavanı Ekim ayı sonuna kadar belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "YÖK tarafından, üniversitelerin performans puan ve sıralaması ile Program kapsamında önceki yıllarda sağlanan desteğin harcama ve uygulama sonuçları dikkate alınarak üniversite bazında belirlenen taslak ödenek tavanı, Kasım ayı sonuna kadar ilgili üniversitelere bildirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Üniversiteler, taslak ödenek tavanı çerçevesinde, desteklenmesi öngörülen projelere ilişkin toplam ödenek teklifini içeren teklif dokümanlarını Aralık ayı sonuna kadar YÖK'e iletir. Teklif dokümanlarında projelerin amaçları, hedefleri, kapsamları, gerekçeleri, projelerin sosyal ve ekonomik faydaları gibi hususlara YÖK tarafından belirlenen formata uygun olarak toplu bir şekilde yer verilir. Gerekli durumlarda YÖK, üniversitelerden revizyon talebinde bulunabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "YÖK, her yıl Ocak ayı sonuna kadar araştırma üniversiteleri, bunların performans puanları ile sıralama listesini ve toplam ödenek tahsisi çerçevesinde her bir üniversite için Program kapsamında o yıl için uygun gördüğü ödenek dağılımını, ödenek aktarma işlemlerini yürütmek üzere SBB'ye iletir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m8",
+   "bolum": "İKİNCİ BÖLÜM - Araştırma Üniversiteleri Destek Programına İlişkin Genel Esaslar",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Proje Başvurusu, Değerlendirme ve Uygulama",
+   "tam_metin": "(1) Araştırma üniversiteleri BAP Komisyonlarınca başvuru ve değerlendirme takvimi belirlenerek ilan edilir.\n(2) Üniversiteler, BAP Komisyonları aracılığıyla proje tekliflerini alır ve değerlendirir. Projelerin seçiminde araştırma üniversiteleri performans izleme kriterleri dikkate alınarak önceliklendirme yapılır ve 7. Maddenin 4. Fıkrasına göre YÖK'e gönderilir.\n(3) Üniversiteler, bütçe aktarılmasını müteakip, Bilimsel Araştırma Projeleri Koordinasyon Birimi aracılığıyla proje destekleme sürecini yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Araştırma üniversiteleri BAP Komisyonlarınca başvuru ve değerlendirme takvimi belirlenerek ilan edilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Üniversiteler, BAP Komisyonları aracılığıyla proje tekliflerini alır ve değerlendirir. Projelerin seçiminde araştırma üniversiteleri performans izleme kriterleri dikkate alınarak önceliklendirme yapılır ve 7. Maddenin 4. Fıkrasına göre YÖK'e gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Üniversiteler, bütçe aktarılmasını müteakip, Bilimsel Araştırma Projeleri Koordinasyon Birimi aracılığıyla proje destekleme sürecini yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m9",
+   "bolum": "İKİNCİ BÖLÜM - Araştırma Üniversiteleri Destek Programına İlişkin Genel Esaslar",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Proje raporları",
+   "tam_metin": "(1) Kabul edilen projenin yürütücüsü; yönetmelikte belirlenen raporları Araştırma üniversiteleri BAP Komisyonlarına sunar.\n(2) Araştırma Üniversiteleri BAP Komisyonları, YÖK tarafından belirlenen sürelerde, geçmiş dönemdeki çalışmalarla ilgili bilgilerin yer aldığı değerlendirme sonuçlarını da kapsayan raporları üniversite rektörlükleri aracılığı ile YÖK'e sunar.\n(3) Raporlar Komisyon tarafından incelenir, gerekli gördüğü durumlarda konunun uzmanlarının görüşlerine de başvurarak değerlendirme sürecini tamamlar.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kabul edilen projenin yürütücüsü; yönetmelikte belirlenen raporları Araştırma üniversiteleri BAP Komisyonlarına sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Araştırma Üniversiteleri BAP Komisyonları, YÖK tarafından belirlenen sürelerde, geçmiş dönemdeki çalışmalarla ilgili bilgilerin yer aldığı değerlendirme sonuçlarını da kapsayan raporları üniversite rektörlükleri aracılığı ile YÖK'e sunar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Raporlar Komisyon tarafından incelenir, gerekli gördüğü durumlarda konunun uzmanlarının görüşlerine de başvurarak değerlendirme sürecini tamamlar.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Bilimsel Araştırma Projelerinde Gelir ve Ödeneklerin Kullanımı",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Ödenek kullanımlarının bildirimi",
+   "tam_metin": "(1) Özel hesaba aktarılan ödeneklerin proje bazında harcama durumu ve hesap özeti her yıl Temmuz ve Aralık aylarının son haftasında YÖK ve SBB'ye gönderilir.\n(2) Harcama durumuna ilişkin bildirimler, YÖKSİS üzerinden yapılacaktır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Özel hesaba aktarılan ödeneklerin proje bazında harcama durumu ve hesap özeti her yıl Temmuz ve Aralık aylarının son haftasında YÖK ve SBB'ye gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Harcama durumuna ilişkin bildirimler, YÖKSİS üzerinden yapılacaktır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m11",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Usul ve Esasta yer almayan hususlar",
+   "tam_metin": "(1) Bu Usul ve Esaslarda yer almayan hususlar hakkında Yönetmelik hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslarda yer almayan hususlar hakkında Yönetmelik hükümleri uygulanır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m12",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Tereddütlerin giderilmesi",
+   "tam_metin": "(1) Bu Usul ve Esasların uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Yükseköğretim Kurulu Başkanlığı yetkilidir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esasların uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Yükseköğretim Kurulu Başkanlığı yetkilidir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_gm1",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "2022 yılında tahsis edilen toplam ödenek çerçevesinde YÖK…",
+   "tam_metin": "(1) 2022 yılında tahsis edilen toplam ödenek çerçevesinde YÖK tarafından, üniversitelerin performans puan ve sıralaması dikkate alınarak üniversite bazında belirlenen ödenek tavanı SBB'ye bildirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "2022 yılında tahsis edilen toplam ödenek çerçevesinde YÖK tarafından, üniversitelerin performans puan ve sıralaması dikkate alınarak üniversite bazında belirlenen ödenek tavanı SBB'ye bildirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m13",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Usul ve Esaslar 06.04.2022 tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esaslar 06.04.2022 tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:yok_arastirma_universiteleri_destek_programi_m14",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Usul ve Esas hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Usul ve Esas hükümlerini Yükseköğretim Kurulu Başkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

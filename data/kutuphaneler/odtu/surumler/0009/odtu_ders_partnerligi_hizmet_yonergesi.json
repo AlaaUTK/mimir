@@ -1,0 +1,245 @@
+{
+ "mevzuat_id": "mevzuat:odtu_ders_partnerligi_hizmet_yonergesi",
+ "ad": "ODTÜ Ders Partnerliği Hizmet Yönergesi",
+ "kisa_ad": "Ders Partnerliği Hizmet Yönergesi",
+ "madde_prefix": "odtu_ders_partnerligi_hizmet_yonergesi",
+ "norm_turu": "Yönerge",
+ "norm_seviyesi": 5,
+ "degistirilemez": false,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "078 Ders Partnerliği Hizmet Yönergesi.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:odtu_ders_partnerligi_hizmet_yonergesi_m1",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 1",
+   "madde_basligi": "Ders Partnerliği Hizmet Yönergesi Birimimize kayıtlı öğrencilerden durumu…",
+   "tam_metin": "(1) Ders Partnerliği Hizmet Yönergesi Birimimize kayıtlı öğrencilerden durumu dersleri takip etmesinde engel teşkil eden tüm öğrenciler bu hizmetten yararlanabilir (örn: Görme engeli, DEHB, özgül öğrenme güçlüğü).\n(2) Ders partnerliği hizmeti, öğrenci ve öğrenci asistanı tarafından ortak belirlenen haftalık çalışma saati (haftada en fazla 15 saat) ve günleri içerisinde dönem sonuna veya önceden belirlenen tarihe kadar çalışmalar yapmayı içerir.\n(3) Bir öğrencinin birden fazla ders partneri olabilir. Her öğrencinin bu imkândan eşit şekilde yararlanabilmesi adına bir öğrencinin dönem boyunca haftada en fazla 30 saatlik bir destek alma sınırı bulunmaktadır. Özel durumlarda Engelsiz ODTÜ Birimi ile iletişime geçilerek durum birlikte değerlendirilebilir.\n(4) Ders partnerleri Engelsiz ODTÜ Birimi tarafından bulunabileceği gibi, öğrencinin kendi seçtiği ve önceden anlaştığı kişilerle de öğrenci asistanlığı anlaşması yapılabilir. Her iki durum için de süreçler aşağıda detaylandırılmıştır.\n(5) o Öğrencinin kendi seçtiği bir kişi ile çalışmak istemesi durumunda:\n(6) Engelsiz ODTÜ tarafından öğrenci ile görüşme yapılır ve iş tanımı hakkında konuşulur.\n(7) Öğrencinin, Personel Daire Başkanlığı tarafından belirlenen kısmi zamanlı öğrenci asistanlığı kriterlerine uyup uymadığı değerlendirilir.\n(8) Öğrenci ve öğrenci asistanı arasında ders partnerliği taahhütnamesi imzalanır.\n(9) o Ders partnerinin Engelsiz ODTÜ Birimi tarafından bulunacağı durumlarda:\n(10) Öğrenci hangi dersler için, kaç kişilik ve ortalama kaç saatlik bir destek istediğini belirler ve birime bildirir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Ders Partnerliği Hizmet Yönergesi Birimimize kayıtlı öğrencilerden durumu dersleri takip etmesinde engel teşkil eden tüm öğrenciler bu hizmetten yararlanabilir (örn: Görme engeli, DEHB, özgül öğrenme güçlüğü).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ders partnerliği hizmeti, öğrenci ve öğrenci asistanı tarafından ortak belirlenen haftalık çalışma saati (haftada en fazla 15 saat) ve günleri içerisinde dönem sonuna veya önceden belirlenen tarihe kadar çalışmalar yapmayı içerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bir öğrencinin birden fazla ders partneri olabilir. Her öğrencinin bu imkândan eşit şekilde yararlanabilmesi adına bir öğrencinin dönem boyunca haftada en fazla 30 saatlik bir destek alma sınırı bulunmaktadır. Özel durumlarda Engelsiz ODTÜ Birimi ile iletişime geçilerek durum birlikte değerlendirilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Ders partnerleri Engelsiz ODTÜ Birimi tarafından bulunabileceği gibi, öğrencinin kendi seçtiği ve önceden anlaştığı kişilerle de öğrenci asistanlığı anlaşması yapılabilir. Her iki durum için de süreçler aşağıda detaylandırılmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "o Öğrencinin kendi seçtiği bir kişi ile çalışmak istemesi durumunda:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Engelsiz ODTÜ tarafından öğrenci ile görüşme yapılır ve iş tanımı hakkında konuşulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrencinin, Personel Daire Başkanlığı tarafından belirlenen kısmi zamanlı öğrenci asistanlığı kriterlerine uyup uymadığı değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Öğrenci ve öğrenci asistanı arasında ders partnerliği taahhütnamesi imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "o Ders partnerinin Engelsiz ODTÜ Birimi tarafından bulunacağı durumlarda:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Öğrenci hangi dersler için, kaç kişilik ve ortalama kaç saatlik bir destek istediğini belirler ve birime bildirir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ders_partnerligi_hizmet_yonergesi_m2",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 2",
+   "madde_basligi": "Aranan ders partnerinde öğrenci tarafından belirlenen özellikler belirlenir (örn",
+   "tam_metin": "(1) Aranan ders partnerinde öğrenci tarafından belirlenen özellikler belirlenir (örn:\n(2) öğrencinin belirli bir bölümden olması, belirli bir dersi almış olması, belirli konuya hâkim olması vb.) Engelsiz ODTÜ Birimi tarafından üç farklı şekilde ilan verilebilir. Hangi yöntem ile duyuru yapılacağına öğrenci ile birlikte karar verilmektedir. Hazırlanan duyuru metinlerinde hiçbir şekilde öğrencinin kimliğini belirleyici bilgiler bulunmamaktadır.\n(3) Afiş ile duyuru yapılması durumunda; A4 büyüklüğündeki kâğıtlara duyuru metni basılarak ilgili fakültelerin panosunu veya öğrenciler tarafından sık kullanılan kütüphane, yemekhane gibi binaların panolarına ilan asılır.\n(4) Bölümlere e-posta ile duyuru yapılması durumunda; bölüm sekreterlikleri ile iletişime geçilerek Engelsiz ODTÜ tarafından hazırlanan duyurunun bölümdeki tüm öğrencilere veya belirli dersi alan öğrencilere duyurulması sağlanır.\n(5) İnternetteki öğrenci platformlarına (100.yıl evleri) duyuru yapılması durumunda; Engelsiz ODTÜ Birimi tarafından hazırlanan duyuru metni sayfada paylaşılır.\n(6) Birime başvuran adaylar birim tarafından ön görüşme yapılarak değerlendirilir. Uygun olduğu düşünülen adaylar arasından öğrencinin görüşü de alınarak ortak görüşme tarihi ayarlanır.\n(7) Öğrenci asistanı adayı ve öğrenci ile birlikte yapılan ortak görüşmede, öğrenci destek alacağı konuların kapsamını ve beklentilerini paylaşır. Anlaşılması durumunda bir veya iki deneme çalışması için tarih belirlenir.\n(8) Deneme çalışmasından sonra beraber çalışmaya devam etmeye karar verilirse ders partnerliği taahhütnamesi imzalanır.\n(9) Deneme çalışması sonrasında beraber çalışma kararı alınmazsa, listedeki diğer öğrenci asistanları ile görüşme ayarlanır veya tekrar duyuru yapılarak süreç baştan başlar.\n(10) Öğrenciler ders partnerleri ile kampüs içerisinde istedikleri yerde çalışmalarını yapabilirler. Mesai saatleri içerisinde Erişilebilir Kaynak Ofisi önceden birime bilgi verilerek kullanılabilir.\n(11) Çalışma saatlerindeki herhangi bir değişikliği birime bildirmekten öğrenci ve öğrenci asistanı sorumludur.\n(12) Not Tutucu Hizmet Yönergesi Birimimize kayıtlı öğrencilerden durumu derslerde not almasına ve dersi takip etmesine engel teşkil eden tüm öğrenciler bu hizmetten yararlanabilir (örn: Görme engeli, hareket engeli, özgül öğrenme güçlüğü).\n(13) Not tutucu hizmeti, öğrenci asistanının derslerde tuttuğu notları hizmet alan öğrenciye veya birime iletilmesini içerir.\n(14) Bir öğrenciye birden fazla not tutucu desteği sağlanabilir. Her öğrencinin bu imkândan eşit şekilde yararlanabilmesi adına bir öğrencinin dönem boyunca haftada en fazla 30 saatlik bir destek alma sınırı bulunmaktadır. Özel durumlarda Engelsiz ODTÜ Birimi ile iletişime geçilerek durum birlikte değerlendirilebilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Aranan ders partnerinde öğrenci tarafından belirlenen özellikler belirlenir (örn:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "öğrencinin belirli bir bölümden olması, belirli bir dersi almış olması, belirli konuya hâkim olması vb.) Engelsiz ODTÜ Birimi tarafından üç farklı şekilde ilan verilebilir. Hangi yöntem ile duyuru yapılacağına öğrenci ile birlikte karar verilmektedir. Hazırlanan duyuru metinlerinde hiçbir şekilde öğrencinin kimliğini belirleyici bilgiler bulunmamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Afiş ile duyuru yapılması durumunda; A4 büyüklüğündeki kâğıtlara duyuru metni basılarak ilgili fakültelerin panosunu veya öğrenciler tarafından sık kullanılan kütüphane, yemekhane gibi binaların panolarına ilan asılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Bölümlere e-posta ile duyuru yapılması durumunda; bölüm sekreterlikleri ile iletişime geçilerek Engelsiz ODTÜ tarafından hazırlanan duyurunun bölümdeki tüm öğrencilere veya belirli dersi alan öğrencilere duyurulması sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "İnternetteki öğrenci platformlarına (100.yıl evleri) duyuru yapılması durumunda; Engelsiz ODTÜ Birimi tarafından hazırlanan duyuru metni sayfada paylaşılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Birime başvuran adaylar birim tarafından ön görüşme yapılarak değerlendirilir. Uygun olduğu düşünülen adaylar arasından öğrencinin görüşü de alınarak ortak görüşme tarihi ayarlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrenci asistanı adayı ve öğrenci ile birlikte yapılan ortak görüşmede, öğrenci destek alacağı konuların kapsamını ve beklentilerini paylaşır. Anlaşılması durumunda bir veya iki deneme çalışması için tarih belirlenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Deneme çalışmasından sonra beraber çalışmaya devam etmeye karar verilirse ders partnerliği taahhütnamesi imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Deneme çalışması sonrasında beraber çalışma kararı alınmazsa, listedeki diğer öğrenci asistanları ile görüşme ayarlanır veya tekrar duyuru yapılarak süreç baştan başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Öğrenciler ders partnerleri ile kampüs içerisinde istedikleri yerde çalışmalarını yapabilirler. Mesai saatleri içerisinde Erişilebilir Kaynak Ofisi önceden birime bilgi verilerek kullanılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Çalışma saatlerindeki herhangi bir değişikliği birime bildirmekten öğrenci ve öğrenci asistanı sorumludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Not Tutucu Hizmet Yönergesi Birimimize kayıtlı öğrencilerden durumu derslerde not almasına ve dersi takip etmesine engel teşkil eden tüm öğrenciler bu hizmetten yararlanabilir (örn: Görme engeli, hareket engeli, özgül öğrenme güçlüğü).",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Not tutucu hizmeti, öğrenci asistanının derslerde tuttuğu notları hizmet alan öğrenciye veya birime iletilmesini içerir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Bir öğrenciye birden fazla not tutucu desteği sağlanabilir. Her öğrencinin bu imkândan eşit şekilde yararlanabilmesi adına bir öğrencinin dönem boyunca haftada en fazla 30 saatlik bir destek alma sınırı bulunmaktadır. Özel durumlarda Engelsiz ODTÜ Birimi ile iletişime geçilerek durum birlikte değerlendirilebilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:odtu_ders_partnerligi_hizmet_yonergesi_m3",
+   "bolum": "METİN",
+   "madde_no": "Bölüm 3",
+   "madde_basligi": "Aranan ders partnerinde öğrenci tarafından belirlenen özellikler belirlenir (örn",
+   "tam_metin": "(1) Not tutucu Engelsiz ODTÜ Birimi tarafından bulunabileceği gibi, öğrencinin kendi seçtiği ve önceden anlaştığı kişilerle de öğrenci asistanlığı anlaşması yapılabilir. Her iki durum için de süreçler aşağıda detaylandırılmıştır.\n(2) o Öğrencinin kendi seçtiği bir kişi ile çalışmak istemesi durumunda:\n(3) Engelsiz ODTÜ tarafından öğrenci ile görüşme yapılır ve iş tanımı hakkında konuşulur.\n(4) Öğrencinin, Personel Daire Başkanlığı tarafından belirlenen kısmi zamanlı öğrenci asistanlığı kriterlerine uyup uymadığı değerlendirilir.\n(5) Öğrenci ve öğrenci asistanı arasında not tutucu taahhütnamesi imzalanır.\n(6) o Not tutucunun Engelsiz ODTÜ Birimi tarafından bulunacağı durumlarda:\n(7) Öğrenci hangi dersler için not tutucu istediğini ve notlarını nasıl bir formatta almak istediğini birime bildirir.\n(8) Öğrenci eğer kimliğinin gizli kalmasını istiyorsa not tutucu ile tanışmak zorunda değildir. Bu durumda tutulan notlar birime ulaştırıldığında notları birimden teslim alabilir.\n(9) Engelsiz ODTÜ Birimi tarafından üç farklı şekilde ilan verilebilir. Hangi yöntem ile duyuru yapılacağına öğrenci ile birlikte karar verilmektedir. Hazırlanan duyuru metinlerinde hiçbir şekilde öğrencinin kimliğini belirleyici bilgiler bulunmamaktadır.\n(10) Afiş ile duyuru yapılması durumunda; A4 büyüklüğündeki kâğıtlara duyuru metni basılarak ilgili fakültelerin panosunu veya öğrenciler tarafından sık kullanılan kütüphane, yemekhane gibi binaların panolarına ilan asılır.\n(11) Bölümlere e-posta ile duyuru yapılması durumunda; bölüm sekreterlikleri ile iletişime geçilerek Engelsiz ODTÜ tarafından hazırlanan duyurunun bölümdeki tüm öğrencilere veya belirli dersi alan öğrencilere duyurulması sağlanır.\n(12) İnternetteki öğrenci platformlarına (100.yıl evleri) duyuru yapılması durumunda; Engelsiz ODTÜ Birimi tarafından hazırlanan duyuru metni sayfada paylaşılır.\n(13) Birime başvuran adaylar birim tarafından ön görüşme yapılarak değerlendirilir. Uygun olduğu düşünülen adaylar arasından öğrencinin görüşü de alınarak ortak görüşme tarihi ayarlanır.\n(14) Öğrenci asistanı adayı ve öğrenci ile birlikte yapılan ortak görüşmede, öğrenci destek alacağı konuların kapsamını ve beklentilerini paylaşır.\n(15) Deneme çalışmasından sonra beraber çalışmaya devam etmeye karar verilirse not tutucu taahhütnamesi imzalanır.\n(16) Deneme çalışması sonrasında beraber çalışma kararı alınmazsa, listedeki diğer öğrenci asistanları ile görüşme ayarlanır veya tekrar duyuru yapılarak süreç baştan başlar.\n(17) Çalışma saatlerindeki herhangi bir değişikliği birime bildirmekten öğrenci ve öğrenci asistanı sorumludur.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Not tutucu Engelsiz ODTÜ Birimi tarafından bulunabileceği gibi, öğrencinin kendi seçtiği ve önceden anlaştığı kişilerle de öğrenci asistanlığı anlaşması yapılabilir. Her iki durum için de süreçler aşağıda detaylandırılmıştır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "o Öğrencinin kendi seçtiği bir kişi ile çalışmak istemesi durumunda:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Engelsiz ODTÜ tarafından öğrenci ile görüşme yapılır ve iş tanımı hakkında konuşulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Öğrencinin, Personel Daire Başkanlığı tarafından belirlenen kısmi zamanlı öğrenci asistanlığı kriterlerine uyup uymadığı değerlendirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Öğrenci ve öğrenci asistanı arasında not tutucu taahhütnamesi imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "o Not tutucunun Engelsiz ODTÜ Birimi tarafından bulunacağı durumlarda:",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Öğrenci hangi dersler için not tutucu istediğini ve notlarını nasıl bir formatta almak istediğini birime bildirir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Öğrenci eğer kimliğinin gizli kalmasını istiyorsa not tutucu ile tanışmak zorunda değildir. Bu durumda tutulan notlar birime ulaştırıldığında notları birimden teslim alabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Engelsiz ODTÜ Birimi tarafından üç farklı şekilde ilan verilebilir. Hangi yöntem ile duyuru yapılacağına öğrenci ile birlikte karar verilmektedir. Hazırlanan duyuru metinlerinde hiçbir şekilde öğrencinin kimliğini belirleyici bilgiler bulunmamaktadır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Afiş ile duyuru yapılması durumunda; A4 büyüklüğündeki kâğıtlara duyuru metni basılarak ilgili fakültelerin panosunu veya öğrenciler tarafından sık kullanılan kütüphane, yemekhane gibi binaların panolarına ilan asılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Bölümlere e-posta ile duyuru yapılması durumunda; bölüm sekreterlikleri ile iletişime geçilerek Engelsiz ODTÜ tarafından hazırlanan duyurunun bölümdeki tüm öğrencilere veya belirli dersi alan öğrencilere duyurulması sağlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "İnternetteki öğrenci platformlarına (100.yıl evleri) duyuru yapılması durumunda; Engelsiz ODTÜ Birimi tarafından hazırlanan duyuru metni sayfada paylaşılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Birime başvuran adaylar birim tarafından ön görüşme yapılarak değerlendirilir. Uygun olduğu düşünülen adaylar arasından öğrencinin görüşü de alınarak ortak görüşme tarihi ayarlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Öğrenci asistanı adayı ve öğrenci ile birlikte yapılan ortak görüşmede, öğrenci destek alacağı konuların kapsamını ve beklentilerini paylaşır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Deneme çalışmasından sonra beraber çalışmaya devam etmeye karar verilirse not tutucu taahhütnamesi imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Deneme çalışması sonrasında beraber çalışma kararı alınmazsa, listedeki diğer öğrenci asistanları ile görüşme ayarlanır veya tekrar duyuru yapılarak süreç baştan başlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "Çalışma saatlerindeki herhangi bir değişikliği birime bildirmekten öğrenci ve öğrenci asistanı sorumludur.",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

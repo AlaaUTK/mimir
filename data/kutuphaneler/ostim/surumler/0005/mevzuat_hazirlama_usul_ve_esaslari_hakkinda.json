@@ -1,0 +1,1059 @@
+{
+ "mevzuat_id": "mevzuat:mevzuat_hazirlama_usul_ve_esaslari_hakkinda",
+ "ad": "Mevzuat Hazırlama Usul ve Esasları Hakkında Yönetmelik",
+ "kisa_ad": "Mevzuat Hazırlama Usul ve Esasları Yönetmeliği",
+ "madde_prefix": "mevzuat_hazirlama_usul_ve_esaslari_hakkinda",
+ "norm_turu": "Yönetmelik",
+ "norm_seviyesi": 3,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "Mevzuat Hazırlama Usul ve Esasları Yönetmeliği.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç ve kapsam",
+   "tam_metin": "(1) Bu Yönetmeliğin amacı; mevzuat taslaklarının hazırlanmasına ilişkin usul ve esasları belirlemektir.\n(2) Bu Yönetmelik; Cumhurbaşkanlığı, bakanlıklar, bağlı, ilgili, ilişkili kurum ve kuruluşlar ile diğer kamu kurum ve kuruluşları tarafından hazırlanan mevzuat taslaklarını kapsar.\n(3) Milletvekilleri tarafından Türkiye Büyük Millet Meclisi Başkanlığına sunulan kanun teklifleri bu Yönetmeliğin kapsamı dışındadır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin amacı; mevzuat taslaklarının hazırlanmasına ilişkin usul ve esasları belirlemektir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Yönetmelik; Cumhurbaşkanlığı, bakanlıklar, bağlı, ilgili, ilişkili kurum ve kuruluşlar ile diğer kamu kurum ve kuruluşları tarafından hazırlanan mevzuat taslaklarını kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Milletvekilleri tarafından Türkiye Büyük Millet Meclisi Başkanlığına sunulan kanun teklifleri bu Yönetmeliğin kapsamı dışındadır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Dayanak",
+   "tam_metin": "(1) Bu Yönetmelik, 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 7 nci ve 537 nci maddelerine dayanılarak hazırlanmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik, 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 7 nci ve 537 nci maddelerine dayanılarak hazırlanmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m3",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Yönetmelikte geçen;\na) Çerçeve madde: Çerçeve taslakların maddelerini,\nb) Çerçeve taslak: Mevzuata madde veya hüküm eklenmesini, mevzuatın bazı madde veya hükümlerinin değiştirilmesini veya yürürlükten kaldırılmasını öngören metinleri,\nc) Düzenleyici etki analizi: Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarının bütçeye, mevzuata, sosyal, ekonomik ve ticari hayata, çevreye ve ilgili kesimlere etkilerini göstermek üzere hazırlanan ön değerlendirmeyi,\nç) Mevzuat: Kanun, Cumhurbaşkanlığı kararnamesi, Cumhurbaşkanı kararı, yönetmelik ve diğer düzenleyici işlemleri,\nd) Müstakil taslak: Başlı başına belirli bir alanı düzenleyen ve ilk defa yürürlüğe konulacak mevzuat metinlerini,\ne) Taslak: Çerçeve ve müstakil taslakları,\nf) Teklif yazısı: Hazırlanan mevzuat taslakları hakkında Cumhurbaşkanlığına sunulan talep yazılarını, ifade eder.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte geçen;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Çerçeve madde: Çerçeve taslakların maddelerini,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Çerçeve taslak: Mevzuata madde veya hüküm eklenmesini, mevzuatın bazı madde veya hükümlerinin değiştirilmesini veya yürürlükten kaldırılmasını öngören metinleri,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Düzenleyici etki analizi: Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarının bütçeye, mevzuata, sosyal, ekonomik ve ticari hayata, çevreye ve ilgili kesimlere etkilerini göstermek üzere hazırlanan ön değerlendirmeyi,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Mevzuat: Kanun, Cumhurbaşkanlığı kararnamesi, Cumhurbaşkanı kararı, yönetmelik ve diğer düzenleyici işlemleri,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Müstakil taslak: Başlı başına belirli bir alanı düzenleyen ve ilk defa yürürlüğe konulacak mevzuat metinlerini,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Taslak: Çerçeve ve müstakil taslakları,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Teklif yazısı: Hazırlanan mevzuat taslakları hakkında Cumhurbaşkanlığına sunulan talep yazılarını, ifade eder."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m4",
+   "bolum": "BİRİNCİ BÖLÜM - Başlangıç Hükümleri",
+   "madde_no": "Madde 4",
+   "madde_basligi": "Taslak hazırlamada uyulacak ilkeler",
+   "tam_metin": "(1) Taslaklar hazırlanırken aşağıdaki ilkelere uyulur:\na) Taslaklar üst hukuk normlarına aykırı olamaz.\nb) Taslaklar düzenleme amacına uygun olarak hazırlanır.\nc) Taslaklar hazırlanırken yargı kararları, ülkemizin taraf olduğu milletlerarası andlaşmalar, ülkemizin üyesi veya aday üyesi olduğu uluslararası kuruluşlar tarafından yapılan düzenlemeler, Cumhurbaşkanlığı programı ile kalkınma plan ve programları göz önünde bulundurulur.\nç) Taslaklar hazırlanırken düzenlenen alanlara ilişkin mevzuatın tamamı gözden geçirilerek, gerekiyorsa mevcut hükümlerde gerekli değişiklikler yapılır veya anılan hükümlerden ihtiyaç duyulanlar taslağa alınarak ihtiyaç duyulmayan hükümler yürürlükten kaldırılır.\nd) Çerçeve taslaklarda, ilgili mevzuata işlenemeyecek ve onun dışında kalarak tek metin olma özelliğini bozacak hükümlere yer verilmemesi esastır.\ne) Taslakların kapsam maddesi, herhangi bir tereddüde yol açmayacak açıklıkta düzenlenir ve amaç maddesinin tekrarı biçiminde yazılmaz. Taslağın kapsamı konusunda herhangi bir tereddüt bulunmuyorsa taslakta ayrıca kapsam hükmüne yer verilmez.\nf) Taslakların madde metinleri kısa ve anlaşılır biçimde düzenlenir, zorunluluk bulunmadıkça ayraç içinde açıklayıcı hükümlere yer verilmez.\ng) Taslakların birden fazla kamu kurum ve kuruluşunun görev alanına ilişkin hükümler içermesi hâlinde mutabakatla hazırlanması esastır.\nğ) Taslakların hazırlanmasında istişare ve katılımcılığa önem verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taslaklar hazırlanırken aşağıdaki ilkelere uyulur:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Taslaklar üst hukuk normlarına aykırı olamaz."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Taslaklar düzenleme amacına uygun olarak hazırlanır."
+      },
+      {
+       "bent_no": "c",
+       "metin": "Taslaklar hazırlanırken yargı kararları, ülkemizin taraf olduğu milletlerarası andlaşmalar, ülkemizin üyesi veya aday üyesi olduğu uluslararası kuruluşlar tarafından yapılan düzenlemeler, Cumhurbaşkanlığı programı ile kalkınma plan ve programları göz önünde bulundurulur."
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Taslaklar hazırlanırken düzenlenen alanlara ilişkin mevzuatın tamamı gözden geçirilerek, gerekiyorsa mevcut hükümlerde gerekli değişiklikler yapılır veya anılan hükümlerden ihtiyaç duyulanlar taslağa alınarak ihtiyaç duyulmayan hükümler yürürlükten kaldırılır."
+      },
+      {
+       "bent_no": "d",
+       "metin": "Çerçeve taslaklarda, ilgili mevzuata işlenemeyecek ve onun dışında kalarak tek metin olma özelliğini bozacak hükümlere yer verilmemesi esastır."
+      },
+      {
+       "bent_no": "e",
+       "metin": "Taslakların kapsam maddesi, herhangi bir tereddüde yol açmayacak açıklıkta düzenlenir ve amaç maddesinin tekrarı biçiminde yazılmaz. Taslağın kapsamı konusunda herhangi bir tereddüt bulunmuyorsa taslakta ayrıca kapsam hükmüne yer verilmez."
+      },
+      {
+       "bent_no": "f",
+       "metin": "Taslakların madde metinleri kısa ve anlaşılır biçimde düzenlenir, zorunluluk bulunmadıkça ayraç içinde açıklayıcı hükümlere yer verilmez."
+      },
+      {
+       "bent_no": "g",
+       "metin": "Taslakların birden fazla kamu kurum ve kuruluşunun görev alanına ilişkin hükümler içermesi hâlinde mutabakatla hazırlanması esastır."
+      },
+      {
+       "bent_no": "ğ",
+       "metin": "Taslakların hazırlanmasında istişare ve katılımcılığa önem verilir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m5",
+   "bolum": "İKİNCİ BÖLÜM - Taslakların Hazırlanması ve Cumhurbaşkanlığına Gönderilmesi",
+   "madde_no": "Madde 5",
+   "madde_basligi": "Taslakları hazırlayacak birimler",
+   "tam_metin": "(1) Taslaklar, konuyla ilgili kurum ve kuruluşların görevli birimleri tarafından hazırlanır. Hukuk birimleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk birimlerinin görüşü alınır. Hukuk birimleri, taslakları bu Yönetmeliğe uygunluk bakımından da inceler.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taslaklar, konuyla ilgili kurum ve kuruluşların görevli birimleri tarafından hazırlanır. Hukuk birimleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk birimlerinin görüşü alınır. Hukuk birimleri, taslakları bu Yönetmeliğe uygunluk bakımından da inceler.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m6",
+   "bolum": "İKİNCİ BÖLÜM - Taslakların Hazırlanması ve Cumhurbaşkanlığına Gönderilmesi",
+   "madde_no": "Madde 6",
+   "madde_basligi": "Görüş alma",
+   "tam_metin": "(1) Cumhurbaşkanlığına sunulmadan önce taslaklar hakkında kanun veya Cumhurbaşkanlığı kararnameleri gereğince görüş alınması zorunlu olan kurumların ve ilgili bakanlıklar ile kamu kurum ve kuruluşlarının görüşleri alınır. Görüş isteme yazısına, taslak metin, karşılaştırma cetveli, genel gerekçe ile varsa madde gerekçeleri, düzenleyici etki analizi ve bütçe etki formu eklenir. Bu çerçevede ilgili bakanlıklar ile kamu kurum ve kuruluşlarının yanı sıra;\na) Ekonomik ve sosyal politikalar ve tedbirlerle ilgili taslaklar, kamu gelir ve giderlerini etkileyen taslaklar ile mali konuları düzenleyen taslaklar hakkında Hazine ve Maliye Bakanlığı ile Strateji ve Bütçe Başkanlığının,\nb) Genel yönetim kapsamındaki kamu idarelerince Sayıştayın denetim alanına giren mali konularda düzenlenecek yönetmelik ve yönetmelik niteliğindeki düzenleyici işlem taslakları hakkında Sayıştay Başkanlığının,\nc) Avrupa Birliği müktesebatına uyum çerçevesinde hazırlanan taslaklar hakkında Avrupa Birliği Başkanlığının, görüşlerinin alınması zorunludur.\n(2) Bakanlıklar ile bunlara bağlı ve ilgili kurum ve kuruluşlar tarafından gönderilecek görüş isteme yazısı, taslağın mahiyeti ve aciliyet durumu değerlendirilerek bakan veya ilgili bakan yardımcısı tarafından, düzenleyici ve denetleyici kurumlar ile diğer kurum ve kuruluşlarda ise en üst yönetici tarafından imzalanır.\n(3) Sayıştay Başkanlığı, Adalet Bakanlığı, Hazine ve Maliye Bakanlığı ile Strateji ve Bütçe Başkanlığından görüş alınması gereken hâllerde diğer kurum ve kuruluşlardan alınacak görüşlerin tamamlanması ve değerlendirilmiş olması zorunludur.\n(4) Taslaklar hakkında konuyla ilgili mahallî idareler, üniversiteler, sendikalar, kamu kurumu niteliğindeki meslek kuruluşları ile sivil toplum kuruluşlarının, iş ve yatırım ortamına ilişkin taslaklar hakkında ise ayrıca özel sektör paydaşlarının görüşlerinden de faydalanılır.\n(5) Kamuoyunu ilgilendiren taslaklar, Cumhurbaşkanlığına iletilmeden önce teklif sahibi bakanlıklar ile kamu kurum ve kuruluşları tarafından internet, basın veya yayın aracılığıyla kamuoyunun bilgisine sunulabilir. Bu suretle taslak hakkında toplanan görüşler değerlendirildikten sonra teklifte bulunulur.\n(6) Cumhurbaşkanlığı taslaklara ilişkin doğrudan görüş alabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Cumhurbaşkanlığına sunulmadan önce taslaklar hakkında kanun veya Cumhurbaşkanlığı kararnameleri gereğince görüş alınması zorunlu olan kurumların ve ilgili bakanlıklar ile kamu kurum ve kuruluşlarının görüşleri alınır. Görüş isteme yazısına, taslak metin, karşılaştırma cetveli, genel gerekçe ile varsa madde gerekçeleri, düzenleyici etki analizi ve bütçe etki formu eklenir. Bu çerçevede ilgili bakanlıklar ile kamu kurum ve kuruluşlarının yanı sıra;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Ekonomik ve sosyal politikalar ve tedbirlerle ilgili taslaklar, kamu gelir ve giderlerini etkileyen taslaklar ile mali konuları düzenleyen taslaklar hakkında Hazine ve Maliye Bakanlığı ile Strateji ve Bütçe Başkanlığının,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Genel yönetim kapsamındaki kamu idarelerince Sayıştayın denetim alanına giren mali konularda düzenlenecek yönetmelik ve yönetmelik niteliğindeki düzenleyici işlem taslakları hakkında Sayıştay Başkanlığının,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Avrupa Birliği müktesebatına uyum çerçevesinde hazırlanan taslaklar hakkında Avrupa Birliği Başkanlığının, görüşlerinin alınması zorunludur."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bakanlıklar ile bunlara bağlı ve ilgili kurum ve kuruluşlar tarafından gönderilecek görüş isteme yazısı, taslağın mahiyeti ve aciliyet durumu değerlendirilerek bakan veya ilgili bakan yardımcısı tarafından, düzenleyici ve denetleyici kurumlar ile diğer kurum ve kuruluşlarda ise en üst yönetici tarafından imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Sayıştay Başkanlığı, Adalet Bakanlığı, Hazine ve Maliye Bakanlığı ile Strateji ve Bütçe Başkanlığından görüş alınması gereken hâllerde diğer kurum ve kuruluşlardan alınacak görüşlerin tamamlanması ve değerlendirilmiş olması zorunludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Taslaklar hakkında konuyla ilgili mahallî idareler, üniversiteler, sendikalar, kamu kurumu niteliğindeki meslek kuruluşları ile sivil toplum kuruluşlarının, iş ve yatırım ortamına ilişkin taslaklar hakkında ise ayrıca özel sektör paydaşlarının görüşlerinden de faydalanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Kamuoyunu ilgilendiren taslaklar, Cumhurbaşkanlığına iletilmeden önce teklif sahibi bakanlıklar ile kamu kurum ve kuruluşları tarafından internet, basın veya yayın aracılığıyla kamuoyunun bilgisine sunulabilir. Bu suretle taslak hakkında toplanan görüşler değerlendirildikten sonra teklifte bulunulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Cumhurbaşkanlığı taslaklara ilişkin doğrudan görüş alabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m7",
+   "bolum": "İKİNCİ BÖLÜM - Taslakların Hazırlanması ve Cumhurbaşkanlığına Gönderilmesi",
+   "madde_no": "Madde 7",
+   "madde_basligi": "Görüşlerin bildirilmesi",
+   "tam_metin": "(1) Bakanlıklar ile kamu kurum ve kuruluşları, taslaklara ilişkin görüşlerini en geç on beş gün içinde bildirir. Bu süre, Cumhurbaşkanlığı tarafından istenilen görüşlerde daha kısa olarak uygulanabilir. Bakanlıklar ile kamu kurum ve kuruluşları görüş vermek için ek süre isteyebilir. Bakanlıklar ile kamu kurum ve kuruluşları görüş bildirmekten kaçınamaz. Süresinde görüş verilmezse olumlu görüş verilmiş sayılır.\n(2) Kamu kurumu niteliğindeki meslek kuruluşları ile sivil toplum kuruluşları da taslaklara ilişkin görüşünü on beş gün içinde bildirir. Süresinde görüş verilmezse olumlu görüş verilmiş sayılır.\n(3) Bakanlıklar, kamu kurum ve kuruluşları, kamu kurumu niteliğindeki meslek kuruluşları ile sivil toplum kuruluşlarının taslakları kendi görevleri bakımından incelemeleri esastır. Ancak görüş bildirmeleri istenen kurum ve kuruluşlar hukukun genel ilkeleri, kamu yararı ve hizmet gerekleri yönünden genel değerlendirmelerini de bildirebilir.\n(4) Görüşler, EK-1’de yer alan form doldurulmak suretiyle düzenlenebilir formatta görüş isteyen kuruma gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bakanlıklar ile kamu kurum ve kuruluşları, taslaklara ilişkin görüşlerini en geç on beş gün içinde bildirir. Bu süre, Cumhurbaşkanlığı tarafından istenilen görüşlerde daha kısa olarak uygulanabilir. Bakanlıklar ile kamu kurum ve kuruluşları görüş vermek için ek süre isteyebilir. Bakanlıklar ile kamu kurum ve kuruluşları görüş bildirmekten kaçınamaz. Süresinde görüş verilmezse olumlu görüş verilmiş sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Kamu kurumu niteliğindeki meslek kuruluşları ile sivil toplum kuruluşları da taslaklara ilişkin görüşünü on beş gün içinde bildirir. Süresinde görüş verilmezse olumlu görüş verilmiş sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bakanlıklar, kamu kurum ve kuruluşları, kamu kurumu niteliğindeki meslek kuruluşları ile sivil toplum kuruluşlarının taslakları kendi görevleri bakımından incelemeleri esastır. Ancak görüş bildirmeleri istenen kurum ve kuruluşlar hukukun genel ilkeleri, kamu yararı ve hizmet gerekleri yönünden genel değerlendirmelerini de bildirebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Görüşler, EK-1’de yer alan form doldurulmak suretiyle düzenlenebilir formatta görüş isteyen kuruma gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m8",
+   "bolum": "İKİNCİ BÖLÜM - Taslakların Hazırlanması ve Cumhurbaşkanlığına Gönderilmesi",
+   "madde_no": "Madde 8",
+   "madde_basligi": "Taslakların Cumhurbaşkanlığına gönderilmesi",
+   "tam_metin": "(1) İlgili kurum ve kuruluşlardan alınması gereken görüşler tamamlandıktan sonra;\na) Görüşe gönderilen taslak,\nb) Taslağa ilişkin görüşler,\nc) Görüşlerin değerlendirildiği EK-2’de yer alan form,\nç) Taslağın mevcut düzenlemeyle karşılaştırılmasına ilişkin karşılaştırma cetveli,\nd) Görüşler dikkate alınarak düzenlenen nihai taslak ve genel gerekçe,\ne) Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarında madde gerekçeleri ile 26 ncı madde uyarınca hazırlanan düzenleyici etki analizi,\nf) Kamu gelirlerinin azalmasına veya kamu giderlerinin artmasına neden olacak ve kamu idarelerini yükümlülük altına sokacak taslaklar için 27 nci madde gereğince hazırlanan bütçe etki formu, güvenli elektronik imzalı teklif yazısı ekinde elektronik ortamda Cumhurbaşkanlığına gönderilir. Zorunlu hâller ve olağanüstü durumlarda teklif yazısının veya eklerinin fiziksel olarak gönderilmesi mümkündür, bu hâlde eklerin mühürlü veya paraflı olması gerekir.\n(2) Belirli bir tarihe kadar yürürlüğe konulması veya Türkiye Büyük Millet Meclisine sunulması gereken düzenlemelere ilişkin taslaklar, bu tarihten en az on beş gün önce Cumhurbaşkanlığına gönderilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "İlgili kurum ve kuruluşlardan alınması gereken görüşler tamamlandıktan sonra;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Görüşe gönderilen taslak,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Taslağa ilişkin görüşler,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Görüşlerin değerlendirildiği EK-2’de yer alan form,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Taslağın mevcut düzenlemeyle karşılaştırılmasına ilişkin karşılaştırma cetveli,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Görüşler dikkate alınarak düzenlenen nihai taslak ve genel gerekçe,"
+      },
+      {
+       "bent_no": "e",
+       "metin": "Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarında madde gerekçeleri ile 26 ncı madde uyarınca hazırlanan düzenleyici etki analizi,"
+      },
+      {
+       "bent_no": "f",
+       "metin": "Kamu gelirlerinin azalmasına veya kamu giderlerinin artmasına neden olacak ve kamu idarelerini yükümlülük altına sokacak taslaklar için 27 nci madde gereğince hazırlanan bütçe etki formu, güvenli elektronik imzalı teklif yazısı ekinde elektronik ortamda Cumhurbaşkanlığına gönderilir. Zorunlu hâller ve olağanüstü durumlarda teklif yazısının veya eklerinin fiziksel olarak gönderilmesi mümkündür, bu hâlde eklerin mühürlü veya paraflı olması gerekir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Belirli bir tarihe kadar yürürlüğe konulması veya Türkiye Büyük Millet Meclisine sunulması gereken düzenlemelere ilişkin taslaklar, bu tarihten en az on beş gün önce Cumhurbaşkanlığına gönderilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m9",
+   "bolum": "İKİNCİ BÖLÜM - Taslakların Hazırlanması ve Cumhurbaşkanlığına Gönderilmesi",
+   "madde_no": "Madde 9",
+   "madde_basligi": "Teklif yazıları",
+   "tam_metin": "(1) Bakanlıklarca hazırlanarak Cumhurbaşkanlığına gönderilecek taslaklara ilişkin teklif yazıları, münhasıran bakan tarafından imzalanır. Birden fazla bakanlık tarafından yürütülecek mevzuatın taslaklarına ilişkin teklif yazılarına ilgili bakanların onayının bulunduğunu gösteren belge de eklenir.\n(2) Bağlı, ilgili ve ilişkili kurum ve kuruluşlarca Cumhurbaşkanlığına gönderilecek taslaklara ilişkin teklif yazıları bağlı, ilgili ve ilişkili olunan bakan tarafından imzalanır. Ancak ilgili kanun veya Cumhurbaşkanlığı kararnamesinin öngördüğü hâllerle sınırlı olmak üzere, Cumhurbaşkanı kararıyla yürürlüğe konulanlar dışındaki yönetmelikler ile diğer düzenleyici işlemlere ilişkin teklifler, ilgili veya ilişkili bulundukları bakanlığa da bilgi verilmesi kaydıyla düzenleyici ve denetleyici kurum başkanı tarafından imzalanır.\n(3) Birinci ve ikinci fıkra kapsamı dışında kalan kamu kurum ve kuruluşları ile Cumhurbaşkanlığına bağlı, ilgili ve ilişkili kurum ve kuruluşlardan gönderilecek teklif yazıları, bu kurum ve kuruluşların üst yöneticileri tarafından imzalanır. Cumhurbaşkanlığına bağlı, ilgili veya ilişkili kurumlara, ilgilendirilen kurum ve kuruluşlardan gönderilecek teklif yazıları ise ilgilendirildikleri kurum ve kuruluşun üst yöneticisi tarafından imzalanır.\n(4) Teklif yazısı ekinde yer alan nihai taslak, genel gerekçe, madde gerekçeleri, görüş değerlendirme formu ve karşılaştırma cetvelinin düzenlenebilir formatta olması gerekir. Gizlilik dereceli belgelerin gönderilmesi ve alınması ile ilgili mevzuat hükümleri saklıdır.\n(5) Yukarıdaki fıkralar ile 8 inci madde hükümlerine uyulmadan Cumhurbaşkanlığına gönderilen teklif yazıları işleme konulmayarak iade edilir veya söz konusu noksanlıkların belli bir süre içerisinde giderilmesi ilgili bakanlık veya kurumdan istenir. Verilen süre içinde noksanlıkların tamamlanmaması hâlinde teklif yazısı iade edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bakanlıklarca hazırlanarak Cumhurbaşkanlığına gönderilecek taslaklara ilişkin teklif yazıları, münhasıran bakan tarafından imzalanır. Birden fazla bakanlık tarafından yürütülecek mevzuatın taslaklarına ilişkin teklif yazılarına ilgili bakanların onayının bulunduğunu gösteren belge de eklenir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bağlı, ilgili ve ilişkili kurum ve kuruluşlarca Cumhurbaşkanlığına gönderilecek taslaklara ilişkin teklif yazıları bağlı, ilgili ve ilişkili olunan bakan tarafından imzalanır. Ancak ilgili kanun veya Cumhurbaşkanlığı kararnamesinin öngördüğü hâllerle sınırlı olmak üzere, Cumhurbaşkanı kararıyla yürürlüğe konulanlar dışındaki yönetmelikler ile diğer düzenleyici işlemlere ilişkin teklifler, ilgili veya ilişkili bulundukları bakanlığa da bilgi verilmesi kaydıyla düzenleyici ve denetleyici kurum başkanı tarafından imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Birinci ve ikinci fıkra kapsamı dışında kalan kamu kurum ve kuruluşları ile Cumhurbaşkanlığına bağlı, ilgili ve ilişkili kurum ve kuruluşlardan gönderilecek teklif yazıları, bu kurum ve kuruluşların üst yöneticileri tarafından imzalanır. Cumhurbaşkanlığına bağlı, ilgili veya ilişkili kurumlara, ilgilendirilen kurum ve kuruluşlardan gönderilecek teklif yazıları ise ilgilendirildikleri kurum ve kuruluşun üst yöneticisi tarafından imzalanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Teklif yazısı ekinde yer alan nihai taslak, genel gerekçe, madde gerekçeleri, görüş değerlendirme formu ve karşılaştırma cetvelinin düzenlenebilir formatta olması gerekir. Gizlilik dereceli belgelerin gönderilmesi ve alınması ile ilgili mevzuat hükümleri saklıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Yukarıdaki fıkralar ile 8 inci madde hükümlerine uyulmadan Cumhurbaşkanlığına gönderilen teklif yazıları işleme konulmayarak iade edilir veya söz konusu noksanlıkların belli bir süre içerisinde giderilmesi ilgili bakanlık veya kurumdan istenir. Verilen süre içinde noksanlıkların tamamlanmaması hâlinde teklif yazısı iade edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m10",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 10",
+   "madde_basligi": "Taslakların şekli ve ekleri",
+   "tam_metin": "(1) Taslaklarda taslak adı ve genel gerekçe bulunması zorunludur. Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarında ayrıca madde gerekçeleri ve 26 ncı madde gereğince yürürlüğe konulacak usul ve esaslara göre hazırlanan düzenleyici etki analizi ile kamu gelirlerinin azalmasına veya kamu giderlerinin artmasına neden olacak ve kamu idarelerini yükümlülük altına sokacak taslaklar için 27 nci madde gereğince hazırlanan bütçe etki formu bulunur. Genelge taslaklarında ad ve genel gerekçe bulunması zorunlu değildir.\n(2) Taslaklar, maddeler hâlinde yazılır. Ancak tebliğ ve genelge taslaklarının maddeler hâlinde yazılmasının mümkün olmadığı hâllerde gerekli bölümlendirmeler yapılır. Yürütme maddesinden sonra varsa taslağın eklerine yer verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taslaklarda taslak adı ve genel gerekçe bulunması zorunludur. Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarında ayrıca madde gerekçeleri ve 26 ncı madde gereğince yürürlüğe konulacak usul ve esaslara göre hazırlanan düzenleyici etki analizi ile kamu gelirlerinin azalmasına veya kamu giderlerinin artmasına neden olacak ve kamu idarelerini yükümlülük altına sokacak taslaklar için 27 nci madde gereğince hazırlanan bütçe etki formu bulunur. Genelge taslaklarında ad ve genel gerekçe bulunması zorunlu değildir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Taslaklar, maddeler hâlinde yazılır. Ancak tebliğ ve genelge taslaklarının maddeler hâlinde yazılmasının mümkün olmadığı hâllerde gerekli bölümlendirmeler yapılır. Yürütme maddesinden sonra varsa taslağın eklerine yer verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m11",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 11",
+   "madde_basligi": "Taslakların adı",
+   "tam_metin": "(1) Taslakların adı kalın, büyük harflerle yazılır ve altı çizilmez.\n(2) Çerçeve taslaklarda mevzuatın adına, taslağın adında yer verilir. Çerçeve taslağın birden fazla kanun, Cumhurbaşkanlığı kararnamesi veya Cumhurbaşkanı kararında değişiklik öngörmesi durumunda taslağa, yapılan değişikliklerin amacını da ortaya koyacak nitelikte bir ad verilmesi esastır.\n(3) Çerçeve taslakların adında, mevzuat maddelerinin değiştirilmesi veya mevzuata madde eklenmesine ilişkin ifadeler yerine, mevzuatın değiştirilmesine ilişkin ifadeler kullanılır.\n(4) Kanun ve Cumhurbaşkanlığı kararnamelerinde yer alan özel hükümler saklı kalmak üzere, Resmî Gazete’de yayımlanacak yönetmelik dışındaki düzenleyici işlemler sadece karar, tebliğ ve genelge olarak isimlendirilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taslakların adı kalın, büyük harflerle yazılır ve altı çizilmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Çerçeve taslaklarda mevzuatın adına, taslağın adında yer verilir. Çerçeve taslağın birden fazla kanun, Cumhurbaşkanlığı kararnamesi veya Cumhurbaşkanı kararında değişiklik öngörmesi durumunda taslağa, yapılan değişikliklerin amacını da ortaya koyacak nitelikte bir ad verilmesi esastır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Çerçeve taslakların adında, mevzuat maddelerinin değiştirilmesi veya mevzuata madde eklenmesine ilişkin ifadeler yerine, mevzuatın değiştirilmesine ilişkin ifadeler kullanılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Kanun ve Cumhurbaşkanlığı kararnamelerinde yer alan özel hükümler saklı kalmak üzere, Resmî Gazete’de yayımlanacak yönetmelik dışındaki düzenleyici işlemler sadece karar, tebliğ ve genelge olarak isimlendirilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m12",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 12",
+   "madde_basligi": "Kısım ve bölümler",
+   "tam_metin": "(1) Müstakil taslaklar kısımlara, kısımlar da bölümlere ayrılabilir. Kapsamı geniş olan taslaklar kitaplara da ayrılabilir.\n(2) Her kitap, kısım ve bölüm için ayrı ayrı başlık konulur. Kitap, kısım ve bölüm ifadeleri kalın ve büyük harfle, başlıklar kalın ve başlıktaki kelimelerin ilk harfi büyük yazılır. Başlıkların altı çizilmez.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müstakil taslaklar kısımlara, kısımlar da bölümlere ayrılabilir. Kapsamı geniş olan taslaklar kitaplara da ayrılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Her kitap, kısım ve bölüm için ayrı ayrı başlık konulur. Kitap, kısım ve bölüm ifadeleri kalın ve büyük harfle, başlıklar kalın ve başlıktaki kelimelerin ilk harfi büyük yazılır. Başlıkların altı çizilmez.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m13",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 13",
+   "madde_basligi": "Maddeler",
+   "tam_metin": "(1) Maddeler sırasıyla fıkralar, bentler ve alt bentlerden oluşur.\n(2) Fıkralar numarayla, bentler harfle, alt bentler numarayla belirlenir. Bentlerin sıralanmasında Türk alfabesinde yer alan tüm harfler kullanılır. Çerçeve maddelerde fıkralar numaralandırılmaz. Fıkraların numarası ayraçla, bentler ve alt bentlerin harf ve numaraları yarım ayraçla kapatılır; “z” harfinden sonra alfabetik sıralama “aa, bb, cc, çç, … zz, aaa, bbb, …” şeklinde yapılır.\n(3) Maddeler ve çerçeve maddelerin “MADDE” ibareleri kalın, tüm harfleri büyük yazılır, numaralandırılır ve numaradan sonra bitişik olarak kısa çizgi işareti konulur; ayrıca nokta konulmaz. Maddelerin ve çerçeve maddelerin altı çizilmez. Değiştirilen veya eklenen maddeler ile varsa bunların başlıkları kalın yazılmaz, ancak “MADDE” ibareleri yine büyük harfle yazılır.\n(4) Tanımlar maddesinde tanımlar alfabetik sıralamaya göre bent veya alt bentlerle gösterilir. Tanımlar maddesine sonradan eklenecek tanımlar son bent veya alt bent olarak eklenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Maddeler sırasıyla fıkralar, bentler ve alt bentlerden oluşur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fıkralar numarayla, bentler harfle, alt bentler numarayla belirlenir. Bentlerin sıralanmasında Türk alfabesinde yer alan tüm harfler kullanılır. Çerçeve maddelerde fıkralar numaralandırılmaz. Fıkraların numarası ayraçla, bentler ve alt bentlerin harf ve numaraları yarım ayraçla kapatılır; “z” harfinden sonra alfabetik sıralama “aa, bb, cc, çç, … zz, aaa, bbb, …” şeklinde yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Maddeler ve çerçeve maddelerin “MADDE” ibareleri kalın, tüm harfleri büyük yazılır, numaralandırılır ve numaradan sonra bitişik olarak kısa çizgi işareti konulur; ayrıca nokta konulmaz. Maddelerin ve çerçeve maddelerin altı çizilmez. Değiştirilen veya eklenen maddeler ile varsa bunların başlıkları kalın yazılmaz, ancak “MADDE” ibareleri yine büyük harfle yazılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Tanımlar maddesinde tanımlar alfabetik sıralamaya göre bent veya alt bentlerle gösterilir. Tanımlar maddesine sonradan eklenecek tanımlar son bent veya alt bent olarak eklenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m14",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 14",
+   "madde_basligi": "Madde başlıkları",
+   "tam_metin": "(1) Madde, ek madde ve geçici maddelere içeriğine uygun başlıklar konulur. Çerçeve maddelere başlık konulmaz.\n(2) Madde hükmünün değiştirilmesi maddenin başlığı ile içeriği arasındaki uyumu bozacak ise madde başlığı da içeriğe uygun şekilde değiştirilir.\n(3) Madde başlıkları kalın yazılır ve altı çizilmez. Özel isimler hariç madde başlığının sadece birinci kelimesinin ilk harfi büyük yazılır. Madde başlıklarının sonuna noktalama işareti konulmaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Madde, ek madde ve geçici maddelere içeriğine uygun başlıklar konulur. Çerçeve maddelere başlık konulmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Madde hükmünün değiştirilmesi maddenin başlığı ile içeriği arasındaki uyumu bozacak ise madde başlığı da içeriğe uygun şekilde değiştirilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Madde başlıkları kalın yazılır ve altı çizilmez. Özel isimler hariç madde başlığının sadece birinci kelimesinin ilk harfi büyük yazılır. Madde başlıklarının sonuna noktalama işareti konulmaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m15",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 15",
+   "madde_basligi": "Maddelerin sıralanması",
+   "tam_metin": "(1) Müstakil taslaklarda düzenlemenin niteliğine ve ihtiyaca göre sırasıyla amaç, kapsam, dayanak, tanımlar, teşkilat, organlar, nitelikler, görev, yetki ve sorumluluklar, cezaî hükümler, düzenleyici işlemlere ilişkin hüküm, değiştirilen ve yürürlükten kaldırılan hükümler, geçici hükümler ile yürürlük ve yürütme maddeleri ve varsa düzenlemenin ekleri yer alır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Müstakil taslaklarda düzenlemenin niteliğine ve ihtiyaca göre sırasıyla amaç, kapsam, dayanak, tanımlar, teşkilat, organlar, nitelikler, görev, yetki ve sorumluluklar, cezaî hükümler, düzenleyici işlemlere ilişkin hüküm, değiştirilen ve yürürlükten kaldırılan hükümler, geçici hükümler ile yürürlük ve yürütme maddeleri ve varsa düzenlemenin ekleri yer alır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m16",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 16",
+   "madde_basligi": "Ek ve geçici maddeler",
+   "tam_metin": "(1) Mevzuatta yapılacak yeni düzenlemenin, mevcut maddelerden birine eklenememesi ve mevcut maddelerin sıralamasına uygun düşmemesi durumunda ek madde uygulamasına gidilir. Ek madde, yürürlük maddesinden ve varsa geçici maddelerden önce yer alır.\n(2) Taslaklarda mükerrer maddelere yer verilmez, yürürlükteki metinlere ek madde eklenmesi yoluna gidilir. Eklenecek yeni maddenin düzenlemenin belirli bir bölümünde yer alması gerekiyorsa, madde ilgili bölümde “MADDE .../A-” şeklinde numaralandırılır.\n(3) Yeni mevzuat metni ile getirilen düzenleme uygulanmaya başlayıncaya veya yürürlüğe girinceye kadar geçecek süre içinde yapılacak işlem ve düzenlemeler ya da uyulacak ilke ve kurallar ile daha önceki düzenlemelerden doğan hakların korunmasına ilişkin hususlar ve benzeri geçiş hükümleri geçici maddelerle düzenlenir. Geçici maddeler de ayrıca numaralandırılır.\n(4) İlave edilecek ek maddeler veya geçici maddeler, düzenlemenin esas yapısındaki sisteme uygun biçimde düzenlenir. Ek madde ve geçici maddelere mevcut ek ve geçici madde numaralarını devam ettirecek şekilde numara verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Mevzuatta yapılacak yeni düzenlemenin, mevcut maddelerden birine eklenememesi ve mevcut maddelerin sıralamasına uygun düşmemesi durumunda ek madde uygulamasına gidilir. Ek madde, yürürlük maddesinden ve varsa geçici maddelerden önce yer alır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Taslaklarda mükerrer maddelere yer verilmez, yürürlükteki metinlere ek madde eklenmesi yoluna gidilir. Eklenecek yeni maddenin düzenlemenin belirli bir bölümünde yer alması gerekiyorsa, madde ilgili bölümde “MADDE .../A-” şeklinde numaralandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yeni mevzuat metni ile getirilen düzenleme uygulanmaya başlayıncaya veya yürürlüğe girinceye kadar geçecek süre içinde yapılacak işlem ve düzenlemeler ya da uyulacak ilke ve kurallar ile daha önceki düzenlemelerden doğan hakların korunmasına ilişkin hususlar ve benzeri geçiş hükümleri geçici maddelerle düzenlenir. Geçici maddeler de ayrıca numaralandırılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlave edilecek ek maddeler veya geçici maddeler, düzenlemenin esas yapısındaki sisteme uygun biçimde düzenlenir. Ek madde ve geçici maddelere mevcut ek ve geçici madde numaralarını devam ettirecek şekilde numara verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m17",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 17",
+   "madde_basligi": "Yürürlük maddesi",
+   "tam_metin": "(1) Yürürlük maddesinde düzenlemenin yürürlüğe gireceği tarih tereddüde yer vermeyecek şekilde belirtilir.\n(2) Ekonomik ve ticari alan ile yatırım ortamını etkileyen düzenlemelerde, mümkün olduğunca taslağın yayımlanma tarihi ile yürürlüğe giriş tarihi arasında makul bir süre bırakılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Yürürlük maddesinde düzenlemenin yürürlüğe gireceği tarih tereddüde yer vermeyecek şekilde belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Ekonomik ve ticari alan ile yatırım ortamını etkileyen düzenlemelerde, mümkün olduğunca taslağın yayımlanma tarihi ile yürürlüğe giriş tarihi arasında makul bir süre bırakılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m18",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 18",
+   "madde_basligi": "Birden fazla düzenleme ve maddede değişiklik",
+   "tam_metin": "(1) Konu itibarıyla aralarında bağlantı bulunması sebebiyle birden fazla kanun, Cumhurbaşkanlığı kararnamesi veya Cumhurbaşkanı kararında düzenleme yapılmasını gerektiren hâller dışında, bir çerçeve taslak ile birden fazla düzenlemenin hükümlerinde değişiklik yapılamaz. Yapılacak değişiklikler her düzenleme için ayrı ayrı çerçeve taslak ile yapılır.\n(2) Değiştirilmesi öngörülen maddelerin birden fazla olması durumunda bunlar tek bir çerçeve madde içinde değil, her biri ayrı çerçeve madde ile düzenlenir. Ancak çok sayıda maddede birbiriyle doğrudan bağlantılı kelimelerin veya ibarelerin kaldırılması, ilave edilmesi veya ikame edilmesi gibi zorunlu hâllerde bir çerçeve madde ile birden fazla maddede değişiklik yapılabilir.\n(3) Aynı maddeye birden fazla fıkra, bent veya alt bent eklenmesi ile aynı maddenin birden fazla fıkrasının, bendinin veya alt bendinin yürürlükten kaldırılması tek bir çerçeve madde ile yapılır.\n(4) Birden fazla mevzuatta değişiklik yapan çerçeve taslaklarda çerçeve maddeler, değişiklik yapılan mevzuatın kabul veya yayım tarihleri esas alınarak eski tarihliden yeniye doğru sıralanır. Ancak birbiriyle bağlantılı değişikliklerde sıralama, esas konunun yer aldığı mevzuata göre yapılabilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Konu itibarıyla aralarında bağlantı bulunması sebebiyle birden fazla kanun, Cumhurbaşkanlığı kararnamesi veya Cumhurbaşkanı kararında düzenleme yapılmasını gerektiren hâller dışında, bir çerçeve taslak ile birden fazla düzenlemenin hükümlerinde değişiklik yapılamaz. Yapılacak değişiklikler her düzenleme için ayrı ayrı çerçeve taslak ile yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Değiştirilmesi öngörülen maddelerin birden fazla olması durumunda bunlar tek bir çerçeve madde içinde değil, her biri ayrı çerçeve madde ile düzenlenir. Ancak çok sayıda maddede birbiriyle doğrudan bağlantılı kelimelerin veya ibarelerin kaldırılması, ilave edilmesi veya ikame edilmesi gibi zorunlu hâllerde bir çerçeve madde ile birden fazla maddede değişiklik yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Aynı maddeye birden fazla fıkra, bent veya alt bent eklenmesi ile aynı maddenin birden fazla fıkrasının, bendinin veya alt bendinin yürürlükten kaldırılması tek bir çerçeve madde ile yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Birden fazla mevzuatta değişiklik yapan çerçeve taslaklarda çerçeve maddeler, değişiklik yapılan mevzuatın kabul veya yayım tarihleri esas alınarak eski tarihliden yeniye doğru sıralanır. Ancak birbiriyle bağlantılı değişikliklerde sıralama, esas konunun yer aldığı mevzuata göre yapılabilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m19",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 19",
+   "madde_basligi": "Maddelerin değiştirilmesi",
+   "tam_metin": "(1) Maddelerin değiştirilmesi durumunda, değiştirilen madde metni, madde numarası ile birlikte yazılır. Madde başlığında değişiklik yapılmıyorsa başlık yazılmaz. Maddenin başlığı ile birlikte değiştirilmesi durumunda çerçeve maddede, maddenin başlığı ile birlikte değiştirildiği belirtilir.\n(2) Fıkra, bent ya da alt bentler değiştirilirken satırbaşından başlanır; fıkra, bent ve alt bendin harfi veya numarası yazılır. Değiştirilen madde, fıkra, bent, alt bent, paragraf ve cümleler tırnak içinde yazılır. Cümle değişiklikleri ve eklemelerinde satırbaşı yapılmaz. Ancak cümle maddenin veya bölümlerinin ilk cümlesi ise satırbaşı yapılır.\n(3) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün yeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği belirtilir.\n(4) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün yeniden düzenlenmesi hâlinde, yeni hükmün mülga ya da iptal edilen madde veya hükümle ilintili olması veya aynı alana ilişkin düzenleme öngörmesi gözetilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Maddelerin değiştirilmesi durumunda, değiştirilen madde metni, madde numarası ile birlikte yazılır. Madde başlığında değişiklik yapılmıyorsa başlık yazılmaz. Maddenin başlığı ile birlikte değiştirilmesi durumunda çerçeve maddede, maddenin başlığı ile birlikte değiştirildiği belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Fıkra, bent ya da alt bentler değiştirilirken satırbaşından başlanır; fıkra, bent ve alt bendin harfi veya numarası yazılır. Değiştirilen madde, fıkra, bent, alt bent, paragraf ve cümleler tırnak içinde yazılır. Cümle değişiklikleri ve eklemelerinde satırbaşı yapılmaz. Ancak cümle maddenin veya bölümlerinin ilk cümlesi ise satırbaşı yapılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün yeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün yeniden düzenlenmesi hâlinde, yeni hükmün mülga ya da iptal edilen madde veya hükümle ilintili olması veya aynı alana ilişkin düzenleme öngörmesi gözetilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m20",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 20",
+   "madde_basligi": "İbarelerde değişiklik",
+   "tam_metin": "(1) Çerçeve taslaklarda bazı kelimelerin veya ibarelerin kaldırılması, ilave edilmesi veya ikame edilmesi şeklinde değişiklik yapılması hâlinde sadece kelime veya ibarenin değiştirilmesi esastır. Ancak çok sayıda ibare değişikliğinin bir arada yapılması hâlinde ilgili cümle, paragraf, alt bent, bent, fıkra veya maddenin tümünün değiştirilmesi tercih edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Çerçeve taslaklarda bazı kelimelerin veya ibarelerin kaldırılması, ilave edilmesi veya ikame edilmesi şeklinde değişiklik yapılması hâlinde sadece kelime veya ibarenin değiştirilmesi esastır. Ancak çok sayıda ibare değişikliğinin bir arada yapılması hâlinde ilgili cümle, paragraf, alt bent, bent, fıkra veya maddenin tümünün değiştirilmesi tercih edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m21",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 21",
+   "madde_basligi": "Atıfların yapılması",
+   "tam_metin": "(1) Bir madde içinde başka bir mevzuata atıf yapılıyorsa, atıf yapılan mevzuatın tarihi, sayısı ve adı ile maddesi, fıkrası, bendi, alt bendi, paragrafı veya cümlesi açıkça belirtilir.\n(2) Yapılan ilk atıfta;\na) Kanunun tarihi, sayısı ve adı, adının uzun olması durumunda sadece tarihi ve sayısı,\nb) Cumhurbaşkanlığı kararnamesinin sayısı ve adı, adının uzun olması durumunda sadece sayısı,\nc) Milletlerarası andlaşmaların onaylanmasına ilişkin kararın tarihi ve sayısı ile andlaşmanın adı,\nç) Cumhurbaşkanı kararıyla yürürlüğe konulan düzenleyici işlemlerde kararın tarihi ve sayısı ile düzenleyici işlemin adı,\nd) Diğer düzenlemelerde, düzenlemenin yayımlandığı Resmî Gazete’nin tarihi ve sayısı ile düzenleyici işlemin adı, belirtilir.\n(3) Tarihler gün, ay ve yıl olarak rakamla yazılır, aralarına eğik çizgi konulur, rakamların solunda sıfır kullanılmaz.\n(4) İlk atıftan sonra kanun ve Cumhurbaşkanlığı kararnamelerinde sadece kanunun veya Cumhurbaşkanlığı kararnamesinin sayısı veya adı, milletlerarası andlaşmaların sadece adı belirtilerek atıf yapılır. Tereddüt oluşmayacak durumlarda “aynı Kanunun”, “aynı Cumhurbaşkanlığı Kararnamesinin”, “aynı Yönetmeliğin” gibi atıflar yapılabilir.\n(5) Atıf yapılan kanun, Cumhurbaşkanlığı kararnamesi ve düzenleyici işlemler veya bunların madde, fıkra, bent, alt bent, paragraf ya da cümleleri belirtilirken, daha önce yapılan değişiklikler vurgulanmaz.\n(6) Taslaklarda alt düzeydeki mevzuata atıf yapılmaz.\n(7) Atıf yapılan madde numarasından sonra kesme işareti kullanılmaksızın bir karakter boşluk bırakılmak suretiyle Türkçe ses uyumuna göre gerekli ek konulur, nokta kullanılmaz. Fıkra, paragraf ve cümlelere atıf yapılırken rakam yerine yazı kullanılır. Bent veya alt bentlere atıf yapılırken bent ve alt bentlerin harf ya da numarası ayraç içinde yazılır.\n(8) Yürürlükten kaldırılan;\na) Kanun ve Cumhurbaşkanlığı kararnamesinin sayısı ve adı, adının uzun olması durumunda sadece sayısı ile madde, fıkra, bent, alt bent, paragraf ya da cümlesi,\nb) Cumhurbaşkanı kararıyla yürürlüğe konulan düzenleyici işlemlerde, Cumhurbaşkanı kararının tarihi, sayısı ve düzenleyici işlemin adı ile madde, fıkra, bent, alt bent, paragraf ya da cümlesi,\nc) Diğer düzenlemelerde düzenlemenin yayımlandığı Resmî Gazete’nin tarihi, sayısı ve düzenlemenin adı ile madde, fıkra, bent, alt bent, paragraf ya da cümlesi, açıkça belirtilir. Diğer mevzuatın ilgili düzenlemeye aykırı hükümlerinin yürürlükten kaldırıldığı veya uygulanmayacağı gibi muğlak ifadelere yer verilmez.\n(9) Yürürlükten kaldırılmış olan düzenlemelere atıf yapılmasının gerektiği hâllerde bunların mülga olduğu belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bir madde içinde başka bir mevzuata atıf yapılıyorsa, atıf yapılan mevzuatın tarihi, sayısı ve adı ile maddesi, fıkrası, bendi, alt bendi, paragrafı veya cümlesi açıkça belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Yapılan ilk atıfta;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kanunun tarihi, sayısı ve adı, adının uzun olması durumunda sadece tarihi ve sayısı,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Cumhurbaşkanlığı kararnamesinin sayısı ve adı, adının uzun olması durumunda sadece sayısı,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Milletlerarası andlaşmaların onaylanmasına ilişkin kararın tarihi ve sayısı ile andlaşmanın adı,"
+      },
+      {
+       "bent_no": "ç",
+       "metin": "Cumhurbaşkanı kararıyla yürürlüğe konulan düzenleyici işlemlerde kararın tarihi ve sayısı ile düzenleyici işlemin adı,"
+      },
+      {
+       "bent_no": "d",
+       "metin": "Diğer düzenlemelerde, düzenlemenin yayımlandığı Resmî Gazete’nin tarihi ve sayısı ile düzenleyici işlemin adı, belirtilir."
+      }
+     ]
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Tarihler gün, ay ve yıl olarak rakamla yazılır, aralarına eğik çizgi konulur, rakamların solunda sıfır kullanılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "İlk atıftan sonra kanun ve Cumhurbaşkanlığı kararnamelerinde sadece kanunun veya Cumhurbaşkanlığı kararnamesinin sayısı veya adı, milletlerarası andlaşmaların sadece adı belirtilerek atıf yapılır. Tereddüt oluşmayacak durumlarda “aynı Kanunun”, “aynı Cumhurbaşkanlığı Kararnamesinin”, “aynı Yönetmeliğin” gibi atıflar yapılabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Atıf yapılan kanun, Cumhurbaşkanlığı kararnamesi ve düzenleyici işlemler veya bunların madde, fıkra, bent, alt bent, paragraf ya da cümleleri belirtilirken, daha önce yapılan değişiklikler vurgulanmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Taslaklarda alt düzeydeki mevzuata atıf yapılmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "Atıf yapılan madde numarasından sonra kesme işareti kullanılmaksızın bir karakter boşluk bırakılmak suretiyle Türkçe ses uyumuna göre gerekli ek konulur, nokta kullanılmaz. Fıkra, paragraf ve cümlelere atıf yapılırken rakam yerine yazı kullanılır. Bent veya alt bentlere atıf yapılırken bent ve alt bentlerin harf ya da numarası ayraç içinde yazılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Yürürlükten kaldırılan;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Kanun ve Cumhurbaşkanlığı kararnamesinin sayısı ve adı, adının uzun olması durumunda sadece sayısı ile madde, fıkra, bent, alt bent, paragraf ya da cümlesi,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Cumhurbaşkanı kararıyla yürürlüğe konulan düzenleyici işlemlerde, Cumhurbaşkanı kararının tarihi, sayısı ve düzenleyici işlemin adı ile madde, fıkra, bent, alt bent, paragraf ya da cümlesi,"
+      },
+      {
+       "bent_no": "c",
+       "metin": "Diğer düzenlemelerde düzenlemenin yayımlandığı Resmî Gazete’nin tarihi, sayısı ve düzenlemenin adı ile madde, fıkra, bent, alt bent, paragraf ya da cümlesi, açıkça belirtilir. Diğer mevzuatın ilgili düzenlemeye aykırı hükümlerinin yürürlükten kaldırıldığı veya uygulanmayacağı gibi muğlak ifadelere yer verilmez."
+      }
+     ]
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Yürürlükten kaldırılmış olan düzenlemelere atıf yapılmasının gerektiği hâllerde bunların mülga olduğu belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m22",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 22",
+   "madde_basligi": "Alt düzenlemelerin yürürlüğe girmesi",
+   "tam_metin": "(1) Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarının ilgili maddelerinde, düzenleyici işlemlerin, kanun ve Cumhurbaşkanlığı kararnamesinin yürürlük tarihinden itibaren ne kadar sürede yürürlüğe konulacağı ve yeni düzenlemeler yürürlüğe girinceye kadar varsa yürürlükteki hükümlerin uygulanmasına devam edilip edilmeyeceği belirtilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarının ilgili maddelerinde, düzenleyici işlemlerin, kanun ve Cumhurbaşkanlığı kararnamesinin yürürlük tarihinden itibaren ne kadar sürede yürürlüğe konulacağı ve yeni düzenlemeler yürürlüğe girinceye kadar varsa yürürlükteki hükümlerin uygulanmasına devam edilip edilmeyeceği belirtilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m23",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 23",
+   "madde_basligi": "Gerekçeler",
+   "tam_metin": "(1) Genel gerekçede, taslağın amacı ve hazırlanmasını gerektiren nedenler açıkça belirtilir.\n(2) Madde gerekçesinde, maddenin düzenlenme nedeni ve amacı açıklanır. Kaldırılması, değiştirilmesi veya eklenmesi istenen hükümlerin neler olduğu ve kaldırma, değiştirme veya ekleme sebepleri açıkça belirtilir. Madde gerekçeleri, her madde için ayrı ayrı düzenlenir. Madde gerekçesi, madde metninin tekrarı biçiminde hazırlanamaz.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Genel gerekçede, taslağın amacı ve hazırlanmasını gerektiren nedenler açıkça belirtilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Madde gerekçesinde, maddenin düzenlenme nedeni ve amacı açıklanır. Kaldırılması, değiştirilmesi veya eklenmesi istenen hükümlerin neler olduğu ve kaldırma, değiştirme veya ekleme sebepleri açıkça belirtilir. Madde gerekçeleri, her madde için ayrı ayrı düzenlenir. Madde gerekçesi, madde metninin tekrarı biçiminde hazırlanamaz.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m24",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 24",
+   "madde_basligi": "Yükümlülük ve sorumluluk getiren düzenlemeler",
+   "tam_metin": "(1) Kanun, Cumhurbaşkanlığı kararnamesi ve Cumhurbaşkanı kararı ile yürürlüğe konulan düzenleyici işlemler dışındaki taslaklarda:\na) Bu düzenlemelerin dayanaklarında belirtilenler dışında yükümlülük getiren hükümler, mali konularda gelir ve gider öngören hükümler ile teşkilat kuran veya kaldıran, kadro iptal veya ihdas eden hükümlere yer verilmez.\nb) Bakanlıklar ile diğer kamu kurum ve kuruluşlarına görev ve sorumluluk yükleyen hükümlere yer verilmesi hâlinde, bu bakanlık ile kamu kurum ve kuruluşlarının uygun görüşleri alınır veya taslak bunlarla birlikte hazırlanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanun, Cumhurbaşkanlığı kararnamesi ve Cumhurbaşkanı kararı ile yürürlüğe konulan düzenleyici işlemler dışındaki taslaklarda:",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Bu düzenlemelerin dayanaklarında belirtilenler dışında yükümlülük getiren hükümler, mali konularda gelir ve gider öngören hükümler ile teşkilat kuran veya kaldıran, kadro iptal veya ihdas eden hükümlere yer verilmez."
+      },
+      {
+       "bent_no": "b",
+       "metin": "Bakanlıklar ile diğer kamu kurum ve kuruluşlarına görev ve sorumluluk yükleyen hükümlere yer verilmesi hâlinde, bu bakanlık ile kamu kurum ve kuruluşlarının uygun görüşleri alınır veya taslak bunlarla birlikte hazırlanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m25",
+   "bolum": "ÜÇÜNCÜ BÖLÜM - Taslaklara Dair Usul ve Esaslar",
+   "madde_no": "Madde 25",
+   "madde_basligi": "Taslaklarda kullanılacak dil",
+   "tam_metin": "(1) Taslakların dili Türkçedir. Taslaklarda sade, açık ve anlaşılır bir dil kullanılır. Türkçede karşılığı bulunan yabancı kelimelere yer verilmez. Türkçede karşılığı bulunmayan teknik terimlere yer verilmesinin zorunlu olması durumunda, bu terimler aslına uygun olarak yazılır.\n(2) Taslakların yazımında Türk Dil Kurumu tarafından belirlenen yazım kuralları esas alınır. Ancak teamül hâline gelmiş uygulamalara devam edilebilir.\n(3) Taslaklarda, varsa tanım maddesinde belirtilenler dışında kısaltmalara yer verilmez. Kısaltmalar yerine kısaltmanın temsil ettiği kelimeler açıkça yazılır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Taslakların dili Türkçedir. Taslaklarda sade, açık ve anlaşılır bir dil kullanılır. Türkçede karşılığı bulunan yabancı kelimelere yer verilmez. Türkçede karşılığı bulunmayan teknik terimlere yer verilmesinin zorunlu olması durumunda, bu terimler aslına uygun olarak yazılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Taslakların yazımında Türk Dil Kurumu tarafından belirlenen yazım kuralları esas alınır. Ancak teamül hâline gelmiş uygulamalara devam edilebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Taslaklarda, varsa tanım maddesinde belirtilenler dışında kısaltmalara yer verilmez. Kısaltmalar yerine kısaltmanın temsil ettiği kelimeler açıkça yazılır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m26",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 26",
+   "madde_basligi": "Düzenleyici etki analizi",
+   "tam_metin": "(1) Kanun ve Cumhurbaşkanlığı kararnamesi taslakları için bu madde gereğince belirlenecek usul ve esaslar kapsamında düzenleyici etki analizi hazırlanır. Düzenleyici etki analizi taslakları ilgili bakanlık veya kamu kurum ve kuruluşu tarafından hazırlanarak Strateji ve Bütçe Başkanlığına gönderilir. Strateji ve Bütçe Başkanlığı tarafından düzenleyici etki analizi taslağına nihai hâli verilip ilgili bakanlık veya kamu kurum ve kuruluşuna gönderilir.\n(2) Türkiye Büyük Millet Meclisi komisyonlarında görüşülecek olan kanun teklifleriyle ilgili düzenleyici etki analizi hazırlanmasının komisyon başkanlıklarınca istenilmesi hâlinde, düzenleyici etki analizi Strateji ve Bütçe Başkanlığı koordinasyonunda hazırlanır.\n(3) Cumhurbaşkanlığı İdari İşler Başkanlığı, ilgili bakanlıklar ile kamu kurum ve kuruluşlarından veya Strateji ve Bütçe Başkanlığından düzenleyici etki analizi hazırlanmasını isteyebilir.\n(4) Düzenleyici etki analizinin hangi kanun veya Cumhurbaşkanlığı kararnamesi taslakları için hazırlanacağı, düzenleyici etki analizinde yer alacak hususlar, düzenleyici etki analizinin hazırlanmasına dair ilkeler ve diğer hususlara ilişkin usul ve esaslar Strateji ve Bütçe Başkanlığınca hazırlanarak Cumhurbaşkanınca belirlenir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanun ve Cumhurbaşkanlığı kararnamesi taslakları için bu madde gereğince belirlenecek usul ve esaslar kapsamında düzenleyici etki analizi hazırlanır. Düzenleyici etki analizi taslakları ilgili bakanlık veya kamu kurum ve kuruluşu tarafından hazırlanarak Strateji ve Bütçe Başkanlığına gönderilir. Strateji ve Bütçe Başkanlığı tarafından düzenleyici etki analizi taslağına nihai hâli verilip ilgili bakanlık veya kamu kurum ve kuruluşuna gönderilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Türkiye Büyük Millet Meclisi komisyonlarında görüşülecek olan kanun teklifleriyle ilgili düzenleyici etki analizi hazırlanmasının komisyon başkanlıklarınca istenilmesi hâlinde, düzenleyici etki analizi Strateji ve Bütçe Başkanlığı koordinasyonunda hazırlanır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Cumhurbaşkanlığı İdari İşler Başkanlığı, ilgili bakanlıklar ile kamu kurum ve kuruluşlarından veya Strateji ve Bütçe Başkanlığından düzenleyici etki analizi hazırlanmasını isteyebilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Düzenleyici etki analizinin hangi kanun veya Cumhurbaşkanlığı kararnamesi taslakları için hazırlanacağı, düzenleyici etki analizinde yer alacak hususlar, düzenleyici etki analizinin hazırlanmasına dair ilkeler ve diğer hususlara ilişkin usul ve esaslar Strateji ve Bütçe Başkanlığınca hazırlanarak Cumhurbaşkanınca belirlenir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m27",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 27",
+   "madde_basligi": "Bütçe etki formu",
+   "tam_metin": "(1) Kamu gelirlerinin azalmasına veya kamu giderlerinin artmasına neden olacak ve kamu idarelerini yükümlülük altına sokacak taslaklar için taslak sahibi bakanlık veya kamu kurum ve kuruluşu tarafından, EK-3’de yer alan bütçe etki formu doldurulur.\n(2) Bütçe etki formunun düzenlenme sürecinde diğer bakanlık ve kamu kurum ve kuruluşları, ihtiyaç duyulan veri paylaşımını sağlar.\n(3) Bütçe etki formu, taslakla birlikte 6 ncı madde çerçevesinde ilgili bakanlıklar ile kamu kurum ve kuruluşlarının görüşüne gönderilir ve alınan görüşler çerçevesinde mevzuat taslağının değişmesi halinde bütçe etki formu da güncellenerek nihai hali verilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kamu gelirlerinin azalmasına veya kamu giderlerinin artmasına neden olacak ve kamu idarelerini yükümlülük altına sokacak taslaklar için taslak sahibi bakanlık veya kamu kurum ve kuruluşu tarafından, EK-3’de yer alan bütçe etki formu doldurulur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bütçe etki formunun düzenlenme sürecinde diğer bakanlık ve kamu kurum ve kuruluşları, ihtiyaç duyulan veri paylaşımını sağlar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Bütçe etki formu, taslakla birlikte 6 ncı madde çerçevesinde ilgili bakanlıklar ile kamu kurum ve kuruluşlarının görüşüne gönderilir ve alınan görüşler çerçevesinde mevzuat taslağının değişmesi halinde bütçe etki formu da güncellenerek nihai hali verilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m28",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 28",
+   "madde_basligi": "Resen düzenleme, düzeltme ve iade",
+   "tam_metin": "(1) Kanunlarda ve Cumhurbaşkanlığı kararnamelerinde münhasıran bir idarenin yetkilendirildiği durumlar hariç olmak üzere Cumhurbaşkanlığı, teklif yazısı olmaksızın yetki ve görev alanında resen düzenleme yapabilir.\n(2) Cumhurbaşkanlığı, taslaklarda şekil yönünden resen düzeltme yapabilir.\n(3) Anayasaya, kanunlara, Cumhurbaşkanlığı kararnamelerine ve diğer ilgili mevzuata veya Cumhurbaşkanlığı programı ile kalkınma plan ve programlarına aykırılığı tespit edilen ya da bu Yönetmeliğe uygun olarak hazırlanmayan taslakların noksanlıklarının giderilmesi veya uygunluğunun sağlanması teklif sahibi bakanlık, kurum veya kuruluştan istenir ya da bu amaçla taslak yeniden değerlendirilmek üzere teklif sahibi bakanlık, kurum veya kuruluşa iade edilir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Kanunlarda ve Cumhurbaşkanlığı kararnamelerinde münhasıran bir idarenin yetkilendirildiği durumlar hariç olmak üzere Cumhurbaşkanlığı, teklif yazısı olmaksızın yetki ve görev alanında resen düzenleme yapabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Cumhurbaşkanlığı, taslaklarda şekil yönünden resen düzeltme yapabilir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Anayasaya, kanunlara, Cumhurbaşkanlığı kararnamelerine ve diğer ilgili mevzuata veya Cumhurbaşkanlığı programı ile kalkınma plan ve programlarına aykırılığı tespit edilen ya da bu Yönetmeliğe uygun olarak hazırlanmayan taslakların noksanlıklarının giderilmesi veya uygunluğunun sağlanması teklif sahibi bakanlık, kurum veya kuruluştan istenir ya da bu amaçla taslak yeniden değerlendirilmek üzere teklif sahibi bakanlık, kurum veya kuruluşa iade edilir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m29",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 29",
+   "madde_basligi": "Örnekler",
+   "tam_metin": "(1) Bu Yönetmelikte düzenlenen hususlar EK-4’te örneklendirilmiştir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelikte düzenlenen hususlar EK-4’te örneklendirilmiştir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m30",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 30",
+   "madde_basligi": "Yürürlükten kaldırılan yönetmelik",
+   "tam_metin": "(1) 19/12/2005 tarihli ve 2005/9986 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Mevzuat Hazırlama Usul ve Esasları Hakkında Yönetmelik yürürlükten kaldırılmıştır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "19/12/2005 tarihli ve 2005/9986 sayılı Bakanlar Kurulu Kararı ile yürürlüğe konulan Mevzuat Hazırlama Usul ve Esasları Hakkında Yönetmelik yürürlükten kaldırılmıştır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_gm1",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Geçici Madde 1",
+   "madde_basligi": "Yönetmelikten önceki mevzuatta düzenleme",
+   "tam_metin": "(1) Bu Yönetmeliğin yürürlüğe girdiği tarihten önce yürürlüğe konulmuş olan mevzuatta değişiklik öngören taslaklarda, ilgili düzenlemenin şeklî sistemine uyum sağlanması esastır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmeliğin yürürlüğe girdiği tarihten önce yürürlüğe konulmuş olan mevzuatta değişiklik öngören taslaklarda, ilgili düzenlemenin şeklî sistemine uyum sağlanması esastır.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m31",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 31",
+   "madde_basligi": "Yürürlük",
+   "tam_metin": "(1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_m32",
+   "bolum": "DÖRDÜNCÜ BÖLÜM - Çeşitli ve Son Hükümler",
+   "madde_no": "Madde 32",
+   "madde_basligi": "Yürütme",
+   "tam_metin": "(1) Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek1",
+   "bolum": "EKLER",
+   "madde_no": "Ek-1",
+   "madde_basligi": "GÖRÜŞ FORMU*",
+   "tam_metin": "GÖRÜŞ FORMU*\nGörüş Bildiren Kurum:\nTaslağın Geneli Üzerindeki Görüş ve Değerlendirme\nMevcut Metin Taslak Metin Öneri/Teklif Metni\nDeğerlendirme\nDeğerlendirme\nDeğerlendirme\nDeğerlendirme\nNOT: Mevcut metin ve taslak metin sütunları karşılaştırma cetveli ile aynı renk ve biçimde oluşturulur. Teklif metni ile yapılacak değişiklikler ise farklı\nrenkte gösterilir.\n* Taslaklar Hakkında Görüş Bildirilmesinde Kullanılacak Form",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "GÖRÜŞ FORMU*\nGörüş Bildiren Kurum:\nTaslağın Geneli Üzerindeki Görüş ve Değerlendirme\nMevcut Metin Taslak Metin Öneri/Teklif Metni\nDeğerlendirme\nDeğerlendirme\nDeğerlendirme\nDeğerlendirme\nNOT: Mevcut metin ve taslak metin sütunları karşılaştırma cetveli ile aynı renk ve biçimde oluşturulur. Teklif metni ile yapılacak değişiklikler ise farklı\nrenkte gösterilir.\n* Taslaklar Hakkında Görüş Bildirilmesinde Kullanılacak Form",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-2",
+   "madde_basligi": "GÖRÜŞ DEĞERLENDİRME FORMU*",
+   "tam_metin": "GÖRÜŞ DEĞERLENDİRME FORMU*\nTaslak Metin Görüş Veren Kurum Öneri/Teklif Metni Değerlendirme\nNOT: Mevcut metin ve taslak metin sütunları karşılaştırma cetveli ile aynı renk ve biçimde oluşturulur. Teklif metni ile yapılacak değişiklikler ise farklı\nrenkte gösterilir.\n* Taslaklara İlişkin Görüşlerin Cumhurbaşkanlığına Gönderilmesinde Kullanılacak Form",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "GÖRÜŞ DEĞERLENDİRME FORMU*\nTaslak Metin Görüş Veren Kurum Öneri/Teklif Metni Değerlendirme\nNOT: Mevcut metin ve taslak metin sütunları karşılaştırma cetveli ile aynı renk ve biçimde oluşturulur. Teklif metni ile yapılacak değişiklikler ise farklı\nrenkte gösterilir.\n* Taslaklara İlişkin Görüşlerin Cumhurbaşkanlığına Gönderilmesinde Kullanılacak Form",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek3",
+   "bolum": "EKLER",
+   "madde_no": "Ek-3",
+   "madde_basligi": "BÜTÇE ETKİ FORMU",
+   "tam_metin": "BÜTÇE ETKİ FORMU\nHazırlayan Kamu İdaresi:\nTaslağın Adı:\nDüzenlemenin Hedefleri:\nDüzenlemeden Etkilenenler\n(Kamu, Özel, Kişi Sayısı):\nYıllık Gerçekleşmesi\nÖngörülen İlave Gider Tutarı:\nYıllık Elde Edilmesi\nÖngörülen İlave Gelir Tutarı:\nYıllık Vazgeçilmesi Öngörülen\nGelir Tutarı:\nHesaplamalarda Esas Alınan\nVarsayımlar:",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "BÜTÇE ETKİ FORMU\nHazırlayan Kamu İdaresi:\nTaslağın Adı:\nDüzenlemenin Hedefleri:\nDüzenlemeden Etkilenenler\n(Kamu, Özel, Kişi Sayısı):\nYıllık Gerçekleşmesi\nÖngörülen İlave Gider Tutarı:\nYıllık Elde Edilmesi\nÖngörülen İlave Gelir Tutarı:\nYıllık Vazgeçilmesi Öngörülen\nGelir Tutarı:\nHesaplamalarda Esas Alınan\nVarsayımlar:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "ÖRNEK 1/A- MÜSTAKİL TASLAK\n... KANUNU TASLAĞI\nBİRİNCİ BÖLÜM\nBaşlangıç Hükümleri\nAmaç\nMADDE 1- (1) Bu Kanunun amacı; ... esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Kanun, …  kapsar.\n(2) … hususları bu Kanunun kapsamı dışındadır.\nTanımlar\nMADDE 3- (1) Bu Kanunda geçen;\na) Çerçeve madde: Çerçeve taslakların maddelerini,\nb) …\nc) …\nç) …\n…\nz) …\naa) …\n…\nifade eder.\n…\nDÖRDÜNCÜ BÖLÜM\nÇeşitli ve Son Hükümler\nYürürlükten kaldırılan mevzuat\nMADDE 27- (1) …/…/… tarihli ve … sayılı … Kanunu yürürlükten kaldırılmıştır.\nMevcut yönetmeliklerin uygulanması\nGEÇİCİ MADDE 1- (1) Bu Kanunda öngörülen yönetmelikler yürürlüğe girinceye kadar\nmevcut yönetmeliklerin bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam edilir.\nYürürlük\nMADDE 28- (1) Bu Kanun yayımı tarihinde yürürlüğe girer.\nYürütme\nMADDE 29- (1) Bu Kanun hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 1/B- MÜSTAKİL TASLAK\n... CUMHURBAŞKANLIĞI KARARNAMESİ TASLAĞI\nBİRİNCİ BÖLÜM\nBaşlangıç Hükümleri\nAmaç\nMADDE 1- (1) Bu Cumhurbaşkanlığı Kararnamesinin amacı; ... esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Cumhurbaşkanlığı Kararnamesi, … kapsar.\nTanımlar\nMADDE 3- (1) Bu Cumhurbaşkanlığı Kararnamesinde geçen;\na) Çerçeve madde: Çerçeve taslakların maddelerini,\nb) …\nc) …\nç) …\n…\nifade eder.\n…\nDÖRDÜNCÜ BÖLÜM\nÇeşitli ve Son Hükümler\nYürürlükten kaldırılan mevzuat\nMADDE 27- (1) … sayılı … Cumhurbaşkanlığı Kararnamesi yürürlükten kaldırılmıştır.\nMevcut yönetmeliklerin uygulanması\nGEÇİCİ MADDE 1- (1) Bu Cumhurbaşkanlığı Kararnamesinde öngörülen yönetmelikler\nyürürlüğe girinceye kadar mevcut yönetmeliklerin bu Cumhurbaşkanlığı Kararnamesine aykırı\nolmayan hükümlerinin uygulanmasına devam edilir.\nYürürlük\nMADDE 28- (1) Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinden üç ay sonra yürürlüğe\ngirer.\nYürütme\nMADDE 29- (1) Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 1/C- MÜSTAKİL TASLAK\n…  PERSONEL HAKKINDA YÖNETMELİK TASLAĞI\nAmaç\nMADDE 1- (1) Bu Yönetmeliğin amacı; … ilişkin usul ve esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Yönetmelik, … atanacak personeli kapsar.\n(2) Bu Yönetmelik hükümleri;\na) … personeli,\nb) …\nc) …\nç) … görevlendirilecek personel,\nhakkında uygulanmaz.\nDayanak\nMADDE 3- (1) Bu Yönetmelik, …/…/… tarihli … sayılı … Kanunun 2 nci maddesinin\nbirinci fıkrası ile … sayılı … Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesine dayanılarak\nhazırlanmıştır.\nTanımlar\nMADDE 4- (1) Bu Yönetmelikte geçen;\na) …\nb) …\nifade eder.\n…\nYürürlükten kaldırılan yönetmelik\nMADDE 9- (1) .../.../… tarihli ve … sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan …\nPersonel Yönetmeliği yürürlükten kaldırılmıştır.\nGörevdeki personel\nGEÇİCİ MADDE 1- (1) Bu Yönetmeliğin yürürlüğe girdiği tarihte … personel görev süresi\nbakımından atandığı tarihte yürürlükte olan mevzuat hükümlerine tabi olmaya devam eder.\nYürürlük\nMADDE 10- (1) Bu Yönetmeliğin;\na) 7 nci maddesinin birinci fıkrası yayımı tarihinden bir ay sonra,\nb) Diğer hükümleri yayımı tarihinde,\nyürürlüğe girer.\nYürütme\nMADDE 11- (1) Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 1/Ç- MÜSTAKİL TASLAK\n… Bakanlığından:\n… BAKANLIĞI REHBERLİK VE TEFTİŞ BAŞKANLIĞI HAKKINDA\nYÖNETMELİK TASLAĞI\nBİRİNCİ BÖLÜM\nBaşlangıç Hükümleri\nAmaç\nMADDE 1- (1) Bu Yönetmeliğin amacı; … Bakanlığı Rehberlik ve Teftiş Başkanlığının\ngörev, kuruluş, yetki ve sorumluluklarına, çalışma usul ve esaslarına, müfettiş yardımcılarının\nmesleğe giriş sınavına, yetiştirilmelerine, … ilişkin usul ve esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Yönetmelik, … diğer personel ve teftişe tabi olanları kapsar.\nDayanak\nMADDE 3- (1) Bu Yönetmelik, … sayılı Cumhurbaşkanlığı Teşkilatı Hakkında\nCumhurbaşkanlığı Kararnamesinin … nci ve … inci maddelerine dayanılarak hazırlanmıştır.\nTanımlar\nMADDE 4- (1) Bu Yönetmelikte geçen;\na) Bakan: … Bakanını,\nb) Bakanlık: … Bakanlığını,\nc) Başkan: … Bakanlığı Rehberlik ve Teftiş Başkanını,\nç) Başkanlık: … Bakanlığı Rehberlik ve Teftiş Başkanlığını,\n…\nifade eder.\nİKİNCİ BÖLÜM\nTeşkilat, Görev, Yetki ve Sorumluluk\nTeşkilat ve bağlılık",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "ÖRNEK 1/A- MÜSTAKİL TASLAK\n... KANUNU TASLAĞI\nBİRİNCİ BÖLÜM\nBaşlangıç Hükümleri\nAmaç\nMADDE 1- (1) Bu Kanunun amacı; ... esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Kanun, …  kapsar.\n(2) … hususları bu Kanunun kapsamı dışındadır.\nTanımlar\nMADDE 3- (1) Bu Kanunda geçen;\na) Çerçeve madde: Çerçeve taslakların maddelerini,\nb) …\nc) …\nç) …\n…\nz) …\naa) …\n…\nifade eder.\n…\nDÖRDÜNCÜ BÖLÜM\nÇeşitli ve Son Hükümler\nYürürlükten kaldırılan mevzuat\nMADDE 27- (1) …/…/… tarihli ve … sayılı … Kanunu yürürlükten kaldırılmıştır.\nMevcut yönetmeliklerin uygulanması\nGEÇİCİ MADDE 1- (1) Bu Kanunda öngörülen yönetmelikler yürürlüğe girinceye kadar\nmevcut yönetmeliklerin bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam edilir.\nYürürlük\nMADDE 28- (1) Bu Kanun yayımı tarihinde yürürlüğe girer.\nYürütme\nMADDE 29- (1) Bu Kanun hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 1/B- MÜSTAKİL TASLAK\n... CUMHURBAŞKANLIĞI KARARNAMESİ TASLAĞI\nBİRİNCİ BÖLÜM\nBaşlangıç Hükümleri\nAmaç\nMADDE 1- (1) Bu Cumhurbaşkanlığı Kararnamesinin amacı; ... esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Cumhurbaşkanlığı Kararnamesi, … kapsar.\nTanımlar\nMADDE 3- (1) Bu Cumhurbaşkanlığı Kararnamesinde geçen;\na) Çerçeve madde: Çerçeve taslakların maddelerini,\nb) …\nc) …\nç) …\n…\nifade eder.\n…\nDÖRDÜNCÜ BÖLÜM\nÇeşitli ve Son Hükümler\nYürürlükten kaldırılan mevzuat\nMADDE 27- (1) … sayılı … Cumhurbaşkanlığı Kararnamesi yürürlükten kaldırılmıştır.\nMevcut yönetmeliklerin uygulanması\nGEÇİCİ MADDE 1- (1) Bu Cumhurbaşkanlığı Kararnamesinde öngörülen yönetmelikler\nyürürlüğe girinceye kadar mevcut yönetmeliklerin bu Cumhurbaşkanlığı Kararnamesine aykırı\nolmayan hükümlerinin uygulanmasına devam edilir.\nYürürlük\nMADDE 28- (1) Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinden üç ay sonra yürürlüğe\ngirer.\nYürütme\nMADDE 29- (1) Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 1/C- MÜSTAKİL TASLAK\n…  PERSONEL HAKKINDA YÖNETMELİK TASLAĞI\nAmaç\nMADDE 1- (1) Bu Yönetmeliğin amacı; … ilişkin usul ve esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Yönetmelik, … atanacak personeli kapsar.\n(2) Bu Yönetmelik hükümleri;\na) … personeli,\nb) …\nc) …\nç) … görevlendirilecek personel,\nhakkında uygulanmaz.\nDayanak\nMADDE 3- (1) Bu Yönetmelik, …/…/… tarihli … sayılı … Kanunun 2 nci maddesinin\nbirinci fıkrası ile … sayılı … Cumhurbaşkanlığı Kararnamesinin 4 üncü maddesine dayanılarak\nhazırlanmıştır.\nTanımlar\nMADDE 4- (1) Bu Yönetmelikte geçen;\na) …\nb) …\nifade eder.\n…\nYürürlükten kaldırılan yönetmelik\nMADDE 9- (1) .../.../… tarihli ve … sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan …\nPersonel Yönetmeliği yürürlükten kaldırılmıştır.\nGörevdeki personel\nGEÇİCİ MADDE 1- (1) Bu Yönetmeliğin yürürlüğe girdiği tarihte … personel görev süresi\nbakımından atandığı tarihte yürürlükte olan mevzuat hükümlerine tabi olmaya devam eder.\nYürürlük\nMADDE 10- (1) Bu Yönetmeliğin;\na) 7 nci maddesinin birinci fıkrası yayımı tarihinden bir ay sonra,\nb) Diğer hükümleri yayımı tarihinde,\nyürürlüğe girer.\nYürütme\nMADDE 11- (1) Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 1/Ç- MÜSTAKİL TASLAK\n… Bakanlığından:\n… BAKANLIĞI REHBERLİK VE TEFTİŞ BAŞKANLIĞI HAKKINDA\nYÖNETMELİK TASLAĞI\nBİRİNCİ BÖLÜM\nBaşlangıç Hükümleri\nAmaç\nMADDE 1- (1) Bu Yönetmeliğin amacı; … Bakanlığı Rehberlik ve Teftiş Başkanlığının\ngörev, kuruluş, yetki ve sorumluluklarına, çalışma usul ve esaslarına, müfettiş yardımcılarının\nmesleğe giriş sınavına, yetiştirilmelerine, … ilişkin usul ve esasları belirlemektir.\nKapsam\nMADDE 2- (1) Bu Yönetmelik, … diğer personel ve teftişe tabi olanları kapsar.\nDayanak\nMADDE 3- (1) Bu Yönetmelik, … sayılı Cumhurbaşkanlığı Teşkilatı Hakkında\nCumhurbaşkanlığı Kararnamesinin … nci ve … inci maddelerine dayanılarak hazırlanmıştır.\nTanımlar\nMADDE 4- (1) Bu Yönetmelikte geçen;\na) Bakan: … Bakanını,\nb) Bakanlık: … Bakanlığını,\nc) Başkan: … Bakanlığı Rehberlik ve Teftiş Başkanını,\nç) Başkanlık: … Bakanlığı Rehberlik ve Teftiş Başkanlığını,\n…\nifade eder.\nİKİNCİ BÖLÜM\nTeşkilat, Görev, Yetki ve Sorumluluk\nTeşkilat ve bağlılık",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b2",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (2. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "MADDE 5- (1) Başkanlık; Başkan, başkan yardımcıları, grup başkanları, müfettişler, müfettiş\nyardımcıları ve şube müdürlüğü personelinden oluşur.\n(2) Başkanlık, doğrudan Bakana bağlıdır. Müfettişler; görevlerini Bakan adına yaparlar.\n(3) …\n…\nBEŞİNCİ BÖLÜM\nÇeşitli ve Son Hükümler\nYetki ve yönerge\nMADDE 22- (1) Bu Yönetmeliğin uygulanmasında doğabilecek tereddütleri gidermeye\nBakan yetkilidir.\n(2) Bu Yönetmeliğin uygulanması, Başkanlığın ve müfettişlerin görev ve çalışma esasları,\nteftiş faaliyetleri ve diğer hususlar yönerge ile düzenlenir.\nYürürlükten kaldırılan yönetmelik\nMADDE 23- (1) …/…/… tarihli ve … sayılı Resmî Gazete’de yayımlanan … Yönetmeliği\nyürürlükten kaldırılmıştır.\nMevcut müfettiş yardımcılarının müfettişliğe atanmaları\nGEÇİCİ MADDE 1- (1) Bu Yönetmeliğin yürürlüğe girdiği tarihte … bulunan müfettiş\nyardımcıları, göreve başladığı tarihte yürürlükte olan mevzuat hükümlerine tabi olmaya devam eder.\nYürürlük\nMADDE 24- (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.\nYürütme\nMADDE 25- (1) Bu Yönetmelik hükümlerini … Bakanı/Başkanı yürütür.\nÖRNEK 2- MÜSTAKİL MADDE\nAmaç\nMADDE 1- (1) Bu Kanunun/Cumhurbaşkanlığı Kararnamesinin amacı; …  düzenlemektir.\nKısım ve bölümler\nMADDE 12- (1) Müstakil taslaklar kısımlara, kısımlar da bölümlere ayrılabilir. Kapsamı\ngeniş olan taslaklar kitaplara da ayrılabilir.\n(2) Her kitap, kısım ve bölüm için ayrı ayrı başlık konulur. Kitap, kısım ve bölüm ifadeleri\nkalın ve büyük harfle, başlıklar kalın ve başlıktaki kelimelerin ilk harfi büyük yazılır. Başlıkların altı\nçizilmez.\nMadde başlıkları\nMADDE 14- (1) Madde, ek madde ve geçici maddelere içeriğine uygun başlıklar konulur.\nÇerçeve maddelere başlık konulmaz.\n(2) Madde hükmünün değiştirilmesi maddenin başlığı ile içeriği arasındaki uyumu bozacak\nise madde başlığı da içeriğe uygun şekilde değiştirilir.\n(3) Madde başlıkları kalın yazılır ve altı çizilmez. Özel isimler hariç madde başlığının sadece\nbirinci kelimesinin ilk harfi büyük yazılır. Madde başlıklarının sonuna noktalama işareti konulmaz.\nMaddelerin sıralanması\nMADDE 15- (1) Müstakil taslaklarda düzenlemenin niteliğine ve ihtiyaca göre sırasıyla\namaç, kapsam, dayanak, tanımlar, teşkilat, organlar, nitelikler, görev, yetki ve sorumluluklar, cezaî\nhükümler, düzenleyici işlemlere ilişkin hüküm, değiştirilen ve yürürlükten kaldırılan hükümler,\ngeçici hükümler ile yürürlük ve yürütme maddeleri ve varsa düzenlemenin ekleri yer alır.\nÖRNEK 3/A- ÇERÇEVE TASLAK\n… KANUNUNDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN TASLAĞI\nMADDE 1- .../…/… tarihli ve … sayılı … Kanununun 12 nci maddesi başlığı ile birlikte\naşağıdaki şekilde değiştirilmiştir.\n“Kısım ve bölümler\nMADDE 12- (1) Müstakil taslaklar kısımlara, kısımlar da bölümlere ayrılabilir. Kapsamı\ngeniş olan taslaklar kitaplara da ayrılabilir.\n(2) Her kitap, kısım ve bölüm için ayrı ayrı başlık konulur. Kitap, kısım ve bölüm ifadeleri\nkalın ve büyük harfle, başlıklar kalın ve başlıktaki kelimelerin ilk harfi büyük yazılır. Başlıkların altı\nçizilmez.”\nMADDE 2- Aynı Kanunun 13 üncü maddesinin üçüncü fıkrası yürürlükten kaldırılmıştır.\nMADDE 3- Aynı Kanunun 17 nci maddesinin üçüncü fıkrasına “…” ibaresinden sonra\ngelmek üzere “…” ibaresi eklenmiş ve aynı fıkrada yer alan “…” ibaresi “…” şeklinde\ndeğiştirilmiştir.\nMADDE 4- Aynı Kanunun 21 inci maddesinin ikinci fıkrasına üçüncü cümlesinden sonra\ngelmek üzere aşağıdaki cümle eklenmiştir.\n“Cümle değişiklikleri ve eklemelerinde satırbaşı yapılmaz.”\nMADDE 5- Bu Kanun yayımı tarihinde yürürlüğe girer.\nMADDE 6- Bu Kanun hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 3/B- ÇERÇEVE TASLAK\n… CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPILMASINA DAİR\nCUMHURBAŞKANLIĞI KARARNAMESİ TASLAĞI\nMADDE 1- … sayılı … Cumhurbaşkanlığı Kararnamesinin 13 üncü maddesi başlığı ile\nbirlikte aşağıdaki şekilde değiştirilmiştir.\n“Maddeler\nMADDE 13- (1) Maddeler sırasıyla fıkralar, bentler ve alt bentlerden oluşur.\n(2) Fıkralar numarayla, bentler harfle, alt bentler numarayla belirlenir. Bentlerin",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "MADDE 5- (1) Başkanlık; Başkan, başkan yardımcıları, grup başkanları, müfettişler, müfettiş\nyardımcıları ve şube müdürlüğü personelinden oluşur.\n(2) Başkanlık, doğrudan Bakana bağlıdır. Müfettişler; görevlerini Bakan adına yaparlar.\n(3) …\n…\nBEŞİNCİ BÖLÜM\nÇeşitli ve Son Hükümler\nYetki ve yönerge\nMADDE 22- (1) Bu Yönetmeliğin uygulanmasında doğabilecek tereddütleri gidermeye\nBakan yetkilidir.\n(2) Bu Yönetmeliğin uygulanması, Başkanlığın ve müfettişlerin görev ve çalışma esasları,\nteftiş faaliyetleri ve diğer hususlar yönerge ile düzenlenir.\nYürürlükten kaldırılan yönetmelik\nMADDE 23- (1) …/…/… tarihli ve … sayılı Resmî Gazete’de yayımlanan … Yönetmeliği\nyürürlükten kaldırılmıştır.\nMevcut müfettiş yardımcılarının müfettişliğe atanmaları\nGEÇİCİ MADDE 1- (1) Bu Yönetmeliğin yürürlüğe girdiği tarihte … bulunan müfettiş\nyardımcıları, göreve başladığı tarihte yürürlükte olan mevzuat hükümlerine tabi olmaya devam eder.\nYürürlük\nMADDE 24- (1) Bu Yönetmelik yayımı tarihinde yürürlüğe girer.\nYürütme\nMADDE 25- (1) Bu Yönetmelik hükümlerini … Bakanı/Başkanı yürütür.\nÖRNEK 2- MÜSTAKİL MADDE\nAmaç\nMADDE 1- (1) Bu Kanunun/Cumhurbaşkanlığı Kararnamesinin amacı; …  düzenlemektir.\nKısım ve bölümler\nMADDE 12- (1) Müstakil taslaklar kısımlara, kısımlar da bölümlere ayrılabilir. Kapsamı\ngeniş olan taslaklar kitaplara da ayrılabilir.\n(2) Her kitap, kısım ve bölüm için ayrı ayrı başlık konulur. Kitap, kısım ve bölüm ifadeleri\nkalın ve büyük harfle, başlıklar kalın ve başlıktaki kelimelerin ilk harfi büyük yazılır. Başlıkların altı\nçizilmez.\nMadde başlıkları\nMADDE 14- (1) Madde, ek madde ve geçici maddelere içeriğine uygun başlıklar konulur.\nÇerçeve maddelere başlık konulmaz.\n(2) Madde hükmünün değiştirilmesi maddenin başlığı ile içeriği arasındaki uyumu bozacak\nise madde başlığı da içeriğe uygun şekilde değiştirilir.\n(3) Madde başlıkları kalın yazılır ve altı çizilmez. Özel isimler hariç madde başlığının sadece\nbirinci kelimesinin ilk harfi büyük yazılır. Madde başlıklarının sonuna noktalama işareti konulmaz.\nMaddelerin sıralanması\nMADDE 15- (1) Müstakil taslaklarda düzenlemenin niteliğine ve ihtiyaca göre sırasıyla\namaç, kapsam, dayanak, tanımlar, teşkilat, organlar, nitelikler, görev, yetki ve sorumluluklar, cezaî\nhükümler, düzenleyici işlemlere ilişkin hüküm, değiştirilen ve yürürlükten kaldırılan hükümler,\ngeçici hükümler ile yürürlük ve yürütme maddeleri ve varsa düzenlemenin ekleri yer alır.\nÖRNEK 3/A- ÇERÇEVE TASLAK\n… KANUNUNDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN TASLAĞI\nMADDE 1- .../…/… tarihli ve … sayılı … Kanununun 12 nci maddesi başlığı ile birlikte\naşağıdaki şekilde değiştirilmiştir.\n“Kısım ve bölümler\nMADDE 12- (1) Müstakil taslaklar kısımlara, kısımlar da bölümlere ayrılabilir. Kapsamı\ngeniş olan taslaklar kitaplara da ayrılabilir.\n(2) Her kitap, kısım ve bölüm için ayrı ayrı başlık konulur. Kitap, kısım ve bölüm ifadeleri\nkalın ve büyük harfle, başlıklar kalın ve başlıktaki kelimelerin ilk harfi büyük yazılır. Başlıkların altı\nçizilmez.”\nMADDE 2- Aynı Kanunun 13 üncü maddesinin üçüncü fıkrası yürürlükten kaldırılmıştır.\nMADDE 3- Aynı Kanunun 17 nci maddesinin üçüncü fıkrasına “…” ibaresinden sonra\ngelmek üzere “…” ibaresi eklenmiş ve aynı fıkrada yer alan “…” ibaresi “…” şeklinde\ndeğiştirilmiştir.\nMADDE 4- Aynı Kanunun 21 inci maddesinin ikinci fıkrasına üçüncü cümlesinden sonra\ngelmek üzere aşağıdaki cümle eklenmiştir.\n“Cümle değişiklikleri ve eklemelerinde satırbaşı yapılmaz.”\nMADDE 5- Bu Kanun yayımı tarihinde yürürlüğe girer.\nMADDE 6- Bu Kanun hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 3/B- ÇERÇEVE TASLAK\n… CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPILMASINA DAİR\nCUMHURBAŞKANLIĞI KARARNAMESİ TASLAĞI\nMADDE 1- … sayılı … Cumhurbaşkanlığı Kararnamesinin 13 üncü maddesi başlığı ile\nbirlikte aşağıdaki şekilde değiştirilmiştir.\n“Maddeler\nMADDE 13- (1) Maddeler sırasıyla fıkralar, bentler ve alt bentlerden oluşur.\n(2) Fıkralar numarayla, bentler harfle, alt bentler numarayla belirlenir. Bentlerin",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b3",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (3. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "sıralanmasında Türk alfabesinde yer alan tüm harfler kullanılır. Çerçeve maddelerde fıkralar\nnumaralandırılmaz. Fıkraların numarası ayraçla, bentler ve alt bentlerin harf ve numaraları yarım\nayraçla kapatılır; “z” harfinden sonra alfabetik sıralama “aa, bb, cc, çç, … zz, aaa, bbb, …” şeklinde\nyapılır.\n(3) Maddeler ve çerçeve maddelerin “MADDE” ibareleri kalın, tüm harfleri büyük yazılır,\nnumaralandırılır ve numaradan sonra bitişik olarak kısa çizgi işareti konulur; ayrıca nokta konulmaz.\nMaddelerin ve çerçeve maddelerin altı çizilmez. Değiştirilen veya eklenen maddeler ile varsa\nbunların başlıkları kalın yazılmaz, ancak “MADDE” ibareleri yine büyük harfle yazılır.\n(4) Tanımlar maddesinde tanımlar alfabetik sıralamaya göre bent veya alt bentlerle gösterilir.\nTanımlar maddesine sonradan eklenecek tanımlar son bent veya alt bent olarak eklenir.”\nMADDE 2- Aynı Cumhurbaşkanlığı Kararnamesinin 16 ncı maddesinin ikinci fıkrası\nyürürlükten kaldırılmıştır.\nMADDE 3- Aynı Cumhurbaşkanlığı Kararnamesinin 18 inci maddesinin üçüncü fıkrası\naşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasının sonuna aşağıdaki cümle eklenmiştir.\n“(3) Aynı maddeye birden fazla fıkra, bent veya alt bent eklenmesi ile aynı maddenin birden\nfazla fıkrasının, bendinin veya alt bendinin yürürlükten kaldırılması tek bir çerçeve madde ile\nyapılır.”\n“Ancak birbiriyle bağlantılı değişikliklerde sıralama esas konunun yer aldığı mevzuata göre\nyapılabilir.”\nMADDE 4- Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.\nMADDE 5- Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 3/C- ÇERÇEVE TASLAK\n… YÖNETMELİKTE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK\nMADDE 1- …/.../… tarihli ve … sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan …\nYönetmeliğin 6 ncı maddesinin birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş,\nikinci fıkrasının (a) bendine “…” ibaresinden sonra gelmek üzere “…” ibaresi, (d) bendine “…”\nibaresinden sonra gelmek üzere “…” ibaresi eklenmiş ve (g) bendinde yer alan “…” ibaresi “…”\nşeklinde değiştirilmiştir.\nMADDE 2- Aynı Yönetmeliğin 8 inci maddesinin üçüncü ve dördüncü fıkraları aşağıdaki\nşekilde yeniden düzenlenmiştir.\n“(3) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği belirtilir.\n(4) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde, yeni hükmün mülga ya da iptal edilen madde veya hükümle ilintili\nolması veya aynı alana ilişkin düzenleme öngörmesi gözetilir.”\nMADDE 3- Aynı Yönetmeliğe ek 1 inci maddeden sonra gelmek üzere aşağıdaki ek madde\neklenmiştir.\n“Özel durumlarda yatay geçiş\nEK MADDE 2- (1) Şiddet olayları ve insani kriz nedeniyle eğitim öğretimin sürdürülemez\nolduğu Yükseköğretim Kurulu tarafından tespit edilen ülkelerde öğrenim gören öğrenciler\nTürkiye’deki yükseköğretim kurumlarına yatay geçiş başvurusu yapabilirler. Bu konuya ilişkin usul\nve esaslar Yükseköğretim Kurulu tarafından belirlenir.”\nMADDE 4- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.\nMADDE 5- Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 3/Ç- ÇERÇEVE TASLAK\n… Bakanlığından:\n… YÖNETMELİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK\nMADDE 1- .../…/… tarihli ve … sayılı Resmî Gazete’de yayımlanan … Yönetmeliğinin 4\nüncü maddesi aşağıdaki şekilde değiştirilmiştir.\n“MADDE 4- (1) Bu Yönetmelikte geçen;\na) Çerçeve madde: Çerçeve taslakların maddelerini,\nb) Çerçeve taslak: Mevzuata madde veya hüküm eklenmesini, mevzuatın bazı madde veya\nhükümlerinin değiştirilmesini veya yürürlükten kaldırılmasını öngören metinleri,\nc) …\nç) …\n…\nz) Müstakil taslak: Başlı başına belirli bir alanı düzenleyen ve ilk defa yürürlüğe konulacak\nmevzuat metinlerini,\naa) Taslak: Çerçeve ve müstakil taslakları,\nbb) …\nifade eder.”\nMADDE 2- Aynı Yönetmeliğin 5 inci maddesi başlığıyla birlikte aşağıdaki şekilde\ndeğiştirilmiştir.\n“Taslakları hazırlayacak birimler",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "sıralanmasında Türk alfabesinde yer alan tüm harfler kullanılır. Çerçeve maddelerde fıkralar\nnumaralandırılmaz. Fıkraların numarası ayraçla, bentler ve alt bentlerin harf ve numaraları yarım\nayraçla kapatılır; “z” harfinden sonra alfabetik sıralama “aa, bb, cc, çç, … zz, aaa, bbb, …” şeklinde\nyapılır.\n(3) Maddeler ve çerçeve maddelerin “MADDE” ibareleri kalın, tüm harfleri büyük yazılır,\nnumaralandırılır ve numaradan sonra bitişik olarak kısa çizgi işareti konulur; ayrıca nokta konulmaz.\nMaddelerin ve çerçeve maddelerin altı çizilmez. Değiştirilen veya eklenen maddeler ile varsa\nbunların başlıkları kalın yazılmaz, ancak “MADDE” ibareleri yine büyük harfle yazılır.\n(4) Tanımlar maddesinde tanımlar alfabetik sıralamaya göre bent veya alt bentlerle gösterilir.\nTanımlar maddesine sonradan eklenecek tanımlar son bent veya alt bent olarak eklenir.”\nMADDE 2- Aynı Cumhurbaşkanlığı Kararnamesinin 16 ncı maddesinin ikinci fıkrası\nyürürlükten kaldırılmıştır.\nMADDE 3- Aynı Cumhurbaşkanlığı Kararnamesinin 18 inci maddesinin üçüncü fıkrası\naşağıdaki şekilde değiştirilmiş ve dördüncü fıkrasının sonuna aşağıdaki cümle eklenmiştir.\n“(3) Aynı maddeye birden fazla fıkra, bent veya alt bent eklenmesi ile aynı maddenin birden\nfazla fıkrasının, bendinin veya alt bendinin yürürlükten kaldırılması tek bir çerçeve madde ile\nyapılır.”\n“Ancak birbiriyle bağlantılı değişikliklerde sıralama esas konunun yer aldığı mevzuata göre\nyapılabilir.”\nMADDE 4- Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.\nMADDE 5- Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 3/C- ÇERÇEVE TASLAK\n… YÖNETMELİKTE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK\nMADDE 1- …/.../… tarihli ve … sayılı Cumhurbaşkanı Kararı ile yürürlüğe konulan …\nYönetmeliğin 6 ncı maddesinin birinci fıkrasında yer alan “…” ibaresi “…” şeklinde değiştirilmiş,\nikinci fıkrasının (a) bendine “…” ibaresinden sonra gelmek üzere “…” ibaresi, (d) bendine “…”\nibaresinden sonra gelmek üzere “…” ibaresi eklenmiş ve (g) bendinde yer alan “…” ibaresi “…”\nşeklinde değiştirilmiştir.\nMADDE 2- Aynı Yönetmeliğin 8 inci maddesinin üçüncü ve dördüncü fıkraları aşağıdaki\nşekilde yeniden düzenlenmiştir.\n“(3) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği belirtilir.\n(4) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde, yeni hükmün mülga ya da iptal edilen madde veya hükümle ilintili\nolması veya aynı alana ilişkin düzenleme öngörmesi gözetilir.”\nMADDE 3- Aynı Yönetmeliğe ek 1 inci maddeden sonra gelmek üzere aşağıdaki ek madde\neklenmiştir.\n“Özel durumlarda yatay geçiş\nEK MADDE 2- (1) Şiddet olayları ve insani kriz nedeniyle eğitim öğretimin sürdürülemez\nolduğu Yükseköğretim Kurulu tarafından tespit edilen ülkelerde öğrenim gören öğrenciler\nTürkiye’deki yükseköğretim kurumlarına yatay geçiş başvurusu yapabilirler. Bu konuya ilişkin usul\nve esaslar Yükseköğretim Kurulu tarafından belirlenir.”\nMADDE 4- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.\nMADDE 5- Bu Yönetmelik hükümlerini Cumhurbaşkanı yürütür.\nÖRNEK 3/Ç- ÇERÇEVE TASLAK\n… Bakanlığından:\n… YÖNETMELİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK\nMADDE 1- .../…/… tarihli ve … sayılı Resmî Gazete’de yayımlanan … Yönetmeliğinin 4\nüncü maddesi aşağıdaki şekilde değiştirilmiştir.\n“MADDE 4- (1) Bu Yönetmelikte geçen;\na) Çerçeve madde: Çerçeve taslakların maddelerini,\nb) Çerçeve taslak: Mevzuata madde veya hüküm eklenmesini, mevzuatın bazı madde veya\nhükümlerinin değiştirilmesini veya yürürlükten kaldırılmasını öngören metinleri,\nc) …\nç) …\n…\nz) Müstakil taslak: Başlı başına belirli bir alanı düzenleyen ve ilk defa yürürlüğe konulacak\nmevzuat metinlerini,\naa) Taslak: Çerçeve ve müstakil taslakları,\nbb) …\nifade eder.”\nMADDE 2- Aynı Yönetmeliğin 5 inci maddesi başlığıyla birlikte aşağıdaki şekilde\ndeğiştirilmiştir.\n“Taslakları hazırlayacak birimler",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b4",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (4. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "MADDE 5- (1) Taslaklar, konuyla ilgili kurum ve kuruluşların görevli birimleri tarafından\nhazırlanır. Hukuk birimleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk birimlerinin\ngörüşü alınır. Hukuk birimleri taslakları bu Yönetmeliğe uygunluk bakımından da inceler.”\nMADDE 3- Aynı Yönetmeliğin 12 nci maddesinin dördüncü fıkrasında yer alan “…” ibaresi\n“…” şeklinde değiştirilmiştir.\nMADDE 4- Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasının (b) bendi aşağıdaki\nşekilde değiştirilmiştir.\n“b) Bakanlıklar ile diğer kamu kurum ve kuruluşlarına görev ve sorumluluk yükleyen\nhükümlere yer verilmesi hâlinde, bu bakanlık ile kamu kurum ve kuruluşlarının uygun görüşleri alınır\nveya taslak bunlarla birlikte hazırlanır.”\nMADDE 5- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.\nMADDE 6- Bu Yönetmelik hükümlerini … Bakanı/Başkanı yürütür.\nÖRNEK 4- ÇERÇEVE MADDE\nMADDE 1- …/…/… tarihli ve … sayılı ... Kanunun 14 üncü maddesi aşağıdaki şekilde\ndeğiştirilmiştir.\n“Madde başlıkları\nMADDE 14- (1) Madde, ek madde ve geçici maddelere içeriğine uygun başlıklar konulur.\nÇerçeve maddelere başlık konulmaz.\n(2) Madde hükmünün değiştirilmesi maddenin başlığı ile içeriği arasındaki uyumu bozacak\nise madde başlığı da içeriğe uygun şekilde değiştirilir.\n(3) Madde başlıkları kalın yazılır ve altı çizilmez. Özel isimler hariç madde başlığının sadece\nbirinci kelimesinin ilk harfi büyük yazılır. Madde başlıklarının sonuna noktalama işareti konulmaz.”\nMADDE 10- …/…/… tarihli ve … sayılı ... Kanunun 20 nci maddesinin ikinci fıkrasının (a)\nbendinin (2) numaralı alt bendinin dördüncü cümlesi yürürlükten kaldırılmıştır.\nMADDE 7- …/…/… tarihli ve … sayılı ... Kanunun Anayasa Mahkemesi tarafından iptal\nedilen 23 üncü maddesinin üçüncü fıkrası aşağıdaki şekilde yeniden düzenlenmiştir.\n“(3) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği\nbelirtilir.”\nMADDE 2- .../.../.... tarihli ve … sayılı ... Kanunun 3 üncü maddesinin mülga üçüncü fıkrası\naşağıdaki şekilde yeniden düzenlenmiştir.\n“(3) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği\nbelirtilir.”\nMADDE 5- … sayılı ... Cumhurbaşkanlığı Kararnamesinin 18 inci maddesi aşağıdaki şekilde\ndeğiştirilmiştir.\n“İbarelerde değişiklik\nMADDE 18- (1) Çerçeve taslaklarda bazı kelimelerin veya ibarelerin kaldırılması, ilave\nedilmesi veya ikame edilmesi şeklinde değişiklik yapılması hâlinde sadece kelime veya ibarenin\ndeğiştirilmesi esastır. Ancak çok sayıda ibare değişikliğinin bir arada yapılması hâlinde ilgili cümle,\nparagraf, alt bent, bent, fıkra veya maddenin tümünün değiştirilmesi tercih edilir.”\nÖRNEK 5- TASLAK ADLARI\nHUKUK MUHAKEMELERİ KANUNU TASLAĞI\nMAKİNE VE KİMYA ENDÜSTRİSİ ANONİM ŞİRKETİ HAKKINDA KANUN TASLAĞI\nTURİZMİ TEŞVİK KANUNU İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA\nDAİR KANUN TASLAĞI\nCUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI\nKARARNAMESİ TASLAĞI\nGENEL KADRO VE USULÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİNDE\nDEĞİŞİKLİK YAPILMASINA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ\nTASLAĞI\nMEVZUAT HAZIRLAMA USUL VE ESASLARI HAKKINDA YÖNETMELİK TASLAĞI\nİTHALAT REJİMİ KARARINDA DEĞİŞİKLİK YAPILMASINA İLİŞKİN KARAR\nTASLAĞI\n6306 SAYILI KANUN KAPSAMINDA HAK SAHİPLERİNCE BANKALARDAN\nKULLANILACAK KREDİLERE SAĞLANACAK FAİZ DESTEĞİNE İLİŞKİN KARARDA\nDEĞİŞİKLİK YAPILMASINA DAİR KARAR TASLAĞI\nSÖZLEŞMELİ PERSONEL ÇALIŞTIRILMASINA İLİŞKİN ESASLARDA DEĞİŞİKLİK\nYAPILMASINA DAİR ESASLAR TASLAĞI\nSOSYAL GÜVENLİK KURUMU SAĞLIK UYGULAMA TEBLİĞİNDE DEĞİŞİKLİK\nYAPILMASINA DAİR TEBLİĞ TASLAĞI\nÖRNEK 6- TASLAKLARDA BÖLÜMLER\nTÜRK CEZA KANUNU\nBİRİNCİ KİTAP\nGenel Hükümler\nBİRİNCİ KISIM\nTemel İlkeler, Tanımlar ve Uygulama Alanı\nBİRİNCİ BÖLÜM\nTemel İlkeler ve Tanımlar\n-----------------------------------------------------------------------------------------------------------------\n… KANUNU\nBİRİNCİ BÖLÜM",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "MADDE 5- (1) Taslaklar, konuyla ilgili kurum ve kuruluşların görevli birimleri tarafından\nhazırlanır. Hukuk birimleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk birimlerinin\ngörüşü alınır. Hukuk birimleri taslakları bu Yönetmeliğe uygunluk bakımından da inceler.”\nMADDE 3- Aynı Yönetmeliğin 12 nci maddesinin dördüncü fıkrasında yer alan “…” ibaresi\n“…” şeklinde değiştirilmiştir.\nMADDE 4- Aynı Yönetmeliğin 24 üncü maddesinin birinci fıkrasının (b) bendi aşağıdaki\nşekilde değiştirilmiştir.\n“b) Bakanlıklar ile diğer kamu kurum ve kuruluşlarına görev ve sorumluluk yükleyen\nhükümlere yer verilmesi hâlinde, bu bakanlık ile kamu kurum ve kuruluşlarının uygun görüşleri alınır\nveya taslak bunlarla birlikte hazırlanır.”\nMADDE 5- Bu Yönetmelik yayımı tarihinde yürürlüğe girer.\nMADDE 6- Bu Yönetmelik hükümlerini … Bakanı/Başkanı yürütür.\nÖRNEK 4- ÇERÇEVE MADDE\nMADDE 1- …/…/… tarihli ve … sayılı ... Kanunun 14 üncü maddesi aşağıdaki şekilde\ndeğiştirilmiştir.\n“Madde başlıkları\nMADDE 14- (1) Madde, ek madde ve geçici maddelere içeriğine uygun başlıklar konulur.\nÇerçeve maddelere başlık konulmaz.\n(2) Madde hükmünün değiştirilmesi maddenin başlığı ile içeriği arasındaki uyumu bozacak\nise madde başlığı da içeriğe uygun şekilde değiştirilir.\n(3) Madde başlıkları kalın yazılır ve altı çizilmez. Özel isimler hariç madde başlığının sadece\nbirinci kelimesinin ilk harfi büyük yazılır. Madde başlıklarının sonuna noktalama işareti konulmaz.”\nMADDE 10- …/…/… tarihli ve … sayılı ... Kanunun 20 nci maddesinin ikinci fıkrasının (a)\nbendinin (2) numaralı alt bendinin dördüncü cümlesi yürürlükten kaldırılmıştır.\nMADDE 7- …/…/… tarihli ve … sayılı ... Kanunun Anayasa Mahkemesi tarafından iptal\nedilen 23 üncü maddesinin üçüncü fıkrası aşağıdaki şekilde yeniden düzenlenmiştir.\n“(3) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği\nbelirtilir.”\nMADDE 2- .../.../.... tarihli ve … sayılı ... Kanunun 3 üncü maddesinin mülga üçüncü fıkrası\naşağıdaki şekilde yeniden düzenlenmiştir.\n“(3) Yürürlükten kaldırılan veya mahkeme kararı ile iptal edilen bir madde veya hükmün\nyeniden düzenlenmesi hâlinde çerçeve maddede, madde veya hükmün yeniden düzenlendiği\nbelirtilir.”\nMADDE 5- … sayılı ... Cumhurbaşkanlığı Kararnamesinin 18 inci maddesi aşağıdaki şekilde\ndeğiştirilmiştir.\n“İbarelerde değişiklik\nMADDE 18- (1) Çerçeve taslaklarda bazı kelimelerin veya ibarelerin kaldırılması, ilave\nedilmesi veya ikame edilmesi şeklinde değişiklik yapılması hâlinde sadece kelime veya ibarenin\ndeğiştirilmesi esastır. Ancak çok sayıda ibare değişikliğinin bir arada yapılması hâlinde ilgili cümle,\nparagraf, alt bent, bent, fıkra veya maddenin tümünün değiştirilmesi tercih edilir.”\nÖRNEK 5- TASLAK ADLARI\nHUKUK MUHAKEMELERİ KANUNU TASLAĞI\nMAKİNE VE KİMYA ENDÜSTRİSİ ANONİM ŞİRKETİ HAKKINDA KANUN TASLAĞI\nTURİZMİ TEŞVİK KANUNU İLE BAZI KANUNLARDA DEĞİŞİKLİK YAPILMASINA\nDAİR KANUN TASLAĞI\nCUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI\nKARARNAMESİ TASLAĞI\nGENEL KADRO VE USULÜ HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİNDE\nDEĞİŞİKLİK YAPILMASINA İLİŞKİN CUMHURBAŞKANLIĞI KARARNAMESİ\nTASLAĞI\nMEVZUAT HAZIRLAMA USUL VE ESASLARI HAKKINDA YÖNETMELİK TASLAĞI\nİTHALAT REJİMİ KARARINDA DEĞİŞİKLİK YAPILMASINA İLİŞKİN KARAR\nTASLAĞI\n6306 SAYILI KANUN KAPSAMINDA HAK SAHİPLERİNCE BANKALARDAN\nKULLANILACAK KREDİLERE SAĞLANACAK FAİZ DESTEĞİNE İLİŞKİN KARARDA\nDEĞİŞİKLİK YAPILMASINA DAİR KARAR TASLAĞI\nSÖZLEŞMELİ PERSONEL ÇALIŞTIRILMASINA İLİŞKİN ESASLARDA DEĞİŞİKLİK\nYAPILMASINA DAİR ESASLAR TASLAĞI\nSOSYAL GÜVENLİK KURUMU SAĞLIK UYGULAMA TEBLİĞİNDE DEĞİŞİKLİK\nYAPILMASINA DAİR TEBLİĞ TASLAĞI\nÖRNEK 6- TASLAKLARDA BÖLÜMLER\nTÜRK CEZA KANUNU\nBİRİNCİ KİTAP\nGenel Hükümler\nBİRİNCİ KISIM\nTemel İlkeler, Tanımlar ve Uygulama Alanı\nBİRİNCİ BÖLÜM\nTemel İlkeler ve Tanımlar\n-----------------------------------------------------------------------------------------------------------------\n… KANUNU\nBİRİNCİ BÖLÜM",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b5",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (5. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "Başlangıç Hükümleri\n…\nDÖRDÜNCÜ BÖLÜM\nMalî ve Cezaî Hükümler\nBEŞİNCİ BÖLÜM\nÇeşitli ve Son Hükümler\n-----------------------------------------------------------------------------------------------------------------\nCUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA\nCUMHURBAŞKANLIĞI KARARNAMESİ\nBİRİNCİ KISIM\nCumhurbaşkanlığı Makamı\n…\nALTINCI KISIM\nBakanlıklar\nBİRİNCİ BÖLÜM\nAdalet Bakanlığı\nÖRNEK 7- TASLAKLARDA MADDE BAŞLIKLARI, MADDE, FIKRA, BENT VE ALT\nBENT\nMadde başlıkları\nMADDE 4- (1)\nHukuk ve Mevzuat Genel Müdürlüğü\nMADDE 7- (1)\nYurt dışı eğitim\nEK MADDE 38- (1)\nTekliflerin bildirilmesi\nGEÇİCİ MADDE 1- (1)\nMaddeler\nMADDE 13- (1) Maddeler sırasıyla fıkralar, bentler ve alt bentlerden\noluşur.\n(2) Fıkralar numarayla, bentler harfle, alt bentler numarayla belirlenir.\nFıkra\nBentlerin sıralanmasında Türk alfabesinde yer alan tüm harfler kullanılır.\nÇerçeve maddelerde fıkralar numaralandırılmaz. Fıkraların numarası ayraçla,\nbentler ve alt bentlerin harf ve numaraları yarım ayraçla kapatılır; “z”\nharfinden sonra alfabetik sıralama “aa, bb, cc, çç, … zz, aaa, bbb, …” şeklinde\nyapılır.\nTanımlar\nMADDE 4- (1) …;\na) …,\nb) …,\nBent\nc) …,\nç) …,\nd) …,\n1) …,\n2) …,\n…\nz) …,\naa) …,\nAlt bent\nbb) …,\n…\nzz) …,\naaa) ...,\nbbb) ...,\n1) …,\n2) …,\nÖRNEK 8- DÜZENLEMENİN BELİRLİ BİR BÖLÜMÜNE EKLENECEK MADDE\nMADDE 3- …/…/… tarihli ve … sayılı Kanuna 9 uncu maddesinden sonra gelmek üzere\naşağıdaki madde eklenmiştir.\n“Alt düzenlemelerin yürürlüğe girmesi\nMADDE 9/A- (1) Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarının ilgili maddelerinde,\ndüzenleyici işlemlerin, kanun ve Cumhurbaşkanlığı kararnamesinin yürürlük tarihinden itibaren ne\nkadar sürede yürürlüğe konulacağı ve yeni düzenlemeler yürürlüğe girinceye kadar varsa\nyürürlükteki hükümlerin uygulanmasına devam edilip edilmeyeceği belirtilir.”\n-----------------------------------------------------------------------------------------------------------------\nMADDE 5- …/…/… tarihli ve … sayılı Kanuna 10/A maddesinden sonra gelmek üzere\naşağıdaki madde eklenmiştir.\n“Maddelerin sıralanması\nMADDE 10/B- (1) Müstakil taslaklarda düzenlemenin niteliğine ve ihtiyaca göre sırasıyla\namaç, kapsam, dayanak, tanımlar, teşkilat, organlar, nitelikler, görev, yetki ve sorumluluklar, cezaî\nhükümler, düzenleyici işlemlere ilişkin hüküm, değiştirilen ve yürürlükten kaldırılan hükümler,\ngeçici hükümler ile yürürlük ve yürütme maddeleri ve varsa düzenlemelerin ekleri yer alır.”\n-----------------------------------------------------------------------------------------------------------------\nMADDE 3- … sayılı Cumhurbaşkanlığı Kararnamesine 7 nci maddesinden sonra gelmek\nüzere aşağıdaki madde eklenmiştir.\n“Ek ve geçici maddeler\nMADDE 7/A- (1) Mevzuatta yapılacak yeni düzenlemenin, mevcut maddelerden birine\neklenememesi ve mevcut maddelerin sıralamasına uygun düşmemesi durumunda ek madde\nuygulamasına gidilir. Ek madde, yürürlük maddesinden ve varsa geçici maddelerden önce yer alır.\n(2) Taslaklarda mükerrer maddelere yer verilmez, yürürlükteki metinlere ek madde eklenmesi\nyoluna gidilir. Eklenecek yeni maddenin düzenlemenin belirli bir bölümünde yer alması gerekiyorsa,\nmadde ilgili bölümde “MADDE .../A-” şeklinde numaralandırılır.”\nÖRNEK 9- ATIFLARIN YAPILMASI\nSaklı tutulan hükümler\nMADDE 30- (1) …/…/… tarihli ve … sayılı … Kanunun 51 inci maddesinin dördüncü\nfıkrasının (c) bendi hükmü saklıdır.\n-----------------------------------------------------------------------------------------------------------------\nAranacak nitelikler\nMADDE 35- (1) Genel Müdürlükte uzman kadrolarına atanacakların …/…/… tarihli ve …\nsayılı … Kanunun 7 nci maddesinin birinci fıkrasının (c) bendinde belirtilen şartları haiz olmaları\nzorunludur.\nUygulanmayacak hükümler\nMADDE 36- (1) Bu Kanunun 10 uncu maddesinde belirtilen sürenin sonuna kadar … sayılı\nKanunun 13 üncü maddesinin dördüncü fıkrasının (d) bendi hükmü uygulanmaz.\n-----------------------------------------------------------------------------------------------------------------\nSaklı tutulan hükümler",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Başlangıç Hükümleri\n…\nDÖRDÜNCÜ BÖLÜM\nMalî ve Cezaî Hükümler\nBEŞİNCİ BÖLÜM\nÇeşitli ve Son Hükümler\n-----------------------------------------------------------------------------------------------------------------\nCUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA\nCUMHURBAŞKANLIĞI KARARNAMESİ\nBİRİNCİ KISIM\nCumhurbaşkanlığı Makamı\n…\nALTINCI KISIM\nBakanlıklar\nBİRİNCİ BÖLÜM\nAdalet Bakanlığı\nÖRNEK 7- TASLAKLARDA MADDE BAŞLIKLARI, MADDE, FIKRA, BENT VE ALT\nBENT\nMadde başlıkları\nMADDE 4- (1)\nHukuk ve Mevzuat Genel Müdürlüğü\nMADDE 7- (1)\nYurt dışı eğitim\nEK MADDE 38- (1)\nTekliflerin bildirilmesi\nGEÇİCİ MADDE 1- (1)\nMaddeler\nMADDE 13- (1) Maddeler sırasıyla fıkralar, bentler ve alt bentlerden\noluşur.\n(2) Fıkralar numarayla, bentler harfle, alt bentler numarayla belirlenir.\nFıkra\nBentlerin sıralanmasında Türk alfabesinde yer alan tüm harfler kullanılır.\nÇerçeve maddelerde fıkralar numaralandırılmaz. Fıkraların numarası ayraçla,\nbentler ve alt bentlerin harf ve numaraları yarım ayraçla kapatılır; “z”\nharfinden sonra alfabetik sıralama “aa, bb, cc, çç, … zz, aaa, bbb, …” şeklinde\nyapılır.\nTanımlar\nMADDE 4- (1) …;\na) …,\nb) …,\nBent\nc) …,\nç) …,\nd) …,\n1) …,\n2) …,\n…\nz) …,\naa) …,\nAlt bent\nbb) …,\n…\nzz) …,\naaa) ...,\nbbb) ...,\n1) …,\n2) …,\nÖRNEK 8- DÜZENLEMENİN BELİRLİ BİR BÖLÜMÜNE EKLENECEK MADDE\nMADDE 3- …/…/… tarihli ve … sayılı Kanuna 9 uncu maddesinden sonra gelmek üzere\naşağıdaki madde eklenmiştir.\n“Alt düzenlemelerin yürürlüğe girmesi\nMADDE 9/A- (1) Kanun ve Cumhurbaşkanlığı kararnamesi taslaklarının ilgili maddelerinde,\ndüzenleyici işlemlerin, kanun ve Cumhurbaşkanlığı kararnamesinin yürürlük tarihinden itibaren ne\nkadar sürede yürürlüğe konulacağı ve yeni düzenlemeler yürürlüğe girinceye kadar varsa\nyürürlükteki hükümlerin uygulanmasına devam edilip edilmeyeceği belirtilir.”\n-----------------------------------------------------------------------------------------------------------------\nMADDE 5- …/…/… tarihli ve … sayılı Kanuna 10/A maddesinden sonra gelmek üzere\naşağıdaki madde eklenmiştir.\n“Maddelerin sıralanması\nMADDE 10/B- (1) Müstakil taslaklarda düzenlemenin niteliğine ve ihtiyaca göre sırasıyla\namaç, kapsam, dayanak, tanımlar, teşkilat, organlar, nitelikler, görev, yetki ve sorumluluklar, cezaî\nhükümler, düzenleyici işlemlere ilişkin hüküm, değiştirilen ve yürürlükten kaldırılan hükümler,\ngeçici hükümler ile yürürlük ve yürütme maddeleri ve varsa düzenlemelerin ekleri yer alır.”\n-----------------------------------------------------------------------------------------------------------------\nMADDE 3- … sayılı Cumhurbaşkanlığı Kararnamesine 7 nci maddesinden sonra gelmek\nüzere aşağıdaki madde eklenmiştir.\n“Ek ve geçici maddeler\nMADDE 7/A- (1) Mevzuatta yapılacak yeni düzenlemenin, mevcut maddelerden birine\neklenememesi ve mevcut maddelerin sıralamasına uygun düşmemesi durumunda ek madde\nuygulamasına gidilir. Ek madde, yürürlük maddesinden ve varsa geçici maddelerden önce yer alır.\n(2) Taslaklarda mükerrer maddelere yer verilmez, yürürlükteki metinlere ek madde eklenmesi\nyoluna gidilir. Eklenecek yeni maddenin düzenlemenin belirli bir bölümünde yer alması gerekiyorsa,\nmadde ilgili bölümde “MADDE .../A-” şeklinde numaralandırılır.”\nÖRNEK 9- ATIFLARIN YAPILMASI\nSaklı tutulan hükümler\nMADDE 30- (1) …/…/… tarihli ve … sayılı … Kanunun 51 inci maddesinin dördüncü\nfıkrasının (c) bendi hükmü saklıdır.\n-----------------------------------------------------------------------------------------------------------------\nAranacak nitelikler\nMADDE 35- (1) Genel Müdürlükte uzman kadrolarına atanacakların …/…/… tarihli ve …\nsayılı … Kanunun 7 nci maddesinin birinci fıkrasının (c) bendinde belirtilen şartları haiz olmaları\nzorunludur.\nUygulanmayacak hükümler\nMADDE 36- (1) Bu Kanunun 10 uncu maddesinde belirtilen sürenin sonuna kadar … sayılı\nKanunun 13 üncü maddesinin dördüncü fıkrasının (d) bendi hükmü uygulanmaz.\n-----------------------------------------------------------------------------------------------------------------\nSaklı tutulan hükümler",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b6",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (6. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "MADDE 30- (1) … sayılı … Cumhurbaşkanlığı Kararnamesinin 51 inci maddesinin\ndördüncü fıkrasının (c) bendi hükmü saklıdır.\n-----------------------------------------------------------------------------------------------------------------\nAranacak nitelikler\nMADDE 35- (1) Kurul üyesi olarak atanacakların … sayılı … Cumhurbaşkanlığı\nKararnamesinin 3 üncü maddesinde belirtilen şartları haiz olmaları zorunludur.\nUygulanmayacak hükümler\nMADDE 36- (1) … üyeliklerine yapılacak atamalarda … sayılı Cumhurbaşkanlığı\nKararnamesinin 13 üncü maddesinin dördüncü fıkrasının (d) bendi uygulanmaz.\nÖRNEK 10/A MÜSTAKİL TASLAK KARŞILAŞTIRMA CETVELİ*\n… KANUN TASLAĞI KARŞILAŞTIRMA CETVELİ\nGENEL GEREKÇE\n…\nMEVCUT METİN TASLAK METİN\n… KANUNU … KANUNU\nBİRİNCİ BÖLÜM BİRİNCİ BÖLÜM\nAmaç, Kapsam, Dayanak, Tanımlar ve İlkeler Başlangıç Hükümleri\nAmaç ve kapsam Amaç ve kapsam\nMADDE 1 - (1) Bu Kanunun amacı; Başbakanlık, bakanlıklar, MADDE 1- (1) Bu Kanunun amacı; mevzuat taslaklarının\nbağlı, ilgili, ilişkili kurum ve kuruluşlar ile diğer kamu kurum ve hazırlanmasına ilişkin usul ve esasları belirlemektir.\nkuruluşları tarafından hazırlanacak kanun, kanun hükmünde kararname,\ntüzük, yönetmelik, Bakanlar Kurulu kararı eki kararlar ve diğer\ndüzenleyici işlemlerin taslak metinlerinin hazırlanmasına ilişkin usul ve\nesasları düzenlemektir.\n(2) Bu Kanun; Cumhurbaşkanlığı, bakanlıklar, bağlı, ilgili, ilişkili\nkurum ve kuruluşlar ile diğer kamu kurum ve kuruluşları tarafından\nhazırlanan mevzuat taslaklarını kapsar.\nGerekçe:\nTaslak hazırlamada uyulacak ilkeler Taslak hazırlamada uyulacak ilkeler\nMEVCUT METİN TASLAK METİN\nMADDE 4 - (1) Taslaklar düzenlenirken aşağıdaki ilkelere uyulur: MADDE 4- (1) Taslaklar hazırlanırken aşağıdaki ilkelere uyulur:\na) Taslaklar üst hukuk normlarına aykırı olamaz. a) Taslaklar üst hukuk normlarına aykırı olamaz.\nb) Taslaklar düzenleme amacına uygun olarak hazırlanır. b) Taslaklar düzenleme amacına uygun olarak hazırlanır.\nc) Taslaklar hazırlanırken yargı kararları gözönünde bulundurulur. c) Taslaklar hazırlanırken yargı kararları, ülkemizin taraf olduğu\nmilletlerarası andlaşmalar, ülkemizin üyesi veya aday üyesi olduğu\nuluslararası kuruluşlar tarafından yapılan düzenlemeler, Cumhurbaşkanı\nprogramı ile kalkınma plan ve programları göz önünde bulundurulur.\nç) Taslaklar hazırlanırken düzenlenen alanlara ilişkin mevzuatın ç) Taslaklar hazırlanırken düzenlenen alanlara ilişkin mevzuatın\ntamamı gözden geçirilerek, gerekiyorsa mevcut hükümlerde gerekli tamamı gözden geçirilerek, gerekiyorsa mevcut hükümlerde gerekli\ndeğişiklikler yapılır veya anılan hükümlerden ihtiyaç duyulanlar taslağa değişiklikler yapılır veya anılan hükümlerden ihtiyaç duyulanlar taslağa\nalınarak ihtiyaç duyulmayan hükümler yürürlükten kaldırılır. alınarak ihtiyaç duyulmayan hükümler yürürlükten kaldırılır.\nd) Çerçeve taslaklarda, ilgili mevzuata işlenemeyecek ve onun d) Çerçeve taslaklarda, ilgili mevzuata işlenemeyecek ve onun dışında\ndışında kalarak tek metin olma özelliğini bozacak hükümlere yer verilmez. kalarak tek metin olma özelliğini bozacak hükümlere yer verilmemesi\ne) Taslakların kapsam maddesi, herhangi bir tereddüde yol esastır.\naçmayacak açıklıkta düzenlenir; taslağın kapsamı konusunda herhangi e) Taslakların kapsam maddesi, herhangi bir tereddüde yol\nbir tereddüt bulunmuyorsa, taslakta ayrıca kapsam hükmüne yer açmayacak açıklıkta düzenlenir ve amaç maddesinin tekrarı biçiminde\nverilmez. yazılmaz. Taslağın kapsamı konusunda herhangi bir tereddüt\nf) Taslağın madde metinleri kısa ve anlaşılır biçimde düzenlenir, bulunmuyorsa taslakta ayrıca kapsam hükmüne yer verilmez.\nayraç içinde açıklayıcı hükümlere yer verilmez. f) Taslağın madde metinleri kısa ve anlaşılır biçimde düzenlenir,\nzorunluluk bulunmadıkça ayraç içinde açıklayıcı hükümlere yer verilmez.\ng) Taslakların birden fazla kamu kurum ve kuruluşunun görev\nalanına ilişkin hükümler içermesi hâlinde mutabakatla hazırlanması\nesastır.\nğ) Taslakların hazırlanmasında istişare ve katılımcılığa önem verilir.\nGerekçe:",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "MADDE 30- (1) … sayılı … Cumhurbaşkanlığı Kararnamesinin 51 inci maddesinin\ndördüncü fıkrasının (c) bendi hükmü saklıdır.\n-----------------------------------------------------------------------------------------------------------------\nAranacak nitelikler\nMADDE 35- (1) Kurul üyesi olarak atanacakların … sayılı … Cumhurbaşkanlığı\nKararnamesinin 3 üncü maddesinde belirtilen şartları haiz olmaları zorunludur.\nUygulanmayacak hükümler\nMADDE 36- (1) … üyeliklerine yapılacak atamalarda … sayılı Cumhurbaşkanlığı\nKararnamesinin 13 üncü maddesinin dördüncü fıkrasının (d) bendi uygulanmaz.\nÖRNEK 10/A MÜSTAKİL TASLAK KARŞILAŞTIRMA CETVELİ*\n… KANUN TASLAĞI KARŞILAŞTIRMA CETVELİ\nGENEL GEREKÇE\n…\nMEVCUT METİN TASLAK METİN\n… KANUNU … KANUNU\nBİRİNCİ BÖLÜM BİRİNCİ BÖLÜM\nAmaç, Kapsam, Dayanak, Tanımlar ve İlkeler Başlangıç Hükümleri\nAmaç ve kapsam Amaç ve kapsam\nMADDE 1 - (1) Bu Kanunun amacı; Başbakanlık, bakanlıklar, MADDE 1- (1) Bu Kanunun amacı; mevzuat taslaklarının\nbağlı, ilgili, ilişkili kurum ve kuruluşlar ile diğer kamu kurum ve hazırlanmasına ilişkin usul ve esasları belirlemektir.\nkuruluşları tarafından hazırlanacak kanun, kanun hükmünde kararname,\ntüzük, yönetmelik, Bakanlar Kurulu kararı eki kararlar ve diğer\ndüzenleyici işlemlerin taslak metinlerinin hazırlanmasına ilişkin usul ve\nesasları düzenlemektir.\n(2) Bu Kanun; Cumhurbaşkanlığı, bakanlıklar, bağlı, ilgili, ilişkili\nkurum ve kuruluşlar ile diğer kamu kurum ve kuruluşları tarafından\nhazırlanan mevzuat taslaklarını kapsar.\nGerekçe:\nTaslak hazırlamada uyulacak ilkeler Taslak hazırlamada uyulacak ilkeler\nMEVCUT METİN TASLAK METİN\nMADDE 4 - (1) Taslaklar düzenlenirken aşağıdaki ilkelere uyulur: MADDE 4- (1) Taslaklar hazırlanırken aşağıdaki ilkelere uyulur:\na) Taslaklar üst hukuk normlarına aykırı olamaz. a) Taslaklar üst hukuk normlarına aykırı olamaz.\nb) Taslaklar düzenleme amacına uygun olarak hazırlanır. b) Taslaklar düzenleme amacına uygun olarak hazırlanır.\nc) Taslaklar hazırlanırken yargı kararları gözönünde bulundurulur. c) Taslaklar hazırlanırken yargı kararları, ülkemizin taraf olduğu\nmilletlerarası andlaşmalar, ülkemizin üyesi veya aday üyesi olduğu\nuluslararası kuruluşlar tarafından yapılan düzenlemeler, Cumhurbaşkanı\nprogramı ile kalkınma plan ve programları göz önünde bulundurulur.\nç) Taslaklar hazırlanırken düzenlenen alanlara ilişkin mevzuatın ç) Taslaklar hazırlanırken düzenlenen alanlara ilişkin mevzuatın\ntamamı gözden geçirilerek, gerekiyorsa mevcut hükümlerde gerekli tamamı gözden geçirilerek, gerekiyorsa mevcut hükümlerde gerekli\ndeğişiklikler yapılır veya anılan hükümlerden ihtiyaç duyulanlar taslağa değişiklikler yapılır veya anılan hükümlerden ihtiyaç duyulanlar taslağa\nalınarak ihtiyaç duyulmayan hükümler yürürlükten kaldırılır. alınarak ihtiyaç duyulmayan hükümler yürürlükten kaldırılır.\nd) Çerçeve taslaklarda, ilgili mevzuata işlenemeyecek ve onun d) Çerçeve taslaklarda, ilgili mevzuata işlenemeyecek ve onun dışında\ndışında kalarak tek metin olma özelliğini bozacak hükümlere yer verilmez. kalarak tek metin olma özelliğini bozacak hükümlere yer verilmemesi\ne) Taslakların kapsam maddesi, herhangi bir tereddüde yol esastır.\naçmayacak açıklıkta düzenlenir; taslağın kapsamı konusunda herhangi e) Taslakların kapsam maddesi, herhangi bir tereddüde yol\nbir tereddüt bulunmuyorsa, taslakta ayrıca kapsam hükmüne yer açmayacak açıklıkta düzenlenir ve amaç maddesinin tekrarı biçiminde\nverilmez. yazılmaz. Taslağın kapsamı konusunda herhangi bir tereddüt\nf) Taslağın madde metinleri kısa ve anlaşılır biçimde düzenlenir, bulunmuyorsa taslakta ayrıca kapsam hükmüne yer verilmez.\nayraç içinde açıklayıcı hükümlere yer verilmez. f) Taslağın madde metinleri kısa ve anlaşılır biçimde düzenlenir,\nzorunluluk bulunmadıkça ayraç içinde açıklayıcı hükümlere yer verilmez.\ng) Taslakların birden fazla kamu kurum ve kuruluşunun görev\nalanına ilişkin hükümler içermesi hâlinde mutabakatla hazırlanması\nesastır.\nğ) Taslakların hazırlanmasında istişare ve katılımcılığa önem verilir.\nGerekçe:",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b7",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (7. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "İKİNCİ BÖLÜM İKİNCİ BÖLÜM\nTaslakların Hazırlanması ve Başbakanlığa Gönderilmesi Taslakların Hazırlanması ve Cumhurbaşkanlığına Gönderilmesi\nTaslakları hazırlayacak birimler Taslakları hazırlayacak birimler\nMADDE 5 - (1) Taslaklar, konuyla ilgili kurum ve kuruluşların MADDE 5- (1) Taslaklar, konuyla ilgili kurum ve kuruluşların\nMEVCUT METİN | TASLAK METİN\ngörevli birimleri tarafından hazırlanır. Hukuk müşavirlikleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk müşavirliklerinin görüşü alınır. | görevli birimleri tarafından hazırlanır. Hukuk birimleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk birimlerinin görüşü alınır. Hukuk birimleri taslakları bu Kanuna uygunluk bakımından da inceler.\nGerekçe:\nYeni Madde | Yürürlük maddesi MADDE 17- (1) Yürürlük maddesinde düzenlemenin yürürlüğe gireceği tarih tereddüde yer vermeyecek şekilde belirtilir. (2) Ekonomik ve ticari alan ile yatırım ortamını etkileyen düzenlemelerde, mümkün olduğunca taslağın yayımlanma tarihi ile yürürlüğe giriş tarihi arasında makul bir süre bırakılır. | Yürürlük maddesi\nMADDE 17- (1) Yürürlük maddesinde düzenlemenin yürürlüğe\ngireceği tarih tereddüde yer vermeyecek şekilde belirtilir.\nGerekçe:\nYürütme MADDE 28 - (1) Bu Kanun hükümlerini Bakanlar Kurulu yürütür | Yürütme\nMADDE 32- (1) Bu Kanun hükümlerini Cumhurbaşkanı yürütür.\nGerekçe:\nÖRNEK 10/B ÇERÇEVE TASLAK KARŞILAŞTIRMA CETVELİ*\n1 SAYILI CUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPILMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ TASLAĞI KARŞILAŞTIRMA CETVELİ\nGENEL GEREKÇE\n...\nMADDE 1- 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 11 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.\nMEVCUT METİN | TASLAK METİN\nKadrolar MADDE 11- (1) Cumhurbaşkanlığı Merkez Teşkilatının kadroları, Cumhurbaşkanı kararıyla belirlenir. | Kadrolar MADDE 11- (1) Cumhurbaşkanlığı Makamı, Cumhurbaşkanlığı İdari İşler Başkanlığı, Cumhurbaşkanı Yardımcılıkları ve Cumhurbaşkanlığı Politika Kurullarından oluşan Cumhurbaşkanlığı Merkez Teşkilatının kadroları, Cumhurbaşkanı kararıyla belirlenir.\nGerekçe:\nMADDE 2- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 96 ncı maddesi başlığı ile birlikte aşağıdaki şekilde değiştirilmiştir.\nMEVCUT METİN | TASLAK METİN\nDöner sermaye işletmesi | Strateji Geliştirme Başkanlığı MADDE 96- (1) Strateji Geliştirme Başkanlığının görev ve yetkileri şunlardır: a) 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 22/12/2005 tarihli ve 5436 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanunun 15 inci maddesi, Cumhurbaşkanlığı kararnameleri ve diğer mevzuatla strateji geliştirme ve mali hizmetler birimlerine verilen görevleri yapmak, b) Bakan tarafından verilen diğer görevleri yapmak.\nMADDE 96 - (1) Bakanlık, döner sermaye işletmeleri kurabilir.\n(2) Döner sermaye bütçeye bu amaçla konulacak ödeneklerle\nayni yardımlar döner sermaye faaliyetlerinden elde edilecek karlar\nayni yardımlar, döner sermaye faaliyetlerinden elde edilecek karlar,\nbağış ve yardımlardan oluşur.\n(3) Bağış ve yardımlar tahsis olunan sermaye ile sınırlı\nolmaksızın tahsis olunan sermaye tutarına eklenir.\n(4) Döner sermayenin işletilmesinden doğan karlar, ödenmiş\nsermaye tahsis edilen sermaye tutarına ulaşıncaya kadar döner\nsermaye, tahsis edilen sermaye tutarına ulaşıncaya kadar döner\nsermayeye eklenir.\n(5) İşletmelerin faaliyet alanları, gelirleri, giderleri ve denetimi\nile ilgili hususlar Hazine ve Maliye Bakanlığının uygun görüşü üzerine\nile ilgili hususlar Hazine ve Maliye Bakanlığının uygun görüşü üzerine\nBakanlıkça çıkarılan yönetmelikle belirlenir.\nGerekçe:\nMADDE 3- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 318 inci maddesinin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.\nMEVCUT METİN | TASLAK METİN",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "İKİNCİ BÖLÜM İKİNCİ BÖLÜM\nTaslakların Hazırlanması ve Başbakanlığa Gönderilmesi Taslakların Hazırlanması ve Cumhurbaşkanlığına Gönderilmesi\nTaslakları hazırlayacak birimler Taslakları hazırlayacak birimler\nMADDE 5 - (1) Taslaklar, konuyla ilgili kurum ve kuruluşların MADDE 5- (1) Taslaklar, konuyla ilgili kurum ve kuruluşların\nMEVCUT METİN | TASLAK METİN\ngörevli birimleri tarafından hazırlanır. Hukuk müşavirlikleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk müşavirliklerinin görüşü alınır. | görevli birimleri tarafından hazırlanır. Hukuk birimleri dışındaki birimlerce hazırlanan taslaklar hakkında hukuk birimlerinin görüşü alınır. Hukuk birimleri taslakları bu Kanuna uygunluk bakımından da inceler.\nGerekçe:\nYeni Madde | Yürürlük maddesi MADDE 17- (1) Yürürlük maddesinde düzenlemenin yürürlüğe gireceği tarih tereddüde yer vermeyecek şekilde belirtilir. (2) Ekonomik ve ticari alan ile yatırım ortamını etkileyen düzenlemelerde, mümkün olduğunca taslağın yayımlanma tarihi ile yürürlüğe giriş tarihi arasında makul bir süre bırakılır. | Yürürlük maddesi\nMADDE 17- (1) Yürürlük maddesinde düzenlemenin yürürlüğe\ngireceği tarih tereddüde yer vermeyecek şekilde belirtilir.\nGerekçe:\nYürütme MADDE 28 - (1) Bu Kanun hükümlerini Bakanlar Kurulu yürütür | Yürütme\nMADDE 32- (1) Bu Kanun hükümlerini Cumhurbaşkanı yürütür.\nGerekçe:\nÖRNEK 10/B ÇERÇEVE TASLAK KARŞILAŞTIRMA CETVELİ*\n1 SAYILI CUMHURBAŞKANLIĞI TEŞKİLATI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİNDE DEĞİŞİKLİK YAPILMASI HAKKINDA CUMHURBAŞKANLIĞI KARARNAMESİ TASLAĞI KARŞILAŞTIRMA CETVELİ\nGENEL GEREKÇE\n...\nMADDE 1- 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 11 inci maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir.\nMEVCUT METİN | TASLAK METİN\nKadrolar MADDE 11- (1) Cumhurbaşkanlığı Merkez Teşkilatının kadroları, Cumhurbaşkanı kararıyla belirlenir. | Kadrolar MADDE 11- (1) Cumhurbaşkanlığı Makamı, Cumhurbaşkanlığı İdari İşler Başkanlığı, Cumhurbaşkanı Yardımcılıkları ve Cumhurbaşkanlığı Politika Kurullarından oluşan Cumhurbaşkanlığı Merkez Teşkilatının kadroları, Cumhurbaşkanı kararıyla belirlenir.\nGerekçe:\nMADDE 2- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 96 ncı maddesi başlığı ile birlikte aşağıdaki şekilde değiştirilmiştir.\nMEVCUT METİN | TASLAK METİN\nDöner sermaye işletmesi | Strateji Geliştirme Başkanlığı MADDE 96- (1) Strateji Geliştirme Başkanlığının görev ve yetkileri şunlardır: a) 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 22/12/2005 tarihli ve 5436 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanunun 15 inci maddesi, Cumhurbaşkanlığı kararnameleri ve diğer mevzuatla strateji geliştirme ve mali hizmetler birimlerine verilen görevleri yapmak, b) Bakan tarafından verilen diğer görevleri yapmak.\nMADDE 96 - (1) Bakanlık, döner sermaye işletmeleri kurabilir.\n(2) Döner sermaye bütçeye bu amaçla konulacak ödeneklerle\nayni yardımlar döner sermaye faaliyetlerinden elde edilecek karlar\nayni yardımlar, döner sermaye faaliyetlerinden elde edilecek karlar,\nbağış ve yardımlardan oluşur.\n(3) Bağış ve yardımlar tahsis olunan sermaye ile sınırlı\nolmaksızın tahsis olunan sermaye tutarına eklenir.\n(4) Döner sermayenin işletilmesinden doğan karlar, ödenmiş\nsermaye tahsis edilen sermaye tutarına ulaşıncaya kadar döner\nsermaye, tahsis edilen sermaye tutarına ulaşıncaya kadar döner\nsermayeye eklenir.\n(5) İşletmelerin faaliyet alanları, gelirleri, giderleri ve denetimi\nile ilgili hususlar Hazine ve Maliye Bakanlığının uygun görüşü üzerine\nile ilgili hususlar Hazine ve Maliye Bakanlığının uygun görüşü üzerine\nBakanlıkça çıkarılan yönetmelikle belirlenir.\nGerekçe:\nMADDE 3- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 318 inci maddesinin birinci fıkrasının (e) bendi aşağıdaki şekilde değiştirilmiştir.\nMEVCUT METİN | TASLAK METİN",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b8",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (8. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "Destek Hizmetleri Genel Müdürlüğü MADDE 318 – (1) Destek Hizmetleri Genel Müdürlüğünün görev ve yetkileri şunlardır: ... e) Bakanlığa ait sosyal tesislerle ilgili işleri yürütmek, ... | Destek Hizmetleri Genel Müdürlüğü MADDE 318- (1) Destek Hizmetleri Genel Müdürlüğünün görev ve yetkileri şunlardır: ... e) Bakanlığa ait öğretmenevi ve akşam sanat okulu, misafirhane ve benzeri sosyal tesislere ilişkin usul ve esasları belirleyerek her türlü iş ve işlemleri yürütmek, ...\nGerekçe:\nMADDE 4- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 340 ıncı maddesinin birinci fıkrasında yer alan “teşkilatının” ibaresi “teşkilatı ve” şeklinde değiştirilmiş, birinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş, sonraki fıkra buna göre teselsül ettirilmiş ve mevcut ikinci fıkrasında yer alan “müfettişlerin” ibaresinden sonra gelmek üzere “ve müfettiş yardımcılarının” ibaresi eklenmiştir.\nMEVCUT METİN | TASLAK METİN\nTeftiş Kurulu Başkanlığı MADDE 340 - (1) Teftiş Kurulu Başkanlığı, Bakanın emri veya onayı üzerine, Genelkurmay Başkanlığı ve Kuvvet Komutanlıkları ile Bakanlık teşkilatının bağlı, ilgili ve ilişkili kurum ve kuruluşları ile bu kurum ve kuruluşların ve Türk Silahlı Kuvvetlerini Güçlendirme Vakfının birlikte veya ayrı ayrı sermayesinin en az yüzde ellisine sahip olduğu şirketlerin her türlü faaliyet, hesap ve işlemlerini teftiş etmeye, incelemeye ve soruşturmaya yetkilidir. (2) Teftiş Kurulu Başkanlığının çalışma usul ve esasları, müfettişlerin görev, yetki ve sorumlulukları ile diğer hususlar Millî Savunma Bakanlığınca çıkarılan yönetmelikle belirlenir. | Teftiş Kurulu Başkanlığı MADDE 340- (1) Teftiş Kurulu Başkanlığı, Bakanın emri veya onayı üzerine, Genelkurmay Başkanlığı ve Kuvvet Komutanlıkları ile Bakanlık teşkilatı ve bağlı, ilgili ve ilişkili kurum ve kuruluşları ile bu kurum ve kuruluşların ve Türk Silahlı Kuvvetlerini Güçlendirme Vakfının birlikte veya ayrı ayrı sermayesinin en az yüzde ellisine sahip olduğu şirketlerin her türlü faaliyet, hesap ve işlemlerini teftiş etmeye, incelemeye ve soruşturmaya yetkilidir. (2) Teftiş Kurulu Başkanlığında 375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi uyarınca müfettiş ve müfettiş yardımcısı istihdam edilebilir. (3) Teftiş Kurulu Başkanlığının çalışma usul ve esasları, müfettişlerin ve müfettiş yardımcılarının görev, yetki ve sorumlulukları ile diğer hususlar Millî Savunma Bakanlığınca çıkarılan yönetmelikle belirlenir.\nGerekçe:\nMADDE 5- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 343/A maddesi yürürlükten kaldırılmıştır.\nM | EVCUT METİN | TASLAK METİN\nTeknik Hizmetler Dairesi Başkanlığı MADDE 343/A- (1) Teknik Hizmetler Dairesi Başkanlığının görev ve yetkileri şunlardır: a) İlgili mevzuat uyarınca savunma sanayi güvenliği faaliyetlerini yürütmek, b) Türk Silahlı Kuvvetleri envanterine giren ikmal maddelerinin kodlandırma faaliyetlerini yürütmek, c) Bakanlık Kimyasal, Biyolojik, Radyolojik ve Nükleer (KBRN) Savunma Vizyonunu oluşturmak, KBRN Savunma Stratejik Planlarını hazırlamak, milli KBRN savunma ürünlerinin geliştirilmesi, test ve sertifikasyon merkezinin kurulması ve işletilmesi, altyapı ve eğitim için çalışmalar yapmak, ç) AR-GE ve teknoloji yönetim faaliyetlerini gerçekleştirmek, d) Türk Silahlı Kuvvetlerinin ihtiyacını karşılamak amacıyla sözleşmeye bağlanan; silah, mühimmat, roket, füze, araç, makine ve teçhizata ait teknik süreçleri yönetmek, ürün ve üretim hattı kalifikasyonu yapmak, e) Türk Silahlı Kuvvetlerinin ihtiyacı çerçevesinde tedarik edilecek olan ortak ihtiyaç malzemeleri ile modernizasyon projelerine ait teknik şartname faaliyetlerini yürütmek, f) Bakanlık merkez ve taşra teşkilatı, Genelkurmay Başkanlığı ve kuvvet komutanlıkları ile bağlı, ilgili kurum ve kuruluşlara ait olan atış alanı, test ekipmanları tahsisi ve personel görevlendirilmesi ile test ve değerlendirme faaliyetlerini yürütmek, g) NATO Standardizasyon Anlaşması (STANAG) ve Müttefik | Teknik Hizmetler Dairesi Başkanlığı MADDE 343/A- Mülga",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Destek Hizmetleri Genel Müdürlüğü MADDE 318 – (1) Destek Hizmetleri Genel Müdürlüğünün görev ve yetkileri şunlardır: ... e) Bakanlığa ait sosyal tesislerle ilgili işleri yürütmek, ... | Destek Hizmetleri Genel Müdürlüğü MADDE 318- (1) Destek Hizmetleri Genel Müdürlüğünün görev ve yetkileri şunlardır: ... e) Bakanlığa ait öğretmenevi ve akşam sanat okulu, misafirhane ve benzeri sosyal tesislere ilişkin usul ve esasları belirleyerek her türlü iş ve işlemleri yürütmek, ...\nGerekçe:\nMADDE 4- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 340 ıncı maddesinin birinci fıkrasında yer alan “teşkilatının” ibaresi “teşkilatı ve” şeklinde değiştirilmiş, birinci fıkrasından sonra gelmek üzere aşağıdaki fıkra eklenmiş, sonraki fıkra buna göre teselsül ettirilmiş ve mevcut ikinci fıkrasında yer alan “müfettişlerin” ibaresinden sonra gelmek üzere “ve müfettiş yardımcılarının” ibaresi eklenmiştir.\nMEVCUT METİN | TASLAK METİN\nTeftiş Kurulu Başkanlığı MADDE 340 - (1) Teftiş Kurulu Başkanlığı, Bakanın emri veya onayı üzerine, Genelkurmay Başkanlığı ve Kuvvet Komutanlıkları ile Bakanlık teşkilatının bağlı, ilgili ve ilişkili kurum ve kuruluşları ile bu kurum ve kuruluşların ve Türk Silahlı Kuvvetlerini Güçlendirme Vakfının birlikte veya ayrı ayrı sermayesinin en az yüzde ellisine sahip olduğu şirketlerin her türlü faaliyet, hesap ve işlemlerini teftiş etmeye, incelemeye ve soruşturmaya yetkilidir. (2) Teftiş Kurulu Başkanlığının çalışma usul ve esasları, müfettişlerin görev, yetki ve sorumlulukları ile diğer hususlar Millî Savunma Bakanlığınca çıkarılan yönetmelikle belirlenir. | Teftiş Kurulu Başkanlığı MADDE 340- (1) Teftiş Kurulu Başkanlığı, Bakanın emri veya onayı üzerine, Genelkurmay Başkanlığı ve Kuvvet Komutanlıkları ile Bakanlık teşkilatı ve bağlı, ilgili ve ilişkili kurum ve kuruluşları ile bu kurum ve kuruluşların ve Türk Silahlı Kuvvetlerini Güçlendirme Vakfının birlikte veya ayrı ayrı sermayesinin en az yüzde ellisine sahip olduğu şirketlerin her türlü faaliyet, hesap ve işlemlerini teftiş etmeye, incelemeye ve soruşturmaya yetkilidir. (2) Teftiş Kurulu Başkanlığında 375 sayılı Kanun Hükmünde Kararnamenin ek 24 üncü maddesi uyarınca müfettiş ve müfettiş yardımcısı istihdam edilebilir. (3) Teftiş Kurulu Başkanlığının çalışma usul ve esasları, müfettişlerin ve müfettiş yardımcılarının görev, yetki ve sorumlulukları ile diğer hususlar Millî Savunma Bakanlığınca çıkarılan yönetmelikle belirlenir.\nGerekçe:\nMADDE 5- 1 sayılı Cumhurbaşkanlığı Kararnamesinin 343/A maddesi yürürlükten kaldırılmıştır.\nM | EVCUT METİN | TASLAK METİN\nTeknik Hizmetler Dairesi Başkanlığı MADDE 343/A- (1) Teknik Hizmetler Dairesi Başkanlığının görev ve yetkileri şunlardır: a) İlgili mevzuat uyarınca savunma sanayi güvenliği faaliyetlerini yürütmek, b) Türk Silahlı Kuvvetleri envanterine giren ikmal maddelerinin kodlandırma faaliyetlerini yürütmek, c) Bakanlık Kimyasal, Biyolojik, Radyolojik ve Nükleer (KBRN) Savunma Vizyonunu oluşturmak, KBRN Savunma Stratejik Planlarını hazırlamak, milli KBRN savunma ürünlerinin geliştirilmesi, test ve sertifikasyon merkezinin kurulması ve işletilmesi, altyapı ve eğitim için çalışmalar yapmak, ç) AR-GE ve teknoloji yönetim faaliyetlerini gerçekleştirmek, d) Türk Silahlı Kuvvetlerinin ihtiyacını karşılamak amacıyla sözleşmeye bağlanan; silah, mühimmat, roket, füze, araç, makine ve teçhizata ait teknik süreçleri yönetmek, ürün ve üretim hattı kalifikasyonu yapmak, e) Türk Silahlı Kuvvetlerinin ihtiyacı çerçevesinde tedarik edilecek olan ortak ihtiyaç malzemeleri ile modernizasyon projelerine ait teknik şartname faaliyetlerini yürütmek, f) Bakanlık merkez ve taşra teşkilatı, Genelkurmay Başkanlığı ve kuvvet komutanlıkları ile bağlı, ilgili kurum ve kuruluşlara ait olan atış alanı, test ekipmanları tahsisi ve personel görevlendirilmesi ile test ve değerlendirme faaliyetlerini yürütmek, g) NATO Standardizasyon Anlaşması (STANAG) ve Müttefik | Teknik Hizmetler Dairesi Başkanlığı MADDE 343/A- Mülga",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:mevzuat_hazirlama_usul_ve_esaslari_hakkinda_ek4b9",
+   "bolum": "EKLER",
+   "madde_no": "Ek-4 (9. bölüm)",
+   "madde_basligi": "ÖRNEK 1/A- MÜSTAKİL TASLAK",
+   "tam_metin": "Yayınlar (AP) hakkında görüş oluşturmak, ilgili koordinatör makama bildirmek, ğ) NATO Ulusal Silahlanma Yöneticileri Konferansı (CNAD) kapsamında Ulusal Silahlanma Direktörlüğü sekretaryasını yapmak, h) Türk Standardları Enstitüsü tarafından hazırlanan standart taslakları hakkında Bakanlık görüşünü oluşturmak, ı) Bakan tarafından verilen diğer görevleri yapmak.\nGerekçe:\nMADDE 6- 1 sayılı Cumhurbaşkanlığı Kararnamesine 348 inci maddesinden sonra gelmek üzere aşağıdaki madde eklenmiştir.\nMEVCUT METİN | TASLAK METİN\nYeni Madde | Yurtdışı teşkilatı MADDE 348/A- (1) Bakanlık yurtdışı teşkilatı kurmaya yetkilidir.\nGerekçe:\nMADDE 7- 1 sayılı Cumhurbaşkanlığı Kararnamesinin Altıncı Kısmının Sekizinci Bölümüne aşağıdaki geçici madde eklenmiştir.\nMEVCUT METİN | TASLAK METİN\nYeni Madde | GEÇİCİ MADDE 2- (1) 2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesinin eki (I) sayılı Cetvelin İçişleri Bakanlığı bölümünde yer alan İl Mahalli İdareler Müdürü unvanlı kadrolar İdare ve Denetim Müdürü şeklinde değiştirilmiştir. (2) İçişleri Bakanlığı taşra teşkilatında İl Mahalli İdareler Müdürü kadrolarında bulunanlar bu maddenin yürürlüğe girdiği tarihte kadro dereceleriyle durumlarına uygun İdare ve Denetim Müdürü kadrolarına başkaca bir işleme gerek kalmaksızın atanmış\nsayılır.\nGerekçe:\nMADDE 8- Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.\nGerekçe:\nMADDE 9- Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.\nGerekçe:\n*NOTLAR:\n1- Karşılaştırma cetvelinde çıkarılan ibareler mevcut metin sütununda kırmızı ve üstü çizili olarak, eklenen ibareler taslak metin sütununda mavi\nrenkli olarak gösterilir.\n2- Mevcut metin ve taslak metin satırları farklı renklerde ve hafif tonlarda gölgelendirilir.\nEkleri ayrıca (word) indirmek için tıklayınız",
+   "fikralar": [
+    {
+     "fikra_no": 0,
+     "metin": "Yayınlar (AP) hakkında görüş oluşturmak, ilgili koordinatör makama bildirmek, ğ) NATO Ulusal Silahlanma Yöneticileri Konferansı (CNAD) kapsamında Ulusal Silahlanma Direktörlüğü sekretaryasını yapmak, h) Türk Standardları Enstitüsü tarafından hazırlanan standart taslakları hakkında Bakanlık görüşünü oluşturmak, ı) Bakan tarafından verilen diğer görevleri yapmak.\nGerekçe:\nMADDE 6- 1 sayılı Cumhurbaşkanlığı Kararnamesine 348 inci maddesinden sonra gelmek üzere aşağıdaki madde eklenmiştir.\nMEVCUT METİN | TASLAK METİN\nYeni Madde | Yurtdışı teşkilatı MADDE 348/A- (1) Bakanlık yurtdışı teşkilatı kurmaya yetkilidir.\nGerekçe:\nMADDE 7- 1 sayılı Cumhurbaşkanlığı Kararnamesinin Altıncı Kısmının Sekizinci Bölümüne aşağıdaki geçici madde eklenmiştir.\nMEVCUT METİN | TASLAK METİN\nYeni Madde | GEÇİCİ MADDE 2- (1) 2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesinin eki (I) sayılı Cetvelin İçişleri Bakanlığı bölümünde yer alan İl Mahalli İdareler Müdürü unvanlı kadrolar İdare ve Denetim Müdürü şeklinde değiştirilmiştir. (2) İçişleri Bakanlığı taşra teşkilatında İl Mahalli İdareler Müdürü kadrolarında bulunanlar bu maddenin yürürlüğe girdiği tarihte kadro dereceleriyle durumlarına uygun İdare ve Denetim Müdürü kadrolarına başkaca bir işleme gerek kalmaksızın atanmış\nsayılır.\nGerekçe:\nMADDE 8- Bu Cumhurbaşkanlığı Kararnamesi yayımı tarihinde yürürlüğe girer.\nGerekçe:\nMADDE 9- Bu Cumhurbaşkanlığı Kararnamesi hükümlerini Cumhurbaşkanı yürütür.\nGerekçe:\n*NOTLAR:\n1- Karşılaştırma cetvelinde çıkarılan ibareler mevcut metin sütununda kırmızı ve üstü çizili olarak, eklenen ibareler taslak metin sütununda mavi\nrenkli olarak gösterilir.\n2- Mevcut metin ve taslak metin satırları farklı renklerde ve hafif tonlarda gölgelendirilir.\nEkleri ayrıca (word) indirmek için tıklayınız",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}

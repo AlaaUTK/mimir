@@ -1,0 +1,514 @@
+{
+ "mevzuat_id": "mevzuat:kanun_2918",
+ "ad": "2918 sayılı Karayolları Trafik Kanunu",
+ "kisa_ad": "2918 s. Karayolları Trafik Kanunu",
+ "madde_prefix": "kanun_2918",
+ "norm_turu": "Kanun",
+ "norm_seviyesi": 2,
+ "degistirilemez": true,
+ "yururluk_tarihi": null,
+ "kaynak_dosya": "2918 Karayolları Trafik Kanunu.pdf",
+ "maddeler": [
+  {
+   "madde_id": "madde:kanun_2918_m1",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam",
+   "madde_no": "Madde 1",
+   "madde_basligi": "Amaç",
+   "tam_metin": "(1) Bu Kanunun amacı, karayollarında, can ve mal güvenliği yönünden trafik düzenini sağlamak ve trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri belirlemektir.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunun amacı, karayollarında, can ve mal güvenliği yönünden trafik düzenini sağlamak ve trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri belirlemektir.",
+     "bentler": []
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2918_m2",
+   "bolum": "BİRİNCİ BÖLÜM - Amaç ve Kapsam",
+   "madde_no": "Madde 2",
+   "madde_basligi": "Kapsam",
+   "tam_metin": "(1) Bu Kanun, trafikle ilgili kuralları, şartları, hak ve yükümlülükleri, bunların uygulanmasını ve denetlenmesini, ilgili kuruluşları ve bunların görev, yetki ve sorumluluk, çalışma usulleri ile diğer hükümleri kapsar.\n(2) Bu Kanun, karayollarında uygulanır. Ancak aksine bir hüküm yoksa;\na) Karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile,\nb) Erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, Bu Kanun hükümleri uygulanır.",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanun, trafikle ilgili kuralları, şartları, hak ve yükümlülükleri, bunların uygulanmasını ve denetlenmesini, ilgili kuruluşları ve bunların görev, yetki ve sorumluluk, çalışma usulleri ile diğer hükümleri kapsar.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Bu Kanun, karayollarında uygulanır. Ancak aksine bir hüküm yoksa;",
+     "bentler": [
+      {
+       "bent_no": "a",
+       "metin": "Karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile,"
+      },
+      {
+       "bent_no": "b",
+       "metin": "Erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, Bu Kanun hükümleri uygulanır."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "madde_id": "madde:kanun_2918_m3",
+   "bolum": "İKİNCİ BÖLÜM - Tanımlar",
+   "madde_no": "Madde 3",
+   "madde_basligi": "Tanımlar",
+   "tam_metin": "(1) Bu Kanunda kullanılan terimlerin tanımları aşağıda gösterilmiştir.\n(2) Trafik: Yayaların, hayvanların ve araçların karayolları üzerindeki hal ve hareketleridir.\n(3) Karayolu: Trafik için, kamunun yararlanmasına açık olan arazi şeridi, köprüler ve alanlardır.\n(4) Karayolu yapısı: Karayolunun kendisi ile karayolunun üstünde, yanında, al tında veya yukarısındaki; ada, ayırıcı, otokorkuluk, istinat duvarı, köprü, tünel, menfez ve benzeri yapılardır.\n(5) Mülk: Devlete, kamuya, gerçek ya da tüzelkişilere ait olan taşınmaz mallardır.\n(6) Karayolu sınır çizgisi: Kamulaştırılmış, kamuya terk veya tahsis edilmiş karayolunda; mülkle olan sınır çizgisi, Diğer karayollarında; yarmaca, şevden sonra hendek varsa hendek dış kenarı, hendek yoksa şev üst kenarı, dolguda şev etek çizgisi, Yaya yolu ayrılmış karayolunda ise yaya yolunun mülkle birleştiği çizgidir.\n(7) İki yönlü karayolu: Taşıt yolunun her iki yöndeki taşıt trafiği için kullanıldığı karayoludur.\n(8) Tek yönlü karayolu: Taşıt yolunun yalnız bir yöndeki taşıt trafiği için kullanıldığı karayoludur.\n(9) Bölünmüş karayolu: Bir yöndeki trafiğe ait taşıt yolunun bir ayırıcı ile belirli şekilde diğer taşıt yolundan ayrılması ile meydana gelen karayoludur.\n(10) Erişme kontrollü karayolu (otoyol - ekspresyol): Özellikle transit trafiğe tahsis edilen, belirli yerler ve şartlar dışında giriş ve çıkışın yasaklandığı, yaya, hayvan ve motorsuz araçların giremediği, ancak, izin verilen motorlu araçların yararlandığı ve trafiğin özel kontrola tabi tutulduğu karayoludur.\n(11) Geçiş yolu: Araçların bir mülke girip çıkması için yapılmış olan yolun, karayolu üzerinde bulunan kısmıdır.\n(12) Bağlantı yolu: Bir kavşak yakınında karayolu taşıt yollarının birbirine bağlanmasını sağlayan, kavşak alanı dışında kalan ve bir yönlü trafiğe ayrılmış olan karayolu kısmıdır.\n(13) Anayol: Anatrafiğe açık olan ve bunu kesen karayolundaki trafiğin, bu yolu geçerken veya bu yola girerken, ilk geçiş hakkını vermesi gerektiği işaretlerle belirlenmiş karayoludur.\n(14) Tali yol: Genel olarak üzerindeki trafik yoğunluğu bakımından, bağlandığı yoldan daha az önemde olan yoldur.\n(15) Taşıt yolu: (Kaplama): Karayolunun genel olarak taşıt trafiğince kullanılan kısmıdır.\n(16) Yaya yolu (Yaya kaldırımı): Karayolunun, taşıt yolu kenarı ile gerçek veya tüzelkişilere ait mülkler arasında kalan ve yalnız yayaların kullanımına ayrılmış olan kısmıdır.\n(17) Bisiklet yolu: (Değişik:24/12/2020-7261/22 md.) Bisiklet ve elektrikli skuter sürüşüne ayrılan, taşıt yolu ve yaya alanları ile kesişim noktaları hariç diğer araç ve yaya trafiğine kapalı yoldur.\n(18) Yaya geçidi: Taşıt yolunda, yayaların güvenli geçebilmelerini sağlamak üzere, trafik işaretleri ile belirlenmiş alandır.\n(19) Kavşak: İki veya daha fazla karayolunun kesişmesi veya birleşmesi ile oluşan ortak alandır.\n(20) Banket: Yaya yolu ayrılmamış karayolunda, taşıt yolu kenarı ile şev başı veya hendek iç üst kenarı arasında kalan ve olağan olarak yayaların ve hayvanların kullanacağı, zorunlu hallerde de araçların faydalanabileceği kısımdır.\n(21) Şerit: Taşıtların bir dizi halinde güvenle seyredebilmeleri için taşıt yolunun ayrılmış bir bölümüdür.\n(22) Alt geçit: Karayolunun diğer bir karayolu veya demiryolunu alttan geçmesini sağlayan yapıdır.\n(23) Üst geçit: Karayolunun, diğer bir karayolu veya demiryolunu üstten geçmesini sağlayan yapıdır.\n(24) Demiryolu geçidi (Hemzemin geçit): Karayolu ile demiryolunun aynı seviyede kesiştiği bariyerli veya bariyersiz geçitlerdir, Okul geçidi: Genel olarak okul öncesi, ilköğretim ve orta dereceli okulların çevresinde özellikle öğrencilerin geçmesi için taşıt yolunda ayrılmış ve bir trafik işareti ile belirlenmiş alandır.\n(25) Ada: Yayaların geçme ve durmalarına, taşıtlardan inip binmelerine yarayan, trafik akımını düzenleme ve trafik güvenliğini sağlama amacı ile yapılmış olan, araçların bulunamayacağı, koruyucu tertibatla belirlenmiş bölüm ve alanlardır.\n(26) Ayırıcı: Taşıt yollarını veya yol bölümlerini birbirinden ayıran bir taraftaki taşıtların diğer tarafa geçmesini engelleyen veya zorlaştıran karayolu yapısı, trafik tertibatı veya gereçtir.\n(27) Park yeri: Araçların park etmesi için kullanılan açık veya kapalı alandır.\n(28) Karayolu üzeri park yeri: Taşıt yolundaki veya buna bitişik alanlardaki park yeridir.\n(29) Karayolu dışı park yeri: Karayolu sınır çizgisi dışında olan ve bir geçiş yolu veya servis yolu ile taşıt yoluna bağlanan park yeridir.\n(30) Otomobil: (Değişik: 12/7/2013-6495/13 md.) Yapısı itibarıyla, sürücüsü dahil en fazla dokuz oturma yeri olan ve insan taşımak için imal edilmiş bulunan motorlu taşıttır.\n(31) Minibüs: (Mülga: 12/7/2013-6495/24 md.)\n(32) Kamyonet: (Değişik: 12/7/2013-6495/13 md.) Azami yüklü ağırlığı 3.500 kilogramı geçmeyen ve yük taşımak için imal edilmiş motorlu taşıttır. Sürücü ve yanındaki oturma yerleri dışında başka oturma yeri de bulunabilen, sürücü bölümü gövde ile birleşik kamyonetlere panelvan denir.\n(33) Kamyon: İzin verilebilen azami yüklü ağırlığı 3 500 Kg'dan fazla olan ve yük taşımak için imal edilmiş motorlu taşıttır.\n(34) Otobüs: (Değişik: 12/7/2013-6495/13 md.) Yolcu taşımacılığında kullanılan, sürücüsü dahil dokuzdan fazla oturma yeri olan motorlu taşıttır. Troleybüsler de bu sınıfa dahildir. Sürücüsü dahil oturma yeri on yediyi aşmayan otobüslere minibüs denir.\n(35) Çekici: Römork ve yarı römorkları çekmek için imal edilmiş olan ve yük taşımayan motorlu taşıttır.\n(36) Arazi taşıtı: Karayollarında yolcu veya yük taşıyabilecek şekilde imal edilmiş olmakla beraber bütün tekerlekleri motordan güç alan veya alabilen motorlu taşıtlardır.\n(37) Özel amaçlı taşıt: Özel amaçla insan veya eşya taşımak için imal edilmiş olan ve itfaiye, Cankurtaran, cenaze, radyo, sinema, televizyon, kütüphane, araştırma araçları ile bozuk veya hasara uğramış taşıt ve araçları çekmek veya taşımak, kaldırmak gibi özel işlerde kullanılan motorlu araçtır.\n(38) Kamu hizmeti taşıtı: Kamu hizmeti için yük veya yolcu taşıması yapan bütün taşıtlardır.\n(39) Personel servis aracı: (Ek: 17/10/1996-4199/1 md.) Herhangi bir kamu kurum ve kuruluşu veya özel veya tüzel kişilerin personelini bir akit karşılığı taşıyan şahıs veya şirketlere ait minibüs ve otobüs türündeki ticari araçlardır. Kamu kurum ve kuruluşları ile özel ve tüzel kişilere ait araçların kendi personelini veya yolcusunu taşıma işi bu tanımın kapsamına girmez.\n(40) Umum servis aracı: (Ek: 17/10/1996-4199/1 md.) Okul taşıtları ile personel servis araçlarının birlikte değerlendirilmesidir.\n(41) Kamp taşıtı: (Ek: 17/10/1996-4199/1 md.) Yük taşımasında kullanılmayan; iç dizaynı tatil yapmaya uygun teçhizatlarla donatılmış, hizmet edebileceği kadar yolcu taşıyabilen motorlu taşıttır.\n(42) Römork: Motorlu araçla çekilen insan veya yük taşımak için imal edilmiş motorsuz taşıttır.\n(43) Yarı römork: Bir kısmı motorlu taşıt veya araç üzerine oturan, taşıdığı yükün ve kendi ağırlığının bir kısmı motorlu araç tarafından taşınan römorkdur.\n(44) Hafif römork: Azami yüklü ağırlığı 750 Kg'ı geçmeyen römork veya yarı römorkdur.\n(45) Motosiklet: (Değişik: 12/7/2013-6495/13 md.) Azami tasarım hızı 45 km/saatten ve/veya silindir kapasitesi 50 santimetreküpten fazla olan sepetli veya sepetsiz iki veya üç tekerlekli motorlu taşıtlar ve net motor gücü 15 kilovatı, net ağırlığı 400 kilogramı, yük taşımacılığında kullanılanlar için ise net ağırlığı 550 kilogramı aşmayan dört tekerlekli motorlu taşıtlardır. Elektrik ile çalışanların net ağırlıklarının hesaplanmasında batarya ağırlıkları dikkate alınmaz. Bunlardan karoseri yük taşıyabilecek şekilde sandıklı veya özel biçimde yapılmış olan ve yolcu taşımalarında kullanılmayan üç tekerlekli motosikletlere yük motosikleti (triportör) denir.\n(46) Bisiklet: (Değişik: 12/7/2013-6495/13 md.) Üzerinde bulunan insanın adale gücü ile pedal veya el ile tekerleği döndürülmek suretiyle hareket eden motorsuz taşıtlardır. Azami sürekli anma gücü 0,25 KW’ı geçmeyen, hızlandıkça gücü düşen ve hızı en fazla 25 km/saate ulaştıktan sonra veya pedal çevrilmeye ara verildikten hemen sonra gücü tamamen kesilen elektrikli bisikletler de bu sınıfa girer.\n(47) Motorlu bisiklet (Moped): (Değişik: 12/7/2013-6495/13 md.) Azami hızı saatte 45 kilometreyi, içten yanmalı motorlu ise silindir hacmi 50 santimetreküpü, elektrik motorlu ise azami sürekli nominal güç çıkışı 4 kilovatı geçmeyen iki veya üç tekerlekli taşıtlar ile aynı özelliklere sahip net ağırlığı 350 kilogramı aşmayan dört tekerlekli motorlu taşıtlardır. Elektrik ile çalışanların net ağırlıklarının hesaplanmasında batarya ağırlıkları dikkate alınmaz.\n(48) Lastik tekerlekli traktör: Belirli şartlarda römork ve yarı römork çekebilen, ancak ticari amaçla taşımada kullanılmayan tarım araçlarıdır.\n(49) İş makineleri: (Değişik: 17/10/1996-4199/1 md.) Yol inşaat makineleri ile benzeri tarım, sanayi, bayındırlık, milli savunma ile çeşitli kuruluşların iş ve hizmetlerinde kullanılan; iş amacına göre üzerine çeşitli ekipmanlar monte edilmiş; karayolunda insan, hayvan, yük taşımasında kullanılamayan moturlu araçlardır.\n(50) Tramvay: Genellikle yerleşim birimleri içinde insan taşımasında kullanılan, karayolunda tekerlekleri raylar üzerinde hareket eden ve hareket gücünü dışarıdan sağlayan taşıttır.\n(51) Okul taşıtı: Genel olarak okul öncesi, ilköğretim ve orta dereceli okulların öğrencileri ile sadece gözetici ve hizmetlilerin taşınmalarında kullanılan taşıttır.\n(52) Taşıt katarı: Karayolunda bir birim olarak seyretmek üzere birbirine bağlanmış taşıtlardır.\n(53) Araç: Karayolunda kullanılabilen motorlu, motorsuz ve özel amaçlı taşıtlar ile iş makineleri ve lastik tekerlekli traktörlerin genel adıdır.\n(54) Taşıt: Karayolunda insan, hayvan ve yük taşımaya yarayan araçlardır. Bunlardan makine gücü ile yürütülenlere \"motorlu taşıt\" insan ve hayvan gücü ile yürütülenlere \"motorsuz taşıt\" denir.\n(55) Sürücü: (Değişik 17/10/1996-4199/1 md.) Karayolunda, motorlu veya motorsuz bir aracı veya taşıtı sevk ve idare eden kişidir.\n(56) Şoför: (Ek: 17/10/1996-4199/1 md.) Karayolunda, ticari olarak tescil edilmiş bir motorlu taşıtı süren kişidir.\n(57) Araç sahibi: Araç için adına yetkili idarece tescil belgesi verilmiş veya sahiplik veya satış belgesi düzenlenmiş kişidir.\n(58) İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır.\n(59) Yolcu: Aracı kullanan sürücü ile hizmetliler dışında araçta bulunan kişilerdir.\n(60) Hizmetli: Araçlarda, sürücü hariç, araç veya taşıma hizmetlerinde süreli veya süresiz çalışan kişiler ile iş makinelerinde sürücüden gayri kişilerdir.\n(61) Durak: Kamu hizmeti yapan yolcu taşıtlarının yolcu veya hizmetlileri bindirmek, indirmek için durakladıkları işaretlerle belirlenmiş yerdir.\n(62) Garaj: Araçların, genellikle uzun süre durmaları için kullanılan bakım veya servisinin de yapılabileceği kapalı veya açık olan yerlerdir.\n(63) Terminal: İnsan veya eşya taşımalarında, araçların indirme, bindirme, yükleme, boşaltma, aktarma yaptıkları ve ayrıca bilet satışı ile bekleme, haberleşme, şehir ulaşımı ve benzeri hizmetlerin de sağlandığı yerdir.\n(64) Servis istasyonu: Araçların bakım, onarım ve servislerinin yapıldığı açık veya kapalı yerdir.\n(65) Akaryakıt istasyonu: Araçların esas itibariyle akaryakıt, yağ ve basınçlı hava gibi ihtiyaçlarının sağlandığı yerdir.\n(66) Muayene istasyonu: Araçların niteliklerini tespit ve kontrol edebilecek cihaz ve personeli bulunan ve teknik kontrolü yapılan yerdir.\n(67) Trafik kazası: Karayolu üzerinde hareket halinde olan bir veya birden fazla aracın karıştığı ölüm, yaralanma ve zararla sonuçlanmış olan olaydır.\n(68) Durma: Her türlü trafik zorunlulukları nedeni ile aracın durdurulmasıdır.\n(69) Duraklama: Trafik zorunlulukları dışında araçların, insan indirmek ve bindirmek, eşya yüklemek, boşaltmak veya beklemek amacı ile kısa bir süre için durdurulmasıdır.\n(70) Park etme: Araçların, durma ve duraklaması gereken haller dışında bırakılmasıdır.\n(71) Geçiş hakkı: Yayaların ve araç kullananların diğer yaya ve araç kullananlara göre, yolu kullanmak sırasındaki öncelik hakkıdır.\n(72) Geçiş üstünlüğü: Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlama veya yasaklarına bağlı olmamalarıdır.\n(73) Taşıma sınırı (Kapasite): Bir aracın güvenle taşıyabileceği en çok yük ağırlığı veya yolcu sayısıdır.\n(74) Gabari: Araçların, yüklü veya yüksüz olarak karayolunda güvenli seyirlerini temin amacı ile uzunluk, genişlik ve yüksekliklerini belirleyen ölçülerdir.\n(75) Azami ağırlık: Taşıtın güvenle taşıyabileceği azami yükle birlikte ağırlığıdır.\n(76) Yüksüz ağırlık: Üzerinde insan veya eşya (yük) bulunmayan ve akaryakıt deposu dolu olan bir aracın taşınması zorunlu alet, edevat ve donatımı ile birlikte toplam ağırlığıdır.\n(77) Yüklü ağırlık: Bir taşıtın yüksüz ağırlığı ile taşımakta olduğu sürücü, hizmetli, yolcu ve eşyanın toplam ağırlığıdır.\n(78) Dingil ağırlığı: Araçlarda aynı dingile bağlı tekerleklerden karayolu yapısına aktarılan ağırlıktır, Azami dingil ağırlığı: Araçların karayolu yapılarından güvenle ve yapıya zarar vermeden geçebilmeleri için saptanan dingil ağırlığıdır.\n(79) Azami toplam ağırlık: Araçların karayolu yapılarından güvenle ve yapıya zarar vermeden geçebilmeleri için saptanan toplam ağırlıktır.\n(80) Trafik işaretleri: Trafiği düzenleme amacı ile kullanılan işaret levhaları, ışıklı ve sesli işaretler, yer işaretlemeleri ile trafik zabıtası veya diğer yetkililerin trafiği yönetmek için yaptıkları hareketlerdir.\n(81) İşaret levhası: Sabit veya taşınabilir bir mesnet üzerine yerleştirilmiş ve üzerindeki sembol, renk ve yazı ile özel bir talimatın aktarılmasını sağlayan trafik tertibatıdır.\n(82) Işıklı ve sesli işaretler: Trafiği düzenlemede kullanılan ışıklı ve sesli, sabit veya taşınabilir, elle kumanda edilebilen veya otomatik çalışan, üzerinde çeşitli renk, şekil, sembol, yazı bulunan ve belirli yanma süresi olan, ışık veya sesle özel bir talimatın aktarılmasını sağlayan trafik tertibatıdır.\n(83) İşaretleme: Taşıt yolu ile bordür, ada, ayırıcı, otokorkuluk gibi karayolu elemanları üzerindeki çeşitli renkte çizgi, şekil, sembol, yazı ve yansıtıcı ve benzerleri ile özel bir talimatın aktarılmasını sağlayan tertibattır.\n(84) Trafikten men: Trafik zabıtasınca, bu Kanunda belirtilen hallerde araçla ilgili belgelerin alınması ve aracın belirli bir yere çekilerek trafikten alıkonulmasıdır.\n(85) Motorlu taşıt sürücüsü sertifikası: (Ek: 12/7/2013-6495/13 md.) Teorik ve uygulamalı sınavlarda başarı gösteren sürücü adaylarına verilen belgedir.\n(86) Sürücü belgesi: (Ek: 12/7/2013-6495/13 md.) Bu Kanunda belirtilen motorlu araçların sürülmesine yetki veren belgedir.\n(87) Uluslararası sürücü belgesi: (Ek: 12/7/2013-6495/13 md.) İki veya çok taraflı anlaşmalar uyarınca sınıflarına göre araç kullananlara belli süre ile verilen belgedir.\n(88) Elektrikli skuter (e-skuter): (Ek:24/12/2020-7261/22 md.) Hızı en fazla 25 km/saate ulaşan, tekerlekli, ayak tahtası ve tutamağı olabilen, dikey bir direksiyon mekanizması içerebilen ve ayakta kullanılan taşıtlardır.\n(89) Bisiklet şeridi: (Ek:24/12/2020-7261/22 md.) Yol seviyesinde bisiklet ve elektrikli skuter kullanımı için özel olarak belirlenmiş ve yer işaretlemesi ile ayrılmış bölümdür.\n(90) Bu Kanunun uygulaması ile ilgili diğer tanım ve terimler yönetmelikte gösterilir. (Ek cümle: 12/7/2013-6495/13 md.) Bu maddedeki tanım ve terimlerle ilgili olarak vergi kanunları hükümleri saklıdır. İKİNCİ KISIM Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+   "fikralar": [
+    {
+     "fikra_no": 1,
+     "metin": "Bu Kanunda kullanılan terimlerin tanımları aşağıda gösterilmiştir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 2,
+     "metin": "Trafik: Yayaların, hayvanların ve araçların karayolları üzerindeki hal ve hareketleridir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 3,
+     "metin": "Karayolu: Trafik için, kamunun yararlanmasına açık olan arazi şeridi, köprüler ve alanlardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 4,
+     "metin": "Karayolu yapısı: Karayolunun kendisi ile karayolunun üstünde, yanında, al tında veya yukarısındaki; ada, ayırıcı, otokorkuluk, istinat duvarı, köprü, tünel, menfez ve benzeri yapılardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 5,
+     "metin": "Mülk: Devlete, kamuya, gerçek ya da tüzelkişilere ait olan taşınmaz mallardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 6,
+     "metin": "Karayolu sınır çizgisi: Kamulaştırılmış, kamuya terk veya tahsis edilmiş karayolunda; mülkle olan sınır çizgisi, Diğer karayollarında; yarmaca, şevden sonra hendek varsa hendek dış kenarı, hendek yoksa şev üst kenarı, dolguda şev etek çizgisi, Yaya yolu ayrılmış karayolunda ise yaya yolunun mülkle birleştiği çizgidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 7,
+     "metin": "İki yönlü karayolu: Taşıt yolunun her iki yöndeki taşıt trafiği için kullanıldığı karayoludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 8,
+     "metin": "Tek yönlü karayolu: Taşıt yolunun yalnız bir yöndeki taşıt trafiği için kullanıldığı karayoludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 9,
+     "metin": "Bölünmüş karayolu: Bir yöndeki trafiğe ait taşıt yolunun bir ayırıcı ile belirli şekilde diğer taşıt yolundan ayrılması ile meydana gelen karayoludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 10,
+     "metin": "Erişme kontrollü karayolu (otoyol - ekspresyol): Özellikle transit trafiğe tahsis edilen, belirli yerler ve şartlar dışında giriş ve çıkışın yasaklandığı, yaya, hayvan ve motorsuz araçların giremediği, ancak, izin verilen motorlu araçların yararlandığı ve trafiğin özel kontrola tabi tutulduğu karayoludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 11,
+     "metin": "Geçiş yolu: Araçların bir mülke girip çıkması için yapılmış olan yolun, karayolu üzerinde bulunan kısmıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 12,
+     "metin": "Bağlantı yolu: Bir kavşak yakınında karayolu taşıt yollarının birbirine bağlanmasını sağlayan, kavşak alanı dışında kalan ve bir yönlü trafiğe ayrılmış olan karayolu kısmıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 13,
+     "metin": "Anayol: Anatrafiğe açık olan ve bunu kesen karayolundaki trafiğin, bu yolu geçerken veya bu yola girerken, ilk geçiş hakkını vermesi gerektiği işaretlerle belirlenmiş karayoludur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 14,
+     "metin": "Tali yol: Genel olarak üzerindeki trafik yoğunluğu bakımından, bağlandığı yoldan daha az önemde olan yoldur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 15,
+     "metin": "Taşıt yolu: (Kaplama): Karayolunun genel olarak taşıt trafiğince kullanılan kısmıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 16,
+     "metin": "Yaya yolu (Yaya kaldırımı): Karayolunun, taşıt yolu kenarı ile gerçek veya tüzelkişilere ait mülkler arasında kalan ve yalnız yayaların kullanımına ayrılmış olan kısmıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 17,
+     "metin": "Bisiklet yolu: (Değişik:24/12/2020-7261/22 md.) Bisiklet ve elektrikli skuter sürüşüne ayrılan, taşıt yolu ve yaya alanları ile kesişim noktaları hariç diğer araç ve yaya trafiğine kapalı yoldur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 18,
+     "metin": "Yaya geçidi: Taşıt yolunda, yayaların güvenli geçebilmelerini sağlamak üzere, trafik işaretleri ile belirlenmiş alandır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 19,
+     "metin": "Kavşak: İki veya daha fazla karayolunun kesişmesi veya birleşmesi ile oluşan ortak alandır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 20,
+     "metin": "Banket: Yaya yolu ayrılmamış karayolunda, taşıt yolu kenarı ile şev başı veya hendek iç üst kenarı arasında kalan ve olağan olarak yayaların ve hayvanların kullanacağı, zorunlu hallerde de araçların faydalanabileceği kısımdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 21,
+     "metin": "Şerit: Taşıtların bir dizi halinde güvenle seyredebilmeleri için taşıt yolunun ayrılmış bir bölümüdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 22,
+     "metin": "Alt geçit: Karayolunun diğer bir karayolu veya demiryolunu alttan geçmesini sağlayan yapıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 23,
+     "metin": "Üst geçit: Karayolunun, diğer bir karayolu veya demiryolunu üstten geçmesini sağlayan yapıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 24,
+     "metin": "Demiryolu geçidi (Hemzemin geçit): Karayolu ile demiryolunun aynı seviyede kesiştiği bariyerli veya bariyersiz geçitlerdir, Okul geçidi: Genel olarak okul öncesi, ilköğretim ve orta dereceli okulların çevresinde özellikle öğrencilerin geçmesi için taşıt yolunda ayrılmış ve bir trafik işareti ile belirlenmiş alandır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 25,
+     "metin": "Ada: Yayaların geçme ve durmalarına, taşıtlardan inip binmelerine yarayan, trafik akımını düzenleme ve trafik güvenliğini sağlama amacı ile yapılmış olan, araçların bulunamayacağı, koruyucu tertibatla belirlenmiş bölüm ve alanlardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 26,
+     "metin": "Ayırıcı: Taşıt yollarını veya yol bölümlerini birbirinden ayıran bir taraftaki taşıtların diğer tarafa geçmesini engelleyen veya zorlaştıran karayolu yapısı, trafik tertibatı veya gereçtir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 27,
+     "metin": "Park yeri: Araçların park etmesi için kullanılan açık veya kapalı alandır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 28,
+     "metin": "Karayolu üzeri park yeri: Taşıt yolundaki veya buna bitişik alanlardaki park yeridir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 29,
+     "metin": "Karayolu dışı park yeri: Karayolu sınır çizgisi dışında olan ve bir geçiş yolu veya servis yolu ile taşıt yoluna bağlanan park yeridir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 30,
+     "metin": "Otomobil: (Değişik: 12/7/2013-6495/13 md.) Yapısı itibarıyla, sürücüsü dahil en fazla dokuz oturma yeri olan ve insan taşımak için imal edilmiş bulunan motorlu taşıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 31,
+     "metin": "Minibüs: (Mülga: 12/7/2013-6495/24 md.)",
+     "bentler": []
+    },
+    {
+     "fikra_no": 32,
+     "metin": "Kamyonet: (Değişik: 12/7/2013-6495/13 md.) Azami yüklü ağırlığı 3.500 kilogramı geçmeyen ve yük taşımak için imal edilmiş motorlu taşıttır. Sürücü ve yanındaki oturma yerleri dışında başka oturma yeri de bulunabilen, sürücü bölümü gövde ile birleşik kamyonetlere panelvan denir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 33,
+     "metin": "Kamyon: İzin verilebilen azami yüklü ağırlığı 3 500 Kg'dan fazla olan ve yük taşımak için imal edilmiş motorlu taşıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 34,
+     "metin": "Otobüs: (Değişik: 12/7/2013-6495/13 md.) Yolcu taşımacılığında kullanılan, sürücüsü dahil dokuzdan fazla oturma yeri olan motorlu taşıttır. Troleybüsler de bu sınıfa dahildir. Sürücüsü dahil oturma yeri on yediyi aşmayan otobüslere minibüs denir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 35,
+     "metin": "Çekici: Römork ve yarı römorkları çekmek için imal edilmiş olan ve yük taşımayan motorlu taşıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 36,
+     "metin": "Arazi taşıtı: Karayollarında yolcu veya yük taşıyabilecek şekilde imal edilmiş olmakla beraber bütün tekerlekleri motordan güç alan veya alabilen motorlu taşıtlardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 37,
+     "metin": "Özel amaçlı taşıt: Özel amaçla insan veya eşya taşımak için imal edilmiş olan ve itfaiye, Cankurtaran, cenaze, radyo, sinema, televizyon, kütüphane, araştırma araçları ile bozuk veya hasara uğramış taşıt ve araçları çekmek veya taşımak, kaldırmak gibi özel işlerde kullanılan motorlu araçtır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 38,
+     "metin": "Kamu hizmeti taşıtı: Kamu hizmeti için yük veya yolcu taşıması yapan bütün taşıtlardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 39,
+     "metin": "Personel servis aracı: (Ek: 17/10/1996-4199/1 md.) Herhangi bir kamu kurum ve kuruluşu veya özel veya tüzel kişilerin personelini bir akit karşılığı taşıyan şahıs veya şirketlere ait minibüs ve otobüs türündeki ticari araçlardır. Kamu kurum ve kuruluşları ile özel ve tüzel kişilere ait araçların kendi personelini veya yolcusunu taşıma işi bu tanımın kapsamına girmez.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 40,
+     "metin": "Umum servis aracı: (Ek: 17/10/1996-4199/1 md.) Okul taşıtları ile personel servis araçlarının birlikte değerlendirilmesidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 41,
+     "metin": "Kamp taşıtı: (Ek: 17/10/1996-4199/1 md.) Yük taşımasında kullanılmayan; iç dizaynı tatil yapmaya uygun teçhizatlarla donatılmış, hizmet edebileceği kadar yolcu taşıyabilen motorlu taşıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 42,
+     "metin": "Römork: Motorlu araçla çekilen insan veya yük taşımak için imal edilmiş motorsuz taşıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 43,
+     "metin": "Yarı römork: Bir kısmı motorlu taşıt veya araç üzerine oturan, taşıdığı yükün ve kendi ağırlığının bir kısmı motorlu araç tarafından taşınan römorkdur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 44,
+     "metin": "Hafif römork: Azami yüklü ağırlığı 750 Kg'ı geçmeyen römork veya yarı römorkdur.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 45,
+     "metin": "Motosiklet: (Değişik: 12/7/2013-6495/13 md.) Azami tasarım hızı 45 km/saatten ve/veya silindir kapasitesi 50 santimetreküpten fazla olan sepetli veya sepetsiz iki veya üç tekerlekli motorlu taşıtlar ve net motor gücü 15 kilovatı, net ağırlığı 400 kilogramı, yük taşımacılığında kullanılanlar için ise net ağırlığı 550 kilogramı aşmayan dört tekerlekli motorlu taşıtlardır. Elektrik ile çalışanların net ağırlıklarının hesaplanmasında batarya ağırlıkları dikkate alınmaz. Bunlardan karoseri yük taşıyabilecek şekilde sandıklı veya özel biçimde yapılmış olan ve yolcu taşımalarında kullanılmayan üç tekerlekli motosikletlere yük motosikleti (triportör) denir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 46,
+     "metin": "Bisiklet: (Değişik: 12/7/2013-6495/13 md.) Üzerinde bulunan insanın adale gücü ile pedal veya el ile tekerleği döndürülmek suretiyle hareket eden motorsuz taşıtlardır. Azami sürekli anma gücü 0,25 KW’ı geçmeyen, hızlandıkça gücü düşen ve hızı en fazla 25 km/saate ulaştıktan sonra veya pedal çevrilmeye ara verildikten hemen sonra gücü tamamen kesilen elektrikli bisikletler de bu sınıfa girer.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 47,
+     "metin": "Motorlu bisiklet (Moped): (Değişik: 12/7/2013-6495/13 md.) Azami hızı saatte 45 kilometreyi, içten yanmalı motorlu ise silindir hacmi 50 santimetreküpü, elektrik motorlu ise azami sürekli nominal güç çıkışı 4 kilovatı geçmeyen iki veya üç tekerlekli taşıtlar ile aynı özelliklere sahip net ağırlığı 350 kilogramı aşmayan dört tekerlekli motorlu taşıtlardır. Elektrik ile çalışanların net ağırlıklarının hesaplanmasında batarya ağırlıkları dikkate alınmaz.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 48,
+     "metin": "Lastik tekerlekli traktör: Belirli şartlarda römork ve yarı römork çekebilen, ancak ticari amaçla taşımada kullanılmayan tarım araçlarıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 49,
+     "metin": "İş makineleri: (Değişik: 17/10/1996-4199/1 md.) Yol inşaat makineleri ile benzeri tarım, sanayi, bayındırlık, milli savunma ile çeşitli kuruluşların iş ve hizmetlerinde kullanılan; iş amacına göre üzerine çeşitli ekipmanlar monte edilmiş; karayolunda insan, hayvan, yük taşımasında kullanılamayan moturlu araçlardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 50,
+     "metin": "Tramvay: Genellikle yerleşim birimleri içinde insan taşımasında kullanılan, karayolunda tekerlekleri raylar üzerinde hareket eden ve hareket gücünü dışarıdan sağlayan taşıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 51,
+     "metin": "Okul taşıtı: Genel olarak okul öncesi, ilköğretim ve orta dereceli okulların öğrencileri ile sadece gözetici ve hizmetlilerin taşınmalarında kullanılan taşıttır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 52,
+     "metin": "Taşıt katarı: Karayolunda bir birim olarak seyretmek üzere birbirine bağlanmış taşıtlardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 53,
+     "metin": "Araç: Karayolunda kullanılabilen motorlu, motorsuz ve özel amaçlı taşıtlar ile iş makineleri ve lastik tekerlekli traktörlerin genel adıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 54,
+     "metin": "Taşıt: Karayolunda insan, hayvan ve yük taşımaya yarayan araçlardır. Bunlardan makine gücü ile yürütülenlere \"motorlu taşıt\" insan ve hayvan gücü ile yürütülenlere \"motorsuz taşıt\" denir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 55,
+     "metin": "Sürücü: (Değişik 17/10/1996-4199/1 md.) Karayolunda, motorlu veya motorsuz bir aracı veya taşıtı sevk ve idare eden kişidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 56,
+     "metin": "Şoför: (Ek: 17/10/1996-4199/1 md.) Karayolunda, ticari olarak tescil edilmiş bir motorlu taşıtı süren kişidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 57,
+     "metin": "Araç sahibi: Araç için adına yetkili idarece tescil belgesi verilmiş veya sahiplik veya satış belgesi düzenlenmiş kişidir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 58,
+     "metin": "İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 59,
+     "metin": "Yolcu: Aracı kullanan sürücü ile hizmetliler dışında araçta bulunan kişilerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 60,
+     "metin": "Hizmetli: Araçlarda, sürücü hariç, araç veya taşıma hizmetlerinde süreli veya süresiz çalışan kişiler ile iş makinelerinde sürücüden gayri kişilerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 61,
+     "metin": "Durak: Kamu hizmeti yapan yolcu taşıtlarının yolcu veya hizmetlileri bindirmek, indirmek için durakladıkları işaretlerle belirlenmiş yerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 62,
+     "metin": "Garaj: Araçların, genellikle uzun süre durmaları için kullanılan bakım veya servisinin de yapılabileceği kapalı veya açık olan yerlerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 63,
+     "metin": "Terminal: İnsan veya eşya taşımalarında, araçların indirme, bindirme, yükleme, boşaltma, aktarma yaptıkları ve ayrıca bilet satışı ile bekleme, haberleşme, şehir ulaşımı ve benzeri hizmetlerin de sağlandığı yerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 64,
+     "metin": "Servis istasyonu: Araçların bakım, onarım ve servislerinin yapıldığı açık veya kapalı yerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 65,
+     "metin": "Akaryakıt istasyonu: Araçların esas itibariyle akaryakıt, yağ ve basınçlı hava gibi ihtiyaçlarının sağlandığı yerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 66,
+     "metin": "Muayene istasyonu: Araçların niteliklerini tespit ve kontrol edebilecek cihaz ve personeli bulunan ve teknik kontrolü yapılan yerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 67,
+     "metin": "Trafik kazası: Karayolu üzerinde hareket halinde olan bir veya birden fazla aracın karıştığı ölüm, yaralanma ve zararla sonuçlanmış olan olaydır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 68,
+     "metin": "Durma: Her türlü trafik zorunlulukları nedeni ile aracın durdurulmasıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 69,
+     "metin": "Duraklama: Trafik zorunlulukları dışında araçların, insan indirmek ve bindirmek, eşya yüklemek, boşaltmak veya beklemek amacı ile kısa bir süre için durdurulmasıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 70,
+     "metin": "Park etme: Araçların, durma ve duraklaması gereken haller dışında bırakılmasıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 71,
+     "metin": "Geçiş hakkı: Yayaların ve araç kullananların diğer yaya ve araç kullananlara göre, yolu kullanmak sırasındaki öncelik hakkıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 72,
+     "metin": "Geçiş üstünlüğü: Görev sırasında, belirli araç sürücülerinin can ve mal güvenliğini tehlikeye sokmamak şartı ile trafik kısıtlama veya yasaklarına bağlı olmamalarıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 73,
+     "metin": "Taşıma sınırı (Kapasite): Bir aracın güvenle taşıyabileceği en çok yük ağırlığı veya yolcu sayısıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 74,
+     "metin": "Gabari: Araçların, yüklü veya yüksüz olarak karayolunda güvenli seyirlerini temin amacı ile uzunluk, genişlik ve yüksekliklerini belirleyen ölçülerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 75,
+     "metin": "Azami ağırlık: Taşıtın güvenle taşıyabileceği azami yükle birlikte ağırlığıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 76,
+     "metin": "Yüksüz ağırlık: Üzerinde insan veya eşya (yük) bulunmayan ve akaryakıt deposu dolu olan bir aracın taşınması zorunlu alet, edevat ve donatımı ile birlikte toplam ağırlığıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 77,
+     "metin": "Yüklü ağırlık: Bir taşıtın yüksüz ağırlığı ile taşımakta olduğu sürücü, hizmetli, yolcu ve eşyanın toplam ağırlığıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 78,
+     "metin": "Dingil ağırlığı: Araçlarda aynı dingile bağlı tekerleklerden karayolu yapısına aktarılan ağırlıktır, Azami dingil ağırlığı: Araçların karayolu yapılarından güvenle ve yapıya zarar vermeden geçebilmeleri için saptanan dingil ağırlığıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 79,
+     "metin": "Azami toplam ağırlık: Araçların karayolu yapılarından güvenle ve yapıya zarar vermeden geçebilmeleri için saptanan toplam ağırlıktır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 80,
+     "metin": "Trafik işaretleri: Trafiği düzenleme amacı ile kullanılan işaret levhaları, ışıklı ve sesli işaretler, yer işaretlemeleri ile trafik zabıtası veya diğer yetkililerin trafiği yönetmek için yaptıkları hareketlerdir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 81,
+     "metin": "İşaret levhası: Sabit veya taşınabilir bir mesnet üzerine yerleştirilmiş ve üzerindeki sembol, renk ve yazı ile özel bir talimatın aktarılmasını sağlayan trafik tertibatıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 82,
+     "metin": "Işıklı ve sesli işaretler: Trafiği düzenlemede kullanılan ışıklı ve sesli, sabit veya taşınabilir, elle kumanda edilebilen veya otomatik çalışan, üzerinde çeşitli renk, şekil, sembol, yazı bulunan ve belirli yanma süresi olan, ışık veya sesle özel bir talimatın aktarılmasını sağlayan trafik tertibatıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 83,
+     "metin": "İşaretleme: Taşıt yolu ile bordür, ada, ayırıcı, otokorkuluk gibi karayolu elemanları üzerindeki çeşitli renkte çizgi, şekil, sembol, yazı ve yansıtıcı ve benzerleri ile özel bir talimatın aktarılmasını sağlayan tertibattır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 84,
+     "metin": "Trafikten men: Trafik zabıtasınca, bu Kanunda belirtilen hallerde araçla ilgili belgelerin alınması ve aracın belirli bir yere çekilerek trafikten alıkonulmasıdır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 85,
+     "metin": "Motorlu taşıt sürücüsü sertifikası: (Ek: 12/7/2013-6495/13 md.) Teorik ve uygulamalı sınavlarda başarı gösteren sürücü adaylarına verilen belgedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 86,
+     "metin": "Sürücü belgesi: (Ek: 12/7/2013-6495/13 md.) Bu Kanunda belirtilen motorlu araçların sürülmesine yetki veren belgedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 87,
+     "metin": "Uluslararası sürücü belgesi: (Ek: 12/7/2013-6495/13 md.) İki veya çok taraflı anlaşmalar uyarınca sınıflarına göre araç kullananlara belli süre ile verilen belgedir.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 88,
+     "metin": "Elektrikli skuter (e-skuter): (Ek:24/12/2020-7261/22 md.) Hızı en fazla 25 km/saate ulaşan, tekerlekli, ayak tahtası ve tutamağı olabilen, dikey bir direksiyon mekanizması içerebilen ve ayakta kullanılan taşıtlardır.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 89,
+     "metin": "Bisiklet şeridi: (Ek:24/12/2020-7261/22 md.) Yol seviyesinde bisiklet ve elektrikli skuter kullanımı için özel olarak belirlenmiş ve yer işaretlemesi ile ayrılmış bölümdür.",
+     "bentler": []
+    },
+    {
+     "fikra_no": 90,
+     "metin": "Bu Kanunun uygulaması ile ilgili diğer tanım ve terimler yönetmelikte gösterilir. (Ek cümle: 12/7/2013-6495/13 md.) Bu maddedeki tanım ve terimlerle ilgili olarak vergi kanunları hükümleri saklıdır. İKİNCİ KISIM Kuruluşlar, Komisyonlar, Görev ve Yetkileri",
+     "bentler": []
+    }
+   ]
+  }
+ ]
+}
