@@ -117,6 +117,43 @@ def main() -> None:
         s.check("üst normdan gelen farkta düzenle düğmesi yok, neden ve Kalsın var",
                 "Maddeyi düzenle" not in dugme[0] and "Üst Yönetmelik Madde 17" in dugme[0] and "Kalsın" in dugme[0], dugme[0])
         s.check("diğer maddede düzenle düğmesi duruyor", "Maddeyi düzenle" in dugme[1], dugme[1])
+        # Birden fazla maddeli bulgu: her satırda düzenle + göz, düzenle düğmeleri yalnızca o bulguda eşit genişlikte
+        page.evaluate("""() => { ui.frItems = [];
+          const c = (a, b) => ({ madde_idleri: ['madde:x_m1', 'madde:y_m2'], maddeler: [a, b], aciklama: 'İki maddedeki süre farklı.' });
+          document.querySelector('#frDeneme').innerHTML = finalReviewHTML({ llm_durumu: 'TAMAM', tutarlilik_bulgulari: [
+            c('A Yönergesi Madde 1', 'Uzun Adlı Uygulama Yönergesi Madde 2'), c('A Madde 1', 'B Madde 2')] }); }""")
+        page.hover("#frDeneme .fr-open")
+        page.wait_for_timeout(300)
+        page.screenshot(path=str(CIKTI / "son_kontrol_dugmeler.png"))
+        izgara = page.evaluate("""() => [...document.querySelectorAll('#frDeneme .fr-grid')].map((g) => {
+          const k = (q) => [...g.querySelectorAll(q)].map((x) => { const r = x.getBoundingClientRect(); return { x: Math.round(r.x), y: Math.round(r.y + r.height / 2), w: Math.round(r.width) }; });
+          return { ana: k('.fr-main'), goz: k('.fr-open'), not: k('.fr-note') }; })""")
+        s.check("düzenle düğmeleri alt alta, eşit genişlikte ve yanlarında göz var", len(izgara) == 2 and all(
+            len(g["ana"]) == len(g["goz"]) == 2 and g["ana"][0]["w"] == g["ana"][1]["w"] and g["ana"][0]["x"] == g["ana"][1]["x"]
+            and g["ana"][0]["y"] < g["ana"][1]["y"] and all(abs(a["y"] - z["y"]) <= 1 and z["x"] < a["x"] for a, z in zip(g["ana"], g["goz"]))
+            for g in izgara), str(izgara))
+        s.check("pakete ekle ilk satırda ve en solda", all(
+            len(g["not"]) == 1 and g["not"][0]["x"] < g["goz"][0]["x"] and abs(g["not"][0]["y"] - g["ana"][0]["y"]) <= 1 for g in izgara))
+        s.check("genişlik başka bulguyu etkilemiyor", izgara[0]["ana"][0]["w"] > izgara[1]["ana"][0]["w"])
+        dar = page.evaluate("""() => { const d = document.querySelector('#frDeneme'), once = d.innerHTML, eski = ui.frItems;
+          d.innerHTML = checkReportHTML({ cross_check_warnings: [{ alt_mevzuat_adi: 'A Yönergesi', alt_madde_no: 'Madde 1', alt_madde_id: 'madde:a_m1',
+            uyari_tipi: 'ONAYLANMAYAN_ALT_MADDE', otomatik: true, gerekce: 'Uzun gerekçe cümlesi. '.repeat(30) }] });
+          const h = d.querySelector('.banner .fr-main').getBoundingClientRect().height; d.innerHTML = once; ui.frItems = eski; return h; }""")
+        s.check("uzun uyarının yanında düzenle yazısı tek satırda", 0 < dar < 40, str(dar))
+        isaret = page.evaluate("""() => { const d = document.querySelector('#frDeneme'), once = d.innerHTML, eski = ui.frItems; window.__geri = [once, eski, S];
+          S = { ...S, full_check_stale: true, package_decisions: { 'madde:y_m2': { son_kontrol: true } } };
+          d.innerHTML = finalReviewHTML({ llm_durumu: 'TAMAM', tutarlilik_bulgulari: [
+            { madde_idleri: ['madde:x_m1', 'madde:y_m2'], maddeler: ['A Yönergesi Madde 1', 'B Yönergesi Madde 32'], aciklama: 'Süre farklı.' }] });
+          return { baslik: d.querySelector('.fr-body strong').innerText, dugmede: d.querySelectorAll('.fr-grid .fr-done').length }; }""")
+        page.screenshot(path=str(CIKTI / "son_kontrol_duzenlendi.png"))
+        page.evaluate("() => { [document.querySelector('#frDeneme').innerHTML, ui.frItems, S] = window.__geri; delete window.__geri; }")
+        s.check("düzenlendi işareti yalnızca düzenlenen maddenin adının sağında",
+                " ".join(isaret["baslik"].split()) == "A Yönergesi Madde 1 ↔ B Yönergesi Madde 32 ✓ Düzenlendi"
+                and isaret["dugmede"] == 0, isaret["baslik"])
+        s.check("göz kendi satırındaki maddeyi açıyor", page.evaluate("""() => { const eski = render; try { render = () => {};
+          ACTIONS.frOpen(document.querySelectorAll('#frDeneme .fr-open')[1].dataset.arg);
+          return ui.reviewPreview.madde_id === 'madde:y_m2' && ui.reviewPreview.etiket === 'Uzun Adlı Uygulama Yönergesi Madde 2';
+          } finally { render = eski; ui.reviewPreview = null; ui.scrollTarget = null; } }"""))
         page.evaluate("document.querySelector('#frDeneme').remove()")
         s.check("sayfa hatası (JS) yok", not s.js_hatalari, " | ".join(s.js_hatalari[:3]))
     if kid:

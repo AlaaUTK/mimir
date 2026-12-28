@@ -138,6 +138,9 @@ details.more div{margin-top:6px}
 .doc-group{margin-bottom:18px}
 .doc-group-head{display:flex;align-items:center;gap:10px;margin:4px 0 10px}
 .doc-group-head h4{margin:0;font-size:13px}
+.doc-search{position:relative;flex:0 1 280px;min-width:150px;color:var(--muted)}
+.doc-search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);pointer-events:none}
+.doc-search .input{padding:9px 12px 9px 34px}
 .doc-list{border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .doc-row{display:flex;align-items:center;gap:12px;width:100%;padding:10px 14px;background:#fff;border:0;border-bottom:1px solid #f0f1f3;text-align:left;cursor:pointer;transition:background .12s}
 .doc-row:last-child{border-bottom:0}
@@ -442,6 +445,14 @@ table.table{width:100%;border-collapse:collapse;font-size:12.5px}
 /* Etkileşimli son kontrol */
 .fr-item{flex-wrap:wrap}.fr-body{flex:1 1 320px;min-width:0}
 .fr-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.fr-grid{display:grid;grid-template-columns:auto auto minmax(0,max-content);flex:none;margin-left:auto;max-width:100%}
+.fr-grid .fr-note{grid-column:1;grid-row:1}.fr-grid .fr-open{grid-column:2}.fr-grid .fr-main{grid-column:3;white-space:normal}
+.fr-done{margin-left:4px;vertical-align:middle}
+.fr-finding+.fr-finding{margin-top:12px;padding-top:18px;border-top:1px solid var(--line)}
+.fr-icon{position:relative;width:32px;height:32px;padding:0;flex:none}
+.fr-icon.on{color:var(--green);background:var(--green-soft);border-color:transparent}
+.fr-icon::after{content:attr(data-tip);position:absolute;right:0;bottom:calc(100% + 6px);z-index:5;padding:5px 9px;border-radius:7px;background:var(--ink);color:#fff;font-size:11.5px;font-weight:600;white-space:nowrap;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .12s}
+.fr-icon:hover::after,.fr-icon:focus-visible::after{opacity:1;visibility:visible}
 .fr-hint{margin:0 0 6px;font-size:12px;color:var(--muted)}
 .review-preview{margin-bottom:16px;scroll-margin-top:16px}
 .review-preview .single-view{margin-top:6px}

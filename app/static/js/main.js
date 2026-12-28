@@ -22,6 +22,7 @@ document.addEventListener('input', (e) => {
   }
   if (id === 'cmdInput') ui.cmd = e.target.value;
   else if (id === 'chatInput') ui.chat.draft = e.target.value;
+  else if (id === 'docSearch') { ui.docSearch = e.target.value; $('#docGroups').innerHTML = docGroupsHTML(); }
   else if (id === 'articleSearch') { ui.articleSearch = e.target.value; const list = $('#articleList'); if (list) list.innerHTML = articleListHTML(S.selected_document_view?.maddeler || [], S.preselected_madde_id); }
   else if (id === 'libSearch') { ui.libSearch = e.target.value; $('#libRows').innerHTML = libRowsHTML(); }
   else if (id === 'libArticleSearch') { ui.libArticleSearch = e.target.value; const d = ui.libDoc; $('#libArticles').innerHTML = libArticlesHTML(d, !libDocEditable(d)); }

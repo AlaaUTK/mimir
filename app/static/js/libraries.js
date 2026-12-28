@@ -45,7 +45,7 @@ function renderLibPicker() {
 async function selectLibrary(id) {
   const res = await busy('Kütüphane açılıyor...', '', () => api(`/api/kutuphaneler/${encodeURIComponent(id)}/sec`, {}));
   if (!res) { renderLibPicker(); return; }
-  Object.assign(ui, { cmd: '', quote: '', manual: false, articleSearch: '', libDoc: null });
+  Object.assign(ui, { cmd: '', quote: '', manual: false, docSearch: '', articleSearch: '', libDoc: null });
   Object.assign(ui.chat, { convId: null, conv: null, focusIdx: null, focusLabel: null, openSources: new Set() });
   lib.viewId = id;
   S = res;

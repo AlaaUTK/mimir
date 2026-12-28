@@ -16,7 +16,7 @@ import re
 import threading
 import time
 from pathlib import Path
-from typing import Any, Callable, Dict, List, Optional, Type, TypeVar
+from typing import Any, Callable, Dict, List, Optional, Tuple, Type, TypeVar
 
 import httpx
 from dotenv import load_dotenv
@@ -95,6 +95,10 @@ class EvrenLLMClient:
             "EVREN_BASE_URL", "https://evren-llmapi.ssyz.org.tr/v1"
         ).rstrip("/")
         self.api_key = os.getenv("EVREN_API_KEY", "")
+        # Model Ayarları'nda bir 9Router modeli seçiliyse sohbet istekleri bu adrese gider;
+        # gömme ve sıralama istekleri her zaman Evren API'de kalır.
+        self.router_base_url = os.getenv("ROUTER_BASE_URL", "").strip().rstrip("/")
+        self.router_api_key = os.getenv("ROUTER_API_KEY", "").strip()
         self._model_override: Optional[str] = None
         self.client = httpx.Client(timeout=timeout)
         # Metrikler iş parçacığına özeldir; paralel çağrılar (örn. arka planda üretilen domino
@@ -127,11 +131,16 @@ class EvrenLLMClient:
     def __exit__(self, exc_type, exc_val, exc_tb) -> None:
         self.close()
 
-    def _headers(self) -> Dict[str, str]:
-        return {
-            "Authorization": f"Bearer {self.api_key}",
-            "Content-Type": "application/json",
-        }
+    def _endpoint(self, model: str) -> Tuple[str, Dict[str, str]]:
+        """İsteğin gideceği adres ve başlıklar: modele göre 9Router ya da Evren API."""
+        if model in model_settings.router_models():
+            base_url, api_key = self.router_base_url, self.router_api_key
+        else:
+            base_url, api_key = self.base_url, self.api_key
+        headers = {"Content-Type": "application/json"}
+        if api_key:
+            headers["Authorization"] = f"Bearer {api_key}"
+        return f"{base_url}/chat/completions", headers
 
     @staticmethod
     def _clean_json_text(raw_text: str) -> str:
@@ -184,12 +193,14 @@ class EvrenLLMClient:
             "messages": messages,
             "temperature": temperature,
         }
-        if not thinking:
+        if not thinking and payload["model"] not in model_settings.router_models():
             # vLLM sohbet şablonu (qwen3.8-flash-next ve gemma-4 aynı anahtarı kullanır): düşünme aşamasını kapatır.
             # Ölçüm (qwen3.8-flash-next): kapalıyken reasoning_tokens=0; düşünce "reasoning" alanında gelir.
             payload["chat_template_kwargs"] = {"enable_thinking": False}
         if stream:
             payload["stream"] = True
+        elif payload["model"] in model_settings.router_models():
+            payload["stream"] = False  # 9Router'da akış açıkça kapatılır
         return payload
 
     def _complete(self, messages: List[Dict[str, str]], temperature: float, thinking: bool) -> str:
@@ -199,11 +210,10 @@ class EvrenLLMClient:
         okuma zaman aşımı oluşmaz ve cevap başlamadan düşünme süresi sınırı aşılırsa
         ThinkingBudgetExceeded fırlatılır. Bozuk yanıt gövdesinde "" döner (şema hatası olarak yeniden denenir).
         """
-        url = f"{self.base_url}/chat/completions"
+        payload = self._payload(messages, temperature, thinking, stream=thinking)
+        url, headers = self._endpoint(payload["model"])
         if not thinking:
-            resp = self.client.post(
-                url, headers=self._headers(), json=self._payload(messages, temperature, False), timeout=request_timeout()
-            )
+            resp = self.client.post(url, headers=headers, json=payload, timeout=request_timeout())
             resp.raise_for_status()
             try:
                 # Düşünme açıkken içerik boş (None) dönebilir; şema hatası olarak yeniden denensin.
@@ -215,8 +225,7 @@ class EvrenLLMClient:
         t_start = time.perf_counter()
         content = ""
         with self.client.stream(
-            "POST", url, headers=self._headers(), json=self._payload(messages, temperature, True, stream=True),
-            timeout=request_timeout(),
+            "POST", url, headers=headers, json=payload, timeout=request_timeout(),
         ) as resp:
             resp.raise_for_status()
             for line in resp.iter_lines():
@@ -363,10 +372,10 @@ class EvrenLLMClient:
         budget = thinking_budget_sec()
         try:
             payload = self._payload(messages, temperature, thinking, stream=True)
+            url, headers = self._endpoint(payload["model"])
             emitted = 0
             with self.client.stream(
-                "POST", f"{self.base_url}/chat/completions", headers=self._headers(), json=payload,
-                timeout=request_timeout(),
+                "POST", url, headers=headers, json=payload, timeout=request_timeout(),
             ) as resp:
                 resp.raise_for_status()
                 for line in resp.iter_lines():

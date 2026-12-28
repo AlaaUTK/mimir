@@ -188,7 +188,8 @@ def test_llm_denetimi() -> None:
     ret = FakeVectorRetriever([{"madde_id": "madde:odtu_yandal_m7", "vektor_skoru": 0.7}])
     out = FinalReviewOutput(
         madde_degerlendirmeleri=[ArticleVerdict(madde_id=CAP_M7, ust_norm_uyumu="UYARI", gerekce="2,80 = 72; sınıra yakın.")],
-        tutarlilik_bulgulari=[ConsistencyFinding(maddeler=[CAP_M7, LISANS_M35], aciklama="test çelişkisi")],
+        tutarlilik_bulgulari=[ConsistencyFinding(maddeler=[CAP_M7, LISANS_M35], aciklama="test çelişkisi"),
+                              ConsistencyFinding(maddeler=[CAP_M7, LISANS_M35], aciklama="eski fark", onceden_var=True)],
         ilgili_maddeler=[RelatedVerdict(madde_id="madde:odtu_yandal_m7", gozden_gecirilmeli=True, gerekce="benzer şart")],
         genel_degerlendirme="Paket genel olarak uygun.",
     )
@@ -202,6 +203,7 @@ def test_llm_denetimi() -> None:
     check("Modelin atladığı madde 'UYARI' sayılır", v[LISANS_M35]["kod"] == "UYARI" and "alınamadı" in v[LISANS_M35]["gerekce"])
     check("Tutarlılık bulgusunda kimlikler etikete çevrilir", r["tutarlilik_bulgulari"][0]["maddeler"] == ["Madde 7", "Madde 35"], str(r["tutarlilik_bulgulari"]))
     check("Gözden geçirilmeli denen aday rapora girer", [m["madde_id"] for m in r["ilgili_maddeler"]] == ["madde:odtu_yandal_m7"])
+    check("Önceden var olan tutarsızlık raporda işaretlidir", [f["onceden_var"] for f in r["tutarlilik_bulgulari"]] == [False, True])
     check("Sorun sayısı: 2 uyarı + 1 tutarlılık + 1 ilgili = 4", r["sorun_sayisi"] == 4, str(r["sorun_sayisi"]))
     check("llm_durumu TAMAM", r["llm_durumu"] == "TAMAM")
 

@@ -80,13 +80,9 @@ async def _security_middleware(request: Request, call_next):
     if request.url.path.startswith("/api/"):
         response.headers.setdefault("Cache-Control", "no-store")
     elif request.url.path.startswith("/static/") and response.status_code == 200:
-        # index.html statik dosyaları sürüm etiketiyle (?v=1.0.0) ister; sürüm değişince adres de
-        # değişir. Bu yüzden etiketli istekler bir yıl önbellekte kalabilir. Etiketsiz istekler her
-        # seferinde sunucuya sorulur (ETag ile değişmediyse 304 döner).
-        versioned = "v=" in request.url.query
-        response.headers.setdefault(
-            "Cache-Control", "public, max-age=31536000, immutable" if versioned else "no-cache"
-        )
+        # Tarayıcı dosyayı saklar ama her açılışta değişip değişmediğini sorar (ETag; değişmediyse
+        # 304 döner, dosya yeniden inmez). Böylece arayüz değişikliği sürüm artmadan da görünür.
+        response.headers.setdefault("Cache-Control", "no-cache")
     elif request.url.path == "/":
         # Sürüm etiketlerini taşıyan sayfa önbellekten gelmemeli; yoksa yeni sürüm görünmez
         response.headers.setdefault("Cache-Control", "no-cache")

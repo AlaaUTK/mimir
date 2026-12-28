@@ -15,7 +15,10 @@ import threading
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
+from dotenv import load_dotenv
+
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
+load_dotenv(PROJECT_ROOT / ".env")
 SETTINGS_PATH = PROJECT_ROOT / "data" / "app" / "model_ayarlari.json"
 # Önceki sürümdeki yalnızca-düşünme ayar dosyası (varsa bir kez içe aktarılır)
 LEGACY_THINKING_PATH = PROJECT_ROOT / "data" / "app" / "llm_dusunme_ayarlari.json"
@@ -60,6 +63,15 @@ LLM_MODEL_OPTIONS = [
 ]
 
 
+def router_models() -> List[str]:
+    """9Router üzerinden sunulan modeller (.env ROUTER_MODELS, virgülle). ROUTER_BASE_URL boşsa liste de boştur."""
+    if not os.getenv("ROUTER_BASE_URL", "").strip():
+        return []
+    evren = {o["value"] for o in LLM_MODEL_OPTIONS}
+    adlar = [m.strip() for m in os.getenv("ROUTER_MODELS", "").split(",")]
+    return [m for m in dict.fromkeys(adlar) if m and m not in evren]
+
+
 def _env_bool_step(step: str) -> bool:
     raw = os.getenv("LLM_THINKING_STEPS", DEFAULT_THINKING_STEPS)
     return step in {s.strip().lower() for s in raw.split(",") if s.strip()}
@@ -75,7 +87,8 @@ def _env_float(name: str, default: float) -> float:
 # Ayar tanımları: grup, tür, sınırlar, varsayılan (env'e bakan fonksiyon), görünen ad ve açıklama
 SPECS: List[Dict[str, Any]] = [
     {
-        "key": "model_llm", "group": "Dil modeli", "type": "select", "options": LLM_MODEL_OPTIONS,
+        "key": "model_llm", "group": "Dil modeli", "type": "select",
+        "options": LLM_MODEL_OPTIONS + [{"value": m, "label": f"9Router: {m}"} for m in router_models()],
         "default": lambda: os.getenv("MODEL_LLM", DEFAULT_MODEL_LLM),
         "label": "Kullanılan dil modeli",
         "desc": "Taslak yazımı, Kırmızı Duvar denetimi, eş/bağlı madde değerlendirmesi ve Sohbet Asistanı bu modelle "

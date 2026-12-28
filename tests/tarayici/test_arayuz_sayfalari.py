@@ -45,6 +45,8 @@ def main() -> None:
         adlar = [re.sub(r"^/static/js/|\?.*$", "", x) for x in srcs]
         s.check("arayüz dosyaları core.js ile başlayıp main.js ile bitiyor",
                 adlar[:1] == ["core.js"] and adlar[-1:] == ["main.js"], " ".join(adlar))
+        s.check("dosya adresleri dosyanın değişiklik zamanını taşıyor",
+                srcs and all(re.search(r"\?v=[\d.]+-[0-9a-f]+$", x) for x in srcs), srcs[0] if srcs else "")
         bozuk = []
         for src in srcs:
             r = page.request.get(BASE + src)
@@ -68,6 +70,24 @@ def main() -> None:
         # Adreste sayfa yoksa giriş Sohbet Asistanı ile açılır (adres değiştirilmez)
         s.check("giriş sonrası sohbet sayfası çiziliyor",
                 wait(page, "ui.page==='chat' && !!document.querySelector('#chatInput')", 20000))
+
+        # Yeni proje: belge listesi yazdıkça süzülür; sözcük sırası ve Türkçe harfler fark etmez
+        wait(page, "!!(CORPUS && CORPUS.documents && CORPUS.documents.length)", 20000)
+        page.evaluate("""() => { const d = document.createElement('div'); d.id = 'belgeDeneme';
+          d.style.cssText = 'position:fixed;inset:20px;z-index:99;overflow:auto;background:#fff'; d.innerHTML = editorDocPicker(); document.body.append(d); }""")
+        satir = "[...document.querySelectorAll('#docGroups .doc-row-name')].map(x => x.textContent)"
+        hepsi = page.evaluate(satir)
+        page.fill("#docSearch", "YONETMELIGI lisans")
+        bulunan = page.evaluate(satir)
+        page.locator("#docSearch").scroll_into_view_if_needed()
+        page.screenshot(path=str(CIKTI / "belge_arama.png"))
+        s.check("belge araması listeyi süzüyor", 0 < len(bulunan) < len(hepsi)
+                and all("lisans" in b.lower() and "netmeli" in b.lower() for b in bulunan), f"{len(bulunan)}/{len(hepsi)}")
+        page.fill("#docSearch", "zzzz")
+        s.check("eşleşme yoksa bilgi yazısı çıkıyor", "eşleşen belge yok" in page.inner_text("#docGroups"))
+        page.fill("#docSearch", "")
+        s.check("arama silinince bütün belgeler dönüyor", page.evaluate(satir) == hepsi)
+        page.evaluate("document.querySelector('#belgeDeneme').remove()")
 
         # 3) Kütüphane: belge sayfası açılıp geri dönülüyor
         page.goto(BASE + "/#/library")

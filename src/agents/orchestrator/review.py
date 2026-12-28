@@ -103,6 +103,8 @@ class ReviewEditMixin:
                 "Bu madde şimdiye kadar değiştirilmedi. Bulunan konuyu giderecek ve paketteki yeni metinlerle "
                 "tutarlı olacak şekilde yalnızca gereken yerleri değiştir; ilgisiz hükümlere dokunma."
             )
+            + " Çelişkiyi, var olan bir şartı, imzayı, bilgiyi ya da sorumluluğu silerek giderme; yeni metin paketteki "
+            "bütün maddelerle birlikte uyumlu olmalı ve yeni bir farklılık doğurmamalı."
         )
         return {
             "cascade_target_id": mid,

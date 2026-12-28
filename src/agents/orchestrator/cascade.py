@@ -148,7 +148,9 @@ class CascadeMixin:
             cascade_instruction = (
                 f"Üst norm konumundaki {parent_doc.get('mevzuat_adi', '')} {parent_doc.get('madde_no', '')} "
                 f"hükmünde yapılan şu değişikliğe uyum (intibak) sağlayacak şekilde bu maddeyi güncelle:\n"
-                f"Onaylanan Üst Madde Yeni Metni: \"{parent_ver.draft_text if parent_ver else ''}\""
+                f"Onaylanan Üst Madde Yeni Metni: \"{parent_ver.draft_text if parent_ver else ''}\"\n"
+                "Yalnızca bu değişikliğin zorunlu kıldığı ifadeleri değiştir. Üst maddedeki yeni hükmü bu maddede tekrar "
+                "etme; bu maddedeki diğer şartları, süreleri, bilgileri ve imzaları olduğu gibi bırak."
             )
         if len(chain) > 1:
             labels = []
@@ -244,7 +246,7 @@ class CascadeMixin:
         bağlı oldukları değişen maddelerin eski/yeni metinlerini toplar (kilit altında, LLM'siz).
         """
         s = self.session
-        items: List[Dict[str, str]] = []
+        items: List[Dict[str, Any]] = []
         parents: Dict[str, Dict[str, str]] = {}
         for q in s.cascade_queue:
             if q.triage is not None or q.status in ("ONAYLANDI", "ONAYLANMADI"):
@@ -275,6 +277,11 @@ class CascadeMixin:
                     "etiket": f"{art.get('mevzuat_adi', q.mevzuat_adi)} {art.get('madde_no', q.madde_no)}".strip(),
                     "iliski_tipi": q.iliski_tipi,
                     "metin": str(art.get("tam_metin") or ""),
+                    "atiflar": [
+                        {"atif_metni": e.get("atif_metni", ""), "yerler": e.get("yerler") or []}
+                        for e in s.doc_loader.graph.out_edges(q.madde_id)
+                        if e.get("hedef_madde_id") == parent_id
+                    ],
                 }
             )
         return {"items": items, "parents": parents}

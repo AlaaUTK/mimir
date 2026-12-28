@@ -28,7 +28,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from app.projects import build_overview
 from src.agents import session_state
-from src.agents.cascade_triage_agent import CascadeTriageAgent, TriageDecision, TriageOutput
+from src.agents.cascade_triage_agent import CascadeTriageAgent, TriageDecision, TriageOutput, kayan_atif
 from src.agents.session_state import CascadeQueueItem, DraftSessionManager
 from src.agents.test_degisiklik_akisi import build
 
@@ -252,11 +252,41 @@ def test_on_eleme_ajani() -> None:
           all(r["gerekli"] and r["kaynak"] == "hata" for r in res.values()) and len(res) == 3)
 
 
+def test_kayan_atif() -> None:
+    eski = "(1) Tekne kaydı yazılı yapılır.\n(2) Kayıt ücreti şunlardan alınır:\na) Balıkçı tekneleri.\nb) Yolcu tekneleri."
+    basa = ("(1) Liman bilgileri internet sitesinde yayımlanır.\n(2) Tekne kaydı yazılı yapılır.\n"
+            "(3) Kayıt ücreti şunlardan alınır:\na) Balıkçı tekneleri.\nb) Yolcu tekneleri.")
+    sona = eski + "\n(3) Liman bilgileri internet sitesinde yayımlanır."
+    bent = eski.replace("a) Balıkçı", "a) Römorkörler.\nb) Balıkçı").replace("b) Yolcu", "c) Yolcu")
+    f1, f2a = [{"kaynak_fikra": "1", "hedef_fikra": "1"}], [{"kaynak_fikra": "1", "hedef_fikra": "2", "hedef_bent": "a"}]
+    check("Başa fıkra eklenince 1. fıkra atfı kaymış sayılır", "2. fıkra oldu" in (kayan_atif(eski, basa, f1) or ""))
+    check("Sona fıkra eklenince atıf yerinde kalır", kayan_atif(eski, sona, f1 + f2a) is None)
+    check("Maddenin bütününe atıf kaymadan etkilenmez", kayan_atif(eski, basa, [{"kaynak_fikra": "1"}]) is None)
+    check("Bent kayması yakalanır", "(b) bendi oldu" in (kayan_atif(eski, bent, f2a) or ""))
+    check("Kaldırılan fıkra yakalanır", "yok" in (kayan_atif(eski, eski.split("\n(2)")[0], f2a) or ""))
+    check("Yerinde yeniden yazılan fıkra kayma sayılmaz",
+          kayan_atif(eski, eski.replace("Tekne kaydı yazılı yapılır.", "Başvurular elektronik sistemden alınır."), f1) is None)
+
+    atif = "Liman Yönergesinin 5 inci maddesinin birinci fıkrasına uymayan kayıtlar reddedilir."
+    uzun = "Kayıt ücreti teknelerden alınır. " * 120 + atif
+    parents = {"P": {"etiket": "Üst", "eski": eski, "yeni": basa}}
+    items = [{"madde_id": "A", "parent_id": "P", "metin": uzun, "atiflar": [{"atif_metni": atif, "yerler": f1}]}]
+    llm = ScriptedLLM(TriageOutput(kararlar=[TriageDecision(madde_id="A", degisiklik_gerekli=False, gerekce="atıf yok")]))
+    agent = CascadeTriageAgent(llm_client=llm)  # type: ignore[arg-type]
+    check("Uzun maddede atıf cümlesi isteme girer", atif in agent.build_prompt(parents, items))
+    res = agent.triage(parents, items)
+    check("Model 'gereksiz' dese de kayan atıf 'gerekli'ye çevrilir", res["A"]["gerekli"] and res["A"]["kaynak"] == "kural")
+
+    orch = start(LISANS_M10)
+    hazir = {i["madde_id"]: i for i in orch.prepare_triage_inputs()["items"]}
+    check("Ön eleme girdisinde grafikteki atıflar bulunur", bool(hazir[CAP_M7]["atiflar"]))
+
+
 def main() -> None:
     print("=" * 80)
     print("ÇOK SEVİYELİ DOMİNO VE HIZLI ÖN ELEME — LLM'SİZ TEST")
     print("=" * 80)
-    for fn in (test_zincir, test_budama, test_ziyaret_ve_derinlik, test_on_eleme_sonuclari, test_on_eleme_ajani):
+    for fn in (test_zincir, test_budama, test_ziyaret_ve_derinlik, test_on_eleme_sonuclari, test_on_eleme_ajani, test_kayan_atif):
         print(f"\n{fn.__name__}")
         fn()
     failed = [n for n, ok in results if not ok]

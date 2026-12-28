@@ -174,11 +174,11 @@ const ACTIONS = {
   newWork: async () => {
     // Açık proje kendi klasöründe kayıtlı; yeni proje her zaman yeni bir kimlikle açılır
     const res = await busy('Yeni proje açılıyor...', '', () => api('/api/projects/new', {}));
-    if (res) { Object.assign(ui, { cmd: '', quote: '', manual: false, articleSearch: '', dismissedBanner: null, reviewPreview: null }); ui.adaptFailures.clear(); ui.triageFailed = false; S = res; ui.scrollTarget = landingTarget(); navigate('editor'); render(); }
+    if (res) { Object.assign(ui, { cmd: '', quote: '', manual: false, docSearch: '', articleSearch: '', dismissedBanner: null, reviewPreview: null }); ui.adaptFailures.clear(); ui.triageFailed = false; S = res; ui.scrollTarget = landingTarget(); navigate('editor'); render(); }
   },
   openProject: async (id) => {
     const r = await busy('Proje açılıyor...', 'Değişiklikler ve kararlar yükleniyor', () => api('/api/projects/open', { project_id: id }));
-    if (r) { Object.assign(ui, { cmd: '', quote: '', manual: false, articleSearch: '', dismissedBanner: null, reviewPreview: null }); ui.adaptFailures.clear(); ui.triageFailed = false; S = r; ui.scrollTarget = landingTarget(); navigate('editor'); render(); maybeRunCascade(); }
+    if (r) { Object.assign(ui, { cmd: '', quote: '', manual: false, docSearch: '', articleSearch: '', dismissedBanner: null, reviewPreview: null }); ui.adaptFailures.clear(); ui.triageFailed = false; S = r; ui.scrollTarget = landingTarget(); navigate('editor'); render(); maybeRunCascade(); }
   },
   renameProject: (id) => {
     const pr = (S.projects || []).find((x) => x.project_id === id);
@@ -281,10 +281,12 @@ const ACTIONS = {
     const res = await busy('Kaydediliyor...', '', () => api('/api/review_note', { anahtar: n.anahtar, remove: true }));
     if (res) { S = res; render(); }
   },
-  frOpen: (i) => {
+  frOpen: (arg) => {
+    const [i, id] = String(arg).split('|');
     const it = ui.frItems[Number(i)];
-    if (!it || !it.madde_id) return;
-    ui.reviewPreview = { ...it, i: Number(i) };
+    const maddeId = id || it?.madde_id;
+    if (!it || !maddeId) return;
+    ui.reviewPreview = { ...it, i: Number(i), madde_id: maddeId, etiket: it.adlar?.[maddeId] || it.etiket };
     ui.reviewReturnY = window.scrollY;
     ui.scrollTarget = '#reviewPreview';
     render();
@@ -295,10 +297,12 @@ const ACTIONS = {
     render();
     if (y != null) { ui.revealUntil = Date.now() + 900; window.scrollTo({ top: y, behavior: REDUCED_MOTION ? 'auto' : 'smooth' }); }
   },
-  frKeep: async (i) => {
+  frKeep: async (arg) => {
+    const [i, id] = String(arg).split('|');
     const it = ui.frItems[Number(i)];
     if (!it) return;
-    const res = await busy('Kaydediliyor...', '', () => api('/api/review_keep', { madde_id: it.madde_id, etiket: it.etiket || '', gerekce: it.aciklama || '' }));
+    const maddeId = id || it.madde_id;
+    const res = await busy('Kaydediliyor...', '', () => api('/api/review_keep', { madde_id: maddeId, etiket: it.adlar?.[maddeId] || it.etiket || '', gerekce: it.aciklama || '' }));
     if (res) { const y = ui.reviewReturnY; ui.reviewPreview = null; ui.reviewReturnY = null; S = res; render(); if (y != null) window.scrollTo({ top: y, behavior: REDUCED_MOTION ? 'auto' : 'smooth' }); toast('Madde değiştirilmeyecek.', 'success'); }
   },
   frUnkeep: async (id) => {
@@ -346,7 +350,7 @@ const ACTIONS = {
     if (!doc) return;
     closeModal();
     const res = await busy('Madde hazırlanıyor...', '', () => api('/api/projects/start_article', { madde_id: maddeId }));
-    if (res) { Object.assign(ui, { cmd: '', quote: '', manual: false, articleSearch: '' }); ui.dismissedBanner = `${res.last_turn?.turn_action}|${res.last_turn?.status_message}`; S = res; ui.scrollTarget = landingTarget(); navigate('editor'); render(); }
+    if (res) { Object.assign(ui, { cmd: '', quote: '', manual: false, docSearch: '', articleSearch: '' }); ui.dismissedBanner = `${res.last_turn?.turn_action}|${res.last_turn?.status_message}`; S = res; ui.scrollTarget = landingTarget(); navigate('editor'); render(); }
   },
   runCheck: async () => {
     const r = await busy('Son kontrol yapılıyor...', 'Son metinler üst normlarla ve birbirleriyle karşılaştırılıyor, atıflar taranıyor', () => api('/api/full_legislation_check', {}));

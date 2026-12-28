@@ -36,6 +36,7 @@ def handler(req):
     return httpx.Response(200, json={'choices':[{'message':{'content':'{"cevap": "düşünmesiz"}'}}]})
 
 c = L.EvrenLLMClient(); c.client = httpx.Client(transport=httpx.MockTransport(handler))
+c.model_llm = L.model_settings.LLM_MODEL_OPTIONS[0]['value']  # Model Ayarları'ndaki kişisel seçimden bağımsız
 ok = True
 def check(n, cond):
     global ok; ok &= bool(cond); print('[OK]' if cond else '[HATA]', n)

@@ -1,6 +1,7 @@
 """Arayüz sayfası, sağlık kontrolü ve kimlik doğrulama uç noktaları (`/`, `/health`, `/api/auth/*`)."""
 from __future__ import annotations
 
+import re
 import time
 from typing import Any, Dict
 
@@ -36,12 +37,21 @@ router = APIRouter()
 # ----------------------------------------------------------------------
 # Sayfa ve kimlik doğrulama
 # ----------------------------------------------------------------------
+_STATIC_LINK_RE = re.compile(r'(/static/([^"?]+)\?v=[^"]+)')
+
+
+def _icerik_etiketi(m: re.Match) -> str:
+    """Dosya adresine son değişiklik zamanını ekler: dosya değişince adresi de değişir, tarayıcı eski kopyayı kullanamaz."""
+    path = STATIC_DIR / m.group(2)
+    return f"{m.group(1)}-{path.stat().st_mtime_ns:x}" if path.is_file() else m.group(1)
+
+
 @router.get("/", response_class=HTMLResponse)
 def serve_index() -> HTMLResponse:
     index_path = STATIC_DIR / "index.html"
     if not index_path.exists():
         raise HTTPException(status_code=404, detail="index.html bulunamadı.")
-    return HTMLResponse(content=index_path.read_text(encoding="utf-8"))
+    return HTMLResponse(content=_STATIC_LINK_RE.sub(_icerik_etiketi, index_path.read_text(encoding="utf-8")))
 
 
 _STARTED_AT = time.time()

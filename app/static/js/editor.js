@@ -54,18 +54,28 @@ function editorDoneHTML() {
 }
 
 /* ---- Adım 1: Mevzuat seçimi ---- */
-function editorDocPicker() {
+function docGroupsHTML() {
+  // Sözcükler sırasız ve Türkçe harf ayrımı olmadan aranır ("lisans yonetmelik" de bulur)
+  const words = trFold(ui.docSearch).split(/\s+/).filter(Boolean);
+  const hit = (d) => { const name = trFold(d.mevzuat_adi); return words.every((w) => name.includes(w)); };
   const groups = LEVELS.map((level) => {
-    const docs = (CORPUS.documents || []).filter((d) => d.norm_seviyesi === level);
+    const all = (CORPUS.documents || []).filter((d) => d.norm_seviyesi === level);
+    const docs = all.filter(hit);
     if (!docs.length) return '';
-    return `<div class="doc-group"><div class="doc-group-head">${lvl(level)}${docs.every((d) => d.degistirilemez) ? '<span class="card-sub" style="margin:0">· yalnızca incelenebilir</span>' : ''}</div>
+    return `<div class="doc-group"><div class="doc-group-head">${lvl(level)}${all.every((d) => d.degistirilemez) ? '<span class="card-sub" style="margin:0">· yalnızca incelenebilir</span>' : ''}</div>
       <div class="doc-list">${docs.map(docRow).join('')}</div></div>`;
   }).join('');
+  return groups || (words.length ? '<div class="empty">Aramanızla eşleşen belge yok.</div>' : '');
+}
+function editorDocPicker() {
   return `
   ${bannerHTML()}
   <div class="card composer-hero"><h3 style="margin-bottom:10px">Ne değiştirmek istiyorsunuz?</h3>
   ${composerHTML('Örn. Lisans yönetmeliği 35. maddeye, başvuruların elektronik ortamda alınacağını ekle.', ['Lisans yönetmeliğinde azami öğrenim süresini değiştir', 'Ek sınav başvurularının elektronik ortamda alınacağını ekle'])}</div>
-  <div class="card" style="margin-top:16px"><div class="card-head"><div><h3>Ya da belgeyi seçin</h3><div class="card-sub">Belgeyi açıp değiştirmek istediğiniz maddeye tıklayın.</div></div></div>${groups}</div>`;
+  <div class="card" style="margin-top:16px"><div class="card-head"><div><h3>Ya da belgeyi seçin</h3><div class="card-sub">Belgeyi açıp değiştirmek istediğiniz maddeye tıklayın.</div></div>
+    <label class="doc-search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input type="search" class="input" id="docSearch" placeholder="Belge ara..." aria-label="Belge ara" autocomplete="off" value="${esc(ui.docSearch)}"></label></div>
+    <div id="docGroups">${docGroupsHTML()}</div></div>`;
 }
 function docRow(d) {
   const locked = !!d.degistirilemez;

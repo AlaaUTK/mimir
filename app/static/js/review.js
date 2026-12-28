@@ -8,28 +8,35 @@ function finalReviewIssues(fr) {
   if (!fr) return 0;
   // "Kalsın" denen ilgili maddeler açık konu sayılmaz
   const openRel = (fr.ilgili_maddeler || []).filter((m) => !S?.review_kept?.[m.madde_id]).length;
-  return (fr.bozuk_atiflar || []).length + (fr.tutarlilik_bulgulari || []).length + openRel;
+  return (fr.bozuk_atiflar || []).length + (fr.tutarlilik_bulgulari || []).filter((c) => !c.onceden_var).length + openRel;
 }
 function finalReviewHTML(fr) {
   if (!fr) return '';
-  const broken = fr.bozuk_atiflar || [], cons = fr.tutarlilik_bulgulari || [], rel = fr.ilgili_maddeler || [], verdicts = fr.madde_degerlendirmeleri || [];
-  const row = (title, text, actions) => `<div class="fr-item"><div class="fr-body"><strong>${esc(title)}</strong><p>${text}</p></div>${actions || ''}</div>`;
+  const broken = fr.bozuk_atiflar || [], allCons = fr.tutarlilik_bulgulari || [], rel = fr.ilgili_maddeler || [], verdicts = fr.madde_degerlendirmeleri || [];
+  // titleHTML kaçışlanmış gelir; düzenlenen maddenin adının sağında "✓ Düzenlendi" işareti durur
+  const row = (titleHTML, text, actions) => `<div class="fr-item fr-finding"><div class="fr-body"><strong>${titleHTML}</strong><p>${text}</p></div>${actions || ''}</div>`;
   const llmNote = fr.llm_durumu === 'TAMAM' ? '' : fr.llm_durumu === 'HATA'
     ? '<div class="banner amber" style="margin:0 0 10px">Yapay zekâ denetimi bu sefer yapılamadı (model yanıt vermedi); kural tabanlı denetimler yapıldı. "Kontrolü yenile" ile tekrar deneyebilirsiniz.</div>' : '';
   const sections = [];
+  // Değişiklikten önce de var olan tutarsızlıklar kapalı bir bilgi bölümünde, düzenleme düğmesi olmadan gösterilir
+  const cons = allCons.filter((c) => !c.onceden_var), oldCons = allCons.filter((c) => c.onceden_var);
+  const consRow = (c) => {
+    const labels = c.maddeler || [];
+    const i = frRegister({ kaynak: 'tutarlilik', madde_id: (c.madde_idleri || [])[0] || '', etiket: labels.join(' ↔ '), aciklama: c.aciklama });
+    const title = labels.map((l, k) => esc(l) + (c.onceden_var ? '' : frEditedPill((c.madde_idleri || [])[k]))).join(' ↔ ');
+    return row(title, esc(c.aciklama), frActionsHTML(i, c.onceden_var ? [] : c.madde_idleri || [], { labels }));
+  };
   sections.push(`<div class="fr-sec"><h4>Bozuk fıkra / bent atıfları <span class="fr-count ${broken.length ? 'bad' : ''}">${broken.length}</span></h4>${broken.length
-    ? broken.map((b) => row(b.atif_yapan_etiket, `${esc(b.sorun)}<br><small>“${esc(b.alinti)}”</small>`,
+    ? broken.map((b) => row(esc(b.atif_yapan_etiket) + frEditedPill(b.atif_yapan_id), `${esc(b.sorun)}<br><small>“${esc(b.alinti)}”</small>`,
       frActionsHTML(frRegister({ kaynak: 'atif', madde_id: b.atif_yapan_id, etiket: b.atif_yapan_etiket, aciklama: b.sorun }), [b.atif_yapan_id], { open: true }))).join('')
     : '<p class="fr-ok">✓ Kaldırılan ya da numarası kayan fıkra/bende yapılmış atıf yok.</p>'}</div>`);
   if (fr.llm_durumu === 'TAMAM') {
     sections.push(`<div class="fr-sec"><h4>Son metinlerin üst norm denetimi</h4>${verdicts.map((v) => `<div class="fr-item"><div><strong>${esc(v.etiket)}</strong> ${pill(...(FINAL_UYUM[v.kod] || [v.kod, '']))}<p>${esc(v.gerekce)}</p></div></div>`).join('')}</div>`);
     sections.push(`<div class="fr-sec"><h4>Değişen maddelerin birbiriyle tutarlılığı <span class="fr-count ${cons.length ? 'bad' : ''}">${cons.length}</span></h4>${cons.length
-      ? `<p class="fr-hint">Bulguyu maddeyi değiştirmeden pakete not olarak ekleyebilir ya da ilgili maddeyi yeniden düzenletebilirsiniz.</p>` + cons.map((c) => {
-        const labels = c.maddeler || [];
-        const i = frRegister({ kaynak: 'tutarlilik', madde_id: (c.madde_idleri || [])[0] || '', etiket: labels.join(' ↔ '), aciklama: c.aciklama });
-        return row(labels.join(' ↔ '), esc(c.aciklama), frActionsHTML(i, c.madde_idleri || [], { labels }));
-      }).join('')
-      : `<p class="fr-ok">✓ ${verdicts.length > 1 ? 'Değişen maddeler arasında çelişki bulunmadı.' : 'Tek madde değişti; karşılaştırılacak başka madde yok.'}</p>`}</div>`);
+      ? `<p class="fr-hint">Bulguyu maddeyi değiştirmeden pakete not olarak ekleyebilir ya da ilgili maddeyi yeniden düzenletebilirsiniz.</p>` + cons.map(consRow).join('')
+      : `<p class="fr-ok">✓ ${verdicts.length > 1 ? 'Değişikliğin doğurduğu bir çelişki bulunmadı.' : 'Tek madde değişti; karşılaştırılacak başka madde yok.'}</p>`}</div>`);
+    if (oldCons.length) sections.push(`<details class="fr-sec"><summary>Bilgi: mevzuatta önceden var olan tutarsızlıklar (${oldCons.length})</summary>
+      <p class="fr-hint">Bunlar yürürlükteki metinde de vardı; sizin değişikliğinizden kaynaklanmıyor ve bu paket için düzeltmeniz gerekmez. İsterseniz pakete not olarak ekleyebilirsiniz.</p>${oldCons.map(consRow).join('')}</details>`);
   }
   const keptIds = Object.keys(S?.review_kept || {});
   // "Tümünü düzenle": kalsın denmemiş, değiştirilebilir ve bu rapordan sonra düzenlenmemiş maddeler
@@ -39,7 +46,7 @@ function finalReviewHTML(fr) {
   const batchBtn = batchable.length > 1 && !(S?.review_queue || []).length
     ? `<button class="btn btn-primary btn-sm fr-batch" data-act="reviewBatch">Tümünü düzenle (${batchable.length})</button>` : '';
   sections.push(`<div class="fr-sec"><h4>Atıfı olmayan ama ilgili maddeler <span class="fr-count ${rel.length ? 'bad' : ''}">${rel.length}</span>${batchBtn}</h4>${rel.length
-    ? `<p class="fr-hint">"Maddeyi aç" ile metne bakıp "Değiştir" ya da "Kalsın" diyebilirsiniz.</p>` + rel.map((m) => row(`${m.etiket} — ${m.baslik}`, `${esc(m.gerekce)}${upperBlockHTML(m.ust_norm_engeli)}<br><small>Benzediği değişiklik: ${esc(m.degisen_etiket)}</small>`,
+    ? `<p class="fr-hint">Göz simgesiyle maddeyi açıp metne bakıp "Değiştir" ya da "Kalsın" diyebilirsiniz.</p>` + rel.map((m) => row(esc(`${m.etiket} — ${m.baslik}`) + frEditedPill(m.madde_id), `${esc(m.gerekce)}${upperBlockHTML(m.ust_norm_engeli)}<br><small>Benzediği değişiklik: ${esc(m.degisen_etiket)}</small>`,
       frActionsHTML(frRegister({ kaynak: 'ilgili', madde_id: m.madde_id, etiket: m.etiket, baslik: m.baslik, aciklama: m.gerekce, engel: m.ust_norm_engeli || null }), m.ust_norm_engeli ? [] : [m.madde_id], { open: true, keep: true }))).join('')
     : `<p class="fr-ok">✓ ${fr.aday_sayisi ? `Anlamsal aramada ${fr.aday_sayisi} benzer madde incelendi; gözden geçirilmesi gereken çıkmadı.` : 'Atıf grafı dışında benzer madde bulunmadı.'}</p>`}
     ${keptIds.length ? `<p class="fr-hint" style="margin-top:6px">"Kalsın" dediğiniz maddeler (tekrar önerilmez): ${keptIds.map((id) => `${esc(S.review_kept[id].etiket || id)} <a class="text-link" data-act="frUnkeep" data-arg="${esc(id)}">geri al</a>`).join(' · ')}</p>` : ''}</div>`);
@@ -51,7 +58,7 @@ function finalReviewHTML(fr) {
 /* ---- Etkileşimli son kontrol ----
    Her bulguda: "Değişiklik paketine ekle" (madde değişmez, Word çıktısına not düşer),
    "Maddeyi düzenle" (onay aşamasına dönülür, yalnızca o madde LLM'e yeniden yazdırılır) ve
-   "Maddeyi aç" (ortada tekli önizleme; altında "Değiştir / Kalsın"). Düğmeler bulguyu sıra numarasıyla
+   "Maddeyi aç" (göz simgesi; ortada tekli önizleme; altında "Değiştir / Kalsın"). Düğmeler bulguyu sıra numarasıyla
    (ui.frItems) gösterir; liste her rapor çiziminde yeniden kurulur. */
 // Farkın üst normdan geldiği maddede düzeltme önerilmez; yazılacak taslak üst norm denetiminden geçemez
 function upperBlockHTML(e) {
@@ -63,6 +70,9 @@ function frRegister(it) {
   return ui.frItems.length - 1;
 }
 function frHasNote(it) { return (S?.review_notes || []).some((n) => n.anahtar === it.anahtar); }
+// Bu rapordan sonra son kontrolde düzenlenip onaylanan madde
+function frEdited(id) { return !!(id && S?.full_check_stale && S.package_decisions?.[id]?.son_kontrol); }
+function frEditedPill(id) { return frEdited(id) ? ` <span class="pill green fr-done">✓ Düzenlendi</span>` : ''; }
 function frActionsHTML(i, ids, opts = {}) {
   const it = ui.frItems[i];
   const btns = [];
@@ -70,20 +80,31 @@ function frActionsHTML(i, ids, opts = {}) {
   if (opts.keep && it.madde_id && S?.review_kept?.[it.madde_id]) {
     return `<div class="fr-actions">${pill('Kalsın dendi', '')}<button class="btn btn-ghost btn-sm" data-act="frUnkeep" data-arg="${esc(it.madde_id)}">Geri al</button></div>`;
   }
-  if (opts.open && it.madde_id) btns.push(`<button class="btn btn-outline btn-sm" data-act="frOpen" data-arg="${i}">Maddeyi aç</button>`);
-  if (it.engel) btns.push(`<button class="btn btn-primary btn-sm" data-act="frKeep" data-arg="${i}">Kalsın</button>`);
-  btns.push(frHasNote(it)
-    ? `<button class="btn btn-ghost btn-sm" data-act="frNote" data-arg="${i}" title="Notu paketten çıkar">✓ Pakette · çıkar</button>`
-    : `<button class="btn btn-outline btn-sm" data-act="frNote" data-arg="${i}">Değişiklik paketine ekle</button>`);
+  // Sütunlar: pakete ekle | maddeyi aç | düzenle. Izgara bulguya özeldir;
+  // düzenle düğmeleri yalnızca kendi bulgusundaki en uzun ada göre eşitlenir.
+  const names = Object.fromEntries((ids || []).map((id, k) => [id, (opts.labels || [])[k] || '']));
+  it.adlar = names;
+  const noted = frHasNote(it);
+  btns.push(frIconBtn('frNote', i, noted ? 'check' : 'plus', noted ? 'Pakette · çıkar' : 'Değişiklik paketine ekle', noted ? 'fr-note on' : 'fr-note'));
+  const openBtn = (id) => frIconBtn('frOpen', `${i}|${id}`, 'eye', 'Maddeyi aç', 'fr-open', names[id]);
+  if (!editable.length && opts.open && it.madde_id) btns.push(openBtn(it.madde_id));
+  if (it.engel) btns.push(`<button class="btn btn-primary btn-sm fr-main" data-act="frKeep" data-arg="${i}">Kalsın</button>`);
   editable.forEach((id) => {
-    const name = (opts.labels || [])[(ids || []).indexOf(id)] || '';
-    // Bu rapordan sonra son kontrolde düzenlenip onaylanan madde
-    const edited = S?.full_check_stale && S.package_decisions?.[id]?.son_kontrol;
-    if (edited) btns.unshift(pill(editable.length > 1 && name ? `✓ ${name} düzenlendi` : '✓ Düzenlendi', 'green'));
+    const name = names[id];
+    const edited = frEdited(id);
     const lbl = editable.length > 1 ? `${name || 'Maddeyi'} ${edited ? 'tekrar ' : ''}düzenle` : (edited ? 'Tekrar düzenle' : 'Maddeyi düzenle');
-    btns.push(`<button class="btn btn-primary btn-sm" data-act="frEdit" data-arg="${i}|${esc(id)}">${esc(lbl)}</button>`);
+    btns.push(openBtn(id), `<button class="btn btn-primary btn-sm fr-main" data-act="frEdit" data-arg="${i}|${esc(id)}">${esc(lbl)}</button>`);
   });
-  return `<div class="fr-actions">${btns.join('')}</div>`;
+  return `<div class="fr-actions fr-grid">${btns.join('')}</div>`;
+}
+const FR_ICONS = {
+  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+};
+// Simge düğmesi: adı üzerine gelince ya da klavyeyle odaklanınca balonda görünür
+function frIconBtn(act, arg, icon, tip, cls, name) {
+  return `<button class="btn btn-outline btn-sm fr-icon ${cls}" data-act="${act}" data-arg="${esc(String(arg))}" data-tip="${esc(tip)}" aria-label="${esc(name ? `${tip}: ${name}` : tip)}"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${FR_ICONS[icon]}</svg></button>`;
 }
 
 function reviewPreviewHTML() {
@@ -115,7 +136,7 @@ function reviewPreviewHTML() {
       : locked
       ? '<div><strong>Bu madde üst normdur</strong><div class="card-sub">Belgesi kütüphanede değiştirilemez olarak işaretli; isterseniz bulguyu pakete not olarak ekleyin.</div></div>'
       : `<div><strong>Bu madde değiştirilsin mi?</strong><div class="card-sub">"Değiştir" derseniz proje onay aşamasına döner; yalnızca bu madde yapay zekâya yeniden yazdırılır ve sonucu onayınıza sunulur. Onaylarsanız sonuç çıktılara eklenir.</div></div>
-      <div class="actions"><button class="btn btn-outline btn-sm" data-act="frKeep" data-arg="${p.i}">Kalsın</button>
+      <div class="actions"><button class="btn btn-outline btn-sm" data-act="frKeep" data-arg="${p.i}|${esc(p.madde_id)}">Kalsın</button>
       <button class="btn btn-primary" data-act="frEdit" data-arg="${p.i}|${esc(p.madde_id)}">Değiştir</button></div>`}</div></div>`;
 }
 
@@ -220,7 +241,7 @@ function checkReportHTML(r) {
   const tabs = [['cross', 'Sonuç', warnings.length + finalReviewIssues(r.final_review)], ['docs', 'Değişen belgeler', ''], ['gm', 'Geçiş hükmü', gm.is_approved ? '✓' : ''], ['senate', 'Senato özeti', '']];
   let body = '';
   if (ui.checkTab === 'cross') {
-    body = `${warnings.length ? warnings.map((w) => `<div class="banner amber"><div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start"><div><h4>${esc(w.alt_mevzuat_adi)} — ${esc(w.alt_madde_no)}</h4>${w.uyari_tipi === 'ONAYLANMAYAN_ALT_MADDE' ? (w.otomatik ? `Ön değerlendirmede değişiklik gerekmediği için mevcut metin otomatik korundu${w.gerekce ? `: ${esc(w.gerekce)}` : '.'}` : 'Bu maddede mevcut metni korudunuz; ana değişiklikle çelişmediğinden emin olun.') : 'Bu madde henüz ana değişikliğe göre gözden geçirilmedi.'}</div>
+    body = `${warnings.length ? warnings.map((w) => `<div class="banner amber"><div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start"><div><h4>${esc(w.alt_mevzuat_adi)} — ${esc(w.alt_madde_no)}${frEditedPill(w.alt_madde_id)}</h4>${w.uyari_tipi === 'ONAYLANMAYAN_ALT_MADDE' ? (w.otomatik ? `Ön değerlendirmede değişiklik gerekmediği için mevcut metin otomatik korundu${w.gerekce ? `: ${esc(w.gerekce)}` : '.'}` : 'Bu maddede mevcut metni korudunuz; ana değişiklikle çelişmediğinden emin olun.') : 'Bu madde henüz ana değişikliğe göre gözden geçirilmedi.'}</div>
       ${frActionsHTML(frRegister({ kaynak: 'bagli', madde_id: w.alt_madde_id, etiket: shortDoc(`${w.alt_mevzuat_adi} ${w.alt_madde_no}`), aciklama: w.aciklama || '' }), [w.alt_madde_id], { open: true })}</div></div>`).join('') : '<div class="banner green">✓ Bağlı maddelerde eksik kalan bir şey görünmüyor.</div>'}
       ${finalReviewHTML(r.final_review)}
       <div class="section-title" style="margin-top:8px"><h2>Değişiklikleriniz</h2></div>

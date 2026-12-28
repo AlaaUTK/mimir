@@ -303,7 +303,7 @@ async function chatStartDraft(idx) {
     () => api('/api/chat/start_draft', { conversation_id: ui.chat.convId, message_index: Number(idx) }));
   if (!r) return;
   ui.chat.conv = r.conversation;
-  Object.assign(ui, { cmd: '', quote: '', manual: false, articleSearch: '', dismissedBanner: null, reviewPreview: null });
+  Object.assign(ui, { cmd: '', quote: '', manual: false, docSearch: '', articleSearch: '', dismissedBanner: null, reviewPreview: null });
   ui.adaptFailures.clear(); ui.triageFailed = false;
   S = r.state;
   ui.scrollTarget = S.has_active_article ? resultTarget() : landingTarget();

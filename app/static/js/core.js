@@ -48,7 +48,7 @@ let CORPUS = null;   // seçili kütüphane (belgeler, sayılar)
 const ui = {
   showExamples: false,
   page: 'chat', authMode: 'login', cmd: '', quote: '', manual: false,
-  articleSearch: '', libSearch: '', libLevel: '', libDoc: null, libArticleSearch: '',
+  docSearch: '', articleSearch: '', libSearch: '', libLevel: '', libDoc: null, libArticleSearch: '',
   checkTab: 'cross', graphFocus: undefined, dismissedBanner: null, frItems: [], reviewPreview: null,
   adaptingIds: new Set(), adaptFailures: new Set(), adaptControllers: {}, triaging: false, triageFailed: false,
   docCache: {}, docLoading: new Set(), expectedScroll: {}, syncPauseUntil: 0, scrollAnchor: null, revealUntil: 0, railDrag: null,
@@ -71,6 +71,7 @@ function articlePrefix(id) { const m = String(id || '').split(':').pop().match(/
 function isLockedId(id) { return lockedPrefixes().includes(articlePrefix(id)); }
 function initials(name) { return (name || '?').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0].toLocaleUpperCase('tr')).join(''); }
 function trLower(s) { return String(s || '').toLocaleLowerCase('tr'); }
+function trFold(s) { return trLower(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i'); }
 function dlLink(kind, name, label) {
   return `<a class="btn btn-outline btn-sm" href="/api/download_${kind}/${encodeURIComponent(name)}">${esc(label)}</a>`;
 }

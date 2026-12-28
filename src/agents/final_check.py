@@ -381,6 +381,10 @@ class ArticleVerdict(BaseModel):
 class ConsistencyFinding(BaseModel):
     maddeler: List[str] = Field(..., description="Çelişen/tutarsız maddelerin kimlikleri.")
     aciklama: str = Field(..., description="Somut tutarsızlık: hangi ifadeler birbirini tutmuyor.")
+    onceden_var: bool = Field(
+        default=False,
+        description="Aynı tutarsızlık bu maddelerin ESKİ metinleri arasında da var mıydı? Değişiklik doğurduysa ya da emin değilsen false.",
+    )
 
 
 class RelatedVerdict(BaseModel):
@@ -422,11 +426,15 @@ Görevlerin:
    - UYUMLU: üst normun emredici sınırları (süre, sayı, oran, yetkili organ, zorunlu şart) içinde.
    - UYARI: açık bir ihlal yok ama belirsizlik, eksik şart ya da yorum farkı riski var.
    - IHLAL: üst normun açık bir sınırını aşıyor ya da zorunlu bir şartı kaldırıyor.
+   UYARI yalnızca değişikliğin getirdiği ya da artırdığı risk içindir; eski metinde de aynen bulunan bir eksiklik için
+   UYUMLU de ve eksikliği gerekçede belirt. Açık ihlal, eski metinde de olsa IHLAL'dir.
    Yalnızca verilen üst norm metinlerine dayan; verilmeyen bir sınırı ezberden yazma. Üst norm verilmemişse ve metinde
    açık bir sorun yoksa UYUMLU de ve gerekçede "Bu madde için üst norm bulunamadı" yaz.
 2. Değişen maddeleri BİRLİKTE oku: aynı konuda farklı süre, sayı, oran, usul ya da yetkili organ öngörüyorlarsa
    ya da biri diğerinin kaldırdığı bir hükme dayanıyorsa "tutarlilik_bulgulari"na yaz. Sorun yoksa boş liste ver.
-   Yalnızca somut çelişkileri yaz; üslup farklarını yazma.
+   Yalnızca somut çelişkileri yaz; üslup farklarını yazma. Bir maddenin ayrıntı verip diğerinin susması çelişki değildir.
+   Her bulguda maddelerin ESKİ metinlerini de karşılaştır: aynı tutarsızlık eski metinler arasında da varsa
+   onceden_var=true, değişiklik yüzünden doğduysa onceden_var=false yaz.
 3. "İlgili olabilecek maddeler" listesindeki her madde için: değişiklik sonrası bu maddenin metni yanlış, eksik
    ya da çelişkili kalıyor mu? Kalıyorsa gozden_gecirilmeli=true. Konu yalnızca benzerse false.
 4. genel_degerlendirme: paketin son hâli hakkında 2-3 cümle.
@@ -558,6 +566,7 @@ def run_final_review(
     Üç denetimi sırayla çalıştırır. Dönüş (rapora `final_review` olarak yazılır):
       bozuk_atiflar, ilgili_maddeler (yalnızca LLM'in gözden geçirilmeli dediği ya da LLM yoksa adaylar),
       madde_degerlendirmeleri, tutarlilik_bulgulari, genel_degerlendirme, llm_durumu, sure_sn, sorun_sayisi
+    Değişiklikten önce de var olan tutarsızlıklar (`onceden_var`) bilgi olarak yazılır, sorun sayılmaz.
     """
     t0 = time.perf_counter()
     edges = list(edges)
@@ -631,6 +640,7 @@ def run_final_review(
                     "maddeler": [labels.get(m.strip(), human(m)) for m in f.maddeler],
                     "madde_idleri": finding_ids(f.maddeler),
                     "aciklama": human(f.aciklama),
+                    "onceden_var": f.onceden_var,
                 }
                 for f in out.tutarlilik_bulgulari if f.aciklama.strip()
             ]
@@ -663,7 +673,7 @@ def run_final_review(
             ]
     result["sorun_sayisi"] = (
         len(broken)
-        + len(result["tutarlilik_bulgulari"])
+        + sum(1 for f in result["tutarlilik_bulgulari"] if not f["onceden_var"])
         + len(result["ilgili_maddeler"])
         + sum(1 for v in result["madde_degerlendirmeleri"] if v["kod"] != "UYUMLU")
     )
