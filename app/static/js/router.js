@@ -42,7 +42,7 @@ function render() {
   const keepFocus = act && act.id && (act.tagName === 'INPUT' || act.tagName === 'TEXTAREA') && ui.lastPage === ui.page
     ? { id: act.id, s: act.selectionStart, e: act.selectionEnd } : null;
   const v = $('#view');
-  const renderers = { projects: renderProjects, chat: renderChat, editor: renderEditor, library: renderLibrary, admin: renderAdmin, llm: renderLlmSettings };
+  const renderers = { projects: renderProjects, chat: renderChat, editor: renderEditor, library: renderLibrary, sartname: renderSartname, admin: renderAdmin, llm: renderLlmSettings };
   (renderers[ui.page] || renderChat)(v);
   const nf = keepFocus && document.getElementById(keepFocus.id);
   if (nf && document.activeElement !== nf) {

@@ -26,6 +26,8 @@ DOSYA_ADLARI = {
     "projects.js": "renderProjects", "chat.js": "renderChat", "editor.js": "renderEditor",
     "graph.js": "drawGraph", "review.js": "checkReportHTML", "admin.js": "renderAdmin",
     "library.js": "renderLibrary", "libraries.js": "renderLibPicker", "actions.js": "ACTIONS",
+    "sartname.js": "renderSartname", "sartname-takip.js": "sartTakipHTML", "sartname-teklif.js": "sartTekliflerHTML",
+    "sartname-risk.js": "sartRisklerHTML", "sartname-degisiklik.js": "sartDegisikliklerHTML", "sartname-soru.js": "sartSorularHTML",
 }
 
 

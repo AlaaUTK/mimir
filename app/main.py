@@ -30,7 +30,7 @@ if str(PROJECT_ROOT) not in sys.path:
 # app.api.deps ilk yüklenen modüldür: `.env` dosyasını diğer app/src modüllerinden önce okur
 from app.api.deps import COOKIE_SECURE, STATIC_DIR, _env_flag  # noqa: E402
 from app.api.errors import register_exception_handlers  # noqa: E402
-from app.api.routers import admin, auth, cascade, chat, editor, kutuphaneler, library, projects, review  # noqa: E402
+from app.api.routers import admin, auth, cascade, chat, editor, kutuphaneler, library, projects, review, sartname  # noqa: E402
 from app.version import APP_VERSION  # noqa: E402
 
 # Otomatik API belgeleri (/docs, /redoc, /openapi.json) varsayılan olarak kapalıdır;
@@ -70,6 +70,9 @@ async def _security_middleware(request: Request, call_next):
     # Kütüphaneye belge yükleme kendi sınırını uygular (kutuphaneler.MAX_BELGE_BYTES)
     belge_yukleme = request.method == "POST" and request.url.path.startswith("/api/kutuphaneler/") and request.url.path.endswith("/belge")
     sinir = kutuphaneler.MAX_BELGE_BYTES if belge_yukleme else MAX_BODY_BYTES
+    # Şartname, teklif ve zeyilname yüklemesinin sınırı da ayrıdır (sartname.MAX_DOSYA_BYTES)
+    if request.url.path.startswith("/api/sartname/") and request.url.path.endswith("/yukle"):
+        sinir = sartname.MAX_DOSYA_BYTES
     if length and length.isdigit() and int(length) > sinir:
         return JSONResponse(status_code=413, content={"detail": "Gönderilen veri çok büyük."})
     response = await call_next(request)
@@ -107,6 +110,7 @@ register_exception_handlers(app)
 
 for _router in (
     auth.router, library.router, kutuphaneler.router, admin.router, editor.router, cascade.router, review.router, chat.router, projects.router,
+    sartname.router,
 ):
     app.include_router(_router)
 

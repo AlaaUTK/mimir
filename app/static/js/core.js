@@ -36,7 +36,7 @@ const UYUM = {
   UYUMLU: ['Üst norma uygun', 'green'], UYARI: ['Denetim uyarısı', 'amber'], IHLAL: ['Üst norma aykırı', 'red'],
   IHLAL_BASKA_NORM: ['Üst norma aykırı', 'red'], DENETLENMEDI: ['Denetlenmedi', 'amber']
 };
-const PAGES = { chat: 'Sohbet Asistanı', projects: 'Projeler', editor: 'Proje', library: 'Mevzuat Kütüphanesi', admin: 'Yönetici Paneli', llm: 'Model Ayarları' };
+const PAGES = { chat: 'Sohbet Asistanı', projects: 'Projeler', editor: 'Proje', library: 'Mevzuat Kütüphanesi', sartname: 'Şartnameler', admin: 'Yönetici Paneli', llm: 'Model Ayarları' };
 // Kaldırılan sayfaların eski bağlantıları (yer imleri, eski düğmeler) yeni yerlerine yönlenir
 const PAGE_ALIAS = { dashboard: 'projects', history: 'projects', impact: 'editor', check: 'editor' };
 const STEPS = ['Belge', 'Madde', 'Değişikliği yaz', 'Onay', 'Bağlı maddeler', 'Bitir ve indir'];

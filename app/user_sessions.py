@@ -36,6 +36,7 @@ from src.agents.stateful_orchestrator import StatefulMevzuatOrchestrator
 from src.library.build import IslemYoneticisi
 from src.library.runtime import Kutuphane, yukleyici
 from src.library.store import KutuphaneHatasi, KutuphaneYok
+from src.sartname.store import SartnameStore
 
 logger = logging.getLogger("mevzuat.workspace")
 
@@ -106,6 +107,8 @@ class UserWorkspace:
         self.session_epoch: int = 0
         # Projeler: her proje kalıcı bir kimlik alır (P-0001 …); açık projenin kimliği ve kaynağı
         self.projects = ProjectStore(self.base_dir)
+        # Yüklenen şartnameler; kendi kilidi vardır, masa kilidini beklemez
+        self.sartname = SartnameStore(self.base_dir / "sartnameler")
         self.current_project_id: Optional[str] = None
         self.project_origin: str = "Yeni proje"
         self.audit_logs = self._load_logs()

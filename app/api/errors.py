@@ -17,6 +17,7 @@ from fastapi.responses import JSONResponse
 from app.api.deps import PROJECT_ROOT, WorkspaceBusy, logger
 from app.auth import AuthError
 from src.library.store import KutuphaneHatasi, KutuphaneYok
+from src.sartname.isler import SartnameBulunamadi
 
 # Doğrulama hatalarında alan adları kullanıcıya bu etiketlerle gösterilir
 _FIELD_LABELS = {
@@ -33,6 +34,10 @@ async def _auth_error_handler(_: Request, exc: AuthError) -> JSONResponse:
 
 async def _kutuphane_hatasi_handler(_: Request, exc: KutuphaneHatasi) -> JSONResponse:
     return JSONResponse(status_code=404 if isinstance(exc, KutuphaneYok) else 400, content={"detail": str(exc)})
+
+
+async def _sartname_yok_handler(_: Request, exc: SartnameBulunamadi) -> JSONResponse:
+    return JSONResponse(status_code=404, content={"detail": exc.mesaj})
 
 
 async def _busy_handler(_: Request, exc: WorkspaceBusy) -> JSONResponse:
@@ -130,6 +135,7 @@ def register_exception_handlers(app: FastAPI) -> None:
     """Hata işleyicilerini uygulamaya kaydeder."""
     app.add_exception_handler(AuthError, _auth_error_handler)
     app.add_exception_handler(KutuphaneHatasi, _kutuphane_hatasi_handler)
+    app.add_exception_handler(SartnameBulunamadi, _sartname_yok_handler)
     app.add_exception_handler(WorkspaceBusy, _busy_handler)
     app.add_exception_handler(RequestValidationError, _validation_handler)
     app.add_exception_handler(ValueError, _value_error_handler)

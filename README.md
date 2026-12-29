@@ -23,14 +23,15 @@ Sistem çok kullanıcılıdır. Her kullanıcı kendi hesabıyla girer. Projeler
 2. [Arayüz](#arayüz)
 3. [Değişiklik akışı](#değişiklik-akışı)
 4. [Sohbet Asistanı](#sohbet-asistanı)
-5. [Mevzuat külliyatı](#mevzuat-külliyatı)
-6. [Kütüphaneler](#kütüphaneler)
-7. [Mimari](#mimari)
-8. [Hesaplar ve güvenlik](#hesaplar-ve-güvenlik)
-9. [Verilerin tutulduğu yerler](#verilerin-tutulduğu-yerler)
-10. [Testler](#testler)
-11. [Bilinen sınırlamalar](#bilinen-sınırlamalar)
-12. [Dizin yapısı](#dizin-yapısı)
+5. [Şartnameler](#şartnameler)
+6. [Mevzuat külliyatı](#mevzuat-külliyatı)
+7. [Kütüphaneler](#kütüphaneler)
+8. [Mimari](#mimari)
+9. [Hesaplar ve güvenlik](#hesaplar-ve-güvenlik)
+10. [Verilerin tutulduğu yerler](#verilerin-tutulduğu-yerler)
+11. [Testler](#testler)
+12. [Bilinen sınırlamalar](#bilinen-sınırlamalar)
+13. [Dizin yapısı](#dizin-yapısı)
 
 ---
 
@@ -87,6 +88,7 @@ python -m uvicorn app.main:app --host 127.0.0.1 --port 8501
 | `LLM_THINKING_BUDGET_SEC` | `60` | Düşünme, cevap başlamadan bu süreyi (sn) aşarsa istek kesilir ve aynı adım düşünmesiz tekrarlanır. Evren API düşünme bütçesi parametrelerini uygulamadığı için sınır istemcide tutulur |
 | `MODEL_EMBEDDING` | `qwen3-embedding-8b` | Madde vektörleri (4096 boyut) |
 | `MODEL_RERANKER` | `qwen3-reranker-8b` | Arama sonuçlarını yeniden sıralama |
+| `MODEL_OCR` | `dots-ocr` | Taranmış şartname, teklif ve zeyilname sayfalarını okuma |
 | `ALLOW_REGISTRATION` | `true` | Giriş ekranından kendi kendine kayıt. `false` iken hesaplar yalnızca `manage_users` ile açılır |
 | `SESSION_TTL_HOURS` | `12` | Girişten sonra oturumun açık kalacağı süre (saat) |
 | `AUTH_EVENTS_KEEP_DAYS` | `180` | Oturum olay kayıtlarının saklanacağı gün sayısı; daha eskileri sunucu açılışında silinir (`0` = hiç silme) |
@@ -105,13 +107,14 @@ Ayar değişikliği, sunucu yeniden başlatılınca geçerli olur. `MODEL_LLM`, 
 
 ## Arayüz
 
-Menüde üç sayfa vardır; yönetici hesaplarında bunlara **Yönetici Paneli** ve **Model Ayarları** eklenir. Girişte (yönetici dahil) Sohbet Asistanı açılır.
+Menüde dört sayfa vardır; yönetici hesaplarında bunlara **Yönetici Paneli** ve **Model Ayarları** eklenir. Girişte (yönetici dahil) Sohbet Asistanı açılır.
 
 | Sayfa | İçerik |
 |---|---|
 | **Sohbet Asistanı** | Mevzuat hakkında kaynak gösterimli soru-cevap ve değişiklik fikri danışma |
 | **Projeler** | Kimlikli projeler (P-0001, P-0002, …) kutucuklar hâlinde; "＋ Yeni proje" ile yeni proje. Bir projeye girince 6 adımlı proje ekranı açılır (aşağıda) |
 | **Mevzuat Kütüphanesi** | Seçili kütüphanedeki belgelerin tam metni, madde madde; renkli noktalar norm seviyesini gösterir |
+| **Şartnameler** | Şartname yükleme, gereksinimler ve uygunluk takibi, alt sistemler, teklif kontrolü, risk taraması, değişiklik karşılaştırma, soru sorma ([ayrıntı](#şartnameler)) |
 | **Yönetici Paneli** (yalnızca yönetici) | Belge/madde/atıf sayıları, kullanıcılar (ad, e-posta, yetki, son giriş, proje ve sohbet sayıları, açık oturum), projelerin aşamalara göre dağılımı (pasta grafiği), son çalışılan projeler, son oturum olayları ve teknik bilgiler (modeller, veri boyutu, çalışma süresi). Salt okunurdur; `GET /api/admin/overview` yalnızca yönetici rolüne açıktır |
 | **Model Ayarları** (yalnızca yönetici) | Çalışırken değiştirilebilen ayarlar; her birinin altında neyi etkilediği yazar. Gruplar: LLM modeli; düşünme (Kırmızı Duvar denetimi, taslak, eş madde, son kontrol, sohbet fikri, düşünme süre sınırı); değişiklik akışı (eş madde araması, eş madde öneri sınırı 1–10, domino derinliği 1–3); sohbet kaynak sayısı; LLM zaman aşımı. Seçimler `data/app/model_ayarlari.json` dosyasına yazılır, `.env`'in önüne geçer ve bir sonraki LLM çağrısından itibaren tüm kullanıcılar için geçerlidir. Ayarlar tek tek ya da topluca varsayılana döndürülebilir (`GET/POST /api/admin/model_settings`, `POST /api/admin/model_settings/reset`) |
 
@@ -211,6 +214,25 @@ Seçili kütüphanenin mevzuatı hakkında soru-cevap. Soruda başka bir kurum a
   - Kullanıcı onaylarsa değişiklik yeni kimlikli bir projede başlatılır ve ilk taslak üretilir.
 - **Not dönüşümü:** Soruda 4'lük not geçerse 100'lük karşılığı kütüphanedeki tablodan kesin olarak hesaplanır. Hangi tablonun nerede kullanılacağı kütüphane tanımındaki `not_donusumu` alanındadır.
 - **Eşzamanlılık:** Bir kullanıcı aynı anda en fazla 2 soruya cevap ürettirebilir. Aynı sohbette cevap beklenirken yeni soru gönderilemez.
+
+---
+
+## Şartnameler
+
+Mevzuat külliyatından bağımsız çalışır. Kullanıcı kendi teknik, idari ve özel şartnamelerini ya da sözleşme tasarılarını yükler (PDF, .docx, .txt; en fazla 25 MB ve kullanıcı başına 100 belge).
+
+1. **Maddelere ayırma** (`src/sartname/parser.py`, yerel): "Madde 5 -", "5.1.", "3.2.1", "C3.5.1" (F1), "EV 4.1.2" (Formula Student), "REQ-001" biçimleri ve Word otomatik numaraları tanınır. Numara atlayan belgeler, noktasız içindekiler ve iki sütunlu sayfalar okunur. Numara bulunamazsa ya da bir madde aşırı uzunsa ekranda uyarı görünür. "2.5 GHz" gibi satır başı sayıları madde sayılmaz. Kodu solda, Fransızcası ve İngilizcesi yan yana duran FIA belgelerinde (ör. Appendix J Madde 261) yalnızca İngilizce sütun okunur; "603-b1" gibi kodlar madde numarası olur, çizimler alınmaz. Metin katmanı olmayan (taranmış) PDF sayfaları Evren API'nin OCR modeliyle okunur (`ocr.py`, en fazla 300 sayfa); böyle belgelerde "sayıları aslıyla karşılaştırın" uyarısı görünür.
+2. **Gereksinim çıkarma** (`extractor.py`, LLM, arka planda): Teknik şart, yükümlülük, süre, ceza, teminat/ödeme, belge ve kabul/garanti başlıklarında listelenir. Her kaydın alıntısı ve sayıları kaynak maddede kodla aranır; eşleşmeyen kayıt "Kontrol edin" diye işaretlenir.
+3. **Arama** (`store.py`): Kelime ve anlam araması birleştirilir, sonuç yeniden sıralanır. Evren API yanıt vermezse kelime aramasıyla sürer. "madde 5.2" yazılınca o madde ve alt maddeleri gelir.
+4. **Alt sistemlere bölme** (`grouper.py`, LLM, arka planda): Şartname iş kollarına (ör. elektrik, mekanik, yazılım) ayrılır ve her madde bir alt sisteme atanır. Bütün işleri bağlayan maddeler "Genel hükümler"de toplanır; birden çok alt sistemi ilgilendiren maddede diğerleri de gösterilir. Atanamayan madde kaybolmaz, "Kontrol edin" diye işaretlenir. Kullanıcı bölme isteğini yazabilir; alt sistem ekleyebilir, düzenleyebilir, kaldırabilir, maddeleri taşıyabilir ve alt yüklenici adı girebilir.
+5. **Word çıktısı:** Gereksinim listesi tablo olarak, her alt sistem de ayrı bir paket olarak indirilir. Pakette alt sistemin kendi maddeleri, onu da ilgilendiren maddeler, genel hükümler ve gereksinimler bulunur.
+6. **Uygunluk takibi** (`takip.py`): Her gereksinime durum (karşılıyoruz, kısmen, karşılamıyoruz, sorulacak), sorumlu ve not girilir; listelenenler topluca işaretlenebilir. Excel çıktısında alt sistem bazında özet de vardır (`excel.py`, ek kütüphane gerekmez).
+7. **Alt yüklenici teklifi kontrolü** (`teklif.py`, LLM): Teklif, seçilen alt sistemin gereksinimleriyle tek tek karşılaştırılır. "Şartnameye uygundur" gibi genel beyan yeterli sayılmaz. Gösterilen alıntı teklifte kodla aranır. Sonuç uygunluk takibine aktarılabilir; birden çok teklif Excel'de yan yana karşılaştırılır.
+8. **Risk ve çelişki taraması** (`risk.py`, LLM): Ağır ceza, belirsiz ifade, tek taraflı hüküm, kısa süre, mali yük ve rekabeti daraltan şartlar aranır. Çelişki için yalnızca anlamca yakın madde çiftleri modele sorulur; birbirinden çok farklı yazılmış çelişkiler kaçabilir. İdareye sorulacak sorular Word raporunda listelenir.
+9. **Değişiklik karşılaştırma** (`degisiklik.py`): Yeni sürümün tamamı kodla karşılaştırılır; zeyilnamedeki değişiklikler LLM ile okunur ve metinde doğrulanır. "Yeni sürüm oluştur" mevcut şartnameyi değiştirmez; değişmeyen maddelerin gereksinim, uygunluk ve alt sistem bilgisi yeni sürüme taşınır.
+10. **Soru sorma** (`soru.py`, LLM): Cevap yalnızca şartname maddelerine dayanır ve madde numarasını gösterir. Uzun şartnamede soruyla en ilgili maddeler kullanılır; "kaç tane" gibi bütün belgeyi sayan sorularda cevap eksik olabilir.
+
+Yarıda kalan işlem "Devam et" ile sürer; tamamlanan maddeler yeniden işlenmez. Şartname metni işlenmek üzere Evren API'ye gönderilir; Model Ayarları'nda bir 9Router modeli seçiliyse LLM adımları o modele gider (vektör, sıralama ve OCR Evren API'de kalır). Liste otomatik bir ön incelemedir; gözden kaçan gereksinim olabilir.
 
 ---
 
@@ -371,6 +393,7 @@ Proje klasöründe, `venv` etkinken:
 | `data/app/app.db` | Hesaplar, oturumlar, oturum günlüğü | Hayır |
 | `data/app/logs/` | Sunucu hata günlüğü | Hayır |
 | `data/users/<id>/projects/P-xxxx/proje.json` | Projeler (otomatik kayıt); `_index.json` kimlik sayacı ve silinen projelerin kaydı | Hayır |
+| `data/users/<id>/sartnameler/` | Yüklenen şartnameler, teklifler, zeyilnameler ve bunlardan çıkarılan bütün sonuçlar | Hayır |
 | `data/users/<id>/chats/` | Sohbetler | Hayır |
 | `data/users/<id>/exports/` | Word ve PDF çıktıları | Hayır |
 | `data/users/<id>/islem_gecmisi.jsonl` | İşlem geçmişi | Hayır |
@@ -440,6 +463,7 @@ Ayrıntı ve sınırlar: [`docs/test_oranlari.md`](docs/test_oranlari.md).
 | `python -m tests.test_kurum_bagimsizligi` | Kodda kurum adı bulunmaması, kütüphane tanıtımının ajanlara ulaşması, anılan belgenin bulunması, her e-posta sağlayıcısıyla hesap açılması | Hayır |
 | `python -m tests.test_yedekleme` | Yedekleme betiği: içerik, açık veritabanının tutarlı kopyası, doğrulama, `--ciktisiz`, `--sakla` (geçici klasörde, gerçek veriye dokunmaz) | Hayır |
 | `python -m tests.test_surum` | Sürüm numarasının `app/version.py`, FastAPI, `run.bat` ve arayüzde (`?v=` önbellek parametreleri dahil) aynı olması | Hayır |
+| `python -m tests.test_sartname` | Şartname: maddelere ayırma (PDF, Word, metin), alıntı doğrulaması, yarıda kalan işlem, alt sistemler, uygunluk takibi, teklif, risk, değişiklik, taranmış PDF, soru sorma, Excel, arama, API ve kullanıcı ayrımı (171 kontrol) | Hayır |
 | `python -m tests.tarayici.test_arayuz_sayfalari` | Arayüz dosyalarının yüklenmesi, giriş formu ve çıkış, kütüphane belge sayfası, yönetici paneli ve Model Ayarları | Hayır |
 | `python -m tests.tarayici.test_guvenlik_ve_harita` | Gerçek tarayıcıda CSP, dışarıya istek olmaması, bütün sayfalar ve ilişki haritasının yerel kopyadan çizilmesi | Hayır |
 | `python -m tests.tarayici.test_kutuphane_ekrani` | Kütüphane ekranı | Hayır |
@@ -514,6 +538,7 @@ mimir/
 │   │   ├── orchestrator/        # Orkestratörün akış adımları: context, targeting, turn, cascade, peers, correction, review, full_check
 │   │   ├── session_state.py     # Oturum durumu (DraftSessionManager): kurucu, kayıt/yükleme
 │   │   └── session/             # Oturum durumunun parçaları: models, editing, cascade, review, decisions, exports
+│   ├── sartname/                # Şartname: ayrıştırma, OCR, gereksinim, alt sistem, takip, teklif, risk, değişiklik, soru, Word/Excel
 │   ├── library/                 # Kütüphane tanımı, belge tanıma, işleme (build) ve çalışma zamanı
 │   ├── ingestion/               # PDF ayrıştırma, atıf çıkarma, embedding, külliyat derleme
 │   ├── retrieval/               # Hibrit arama, atıf grafı dizinleri, etki kuralları

@@ -606,3 +606,41 @@ html{scroll-padding-top:84px}
 .lib-intro h3{margin:0 0 6px}
 .lib-intro p{margin:0;font-size:13px;line-height:1.6;color:var(--muted)}
 .fr-upper{display:block;margin-top:6px;padding:7px 10px;border-left:3px solid #b4690e;background:#fdf6ea;border-radius:4px}
+
+/* ---------- Şartnameler ---------- */
+.sart-madde{margin-bottom:12px}
+.sart-madde .card-head{margin-bottom:4px}
+.sart-madde h3 small{color:var(--muted);font-weight:500;font-size:12px}
+.sart-metin{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;margin-top:8px}
+.sart-ger{margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:7px;font-size:13px}
+.sart-tablo{overflow-x:auto}
+.sart-tablo td{vertical-align:top;font-size:13px;line-height:1.5}
+.sart-gertablo td:nth-child(3){min-width:260px}
+.sart-tekliftablo td:nth-child(2),.sart-tekliftablo td:nth-child(4){min-width:220px}
+.sart-alinti{color:var(--muted);font-size:12px;margin:3px 0}
+.chip.on{background:var(--soft);border-color:#d7aab1;color:var(--red);font-weight:700}
+.sart-grup{margin-bottom:12px}
+.sart-grup .card-head{flex-wrap:wrap}
+.sart-grup .row-main{min-width:min(240px,100%)}
+.sart-tasi{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:12px 0 4px;padding-top:12px;border-top:1px solid var(--line);font-size:13px}
+.sart-tasi label{display:flex;align-items:center;gap:7px}
+.sart-tasi .input{width:auto;max-width:100%;padding:7px 10px}
+.sart-satir{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #f0f1f3;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.sart-satir:last-child{border:0}
+.sart-satir>input{margin-top:3px;flex:none}
+.sart-satir small{display:block}
+.sart-takip{margin-bottom:14px}
+.sart-cubuk{display:flex;gap:2px;height:8px;border-radius:5px;overflow:hidden;background:#e7e9ed}
+.sart-cubuk i{display:block;min-width:3px}
+.sart-cubuk .green{background:var(--st-done)}.sart-cubuk .amber{background:var(--st-edit)}.sart-cubuk .red{background:#c0392b}.sart-cubuk .blue{background:var(--st-cascade)}.sart-cubuk .bos{background:#e7e9ed}
+.sart-takip-alt{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:13px}
+.sart-takip-alt .input{width:auto;max-width:100%;padding:7px 10px;font-size:12px}
+.sart-uygunluk{min-width:190px}
+.sart-uygunluk select{padding:6px 8px;font-size:12px}
+.sart-uygunluk select.green{background:var(--green-soft)}.sart-uygunluk select.amber{background:var(--amber-soft)}.sart-uygunluk select.red{background:var(--soft)}.sart-uygunluk select.blue{background:var(--blue-soft)}
+.sart-uygunluk small{display:block;color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+.sart-uygunluk .text-link{margin-top:5px}
+.sart-onay{display:flex;gap:8px;align-items:center;font-size:13px}
+.sart-soru{margin-top:9px;padding:9px 11px;border-radius:8px;background:var(--blue-soft);font-size:13px;line-height:1.5}
+.sart-fark del{background:#fbe3e3;color:#8f2432}
+.sart-fark ins{background:#dcf2e4;color:#1d5c3d;text-decoration:none}

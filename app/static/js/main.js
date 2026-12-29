@@ -5,7 +5,7 @@
 /* ---------------------------- Olay bağlama ---------------------------- */
 document.addEventListener('click', (e) => {
   const nav = e.target.closest('.nav-item[data-page]');
-  if (nav) { e.preventDefault(); if (nav.dataset.page === 'library') ui.libDoc = null; navigate(nav.dataset.page); return; }
+  if (nav) { e.preventDefault(); if (nav.dataset.page === 'library') ui.libDoc = null; if (nav.dataset.page === 'sartname') Object.assign(ui.sart, { liste: null, belge: null, arama: null, sorgu: '' }); navigate(nav.dataset.page); return; }
   const el = e.target.closest('[data-act]');
   if (!el) return;
   const fn = ACTIONS[el.dataset.act];
