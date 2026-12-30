@@ -2,7 +2,8 @@
 Komut satırından kullanıcı yönetimi (app/manage_users.py).
 
 Kullanım (proje klasöründe, sanal ortam etkinken):
-    python -m app.manage_users olustur --email ad@ornek.edu.tr --ad "Ad Soyad" [--yonetici]
+    python -m app.manage_users olustur --email ad@ornek.edu.tr --ad "Ad Soyad" [--yonetici | --ogrenci]
+    python -m app.manage_users rol --email ad@ornek.edu.tr --tur ogrenci|personel|yonetici
     python -m app.manage_users listele
     python -m app.manage_users sifre --email ad@ornek.edu.tr
     python -m app.manage_users oturumlar [--email ad@ornek.edu.tr] [--adet 100]
@@ -23,7 +24,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from app.auth import AuthError, AuthStore  # noqa: E402
+from app.auth import OGRENCI, PERSONEL, ROLLER, YONETICI, AuthError, AuthStore  # noqa: E402
 
 
 def _ask_password() -> str:
@@ -42,6 +43,11 @@ def main() -> int:
     p_create.add_argument("--email", required=True)
     p_create.add_argument("--ad", required=True, help="Ad soyad")
     p_create.add_argument("--yonetici", action="store_true", help="Yönetici rolüyle oluştur")
+    p_create.add_argument("--ogrenci", action="store_true", help="Öğrenci hesabı oluştur (verilmezse personel)")
+
+    p_rol = sub.add_parser("rol", help="Hesap türünü değiştir / personel başvurusunu onayla")
+    p_rol.add_argument("--email", required=True)
+    p_rol.add_argument("--tur", required=True, choices=("ogrenci", "personel", "yonetici"))
 
     sub.add_parser("listele", help="Kullanıcıları listele")
 
@@ -65,14 +71,21 @@ def main() -> int:
     try:
         if args.komut == "olustur":
             user = store.create_user(
-                args.email, args.ad, _ask_password(), role="yonetici" if args.yonetici else "kullanici"
+                args.email, args.ad, _ask_password(), role=YONETICI if args.yonetici else OGRENCI if args.ogrenci else PERSONEL
             )
-            print(f"Kullanıcı oluşturuldu: {user['email']} ({user['role']})")
+            print(f"Kullanıcı oluşturuldu: {user['email']} ({ROLLER[user['role']]})")
+        elif args.komut == "rol":
+            kisi = next((u for u in store.list_users() if u["email"] == args.email.strip().lower()), None)
+            if kisi is None:
+                raise AuthError("Kullanıcı bulunamadı.")
+            user = store.set_role(kisi["id"], PERSONEL if args.tur == "personel" else args.tur)
+            store.log_event("ROL_DEGISTI", email=user["email"], ip="komut-satiri", detail=user["role"])
+            print(f"{user['email']} artık {ROLLER[user['role']]}.")
         elif args.komut == "listele":
             for u in store.list_users():
                 durum = "aktif" if u.get("is_active", True) else "PASİF"
                 print(
-                    f"{u['id']:>3}  {u['email']:<35} {u['role']:<10} {durum:<6} son giriş: {u['last_login_at'] or '-'}"
+                    f"{u['id']:>3}  {u['email']:<35} {ROLLER[u['role']] + (" (personel onayı bekliyor)" if u["personel_talebi"] else ""):<10} {durum:<6} son giriş: {u['last_login_at'] or '-'}"
                 )
         elif args.komut == "sifre":
             store.set_password(args.email, _ask_password())

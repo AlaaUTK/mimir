@@ -18,7 +18,7 @@ from __future__ import annotations
 from pathlib import Path
 import sys
 
-from fastapi import FastAPI, Request
+from fastapi import Depends, FastAPI, Request
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
@@ -28,9 +28,9 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 # app.api.deps ilk yüklenen modüldür: `.env` dosyasını diğer app/src modüllerinden önce okur
-from app.api.deps import COOKIE_SECURE, STATIC_DIR, _env_flag  # noqa: E402
+from app.api.deps import COOKIE_SECURE, STATIC_DIR, _env_flag, ogrenci_siniri  # noqa: E402
 from app.api.errors import register_exception_handlers  # noqa: E402
-from app.api.routers import admin, auth, cascade, chat, editor, kutuphaneler, library, projects, review, sartname  # noqa: E402
+from app.api.routers import admin, auth, cascade, chat, destek, dilekce, editor, kutuphaneler, library, projects, review, sartname  # noqa: E402
 from app.version import APP_VERSION  # noqa: E402
 
 # Otomatik API belgeleri (/docs, /redoc, /openapi.json) varsayılan olarak kapalıdır;
@@ -110,9 +110,9 @@ register_exception_handlers(app)
 
 for _router in (
     auth.router, library.router, kutuphaneler.router, admin.router, editor.router, cascade.router, review.router, chat.router, projects.router,
-    sartname.router,
+    sartname.router, dilekce.router, destek.router,
 ):
-    app.include_router(_router)
+    app.include_router(_router, dependencies=[Depends(ogrenci_siniri)])
 
 
 if __name__ == "__main__":

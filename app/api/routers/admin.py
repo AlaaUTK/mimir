@@ -15,6 +15,7 @@ from app.api.deps import (
 )
 from app.api.schemas import (
     ModelSettingRequest,
+    RolRequest,
 )
 
 router = APIRouter()
@@ -31,6 +32,24 @@ def admin_user(user: Dict[str, Any] = Depends(current_user)) -> Dict[str, Any]:
 
 @router.get("/api/admin/overview")
 def get_admin_overview(_: Dict[str, Any] = Depends(admin_user)) -> Dict[str, Any]:
+    return build_admin_overview(auth_store, registry.corpus_info())
+
+
+@router.post("/api/admin/kullanici/{user_id}/rol")
+def post_kullanici_rol(user_id: int, req: RolRequest, admin: Dict[str, Any] = Depends(admin_user)) -> Dict[str, Any]:
+    """Hesap türünü değiştirir; bekleyen personel başvurusunu onaylamak da budur (rol: kullanici)."""
+    if int(admin["id"]) == user_id and req.rol != admin["role"]:
+        raise HTTPException(status_code=400, detail="Kendi yetkinizi değiştiremezsiniz. Bunu başka bir yönetici yapabilir.")
+    user = auth_store.set_role(user_id, req.rol)
+    auth_store.log_event("ROL_DEGISTI", email=user["email"], user_id=user_id, detail=f"{req.rol} · {admin['email']}")
+    logger.info("Rol değişti: %s -> %s (%s)", user["email"], req.rol, admin["email"])
+    return build_admin_overview(auth_store, registry.corpus_info())
+
+
+@router.post("/api/admin/kullanici/{user_id}/talep_reddet")
+def post_talep_reddet(user_id: int, admin: Dict[str, Any] = Depends(admin_user)) -> Dict[str, Any]:
+    user = auth_store.personel_talebini_reddet(user_id)
+    auth_store.log_event("PERSONEL_REDDEDILDI", email=user["email"], user_id=user_id, detail=admin["email"])
     return build_admin_overview(auth_store, registry.corpus_info())
 
 

@@ -134,6 +134,10 @@ def build_admin_overview(auth_store: AuthStore, corpus_info: Dict[str, Any]) -> 
         "users": user_rows,
         "user_count": len(users),
         "admin_count": sum(1 for u in users if u.get("role") == "yonetici"),
+        "student_count": sum(1 for u in users if u.get("role") == "ogrenci"),
+        "pending_staff": [
+            {k: u[k] for k in ("id", "full_name", "email", "birim", "personel_talebi")} for u in users if u.get("personel_talebi")
+        ],
         "active_user_count": sum(1 for u in users if u.get("is_active", True)),
         "open_session_count": len(open_sessions),
         "projects": {

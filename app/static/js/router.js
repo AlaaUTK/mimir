@@ -4,7 +4,8 @@
 
 /* ---------------------------- Yönlendirme ---------------------------- */
 function isAdmin() { return ME?.role === 'yonetici'; }
-function pageFromHash() { let p = (location.hash || '').replace('#/', ''); p = PAGE_ALIAS[p] || p; if ((p === 'admin' || p === 'llm') && !isAdmin()) return 'chat'; return PAGES[p] ? p : 'chat'; }
+function isStudent() { return ME?.role === 'ogrenci'; }
+function pageFromHash() { let p = (location.hash || '').replace('#/', ''); p = PAGE_ALIAS[p] || p; if ((p === 'admin' || p === 'llm') && !isAdmin()) return 'chat'; if (isStudent() && !STUDENT_PAGES.includes(p)) return 'chat'; return PAGES[p] ? p : 'chat'; }
 // Sayfa hemen değişir: navigate'ten sonra çağrılan render() doğrudan yeni sayfayı çizer; böylece kaydırma
 // hedefi ve imleç konumu kaybolmaz
 function navigate(page) { page = PAGE_ALIAS[page] || page; if (location.hash !== `#/${page}`) { location.hash = `#/${page}`; ui.page = pageFromHash(); } else { ui.page = page; render(); } }
@@ -30,7 +31,7 @@ function render() {
   // Proje ekranı Projeler menüsünün altındadır
   const navPage = ui.page === 'editor' ? 'projects' : ui.page;
   document.querySelectorAll('.nav-item').forEach((a) => a.classList.toggle('active', a.dataset.page === navPage));
-  $('#crumb').textContent = ui.page === 'editor' ? `Projeler / ${projectLabel()}` : (PAGES[ui.page] || '');
+  $('#crumb').textContent = ui.page === 'editor' ? `Projeler / ${projectLabel()}` : (ui.page === 'chat' && isStudent() ? 'Soru Sor' : PAGES[ui.page] || '');
   const badge = $('#navEditorBadge');
   const pending = (S?.cascade_queue || []).filter((q) => !['ONAYLANDI', 'ONAYLANMADI'].includes(q.status)).length;
   if (S?.primary_approved && pending) { badge.textContent = pending; badge.classList.remove('hidden'); } else badge.classList.add('hidden');
@@ -42,7 +43,7 @@ function render() {
   const keepFocus = act && act.id && (act.tagName === 'INPUT' || act.tagName === 'TEXTAREA') && ui.lastPage === ui.page
     ? { id: act.id, s: act.selectionStart, e: act.selectionEnd } : null;
   const v = $('#view');
-  const renderers = { projects: renderProjects, chat: renderChat, editor: renderEditor, library: renderLibrary, sartname: renderSartname, admin: renderAdmin, llm: renderLlmSettings };
+  const renderers = { projects: renderProjects, chat: renderChat, editor: renderEditor, library: renderLibrary, sartname: renderSartname, destek: renderDestek, dilekce: renderDilekce, admin: renderAdmin, llm: renderLlmSettings };
   (renderers[ui.page] || renderChat)(v);
   const nf = keepFocus && document.getElementById(keepFocus.id);
   if (nf && document.activeElement !== nf) {

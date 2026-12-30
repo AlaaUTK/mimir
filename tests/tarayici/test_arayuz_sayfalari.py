@@ -28,6 +28,7 @@ DOSYA_ADLARI = {
     "library.js": "renderLibrary", "libraries.js": "renderLibPicker", "actions.js": "ACTIONS",
     "sartname.js": "renderSartname", "sartname-takip.js": "sartTakipHTML", "sartname-teklif.js": "sartTekliflerHTML",
     "sartname-risk.js": "sartRisklerHTML", "sartname-degisiklik.js": "sartDegisikliklerHTML", "sartname-soru.js": "sartSorularHTML",
+    "dilekce.js": "renderDilekce", "destek.js": "renderDestek",
 }
 
 

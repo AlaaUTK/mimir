@@ -14,14 +14,11 @@
   <div class="login-brand">
     <div class="brand-mark"><div class="seal">M</div><div>MİMİR</div></div>
     <div>
-      <div class="eyebrow" style="color:#f5cbd1">MEVZUAT DEĞİŞİKLİĞİ ÇALIŞMA ALANI</div>
       <h1>Mevzuatı anlayın.<br>Değişimi yönetin.</h1>
-      <p>Bir maddede yapmak istediğiniz değişikliği yazın; sistem taslağı hazırlasın, üst normlara uygunluğunu denetlesin ve bağlı maddeleri sizin için listelesin.</p>
+      <p>Okulun yönetmelik ve yönergeleri tek yerde: öğrenciler kurallarını sorar, okul çalışanları mevzuatı düzenler.</p>
       <div class="brand-points">
-        <div><b>1</b><span>Değiştirmek istediğiniz mevzuatı ve maddeyi seçin.</span></div>
-        <div><b>2</b><span>Değişikliği günlük dille yazın; resmi taslak hazırlansın.</span></div>
-        <div><b>3</b><span>Üst mevzuata aykırılık otomatik denetlensin.</span></div>
-        <div><b>4</b><span>Bağlı maddeleri uyumlaştırıp Word / PDF çıktısı alın.</span></div>
+        <div><b>Ö</b><span><strong>Öğrenci:</strong> sorunuzu sorun, dayandığı maddeyi görün; gerekiyorsa dilekçe taslağınızı hazırlayın.</span></div>
+        <div><b>P</b><span><strong>Personel:</strong> değişikliği günlük dille yazın; taslak hazırlansın, üst mevzuata uygunluğu denetlensin.</span></div>
       </div>
     </div>
     <div class="brand-foot">Mimir v1.0.0</div>
@@ -36,6 +33,16 @@
         <button type="button" data-mode="register">Hesap oluştur</button>
       </div>
       <form id="authForm" autocomplete="on" novalidate>
+        <fieldset class="field auth-tur hidden" id="turField">
+          <legend>Kim için hesap açıyorsunuz?</legend>
+          <label><input type="radio" name="authTur" value="ogrenci" checked> Öğrenciyim</label>
+          <label><input type="radio" name="authTur" value="personel"> Okulda çalışıyorum</label>
+        </fieldset>
+        <div class="field hidden" id="birimField">
+          <label for="authBirim">Biriminiz ve göreviniz</label>
+          <input id="authBirim" type="text" maxlength="120" placeholder="Örn. Öğrenci İşleri, Makine Mühendisliği öğretim üyesi">
+          <small class="field-hint">Personel araçları, yönetici hesabınızı onaylayınca açılır.</small>
+        </div>
         <div class="field hidden" id="nameField">
           <label for="authName">Ad soyad</label>
           <input id="authName" type="text" autocomplete="name" placeholder="Örn. Ayşe Yılmaz">
@@ -64,12 +71,14 @@
 <!-- ===================== UYGULAMA ===================== -->
 <div id="app" class="hidden">
   <aside class="sidebar">
-    <div class="side-brand"><div class="seal">M</div><div><strong>Mimir</strong><small>Değişiklik ve etki analizi</small></div></div>
+    <div class="side-brand"><div class="seal">M</div><div><strong>Mimir</strong><small id="brandSub">Değişiklik ve etki analizi</small></div></div>
     <nav id="nav">
-      <a class="nav-item" data-page="chat"><span class="nav-icon">✳</span>Sohbet Asistanı</a>
-      <a class="nav-item" data-page="projects"><span class="nav-icon">✎</span>Projeler<span class="nav-badge hidden" id="navEditorBadge"></span></a>
-      <a class="nav-item" data-page="library"><span class="nav-icon">▤</span>Mevzuat Kütüphanesi</a>
-      <a class="nav-item" data-page="sartname"><span class="nav-icon">☰</span>Şartnameler</a>
+      <a class="nav-item" data-page="chat"><span class="nav-icon">✳</span><span id="navChatText">Sohbet Asistanı</span></a>
+      <a class="nav-item hidden" data-page="dilekce" data-kim="ogrenci"><span class="nav-icon">✎</span>Dilekçe Yardımcısı</a>
+      <a class="nav-item" data-page="projects" data-kim="personel"><span class="nav-icon">✎</span>Projeler<span class="nav-badge hidden" id="navEditorBadge"></span></a>
+      <a class="nav-item" data-page="library" data-kim="personel"><span class="nav-icon">▤</span>Mevzuat Kütüphanesi</a>
+      <a class="nav-item" data-page="sartname" data-kim="personel"><span class="nav-icon">☰</span>Şartnameler</a>
+      <a class="nav-item" data-page="destek" data-kim="personel"><span class="nav-icon">✉</span>Öğrenci Desteği<span class="nav-badge hidden" id="navDestekBadge"></span></a>
       <div class="nav-sep hidden" id="navAdminSep"></div>
       <a class="nav-item hidden" data-page="admin" id="navAdmin"><span class="nav-icon">⚙</span>Yönetici Paneli</a>
       <a class="nav-item hidden" data-page="llm" id="navLlm"><span class="nav-icon">◈</span>Model Ayarları</a>
@@ -115,6 +124,8 @@
 <script src="/static/js/sartname-risk.js?v=1.0.0"></script>
 <script src="/static/js/sartname-degisiklik.js?v=1.0.0"></script>
 <script src="/static/js/sartname-soru.js?v=1.0.0"></script>
+<script src="/static/js/dilekce.js?v=1.0.0"></script>
+<script src="/static/js/destek.js?v=1.0.0"></script>
 <script src="/static/js/main.js?v=1.0.0"></script>
 </body>
 </html>

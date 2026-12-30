@@ -49,6 +49,8 @@ async function selectLibrary(id) {
   Object.assign(ui.chat, { convId: null, conv: null, focusIdx: null, focusLabel: null, openSources: new Set() });
   lib.viewId = id;
   S = res;
+  ui.dil = dilBos(); ui.destek = destekBos();
+  if (!isStudent()) destekYukle();
   (lib.list || []).forEach((k) => { k.secili = k.id === id; });
   syncCorpus();
   if (corpusLoading) await corpusLoading;

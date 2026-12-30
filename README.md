@@ -23,15 +23,16 @@ Sistem çok kullanıcılıdır. Her kullanıcı kendi hesabıyla girer. Projeler
 2. [Arayüz](#arayüz)
 3. [Değişiklik akışı](#değişiklik-akışı)
 4. [Sohbet Asistanı](#sohbet-asistanı)
-5. [Şartnameler](#şartnameler)
-6. [Mevzuat külliyatı](#mevzuat-külliyatı)
-7. [Kütüphaneler](#kütüphaneler)
-8. [Mimari](#mimari)
-9. [Hesaplar ve güvenlik](#hesaplar-ve-güvenlik)
-10. [Verilerin tutulduğu yerler](#verilerin-tutulduğu-yerler)
-11. [Testler](#testler)
-12. [Bilinen sınırlamalar](#bilinen-sınırlamalar)
-13. [Dizin yapısı](#dizin-yapısı)
+5. [Öğrenci tarafı](#öğrenci-tarafı)
+6. [Şartnameler](#şartnameler)
+7. [Mevzuat külliyatı](#mevzuat-külliyatı)
+8. [Kütüphaneler](#kütüphaneler)
+9. [Mimari](#mimari)
+10. [Hesaplar ve güvenlik](#hesaplar-ve-güvenlik)
+11. [Verilerin tutulduğu yerler](#verilerin-tutulduğu-yerler)
+12. [Testler](#testler)
+13. [Bilinen sınırlamalar](#bilinen-sınırlamalar)
+14. [Dizin yapısı](#dizin-yapısı)
 
 ---
 
@@ -74,7 +75,7 @@ python -m uvicorn app.main:app --host 127.0.0.1 --port 8501
 2. **İlk hesabı açın.** Sistemde açılan ilk hesap otomatik olarak **yönetici** olur. İki yol var:
    - giriş ekranındaki **Hesap oluştur** sekmesi (`ALLOW_REGISTRATION=true` iken),
    - komut satırı: `python -m app.manage_users olustur --email ad@gmail.com --ad "Ad Soyad" --yonetici`
-3. **Kaydı kapatın (önerilir).** Hesapları yalnızca yönetici açsın istiyorsanız `.env` içinde `ALLOW_REGISTRATION=false` yapıp sunucuyu yeniden başlatın. Diğer hesapları `manage_users olustur` ile açın.
+3. **Personel hesaplarını onaylayın.** Kayıt ekranından açılan hesaplar öğrencidir. "Okulda çalışıyorum" diyenler de öğrenci olarak açılır; Yönetici Paneli'nde onaylayınca personel araçları açılır. Hesapları yalnızca yönetici açsın istiyorsanız `.env` içinde `ALLOW_REGISTRATION=false` yapıp `manage_users olustur` kullanın.
 4. **Çalıştığını doğrulayın.** `http://127.0.0.1:8501/health` adresi `{"durum": "ok", ...}` döndürmelidir.
 
 ### `.env` ayarları
@@ -90,6 +91,7 @@ python -m uvicorn app.main:app --host 127.0.0.1 --port 8501
 | `MODEL_RERANKER` | `qwen3-reranker-8b` | Arama sonuçlarını yeniden sıralama |
 | `MODEL_OCR` | `dots-ocr` | Taranmış şartname, teklif ve zeyilname sayfalarını okuma |
 | `ALLOW_REGISTRATION` | `true` | Giriş ekranından kendi kendine kayıt. `false` iken hesaplar yalnızca `manage_users` ile açılır |
+| `OGRENCI_GUNLUK_SINIR` | `60` | Bir öğrencinin günde yapabileceği yapay zekâ isteği (soru, dilekçe, düzeltme). `0` = sınırsız. Sayaç sunucu yeniden başlayınca sıfırlanır |
 | `SESSION_TTL_HOURS` | `12` | Girişten sonra oturumun açık kalacağı süre (saat) |
 | `AUTH_EVENTS_KEEP_DAYS` | `180` | Oturum olay kayıtlarının saklanacağı gün sayısı; daha eskileri sunucu açılışında silinir (`0` = hiç silme) |
 | `COOKIE_SECURE` | `false` | Sunucu HTTPS arkasındaysa `true` yapın: çerez yalnızca şifreli bağlantıda gider, HSTS başlığı eklenir |
@@ -107,7 +109,7 @@ Ayar değişikliği, sunucu yeniden başlatılınca geçerli olur. `MODEL_LLM`, 
 
 ## Arayüz
 
-Menüde dört sayfa vardır; yönetici hesaplarında bunlara **Yönetici Paneli** ve **Model Ayarları** eklenir. Girişte (yönetici dahil) Sohbet Asistanı açılır.
+Arayüz hesap türüne göre değişir. **Öğrenci** yalnızca Soru Sor ve Dilekçe Yardımcısı sayfalarını görür ([ayrıntı](#öğrenci-tarafı)). **Personel** aşağıdaki ilk beş sayfayı kullanır; **yönetici** hesaplarında bunlara Yönetici Paneli ve Model Ayarları eklenir. Girişte sohbet sayfası açılır.
 
 | Sayfa | İçerik |
 |---|---|
@@ -115,7 +117,8 @@ Menüde dört sayfa vardır; yönetici hesaplarında bunlara **Yönetici Paneli*
 | **Projeler** | Kimlikli projeler (P-0001, P-0002, …) kutucuklar hâlinde; "＋ Yeni proje" ile yeni proje. Bir projeye girince 6 adımlı proje ekranı açılır (aşağıda) |
 | **Mevzuat Kütüphanesi** | Seçili kütüphanedeki belgelerin tam metni, madde madde; renkli noktalar norm seviyesini gösterir |
 | **Şartnameler** | Şartname yükleme, gereksinimler ve uygunluk takibi, alt sistemler, teklif kontrolü, risk taraması, değişiklik karşılaştırma, soru sorma ([ayrıntı](#şartnameler)) |
-| **Yönetici Paneli** (yalnızca yönetici) | Belge/madde/atıf sayıları, kullanıcılar (ad, e-posta, yetki, son giriş, proje ve sohbet sayıları, açık oturum), projelerin aşamalara göre dağılımı (pasta grafiği), son çalışılan projeler, son oturum olayları ve teknik bilgiler (modeller, veri boyutu, çalışma süresi). Salt okunurdur; `GET /api/admin/overview` yalnızca yönetici rolüne açıktır |
+| **Öğrenci Desteği** | Öğrencilerin okula ilettiği sorular ve yanıtları, sık sorulanlar, dilekçe konularının başvuru yeri / belge / not ayarı |
+| **Yönetici Paneli** (yalnızca yönetici) | Belge/madde/atıf sayıları, kullanıcılar (ad, e-posta, yetki, son giriş, proje ve sohbet sayıları, açık oturum), projelerin aşamalara göre dağılımı (pasta grafiği), son çalışılan projeler, son oturum olayları ve teknik bilgiler (modeller, veri boyutu, çalışma süresi). Hesap türü buradan değiştirilir ve personel başvuruları onaylanır; `GET /api/admin/overview` yalnızca yönetici rolüne açıktır |
 | **Model Ayarları** (yalnızca yönetici) | Çalışırken değiştirilebilen ayarlar; her birinin altında neyi etkilediği yazar. Gruplar: LLM modeli; düşünme (Kırmızı Duvar denetimi, taslak, eş madde, son kontrol, sohbet fikri, düşünme süre sınırı); değişiklik akışı (eş madde araması, eş madde öneri sınırı 1–10, domino derinliği 1–3); sohbet kaynak sayısı; LLM zaman aşımı. Seçimler `data/app/model_ayarlari.json` dosyasına yazılır, `.env`'in önüne geçer ve bir sonraki LLM çağrısından itibaren tüm kullanıcılar için geçerlidir. Ayarlar tek tek ya da topluca varsayılana döndürülebilir (`GET/POST /api/admin/model_settings`, `POST /api/admin/model_settings/reset`) |
 
 ---
@@ -216,6 +219,23 @@ Seçili kütüphanenin mevzuatı hakkında soru-cevap. Soruda başka bir kurum a
 - **Eşzamanlılık:** Bir kullanıcı aynı anda en fazla 2 soruya cevap ürettirebilir. Aynı sohbette cevap beklenirken yeni soru gönderilemez.
 
 ---
+
+## Öğrenci tarafı
+
+**Soru Sor:** Öğrencinin sorusu sade dille ve kaynak maddeleriyle cevaplanır; mevzuat değişikliği önerilmez. Her soruda ikinci bir arama, başvuru süresini ve yerini arar (bunlar çoğu kez başka bir yönergede yazar). İş yazılı başvuru gerektiriyorsa cevabın altında **Dilekçe hazırla** düğmesi çıkar. Cevap yetmezse **Okula sor** ile soru personele iletilir; öğrenci adını gizleyebilir.
+
+**Dilekçe Yardımcısı:** Öğrenci konuyu seçer, birkaç soruyu yanıtlar; ilgili maddelere dayanan bir taslak hazırlanır. Taslak ekranda düzenlenir, yapay zekâya düzelttirilir, Word ya da PDF olarak indirilir ve durumu (taslak / verildi / sonuçlandı) izlenir.
+
+Yapay zekânın yazdığı şunlarla denetlenir:
+
+- Öğrencinin söylemediği olgular ikinci bir model çağrısıyla metinden çıkarılır (dilekçe imzalı beyandır). Bu denetim de hata yapabilir; öğrenci metni okumalıdır.
+- Metinde geçen madde numarası ve sayılar, öğrencinin yazdıkları ve bulunan maddelerle karşılaştırılır; dayanağı olmayan için uyarı çıkar.
+- Süre yalnızca madde metninde birebir geçiyorsa gösterilir ve alıntısıyla yazılır.
+- Başvuru yeri okulun ayarından, mevzuattan ya da tahminden gelir; tahminse ekranda öyle yazar.
+
+**Kişisel bilgi:** Ad, öğrenci numarası, telefon, e-posta ve adres modele gönderilmez, belge indirilirken eklenir. Serbest metne yazılan T.C. kimlik no, telefon, e-posta ve IBAN da gönderilmeden önce gizlenir. Modele giden: öğrenim düzeyi, bölüm ve öğrencinin durumunu anlattığı yazı (sağlık bilgisi içerebilir).
+
+**Personel ne yapar?** *Öğrenci Desteği* sayfasında gelen soruları yanıtlar, sık sorulanları yazar, dilekçe konularının başvuru yerini ve istenen belgeleri girer, okula özel konu ekler ya da bir konuyu kapatır. Girilen başvuru yeri ve belgeler yapay zekânın bulduğundan önce gelir. İçerik kütüphane başınadır.
 
 ## Şartnameler
 
@@ -364,6 +384,8 @@ Evren API                                  qwen3.8-flash-next, qwen3-embedding-8
 - Güvenlik başlıkları: CSP, X-Frame-Options, nosniff, Referrer-Policy, Permissions-Policy. API cevapları önbelleğe alınmaz.
 
 **Kayıtlar**
+- Üç hesap türü vardır: öğrenci, personel, yönetici. Öğrenciye açık uçlar tek listededir (`app/api/deps.py`, `OGRENCI_UCLARI`); listede olmayan her uç, sonradan eklenenler dahil, öğrenciye 403 döner.
+- Kayıt ekranı hiçbir zaman personel ya da yönetici yetkisi vermez (sistemdeki ilk hesap dışında). E-posta adresi doğrulanmadığı için yönetici, onaylamadan önce kişiyi kendisi doğrulamalıdır.
 - Giriş, başarısız giriş, engellenen giriş, çıkış, kayıt, kapatılan oturum ve yönetici işlemleri `auth_events` tablosuna yazılır: zaman, IP ve tarayıcı bilgisiyle.
 - Sunucu hataları `data/app/logs/sunucu.log` dosyasına yazılır (2 MB × 5 dosya).
 
@@ -373,7 +395,8 @@ Proje klasöründe, `venv` etkinken:
 
 | Komut | Ne yapar |
 |---|---|
-| `python -m app.manage_users olustur --email ... --ad "Ad Soyad" [--yonetici]` | Yeni hesap açar (şifre ekranda görünmeden sorulur) |
+| `python -m app.manage_users olustur --email ... --ad "Ad Soyad" [--yonetici \| --ogrenci]` | Yeni hesap açar; seçenek verilmezse personel (şifre ekranda görünmeden sorulur) |
+| `python -m app.manage_users rol --email ... --tur ogrenci\|personel\|yonetici` | Hesap türünü değiştirir, bekleyen personel başvurusunu onaylar |
 | `python -m app.manage_users listele` | Hesapları rol, aktif/pasif durumu ve son girişle listeler |
 | `python -m app.manage_users sifre --email ...` | Şifreyi değiştirir; kullanıcının açık oturumu kapanır |
 | `python -m app.manage_users pasif --email ...` | Hesabı devre dışı bırakır; açık oturum hemen kapanır |
@@ -394,6 +417,8 @@ Proje klasöründe, `venv` etkinken:
 | `data/app/logs/` | Sunucu hata günlüğü | Hayır |
 | `data/users/<id>/projects/P-xxxx/proje.json` | Projeler (otomatik kayıt); `_index.json` kimlik sayacı ve silinen projelerin kaydı | Hayır |
 | `data/users/<id>/sartnameler/` | Yüklenen şartnameler, teklifler, zeyilnameler ve bunlardan çıkarılan bütün sonuçlar | Hayır |
+| `data/users/<id>/dilekceler/` | Öğrencinin dilekçeleri ve dilekçeye yazılan bilgileri | Hayır |
+| `data/app/destek/` | Gelen öğrenci soruları, sık sorulanlar ve dilekçe konusu ayarları (kütüphane başına bir dosya) | Hayır |
 | `data/users/<id>/chats/` | Sohbetler | Hayır |
 | `data/users/<id>/exports/` | Word ve PDF çıktıları | Hayır |
 | `data/users/<id>/islem_gecmisi.jsonl` | İşlem geçmişi | Hayır |
@@ -464,6 +489,8 @@ Ayrıntı ve sınırlar: [`docs/test_oranlari.md`](docs/test_oranlari.md).
 | `python -m tests.test_yedekleme` | Yedekleme betiği: içerik, açık veritabanının tutarlı kopyası, doğrulama, `--ciktisiz`, `--sakla` (geçici klasörde, gerçek veriye dokunmaz) | Hayır |
 | `python -m tests.test_surum` | Sürüm numarasının `app/version.py`, FastAPI, `run.bat` ve arayüzde (`?v=` önbellek parametreleri dahil) aynı olması | Hayır |
 | `python -m tests.test_sartname` | Şartname: maddelere ayırma (PDF, Word, metin), alıntı doğrulaması, yarıda kalan işlem, alt sistemler, uygunluk takibi, teklif, risk, değişiklik, taranmış PDF, soru sorma, Excel, arama, API ve kullanıcı ayrımı (171 kontrol) | Hayır |
+| `python -m tests.test_ogrenci` | Hesap türleri ve öğrenciye kapalı uçlar, öğrenci sohbeti, dilekçe taslağının denetimi, Word / PDF, soru iletme ve personel yanıtı | Hayır |
+| `python -m tests.tarayici.test_ogrenci_ekrani` | Kayıt, öğrenci ve personel menüleri, dilekçe formu ve taslağı, soru iletme | Hayır |
 | `python -m tests.tarayici.test_arayuz_sayfalari` | Arayüz dosyalarının yüklenmesi, giriş formu ve çıkış, kütüphane belge sayfası, yönetici paneli ve Model Ayarları | Hayır |
 | `python -m tests.tarayici.test_guvenlik_ve_harita` | Gerçek tarayıcıda CSP, dışarıya istek olmaması, bütün sayfalar ve ilişki haritasının yerel kopyadan çizilmesi | Hayır |
 | `python -m tests.tarayici.test_kutuphane_ekrani` | Kütüphane ekranı | Hayır |

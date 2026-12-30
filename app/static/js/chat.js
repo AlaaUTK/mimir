@@ -11,6 +11,7 @@ const CHAT_EXAMPLES = {
   info: ['Lisans öğrencileri için azami öğrenim süresi ne kadar?', 'Ek sınav hakkı kaç defa kullanılabilir?', 'Çift ana dal başvuru koşulları nelerdir?'],
   idea: ['Lisans yönetmeliğinde azami süreyi bir yıl uzatsak ne olur?', 'Çift ana dal için not ortalaması şartını 2,50\'ye düşürebilir miyiz?']
 };
+const STUDENT_EXAMPLES = ['Sınavı kaçırdım, mazeret sınavına nasıl girerim?', 'Notuma nasıl itiraz ederim, kaç günüm var?', 'Bir dönem okula ara verebilir miyim?', 'Azami öğrenim süresi dolarsa ne olur?', 'Çift ana dal başvuru koşulları nelerdir?'];
 const ASSESS = { UYGUN: ['Yapılabilir görünüyor', 'green'], DIKKAT: ['Dikkat gerektiriyor', 'amber'], UYGUN_DEGIL: ['Uygun değil', 'red'] };
 
 async function loadChatList() {
@@ -63,7 +64,7 @@ function chatMessageHTML(m, idx) {
       <small>${s.degistirilemez ? '🔒 ' : ''}${esc(s.mevzuat_adi)}</small></span></button>`).join('')}</div>` : '';
   return `<div class="msg"><div class="msg-avatar">✳</div><div class="bubble">
     ${chatTextHTML(m.content)}${notice}${assess}
-    ${m.proposal ? proposalHTML(m.proposal, idx) : ''}
+    ${m.proposal ? proposalHTML(m.proposal, idx) : ''}${destekCevapDugmeleri(m, idx)}
     <div class="msg-meta">${src}${sec}</div>${list}</div></div>`;
 }
 
@@ -76,8 +77,10 @@ function renderChat(v) {
   const welcome = !msgs.length && !viewingLive && !externalPending;
   const stream = welcome
     ? `<div class="msg"><div class="msg-avatar">✳</div><div class="bubble">
-        <p>Merhaba! Mevzuat hakkındaki sorularınızı yanıtlıyorum. Her cevabın altında dayandığı maddeleri görebilirsiniz.</p>
-        <p>Bir değişiklik fikriniz varsa da sorabilirsiniz: üst normlara uygun olup olmadığını ve hangi maddeleri etkileyeceğini değerlendirip isterseniz yeni bir projede deneriz.</p></div></div>`
+        ${isStudent() ? `<p>Merhaba! Yönetmelik ve yönergelerle ilgili sorularınızı yanıtlıyorum. Her cevabın altında dayandığı maddeleri görebilirsiniz.</p>
+        <p>Dilekçe gerekiyorsa taslağını birlikte hazırlarız. Cevap yetmezse “Okula sor” ile sorunuzu okul çalışanlarına iletebilirsiniz.</p></div></div>`
+    : `<p>Merhaba! Mevzuat hakkındaki sorularınızı yanıtlıyorum. Her cevabın altında dayandığı maddeleri görebilirsiniz.</p>
+        <p>Bir değişiklik fikriniz varsa da sorabilirsiniz: üst normlara uygun olup olmadığını ve hangi maddeleri etkileyeceğini değerlendirip isterseniz yeni bir projede deneriz.</p></div></div>`}`
     : msgs.map(chatMessageHTML).join('');
   // Soru sunucuya yazılana kadar (birkaç milisaniye) soru balonu istemcide gösterilir; sonra sohbetin kendisinde durur
   const pendingUser = viewingLive
@@ -87,7 +90,8 @@ function renderChat(v) {
   const list = ui.chat.list || [];
   const prevScroll = $('#chatStream')?.scrollTop;
   v.innerHTML = `
-  <div class="page-head"><div><div class="eyebrow">YAPAY ZEKÂ DESTEKLİ SORU-CEVAP</div><h1>Sohbet Asistanı</h1></div></div>
+  <div class="page-head"><div><h1>${isStudent() ? 'Soru Sor' : 'Sohbet Asistanı'}</h1></div></div>
+  ${isStudent() && ME.personel_talebi ? '<div class="banner blue"><h4>Personel başvurunuz onay bekliyor</h4>Yönetici onaylayınca sayfayı yenileyin; personel araçları açılır.</div>' : ''}
   <div class="chat-layout">
     <section class="card chat-main">
       <div class="card-head chat-head"><div><strong>${esc(ui.chat.conv?.title || 'Yeni sohbet')}</strong><div class="card-sub">Cevaplar bilgilendirme amaçlıdır; resmî hukuki görüş yerine geçmez.</div></div></div>
@@ -95,7 +99,7 @@ function renderChat(v) {
       <div class="composer"><div class="composer-row"><textarea id="chatInput" placeholder="${ui.chat.sending && !viewingLive ? 'Diğer sohbetteki sorunun cevabı hazırlanıyor; cevap gelince yeni soru sorabilirsiniz.' : 'Sorunuzu yazın... (ör. Azami süre sonunda kaç ek sınav hakkı var?)'}" ${ui.chat.sending || externalPending ? 'disabled' : ''}>${esc(ui.chat.draft || '')}</textarea>
         <button class="btn btn-primary btn-sm composer-send" data-act="chatSend" ${ui.chat.sending || externalPending ? 'disabled' : ''}>Gönder ↑</button></div>
         <div class="examples-toggle"><button class="text-link" data-act="toggleExamples" aria-expanded="${ui.showExamples}" title="Örnek sorular">Örnek sorular <span class="arrow">${ui.showExamples ? '▴' : '▾'}</span></button></div>
-        ${ui.showExamples ? `<div class="chips composer-chips">${[...CHAT_EXAMPLES.info, ...CHAT_EXAMPLES.idea].map((q) => `<button class="chip" data-act="chatAskExample" data-arg="${esc(q)}">${esc(q)}</button>`).join('')}</div>` : ''}</div>
+        ${ui.showExamples ? `<div class="chips composer-chips">${(isStudent() ? STUDENT_EXAMPLES : [...CHAT_EXAMPLES.info, ...CHAT_EXAMPLES.idea]).map((q) => `<button class="chip" data-act="chatAskExample" data-arg="${esc(q)}">${esc(q)}</button>`).join('')}</div>` : ''}</div>
     </section>
     <aside class="chat-aside">
       <div class="card"><button class="new-chat-btn" data-act="chatNew">＋ Yeni sohbet</button>
@@ -106,6 +110,7 @@ function renderChat(v) {
           ${busyConv ? '<span class="spinner conv-spinner" title="Cevap hazırlanıyor"></span>' : `<button class="btn btn-ghost btn-sm" data-act="chatDelete" data-arg="${esc(c.conversation_id)}" title="Sohbeti sil">×</button>`}</div>`;
         }).join('')
           || '<div class="empty" style="padding:14px">Henüz sohbetiniz yok.</div>'}</div>
+      ${destekOgrenciHTML()}
     </aside>
   </div>`;
   const st = $('#chatStream');
@@ -330,5 +335,5 @@ async function chatOpenSource(idx, label) {
   openModal(`<div class="modal-head"><div><div class="mini-label" style="margin:0">${esc(LEVEL[s.norm_seviyesi] || '')}${s.degistirilemez ? ' · 🔒 değiştirilemez' : ''}</div>
       <h2>${esc(s.madde_no)} — ${esc(s.madde_basligi || 'Başlıksız')}</h2><div class="card-sub">${esc(s.mevzuat_adi)}</div></div><button class="close" data-act="closeModal">×</button></div>
     <div class="source-text">${art ? nl2br(art.tam_metin) : '<div class="empty">Madde metni bulunamadı.</div>'}</div>
-    <div class="modal-foot"><button class="btn btn-outline" data-act="chatOpenInLibrary" data-arg="${esc(s.mevzuat_id)}">Belgeyi Kütüphanede aç</button><button class="btn btn-primary" data-act="closeModal">Kapat</button></div>`);
+    <div class="modal-foot">${isStudent() ? '' : `<button class="btn btn-outline" data-act="chatOpenInLibrary" data-arg="${esc(s.mevzuat_id)}">Belgeyi Kütüphanede aç</button>`}<button class="btn btn-primary" data-act="closeModal">Kapat</button></div>`);
 }

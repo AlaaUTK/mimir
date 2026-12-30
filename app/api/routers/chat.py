@@ -16,6 +16,7 @@ from app.api.deps import (
     MAX_CHATS_PER_USER,
     _finish,
     current_ws,
+    gunluk_sinir,
     logger,
     registry,
     ws_locked,
@@ -66,6 +67,7 @@ def _begin_chat(req: ChatAskRequest, ws: UserWorkspace) -> tuple:
         raise HTTPException(status_code=400, detail="Boş mesaj gönderilemez.")
     if len(msg) > 4000:
         raise HTTPException(status_code=400, detail="Mesaj çok uzun (en fazla 4000 karakter).")
+    gunluk_sinir.kullan(ws.user)
     conv = ws.get_conversation(req.conversation_id) if req.conversation_id else None
     if conv is None:
         conv = ws.new_conversation(msg)

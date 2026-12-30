@@ -24,7 +24,7 @@ import threading
 import time
 from typing import Any, Callable, Dict, List, Optional
 
-from app.auth import SESSION_TTL_HOURS
+from app.auth import OGRENCI, SESSION_TTL_HOURS
 from app.components.graph_view import build_legislation_graph_data
 from app.components.pdf_diff_viewer import serialize_comparison_view_for_api
 from app.projects import ProjectNotFound, ProjectStore
@@ -36,6 +36,8 @@ from src.agents.stateful_orchestrator import StatefulMevzuatOrchestrator
 from src.library.build import IslemYoneticisi
 from src.library.runtime import Kutuphane, yukleyici
 from src.library.store import KutuphaneHatasi, KutuphaneYok
+from src.dilekce.depo import DilekceDeposu
+from src.dilekce.sohbet import OGRENCI_KIPI
 from src.sartname.store import SartnameStore
 
 logger = logging.getLogger("mevzuat.workspace")
@@ -109,6 +111,10 @@ class UserWorkspace:
         self.projects = ProjectStore(self.base_dir)
         # Yüklenen şartnameler; kendi kilidi vardır, masa kilidini beklemez
         self.sartname = SartnameStore(self.base_dir / "sartnameler")
+        # Öğrencinin dilekçeleri; aynı anda tek taslak yazılır
+        self.dilekceler = DilekceDeposu(self.base_dir / "dilekceler")
+        self.dilekce_llm = EvrenLLMClient()
+        self.dilekce_kilidi = threading.Lock()
         self.current_project_id: Optional[str] = None
         self.project_origin: str = "Yeni proje"
         self.audit_logs = self._load_logs()
@@ -168,11 +174,14 @@ class UserWorkspace:
 
     def _chat_agent(self, k: Kutuphane) -> MevzuatChatAgent:
         with self.chat_lock:
-            anahtar = (k.id, k.surum)
+            ogrenci = self.user.get("role") == OGRENCI
+            anahtar = (k.id, k.surum, ogrenci)
             if anahtar not in self._chat_agents:
                 # Aynı kütüphanenin eski sürümü bırakılır (bellekte kalmasın)
                 self._chat_agents = {a: v for a, v in self._chat_agents.items() if a[0] != k.id}
-                self._chat_agents[anahtar] = MevzuatChatAgent(retriever=k.retriever, llm_client=self._chat_llm)
+                self._chat_agents[anahtar] = MevzuatChatAgent(
+                    retriever=k.retriever, llm_client=self._chat_llm, kip=OGRENCI_KIPI if ogrenci else None
+                )
             return self._chat_agents[anahtar]
 
     # ------------------------------------------------------------------

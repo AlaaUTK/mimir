@@ -9,6 +9,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from fastapi.responses import HTMLResponse, JSONResponse
 
 from app.auth import (
+    OGRENCI,
     SESSION_COOKIE_NAME,
     SESSION_TTL_HOURS,
     AuthError,
@@ -105,12 +106,15 @@ def auth_register(req: RegisterRequest, request: Request) -> Dict[str, Any]:
     # Sistemdeki ilk hesap otomatik olarak yönetici olur ("auto": karar veritabanı işlemi içinde verilir)
     try:
         auth_store.check_register_limit(info["ip"])  # IP başına kayıt sınırı
-        user = auth_store.create_user(req.email, req.full_name, req.password, role="auto")
+        user = auth_store.create_user(
+            req.email, req.full_name, req.password, role="auto", varsayilan_rol=OGRENCI,
+            birim=req.birim if req.tur == "personel" else "", personel_talebi=req.tur == "personel",
+        )
         auth_store.note_registration(info["ip"])
     except AuthError as exc:
         auth_store.log_event("KAYIT_BASARISIZ", email=req.email, detail=exc.reason or str(exc), **info)
         raise
-    auth_store.log_event("KAYIT", email=user["email"], user_id=user["id"], detail=f"rol: {user['role']}", **info)
+    auth_store.log_event("KAYIT", email=user["email"], user_id=user["id"], detail=f"rol: {user['role']}" + (" · personel onayı bekliyor" if user["personel_talebi"] else ""), **info)
     logger.info("Yeni kullanıcı kaydı: %s (%s) ip=%s", user["email"], user["role"], info["ip"])
     return {"user": user}
 

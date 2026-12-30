@@ -76,7 +76,13 @@ def giris_yap(page: Any) -> None:
     page.goto(BASE)
     r = page.request.post(BASE + "/api/auth/login", data={"email": EMAIL, "password": SIFRE})
     if r.status != 200:
-        page.request.post(BASE + "/api/auth/register", data={"email": EMAIL, "full_name": "Tarayıcı Testi", "password": SIFRE})
+        # Kayıt ekranı yalnızca öğrenci hesabı açar; test hesabı bu makinede personel (ilk hesapsa yönetici) olarak açılır
+        from app.auth import AuthError, AuthStore
+
+        try:
+            AuthStore().create_user(EMAIL, "Tarayıcı Testi", SIFRE, role="auto")
+        except AuthError:
+            pass
         r = page.request.post(BASE + "/api/auth/login", data={"email": EMAIL, "password": SIFRE})
     if r.status != 200:
         print(f"Test hesabıyla giriş yapılamadı ({EMAIL}, HTTP {r.status}). Kayıt kapalıysa hesabı açın:\n"

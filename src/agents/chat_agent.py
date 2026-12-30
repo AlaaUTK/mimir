@@ -18,11 +18,14 @@ Bir kullanıcı mesajı şu adımlarla işlenir:
 
 from __future__ import annotations
 
+from dataclasses import dataclass
 from datetime import datetime
 import logging
 import re
 import time
-from typing import Any, Callable, Dict, Iterable, List, Optional
+from typing import Any, Callable, Dict, Iterable, List, Optional, Type
+
+from pydantic import BaseModel
 
 from src.agents.intent_locator_agent import IntentLocatorAgent
 from src.agents import model_settings
@@ -42,6 +45,7 @@ HISTORY_WINDOW = 6          # plana ve cevaba verilen son mesaj sayısı
 PREVIOUS_SOURCE_LIMIT = 4   # önceki cevaptan taşınan kaynak sayısı
 RELATION_LIMIT = 4          # fikir danışmada aday başına eklenen üst norm / etkilenen madde sayısı
 MAX_SOURCES = 16
+EK_SORGU_SAYISI = 5         # kipin ikinci aramasından alınan madde sayısı
 SOURCE_TEXT_LIMIT = 2200    # prompta giren madde metninin azami uzunluğu (uzunsa soruyla ilgili cümleler seçilir)
 
 # Modelin düşünme (reasoning) aşaması .env'deki LLM_THINKING_STEPS ile adım bazında seçilir (llm_client.thinking_for).
@@ -172,14 +176,33 @@ BU MESAJ MEVZUAT DIŞI BİR SOHBET MESAJIDIR. Kısaca ve nazikçe cevap ver; ger
 bir-iki cümleyle anlat. Kaynak etiketi kullanma, kullanilan_kaynaklar boş liste olsun."""
 
 
+@dataclass(frozen=True)
+class SohbetKipi:
+    """
+    Ajanın başka bir okur için çalışma biçimi: ek kurallar ve cevap modeli dışarıdan verilir, bu dosya konudan
+    bağımsız kalır. Kip verildiğinde değişiklik fikri değerlendirilmez, yalnızca yürürlükteki kural anlatılır.
+    """
+
+    cevap_kurallari: str
+    sohbet_kurallari: str
+    cevap_modeli: Type[BaseModel]
+    ek_sorgu: str  # aynı konuda yapılan ikinci aramanın kalıbı; {soru} yerine çözümlenmiş soru gelir
+    ek_alanlar: Callable[[Any], Dict[str, Any]]
+
+
 class MevzuatChatAgent:
-    """Mevzuat Sohbeti sayfasının arkasındaki ajan. Durum tutmaz; sohbet geçmişi her çağrıda verilir."""
+    """
+    Mevzuat Sohbeti sayfasının arkasındaki ajan. Durum tutmaz; sohbet geçmişi her çağrıda verilir.
+    `kip` verilirse cevaplar o okura göre yazılır (SohbetKipi).
+    """
 
     def __init__(
         self,
         retriever: HybridRetriever,
         llm_client: Optional[EvrenLLMClient] = None,
+        kip: Optional[SohbetKipi] = None,
     ) -> None:
+        self.kip = kip
         self.retriever = retriever
         self.corpus = retriever.corpus
         self.llm = llm_client or EvrenLLMClient()
@@ -285,7 +308,7 @@ class MevzuatChatAgent:
                     logger.debug("Akış olayı iletilemedi (%s)", kind, exc_info=True)
         text = (message or "").strip()
         last = self._last_assistant(history)
-        pending = (last or {}).get("proposal") if last else None
+        pending = (last or {}).get("proposal") if last and not self.kip else None
         pending_index = history.index(last) if (last is not None and pending and pending.get("status") == "BEKLIYOR") else None
 
         # 0. Bekleyen öneriye kısa evet / hayır cevabı (LLM'e gerek yok)
@@ -330,6 +353,8 @@ class MevzuatChatAgent:
                     start_draft_for=pending_index,
                 )
             plan.niyet = ChatIntentType.SOHBET
+        if self.kip and plan.niyet == ChatIntentType.DEGISIKLIK_FIKRI:
+            plan.niyet, plan.onerilen_degisiklik = ChatIntentType.BILGI, None
 
         # 2. Kaynak havuzu
         pool: Dict[str, Dict[str, Any]] = {}
@@ -346,6 +371,8 @@ class MevzuatChatAgent:
             explicit = self._explicit_article([text, plan.hedef_madde_ipucu or "", plan.bagimsiz_soru])
             if explicit:
                 pool[explicit["madde_id"]] = self._source_item(explicit, "Soruda adı geçen madde")
+            if self.kip:
+                results = results + self.retriever.retrieve(self.kip.ek_sorgu.format(soru=query), top_n=EK_SORGU_SAYISI, vector_top_k=20)
             for r in results:
                 pool.setdefault(r["madde_id"], self._source_item(r, "Arama sonucu"))
             for s in prev_sources[:PREVIOUS_SOURCE_LIMIT]:
@@ -411,14 +438,17 @@ class MevzuatChatAgent:
         if plan.niyet == ChatIntentType.DEGISIKLIK_FIKRI:
             system += "\n" + CHANGE_IDEA_RULES
         elif plan.niyet == ChatIntentType.SOHBET:
-            system += "\n" + SMALL_TALK_RULES
+            system += "\n" + (self.kip.sohbet_kurallari if self.kip else SMALL_TALK_RULES)
+        if self.kip and plan.niyet != ChatIntentType.SOHBET:
+            system += "\n" + self.kip.cevap_kurallari
+        cevap_modeli = self.kip.cevap_modeli if self.kip else ChatAnswerOutput
 
         system = kurumla(system, self.corpus)
 
         excerpt_query = adsiz(" ".join(x for x in (text, plan.bagimsiz_soru, plan.onerilen_degisiklik or "") if x), self.corpus)
         source_blocks = []
         for s in sources:
-            body = relevant_excerpt(s["_metin"], excerpt_query, SOURCE_TEXT_LIMIT)
+            body = relevant_excerpt(s["_metin"], (self.kip.ek_sorgu.format(soru=excerpt_query) if self.kip else excerpt_query), SOURCE_TEXT_LIMIT)
             source_blocks.append(
                 f"[{s['label']}] {s['mevzuat_adi']} — {s['madde_no']} ({s['madde_basligi'] or 'başlıksız'})\n"
                 f"Norm seviyesi: {s['norm_seviyesi']} ({LEVEL_LABEL.get(s['norm_seviyesi'], '')}) | "
@@ -441,7 +471,7 @@ class MevzuatChatAgent:
         answer_thinking = thinking_for(ANSWER_STEPS.get(plan.niyet, "sohbet_fikir"))
         if emit is None:
             out = self.llm.generate_structured_output(
-                system, answer_prompt, ChatAnswerOutput, temperature=0.1, thinking=answer_thinking
+                system, answer_prompt, cevap_modeli, temperature=0.1, thinking=answer_thinking
             )
         else:
             state = {"thinking_sent": False, "writing_sent": False}
@@ -460,7 +490,7 @@ class MevzuatChatAgent:
             _emit("status", stage="dusunuyor" if answer_thinking else "yaziyor",
                   text="Kaynaklar değerlendiriliyor" if answer_thinking else "Cevap hazırlanıyor")
             out = self.llm.stream_structured_output(
-                system, answer_prompt, ChatAnswerOutput, stream_field="cevap",
+                system, answer_prompt, cevap_modeli, stream_field="cevap",
                 on_delta=_on_delta, on_reasoning=_on_reasoning, temperature=0.1, thinking=answer_thinking,
             )
         answer_metrics = dict(self.llm.last_call_metrics)
@@ -477,7 +507,7 @@ class MevzuatChatAgent:
                 used.append(lab)
 
         proposal = None
-        target = by_label.get(str(out.hedef_kaynak or "").strip().strip("[]").upper())
+        target = by_label.get(str(getattr(out, "hedef_kaynak", None) or "").strip().strip("[]").upper())
         if plan.niyet == ChatIntentType.DEGISIKLIK_FIKRI and target is not None:
             if target["label"] not in used:
                 used.insert(0, target["label"])
@@ -502,8 +532,9 @@ class MevzuatChatAgent:
             kaynaklar=[_public(by_label[lab]) for lab in used_sorted],
             diger_kaynaklar=[_public(s) for s in sources if s["label"] not in used],
             yeterli_bilgi=bool(out.yeterli_bilgi),
-            degerlendirme=(out.degerlendirme.value if out.degerlendirme else None),
+            degerlendirme=None if self.kip or not out.degerlendirme else out.degerlendirme.value,
             proposal=proposal,
+            **(self.kip.ek_alanlar(out) if self.kip else {}),
             metrics={
                 "plan_ms": round(plan_ms, 1),
                 "retrieval_ms": retrieval_ms,

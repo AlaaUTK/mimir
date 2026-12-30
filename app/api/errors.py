@@ -16,6 +16,7 @@ from fastapi.responses import JSONResponse
 
 from app.api.deps import PROJECT_ROOT, WorkspaceBusy, logger
 from app.auth import AuthError
+from src.dilekce.depo import DilekceYok
 from src.library.store import KutuphaneHatasi, KutuphaneYok
 from src.sartname.isler import SartnameBulunamadi
 
@@ -38,6 +39,10 @@ async def _kutuphane_hatasi_handler(_: Request, exc: KutuphaneHatasi) -> JSONRes
 
 async def _sartname_yok_handler(_: Request, exc: SartnameBulunamadi) -> JSONResponse:
     return JSONResponse(status_code=404, content={"detail": exc.mesaj})
+
+
+async def _dilekce_yok_handler(_: Request, exc: DilekceYok) -> JSONResponse:
+    return JSONResponse(status_code=404, content={"detail": str(exc)})
 
 
 async def _busy_handler(_: Request, exc: WorkspaceBusy) -> JSONResponse:
@@ -136,6 +141,7 @@ def register_exception_handlers(app: FastAPI) -> None:
     app.add_exception_handler(AuthError, _auth_error_handler)
     app.add_exception_handler(KutuphaneHatasi, _kutuphane_hatasi_handler)
     app.add_exception_handler(SartnameBulunamadi, _sartname_yok_handler)
+    app.add_exception_handler(DilekceYok, _dilekce_yok_handler)
     app.add_exception_handler(WorkspaceBusy, _busy_handler)
     app.add_exception_handler(RequestValidationError, _validation_handler)
     app.add_exception_handler(ValueError, _value_error_handler)

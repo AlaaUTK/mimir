@@ -12,6 +12,8 @@ import logging
 from logging.handlers import RotatingFileHandler
 import os
 from pathlib import Path
+from datetime import date
+import threading
 from typing import Any, Dict, Optional
 
 from dotenv import load_dotenv
@@ -22,6 +24,7 @@ load_dotenv(PROJECT_ROOT / ".env")
 
 from app.auth import (  # noqa: E402
     APP_DATA_DIR,
+    OGRENCI,
     REVOKED_BY_ADMIN,
     REVOKED_DEACTIVATED,
     REVOKED_OTHER_LOGIN,
@@ -85,9 +88,78 @@ _REVOKED_MESSAGES = {
 }
 
 
+# Öğrenci hesabına açık uçlar. Listede olmayan her uç öğrenciye kapalıdır; yeni eklenen bir uç da
+# buraya yazılmadıkça kapalı doğar.
+OGRENCI_UCLARI = {
+    ("GET", "/"), ("GET", "/health"),
+    ("GET", "/api/auth/config"), ("GET", "/api/auth/me"),
+    ("POST", "/api/auth/login"), ("POST", "/api/auth/logout"), ("POST", "/api/auth/register"),
+    # Seçili kütüphane ve cevabın dayandığı maddeyi açmak (yalnızca okuma)
+    ("GET", "/api/state"), ("GET", "/api/corpus"), ("GET", "/api/library/document"),
+    ("GET", "/api/kutuphaneler"), ("POST", "/api/kutuphaneler/{kimlik}/sec"),
+    # Soru sorma
+    ("GET", "/api/chat/conversations"), ("GET", "/api/chat/conversations/{conversation_id}"),
+    ("DELETE", "/api/chat/conversations/{conversation_id}"),
+    ("POST", "/api/chat/ask"), ("POST", "/api/chat/ask_stream"),
+    # Sık sorulanlar ve cevaplanamayan soruyu birime iletme
+    ("GET", "/api/destek/sss"), ("POST", "/api/destek/ilet"),
+}
+OGRENCI_ON_EKLERI = ("/api/dilekce",)  # dilekçe yardımcısının bütün uçları
+
+
+def _oturum(request: Request) -> Optional[Dict[str, Any]]:
+    """İsteğin kullanıcısı; aynı istekte veritabanı bir kez okunur."""
+    if not hasattr(request.state, "kullanici"):
+        request.state.kullanici = auth_store.get_user_by_token(request.cookies.get(SESSION_COOKIE_NAME))
+    return request.state.kullanici
+
+
+def ogrenci_siniri(request: Request) -> None:
+    """Bütün yönlendiricilere bağlanır (app/main.py): öğrenciyi yalnızca izin listesindeki uçlara bırakır."""
+    user = _oturum(request)
+    if not user or user.get("role") != OGRENCI:
+        return
+    yol = getattr(request.scope.get("route"), "path", request.url.path)
+    if (request.method, yol) in OGRENCI_UCLARI or any(yol == e or yol.startswith(e + "/") for e in OGRENCI_ON_EKLERI):
+        return
+    raise HTTPException(status_code=403, detail="Bu bölüm okul çalışanlarına açıktır.")
+
+
+class GunlukSinir:
+    """
+    Öğrenci başına günlük yapay zekâ isteği sınırı: tek hesap okulun API kredisini tüketmesin. Sayaç bellektedir,
+    sunucu yeniden başlayınca sıfırlanır. `.env`: OGRENCI_GUNLUK_SINIR (varsayılan 60; 0 = sınırsız).
+    """
+
+    def __init__(self) -> None:
+        self._kilit = threading.Lock()
+        self._gun = date.today()
+        self._sayac: Dict[int, int] = {}
+
+    def kullan(self, user: Dict[str, Any]) -> None:
+        if user.get("role") != OGRENCI:
+            return
+        try:
+            sinir = int(os.getenv("OGRENCI_GUNLUK_SINIR", "60"))
+        except ValueError:
+            sinir = 60
+        if sinir <= 0:
+            return
+        with self._kilit:
+            if self._gun != date.today():
+                self._gun, self._sayac = date.today(), {}
+            n = self._sayac.get(int(user["id"]), 0)
+            if n >= sinir:
+                raise HTTPException(status_code=429, detail=f"Bugünkü kullanım sınırına ulaştınız ({sinir} istek). Yarın yeniden deneyebilirsiniz.")
+            self._sayac[int(user["id"])] = n + 1
+
+
+gunluk_sinir = GunlukSinir()
+
+
 def current_user(request: Request) -> Dict[str, Any]:
     token = request.cookies.get(SESSION_COOKIE_NAME)
-    user = auth_store.get_user_by_token(token)
+    user = _oturum(request)
     if not user:
         reason = auth_store.revoked_reason(token)
         raise HTTPException(

@@ -76,6 +76,11 @@ class RateLimitedError(AuthError):
     """Çok sayıda hatalı deneme nedeniyle giriş geçici olarak engellendi."""
 
 
+# Hesap türleri. "kullanici" eski veritabanlarından gelen addır; ekranda "Personel" görünür.
+OGRENCI, PERSONEL, YONETICI = "ogrenci", "kullanici", "yonetici"
+ROLLER = {OGRENCI: "Öğrenci", PERSONEL: "Personel", YONETICI: "Yönetici"}
+MAX_UNIT_LENGTH = 120
+
 # Oturum kapatılma nedenleri (auth_sessions.revoked_reason)
 REVOKED_OTHER_LOGIN = "BASKA_GIRIS"
 REVOKED_PASSWORD_CHANGE = "SIFRE_DEGISTI"
@@ -241,7 +246,9 @@ class AuthStore:
                     role          TEXT NOT NULL DEFAULT 'kullanici',
                     is_active     INTEGER NOT NULL DEFAULT 1,
                     created_at    TEXT NOT NULL,
-                    last_login_at TEXT
+                    last_login_at TEXT,
+                    birim         TEXT,
+                    personel_talebi TEXT
                 );
                 CREATE TABLE IF NOT EXISTS auth_sessions (
                     token_hash TEXT PRIMARY KEY,
@@ -269,6 +276,15 @@ class AuthStore:
                 conn.execute("ALTER TABLE auth_sessions ADD COLUMN revoked_at TEXT")
             if "revoked_reason" not in cols:
                 conn.execute("ALTER TABLE auth_sessions ADD COLUMN revoked_reason TEXT")
+            # birim: personelin çalıştığı birim; personel_talebi: onay bekleyen personel başvurusunun zamanı
+            cols = {r["name"] for r in conn.execute("PRAGMA table_info(users)")}
+            for ad in ("birim", "personel_talebi"):
+                if ad not in cols:
+                    try:
+                        conn.execute(f"ALTER TABLE users ADD COLUMN {ad} TEXT")
+                    except sqlite3.OperationalError as exc:  # sütunu aynı anda açılan başka bir süreç ekledi
+                        if "duplicate column" not in str(exc):
+                            raise
 
     # ------------------------------------------------------------------
     # Oturum olay günlüğü
@@ -325,14 +341,21 @@ class AuthStore:
             "created_at": row["created_at"],
             "last_login_at": row["last_login_at"],
             "is_active": bool(row["is_active"]),
+            "birim": row["birim"] or "",
+            "personel_talebi": row["personel_talebi"],
         }
 
     # ------------------------------------------------------------------
     # Kullanıcı işlemleri
     # ------------------------------------------------------------------
     def create_user(
-        self, email: str, full_name: str, password: str, role: str = "kullanici"
+        self, email: str, full_name: str, password: str, role: str = PERSONEL,
+        varsayilan_rol: str = PERSONEL, birim: str = "", personel_talebi: bool = False,
     ) -> Dict[str, Any]:
+        """
+        role="auto": sistemdeki ilk hesap yönetici, sonrakiler `varsayilan_rol` olur.
+        personel_talebi: hesap öğrenci olarak açılır, yönetici onaylayınca personel olur.
+        """
         clean_email = (email or "").strip().lower()
         clean_name = (full_name or "").strip()
         if len(clean_email) > MAX_EMAIL_LENGTH or not _EMAIL_RE.fullmatch(clean_email):
@@ -342,7 +365,7 @@ class AuthStore:
         if len(clean_name) > MAX_NAME_LENGTH:
             raise AuthError(f"Ad soyad en fazla {MAX_NAME_LENGTH} karakter olabilir.", reason="ad uzun")
         validate_password(password, clean_email)
-        if role not in ("kullanici", "yonetici", "auto"):
+        if role not in (*ROLLER, "auto") or varsayilan_rol not in ROLLER:
             raise AuthError("Geçersiz kullanıcı rolü.")
         now = datetime.now().isoformat(timespec="seconds")
         password_hash = hash_password(password)  # yavaş işlem kilit dışında yapılır
@@ -355,10 +378,12 @@ class AuthStore:
                 raise AuthError("Bu e-posta adresiyle kayıtlı bir hesap zaten var.", reason="e-posta kayıtlı")
             if role == "auto":
                 has_users = conn.execute("SELECT 1 FROM users LIMIT 1").fetchone()
-                role = "kullanici" if has_users else "yonetici"
+                role = varsayilan_rol if has_users else YONETICI
             cur = conn.execute(
-                "INSERT INTO users (email, full_name, password_hash, role, created_at) VALUES (?, ?, ?, ?, ?)",
-                (clean_email, clean_name, password_hash, role, now),
+                "INSERT INTO users (email, full_name, password_hash, role, created_at, birim, personel_talebi) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?)",
+                (clean_email, clean_name, password_hash, role, now, (birim or "").strip()[:MAX_UNIT_LENGTH],
+                 now if personel_talebi and role == OGRENCI else None),
             )
             row = conn.execute("SELECT * FROM users WHERE id = ?", (cur.lastrowid,)).fetchone()
         return self._public_user(row)
@@ -378,6 +403,34 @@ class AuthStore:
                 "WHERE revoked_at IS NULL AND user_id = (SELECT id FROM users WHERE email = ?)",
                 (datetime.now().isoformat(timespec="seconds"), REVOKED_PASSWORD_CHANGE, (email or "").strip().lower()),
             )
+
+    def set_role(self, user_id: int, role: str) -> Dict[str, Any]:
+        """Hesap türünü değiştirir (bekleyen personel başvurusu da kapanır). Son yönetici yetkisiz bırakılamaz."""
+        if role not in ROLLER:
+            raise AuthError("Geçersiz kullanıcı rolü.")
+        with self._lock, self._connect() as conn:
+            conn.execute("BEGIN IMMEDIATE")
+            row = conn.execute("SELECT * FROM users WHERE id = ?", (int(user_id),)).fetchone()
+            if not row:
+                raise AuthError("Kullanıcı bulunamadı.")
+            if row["role"] == YONETICI and role != YONETICI:
+                kalan = conn.execute(
+                    "SELECT COUNT(*) FROM users WHERE role = ? AND is_active = 1 AND id != ?", (YONETICI, row["id"])
+                ).fetchone()[0]
+                if not kalan:
+                    raise AuthError("Sistemde en az bir yönetici kalmalı. Önce başka bir hesabı yönetici yapın.")
+            conn.execute("UPDATE users SET role = ?, personel_talebi = NULL WHERE id = ?", (role, row["id"]))
+            row = conn.execute("SELECT * FROM users WHERE id = ?", (row["id"],)).fetchone()
+        return self._public_user(row)
+
+    def personel_talebini_reddet(self, user_id: int) -> Dict[str, Any]:
+        """Personel başvurusunu kapatır; hesap öğrenci olarak kalır."""
+        with self._lock, self._connect() as conn:
+            conn.execute("UPDATE users SET personel_talebi = NULL WHERE id = ?", (int(user_id),))
+            row = conn.execute("SELECT * FROM users WHERE id = ?", (int(user_id),)).fetchone()
+        if not row:
+            raise AuthError("Kullanıcı bulunamadı.")
+        return self._public_user(row)
 
     def list_users(self) -> List[Dict[str, Any]]:
         with self._connect() as conn:

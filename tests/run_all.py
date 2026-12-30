@@ -50,6 +50,7 @@ OFFLINE_TESTS = [
     "tests.test_kurum_bagimsizligi",
     "tests.test_atif_grafi",
     "tests.test_sartname",
+    "tests.test_ogrenci",
 ]
 
 # Canlı LLM / Evren API isteyen, tarayıcı gerektirmeyen testler (yalnızca --canli ile)

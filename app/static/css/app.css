@@ -644,3 +644,37 @@ html{scroll-padding-top:84px}
 .sart-soru{margin-top:9px;padding:9px 11px;border-radius:8px;background:var(--blue-soft);font-size:13px;line-height:1.5}
 .sart-fark del{background:#fbe3e3;color:#8f2432}
 .sart-fark ins{background:#dcf2e4;color:#1d5c3d;text-decoration:none}
+
+/* ---------- Öğrenci tarafı: dilekçe ve destek ---------- */
+.auth-tur{border:0;padding:0;min-width:0}
+.auth-tur legend{font-weight:650;font-size:13px;margin-bottom:7px;padding:0}
+.auth-tur label{display:flex;align-items:center;gap:9px;font-weight:500;border:1px solid var(--line);border-radius:9px;padding:10px 12px;cursor:pointer}
+.auth-tur label:has(input:checked){border-color:var(--red);background:var(--soft2)}
+.auth-tur input{width:auto}
+.dil-konular{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.dil-konu{text-align:left;border:1px solid var(--line);background:#fff;border-radius:11px;padding:15px 16px;display:grid;gap:4px;align-content:start}
+.dil-konu:hover{border-color:#d7aab1;background:#fffafa}
+.dil-konu small{color:var(--muted);font-size:12.5px;line-height:1.45}
+.dil-form{max-width:760px}
+.dil-iki{display:grid;grid-template-columns:200px 1fr;gap:14px}
+.dil-istege{color:var(--muted);font-weight:500;font-size:12px}
+.dil-kagit{padding:26px 30px}
+.dil-makam{font-weight:700}
+.dil-kagit textarea{resize:vertical;line-height:1.7}
+#dilMetin{font-family:"Times New Roman",Georgia,serif;font-size:16px}
+.dil-imza{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:16px;margin-top:18px;font-size:13px}
+.dil-imza>div:last-child{text-align:center;flex:none}
+.dil-imza .text-link{display:block;margin-top:7px}
+.dil-kutu h3{margin-bottom:8px}
+.dil-kutu ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:13px}
+.dil-kutu p{margin:0 0 6px;font-size:13px}
+.dil-kutu small{color:var(--muted);display:block;margin-top:7px;font-size:12px}
+.dil-kutu.amber{background:var(--amber-soft);border-color:#f0dfb9}
+.dil-kutu.blue{background:var(--blue-soft);border-color:#d3e1ef}
+.dil-kutu .source-item+.source-item{margin-top:7px}
+.dil-kutu .field{margin:0 0 10px}
+.destek-soru{margin-bottom:14px}
+.ogr-dugmeler{margin-top:12px}
+.rol-secim{width:auto;padding:5px 8px;font-size:12px}
+.chat-aside:has(.dil-kutu){position:static}
+@media(max-width:640px){.dil-iki{grid-template-columns:1fr}.dil-kagit{padding:18px 16px}.dil-imza{flex-direction:column}}

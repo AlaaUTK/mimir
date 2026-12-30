@@ -1,7 +1,7 @@
 """API istek modelleri (Pydantic). Metin alanlarının üst sınırları burada tanımlıdır."""
 from __future__ import annotations
 
-from typing import Any, List, Optional
+from typing import Any, List, Literal, Optional
 
 from pydantic import BaseModel, Field
 
@@ -24,6 +24,13 @@ class RegisterRequest(BaseModel):
     email: str = Field(max_length=254)
     full_name: str = Field(max_length=200)
     password: str = Field(max_length=1024)
+    # "personel" hemen yetki vermez: hesap öğrenci olarak açılır, yönetici onaylayınca personel olur
+    tur: Literal["ogrenci", "personel"] = "ogrenci"
+    birim: str = Field(default="", max_length=120)
+
+
+class RolRequest(BaseModel):
+    rol: Literal["ogrenci", "kullanici", "yonetici"]
 
 
 class TurnRequest(BaseModel):
